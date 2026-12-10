@@ -250,3 +250,16 @@ fieldset.question { margin-inline: 0; min-width: 0; }
   font-size: 0.82rem; padding: 1px 8px; border-radius: 999px;
   background: #fff; border: 1px solid #c9d6f5; color: var(--text);
 }
+
+/* Tập làm văn */
+.writing-intro { margin: 0 0 8px; }
+.outline-part h4 { margin: 8px 0 2px; color: #8a5200; font-size: 0.95rem; }
+.outline-part ul { margin: 0; padding-left: 20px; }
+.outline-part li { margin: 3px 0; }
+.outline-part li.sub { margin-left: 18px; list-style: circle; font-size: 0.95rem; }
+.sample summary { cursor: pointer; font-weight: 700; color: var(--primary-dark); padding: 4px 0; }
+.essay-prompt { font-style: italic; margin: 8px 0; }
+.essay-title { text-align: center; margin: 8px 0 4px; }
+.essay-part { margin: 10px 0 2px; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+.essay-para { text-indent: 1.5em; text-align: justify; line-height: 1.6; margin: 4px 0; }
+.essay-poem { text-align: center; line-height: 1.8; margin: 6px 0; font-style: italic; }

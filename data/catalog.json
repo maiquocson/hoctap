@@ -54,6 +54,18 @@
               "file": "lop3/anh_hk1.json"
             }
           ]
+        },
+        {
+          "id": "tinhoc",
+          "name": "Tin học",
+          "icon": "💻",
+          "semesters": [
+            {
+              "id": "hk1",
+              "name": "Học kỳ 1",
+              "file": "lop3/tinhoc_hk1.json"
+            }
+          ]
         }
       ]
     },
@@ -70,7 +82,8 @@
             {
               "id": "hk1",
               "name": "Học kỳ 1",
-              "file": "lop6/tiengviet_hk1.json"
+              "file": "lop6/tiengviet_hk1.json",
+              "writing": "lop6/tiengviet_hk1_tlv.json"
             }
           ]
         },
@@ -95,6 +108,18 @@
               "id": "hk1",
               "name": "Học kỳ 1",
               "file": "lop6/anh_hk1.json"
+            }
+          ]
+        },
+        {
+          "id": "tinhoc",
+          "name": "Tin học",
+          "icon": "💻",
+          "semesters": [
+            {
+              "id": "hk1",
+              "name": "Học kỳ 1",
+              "file": "lop6/tinhoc_hk1.json"
             }
           ]
         }

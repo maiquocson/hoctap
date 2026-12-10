@@ -6,8 +6,10 @@ Tài liệu này hướng dẫn đưa ứng dụng lên mạng, cài đặt gử
 
 **Bé Học Giỏi** là ứng dụng web chạy trên trình duyệt (điện thoại hoặc máy tính) để ôn bài và làm bài tập:
 
-- **Lớp 3** (bé Tuấn Minh): Tiếng Việt, Toán, Tiếng Anh.
-- **Lớp 6** (bé Nhật Minh): Ngữ văn, Toán, Tiếng Anh.
+- **Lớp 3** (bé Tuấn Minh): Tiếng Việt, Toán, Tiếng Anh, Tin học.
+- **Lớp 6** (bé Nhật Minh): Ngữ văn, Toán, Tiếng Anh, Tin học.
+- **Tập làm văn** (Ngữ văn 6, trong trang Ôn tập): các dạng đề hay ra thi, dàn ý 3 phần và bài văn mẫu.
+  Dữ liệu ở `data/lop6/tiengviet_hk1_tlv.json`, khai báo bằng khoá `"writing"` của học kỳ trong `data/catalog.json`.
 - **Học kỳ 1** đã có nội dung. **Học kỳ 2** đã có sẵn chỗ, đang chờ thêm bài.
 
 Mỗi bài có hai phần:

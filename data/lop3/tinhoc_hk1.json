@@ -1,0 +1,2895 @@
+{
+ "title": "Tin học lớp 3 – Học kỳ 1",
+ "lessons": [
+  {
+   "id": "t1",
+   "title": "Bài 1–2. Thông tin và quyết định. Xử lí thông tin",
+   "theory": {
+    "intro": "Chủ đề 1 – Máy tính và em. Bài 1 “Thông tin và quyết định” và Bài 2 “Xử lí thông tin” giúp con biết: thông tin ở quanh ta, thông tin giúp ta quyết định nên làm gì, bộ não con người xử lí thông tin như thế nào và máy móc cũng biết xử lí thông tin.",
+    "sections": [
+     {
+      "heading": "1. Thông tin ở quanh em",
+      "content": "Hằng ngày con nhìn, nghe, ngửi, nếm, sờ rất nhiều thứ. Những điều con biết được nhờ đó gọi là thông tin.\nCon tiếp nhận thông tin bằng các giác quan:\n- Mắt: nhìn thấy (đèn giao thông, chữ trên bảng, bầu trời).\n- Tai: nghe thấy (tiếng trống trường, tiếng mẹ gọi).\n- Mũi: ngửi thấy (mùi thơm của hoa, mùi khét).\n- Lưỡi: nếm được (vị ngọt, vị mặn).\n- Da: cảm nhận nóng, lạnh, đau.",
+      "examples": [
+       "Nhìn thấy trên lịch “Thứ Hai, ngày 5 tháng 9” → con biết hôm nay là ngày khai giảng.",
+       "Sờ tay vào cốc nước thấy nóng → con biết nước đang nóng, phải chờ nguội mới uống."
+      ]
+     },
+     {
+      "heading": "2. Thông tin giúp em ra quyết định",
+      "content": "Khi nhận được thông tin, con suy nghĩ và quyết định nên làm gì cho đúng.\nThông tin đúng và đầy đủ giúp con quyết định đúng, làm việc an toàn và hiệu quả.\nCon hãy nhớ: thông tin → suy nghĩ → quyết định → hành động.",
+      "examples": [
+       "Đèn giao thông màu đỏ → quyết định: dừng lại chờ.",
+       "Trời có nhiều mây đen → quyết định: mang theo áo mưa.",
+       "Tiếng trống báo hết giờ ra chơi → quyết định: vào lớp."
+      ]
+     },
+     {
+      "heading": "3. Các dạng thông tin thường gặp",
+      "content": "Thông tin thường gặp ở ba dạng:\n- Dạng chữ (văn bản): chữ trong sách, tờ thông báo, tin nhắn.\n- Dạng hình ảnh: bức tranh, tấm ảnh, biển báo có hình vẽ, đèn giao thông.\n- Dạng âm thanh: tiếng chuông, tiếng trống, tiếng nói, bài hát.\nMột vật có thể mang nhiều dạng thông tin cùng lúc, ví dụ một đoạn phim hoạt hình vừa có hình ảnh vừa có âm thanh.",
+      "examples": [
+       "Bảng tên lớp “Lớp 3A” → thông tin dạng chữ.",
+       "Tiếng còi xe cứu thương → thông tin dạng âm thanh."
+      ]
+     },
+     {
+      "heading": "4. Con người xử lí thông tin",
+      "content": "Quá trình xử lí thông tin của con người có 3 bước:\n- Bước 1 – Tiếp nhận: các giác quan (mắt, tai, mũi, lưỡi, da) nhận thông tin.\n- Bước 2 – Xử lí: bộ não suy nghĩ, phân tích thông tin.\n- Bước 3 – Kết quả: bộ não đưa ra quyết định và điều khiển tay, chân, miệng… hành động.\nBộ não là nơi xử lí thông tin, tạo ra quyết định, điều khiển suy nghĩ và hành động của con người.",
+      "examples": [
+       "Em nhìn thấy quả bóng bay tới (mắt tiếp nhận) → não tính xem bóng bay đến đâu (xử lí) → tay đưa ra bắt bóng (kết quả).",
+       "Em nghe một bài hát và hát theo: tai tiếp nhận lời và nhạc, não xử lí, miệng hát theo."
+      ]
+     },
+     {
+      "heading": "5. Máy móc cũng xử lí thông tin",
+      "content": "Nhiều máy móc cũng biết tiếp nhận thông tin, xử lí và tự đưa ra hành động.\n- Đèn đường tự động: nhận thông tin “trời tối” → tự bật sáng.\n- Cửa tự động ở siêu thị: nhận thông tin “có người đến gần” → tự mở ra.\n- Máy tính: nhận thông tin từ bàn phím, chuột → xử lí → đưa kết quả ra màn hình, loa.",
+      "examples": [
+       "Nồi cơm điện nhận biết cơm đã chín → tự chuyển sang chế độ giữ ấm.",
+       "Máy giặt giặt xong → phát tiếng “tít tít” để báo cho người dùng."
+      ]
+     }
+    ],
+    "memorize": [
+     "Thông tin giúp em hiểu biết và đưa ra quyết định.",
+     "Em tiếp nhận thông tin bằng các giác quan: mắt, tai, mũi, lưỡi, da.",
+     "Ba dạng thông tin thường gặp: chữ, hình ảnh, âm thanh.",
+     "Bộ não là nơi xử lí thông tin, tạo ra quyết định và điều khiển hành động.",
+     "Xử lí thông tin gồm: tiếp nhận → xử lí → kết quả (quyết định, hành động).",
+     "Máy móc (đèn tự động, cửa tự động, máy tính…) cũng tiếp nhận và xử lí thông tin."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t1-q1",
+     "q": "Khi đi đường, em thấy đèn giao thông dành cho người đi bộ chuyển sang màu đỏ. Em nên quyết định thế nào?",
+     "options": [
+      "Dừng lại chờ trên vỉa hè",
+      "Chạy thật nhanh qua đường",
+      "Đi chậm qua đường",
+      "Đi lùi lại giữa đường"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thông tin “đèn đỏ” giúp em quyết định làm gì.\nDấu hiệu nhận biết: đèn giao thông là thông tin em nhìn thấy bằng mắt, mỗi màu đèn có một ý nghĩa.\nCách nghĩ: con nhớ lại luật giao thông: màu đỏ nghĩa là được đi hay chưa được đi?\nTự kiểm tra: hỏi lại mình: làm như vậy có an toàn cho em và mọi người không?"
+    },
+    {
+     "id": "t1-q2",
+     "q": "Buổi sáng, em thấy bầu trời có nhiều mây đen kéo đến. Trước khi đi học, em nên quyết định thế nào?",
+     "options": [
+      "Mặc áo cộc, không mang gì thêm",
+      "Mang theo áo mưa",
+      "Mang theo kính râm",
+      "Mang theo quạt tay"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Từ thông tin “mây đen”, em đoán thời tiết sắp thế nào và chuẩn bị gì.\nDấu hiệu nhận biết: mây đen kéo đến là dấu hiệu thời tiết em nhìn thấy trên bầu trời.\nCách nghĩ: khi trời nhiều mây đen thì thường sắp có gì xảy ra? Lúc đó con cần thứ gì để không bị ốm?\nTự kiểm tra: tưởng tượng con đang đi trên đường và thời tiết xảy ra đúng như con đoán – thứ con chọn có giúp được con không?"
+    },
+    {
+     "id": "t1-q3",
+     "q": "Tiếng trống trường vang lên báo hết giờ ra chơi. Em nên làm gì?",
+     "options": [
+      "Tiếp tục chơi đá cầu",
+      "Ra cổng trường để về nhà",
+      "Đi vào lớp học",
+      "Ra căng tin mua bánh"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nghe tiếng trống “hết giờ ra chơi”, em cần làm gì cho đúng.\nDấu hiệu nhận biết: tiếng trống là thông tin em nghe bằng tai, nó báo cho cả trường biết một việc.\nCách nghĩ: hết giờ ra chơi thì giờ tiếp theo là giờ gì? Lúc đó học sinh phải ở đâu?\nTự kiểm tra: đây là trống hết giờ ra chơi, không phải trống tan học – hãy đọc lại đề."
+    },
+    {
+     "id": "t1-q4",
+     "q": "Em biết “trời đang mưa” chủ yếu nhờ những giác quan nào?",
+     "options": [
+      "Mũi và lưỡi",
+      "Chỉ bằng lưỡi",
+      "Chỉ bằng mũi",
+      "Mắt và tai"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Khi trời mưa, em nhận biết điều đó chủ yếu bằng những giác quan nào.\nDấu hiệu nhận biết: mỗi giác quan nhận một loại thông tin: nhìn, nghe, ngửi, nếm, sờ.\nCách nghĩ: con hãy nhớ lại một lần ngồi trong nhà lúc trời mưa. Con biết trời mưa nhờ thấy gì, nhờ cảm nhận được gì? Mỗi điều đó đến từ bộ phận nào?\nTự kiểm tra: thử tưởng tượng chỉ dùng giác quan con chọn – con có biết ngay trời đang mưa không?"
+    },
+    {
+     "id": "t1-q5",
+     "q": "Thông tin giúp ích gì cho con người?",
+     "options": [
+      "Giúp hiểu biết và đưa ra quyết định đúng",
+      "Giúp không cần suy nghĩ gì nữa",
+      "Chỉ giúp máy tính chạy nhanh hơn",
+      "Chỉ giúp người lớn, không giúp trẻ em"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thông tin có ích gì cho mọi người.\nDấu hiệu nhận biết: nhớ lại các ví dụ: đèn đỏ, mây đen, tiếng trống trường.\nCách nghĩ: khi biết đèn đỏ, con làm gì? Khi biết trời sắp mưa, con chuẩn bị gì? Thông tin đã giúp con điều gì?\nTự kiểm tra: con đặt câu đã chọn cạnh ví dụ đèn đỏ xem có khớp không."
+    },
+    {
+     "id": "t1-q6",
+     "q": "Bạn Minh đọc trên bảng tin: “Thứ Bảy này lớp đi tham quan, các em nhớ mang mũ.” Thông tin này ở dạng nào?",
+     "options": [
+      "Âm thanh",
+      "Chữ",
+      "Hình ảnh",
+      "Mùi vị"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Xác định dạng của thông tin trên bảng tin.\nDấu hiệu nhận biết: Minh “đọc” thông tin trên bảng tin.\nCách nghĩ: ba dạng thông tin thường gặp là gì? Ví dụ khác: lời ghi trong vở bài tập, tin nhắn trên điện thoại thuộc dạng nào? Thông tin trên bảng tin có giống thế không?\nTự kiểm tra: đọc lại câu trên bảng tin rồi hỏi: con biết được nội dung nhờ đọc, nhờ nghe hay nhờ xem tranh?"
+    },
+    {
+     "id": "t1-q7",
+     "q": "Tiếng chuông báo cháy là thông tin ở dạng nào?",
+     "options": [
+      "Chữ",
+      "Hình ảnh",
+      "Âm thanh",
+      "Mùi vị"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Xác định dạng của thông tin “tiếng chuông báo cháy”.\nDấu hiệu nhận biết: chữ “tiếng” trong đề.\nCách nghĩ: con nhận biết tiếng chuông bằng giác quan nào? Ví dụ khác: tiếng trống trường, tiếng còi xe thuộc dạng thông tin nào?\nTự kiểm tra: nếu con bịt tai lại, con còn nhận được thông tin này không?"
+    },
+    {
+     "id": "t1-q8",
+     "q": "Một tấm biển chỉ vẽ hình người đi bộ bị gạch chéo, không có chữ nào. Thông tin trên tấm biển ở dạng nào?",
+     "options": [
+      "Âm thanh",
+      "Chữ",
+      "Mùi vị",
+      "Hình ảnh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Dạng của thông tin trên tấm biển.\nDấu hiệu nhận biết: tấm biển “chỉ vẽ hình”, “không có chữ nào”.\nCách nghĩ: nhớ lại ba dạng thông tin đã học. Một bức tranh con vẽ hay một tấm ảnh chụp thuộc dạng nào? Tấm biển này giống thứ nào?\nTự kiểm tra: con nhận ra ý nghĩa của tấm biển nhờ đọc, nhờ nghe hay nhờ nhìn hình vẽ?"
+    },
+    {
+     "id": "t1-q9",
+     "q": "Bộ phận nào của con người làm nhiệm vụ xử lí thông tin?",
+     "options": [
+      "Bộ não",
+      "Đôi mắt",
+      "Đôi tai",
+      "Cái mũi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bộ phận suy nghĩ, phân tích thông tin rồi ra quyết định.\nDấu hiệu nhận biết: “xử lí” khác với “tiếp nhận”. Giác quan chỉ làm nhiệm vụ nhận thông tin vào.\nCách nghĩ: khi con làm một bài toán khó, con phải “nghĩ”. Con nghĩ bằng bộ phận nào nằm trong đầu?\nTự kiểm tra: bộ phận con chọn có phải chỉ để nhìn, nghe hay ngửi không? Nếu có thì đó là bộ phận tiếp nhận."
+    },
+    {
+     "id": "t1-q10",
+     "q": "Khi em nghe một bài hát và hát theo, đôi tai làm nhiệm vụ gì?",
+     "options": [
+      "Xử lí thông tin",
+      "Tiếp nhận thông tin",
+      "Đưa ra quyết định hát",
+      "Phát ra tiếng hát"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Vai trò của đôi tai khi em hát theo một bài hát.\nDấu hiệu nhận biết: nhớ 3 bước: tiếp nhận → xử lí → kết quả. Mỗi bộ phận làm một bước.\nCách nghĩ: so sánh với đôi mắt khi con đọc sách: mắt làm bước nào? Tai với lời bài hát có giống thế không?\nTự kiểm tra: thử bịt tai lại – điều gì sẽ không đến được với con nữa?"
+    },
+    {
+     "id": "t1-q11",
+     "q": "Quá trình xử lí thông tin của con người diễn ra theo thứ tự nào?",
+     "options": [
+      "Xử lí → tiếp nhận → kết quả",
+      "Kết quả → xử lí → tiếp nhận",
+      "Tiếp nhận → xử lí → kết quả",
+      "Tiếp nhận → kết quả → xử lí"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Sắp xếp đúng thứ tự ba bước xử lí thông tin.\nDấu hiệu nhận biết: ba bước là: nhận thông tin vào, suy nghĩ về nó, rồi hành động.\nCách nghĩ: lấy ví dụ bắt bóng: mắt phải thấy bóng trước, hay tay bắt bóng trước? Não có thể suy nghĩ về quả bóng khi mắt chưa thấy nó không?\nTự kiểm tra: đọc thứ tự con chọn với ví dụ bắt bóng, xem có hợp lí từ đầu đến cuối không."
+    },
+    {
+     "id": "t1-q12",
+     "q": "An chạm tay vào cốc nước rất nóng và rụt tay lại ngay. Việc “rụt tay lại” là gì?",
+     "options": [
+      "Thông tin được tiếp nhận",
+      "Bộ phận tiếp nhận thông tin",
+      "Nơi xử lí thông tin",
+      "Kết quả của việc xử lí thông tin"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? “Rụt tay lại” thuộc bước nào trong 3 bước xử lí thông tin.\nDấu hiệu nhận biết: “rụt tay lại” là một hành động An làm.\nCách nghĩ: trong 3 bước tiếp nhận → xử lí → kết quả, hành động xảy ra ở bước đầu, giữa hay cuối?\nTự kiểm tra: “cốc nước nóng” mới là điều An cảm nhận được lúc đầu – việc rụt tay xảy ra trước hay sau điều đó?"
+    },
+    {
+     "id": "t1-q13",
+     "q": "An chạm vào cốc nước và biết “cốc nước rất nóng”. Thông tin này được tiếp nhận nhờ bộ phận nào?",
+     "options": [
+      "Da tay",
+      "Đôi tai",
+      "Cái mũi",
+      "Đôi mắt"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Giác quan nào giúp An biết nóng hay lạnh.\nDấu hiệu nhận biết: An “chạm vào” cốc nước.\nCách nghĩ: mỗi giác quan nhận một loại thông tin: nhìn, nghe, ngửi, nếm, sờ. Biết nóng hay lạnh là nhờ việc nào trong các việc đó?\nTự kiểm tra: thử nghĩ: ở bộ phận con chọn, con có cảm thấy nóng, lạnh, đau được không?"
+    },
+    {
+     "id": "t1-q14",
+     "q": "Đèn đường tự động bật sáng khi trời tối. Thông tin mà đèn tiếp nhận là gì?",
+     "options": [
+      "Tiếng ồn ngoài đường",
+      "Trời đã tối",
+      "Có xe ô tô đi qua",
+      "Có người vỗ tay"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đèn đường “nhận biết” điều gì thì mới bật sáng.\nDấu hiệu nhận biết: đề nói rõ đèn bật sáng “khi” điều gì xảy ra.\nCách nghĩ: đọc lại vế sau chữ “khi” trong đề. Đó chính là điều đèn nhận biết được.\nTự kiểm tra: nếu ban ngày có ô tô đi qua, đèn có bật sáng không?"
+    },
+    {
+     "id": "t1-q15",
+     "q": "Cửa tự động ở siêu thị mở ra khi có người đến gần. Kết quả xử lí thông tin của cửa là gì?",
+     "options": [
+      "Có người đến gần cửa",
+      "Người khách bước vào",
+      "Cửa mở ra",
+      "Người khách đi mua hàng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Sau khi xử lí, chiếc cửa làm hành động gì.\nDấu hiệu nhận biết: “kết quả” là việc mà chính chiếc cửa làm sau khi nhận thông tin.\nCách nghĩ: thông tin cửa nhận được là gì? Sau khi nhận, chiếc cửa đã làm gì?\nTự kiểm tra: việc con chọn có phải do chiếc cửa làm không, hay do người khách làm?"
+    },
+    {
+     "id": "t1-q16",
+     "q": "Câu nào nói đúng về máy móc và việc xử lí thông tin?",
+     "options": [
+      "Chỉ con người mới xử lí được thông tin",
+      "Máy móc không tự làm được việc gì nếu không có người bấm nút",
+      "Chỉ có điện thoại mới xử lí được thông tin",
+      "Nhiều máy móc cũng tiếp nhận và xử lí được thông tin"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Máy móc có biết xử lí thông tin không.\nDấu hiệu nhận biết: nhớ các ví dụ trong bài: đèn đường, cửa ở siêu thị, nồi cơm điện.\nCách nghĩ: đèn đường có cần ai bấm công tắc mỗi tối không? Nó nhận biết điều gì rồi tự làm gì? Đèn đường có phải là máy tính hay điện thoại không?\nTự kiểm tra: lấy câu con chọn, thử đặt cạnh ví dụ đèn đường xem câu đó có còn đúng không."
+    },
+    {
+     "id": "t1-q17",
+     "q": "Lan nhìn đồng hồ thấy đã 9 giờ tối, Lan quyết định đi đánh răng rồi đi ngủ. Thông tin Lan tiếp nhận là gì?",
+     "options": [
+      "Đồng hồ chỉ 9 giờ tối",
+      "Lan đi đánh răng",
+      "Lan đi ngủ",
+      "Lan quyết định nghỉ ngơi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lan nhận được điều gì từ bên ngoài, trước khi quyết định.\nDấu hiệu nhận biết: Lan “nhìn” – mắt tiếp nhận thông tin.\nCách nghĩ: Lan nhìn vào đâu và thấy điều gì? Đó là thông tin vào. Những việc Lan làm sau đó là kết quả.\nTự kiểm tra: thông tin con chọn có phải là thứ Lan nhìn thấy không, hay là việc Lan làm?"
+    },
+    {
+     "id": "t1-q18",
+     "q": "Khi em làm phép tính 5 + 3 trong đầu, bộ phận nào tính ra kết quả?",
+     "options": [
+      "Đôi mắt nhìn đề bài",
+      "Bộ não",
+      "Bàn tay cầm bút",
+      "Chiếc bút chì"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Bộ phận làm việc “tính toán, suy nghĩ”.\nDấu hiệu nhận biết: tính toán chính là xử lí thông tin.\nCách nghĩ: mắt giúp con đọc đề, tay giúp con viết. Còn việc nghĩ ra kết quả thì do bộ phận nào nằm trong đầu?\nTự kiểm tra: nếu con nhắm mắt, không cầm bút, con vẫn tính nhẩm được không? Vậy bộ phận nào vẫn đang làm việc?"
+    },
+    {
+     "id": "t1-q19",
+     "q": "Quả bóng bay về phía em, em đưa tay bắt bóng. Thứ tự là: mắt thấy bóng → ... → tay bắt bóng. Chỗ “...” là gì?",
+     "options": [
+      "Tai nghe tiếng bóng",
+      "Chân chạy đi chỗ khác",
+      "Bộ não xử lí và ra lệnh cho tay",
+      "Miệng gọi bạn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Bước ở giữa, giữa “tiếp nhận” và “hành động”.\nDấu hiệu nhận biết: 3 bước tiếp nhận → xử lí → kết quả.\nCách nghĩ: mắt đã tiếp nhận, tay đã hành động. Vậy bước giữa là bước gì? Bộ phận nào làm bước đó?\nTự kiểm tra: bước con chọn có giúp tay biết lúc nào, chỗ nào để bắt bóng không?"
+    },
+    {
+     "id": "t1-q20",
+     "q": "Mẹ gọi to: “Con ơi, xuống ăn cơm!”. Thông tin mẹ gọi ở dạng nào và em tiếp nhận bằng bộ phận nào?",
+     "options": [
+      "Dạng chữ, tiếp nhận bằng mắt",
+      "Dạng hình ảnh, tiếp nhận bằng mắt",
+      "Dạng chữ, tiếp nhận bằng tai",
+      "Dạng âm thanh, tiếp nhận bằng tai"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cần trả lời 2 ý: dạng thông tin và giác quan tiếp nhận.\nDấu hiệu nhận biết: mẹ “gọi to”, không phải viết giấy hay vẽ tranh.\nCách nghĩ: lời mẹ gọi con đọc được hay nghe được? Nghe được thì bằng bộ phận nào, và đó là dạng thông tin gì?\nTự kiểm tra: kiểm tra cả hai ý trong lựa chọn của con đều đúng, chỉ đúng một ý là chưa được."
+    },
+    {
+     "id": "t1-q21",
+     "q": "Thầy giáo thể dục giơ lá cờ xanh nghĩa là “bắt đầu chạy”. Thấy cờ xanh, các bạn bắt đầu chạy. Việc các bạn chạy là gì?",
+     "options": [
+      "Kết quả của việc xử lí thông tin",
+      "Thông tin được tiếp nhận",
+      "Thông tin dạng âm thanh",
+      "Bộ phận xử lí thông tin"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Việc “chạy” thuộc bước nào của quá trình xử lí thông tin.\nDấu hiệu nhận biết: chạy là một hành động.\nCách nghĩ: các bạn nhìn thấy gì trước? Sau khi não hiểu ý nghĩa lá cờ, các bạn làm gì? Hành động nằm ở bước nào trong 3 bước?\nTự kiểm tra: “lá cờ xanh” là thông tin các bạn nhìn thấy – việc chạy xảy ra trước hay sau khi thấy cờ?"
+    },
+    {
+     "id": "t1-q22",
+     "q": "Ở một hồ nước có biển “Cấm bơi”. Bạn nào đã quyết định đúng?",
+     "options": [
+      "Bạn Tú nhảy xuống bơi vì trời nóng",
+      "Bạn Hà đứng xa bờ hồ, không bơi",
+      "Bạn Nam rủ các bạn xuống bơi",
+      "Bạn Mai chỉ bơi một lúc rồi lên"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Bạn nào làm đúng theo thông tin trên biển báo.\nDấu hiệu nhận biết: biển báo cho biết một điều không được làm ở hồ này.\nCách nghĩ: “cấm” nghĩa là gì? Bơi một chút, hay rủ bạn khác bơi, có còn là làm theo biển báo không?\nTự kiểm tra: hỏi lại: việc bạn đó làm có giữ an toàn cho bản thân không?"
+    },
+    {
+     "id": "t1-q23",
+     "q": "Máy giặt phát ra tiếng “tít tít” khi giặt xong. Tiếng “tít tít” đó là gì?",
+     "options": [
+      "Thông tin dạng hình ảnh",
+      "Bộ phận xử lí của máy giặt",
+      "Thông tin dạng âm thanh báo giặt xong",
+      "Quần áo đã được phơi khô"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tiếng kêu của máy giặt là gì, dùng để làm gì.\nDấu hiệu nhận biết: chữ “tiếng” và việc máy “phát ra” khi giặt xong.\nCách nghĩ: con nghe tiếng kêu bằng tai, vậy đó là dạng thông tin nào? Máy kêu lên để báo cho ai biết điều gì?\nTự kiểm tra: đọc lại lựa chọn của con – nó có nói đúng cả dạng thông tin lẫn việc máy muốn báo không?"
+    },
+    {
+     "id": "t1-q24",
+     "q": "Máy tính tiếp nhận thông tin từ em chủ yếu qua những bộ phận nào?",
+     "options": [
+      "Màn hình và loa",
+      "Loa và máy in",
+      "Màn hình và máy in",
+      "Bàn phím và chuột"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Em dùng bộ phận nào để đưa thông tin “vào” máy tính.\nDấu hiệu nhận biết: “tiếp nhận” là nhận vào, giống như mắt, tai của con người.\nCách nghĩ: khi con muốn gõ chữ hay chọn một hình trên máy, con dùng tay thao tác lên bộ phận nào?\nTự kiểm tra: với mỗi bộ phận trong lựa chọn con chọn, hỏi: thông tin đi từ con vào máy, hay từ máy ra cho con?"
+    },
+    {
+     "id": "t1-q25",
+     "q": "Máy tính đưa kết quả xử lí ra cho em xem chủ yếu qua bộ phận nào?",
+     "options": [
+      "Màn hình",
+      "Bàn phím",
+      "Chuột",
+      "Ổ cắm điện"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bộ phận giúp con “xem” được kết quả máy tính làm ra.\nDấu hiệu nhận biết: chữ “xem” → con dùng mắt nhìn.\nCách nghĩ: khi con gõ chữ, chữ hiện lên ở đâu để con nhìn thấy?\nTự kiểm tra: hỏi lại: ở bộ phận con chọn, thông tin đi từ máy ra cho con, hay từ con vào máy?"
+    },
+    {
+     "id": "t1-q26",
+     "q": "Em ngửi thấy mùi khét từ trong bếp nên chạy đi báo cho mẹ. Thông tin “mùi khét” được tiếp nhận bằng bộ phận nào?",
+     "options": [
+      "Mắt",
+      "Mũi",
+      "Tai",
+      "Lưỡi"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Giác quan nào nhận biết được mùi.\nDấu hiệu nhận biết: chữ “ngửi” trong đề.\nCách nghĩ: khi con ngửi một bông hoa thơm, con đưa bộ phận nào lại gần bông hoa?\nTự kiểm tra: con có “nhìn” hay “nghe” được mùi không?"
+    },
+    {
+     "id": "t1-q27",
+     "q": "Câu nào nói đúng về thông tin?",
+     "options": [
+      "Thông tin chỉ có ở trong máy tính",
+      "Trẻ em không cần đến thông tin",
+      "Thông tin có ở quanh ta, giúp ta hiểu biết và ra quyết định",
+      "Thông tin chỉ có ở dạng chữ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn câu nói đúng về thông tin.\nDấu hiệu nhận biết: nhớ lại các ví dụ: tiếng trống trường, đèn giao thông, mây đen trên trời.\nCách nghĩ: tiếng trống, đèn giao thông có nằm trong máy tính không? Các bạn nhỏ có dùng những thông tin đó hằng ngày không? Thông tin có mấy dạng?\nTự kiểm tra: với câu con chọn, con thử tìm một ví dụ ngược lại. Nếu không tìm được thì câu đó đúng."
+    },
+    {
+     "id": "t1-q28",
+     "q": "Bạn Hoa nghe dự báo thời tiết: “Ngày mai trời rét đậm.” Quyết định nào của Hoa là phù hợp nhất?",
+     "options": [
+      "Mặc áo cộc tay đi học",
+      "Đi dép lê, không đi tất",
+      "Mang quạt tay đi học",
+      "Mặc áo ấm, quàng khăn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Biết trời sắp rét, Hoa nên chuẩn bị thế nào.\nDấu hiệu nhận biết: thông tin “rét đậm” nghĩa là trời rất lạnh.\nCách nghĩ: khi trời rất lạnh, con cần mặc gì để giữ ấm cơ thể?\nTự kiểm tra: lựa chọn của con giúp cơ thể ấm hơn hay mát hơn?"
+    },
+    {
+     "id": "t1-q29",
+     "q": "Khi thả diều, em thấy cánh diều chúi xuống nên vội kéo dây để diều bay lên. Bộ phận nào ra lệnh cho tay kéo dây?",
+     "options": [
+      "Bộ não",
+      "Đôi mắt",
+      "Con diều",
+      "Sợi dây"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bộ phận nào quyết định và điều khiển tay.\nDấu hiệu nhận biết: “ra lệnh” là việc của nơi xử lí thông tin, không phải nơi tiếp nhận.\nCách nghĩ: mắt nhìn thấy diều chúi xuống (tiếp nhận). Sau đó ai suy nghĩ “phải kéo dây” và điều khiển tay?\nTự kiểm tra: nhớ lại ví dụ bắt bóng: mắt thấy bóng → … → tay bắt bóng. Bước ở giữa do bộ phận nào làm?"
+    },
+    {
+     "id": "t1-q30",
+     "q": "Nồi cơm điện tự chuyển sang chế độ “giữ ấm” khi cơm chín. Ví dụ này cho thấy điều gì?",
+     "options": [
+      "Nồi cơm điện có bộ não giống con người",
+      "Máy móc cũng có thể tiếp nhận thông tin và tự hành động",
+      "Nồi cơm điện đã bị hỏng",
+      "Chỉ con người mới nấu được cơm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ví dụ nồi cơm điện chứng tỏ điều gì về máy móc.\nDấu hiệu nhận biết: chữ “tự” – không có ai bấm nút, nồi vẫn tự chuyển chế độ.\nCách nghĩ: nồi cơm đã “biết” điều gì (thông tin)? Sau đó nó đã tự làm gì (hành động)? Giống ví dụ đèn đường, cửa tự động không?\nTự kiểm tra: con đặt câu đã chọn cạnh ví dụ đèn đường tự bật sáng – câu đó có còn đúng không?"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Bài 3. Máy tính và em",
+   "theory": {
+    "intro": "Bài 3 giúp con nhận ra các loại máy tính thường gặp, biết tên và việc làm của từng bộ phận của máy tính, và biết cách dùng máy tính an toàn, tránh bị điện giật.",
+    "sections": [
+     {
+      "heading": "1. Những máy tính thông dụng",
+      "content": "Có nhiều loại máy tính em hay gặp:\n- Máy tính để bàn: đặt cố định trên bàn, gồm nhiều bộ phận rời nối với nhau.\n- Máy tính xách tay: gập lại được, màn hình và bàn phím gắn liền, mang đi dễ dàng. Thay cho chuột có bàn di chuột (touchpad).\n- Máy tính bảng: mỏng, phẳng, dùng màn hình cảm ứng, điều khiển bằng cách chạm ngón tay.\n- Điện thoại thông minh: nhỏ gọn, bỏ túi được, vừa gọi điện vừa làm được nhiều việc như một chiếc máy tính.",
+      "examples": [
+       "Phòng máy của trường thường dùng máy tính để bàn.",
+       "Bố mang máy tính xách tay đi công tác vì nó gập lại được, bỏ vào cặp."
+      ]
+     },
+     {
+      "heading": "2. Các bộ phận cơ bản của máy tính để bàn",
+      "content": "Máy tính để bàn có 4 bộ phận cơ bản:\n- Thân máy: chứa các bộ phận quan trọng, trong đó có bộ xử lí – “bộ não” của máy tính. Nút bật nguồn thường nằm ở thân máy.\n- Màn hình: hiển thị chữ, hình ảnh, kết quả làm việc cho em xem.\n- Bàn phím: dùng để gõ chữ, số, kí hiệu vào máy tính.\n- Chuột: dùng để điều khiển con trỏ, chọn các đối tượng trên màn hình.\nNgoài ra còn có thiết bị kèm theo như loa (phát âm thanh), máy in (in ra giấy).",
+      "examples": [
+       "Em gõ tên mình bằng bàn phím → tên hiện lên trên màn hình.",
+       "Em nháy chuột vào biểu tượng trò chơi → trò chơi được mở ra."
+      ]
+     },
+     {
+      "heading": "3. Thiết bị đưa thông tin vào và đưa thông tin ra",
+      "content": "Giống như con người có giác quan để nhận thông tin, máy tính cũng có bộ phận để nhận thông tin vào và bộ phận để đưa kết quả ra.\n- Đưa thông tin vào: bàn phím, chuột, bàn di chuột, màn hình cảm ứng (khi em chạm tay).\n- Xử lí thông tin: bộ xử lí trong thân máy.\n- Đưa thông tin ra: màn hình (cho em xem), loa (cho em nghe), máy in (in ra giấy).\nMàn hình cảm ứng của máy tính bảng, điện thoại thông minh vừa nhận thông tin vào, vừa hiển thị thông tin ra.",
+      "examples": [
+       "Vẽ tranh trên máy tính bảng bằng ngón tay: màn hình cảm ứng nhận nét vẽ và hiện nét vẽ ngay.",
+       "Nghe bài hát trên máy tính: âm thanh phát ra từ loa hoặc tai nghe."
+      ]
+     },
+     {
+      "heading": "4. An toàn điện khi dùng máy tính",
+      "content": "Máy tính dùng điện nên con phải cẩn thận:\n- Không chạm vào ổ cắm, dây điện, phích cắm; không tự ý cắm, rút điện.\n- Không chạm vào máy, ổ điện khi tay đang ướt.\n- Không cho vật bằng kim loại (kẹp tóc, đinh, dây thép) vào ổ cắm.\n- Không để nước, đồ ăn gần máy tính.\n- Thấy dây điện bị hở, có mùi khét, có khói hoặc tia lửa: không chạm vào, báo ngay cho thầy cô, người lớn.",
+      "examples": [
+       "Tay vừa rửa còn ướt → lau khô tay rồi mới dùng máy.",
+       "Thấy dây điện bị nứt vỏ, lòi lõi đồng → báo người lớn, tuyệt đối không tự sửa."
+      ]
+     }
+    ],
+    "memorize": [
+     "Máy tính thông dụng: máy tính để bàn, máy tính xách tay, máy tính bảng, điện thoại thông minh.",
+     "Máy tính để bàn có 4 bộ phận cơ bản: thân máy, màn hình, bàn phím, chuột.",
+     "Bàn phím, chuột, màn hình cảm ứng đưa thông tin vào; màn hình, loa, máy in đưa thông tin ra.",
+     "Bộ xử lí nằm trong thân máy là nơi xử lí thông tin của máy tính.",
+     "Không chạm vào ổ điện, dây điện; không dùng máy khi tay ướt; thấy nguy hiểm phải báo người lớn."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t2-q1",
+     "q": "Máy tính để bàn có mấy bộ phận cơ bản?",
+     "options": [
+      "4",
+      "2",
+      "3",
+      "6"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm số bộ phận cơ bản của máy tính để bàn.\nDấu hiệu nhận biết: “bộ phận cơ bản” là những bộ phận máy tính để bàn nào cũng có; loa, máy in chỉ là thiết bị kèm theo.\nCách nghĩ: nhớ lại máy tính ở phòng máy của trường. Con cần bộ phận nào để xem? để gõ chữ? để điều khiển con trỏ? Còn bộ phận chứa “bộ não” của máy là gì? Kể tên rồi đếm.\nTự kiểm tra: con nhớ đừng đếm loa và máy in vào."
+    },
+    {
+     "id": "t2-q2",
+     "q": "Bộ phận nào KHÔNG phải là bộ phận cơ bản của máy tính để bàn?",
+     "options": [
+      "Thân máy",
+      "Máy in",
+      "Màn hình",
+      "Bàn phím"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm bộ phận không nằm trong nhóm bộ phận cơ bản (chú ý chữ KHÔNG).\nDấu hiệu nhận biết: bộ phận cơ bản là thứ thiếu thì máy tính để bàn khó dùng được; thiết bị kèm theo thì có cũng được, không có cũng được.\nCách nghĩ: con thử hình dung máy tính để bàn thiếu từng bộ phận. Thiếu thứ nào máy vẫn dùng bình thường?\nTự kiểm tra: đọc lại đề: con đang tìm bộ phận KHÔNG cơ bản, không phải bộ phận cơ bản."
+    },
+    {
+     "id": "t2-q3",
+     "q": "Bộ phận nào của máy tính để bàn dùng để hiển thị chữ, hình ảnh cho em xem?",
+     "options": [
+      "Bàn phím",
+      "Chuột",
+      "Màn hình",
+      "Thân máy"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Bộ phận giúp em nhìn thấy kết quả.\nDấu hiệu nhận biết: “hiển thị… cho em xem” → bộ phận đưa thông tin ra để mắt nhìn.\nCách nghĩ: khi con xem phim hoạt hình trên máy tính, mắt con nhìn vào đâu?\nTự kiểm tra: bộ phận con chọn là để nhìn, hay để bấm, gõ?"
+    },
+    {
+     "id": "t2-q4",
+     "q": "Bộ phận nào dùng để gõ chữ, số vào máy tính?",
+     "options": [
+      "Màn hình",
+      "Loa",
+      "Chuột",
+      "Bàn phím"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Bộ phận giúp em nhập chữ cái, chữ số vào máy.\nDấu hiệu nhận biết: chữ “gõ” → đưa thông tin vào máy bằng các ngón tay.\nCách nghĩ: nhớ lại bài học: mỗi bộ phận của máy tính làm một việc riêng. Bộ phận nào làm việc nhập chữ, nhập số?\nTự kiểm tra: thử tưởng tượng con muốn gõ tên mình – chỉ dùng bộ phận con chọn thì có gõ được từng chữ cái không?"
+    },
+    {
+     "id": "t2-q5",
+     "q": "Bộ xử lí – “bộ não” của máy tính để bàn – nằm trong bộ phận nào?",
+     "options": [
+      "Thân máy",
+      "Màn hình",
+      "Chuột",
+      "Loa"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bộ phận chứa nơi xử lí thông tin của máy tính để bàn.\nDấu hiệu nhận biết: “bộ não” là nơi xử lí thông tin, khác với nơi đưa thông tin vào hay đưa thông tin ra.\nCách nghĩ: ở con người, bộ não được giữ an toàn bên trong đầu. Ở máy tính để bàn, bộ phận nào chứa các linh kiện quan trọng bên trong nó?\nTự kiểm tra: bộ phận con chọn có chỉ làm việc đưa vào hoặc đưa ra (nhìn, nghe, bấm) không? Nếu có thì đó không phải nơi xử lí."
+    },
+    {
+     "id": "t2-q6",
+     "q": "Bộ phận nào dùng để điều khiển con trỏ và chọn các đối tượng trên màn hình?",
+     "options": [
+      "Loa",
+      "Chuột",
+      "Thân máy",
+      "Màn hình"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Bộ phận giúp em di chuyển mũi tên (con trỏ) trên màn hình và chọn.\nDấu hiệu nhận biết: “điều khiển con trỏ”, “chọn đối tượng” → đây là việc đưa thông tin vào máy.\nCách nghĩ: khi muốn mở một trò chơi trên màn hình, con dùng bộ phận nào để đưa mũi tên tới hình trò chơi rồi nháy chọn?\nTự kiểm tra: bộ phận con chọn là để đưa thông tin vào, hay chỉ để con xem, con nghe?"
+    },
+    {
+     "id": "t2-q7",
+     "q": "Loa của máy tính dùng để làm gì?",
+     "options": [
+      "Gõ chữ vào máy tính",
+      "Điều khiển con trỏ",
+      "Phát ra âm thanh",
+      "Hiển thị hình ảnh"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhiệm vụ của chiếc loa.\nDấu hiệu nhận biết: loa là thiết bị đưa thông tin ra cho em nhận bằng tai.\nCách nghĩ: khi xem phim trên máy tính, con nghe tiếng nói, tiếng nhạc từ đâu ra?\nTự kiểm tra: việc gõ chữ, điều khiển con trỏ là việc đưa thông tin vào – loa có làm được không?"
+    },
+    {
+     "id": "t2-q8",
+     "q": "Loại máy tính nào gập lại được, có màn hình và bàn phím gắn liền, dễ mang đi?",
+     "options": [
+      "Máy tính để bàn",
+      "Máy tính bảng",
+      "Điện thoại thông minh",
+      "Máy tính xách tay"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tên loại máy tính có thể gập lại và mang theo.\nDấu hiệu nhận biết: “gập lại được”, “bàn phím gắn liền”, “dễ mang đi”.\nCách nghĩ: nhớ lại bốn loại máy tính đã học. Loại nào mở ra như một quyển sách, nửa trên là màn hình, nửa dưới là bàn phím?\nTự kiểm tra: loại máy con chọn có đúng cả ba điều: gập được, bàn phím gắn liền, mang đi dễ?"
+    },
+    {
+     "id": "t2-q9",
+     "q": "Máy tính bảng nhận thông tin từ người dùng chủ yếu qua bộ phận nào?",
+     "options": [
+      "Màn hình cảm ứng",
+      "Bàn phím rời",
+      "Chuột rời",
+      "Loa"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Em đưa thông tin vào máy tính bảng bằng cách nào.\nDấu hiệu nhận biết: máy tính bảng mỏng, phẳng, điều khiển bằng cách chạm ngón tay.\nCách nghĩ: khi dùng máy tính bảng, con lấy ngón tay làm gì để chọn trò chơi? Ngón tay con chạm lên bộ phận nào?\nTự kiểm tra: bộ phận con chọn là để nhận thông tin từ em, hay để đưa thông tin ra cho em?"
+    },
+    {
+     "id": "t2-q10",
+     "q": "Thiết bị nào nhỏ gọn, bỏ túi được, vừa gọi điện được vừa làm nhiều việc như một chiếc máy tính?",
+     "options": [
+      "Máy tính để bàn",
+      "Điện thoại thông minh",
+      "Máy tính xách tay",
+      "Máy in"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Loại máy nhỏ nhất, dùng để gọi điện.\nDấu hiệu nhận biết: “bỏ túi được”, “gọi điện”.\nCách nghĩ: bố mẹ con thường cầm thiết bị gì để gọi điện, nhắn tin, chụp ảnh, xem bản đồ?\nTự kiểm tra: thiết bị con chọn có bỏ vừa túi áo, túi quần không?"
+    },
+    {
+     "id": "t2-q11",
+     "q": "Ở máy tính xách tay, bộ phận nào được dùng thay cho chuột?",
+     "options": [
+      "Màn hình",
+      "Loa",
+      "Bàn di chuột (touchpad)",
+      "Nút bật nguồn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Bộ phận làm nhiệm vụ giống chuột ở máy tính xách tay.\nDấu hiệu nhận biết: chuột dùng để điều khiển con trỏ và chọn đối tượng.\nCách nghĩ: máy tính xách tay không có chuột rời nhưng vẫn di chuyển được con trỏ. Con nhớ lại: ở máy xách tay, bộ phận nào làm được việc đó?\nTự kiểm tra: bộ phận con chọn có giúp điều khiển con trỏ không?"
+    },
+    {
+     "id": "t2-q12",
+     "q": "Ở máy tính để bàn, bàn phím và chuột được nối dây vào bộ phận nào để máy xử lí thông tin?",
+     "options": [
+      "Loa",
+      "Máy in",
+      "Chiếc bàn",
+      "Thân máy"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thông tin từ bàn phím, chuột được gửi tới đâu để xử lí.\nDấu hiệu nhận biết: “để máy xử lí thông tin” → gửi tới nơi có bộ xử lí.\nCách nghĩ: con nhớ lại: bộ xử lí – “bộ não” của máy tính để bàn – nằm ở bộ phận nào?\nTự kiểm tra: bộ phận con chọn có thật sự là một bộ phận làm việc xử lí không, hay chỉ đưa thông tin ra?"
+    },
+    {
+     "id": "t2-q13",
+     "q": "Nhóm nào gồm các thiết bị dùng để đưa thông tin VÀO máy tính?",
+     "options": [
+      "Bàn phím, chuột",
+      "Màn hình, loa",
+      "Loa, máy in",
+      "Màn hình, máy in"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thiết bị giúp em gửi thông tin vào cho máy.\nDấu hiệu nhận biết: thiết bị đưa vào là thứ em dùng tay thao tác để “ra lệnh” cho máy.\nCách nghĩ: thiết bị nào em bấm, gõ, di chuyển? Thiết bị nào chỉ để em xem, nghe, lấy giấy in?\nTự kiểm tra: cả hai thiết bị trong nhóm con chọn đều phải là thiết bị đưa vào."
+    },
+    {
+     "id": "t2-q14",
+     "q": "Nhóm nào gồm các thiết bị đưa thông tin RA cho em xem và nghe?",
+     "options": [
+      "Bàn phím, chuột",
+      "Màn hình, loa",
+      "Chuột, bàn di chuột",
+      "Bàn phím, bàn di chuột"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thiết bị đưa kết quả từ máy ra cho mắt nhìn, tai nghe.\nDấu hiệu nhận biết: “xem” → dùng mắt; “nghe” → dùng tai.\nCách nghĩ: kết quả hiện lên ở đâu để con nhìn? Tiếng nhạc phát ra từ đâu để con nghe?\nTự kiểm tra: cả hai thiết bị trong nhóm con chọn đều phải đưa thông tin ra; chỉ đúng một thiết bị là chưa đủ."
+    },
+    {
+     "id": "t2-q15",
+     "q": "Nút bật nguồn của máy tính để bàn thường nằm trên bộ phận nào (ngoài nút ở màn hình)?",
+     "options": [
+      "Chuột",
+      "Bàn phím",
+      "Thân máy",
+      "Loa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Muốn bật máy tính để bàn, con nhấn nút trên bộ phận nào.\nDấu hiệu nhận biết: nút nguồn thường to, có kí hiệu hình tròn với một vạch đứng ở trên.\nCách nghĩ: bộ phận chứa “bộ não” của máy là bộ phận cần được cấp điện để chạy. Nút bật nguồn nằm ở bộ phận đó.\nTự kiểm tra: nhớ lại phòng máy của trường: thầy cô bấm nút bật máy ở đâu?"
+    },
+    {
+     "id": "t2-q16",
+     "q": "Em muốn xem một bộ phim hoạt hình trên máy tính. Hình ảnh hiện ra trên màn hình, còn tiếng nói trong phim phát ra từ đâu?",
+     "options": [
+      "Bàn phím",
+      "Chuột",
+      "Thân máy",
+      "Loa (hoặc tai nghe)"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thiết bị phát ra tiếng của bộ phim.\nDấu hiệu nhận biết: tiếng nói → thông tin dạng âm thanh, đưa ra cho tai nghe.\nCách nghĩ: thiết bị nào làm nhiệm vụ đưa âm thanh ra? Con có thể vặn to, vặn nhỏ tiếng ở thiết bị đó.\nTự kiểm tra: bàn phím, chuột là thiết bị đưa thông tin vào, không phát ra tiếng."
+    },
+    {
+     "id": "t2-q17",
+     "q": "Tay em đang ướt. Em có nên cắm phích điện của máy tính không?",
+     "options": [
+      "Không, phải lau khô tay và nhờ người lớn cắm điện",
+      "Có, chỉ cần cắm thật nhanh",
+      "Có, nếu cắm bằng tay trái",
+      "Có, nếu ổ cắm còn mới"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Có an toàn khi chạm vào điện lúc tay ướt không.\nDấu hiệu nhận biết: nước và điện ở gần nhau rất nguy hiểm.\nCách nghĩ: nước dẫn điện. Khi tay ướt chạm vào phích cắm, điều gì có thể xảy ra với cơ thể con?\nTự kiểm tra: cắm nhanh hay dùng tay nào thì tay vẫn còn ướt – có hết nguy hiểm không?"
+    },
+    {
+     "id": "t2-q18",
+     "q": "Em thấy dây điện của máy tính bị hở, lòi cả lõi đồng ra ngoài. Em nên làm gì?",
+     "options": [
+      "Tự lấy băng dính quấn lại",
+      "Không chạm vào, báo ngay cho người lớn",
+      "Dùng tay kéo dây ra chỗ khác",
+      "Vẫn bật máy lên để học"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách xử lí an toàn khi thấy dây điện bị hỏng.\nDấu hiệu nhận biết: dây điện bị hở là nguy cơ bị điện giật.\nCách nghĩ: trẻ em có nên tự sửa đồ điện không? Ai là người cần biết để sửa giúp?\nTự kiểm tra: việc con chọn có làm tay con chạm vào dây điện hỏng không? Nếu có thì không an toàn."
+    },
+    {
+     "id": "t2-q19",
+     "q": "Việc làm nào là ĐÚNG khi ngồi học bên máy tính?",
+     "options": [
+      "Đặt cốc nước ngay cạnh bàn phím",
+      "Vừa ăn bánh vừa gõ phím",
+      "Để đồ ăn, nước uống xa máy tính",
+      "Lau máy bằng khăn ướt sũng khi máy đang bật"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm việc làm giữ an toàn cho em và cho máy tính.\nDấu hiệu nhận biết: nước, vụn bánh rơi vào máy có thể làm hỏng máy, nước còn gây nguy hiểm về điện.\nCách nghĩ: với mỗi việc, con tự hỏi: nếu lỡ tay làm đổ hoặc rơi vụn thì máy tính có bị sao không?\nTự kiểm tra: việc con chọn có làm nước, thức ăn đến gần máy tính không?"
+    },
+    {
+     "id": "t2-q20",
+     "q": "Bạn Nam lấy chiếc kẹp tóc bằng sắt chọc vào lỗ ổ cắm điện để thử. Việc làm đó thế nào?",
+     "options": [
+      "Đúng, để kiểm tra ổ cắm có điện không",
+      "Đúng, nếu có bạn khác đứng cạnh",
+      "Không sao vì kẹp tóc rất nhỏ",
+      "Rất nguy hiểm, có thể bị điện giật"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đánh giá việc cho vật bằng sắt vào ổ cắm.\nDấu hiệu nhận biết: kim loại (sắt, đồng, nhôm) dẫn điện rất tốt.\nCách nghĩ: điện trong ổ cắm sẽ chạy theo chiếc kẹp đến đâu? Tay Nam đang cầm chiếc kẹp đó.\nTự kiểm tra: vật nhỏ hay to thì kim loại vẫn dẫn điện – con đừng để kích thước đánh lừa."
+    },
+    {
+     "id": "t2-q21",
+     "q": "Đang dùng máy tính, em ngửi thấy mùi khét và thấy khói bốc ra từ thân máy. Em nên làm gì?",
+     "options": [
+      "Báo ngay cho thầy cô hoặc người lớn",
+      "Tự mở thân máy ra xem",
+      "Đổ nước vào thân máy",
+      "Tiếp tục dùng máy cho xong bài"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách xử lí an toàn khi máy có dấu hiệu cháy, hỏng.\nDấu hiệu nhận biết: mùi khét, khói là dấu hiệu nguy hiểm về điện.\nCách nghĩ: trẻ em có nên tự xử lí đồ điện đang bốc khói không? Ai biết cách ngắt điện an toàn?\nTự kiểm tra: đổ nước vào đồ điện có an toàn không? Hãy nhớ: nước và điện không được gặp nhau."
+    },
+    {
+     "id": "t2-q22",
+     "q": "Điểm nào khác nhau giữa máy tính để bàn và máy tính xách tay?",
+     "options": [
+      "Máy tính để bàn không có bàn phím",
+      "Máy tính để bàn gồm các bộ phận rời, khó mang đi",
+      "Máy tính để bàn không có màn hình",
+      "Máy tính để bàn gập lại được"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? So sánh hai loại máy tính, tìm câu nói đúng về máy tính để bàn.\nDấu hiệu nhận biết: nhớ lại hình dáng máy tính để bàn ở phòng máy của trường.\nCách nghĩ: máy tính để bàn có mấy bộ phận, chúng nối với nhau hay gắn liền làm một? Mang nó đi chỗ khác có dễ không?\nTự kiểm tra: đối chiếu với 4 bộ phận cơ bản của máy tính để bàn – câu con chọn có mâu thuẫn với điều đó không?"
+    },
+    {
+     "id": "t2-q23",
+     "q": "Bố đọc báo trên một thiết bị mỏng, phẳng, màn hình to hơn điện thoại, điều khiển bằng cách chạm tay, không có bàn phím gắn liền. Đó là thiết bị gì?",
+     "options": [
+      "Máy tính để bàn",
+      "Máy tính xách tay",
+      "Máy tính bảng",
+      "Máy in"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Gọi đúng tên loại máy tính được mô tả.\nDấu hiệu nhận biết: “mỏng, phẳng”, “chạm tay”, “không có bàn phím gắn liền”.\nCách nghĩ: loại máy nào trông giống một tấm bảng nhỏ, cầm trên tay được và dùng màn hình cảm ứng?\nTự kiểm tra: loại máy con chọn có bàn phím gắn liền không? Nếu có thì không khớp với đề."
+    },
+    {
+     "id": "t2-q24",
+     "q": "Bạn Bình nói: “Màn hình là bộ não của máy tính.” Bình nói đúng hay sai, vì sao?",
+     "options": [
+      "Đúng, vì mọi thứ đều hiện ra trên màn hình",
+      "Đúng, vì màn hình là bộ phận to nhất",
+      "Sai, vì bàn phím mới là bộ não của máy tính",
+      "Sai, vì màn hình đưa thông tin ra, còn bộ xử lí trong thân máy mới xử lí thông tin"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Kiểm tra lời nói của Bình về “bộ não” của máy tính.\nDấu hiệu nhận biết: “bộ não” là nơi xử lí thông tin, khác với nơi nhận thông tin vào và nơi đưa thông tin ra.\nCách nghĩ: ở con người, mắt thấy mọi thứ nhưng mắt có phải bộ não không? Ở máy tính, màn hình làm việc giống mắt hay giống não? Bộ phận nào làm việc của não?\nTự kiểm tra: lí do con chọn phải đúng với nhiệm vụ của từng bộ phận đã học, không dựa vào to hay nhỏ."
+    },
+    {
+     "id": "t2-q25",
+     "q": "Khi em nháy chuột vào hình bông hoa trên màn hình, chuột đang làm nhiệm vụ gì?",
+     "options": [
+      "Đưa thông tin vào máy tính",
+      "Đưa kết quả ra cho em xem",
+      "Phát ra âm thanh",
+      "Xử lí thông tin"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vai trò của chuột khi em nháy chọn.\nDấu hiệu nhận biết: em dùng chuột để “báo” cho máy biết em muốn chọn hình nào.\nCách nghĩ: thông tin “em chọn bông hoa” đi từ em sang máy tính, hay từ máy tính ra cho em?\nTự kiểm tra: so sánh với con người: chuột giống bộ phận nào – giác quan, bộ não hay đôi tay hành động?"
+    },
+    {
+     "id": "t2-q26",
+     "q": "Máy in dùng để làm gì?",
+     "options": [
+      "Gõ chữ vào máy tính",
+      "In thông tin từ máy tính ra giấy",
+      "Phát ra âm thanh",
+      "Chọn đối tượng trên màn hình"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhiệm vụ của máy in.\nDấu hiệu nhận biết: máy in là thiết bị kèm theo, đưa thông tin từ máy tính ra ngoài.\nCách nghĩ: thầy cô làm bài kiểm tra trên máy tính, muốn phát cho cả lớp những tờ đề bằng giấy thì cần thiết bị nào? Thiết bị đó làm gì?\nTự kiểm tra: gõ chữ, chọn đối tượng là việc của thiết bị đưa vào – máy in không làm được."
+    },
+    {
+     "id": "t2-q27",
+     "q": "Khi cần rút phích cắm điện ra khỏi ổ cắm, cách nào là đúng?",
+     "options": [
+      "Nắm sợi dây điện rồi giật mạnh",
+      "Dùng chân kéo sợi dây",
+      "Nhờ người lớn cầm vào thân phích cắm và rút ra",
+      "Dùng kéo cắt đứt dây điện"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách rút điện an toàn, không làm hỏng dây.\nDấu hiệu nhận biết: giật dây có thể làm đứt, hở dây điện; trẻ em không nên tự ý cắm, rút điện.\nCách nghĩ: sợi dây điện bị kéo mạnh nhiều lần thì có thể bị gì? Ai nên làm việc cắm, rút điện?\nTự kiểm tra: cách con chọn có làm hỏng dây điện hoặc khiến con chạm vào chỗ có điện không?"
+    },
+    {
+     "id": "t2-q28",
+     "q": "Điện thoại thông minh, máy tính bảng, máy tính xách tay, máy tính để bàn đều được xếp vào nhóm nào?",
+     "options": [
+      "Đồ chơi",
+      "Đồ dùng nhà bếp",
+      "Thiết bị chỉ để nghe nhạc",
+      "Các loại máy tính"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm tên chung cho 4 thiết bị trong đề.\nDấu hiệu nhận biết: cả 4 thiết bị đều tiếp nhận, xử lí thông tin và đưa kết quả ra.\nCách nghĩ: nhớ lại bài học: những thiết bị biết tiếp nhận, xử lí thông tin và đưa kết quả ra được gọi chung là gì?\nTự kiểm tra: tên nhóm con chọn phải đúng với cả 4 thiết bị, không chỉ với 1 thiết bị."
+    },
+    {
+     "id": "t2-q29",
+     "q": "Dùng xong máy tính ở phòng máy của trường, em nên làm gì?",
+     "options": [
+      "Tắt máy đúng cách theo hướng dẫn của thầy cô",
+      "Tự rút dây điện khi máy đang chạy",
+      "Để máy chạy suốt đêm",
+      "Dùng khăn ướt lau ổ cắm điện"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Việc nên làm khi kết thúc giờ học máy tính.\nDấu hiệu nhận biết: cần vừa giữ an toàn điện, vừa giữ cho máy không bị hỏng, không tốn điện.\nCách nghĩ: nhớ lại các quy tắc an toàn điện trong bài: trẻ em có được tự ý cắm, rút điện không? Khi kết thúc, thầy cô thường hướng dẫn cả lớp làm gì với máy?\nTự kiểm tra: hỏi lại mình: việc con chọn có an toàn cho em và có giữ gìn máy tính của trường không?"
+    },
+    {
+     "id": "t2-q30",
+     "q": "Em dùng ngón tay vẽ một bông hoa lên máy tính bảng, nét vẽ hiện ra ngay. Màn hình cảm ứng lúc đó làm nhiệm vụ gì?",
+     "options": [
+      "Phát ra tiếng nhạc",
+      "Vừa nhận nét vẽ từ ngón tay, vừa hiển thị nét vẽ",
+      "In bức tranh ra giấy",
+      "Sạc điện cho máy"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Màn hình cảm ứng làm những việc gì khi em vẽ.\nDấu hiệu nhận biết: em “chạm” ngón tay lên màn hình, và em “thấy” nét vẽ hiện ra.\nCách nghĩ: khi ngón tay chạm vào, thông tin đi vào máy hay ra khỏi máy? Khi nét vẽ hiện lên cho em xem, thông tin đi vào hay đi ra? Một màn hình làm được mấy việc?\nTự kiểm tra: đọc lại đề: có tiếng nhạc nào hay tờ giấy nào được nhắc tới không?"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Bài 4. Làm việc với máy tính",
+   "theory": {
+    "intro": "Bài 4 dạy con cách ngồi đúng tư thế, chọn chỗ có ánh sáng phù hợp khi dùng máy tính; cách bật, tắt máy tính đúng cách; cách cầm chuột và các thao tác với chuột: di chuyển, nháy, nháy đúp, nháy nút phải, kéo thả.",
+    "sections": [
+     {
+      "heading": "1. Tư thế ngồi đúng khi dùng máy tính",
+      "content": "Khi ngồi làm việc với máy tính, con nhớ:\n- Ngồi thẳng lưng, thoải mái, không cúi gập người.\n- Mắt nhìn thẳng, ngang tầm màn hình; mắt cách màn hình khoảng 50 – 80 cm (khoảng một cánh tay người lớn).\n- Tay đặt ngang tầm bàn phím, thả lỏng.\n- Hai chân đặt thoải mái trên sàn nhà.\nNếu ghế, bàn không vừa, con nhờ thầy cô hoặc bố mẹ điều chỉnh.\nNgồi sai tư thế lâu ngày dễ bị cong vẹo cột sống, mỏi cổ, cận thị.",
+      "examples": [
+       "Bạn Lan ghé sát mặt vào màn hình → sai, cần lùi ra cho đủ khoảng cách.",
+       "Bạn Nam ngồi thẳng lưng, chân đặt trên sàn, tay ngang bàn phím → đúng."
+      ]
+     },
+     {
+      "heading": "2. Ánh sáng và nghỉ ngơi",
+      "content": "- Phòng cần đủ sáng.\n- Ánh sáng (ánh nắng, đèn) không chiếu thẳng vào màn hình và không chiếu thẳng vào mắt, vì màn hình sẽ bị lóa, mắt rất mỏi.\n- Không ngồi máy tính quá lâu. Thỉnh thoảng nghỉ ngơi, nhìn ra xa, nhìn cây xanh cho mắt được thư giãn.",
+      "examples": [
+       "Nắng chiếu vào màn hình làm lóa → kéo rèm cửa hoặc nhờ thầy cô xoay lại màn hình.",
+       "Học máy lâu thấy mỏi mắt → dừng lại, nhắm mắt nghỉ, nhìn ra cửa sổ."
+      ]
+     },
+     {
+      "heading": "3. Bật và tắt máy tính đúng cách",
+      "content": "Khởi động (bật) máy tính để bàn:\n- Bật màn hình (nếu màn hình chưa bật).\n- Nhấn nút nguồn trên thân máy.\n- Chờ đến khi màn hình nền (desktop) hiện ra là máy đã sẵn sàng.\nTắt máy tính:\n- Nháy chuột vào nút Start → chọn Power → chọn Shut down.\n- Không tắt máy bằng cách rút điện, vì có thể làm hỏng máy và mất bài đang làm.\nNhững việc có thể làm hỏng máy: rút điện khi máy đang chạy, đập mạnh vào bàn phím, chuột, làm đổ nước vào máy.",
+      "examples": [
+       "Đầu giờ học: nhấn nút nguồn ở thân máy, chờ màn hình nền hiện ra.",
+       "Cuối giờ: Start → Power → Shut down, chờ máy tắt hẳn."
+      ]
+     },
+     {
+      "heading": "4. Cách cầm chuột",
+      "content": "- Úp nhẹ bàn tay phải lên chuột, cổ tay thẳng, thả lỏng.\n- Ngón trỏ đặt lên nút trái chuột.\n- Ngón giữa đặt lên nút phải chuột.\n- Ngón cái và các ngón còn lại giữ nhẹ hai bên chuột.\nDi chuyển chuột trên mặt bàn (hoặc tấm lót chuột) thì con trỏ chuột trên màn hình di chuyển theo.",
+      "examples": [
+       "Đẩy chuột sang phải → con trỏ trên màn hình chạy sang phải."
+      ]
+     },
+     {
+      "heading": "5. Các thao tác với chuột",
+      "content": "- Di chuyển chuột: đẩy chuột trên mặt bàn để đưa con trỏ đến vị trí cần.\n- Nháy chuột: nhấn nút trái chuột một lần rồi thả tay. Dùng để chọn một đối tượng.\n- Nháy đúp chuột: nhấn nhanh hai lần liên tiếp nút trái chuột. Thường dùng để mở phần mềm, mở thư mục.\n- Nháy nút phải chuột: nhấn nút phải chuột một lần rồi thả tay. Thường làm hiện ra một bảng chọn.\n- Kéo thả chuột: nhấn và giữ nút trái chuột, di chuyển chuột đến vị trí mới rồi thả tay. Dùng để di chuyển đối tượng.",
+      "examples": [
+       "Mở trò chơi trên màn hình nền: đưa con trỏ đến biểu tượng rồi nháy đúp chuột.",
+       "Dời biểu tượng sang góc khác: kéo thả biểu tượng đó."
+      ]
+     }
+    ],
+    "memorize": [
+     "Ngồi thẳng lưng, mắt ngang tầm màn hình, cách màn hình 50 – 80 cm, tay ngang bàn phím, chân đặt trên sàn.",
+     "Ánh sáng không chiếu thẳng vào màn hình và vào mắt; thỉnh thoảng nghỉ cho mắt nhìn ra xa.",
+     "Bật máy: nhấn nút nguồn ở thân máy. Tắt máy: Start → Power → Shut down; không rút điện để tắt.",
+     "Cầm chuột: ngón trỏ ở nút trái, ngón giữa ở nút phải, các ngón khác giữ hai bên.",
+     "Năm thao tác: di chuyển chuột, nháy chuột, nháy đúp chuột, nháy nút phải chuột, kéo thả chuột."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t3-q1",
+     "q": "Khi ngồi dùng máy tính, mắt em nên cách màn hình khoảng bao nhiêu?",
+     "options": [
+      "50 – 80 cm",
+      "10 – 20 cm",
+      "2 – 3 m",
+      "Càng sát càng tốt"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Khoảng cách phù hợp từ mắt đến màn hình.\nDấu hiệu nhận biết: ngồi quá gần thì hại mắt; ngồi quá xa thì không với tới bàn phím, chuột và không nhìn rõ.\nCách nghĩ: khoảng cách đúng gần bằng chiều dài một cánh tay người lớn. Con ước lượng xem cánh tay người lớn dài khoảng bao nhiêu xăng-ti-mét.\nTự kiểm tra: ngồi ở khoảng cách con chọn, tay con có còn với tới bàn phím không?"
+    },
+    {
+     "id": "t3-q2",
+     "q": "Tư thế ngồi nào là đúng khi dùng máy tính?",
+     "options": [
+      "Cúi gập người sát bàn phím",
+      "Lưng thẳng, mắt nhìn ngang tầm màn hình, hai chân đặt trên sàn",
+      "Nằm bò ra mặt bàn",
+      "Ngồi co cả hai chân lên ghế"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách ngồi đúng để bảo vệ sức khoẻ.\nDấu hiệu nhận biết: tư thế đúng giữ cho lưng, cổ, mắt không bị mỏi.\nCách nghĩ: con thử hình dung ngồi mỗi kiểu trong một tiết học. Kiểu nào lưng con vẫn thẳng, cổ không bị cúi, chân không bị tê?\nTự kiểm tra: tư thế con chọn có giống cách cô giáo dặn khi ngồi viết bài không?"
+    },
+    {
+     "id": "t3-q3",
+     "q": "Ngồi sai tư thế khi dùng máy tính trong thời gian dài có thể gây ra điều gì?",
+     "options": [
+      "Sâu răng",
+      "Đau bụng",
+      "Cong vẹo cột sống, cận thị",
+      "Rụng tóc"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tác hại của việc ngồi sai tư thế.\nDấu hiệu nhận biết: “ngồi sai tư thế” là chuyện cách ngồi và cách nhìn, không phải chuyện ăn uống.\nCách nghĩ: khi ngồi máy, những bộ phận nào của cơ thể phải làm việc nhiều? Nếu ngồi cúi gập, nhìn sát màn hình suốt nhiều ngày, các bộ phận đó sẽ ra sao?\nTự kiểm tra: tác hại con chọn có thật sự do cách ngồi gây ra không, hay do ăn uống, vệ sinh gây ra?"
+    },
+    {
+     "id": "t3-q4",
+     "q": "Khi gõ bàn phím, tay em nên đặt như thế nào?",
+     "options": [
+      "Cao hơn vai",
+      "Thả thõng xuống dưới ghế",
+      "Gác lên nóc màn hình",
+      "Ngang tầm bàn phím, thả lỏng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Vị trí đúng của tay khi gõ phím.\nDấu hiệu nhận biết: tay đặt đúng thì gõ lâu không bị mỏi vai, mỏi cổ tay.\nCách nghĩ: muốn gõ được phím, tay phải ở gần bàn phím. Nếu tay giơ cao hay thả thấp quá thì có gõ được không, có mỏi không?\nTự kiểm tra: ở vị trí con chọn, các ngón tay có chạm được vào các phím một cách thoải mái không?"
+    },
+    {
+     "id": "t3-q5",
+     "q": "Ánh sáng trong phòng máy thế nào là phù hợp?",
+     "options": [
+      "Phòng đủ sáng, ánh sáng không chiếu thẳng vào màn hình hay vào mắt",
+      "Tắt hết đèn cho phòng thật tối",
+      "Để ánh nắng chiếu thẳng vào màn hình",
+      "Để đèn bàn chiếu thẳng vào mắt"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điều kiện ánh sáng tốt cho mắt khi dùng máy tính.\nDấu hiệu nhận biết: màn hình máy tính tự phát sáng; nếu có ánh sáng khác chiếu thẳng vào thì màn hình bị lóa.\nCách nghĩ: phòng tối quá thì mắt có phải căng ra không? Đèn rọi thẳng vào mắt thì con có nhìn rõ không?\nTự kiểm tra: hỏi lại: ở chỗ con chọn, mắt có bị chói hay phải căng ra để nhìn không?"
+    },
+    {
+     "id": "t3-q6",
+     "q": "Ánh nắng chiếu vào làm màn hình bị lóa, em khó nhìn chữ. Em nên làm gì?",
+     "options": [
+      "Cố nheo mắt nhìn cho kĩ",
+      "Kéo rèm cửa hoặc nhờ thầy cô chỉnh lại vị trí màn hình",
+      "Ghé sát mắt vào màn hình",
+      "Đeo kính râm để học"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách xử lí khi màn hình bị nắng chiếu vào.\nDấu hiệu nhận biết: nguyên nhân là ánh nắng chiếu vào màn hình.\nCách nghĩ: muốn hết lóa thì phải làm gì với ánh nắng: chặn nó lại, hay để mắt phải chịu đựng?\nTự kiểm tra: cách con chọn có làm hại mắt hay khiến con ngồi sai tư thế không?"
+    },
+    {
+     "id": "t3-q7",
+     "q": "Dùng máy tính một lúc lâu, em thấy mỏi mắt. Em nên làm gì?",
+     "options": [
+      "Ngồi sát màn hình hơn",
+      "Dụi mắt thật mạnh",
+      "Nghỉ ngơi, nhìn ra xa hoặc nhìn cây xanh",
+      "Tăng độ sáng màn hình lên cao nhất"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Việc nên làm khi mắt mỏi.\nDấu hiệu nhận biết: mỏi mắt là do mắt phải nhìn gần quá lâu.\nCách nghĩ: khi chân mỏi vì chạy nhiều, con làm gì cho chân? Mắt mỏi cũng cần được làm điều tương tự.\nTự kiểm tra: việc con chọn có giúp mắt được thư giãn, hay lại bắt mắt làm việc nhiều hơn?"
+    },
+    {
+     "id": "t3-q8",
+     "q": "Để khởi động (bật) máy tính để bàn, em làm thế nào?",
+     "options": [
+      "Nhấn phím Enter trên bàn phím",
+      "Nháy đúp chuột",
+      "Rút dây chuột ra rồi cắm lại",
+      "Nhấn nút nguồn trên thân máy (bật màn hình nếu cần)"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thao tác bật máy tính để bàn khi máy đang tắt.\nDấu hiệu nhận biết: khi máy đang tắt, máy chưa “nghe” được lệnh từ bàn phím và chuột.\nCách nghĩ: nhớ lại bài trước: nút bật nguồn của máy tính để bàn nằm ở bộ phận nào? Con nhớ lại các bước thầy cô làm đầu giờ học.\nTự kiểm tra: sau thao tác con chọn, máy có bắt đầu chạy và hiện màn hình nền không?"
+    },
+    {
+     "id": "t3-q9",
+     "q": "Cách tắt máy tính nào là đúng?",
+     "options": [
+      "Chọn Start, chọn Power rồi chọn Shut down",
+      "Rút phích điện ra khỏi ổ cắm",
+      "Tắt màn hình là xong",
+      "Đập nhẹ vào thân máy"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách tắt máy không làm hỏng máy.\nDấu hiệu nhận biết: tắt máy đúng cách là để máy kịp cất bài đang làm rồi mới tắt hẳn.\nCách nghĩ: con nhớ lại các bước thầy cô làm cuối giờ học. Cách nào là “ra lệnh” để máy tự tắt, cách nào là cắt điện đột ngột hoặc chỉ tắt một bộ phận?\nTự kiểm tra: sau cách con chọn, thân máy có tắt hẳn một cách an toàn không?"
+    },
+    {
+     "id": "t3-q10",
+     "q": "Vì sao không nên tắt máy tính bằng cách rút điện?",
+     "options": [
+      "Vì rút điện làm máy chạy nhanh hơn",
+      "Vì có thể làm hỏng máy và mất bài đang làm",
+      "Vì rút điện tốn điện hơn",
+      "Vì máy sẽ tự in giấy ra"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tác hại của việc rút điện để tắt máy.\nDấu hiệu nhận biết: rút điện là cắt điện đột ngột, máy không được chuẩn bị trước.\nCách nghĩ: nếu con đang viết bài mà bị giật mất vở, bài viết dở sẽ thế nào? Máy tính bị mất điện đột ngột cũng giống vậy.\nTự kiểm tra: lí do con chọn có đúng là điều xấu xảy ra khi máy bị mất điện đột ngột không?"
+    },
+    {
+     "id": "t3-q11",
+     "q": "Khi cầm chuột đúng cách, ngón trỏ đặt ở đâu?",
+     "options": [
+      "Nút phải chuột",
+      "Cạnh bên trái của chuột",
+      "Nút trái chuột",
+      "Dưới đáy chuột"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Vị trí của ngón trỏ trên chuột.\nDấu hiệu nhận biết: tay phải úp lên chuột, các ngón nằm tự nhiên theo thứ tự.\nCách nghĩ: con úp bàn tay phải lên mặt bàn: ngón cái ở bên trái, tiếp theo là ngón trỏ, rồi ngón giữa. Chuột có hai nút ở phía trên, ngón trỏ sẽ nằm trên nút ở bên nào?\nTự kiểm tra: úp tay phải lên chuột thật (hoặc lên nắm tay) để thử xem ngón trỏ chạm vào đâu."
+    },
+    {
+     "id": "t3-q12",
+     "q": "Khi cầm chuột đúng cách, ngón giữa đặt ở đâu?",
+     "options": [
+      "Nút trái chuột",
+      "Cạnh bên trái của chuột",
+      "Dây nối của chuột",
+      "Nút phải chuột"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Vị trí của ngón giữa trên chuột.\nDấu hiệu nhận biết: ngón trỏ và ngón giữa nằm cạnh nhau trên hai nút của chuột.\nCách nghĩ: ngón trỏ đã ở một nút rồi. Ngón giữa nằm ngay bên cạnh ngón trỏ, về phía ngón út, vậy nó ở nút nào?\nTự kiểm tra: úp tay phải lên chuột thật (hoặc lên nắm tay) để thử."
+    },
+    {
+     "id": "t3-q13",
+     "q": "Thao tác “nhấn nút trái chuột một lần rồi thả tay” gọi là gì?",
+     "options": [
+      "Nháy chuột",
+      "Nháy đúp chuột",
+      "Kéo thả chuột",
+      "Nháy nút phải chuột"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tên của thao tác được mô tả.\nDấu hiệu nhận biết: để ý 3 điều: nhấn nút nào (trái hay phải), nhấn mấy lần, có di chuyển chuột trong lúc giữ nút không.\nCách nghĩ: con nhớ lại cách làm của từng thao tác chuột đã học, rồi so với 3 điều trên trong đề.\nTự kiểm tra: đọc lại đề, đếm số lần nhấn và xem nút được nhấn là nút nào."
+    },
+    {
+     "id": "t3-q14",
+     "q": "Thao tác “nhấn nhanh hai lần liên tiếp nút trái chuột” gọi là gì?",
+     "options": [
+      "Nháy chuột",
+      "Nháy đúp chuột",
+      "Kéo thả chuột",
+      "Di chuyển chuột"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tên của thao tác được mô tả.\nDấu hiệu nhận biết: để ý số lần nhấn và tốc độ nhấn: “hai lần liên tiếp”, “nhanh”.\nCách nghĩ: con nhớ lại: thao tác nào thường dùng để mở một phần mềm? Cách làm của thao tác đó là gì? So với mô tả trong đề.\nTự kiểm tra: đọc lại cách làm của thao tác con chọn, so từng chi tiết (nút nào, mấy lần) với đề."
+    },
+    {
+     "id": "t3-q15",
+     "q": "Thao tác “nhấn và giữ nút trái chuột, di chuyển chuột đến vị trí mới rồi thả tay” gọi là gì?",
+     "options": [
+      "Nháy chuột",
+      "Nháy đúp chuột",
+      "Kéo thả chuột",
+      "Nháy nút phải chuột"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tên của thao tác vừa giữ nút vừa di chuyển.\nDấu hiệu nhận biết: “giữ” nút, “di chuyển” đến chỗ mới, cuối cùng “thả tay”.\nCách nghĩ: thao tác này giống như con nhấc một món đồ, mang sang chỗ khác rồi đặt xuống. Con nhớ lại thao tác nào dùng để dời biểu tượng sang chỗ khác.\nTự kiểm tra: đọc lại cách làm của thao tác con chọn, so với từng bước trong đề xem có khớp hết không."
+    },
+    {
+     "id": "t3-q16",
+     "q": "Thao tác “nhấn nút bên phải của chuột một lần rồi thả tay” gọi là gì?",
+     "options": [
+      "Nháy chuột",
+      "Nháy đúp chuột",
+      "Kéo thả chuột",
+      "Nháy nút phải chuột"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tên của thao tác dùng nút bên phải.\nDấu hiệu nhận biết: nút được nhấn nằm ở bên phải, do ngón giữa phụ trách; nhấn một lần.\nCách nghĩ: con nhớ lại từng thao tác chuột dùng nút nào. Thao tác nào thường làm hiện ra một bảng chọn?\nTự kiểm tra: thử làm thao tác con chọn trên chuột thật (hoặc tưởng tượng): ngón giữa có phải là ngón nhấn không?"
+    },
+    {
+     "id": "t3-q17",
+     "q": "Khi em đẩy chuột trên mặt bàn (không nhấn nút nào), trên màn hình sẽ có gì thay đổi?",
+     "options": [
+      "Con trỏ chuột di chuyển theo",
+      "Máy tính tắt đi",
+      "Chữ được gõ ra",
+      "Phần mềm được mở ra"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Kết quả của thao tác di chuyển chuột.\nDấu hiệu nhận biết: “không nhấn nút nào” → không có lệnh chọn hay mở gì cả.\nCách nghĩ: trên màn hình có một mũi tên nhỏ. Khi tay con đẩy chuột sang trái, sang phải, mũi tên đó làm gì?\nTự kiểm tra: muốn mở phần mềm thì cần nhấn nút – đề có nhấn nút nào không?"
+    },
+    {
+     "id": "t3-q18",
+     "q": "Muốn mở một phần mềm từ biểu tượng trên màn hình nền, em thường làm thao tác nào?",
+     "options": [
+      "Nháy nút phải chuột vào biểu tượng",
+      "Nháy đúp chuột vào biểu tượng",
+      "Kéo thả biểu tượng sang chỗ khác",
+      "Di chuyển chuột ra xa biểu tượng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thao tác dùng để mở phần mềm.\nDấu hiệu nhận biết: “mở” phần mềm từ biểu tượng trên màn hình nền.\nCách nghĩ: con nhớ lại bảng các thao tác chuột: thao tác nào dùng để chọn, thao tác nào để mở, thao tác nào để hiện bảng chọn, thao tác nào để dời chỗ?\nTự kiểm tra: kéo thả chỉ làm biểu tượng đổi chỗ, không mở được phần mềm."
+    },
+    {
+     "id": "t3-q19",
+     "q": "Em muốn dời biểu tượng một trò chơi từ góc trái sang góc phải màn hình nền. Em dùng thao tác nào?",
+     "options": [
+      "Nháy chuột",
+      "Nháy đúp chuột",
+      "Kéo thả chuột",
+      "Nháy nút phải chuột"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thao tác giúp đưa biểu tượng sang chỗ mới.\nDấu hiệu nhận biết: “dời … từ chỗ này sang chỗ kia” → cần di chuyển đối tượng.\nCách nghĩ: thao tác nào cho phép con “giữ” biểu tượng rồi mang nó đi trong lúc di chuyển chuột?\nTự kiểm tra: nháy đúp sẽ mở trò chơi ra chứ không dời nó đi – con cẩn thận đừng nhầm."
+    },
+    {
+     "id": "t3-q20",
+     "q": "Khi nháy nút phải chuột vào một biểu tượng, thường có điều gì xảy ra?",
+     "options": [
+      "Máy tính tắt ngay",
+      "Phần mềm được mở ra ngay",
+      "Biểu tượng bị xoá mất",
+      "Xuất hiện một bảng chọn gồm nhiều lệnh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Kết quả thường gặp khi nháy nút phải chuột.\nDấu hiệu nhận biết: nút phải chuột thường dùng để xem “có thể làm gì” với đối tượng.\nCách nghĩ: nhớ lại lúc thầy cô nháy nút phải chuột ở màn hình nền. Trên màn hình đã hiện ra thứ gì?\nTự kiểm tra: mở phần mềm là việc của thao tác nháy đúp, không phải nháy nút phải."
+    },
+    {
+     "id": "t3-q21",
+     "q": "Bạn Hùng nhấn nút trái chuột hai lần vào biểu tượng nhưng nhấn rất chậm, nên phần mềm không mở ra. Vì sao?",
+     "options": [
+      "Vì hai lần nhấn quá chậm, máy hiểu là hai lần nháy chuột riêng lẻ",
+      "Vì Hùng đã nhấn nút phải",
+      "Vì chuột không có nút trái",
+      "Vì máy tính chưa bật loa"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lí do nháy đúp không thành công.\nDấu hiệu nhận biết: đề nói Hùng nhấn đúng nút trái, đủ hai lần, nhưng “rất chậm”.\nCách nghĩ: nháy đúp cần điều kiện gì về tốc độ? Nếu hai lần nhấn cách nhau quá lâu, máy tính sẽ hiểu đó là thao tác gì?\nTự kiểm tra: đọc lại đề: Hùng dùng nút nào? Lí do con chọn có khớp với chi tiết “rất chậm” không?"
+    },
+    {
+     "id": "t3-q22",
+     "q": "Khi cầm chuột, bàn tay nên như thế nào?",
+     "options": [
+      "Nắm thật chặt, gồng cứng tay",
+      "Úp nhẹ lên chuột, cổ tay thẳng, thả lỏng",
+      "Chỉ dùng một ngón tay đẩy chuột",
+      "Đặt chuột lên đùi rồi bấm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách đặt bàn tay lên chuột cho đúng.\nDấu hiệu nhận biết: cầm đúng thì dùng lâu không mỏi tay, điều khiển con trỏ chính xác.\nCách nghĩ: nếu con gồng cứng tay cả tiết học thì tay có mỏi không? Chuột cần đặt trên mặt phẳng nào để di chuyển được?\nTự kiểm tra: thử làm theo cách con chọn: các ngón tay có đặt được lên hai nút chuột không?"
+    },
+    {
+     "id": "t3-q23",
+     "q": "Sau khi nhấn nút nguồn, màn hình nền (desktop) hiện ra. Điều đó cho biết gì?",
+     "options": [
+      "Máy tính đã tắt",
+      "Máy tính bị hỏng",
+      "Máy tính đã khởi động xong, sẵn sàng làm việc",
+      "Máy tính đang in giấy"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ý nghĩa của việc màn hình nền hiện ra.\nDấu hiệu nhận biết: màn hình nền là nơi có hình nền và các biểu tượng phần mềm.\nCách nghĩ: con vừa bật máy. Khi các biểu tượng đã hiện ra đầy đủ, con có thể bắt đầu mở phần mềm để học chưa?\nTự kiểm tra: nhớ lại các bước bật máy: màn hình nền hiện ra ở lúc bắt đầu, giữa chừng hay cuối cùng?"
+    },
+    {
+     "id": "t3-q24",
+     "q": "Việc làm nào có thể làm hỏng máy tính?",
+     "options": [
+      "Tắt máy bằng lệnh Shut down",
+      "Lau bụi bằng khăn khô khi máy đã tắt",
+      "Ngồi đúng tư thế khi dùng máy",
+      "Đập mạnh vào bàn phím, chuột"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm việc làm có hại cho máy tính.\nDấu hiệu nhận biết: máy tính là thiết bị điện tử, dễ hỏng khi bị va đập, ướt nước, mất điện đột ngột.\nCách nghĩ: với từng việc, con hỏi: việc này giúp giữ gìn máy, hay làm máy bị tác động mạnh?\nTự kiểm tra: đọc lại đề: con đang tìm việc LÀM HỎNG máy, không phải việc nên làm."
+    },
+    {
+     "id": "t3-q25",
+     "q": "Khi ngồi dùng máy tính, mắt nhìn màn hình như thế nào là đúng?",
+     "options": [
+      "Mắt nhìn thẳng, ngang tầm màn hình",
+      "Ngửa cổ nhìn lên thật cao",
+      "Nghiêng đầu nhìn chéo sang một bên",
+      "Cúi gập cổ nhìn xuống sát màn hình"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hướng nhìn đúng khi dùng máy tính.\nDấu hiệu nhận biết: nhìn đúng thì cổ không phải ngửa, cúi hay nghiêng lâu.\nCách nghĩ: con thử giữ cổ ngửa lên, cúi xuống, hoặc nghiêng đầu trong một phút – cổ có mỏi không? Tư thế nào cổ được thẳng, thoải mái nhất?\nTự kiểm tra: tư thế con chọn có giữ được lưng và cổ thẳng không?"
+    },
+    {
+     "id": "t3-q26",
+     "q": "Bạn Mai ngồi sát màn hình, mắt chỉ cách màn hình khoảng một gang tay. Mai nên làm gì?",
+     "options": [
+      "Ngồi gần thêm nữa cho rõ",
+      "Lùi ra xa cho đúng khoảng cách",
+      "Tăng độ sáng màn hình thật cao",
+      "Nheo mắt lại để nhìn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách sửa khi ngồi quá gần màn hình.\nDấu hiệu nhận biết: một gang tay chỉ khoảng 15 – 20 cm, gần hơn nhiều so với khoảng cách đúng.\nCách nghĩ: khoảng cách đúng gần bằng một cánh tay người lớn. Mai đang ngồi gần hơn hay xa hơn khoảng đó? Vậy Mai cần làm gì?\nTự kiểm tra: việc con chọn có làm mắt Mai đỡ mỏi hơn không?"
+    },
+    {
+     "id": "t3-q27",
+     "q": "Khi ngồi dùng máy tính, hai chân em nên đặt thế nào?",
+     "options": [
+      "Co cả hai chân lên ghế",
+      "Gác chân lên bàn máy",
+      "Đặt thoải mái trên sàn nhà",
+      "Đung đưa liên tục"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Vị trí đúng của hai chân khi ngồi.\nDấu hiệu nhận biết: chân đặt vững thì lưng mới ngồi thẳng được.\nCách nghĩ: con nhớ lại tư thế ngồi học viết đúng ở lớp: chân để ở đâu?\nTự kiểm tra: với tư thế con chọn, người con có vững và lưng có thẳng không?"
+    },
+    {
+     "id": "t3-q28",
+     "q": "Ghế quá thấp nên em phải ngước cổ nhìn màn hình và với tay lên bàn phím. Em nên làm gì?",
+     "options": [
+      "Kiễng chân lên để gõ",
+      "Ngửa cổ suốt buổi học",
+      "Đứng lên mà gõ phím",
+      "Nhờ thầy cô điều chỉnh ghế cho vừa"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách xử lí khi bàn ghế không vừa người.\nDấu hiệu nhận biết: nguyên nhân là chiếc ghế quá thấp.\nCách nghĩ: muốn sửa cho đúng tư thế thì nên thay đổi thứ gây ra vấn đề, hay bắt cơ thể chịu đựng? Ai có thể giúp con điều chỉnh?\nTự kiểm tra: sau khi làm theo cách con chọn, con có ngồi được đúng tư thế (lưng thẳng, mắt ngang màn hình) không?"
+    },
+    {
+     "id": "t3-q29",
+     "q": "Máy đã khởi động xong. Em muốn mở trò chơi có biểu tượng trên màn hình nền. Em làm thế nào?",
+     "options": [
+      "Di chuyển con trỏ chuột đến biểu tượng trò chơi rồi nháy đúp chuột",
+      "Nháy đúp chuột vào một chỗ trống bất kì",
+      "Nhấn nút nguồn thêm một lần nữa",
+      "Nháy nút phải chuột vào chỗ trống"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Các bước để mở một trò chơi.\nDấu hiệu nhận biết: cần làm 2 việc: đưa con trỏ đến đúng chỗ, rồi ra lệnh mở.\nCách nghĩ: con trỏ phải nằm trên cái gì thì máy mới biết con muốn mở trò chơi đó? Thao tác nào dùng để mở?\nTự kiểm tra: nhấn nút nguồn khi máy đang chạy là để làm gì? Có liên quan tới việc mở trò chơi không?"
+    },
+    {
+     "id": "t3-q30",
+     "q": "Ngồi đúng tư thế khi dùng máy tính giúp em điều gì?",
+     "options": [
+      "Máy tính chạy nhanh hơn",
+      "Bảo vệ mắt và cột sống, đỡ mỏi mệt",
+      "Gõ phím kêu to hơn",
+      "Màn hình sáng hơn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lợi ích của việc ngồi đúng tư thế.\nDấu hiệu nhận biết: tư thế ngồi là chuyện của cơ thể con, không phải của máy tính.\nCách nghĩ: nhớ lại tác hại khi ngồi sai tư thế lâu ngày. Ngồi đúng thì tránh được những tác hại đó cho bộ phận nào?\nTự kiểm tra: hỏi lại: con ngồi đẹp hay xấu thì có làm thay đổi chiếc máy tính không?"
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Bài 5. Sử dụng bàn phím",
+   "theory": {
+    "intro": "Bài 5 giúp con biết khu vực chính của bàn phím gồm những hàng phím nào, cách đặt tay đúng trên hàng phím cơ sở, ngón tay nào gõ phím nào và thói quen gõ phím đúng.",
+    "sections": [
+     {
+      "heading": "1. Khu vực chính của bàn phím",
+      "content": "Khu vực chính của bàn phím có 5 hàng phím, kể từ trên xuống:\n- Hàng phím số: có các phím số 1 2 3 4 5 6 7 8 9 0.\n- Hàng phím trên: Q W E R T Y U I O P.\n- Hàng phím cơ sở: A S D F G H J K L ;\n- Hàng phím dưới: Z X C V B N M , . /\n- Hàng dưới cùng: có phím cách (phím dài nhất).\nHàng phím cơ sở là hàng quan trọng nhất: các ngón tay đặt ở đây khi bắt đầu và trở về đây sau mỗi lần gõ.",
+      "examples": [
+       "Phím R nằm ở hàng phím trên.",
+       "Phím 7 nằm ở hàng phím số."
+      ]
+     },
+     {
+      "heading": "2. Hai phím có gai F và J",
+      "content": "Trên hàng phím cơ sở, hai phím F và J có một gờ (gai) nhỏ nổi lên.\nNhờ gai này, hai ngón trỏ tìm đúng vị trí đặt tay mà không cần nhìn xuống bàn phím:\n- Ngón trỏ tay trái đặt lên phím F.\n- Ngón trỏ tay phải đặt lên phím J.",
+      "examples": [
+       "Nhắm mắt, sờ thấy hai phím có gai → đặt hai ngón trỏ lên đó là tay đã đúng chỗ."
+      ]
+     },
+     {
+      "heading": "3. Cách đặt tay trên hàng phím cơ sở",
+      "content": "Tay trái: ngón út – A, ngón áp út – S, ngón giữa – D, ngón trỏ – F.\nTay phải: ngón trỏ – J, ngón giữa – K, ngón áp út – L, ngón út – ;\nHai ngón cái đặt nhẹ lên phím cách.\nNgón trỏ tay trái gõ thêm phím G, ngón trỏ tay phải gõ thêm phím H (hai phím ở giữa).",
+      "examples": [
+       "Muốn gõ chữ “D”, dùng ngón giữa tay trái.",
+       "Muốn gõ chữ “L”, dùng ngón áp út tay phải."
+      ]
+     },
+     {
+      "heading": "4. Ngón nào gõ phím nào ở các hàng khác",
+      "content": "Mỗi ngón tay phụ trách các phím nằm “cùng cột” với phím nó đặt trên hàng cơ sở, ở hàng trên và hàng dưới.\n- Ngón giữa tay trái (đặt ở D) gõ E ở hàng trên và C ở hàng dưới.\n- Ngón trỏ tay trái (đặt ở F) gõ R, T ở hàng trên và V, B ở hàng dưới.\n- Ngón trỏ tay phải (đặt ở J) gõ Y, U ở hàng trên và N, M ở hàng dưới.\nGõ xong một phím, ngón tay phải trở về vị trí của nó trên hàng phím cơ sở.",
+      "examples": [
+       "Gõ phím V bằng ngón trỏ trái, gõ xong đưa ngón trỏ về phím F.",
+       "Gõ phím I (phía trên phím K) bằng ngón giữa tay phải."
+      ]
+     },
+     {
+      "heading": "5. Thói quen gõ phím đúng",
+      "content": "- Ngồi đúng tư thế, hai tay thả lỏng, đặt đúng ở hàng phím cơ sở.\n- Gõ phím nhẹ nhàng, dứt khoát, không đập mạnh, không giữ phím lâu.\n- Gõ bằng đúng ngón tay được phân công (gõ bằng mười ngón).\n- Cố gắng nhìn màn hình, ít nhìn xuống bàn phím.\n- Phím cách (gõ bằng ngón cái) dùng để tạo khoảng trống giữa hai từ; phím Enter dùng để xuống dòng.\n- Luyện tập thường xuyên với phần mềm luyện gõ phím để gõ nhanh và đúng.",
+      "examples": [
+       "Gõ “Em học” → giữa “Em” và “học” nhấn phím cách bằng ngón cái."
+      ]
+     }
+    ],
+    "memorize": [
+     "Khu vực chính có 5 hàng: hàng phím số, hàng phím trên, hàng phím cơ sở, hàng phím dưới, hàng chứa phím cách.",
+     "Hàng phím cơ sở: A S D F G H J K L ; – nơi đặt tay khi bắt đầu và trở về sau khi gõ.",
+     "Phím F và J có gai: ngón trỏ trái đặt ở F, ngón trỏ phải đặt ở J.",
+     "Tay trái: út A, áp út S, giữa D, trỏ F. Tay phải: trỏ J, giữa K, áp út L, út ;. Hai ngón cái ở phím cách.",
+     "Gõ nhẹ, dứt khoát, đúng ngón; gõ xong đưa ngón tay về hàng phím cơ sở."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t4-q1",
+     "q": "Khu vực chính của bàn phím có mấy hàng phím?",
+     "options": [
+      "5",
+      "3",
+      "4",
+      "6"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm số hàng phím của khu vực chính.\nDấu hiệu nhận biết: mỗi hàng phím có một tên riêng.\nCách nghĩ: con nhìn bàn phím thật hoặc hình vẽ, tự kể tên từng hàng lần lượt từ trên xuống, nhớ tính cả hàng có phím dài nhất.\nTự kiểm tra: đếm lại bằng ngón tay, mỗi tên hàng gập một ngón."
+    },
+    {
+     "id": "t4-q2",
+     "q": "Hai phím nào trên bàn phím có gai (gờ nổi) nhỏ?",
+     "options": [
+      "A và L",
+      "F và J",
+      "D và K",
+      "G và H"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hai phím có gờ nổi để sờ là nhận ra.\nDấu hiệu nhận biết: gai giúp hai ngón trỏ tìm đúng chỗ đặt tay mà không cần nhìn.\nCách nghĩ: hai ngón trỏ đặt ở phím nào trên hàng phím cơ sở? Đó chính là hai phím cần có gai.\nTự kiểm tra: nếu có bàn phím thật, con sờ thử các phím trên hàng cơ sở để tìm gờ nổi."
+    },
+    {
+     "id": "t4-q3",
+     "q": "Hai phím F và J thuộc hàng phím nào?",
+     "options": [
+      "Hàng phím số",
+      "Hàng phím trên",
+      "Hàng phím cơ sở",
+      "Hàng phím dưới"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tên hàng có hai phím F và J.\nDấu hiệu nhận biết: F và J là hai phím có gai, nơi đặt hai ngón trỏ.\nCách nghĩ: khi bắt đầu gõ, các ngón tay đặt sẵn ở hàng nào? Hai ngón trỏ cũng nằm trên hàng đó.\nTự kiểm tra: đọc lại các chữ của hàng con chọn, xem có F và J không."
+    },
+    {
+     "id": "t4-q4",
+     "q": "Sau khi gõ xong một phím, các ngón tay phải trở về hàng phím nào?",
+     "options": [
+      "Hàng phím số",
+      "Hàng phím trên",
+      "Hàng phím dưới",
+      "Hàng phím cơ sở"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hàng “nhà” của các ngón tay.\nDấu hiệu nhận biết: có một hàng các ngón tay xuất phát từ đó khi bắt đầu gõ.\nCách nghĩ: ngón tay xuất phát ở đâu thì gõ xong sẽ quay về đó, để lần sau gõ tiếp cho đúng. Hai ngón trỏ đặt ở hai phím có gai – hai phím đó thuộc hàng nào?\nTự kiểm tra: ở hàng con chọn, ngón trỏ trái có chạm được phím F không?"
+    },
+    {
+     "id": "t4-q5",
+     "q": "Ngón trỏ tay trái đặt lên phím nào trên hàng phím cơ sở?",
+     "options": [
+      "F",
+      "J",
+      "D",
+      "A"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vị trí của ngón trỏ tay trái.\nDấu hiệu nhận biết: hai ngón trỏ đặt lên hai phím có gai; tay trái nằm ở nửa bên trái bàn phím.\nCách nghĩ: trong hai phím có gai, phím nào nằm ở nửa bên trái? Ngón út trái đặt ở phím đầu hàng, ngón trỏ ở xa nhất về phía giữa.\nTự kiểm tra: đếm từ trái sang: út, áp út, giữa, trỏ – ứng với 4 phím đầu hàng cơ sở."
+    },
+    {
+     "id": "t4-q6",
+     "q": "Ngón trỏ tay phải đặt lên phím nào trên hàng phím cơ sở?",
+     "options": [
+      "F",
+      "J",
+      "K",
+      "H"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Vị trí của ngón trỏ tay phải.\nDấu hiệu nhận biết: hai ngón trỏ đặt lên hai phím có gai.\nCách nghĩ: trong hai phím có gai, phím nào nằm ở nửa bên phải bàn phím?\nTự kiểm tra: phím con chọn có gai không? Nó nằm bên trái hay bên phải của bàn phím?"
+    },
+    {
+     "id": "t4-q7",
+     "q": "Khi đặt tay trên bàn phím, hai ngón cái đặt ở đâu?",
+     "options": [
+      "Phím Enter",
+      "Phím F và J",
+      "Phím cách",
+      "Phím A và ;"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Vị trí của hai ngón cái.\nDấu hiệu nhận biết: 8 ngón còn lại đã đặt kín 8 phím trên hàng cơ sở; ngón cái ngắn hơn và nằm thấp hơn.\nCách nghĩ: con úp hai bàn tay lên bàn: hai ngón cái thả xuống chạm vào hàng nào? Ở hàng đó, phím nào nằm ngay dưới cả hai bàn tay?\nTự kiểm tra: phím F, J, A, ; đã có ngón khác đặt rồi – ngón cái có còn chỗ ở đó không?"
+    },
+    {
+     "id": "t4-q8",
+     "q": "Phím cách (phím dài nhất) nằm ở hàng nào của khu vực chính?",
+     "options": [
+      "Hàng phím số",
+      "Hàng phím trên",
+      "Hàng phím cơ sở",
+      "Hàng dưới cùng của khu vực chính"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Vị trí của phím dài nhất.\nDấu hiệu nhận biết: phím cách được gõ bằng ngón cái.\nCách nghĩ: khi tay đặt ở hàng cơ sở, ngón cái nằm ở chỗ thấp nhất của bàn tay. Vậy phím cách nằm cao hay thấp so với các hàng chữ cái?\nTự kiểm tra: nhìn bàn phím thật hoặc hình vẽ: phím dài nhất có nằm cùng hàng với các phím chữ không?"
+    },
+    {
+     "id": "t4-q9",
+     "q": "Các phím Q, W, E, R, T, Y thuộc hàng phím nào?",
+     "options": [
+      "Hàng phím trên",
+      "Hàng phím cơ sở",
+      "Hàng phím dưới",
+      "Hàng phím số"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tên hàng có các phím Q, W, E, R, T, Y.\nDấu hiệu nhận biết: hàng cơ sở là hàng đặt tay, bắt đầu bằng phím A.\nCách nghĩ: hàng bắt đầu bằng Q nằm ngay phía trên hay phía dưới hàng cơ sở? Tên các hàng gợi ý cho con vị trí của chúng.\nTự kiểm tra: nhìn bàn phím thật hoặc hình vẽ, tìm phím Q rồi đọc tên hàng đó một lần nữa."
+    },
+    {
+     "id": "t4-q10",
+     "q": "Các phím Z, X, C, V, B, N, M thuộc hàng phím nào?",
+     "options": [
+      "Hàng phím trên",
+      "Hàng phím dưới",
+      "Hàng phím cơ sở",
+      "Hàng phím số"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tên hàng có các phím Z, X, C, V, B, N, M.\nDấu hiệu nhận biết: hàng cơ sở bắt đầu bằng A; hàng bắt đầu bằng Z nằm sát hàng cơ sở.\nCách nghĩ: hàng bắt đầu bằng Z nằm phía trên hay phía dưới hàng cơ sở? Tên của nó là gì?\nTự kiểm tra: nhớ thứ tự 5 hàng từ trên xuống rồi xác định lại vị trí hàng có Z."
+    },
+    {
+     "id": "t4-q11",
+     "q": "Các phím 1, 2, 3, 4, 5, 6, 7, 8, 9, 0 thuộc hàng phím nào?",
+     "options": [
+      "Hàng phím trên",
+      "Hàng phím cơ sở",
+      "Hàng phím số",
+      "Hàng phím dưới"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tên hàng chứa các phím chữ số.\nDấu hiệu nhận biết: các phím trong đề đều là chữ số, không phải chữ cái.\nCách nghĩ: trong 5 hàng của khu vực chính, có hàng nào được đặt tên theo loại phím nó chứa không?\nTự kiểm tra: nhìn bàn phím thật hoặc hình vẽ: hàng có các phím 1, 2, 3 nằm ở vị trí nào, có đúng với tên hàng con chọn không?"
+    },
+    {
+     "id": "t4-q12",
+     "q": "Vì sao hai phím F và J có gai nhỏ nổi lên?",
+     "options": [
+      "Để trang trí cho đẹp",
+      "Để phím bền hơn",
+      "Để gõ phím kêu to hơn",
+      "Để ngón trỏ tìm đúng chỗ đặt tay mà không cần nhìn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tác dụng của gai trên phím F và J.\nDấu hiệu nhận biết: F và J là hai phím đặt hai ngón trỏ, khi bắt đầu gõ và khi quay về.\nCách nghĩ: khi gõ, mắt con nên nhìn màn hình. Vậy làm sao ngón tay biết đúng chỗ mà không nhìn? Gờ nổi giúp gì cho đầu ngón tay?\nTự kiểm tra: lí do con chọn có giúp ích cho việc gõ phím không, hay chỉ về hình dáng bên ngoài?"
+    },
+    {
+     "id": "t4-q13",
+     "q": "Ngón út tay trái đặt lên phím nào trên hàng phím cơ sở?",
+     "options": [
+      "A",
+      "S",
+      "D",
+      ";"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vị trí của ngón út tay trái.\nDấu hiệu nhận biết: ngón trỏ trái ở phím F (có gai). Các ngón còn lại xếp lần lượt về bên trái.\nCách nghĩ: từ phím F đi sang trái từng phím, lần lượt là chỗ của ngón giữa, ngón áp út, ngón út. Con đếm xem ngón út dừng ở phím nào.\nTự kiểm tra: phím con chọn có nằm ở nửa bên trái bàn phím không?"
+    },
+    {
+     "id": "t4-q14",
+     "q": "Ngón giữa tay phải đặt lên phím nào trên hàng phím cơ sở?",
+     "options": [
+      "J",
+      "K",
+      "L",
+      "D"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Vị trí của ngón giữa tay phải.\nDấu hiệu nhận biết: ngón trỏ phải đặt ở phím có gai bên phải; ngón giữa nằm ngay cạnh ngón trỏ.\nCách nghĩ: từ phím của ngón trỏ phải, dịch sang phải một phím là phím nào?\nTự kiểm tra: phím con chọn phải nằm ở nửa bên phải và không phải phím có gai."
+    },
+    {
+     "id": "t4-q15",
+     "q": "Ngón áp út tay trái đặt lên phím nào trên hàng phím cơ sở?",
+     "options": [
+      "A",
+      "D",
+      "S",
+      "L"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Vị trí của ngón áp út tay trái (ngón đeo nhẫn).\nDấu hiệu nhận biết: 4 ngón tay trái (út, áp út, giữa, trỏ) đặt lên 4 phím đầu hàng cơ sở theo thứ tự từ trái sang.\nCách nghĩ: viết 4 phím đầu hàng cơ sở từ trái sang, rồi ghép lần lượt với út, áp út, giữa, trỏ. Ngón áp út ứng với phím thứ mấy?\nTự kiểm tra: phím con chọn phải nằm ở nửa bên trái bàn phím."
+    },
+    {
+     "id": "t4-q16",
+     "q": "Ngón út tay phải đặt lên phím nào trên hàng phím cơ sở?",
+     "options": [
+      "J",
+      "K",
+      "L",
+      ";"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Vị trí của ngón út tay phải.\nDấu hiệu nhận biết: tay phải đặt 4 ngón trên 4 phím: trỏ, giữa, áp út, út – đi từ phím có gai sang phải.\nCách nghĩ: bắt đầu từ phím có gai bên phải (ngón trỏ), đếm sang phải lần lượt: ngón giữa, ngón áp út, ngón út. Ngón út dừng ở phím nào?\nTự kiểm tra: ngón út là ngón ở ngoài cùng của bàn tay – phím con chọn có ở ngoài cùng trong 4 phím không?"
+    },
+    {
+     "id": "t4-q17",
+     "q": "Phím G trên hàng phím cơ sở do ngón nào gõ?",
+     "options": [
+      "Ngón trỏ trái",
+      "Ngón trỏ phải",
+      "Ngón giữa trái",
+      "Ngón cái trái"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Ngón tay phụ trách phím G.\nDấu hiệu nhận biết: G nằm ngay bên phải phím F; G và H là hai phím ở giữa, không có ngón nào đặt sẵn.\nCách nghĩ: phím G gần ngón nào nhất? Ngón đặt ở F chỉ cần duỗi sang một chút là tới G. Ngón đó thuộc tay nào?\nTự kiểm tra: ngón cái chỉ dùng cho phím cách – loại ngón cái."
+    },
+    {
+     "id": "t4-q18",
+     "q": "Phím H trên hàng phím cơ sở do ngón nào gõ?",
+     "options": [
+      "Ngón trỏ trái",
+      "Ngón trỏ phải",
+      "Ngón giữa phải",
+      "Ngón út phải"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ngón tay phụ trách phím H.\nDấu hiệu nhận biết: H nằm ngay bên trái phím J (phím có gai bên phải).\nCách nghĩ: ngón nào đặt ở J? Ngón đó chỉ cần duỗi sang trái một chút là tới H.\nTự kiểm tra: phím H nằm ở nửa bên phải bàn phím (bắt đầu từ H trở đi), vậy ngón gõ thuộc tay nào?"
+    },
+    {
+     "id": "t4-q19",
+     "q": "Phím E ở hàng phím trên (nằm phía trên phím D) do ngón nào gõ?",
+     "options": [
+      "Ngón trỏ trái",
+      "Ngón út trái",
+      "Ngón giữa trái",
+      "Ngón cái trái"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ngón tay phụ trách phím E.\nDấu hiệu nhận biết: mỗi ngón gõ các phím “cùng cột” với phím nó đặt ở hàng cơ sở.\nCách nghĩ: E nằm ngay phía trên D. Ngón nào đặt ở phím D? Ngón đó chỉ cần vươn lên trên là gõ được E.\nTự kiểm tra: đặt tay lên bàn phím thật (hoặc hình vẽ), duỗi ngón con chọn lên trên xem có chạm E không."
+    },
+    {
+     "id": "t4-q20",
+     "q": "Khi gõ phím, em nên gõ như thế nào?",
+     "options": [
+      "Nhấn thật mạnh và giữ phím thật lâu",
+      "Dùng một ngón tay gõ tất cả các phím",
+      "Luôn cúi nhìn bàn phím",
+      "Gõ nhẹ, dứt khoát, đúng ngón được phân công"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách gõ phím đúng.\nDấu hiệu nhận biết: gõ đúng giúp gõ nhanh, ít sai, không hỏng bàn phím và không mỏi tay.\nCách nghĩ: nếu giữ một phím thật lâu, chữ đó sẽ hiện ra mấy lần? Nếu chỉ dùng một ngón thì có nhanh không?\nTự kiểm tra: cách con chọn có làm theo cách đặt tay mười ngón đã học không?"
+    },
+    {
+     "id": "t4-q21",
+     "q": "Hàng phím cơ sở là hàng như thế nào?",
+     "options": [
+      "Hàng các ngón tay đặt vào khi bắt đầu và trở về sau khi gõ",
+      "Hàng chứa các phím số",
+      "Hàng chứa phím cách",
+      "Hàng nằm trên cùng của bàn phím"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đặc điểm của hàng phím cơ sở.\nDấu hiệu nhận biết: “cơ sở” có nghĩa là nền tảng, chỗ bắt đầu.\nCách nghĩ: hàng phím cơ sở gồm A S D F G H J K L ;. Các ngón tay làm gì ở hàng này?\nTự kiểm tra: con đặt tay lên bàn phím (hoặc tưởng tượng): hai ngón trỏ chạm phím có gai – hàng đó có đúng với mô tả con chọn không?"
+    },
+    {
+     "id": "t4-q22",
+     "q": "Khi gõ văn bản, phím Enter thường dùng để làm gì?",
+     "options": [
+      "Xoá chữ vừa gõ",
+      "Xuống dòng mới",
+      "Tạo khoảng trống giữa hai từ",
+      "Tắt máy tính"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tác dụng của phím Enter khi gõ chữ.\nDấu hiệu nhận biết: Enter là phím to ở bên phải hàng phím cơ sở.\nCách nghĩ: con nhớ lại lúc gõ một bài thơ có nhiều dòng. Gõ xong dòng thứ nhất, con nhấn Enter thì con trỏ soạn thảo đi đâu?\nTự kiểm tra: khoảng trống giữa hai từ do phím dài nhất tạo ra, không phải Enter."
+    },
+    {
+     "id": "t4-q23",
+     "q": "Em gõ “Em học”. Để có khoảng trống giữa “Em” và “học”, em nhấn phím nào?",
+     "options": [
+      "Enter",
+      "F",
+      "Phím cách",
+      "J"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phím tạo ra khoảng trống giữa hai từ.\nDấu hiệu nhận biết: khoảng trống không phải là một chữ cái.\nCách nghĩ: nhớ lại bài học: hai ngón cái đặt ở phím nào, và phím đó dùng để làm gì khi gõ chữ?\nTự kiểm tra: nếu nhấn Enter, chữ “học” sẽ nằm cùng dòng hay xuống dòng dưới?"
+    },
+    {
+     "id": "t4-q24",
+     "q": "Bạn Nam gõ phím chỉ bằng hai ngón trỏ, mắt luôn cúi nhìn bàn phím. Em khuyên Nam thế nào?",
+     "options": [
+      "Cứ gõ như vậy cho quen",
+      "Chỉ cần dùng một ngón tay thôi",
+      "Cúi sát bàn phím hơn để nhìn rõ",
+      "Đặt tay đúng ở hàng phím cơ sở, gõ bằng mười ngón và luyện tập dần"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lời khuyên giúp Nam gõ đúng cách.\nDấu hiệu nhận biết: Nam đang mắc hai lỗi: dùng ít ngón tay và nhìn bàn phím suốt.\nCách nghĩ: theo bài học, các ngón tay nên đặt ở đâu? Có bao nhiêu ngón tay cùng làm việc? Mắt nên nhìn vào đâu?\nTự kiểm tra: lời khuyên con chọn có sửa được cả hai lỗi của Nam không?"
+    },
+    {
+     "id": "t4-q25",
+     "q": "Phím M thuộc hàng phím nào?",
+     "options": [
+      "Hàng phím dưới",
+      "Hàng phím trên",
+      "Hàng phím cơ sở",
+      "Hàng phím số"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tên hàng có phím M.\nDấu hiệu nhận biết: nhớ thứ tự chữ của từng hàng chữ cái: Q W E R T Y U I O P; A S D F G H J K L; Z X C V B N M.\nCách nghĩ: con tìm chữ M nằm trong dãy nào ở trên, rồi nhớ tên của dãy đó.\nTự kiểm tra: M là chữ cái, vậy chắc chắn không ở hàng chứa chữ số."
+    },
+    {
+     "id": "t4-q26",
+     "q": "Hàng phím trên nằm giữa hai hàng nào?",
+     "options": [
+      "Hàng phím cơ sở và hàng phím dưới",
+      "Hàng phím số và hàng phím cơ sở",
+      "Hàng phím dưới và hàng chứa phím cách",
+      "Hàng phím số và hàng chứa phím cách"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hai hàng nằm ngay trên và ngay dưới hàng phím trên.\nDấu hiệu nhận biết: nhớ thứ tự 5 hàng của khu vực chính, kể từ trên xuống.\nCách nghĩ: con viết 5 tên hàng theo thứ tự từ trên xuống, tìm vị trí của hàng phím trên, rồi xem hàng ngay phía trên và ngay phía dưới nó.\nTự kiểm tra: hai hàng con chọn phải nằm sát hàng phím trên, không cách hàng nào."
+    },
+    {
+     "id": "t4-q27",
+     "q": "Trên hàng phím cơ sở, ngón trỏ tay trái phụ trách những phím nào?",
+     "options": [
+      "A và S",
+      "D và F",
+      "F và G",
+      "H và J"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ngón trỏ trái gõ những phím nào trên hàng cơ sở.\nDấu hiệu nhận biết: ngón trỏ là ngón làm nhiều việc nhất: ngoài phím đặt sẵn, nó còn gõ thêm một phím ở giữa bàn phím.\nCách nghĩ: ngón trỏ trái đặt sẵn ở phím nào? Phím ở giữa nằm sát bên phải phím đó là phím nào?\nTự kiểm tra: đặt tay đúng lên hàng cơ sở, rồi thử duỗi ngón trỏ trái – nó chạm được những phím nào mà không ngón nào khác đang đặt?"
+    },
+    {
+     "id": "t4-q28",
+     "q": "Em dùng ngón trỏ trái gõ phím V ở hàng dưới. Gõ xong, ngón trỏ trái phải làm gì?",
+     "options": [
+      "Để yên ở phím V",
+      "Chuyển sang phím B",
+      "Nhấc hẳn lên khỏi bàn phím",
+      "Trở về phím F"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ngón tay đi đâu sau khi gõ xong một phím.\nDấu hiệu nhận biết: quy tắc: gõ xong, ngón tay trở về vị trí xuất phát trên hàng phím cơ sở.\nCách nghĩ: lúc bắt đầu, ngón trỏ trái đặt sẵn ở phím nào trên hàng cơ sở?\nTự kiểm tra: nếu ngón tay không quay về, lần gõ sau con có dễ gõ nhầm phím không?"
+    },
+    {
+     "id": "t4-q29",
+     "q": "Thứ tự đúng các hàng phím của khu vực chính, kể từ trên xuống dưới là:",
+     "options": [
+      "Hàng phím số – hàng phím trên – hàng phím cơ sở – hàng phím dưới – hàng chứa phím cách",
+      "Hàng phím trên – hàng phím số – hàng phím cơ sở – hàng phím dưới – hàng chứa phím cách",
+      "Hàng phím số – hàng phím cơ sở – hàng phím trên – hàng phím dưới – hàng chứa phím cách",
+      "Hàng phím cơ sở – hàng phím trên – hàng phím số – hàng phím dưới – hàng chứa phím cách"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Sắp xếp 5 hàng phím từ trên xuống.\nDấu hiệu nhận biết: tên hàng gợi vị trí: hàng “trên” nằm trên hàng cơ sở, hàng “dưới” nằm dưới hàng cơ sở.\nCách nghĩ: hàng có chữ số nằm ở trên cùng hay ở giữa? Hàng cơ sở nằm ở giữa, vậy hàng nào nằm ngay trên nó?\nTự kiểm tra: so lựa chọn của con với bàn phím thật hoặc hình vẽ bàn phím, từ trên xuống từng hàng."
+    },
+    {
+     "id": "t4-q30",
+     "q": "Phím K trên hàng phím cơ sở do ngón nào gõ?",
+     "options": [
+      "Ngón trỏ phải",
+      "Ngón giữa phải",
+      "Ngón áp út phải",
+      "Ngón giữa trái"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ngón tay đặt ở phím K.\nDấu hiệu nhận biết: K nằm ngay bên phải phím J (phím có gai bên phải).\nCách nghĩ: ngón trỏ phải đặt ở J. Các ngón tay phải tiếp theo về phía bên phải là ngón nào?\nTự kiểm tra: K nằm ở nửa bên phải bàn phím, vậy ngón gõ phải thuộc tay phải."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Bài 6. Khám phá thông tin trên Internet",
+   "theory": {
+    "intro": "Chủ đề 2 – Mạng máy tính và Internet. Bài 6 giúp con biết Internet là gì, Internet giúp ích gì cho em (tìm thông tin, học tập, giải trí, liên lạc), và biết rằng không phải thông tin nào trên Internet cũng đúng, cũng phù hợp với lứa tuổi của em.",
+    "sections": [
+     {
+      "heading": "1. Internet là gì?",
+      "content": "Internet là một mạng máy tính toàn cầu: rất nhiều máy tính trên khắp thế giới được nối với nhau.\nNhờ Internet, máy tính, máy tính bảng, điện thoại thông minh có kết nối mạng có thể trao đổi thông tin với nhau dù ở rất xa.\nInternet là một kho thông tin khổng lồ: có thông tin về đủ mọi thứ như con vật, cây cối, thời tiết, tin tức, bài hát, phim hoạt hình…",
+      "examples": [
+       "Bạn ở Hà Nội có thể gọi video cho ông bà ở Cà Mau nhờ Internet.",
+       "Con có thể xem hình ảnh, video về chim cánh cụt ở Nam Cực trên Internet."
+      ]
+     },
+     {
+      "heading": "2. Internet giúp ích gì cho em?",
+      "content": "- Tìm kiếm thông tin: dự báo thời tiết, thông tin về loài vật, danh lam thắng cảnh.\n- Học tập: xem video bài học, đọc thêm kiến thức.\n- Giải trí: nghe nhạc thiếu nhi, xem phim hoạt hình, đọc truyện.\n- Liên lạc: gọi điện, gọi video, nhắn tin với người thân ở xa.\nKhi cần một thông tin chưa có sẵn trong máy tính, em có thể tìm trên Internet (nhờ bố mẹ, thầy cô hướng dẫn).",
+      "examples": [
+       "Lớp bạn An chuẩn bị lễ kết nạp Đội viên, An tìm trên Internet thấy dự báo hôm đó trời mưa → cả lớp quyết định tổ chức lễ trong lớp học."
+      ]
+     },
+     {
+      "heading": "3. Xem thông tin trên Internet",
+      "content": "- Thông tin trên Internet được đặt trong các trang web (có chữ, hình ảnh, âm thanh, video).\n- Muốn xem trang web, em dùng phần mềm trình duyệt web (ví dụ: Google Chrome, Cốc Cốc, Microsoft Edge).\n- Khi biết địa chỉ trang web, em gõ địa chỉ đó vào thanh địa chỉ của trình duyệt rồi nhấn Enter.\n- Máy tính phải được kết nối Internet thì mới xem được trang web.",
+      "examples": [
+       "Gõ địa chỉ trang web học tập mà cô giáo cho vào thanh địa chỉ → trang web hiện ra."
+      ]
+     },
+     {
+      "heading": "4. Thông tin phù hợp và không phù hợp với em",
+      "content": "Không phải thông tin nào trên Internet cũng đúng, cũng phù hợp với lứa tuổi của em.\n- Phù hợp: bài hát thiếu nhi, phim hoạt hình, truyện cổ tích, video hướng dẫn gấp giấy, kiến thức về thiên nhiên.\n- Không phù hợp: hình ảnh, phim có cảnh bạo lực, đáng sợ; trò chơi bắn giết; nội dung dành cho người lớn.\nKhi dùng Internet, em nhớ:\n- Xin phép và dùng Internet khi có bố mẹ, thầy cô hướng dẫn; chỉ vào trang web được cho phép.\n- Gặp nội dung đáng sợ, không phù hợp: thoát ra ngay và báo cho người lớn.\n- Không bấm vào quảng cáo lạ, không cho người lạ biết tên, địa chỉ, số điện thoại.\n- Thấy thông tin lạ, khó tin: hỏi lại người lớn xem có đúng không.\n- Không dùng Internet quá lâu.",
+      "examples": [
+       "Đang xem phim hoạt hình thì hiện quảng cáo có cảnh đánh nhau → tắt đi và báo bố mẹ.",
+       "Một trang web viết “Ăn kẹo thay cơm giúp cao lớn” → không tin ngay, hỏi lại bố mẹ, thầy cô."
+      ]
+     }
+    ],
+    "memorize": [
+     "Internet là mạng máy tính toàn cầu, là kho thông tin khổng lồ.",
+     "Internet giúp em tìm kiếm thông tin, học tập, giải trí và liên lạc.",
+     "Dùng trình duyệt web để xem các trang web; máy phải có kết nối Internet.",
+     "Không phải thông tin nào trên Internet cũng đúng và phù hợp với lứa tuổi của em.",
+     "Dùng Internet khi có người lớn hướng dẫn; gặp nội dung xấu thì thoát ra và báo bố mẹ, thầy cô."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t5-q1",
+     "q": "Internet là gì?",
+     "options": [
+      "Một mạng máy tính toàn cầu, nối rất nhiều máy tính với nhau",
+      "Một phần mềm vẽ tranh",
+      "Một chiếc máy tính rất to",
+      "Một trò chơi điện tử"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hiểu đúng Internet là gì.\nDấu hiệu nhận biết: nhờ Internet, con có thể gọi video cho người ở rất xa, xem thông tin từ khắp nơi.\nCách nghĩ: muốn máy tính ở nhà con “nói chuyện” được với máy tính ở nước khác thì các máy phải được làm gì với nhau?\nTự kiểm tra: đặt câu con chọn vào ví dụ gọi video cho người ở nước khác – câu đó có giải thích được vì sao làm được việc ấy không?"
+    },
+    {
+     "id": "t5-q2",
+     "q": "Vì sao người ta nói Internet là “kho thông tin khổng lồ”?",
+     "options": [
+      "Vì Internet chỉ có một trang web",
+      "Vì trên Internet có rất nhiều thông tin về mọi lĩnh vực",
+      "Vì Internet nặng hàng tấn",
+      "Vì Internet chỉ có thông tin về trò chơi"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ý nghĩa của cụm từ “kho thông tin khổng lồ”.\nDấu hiệu nhận biết: “kho” là nơi chứa nhiều thứ; “khổng lồ” là rất rất lớn.\nCách nghĩ: trên Internet con có thể tìm được thông tin về con vật, thời tiết, bài hát, truyện… Vậy lượng thông tin trên đó nhiều hay ít?\nTự kiểm tra: Internet có phải là một đồ vật có thể đặt lên cân không?"
+    },
+    {
+     "id": "t5-q3",
+     "q": "Việc nào dưới đây KHÔNG thể làm được nhờ Internet?",
+     "options": [
+      "Xem phim hoạt hình",
+      "Tìm thông tin về các loài vật",
+      "Ăn một bữa cơm thật qua mạng",
+      "Gọi video cho ông bà ở xa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm việc Internet không làm được (chú ý chữ KHÔNG).\nDấu hiệu nhận biết: Internet truyền đi thông tin: chữ, hình ảnh, âm thanh, video.\nCách nghĩ: với mỗi việc, con hỏi: việc này chỉ cần xem, nghe thông tin, hay cần một đồ vật thật đến tận tay?\nTự kiểm tra: đọc lại đề: con đang tìm việc KHÔNG làm được."
+    },
+    {
+     "id": "t5-q4",
+     "q": "Phần mềm dùng để mở và xem các trang web gọi là gì?",
+     "options": [
+      "Phần mềm vẽ tranh",
+      "Phần mềm luyện gõ phím",
+      "Phần mềm trình chiếu",
+      "Trình duyệt web"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tên loại phần mềm giúp xem trang web.\nDấu hiệu nhận biết: các ví dụ: Google Chrome, Cốc Cốc, Microsoft Edge.\nCách nghĩ: khi bố mẹ mở Google Chrome hay Cốc Cốc để đọc báo, xem trang web, đó là loại phần mềm gì? Con nhớ lại tên gọi chung đã học.\nTự kiểm tra: phần mềm vẽ để vẽ, phần mềm luyện gõ để tập gõ phím – chúng có dùng để mở trang web không?"
+    },
+    {
+     "id": "t5-q5",
+     "q": "Khi đã biết địa chỉ một trang web, em gõ địa chỉ đó vào đâu để mở trang web?",
+     "options": [
+      "Thanh địa chỉ của trình duyệt",
+      "Thùng rác trên màn hình nền",
+      "Phần mềm vẽ tranh",
+      "Loa máy tính"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chỗ gõ địa chỉ trang web.\nDấu hiệu nhận biết: trang web được mở bằng phần mềm trình duyệt web.\nCách nghĩ: địa chỉ trang web giống như địa chỉ nhà bạn: phải ghi vào đúng chỗ thì mới tìm đến được. Khi mở trình duyệt, con gõ địa chỉ vào chỗ nào trên cửa sổ?\nTự kiểm tra: nơi con chọn có gõ chữ vào được không, và có giúp mở trang web không?"
+    },
+    {
+     "id": "t5-q6",
+     "q": "Lớp bạn An chuẩn bị lễ kết nạp Đội viên. Thông tin An cần không có sẵn trong máy tính. An có thể tìm thông tin ở đâu?",
+     "options": [
+      "Trong thùng rác của máy tính",
+      "Trên Internet",
+      "Trong phần mềm luyện gõ phím",
+      "Trong bàn phím"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nơi có thể tìm thông tin chưa có trong máy tính.\nDấu hiệu nhận biết: “không có sẵn trong máy tính” → phải tìm ở nơi có rất nhiều thông tin bên ngoài.\nCách nghĩ: con nhớ lại: nơi nào được gọi là kho thông tin khổng lồ, kết nối máy tính khắp thế giới?\nTự kiểm tra: bàn phím chỉ để gõ chữ – nó có chứa thông tin cho An đọc không?"
+    },
+    {
+     "id": "t5-q7",
+     "q": "An tìm trên Internet thấy dự báo: ngày tổ chức lễ kết nạp Đội có mưa to. Lớp An nên quyết định thế nào?",
+     "options": [
+      "Vẫn tổ chức ngoài sân trường",
+      "Huỷ luôn buổi lễ, không làm nữa",
+      "Tổ chức buổi lễ trong lớp học",
+      "Không quan tâm đến dự báo"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Dùng thông tin thời tiết để quyết định cho hợp lí.\nDấu hiệu nhận biết: thông tin “mưa to” vào đúng ngày tổ chức.\nCách nghĩ: buổi lễ vẫn cần được tổ chức, nhưng mưa thì ở ngoài trời sẽ thế nào? Nơi nào giúp các bạn không bị ướt mà vẫn làm lễ được?\nTự kiểm tra: quyết định của con vừa giữ được buổi lễ, vừa tránh được mưa không?"
+    },
+    {
+     "id": "t5-q8",
+     "q": "Câu nào nói ĐÚNG về thông tin trên Internet?",
+     "options": [
+      "Thông tin nào trên Internet cũng đúng",
+      "Thông tin nào trên Internet cũng phù hợp với trẻ em",
+      "Trên Internet không có thông tin sai",
+      "Có những thông tin không phù hợp với lứa tuổi của em"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chọn nhận xét đúng về thông tin trên Internet.\nDấu hiệu nhận biết: trên Internet, ai cũng có thể đăng thông tin lên.\nCách nghĩ: nếu ai cũng đăng được, thì có thể có người viết sai, hoặc đăng những thứ chỉ dành cho người lớn không?\nTự kiểm tra: con thử nhớ lại một ví dụ trong bài về thông tin sai hoặc nội dung chỉ dành cho người lớn, rồi đối chiếu với câu con chọn."
+    },
+    {
+     "id": "t5-q9",
+     "q": "Đang xem video trên Internet, em bỗng gặp hình ảnh đáng sợ, có cảnh đánh nhau. Em nên làm gì?",
+     "options": [
+      "Thoát ra ngay và báo cho bố mẹ hoặc thầy cô",
+      "Xem tiếp cho biết",
+      "Rủ bạn cùng xem",
+      "Gửi cho các bạn trong lớp"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách xử lí khi gặp nội dung không phù hợp.\nDấu hiệu nhận biết: hình ảnh đáng sợ, bạo lực là nội dung không phù hợp với lứa tuổi của em.\nCách nghĩ: nội dung đó có tốt cho em và các bạn không? Ai là người có thể giúp em chặn những nội dung như vậy?\nTự kiểm tra: việc con chọn có làm nội dung xấu lan sang người khác không? Nếu có thì không nên làm."
+    },
+    {
+     "id": "t5-q10",
+     "q": "Thông tin nào dưới đây phù hợp với học sinh lớp 3?",
+     "options": [
+      "Phim có nhiều cảnh đánh nhau đẫm máu",
+      "Video hướng dẫn gấp con hạc giấy",
+      "Trò chơi có cảnh bắn giết",
+      "Phim ma kinh dị"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm nội dung tốt, an toàn cho bạn nhỏ.\nDấu hiệu nhận biết: nội dung phù hợp giúp em vui vẻ, học thêm điều hay, không làm em sợ hãi.\nCách nghĩ: với mỗi nội dung, con hỏi: xem xong em có học được điều hay không? Có làm em sợ hay bắt chước điều xấu không?\nTự kiểm tra: con có dám kể cho bố mẹ, thầy cô rằng mình đã xem nội dung đó không?"
+    },
+    {
+     "id": "t5-q11",
+     "q": "Trước khi lên Internet, em nên làm gì?",
+     "options": [
+      "Tự ý vào bất kì trang web nào",
+      "Ngồi xem cả ngày không nghỉ",
+      "Xin phép và vào các trang web được bố mẹ, thầy cô cho phép",
+      "Bấm vào mọi quảng cáo hiện ra"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thói quen tốt trước khi dùng Internet.\nDấu hiệu nhận biết: trên Internet có cả thông tin tốt và thông tin không phù hợp với em.\nCách nghĩ: để tránh gặp nội dung xấu, em cần ai giúp chọn trang web an toàn?\nTự kiểm tra: thói quen con chọn có giúp em an toàn hơn khi dùng Internet không?"
+    },
+    {
+     "id": "t5-q12",
+     "q": "Một người lạ nhắn tin trên mạng hỏi địa chỉ nhà và số điện thoại của bố mẹ em. Em nên làm gì?",
+     "options": [
+      "Trả lời ngay cho lịch sự",
+      "Gửi thêm ảnh của mình",
+      "Hẹn gặp người đó",
+      "Không trả lời và báo cho bố mẹ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách xử lí khi người lạ hỏi thông tin riêng của gia đình.\nDấu hiệu nhận biết: “người lạ”, hỏi “địa chỉ nhà”, “số điện thoại” – đây là thông tin cần giữ kín.\nCách nghĩ: ngoài đời, nếu một người lạ hỏi nhà con ở đâu, bố mẹ dặn con làm gì? Trên mạng cũng vậy.\nTự kiểm tra: việc con chọn có làm lộ thông tin của gia đình cho người lạ không?"
+    },
+    {
+     "id": "t5-q13",
+     "q": "Internet giúp ích gì cho việc học tập của em?",
+     "options": [
+      "Giúp tìm hiểu thêm kiến thức, xem video bài học",
+      "Làm hộ bài tập để em không cần học",
+      "Thay thế hoàn toàn thầy cô giáo",
+      "Giúp em không cần đọc sách nữa"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách dùng Internet đúng để hỗ trợ việc học.\nDấu hiệu nhận biết: Internet là kho thông tin khổng lồ.\nCách nghĩ: Internet là công cụ giúp em, hay làm thay em? Khi muốn biết thêm về một con vật trong bài học, Internet giúp được gì?\nTự kiểm tra: nếu không tự học, em có giỏi lên được không?"
+    },
+    {
+     "id": "t5-q14",
+     "q": "Nhóm nào gồm toàn những thứ em có thể xem trên Internet?",
+     "options": [
+      "Tin tức, cái bánh thật, phim truyện",
+      "Tin tức, phim hoạt hình, ca nhạc",
+      "Quần áo thật, ca nhạc, tin tức",
+      "Phim hoạt hình, viên kẹo thật, ca nhạc"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhóm mà mọi thứ trong đó đều là thông tin xem được trên Internet.\nDấu hiệu nhận biết: Internet truyền đi chữ, hình ảnh, âm thanh, video – không truyền đồ vật thật.\nCách nghĩ: con kiểm tra từng thứ trong mỗi nhóm: thứ này xem, nghe được qua màn hình, hay phải cầm nắm, ăn được?\nTự kiểm tra: chỉ cần một thứ trong nhóm là đồ vật thật thì nhóm đó không đúng."
+    },
+    {
+     "id": "t5-q15",
+     "q": "Em muốn biết thêm về loài voi cho bài học nhưng trong sách có rất ít thông tin. Em nên làm gì?",
+     "options": [
+      "Mở phần mềm luyện gõ phím",
+      "Tắt máy tính rồi đi ngủ",
+      "Nhờ bố mẹ, thầy cô hướng dẫn tìm thêm trên Internet",
+      "Nháy đúp vào thùng rác"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách tìm thêm thông tin còn thiếu.\nDấu hiệu nhận biết: thông tin trong sách còn ít, em cần nơi có nhiều thông tin hơn.\nCách nghĩ: nơi nào được gọi là kho thông tin khổng lồ? Nhớ lại quy tắc an toàn: trẻ em dùng nơi đó thế nào cho an toàn?\nTự kiểm tra: việc con chọn có giúp em biết thêm về loài voi không?"
+    },
+    {
+     "id": "t5-q16",
+     "q": "Máy tính cần điều gì để xem được các trang web trên Internet?",
+     "options": [
+      "Có loa thật to",
+      "Có máy in",
+      "Có bàn phím mới",
+      "Được kết nối Internet"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Điều kiện để máy tính vào được Internet.\nDấu hiệu nhận biết: Internet là mạng nối các máy tính với nhau.\nCách nghĩ: một máy tính không được nối vào mạng thì có lấy được thông tin từ máy tính ở nơi khác không?\nTự kiểm tra: tưởng tượng chiếc máy tính có đủ điều con chọn nhưng thiếu hết các điều khác – nó có mở được trang web không?"
+    },
+    {
+     "id": "t5-q17",
+     "q": "Buổi tối, em xem video trên Internet đã khá lâu. Em nên làm gì?",
+     "options": [
+      "Dừng lại, nghỉ ngơi và làm việc khác",
+      "Xem tiếp đến khuya",
+      "Bỏ bữa tối để xem tiếp",
+      "Tắt đèn đi cho dễ xem"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách dùng Internet hợp lí về thời gian.\nDấu hiệu nhận biết: “đã khá lâu” – dùng quá lâu sẽ mỏi mắt, ảnh hưởng giấc ngủ, sức khoẻ.\nCách nghĩ: nhớ lại bài học về tư thế và ánh sáng khi dùng máy: mắt cần gì sau khi làm việc lâu?\nTự kiểm tra: việc con chọn có tốt cho mắt và giấc ngủ của em không?"
+    },
+    {
+     "id": "t5-q18",
+     "q": "Bạn Hà thấy một quảng cáo nhấp nháy: “Bấm vào đây để nhận quà miễn phí!”. Hà nên làm gì?",
+     "options": [
+      "Bấm ngay để nhận quà",
+      "Không bấm vào và hỏi ý kiến bố mẹ",
+      "Nhập tên, địa chỉ nhà để nhận quà",
+      "Gửi cho bạn bè cùng bấm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách xử lí với quảng cáo lạ trên mạng.\nDấu hiệu nhận biết: “quà miễn phí”, “nhấp nháy” – thường là lời mời để lừa người dùng.\nCách nghĩ: ngoài đời, người lạ cho quà thì em có nhận ngay không? Ai là người giúp em biết điều đó có an toàn không?\nTự kiểm tra: việc con chọn có làm lộ thông tin của em hay làm bạn bè gặp nguy hiểm không?"
+    },
+    {
+     "id": "t5-q19",
+     "q": "“Trang web” là gì?",
+     "options": [
+      "Một tờ giấy trong quyển vở",
+      "Một chiếc máy tính để bàn",
+      "Nơi chứa thông tin (chữ, hình ảnh, video…) trên Internet, xem bằng trình duyệt",
+      "Một phím trên bàn phím"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hiểu đúng “trang web”.\nDấu hiệu nhận biết: “trang web” là thứ con xem được khi lên mạng.\nCách nghĩ: khi bố mẹ mở máy, gõ một địa chỉ để đọc báo hay xem truyện, cái gì hiện ra trên màn hình? Nó chứa những gì?\nTự kiểm tra: thứ con chọn có xem được trên màn hình máy tính khi lên mạng không?"
+    },
+    {
+     "id": "t5-q20",
+     "q": "Ông bà em ở quê xa. Em muốn vừa nói chuyện vừa nhìn thấy ông bà. Em có thể làm gì?",
+     "options": [
+      "Gửi thư qua bưu điện",
+      "Viết lên một tờ giấy",
+      "Đứng ở sân nói thật to",
+      "Gọi video cho ông bà qua Internet"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách liên lạc để vừa nghe vừa thấy người ở xa.\nDấu hiệu nhận biết: “vừa nói chuyện vừa nhìn thấy” → cần cả âm thanh và hình ảnh, ngay lúc đó.\nCách nghĩ: Internet giúp liên lạc với người ở xa. Cách liên lạc nào cho em thấy được hình ảnh của ông bà khi nói chuyện?\nTự kiểm tra: gửi thư có giúp em nhìn thấy ông bà ngay lúc nói chuyện không?"
+    },
+    {
+     "id": "t5-q21",
+     "q": "Việc nào là dùng Internet để giải trí?",
+     "options": [
+      "Nghe nhạc thiếu nhi, xem phim hoạt hình",
+      "Học thuộc bảng nhân",
+      "Quét nhà giúp mẹ",
+      "Tưới cây ngoài vườn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm hoạt động vừa dùng Internet, vừa là giải trí.\nDấu hiệu nhận biết: cần hai điều: có dùng Internet và để vui chơi, thư giãn.\nCách nghĩ: với mỗi việc, con hỏi: việc này có cần máy tính, điện thoại có Internet không? Có phải để vui chơi không?\nTự kiểm tra: kiểm tra việc con chọn có đủ cả hai điều trên không."
+    },
+    {
+     "id": "t5-q22",
+     "q": "Một trang web lạ viết: “Ăn kẹo thay cơm giúp trẻ em cao lớn nhanh.” Em nên làm gì?",
+     "options": [
+      "Tin ngay và làm theo",
+      "Hỏi lại bố mẹ, thầy cô xem thông tin đó có đúng không",
+      "Chia sẻ cho cả lớp cùng làm theo",
+      "Ăn thật nhiều kẹo"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách xử lí khi đọc thông tin lạ, khó tin.\nDấu hiệu nhận biết: “trang web lạ”, nội dung trái với điều em đã học về ăn uống.\nCách nghĩ: thông tin trên Internet có phải lúc nào cũng đúng không? Khi không chắc chắn, em nên nhờ ai kiểm tra?\nTự kiểm tra: nếu thông tin sai mà em làm theo hoặc lan truyền, điều gì có thể xảy ra?"
+    },
+    {
+     "id": "t5-q23",
+     "q": "Trong câu “Internet là mạng máy tính toàn cầu”, từ “toàn cầu” có nghĩa là gì?",
+     "options": [
+      "Trong một lớp học",
+      "Trong một thành phố",
+      "Khắp thế giới",
+      "Trong một ngôi nhà"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nghĩa của từ “toàn cầu”.\nDấu hiệu nhận biết: “cầu” ở đây là quả cầu – Trái Đất của chúng ta có hình gần giống quả cầu; “toàn” là tất cả.\nCách nghĩ: ghép lại: “tất cả quả cầu Trái Đất” là vùng rộng bao nhiêu?\nTự kiểm tra: nhớ lại: nhờ Internet, em có gọi được cho người ở nước khác không? Vậy mạng này chỉ nhỏ trong một nơi hay rộng hơn?"
+    },
+    {
+     "id": "t5-q24",
+     "q": "Nội dung nào em KHÔNG nên tìm xem trên Internet?",
+     "options": [
+      "Cách trồng cây đậu",
+      "Truyện cổ tích Việt Nam",
+      "Các bài hát thiếu nhi",
+      "Phim có nhiều cảnh bạo lực dành cho người lớn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm nội dung không phù hợp với em (chú ý chữ KHÔNG).\nDấu hiệu nhận biết: nội dung không phù hợp là nội dung làm em sợ hãi hoặc dễ bắt chước điều xấu.\nCách nghĩ: với mỗi nội dung, con hỏi: bố mẹ, thầy cô có vui khi thấy em xem nội dung này không?\nTự kiểm tra: đọc lại đề: con đang tìm nội dung KHÔNG nên xem."
+    },
+    {
+     "id": "t5-q25",
+     "q": "Bạn Minh muốn biết ngày mai ở Hà Nội trời nắng hay mưa. Minh có thể xem ở đâu trên máy tính?",
+     "options": [
+      "Trang web dự báo thời tiết trên Internet",
+      "Phần mềm luyện gõ phím",
+      "Thùng rác trên màn hình nền",
+      "Cài đặt bàn phím"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nơi có thông tin về thời tiết ngày mai.\nDấu hiệu nhận biết: thời tiết thay đổi từng ngày, nên thông tin phải được cập nhật mới từ bên ngoài.\nCách nghĩ: thông tin mới hằng ngày về thời tiết được người ta đăng ở đâu để mọi người cùng xem?\nTự kiểm tra: nhớ lại bạn An trong bài đã tìm dự báo thời tiết ở đâu – nơi con chọn có giống thế không?"
+    },
+    {
+     "id": "t5-q26",
+     "q": "Bố cho em dùng máy tính bảng xem phim hoạt hình trong 30 phút. Hết 30 phút, em nên làm gì?",
+     "options": [
+      "Xin xem thêm, nếu bố không cho thì khóc",
+      "Tắt máy, cất đi rồi ra chơi, nghỉ ngơi",
+      "Lén xem tiếp khi bố không để ý",
+      "Giấu máy đi để xem lúc khác"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách giữ lời hứa về thời gian dùng thiết bị.\nDấu hiệu nhận biết: bố đã cho phép trong một khoảng thời gian rõ ràng.\nCách nghĩ: một bạn nhỏ ngoan, trung thực sẽ làm gì khi hết thời gian đã hẹn? Dùng quá lâu có tốt cho mắt không?\nTự kiểm tra: việc con chọn có trung thực và giữ đúng lời hứa với bố không?"
+    },
+    {
+     "id": "t5-q27",
+     "q": "Câu nào nêu đúng lợi ích của Internet?",
+     "options": [
+      "Giúp máy tính không cần dùng điện",
+      "Giúp em không cần đến trường",
+      "Giúp tìm kiếm thông tin, học tập, giải trí, liên lạc",
+      "Giúp bàn phím gõ nhanh hơn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn câu nói đúng những việc Internet giúp được.\nDấu hiệu nhận biết: Internet là mạng máy tính toàn cầu, kho thông tin khổng lồ.\nCách nghĩ: nhớ lại những việc em và gia đình thường làm khi có Internet: xem gì, nghe gì, gọi cho ai, tìm hiểu gì?\nTự kiểm tra: lợi ích con chọn có đúng với những gì em thấy gia đình mình làm hằng ngày khi dùng Internet không?"
+    },
+    {
+     "id": "t5-q28",
+     "q": "Cách nào giúp em an toàn khi dùng Internet?",
+     "options": [
+      "Kết bạn với bất kì người lạ nào",
+      "Kể mật khẩu của mình cho người lạ",
+      "Dùng Internet một mình suốt cả ngày",
+      "Dùng Internet khi có bố mẹ, thầy cô hướng dẫn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thói quen giúp em an toàn trên mạng.\nDấu hiệu nhận biết: trên mạng có người lạ, có nội dung không phù hợp với trẻ em.\nCách nghĩ: khi đi ra đường lớn, em có cần người lớn đi cùng không? Trên Internet cũng có nhiều điều em chưa biết.\nTự kiểm tra: thói quen con chọn có giúp em tránh được người lạ và nội dung xấu không?"
+    },
+    {
+     "id": "t5-q29",
+     "q": "Em tìm được trên Internet bài viết và hình ảnh về loài khủng long để chuẩn bị bài giới thiệu trước lớp. Thông tin đó giúp em điều gì?",
+     "options": [
+      "Có thêm hiểu biết để chuẩn bị bài giới thiệu",
+      "Không cần chuẩn bị bài nữa",
+      "Được điểm cao mà không cần làm gì",
+      "Biết được mật khẩu của các bạn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lợi ích của thông tin em tìm được.\nDấu hiệu nhận biết: nhớ lại: thông tin giúp ta hiểu biết và ra quyết định.\nCách nghĩ: có thêm bài viết, hình ảnh về khủng long thì bài giới thiệu của em sẽ thế nào? Em vẫn phải tự làm hay không?\nTự kiểm tra: lợi ích con chọn có cần em tự cố gắng không, hay là điều “không làm mà vẫn có”?"
+    },
+    {
+     "id": "t5-q30",
+     "q": "Thiết bị nào có thể dùng để xem trang web?",
+     "options": [
+      "Chiếc quạt điện",
+      "Máy tính, máy tính bảng, điện thoại thông minh có kết nối Internet",
+      "Chiếc bút chì",
+      "Nồi cơm điện"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thiết bị dùng được để mở trang web.\nDấu hiệu nhận biết: muốn xem trang web cần màn hình để hiện thông tin, trình duyệt web và mạng.\nCách nghĩ: nhớ lại bài “Khám phá máy tính”: thiết bị nào là các loại máy tính, có màn hình để hiện chữ, hình ảnh?\nTự kiểm tra: thiết bị con chọn có hiện được chữ, hình ảnh lên màn hình không?"
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Bài 7. Sắp xếp để dễ tìm",
+   "theory": {
+    "intro": "Chủ đề 3 – Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin. Bài 7 giúp con hiểu vì sao cần sắp xếp đồ vật, thông tin cho gọn gàng, các cách sắp xếp thường dùng và cách dựa vào sự sắp xếp để tìm đồ vật nhanh, đúng.",
+    "sections": [
+     {
+      "heading": "1. Vì sao cần sắp xếp?",
+      "content": "Khi đồ vật để lộn xộn, con phải lục tìm khắp nơi, mất nhiều thời gian.\nKhi đồ vật được sắp xếp hợp lí, con biết ngay nó ở đâu và lấy ra rất nhanh.\nVí dụ: ở cửa hàng, người bán xếp hàng hoá theo từng quầy (quầy bánh kẹo, quầy đồ uống, quầy đồ dùng học tập) để khách dễ tìm món cần mua.",
+      "examples": [
+       "Hộp bút để lẫn với đồ chơi → mỗi sáng tìm bút rất lâu.",
+       "Hộp bút luôn để ở ngăn trên của cặp → lấy ra ngay."
+      ]
+     },
+     {
+      "heading": "2. Sắp xếp theo nhóm (phân loại)",
+      "content": "Cách đầu tiên: chia đồ vật thành từng nhóm có chung đặc điểm hoặc công dụng.\n- Thiết bị dùng cho máy tính: màn hình, chuột, bàn phím, thân máy.\n- Thiết bị điện dùng trong gia đình: nồi cơm điện, tủ lạnh, quạt điện, máy sấy tóc.\n- Đồ dùng học tập: bút, thước, tẩy, vở.\nMỗi nhóm để ở một chỗ riêng: một ngăn, một hộp, một quầy, một giá.",
+      "examples": [
+       "Tủ quần áo: áo một ngăn, quần một ngăn, tất để trong một hộp.",
+       "Giá sách: ngăn truyện tranh, ngăn sách giáo khoa, ngăn sách khoa học."
+      ]
+     },
+     {
+      "heading": "3. Sắp xếp theo thứ tự",
+      "content": "Trong mỗi nhóm, có thể xếp tiếp theo một thứ tự:\n- Theo bảng chữ cái: danh sách lớp, danh bạ điện thoại, từ điển.\n- Theo số: từ bé đến lớn (tập 1, tập 2, tập 3…).\n- Theo kích thước: từ nhỏ đến lớn hoặc từ lớn đến nhỏ.\nKhi đã biết quy tắc sắp xếp, con đoán được đồ vật ở khoảng nào và tìm rất nhanh.",
+      "examples": [
+       "Danh sách tên Bình, Cúc, Dũng, Hoa xếp theo bảng chữ cái: B → C → D → H.",
+       "Tra từ “nhà” trong từ điển: tìm đến phần các từ bắt đầu bằng chữ N."
+      ]
+     },
+     {
+      "heading": "4. Giữ gìn sự sắp xếp và tìm kiếm",
+      "content": "- Dùng xong đồ vật thì cất lại đúng chỗ cũ, để lần sau vẫn tìm thấy ngay.\n- Có thể dán nhãn tên cho ngăn, hộp để ai cũng biết trong đó có gì.\n- Khi tìm: nghĩ xem đồ vật thuộc nhóm nào → đến đúng chỗ của nhóm đó → dựa vào thứ tự để tìm.",
+      "examples": [
+       "Tìm quyển “Toán 3” trên giá sách: đây là sách giáo khoa → đến ngăn sách giáo khoa → tìm quyển Toán 3."
+      ]
+     }
+    ],
+    "memorize": [
+     "Sắp xếp đồ vật, thông tin hợp lí giúp em tìm kiếm nhanh hơn.",
+     "Cách sắp xếp thường dùng: theo nhóm (loại, công dụng), theo bảng chữ cái, theo số, theo kích thước.",
+     "Tìm kiếm dựa vào quy tắc sắp xếp: xác định nhóm trước, rồi tìm theo thứ tự.",
+     "Dùng xong phải cất đồ vật về đúng chỗ cũ.",
+     "Dán nhãn cho ngăn, hộp giúp mọi người cùng tìm dễ dàng."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t6-q1",
+     "q": "Sắp xếp đồ vật hợp lí giúp em điều gì?",
+     "options": [
+      "Tìm đồ vật nhanh hơn khi cần",
+      "Đồ vật nặng hơn",
+      "Đồ vật đắt tiền hơn",
+      "Không cần dùng đồ vật nữa"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lợi ích của việc sắp xếp.\nDấu hiệu nhận biết: “hợp lí” nghĩa là mỗi đồ vật có một chỗ nhất định, ai cũng biết.\nCách nghĩ: hãy so sánh: khi đồ chơi để lộn xộn khắp phòng và khi đồ chơi xếp gọn trong hộp, lúc nào con lấy ra được nhanh hơn?\nTự kiểm tra: hỏi lại: xếp đồ gọn gàng có làm bản thân đồ vật thay đổi không, hay chỉ thay đổi việc con dùng nó?"
+    },
+    {
+     "id": "t6-q2",
+     "q": "Chủ cửa hàng xếp hàng hoá theo từng quầy: quầy bánh kẹo, quầy đồ uống, quầy đồ dùng học tập. Việc này để làm gì?",
+     "options": [
+      "Để cho đẹp, ngoài ra không có tác dụng gì",
+      "Để khách hàng dễ tìm thấy món hàng cần mua",
+      "Để hàng hoá rẻ hơn",
+      "Để bán được ít hàng hơn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Mục đích của việc chia hàng theo quầy.\nDấu hiệu nhận biết: mỗi quầy chứa một loại hàng.\nCách nghĩ: con vào cửa hàng muốn mua một chai nước. Nếu nhìn thấy biển “Quầy đồ uống”, con có tìm nhanh hơn không?\nTự kiểm tra: lí do con chọn có giúp ích cho người đi mua hàng không?"
+    },
+    {
+     "id": "t6-q3",
+     "q": "Màn hình, chuột, bàn phím, thân máy được xếp chung vào nhóm nào?",
+     "options": [
+      "Đồ dùng nhà bếp",
+      "Đồ dùng học tập",
+      "Thiết bị dùng cho máy tính",
+      "Đồ chơi trẻ em"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tên nhóm chung cho 4 đồ vật.\nDấu hiệu nhận biết: nhớ lại Bài 3: đây là những bộ phận cơ bản của một thiết bị.\nCách nghĩ: 4 đồ vật này ghép lại thành cái gì? Tên nhóm cần nói lên điều đó.\nTự kiểm tra: tên nhóm con chọn phải đúng với cả 4 đồ vật."
+    },
+    {
+     "id": "t6-q4",
+     "q": "Nhóm “thiết bị điện dùng trong gia đình” gồm nồi cơm điện, tủ lạnh, quạt điện, máy sấy tóc. Đồ vật nào dưới đây KHÔNG nên xếp vào nhóm này?",
+     "options": [
+      "Ti vi",
+      "Bàn là điện",
+      "Máy giặt",
+      "Con chuột máy tính"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm đồ vật thuộc một nhóm khác (chú ý chữ KHÔNG).\nDấu hiệu nhận biết: trong bài có hai nhóm: thiết bị điện trong gia đình và thiết bị dùng cho máy tính.\nCách nghĩ: với mỗi đồ vật, con hỏi: nó tự làm được một việc trong nhà như nồi cơm, tủ lạnh không? Hay nó chỉ dùng được khi đi cùng một thiết bị khác?\nTự kiểm tra: đọc lại đề: con đang tìm đồ vật KHÔNG thuộc nhóm thiết bị điện gia đình."
+    },
+    {
+     "id": "t6-q5",
+     "q": "Bốn tên Dũng, Bình, An, Cúc được xếp theo thứ tự bảng chữ cái. Tên nào đứng đầu tiên?",
+     "options": [
+      "An",
+      "Dũng",
+      "Cúc",
+      "Bình"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tên nào đứng trước nhất khi xếp theo bảng chữ cái.\nDấu hiệu nhận biết: so sánh chữ cái đầu tiên của mỗi tên.\nCách nghĩ: viết chữ cái đầu của 4 tên ra: D, B, A, C. Trong bảng chữ cái, chữ nào đứng trước nhất?\nTự kiểm tra: đọc thuộc lòng bảng chữ cái từ đầu, chữ nào con gặp trước thì tên đó đứng trước."
+    },
+    {
+     "id": "t6-q6",
+     "q": "Bốn tên Hoa, Lan, Mai, Cúc được xếp theo thứ tự bảng chữ cái. Tên nào đứng cuối cùng?",
+     "options": [
+      "Hoa",
+      "Mai",
+      "Lan",
+      "Cúc"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tên đứng sau cùng khi xếp theo bảng chữ cái.\nDấu hiệu nhận biết: so sánh chữ cái đầu của mỗi tên: H, L, M, C.\nCách nghĩ: đọc bảng chữ cái: … C … H … K, L, M, N … Chữ nào trong bốn chữ trên con gặp sau cùng?\nTự kiểm tra: xếp lại cả 4 tên theo thứ tự, tên ở vị trí thứ tư là tên con cần tìm."
+    },
+    {
+     "id": "t6-q7",
+     "q": "Để bạn đọc tìm sách nhanh, sách trong thư viện thường được xếp như thế nào?",
+     "options": [
+      "Để lộn xộn, ai cần thì tự lục tìm",
+      "Xếp theo màu bìa một cách ngẫu nhiên",
+      "Xếp theo từng loại, có nhãn và thứ tự rõ ràng",
+      "Chồng tất cả thành một đống lớn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách xếp sách giúp tìm nhanh.\nDấu hiệu nhận biết: thư viện có rất nhiều sách, nếu không có quy tắc thì sẽ rất khó tìm.\nCách nghĩ: nhớ lại hai cách sắp xếp đã học: chia nhóm và xếp theo thứ tự. Cách xếp nào dùng được các quy tắc đó?\nTự kiểm tra: với cách con chọn, bạn đọc có đoán trước được quyển sách mình cần ở khu nào không?"
+    },
+    {
+     "id": "t6-q8",
+     "q": "Em dùng xong chiếc kéo. Em nên làm gì?",
+     "options": [
+      "Để ở bất kì chỗ nào",
+      "Ném vào gầm giường",
+      "Cho vào cặp sách của bạn",
+      "Cất lại đúng chỗ cũ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Việc nên làm sau khi dùng xong đồ vật.\nDấu hiệu nhận biết: lần sau em hoặc người khác còn cần dùng chiếc kéo.\nCách nghĩ: nếu lần sau mẹ cần kéo, mẹ sẽ tìm ở đâu trước tiên? Chiếc kéo nên ở chỗ đó.\nTự kiểm tra: với cách con chọn, lần sau có ai tìm thấy kéo ngay không?"
+    },
+    {
+     "id": "t6-q9",
+     "q": "Cách xếp tủ quần áo nào giúp em tìm đồ nhanh nhất?",
+     "options": [
+      "Áo một ngăn, quần một ngăn, tất để trong một hộp",
+      "Nhét tất cả vào cùng một ngăn",
+      "Để quần áo trên sàn nhà",
+      "Mỗi ngày để quần áo ở một chỗ khác"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách xếp quần áo hợp lí.\nDấu hiệu nhận biết: dùng cách sắp xếp theo nhóm (theo loại).\nCách nghĩ: sáng nay con cần một đôi tất. Cách xếp nào giúp con biết ngay đôi tất nằm ở đâu?\nTự kiểm tra: với cách con chọn, mỗi loại quần áo có một chỗ cố định không?"
+    },
+    {
+     "id": "t6-q10",
+     "q": "Xếp các số 15, 3, 9, 21 theo thứ tự từ bé đến lớn, ta được:",
+     "options": [
+      "21, 15, 9, 3",
+      "3, 9, 15, 21",
+      "3, 15, 9, 21",
+      "9, 3, 15, 21"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Sắp xếp 4 số theo thứ tự từ bé đến lớn.\nDấu hiệu nhận biết: “từ bé đến lớn” → số bé nhất đứng đầu, số lớn nhất đứng cuối.\nCách nghĩ: tìm số bé nhất trong 4 số, viết trước. Trong các số còn lại, lại tìm số bé nhất, viết tiếp. Cứ thế cho đến hết.\nTự kiểm tra: đọc dãy con chọn từ trái sang phải: số sau phải luôn lớn hơn số trước."
+    },
+    {
+     "id": "t6-q11",
+     "q": "Giá sách nhà Minh: ngăn 1 để truyện tranh, ngăn 2 để sách giáo khoa, ngăn 3 để sách khoa học. Minh cần quyển “Tiếng Việt 3”. Minh tìm ở đâu?",
+     "options": [
+      "Ngăn 1",
+      "Ngăn 3",
+      "Ngăn 2",
+      "Trong ngăn kéo bàn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Quyển “Tiếng Việt 3” nằm ở ngăn nào.\nDấu hiệu nhận biết: mỗi ngăn chứa một loại sách.\nCách nghĩ: “Tiếng Việt 3” là truyện tranh, sách giáo khoa hay sách khoa học? Loại đó được xếp ở ngăn số mấy?\nTự kiểm tra: đọc lại đề, đối chiếu loại sách con xác định với số ngăn."
+    },
+    {
+     "id": "t6-q12",
+     "q": "Bạn Lan mất nhiều thời gian tìm bút vì đồ dùng học tập để lộn xộn. Lan nên làm gì?",
+     "options": [
+      "Mua thêm thật nhiều bút",
+      "Đổ hết đồ ra bàn mỗi lần tìm",
+      "Lần nào cũng nhờ bạn tìm giúp",
+      "Sắp xếp đồ dùng theo từng loại vào các ngăn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách giải quyết tận gốc việc tìm đồ lâu.\nDấu hiệu nhận biết: nguyên nhân là đồ dùng “để lộn xộn”.\nCách nghĩ: muốn tìm nhanh thì phải sửa nguyên nhân. Đồ đang lộn xộn thì cần được làm gì?\nTự kiểm tra: sau khi làm theo cách con chọn, lần sau Lan có tự tìm thấy bút nhanh không?"
+    },
+    {
+     "id": "t6-q13",
+     "q": "Trong từ điển, các từ được xếp theo bảng chữ cái. Muốn tra từ “mèo”, em mở đến phần các từ bắt đầu bằng chữ nào?",
+     "options": [
+      "M",
+      "E",
+      "O",
+      "N"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chữ cái dùng để tìm từ “mèo” trong từ điển.\nDấu hiệu nhận biết: từ điển xếp theo chữ cái ĐẦU TIÊN của từ.\nCách nghĩ: ví dụ từ “nhà” bắt đầu bằng N nên tìm ở phần chữ N. Vậy từ “mèo” bắt đầu bằng chữ gì?\nTự kiểm tra: chữ con chọn có phải là chữ đứng đầu tiên trong từ “mèo” không?"
+    },
+    {
+     "id": "t6-q14",
+     "q": "Khi đồ vật đã được sắp xếp, em dựa vào đâu để tìm nhanh?",
+     "options": [
+      "Dựa vào may mắn",
+      "Dựa vào quy tắc sắp xếp đã biết",
+      "Hỏi bất kì người lạ nào",
+      "Lục tung mọi chỗ trong nhà"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Bí quyết tìm nhanh khi đồ vật đã được sắp xếp.\nDấu hiệu nhận biết: sắp xếp luôn theo một cách nhất định (theo nhóm, theo bảng chữ cái, theo số…).\nCách nghĩ: nếu con biết sách xếp theo loại, con muốn tìm truyện tranh thì sẽ đi thẳng tới đâu? Điều gì giúp con biết đi tới đó?\nTự kiểm tra: cách con chọn có cần dùng tới việc đồ vật đã được sắp xếp không?"
+    },
+    {
+     "id": "t6-q15",
+     "q": "Vào siêu thị, em muốn mua một hộp sữa. Em nên đi tới quầy nào?",
+     "options": [
+      "Quầy đồ chơi",
+      "Quầy quần áo",
+      "Quầy đồ uống, sữa",
+      "Quầy đồ dùng học tập"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Quầy hàng có bán hộp sữa.\nDấu hiệu nhận biết: siêu thị chia hàng theo nhóm, mỗi quầy một loại hàng.\nCách nghĩ: hộp sữa là thứ để mặc, để chơi, để học hay để uống? Quầy nào bán loại hàng đó?\nTự kiểm tra: tên quầy con chọn có đúng với loại hàng của hộp sữa không?"
+    },
+    {
+     "id": "t6-q16",
+     "q": "Thước kẻ, bút chì, tẩy, vở ô li thuộc nhóm đồ vật nào?",
+     "options": [
+      "Đồ dùng nhà bếp",
+      "Thiết bị điện",
+      "Đồ chơi",
+      "Đồ dùng học tập"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tên nhóm chung cho 4 đồ vật.\nDấu hiệu nhận biết: xếp theo công dụng – những đồ vật này dùng để làm gì?\nCách nghĩ: con thường dùng thước, bút chì, tẩy, vở ở đâu và khi nào?\nTự kiểm tra: tên nhóm con chọn phải đúng với cả 4 đồ vật."
+    },
+    {
+     "id": "t6-q17",
+     "q": "Đồ vật nào KHÔNG cùng nhóm với các đồ vật còn lại?",
+     "options": [
+      "Quả bóng",
+      "Quả táo",
+      "Quả cam",
+      "Quả chuối"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm đồ vật khác nhóm.\nDấu hiệu nhận biết: tên các đồ vật đều có chữ “quả”, nên phải xét công dụng, không xét tên gọi.\nCách nghĩ: với mỗi thứ, con hỏi: thứ này để ăn hay để chơi? Ba thứ giống nhau thuộc nhóm nào?\nTự kiểm tra: thứ con chọn có khác hẳn ba thứ còn lại về công dụng không?"
+    },
+    {
+     "id": "t6-q18",
+     "q": "Nếu sách trong thư viện không được sắp xếp, điều gì sẽ xảy ra?",
+     "options": [
+      "Tìm sách rất nhanh",
+      "Mất rất nhiều thời gian mới tìm được một quyển sách",
+      "Sách sẽ tự xếp lại gọn gàng",
+      "Sách sẽ đẹp hơn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hậu quả của việc không sắp xếp.\nDấu hiệu nhận biết: thư viện có hàng nghìn quyển sách.\nCách nghĩ: hãy tưởng tượng hàng nghìn quyển sách để lẫn lộn. Muốn tìm một quyển, con phải xem qua bao nhiêu quyển?\nTự kiểm tra: sách có tự di chuyển được không?"
+    },
+    {
+     "id": "t6-q19",
+     "q": "Xếp ba đồ vật cục tẩy, hộp bút, cặp sách theo kích thước từ nhỏ đến lớn:",
+     "options": [
+      "Cặp sách, hộp bút, cục tẩy",
+      "Hộp bút, cục tẩy, cặp sách",
+      "Cục tẩy, hộp bút, cặp sách",
+      "Cục tẩy, cặp sách, hộp bút"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Sắp xếp theo kích thước, từ nhỏ đến lớn.\nDấu hiệu nhận biết: “từ nhỏ đến lớn” → đồ nhỏ nhất đứng đầu.\nCách nghĩ: con hình dung cầm từng đồ vật thật trên tay. Thứ nào bỏ vừa vào trong thứ khác? Thứ nào chứa được cả hai thứ kia?\nTự kiểm tra: đọc dãy con chọn: mỗi đồ vật phải nhỏ hơn đồ vật đứng sau nó."
+    },
+    {
+     "id": "t6-q20",
+     "q": "Mỗi khi đi học về, bạn Nam luôn để giày dép lên kệ. Việc làm đó giúp gì?",
+     "options": [
+      "Giày dép nhanh hỏng hơn",
+      "Nhà cửa bừa bộn hơn",
+      "Dễ bị mất giày",
+      "Sáng hôm sau tìm giày nhanh, nhà cửa gọn gàng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lợi ích của việc để đồ đúng chỗ.\nDấu hiệu nhận biết: “luôn để” ở một chỗ cố định.\nCách nghĩ: sáng hôm sau, Nam vội đi học, Nam có biết ngay giày ở đâu không? Nhà có bị vướng giày dép khắp nơi không?\nTự kiểm tra: thử tưởng tượng nhà con cũng làm như Nam trong một tuần – điều con chọn có thật sự xảy ra không?"
+    },
+    {
+     "id": "t6-q21",
+     "q": "Danh bạ điện thoại xếp tên mọi người theo bảng chữ cái. Điều đó giúp gì?",
+     "options": [
+      "Tìm nhanh số điện thoại của một người",
+      "Gọi điện không mất tiền",
+      "Điện thoại tự gọi cho mọi người",
+      "Điện thoại không cần sạc pin"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lợi ích của việc xếp danh bạ theo bảng chữ cái.\nDấu hiệu nhận biết: danh bạ có rất nhiều tên; xếp theo bảng chữ cái giống như từ điển.\nCách nghĩ: con muốn gọi cho cô “Thu”. Biết tên bắt đầu bằng chữ T, con sẽ kéo đến đâu trong danh bạ?\nTự kiểm tra: việc sắp xếp tên có làm thay đổi tiền điện thoại hay pin không?"
+    },
+    {
+     "id": "t6-q22",
+     "q": "Bốn tên Tuấn, Hùng, Bảo, Nga xếp theo thứ tự bảng chữ cái. Tên nào đứng thứ hai?",
+     "options": [
+      "Bảo",
+      "Hùng",
+      "Nga",
+      "Tuấn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tên ở vị trí thứ hai sau khi sắp xếp.\nDấu hiệu nhận biết: so sánh chữ cái đầu: T, H, B, N.\nCách nghĩ: xếp 4 chữ cái T, H, B, N theo thứ tự trong bảng chữ cái, rồi đếm đến vị trí thứ hai.\nTự kiểm tra: con viết lại cả 4 tên theo thứ tự và đánh số 1, 2, 3, 4 bên cạnh."
+    },
+    {
+     "id": "t6-q23",
+     "q": "Bộ truyện có các tập đánh số 1, 2, 3, 4, 5. Xếp lên giá thế nào để dễ tìm tập em cần?",
+     "options": [
+      "Xếp ngẫu nhiên, tập nào trước cũng được",
+      "Xếp theo màu bìa",
+      "Xếp theo số tập từ nhỏ đến lớn",
+      "Mỗi tập để ở một phòng khác nhau"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách xếp bộ truyện cho dễ tìm.\nDấu hiệu nhận biết: các tập đã có sẵn số – có thể dùng cách sắp xếp theo thứ tự.\nCách nghĩ: con muốn đọc tập 4. Nếu các tập xếp theo một quy tắc với các con số, con có đoán ngay được tập 4 nằm ở đâu không?\nTự kiểm tra: với cách con chọn, con có đoán trước được vị trí của một tập bất kì không?"
+    },
+    {
+     "id": "t6-q24",
+     "q": "Hộp đồ chơi có: ô tô, máy bay, búp bê, gấu bông, tàu thuỷ. Nhóm “phương tiện giao thông” gồm những đồ chơi nào?",
+     "options": [
+      "Búp bê, gấu bông",
+      "Ô tô, búp bê, tàu thuỷ",
+      "Gấu bông, máy bay",
+      "Ô tô, máy bay, tàu thuỷ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chọn các đồ chơi là phương tiện giao thông.\nDấu hiệu nhận biết: phương tiện giao thông là thứ dùng để chở người, hàng hoá đi lại (trên đường, trên trời, dưới nước).\nCách nghĩ: con xét từng đồ chơi: ngoài đời thật, nó có dùng để đi lại không?\nTự kiểm tra: mọi đồ chơi trong nhóm con chọn đều phải là phương tiện giao thông, không được lẫn thứ khác."
+    },
+    {
+     "id": "t6-q25",
+     "q": "Mẹ xếp muối, đường, nước mắm, hạt tiêu vào chung một ngăn riêng trong bếp. Mẹ đã sắp xếp theo cách nào?",
+     "options": [
+      "Theo nhóm có cùng công dụng",
+      "Theo kích thước từ nhỏ đến lớn",
+      "Theo thứ tự bảng chữ cái",
+      "Theo màu sắc"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Quy tắc mẹ dùng để xếp các thứ đó vào một chỗ.\nDấu hiệu nhận biết: bốn thứ này trông rất khác nhau, nhưng vẫn được mẹ để chung một ngăn.\nCách nghĩ: vậy điểm chung của chúng là gì? Chúng đều được dùng để làm gì khi nấu ăn?\nTự kiểm tra: con nhìn lại bốn thứ trong đề: quy tắc con chọn có đúng với cả bốn thứ không?"
+    },
+    {
+     "id": "t6-q26",
+     "q": "Vì sao dùng xong đồ vật, em nên để lại đúng chỗ cũ?",
+     "options": [
+      "Để đồ vật bền hơn",
+      "Để lần sau tìm đúng chỗ, tìm được nhanh",
+      "Để đồ vật đẹp hơn",
+      "Để người khác không dùng được"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lí do nên cất đồ vật về chỗ cũ.\nDấu hiệu nhận biết: “chỗ cũ” là chỗ đã được sắp xếp sẵn, ai cũng biết.\nCách nghĩ: nếu mỗi lần dùng xong con để một nơi khác, lần sau con và người thân có biết tìm ở đâu không?\nTự kiểm tra: hỏi lại: đặt đồ vào chỗ cũ có làm đồ vật thay đổi không, hay giúp ích cho người dùng lần sau?"
+    },
+    {
+     "id": "t6-q27",
+     "q": "Bạn Hoa có 20 viên bi xanh, đỏ, vàng để lẫn lộn. Hoa thường xuyên cần lấy nhanh bi đỏ. Hoa nên chuẩn bị thế nào?",
+     "options": [
+      "Cứ để lẫn lộn như cũ",
+      "Đổ hết ra sàn nhà",
+      "Chia bi vào các hộp riêng theo màu",
+      "Đem cho bạn hết bi đỏ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách sắp xếp bi để lấy nhanh một màu.\nDấu hiệu nhận biết: Hoa cần tìm theo màu, nên có thể dùng màu làm quy tắc chia nhóm.\nCách nghĩ: nếu mỗi màu có một chỗ riêng, khi cần bi đỏ Hoa chỉ cần đến đâu?\nTự kiểm tra: với cách con chọn, Hoa vẫn còn bi đỏ để dùng và lấy được ngay không?"
+    },
+    {
+     "id": "t6-q28",
+     "q": "Ví dụ nào cho thấy việc sắp xếp giúp tìm kiếm nhanh?",
+     "options": [
+      "Quần áo bẩn và sạch để chung một chỗ",
+      "Sách vở để khắp phòng",
+      "Đồ chơi rải khắp nhà",
+      "Các hộp thuốc trong tủ được dán nhãn tên từng loại"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm ví dụ có sắp xếp hợp lí.\nDấu hiệu nhận biết: sắp xếp hợp lí là có chia nhóm, có thứ tự hoặc có nhãn ghi rõ.\nCách nghĩ: với mỗi ví dụ, con tự hỏi: ở đây, đồ vật có được chia nhóm hay ghi tên rõ ràng không? Con có biết ngay đồ mình cần ở đâu không?\nTự kiểm tra: ví dụ con chọn có làm việc tìm kiếm dễ hơn không?"
+    },
+    {
+     "id": "t6-q29",
+     "q": "Danh sách lớp được xếp theo bảng chữ cái của tên. Cô giáo cần tìm tên bạn “Yến”. Tên này thường nằm ở đâu trong danh sách?",
+     "options": [
+      "Gần cuối danh sách",
+      "Ở đầu danh sách",
+      "Chính giữa danh sách",
+      "Có thể ở bất kì đâu, không đoán được"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vị trí của tên bắt đầu bằng chữ Y trong danh sách xếp theo bảng chữ cái.\nDấu hiệu nhận biết: danh sách đi từ chữ đầu bảng chữ cái đến chữ cuối bảng chữ cái.\nCách nghĩ: chữ Y đứng ở đầu, ở giữa hay ở cuối bảng chữ cái tiếng Việt?\nTự kiểm tra: danh sách đã được sắp xếp thì có đoán được vị trí không? Hãy nhớ lại tác dụng của sắp xếp."
+    },
+    {
+     "id": "t6-q30",
+     "q": "Em được giao xếp lại giá sách của lớp, trong đó truyện tranh, sách khoa học, sách giáo khoa đang để lẫn lộn. Việc nên làm đầu tiên là gì?",
+     "options": [
+      "Xếp tất cả nằm chồng lên nhau",
+      "Chia sách thành từng loại",
+      "Xếp theo độ dày một cách tuỳ ý",
+      "Cho bớt sách đi"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Bước đầu tiên khi sắp xếp nhiều loại sách lẫn lộn.\nDấu hiệu nhận biết: có nhiều loại sách khác nhau trộn vào nhau.\nCách nghĩ: nhớ lại cách tìm quyển “Toán 3” trong bài: nghĩ nó thuộc nhóm nào → đến đúng chỗ của nhóm → tìm theo thứ tự. Muốn tìm được như vậy, lúc xếp phải làm gì trước?\nTự kiểm tra: sau bước con chọn, mỗi ngăn giá sách có thể dành cho một loại sách không?"
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Bài 8. Sơ đồ hình cây. Tổ chức thông tin trong máy tính",
+   "theory": {
+    "intro": "Bài 8 giúp con biết sơ đồ hình cây – một cách vẽ để thể hiện việc sắp xếp, phân loại; và biết máy tính cũng sắp xếp thông tin giống như vậy bằng ổ đĩa, thư mục và tệp.",
+    "sections": [
+     {
+      "heading": "1. Sơ đồ hình cây",
+      "content": "Sơ đồ hình cây là sơ đồ giúp thể hiện cách sắp xếp, phân loại thông tin.\n- Sơ đồ bắt đầu từ một gốc.\n- Từ gốc tách ra các nhánh; mỗi nhánh lại có thể tách thành các nhánh con.\n- Những nhánh cuối cùng, không tách nữa, giống như những chiếc lá.\nGiống như cây xanh có gốc, cành, lá, sơ đồ hình cây giúp con nhìn rõ cái gì thuộc nhóm nào, nên tìm kiếm dễ hơn.",
+      "examples": [
+       "Gốc “Giá sách” → nhánh “Truyện” (truyện tranh, truyện cổ tích) và nhánh “Sách giáo khoa” (Toán 3, Tiếng Việt 3).",
+       "Gốc “Lớp 3A” → nhánh “Tổ 1”, “Tổ 2”, “Tổ 3” → mỗi tổ có tên các bạn."
+      ]
+     },
+     {
+      "heading": "2. Tệp",
+      "content": "Thông tin trong máy tính được lưu thành các tệp.\nCó nhiều loại tệp:\n- Tệp văn bản: bài văn, bài thơ em gõ.\n- Tệp hình ảnh: bức ảnh, bức tranh em vẽ.\n- Tệp âm thanh: bài hát, tiếng nói đã ghi lại.\n- Tệp video: đoạn phim.\nMỗi tệp có tên và biểu tượng riêng để nhận biết.",
+      "examples": [
+       "Bức ảnh chụp con mèo lưu trong máy → một tệp hình ảnh.",
+       "Bài hát “Chú ếch con” lưu trong máy → một tệp âm thanh."
+      ]
+     },
+     {
+      "heading": "3. Thư mục và thư mục con",
+      "content": "Thư mục dùng để chứa và sắp xếp các tệp, giống như ngăn tủ hoặc chiếc cặp hồ sơ đựng giấy tờ.\n- Một thư mục có thể chứa các tệp và các thư mục khác (gọi là thư mục con).\n- Các thư mục lồng vào nhau tạo thành cây thư mục, giống sơ đồ hình cây.\n- Biểu tượng thư mục thường có hình chiếc cặp tài liệu màu vàng.\n- Trong cùng một thư mục, không được có hai thư mục con trùng tên.\n- Nên đặt tên thư mục, tệp dễ hiểu (ví dụ “Anh di Ha Long”) để dễ tìm.",
+      "examples": [
+       "Thư mục “Truyen tranh” chứa ba thư mục con: “do-re-mon”, “co-nan”, “trang quynh”.",
+       "Thư mục “Hoc tap” có thư mục con “Toan” và “Tieng Viet”; bài Toán lưu vào thư mục “Toan”."
+      ]
+     },
+     {
+      "heading": "4. Ổ đĩa và cách tìm tệp",
+      "content": "Các tệp và thư mục được lưu trên ổ đĩa của máy tính. Ổ đĩa thường có tên như C:, D:.\nCây thư mục đi từ ổ đĩa → thư mục → thư mục con → tệp.\nMuốn tìm một tệp, con đi lần lượt theo cây: mở ổ đĩa, mở thư mục, mở thư mục con, rồi tìm tệp.",
+      "examples": [
+       "Bài vẽ của An lưu ở: ổ D → thư mục “Hoc tap” → thư mục “Tranh ve” → tệp “Con meo”.",
+       "Muốn mở bài vẽ: mở ổ D, nháy đúp “Hoc tap”, nháy đúp “Tranh ve”, rồi nháy đúp tệp “Con meo”."
+      ]
+     }
+    ],
+    "memorize": [
+     "Sơ đồ hình cây gồm gốc, nhánh, nhánh con (lá); dùng để thể hiện sự sắp xếp, phân loại.",
+     "Thông tin trong máy tính được lưu thành tệp: tệp văn bản, hình ảnh, âm thanh, video.",
+     "Thư mục chứa tệp và thư mục con; các thư mục tạo thành cây thư mục.",
+     "Tệp và thư mục được lưu trên ổ đĩa (C:, D:…).",
+     "Trong một thư mục, các thư mục con không được trùng tên; nên đặt tên dễ hiểu để dễ tìm."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t7-q1",
+     "q": "Sơ đồ hình cây dùng để làm gì?",
+     "options": [
+      "Thể hiện cách sắp xếp, phân loại thông tin",
+      "Vẽ tranh phong cảnh có cây xanh",
+      "Tính tiền khi đi chợ",
+      "Luyện gõ phím nhanh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Công dụng của sơ đồ hình cây.\nDấu hiệu nhận biết: “sơ đồ” là hình vẽ giúp con nhìn rõ thông tin, không phải bức tranh.\nCách nghĩ: nhớ ví dụ sơ đồ “Giá sách” có các nhánh “Truyện”, “Sách giáo khoa”. Sơ đồ đó cho con biết điều gì về giá sách?\nTự kiểm tra: “hình cây” chỉ là cách vẽ giống cái cây – con đừng nhầm với việc vẽ cây thật."
+    },
+    {
+     "id": "t7-q2",
+     "q": "Sơ đồ hình cây bắt đầu từ đâu?",
+     "options": [
+      "Lá",
+      "Gốc",
+      "Nhánh con nhỏ nhất",
+      "Bông hoa"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điểm xuất phát của sơ đồ hình cây.\nDấu hiệu nhận biết: sơ đồ hình cây giống một cái cây thật.\nCách nghĩ: một cái cây mọc lên từ phần nào? Từ phần đó mới tách ra cành, rồi đến lá.\nTự kiểm tra: phần con chọn có phải là nơi tất cả các nhánh cùng xuất phát không?"
+    },
+    {
+     "id": "t7-q3",
+     "q": "Thông tin trong máy tính được lưu lại dưới dạng gì?",
+     "options": [
+      "Những quyển vở",
+      "Những ngăn kéo",
+      "Các tệp",
+      "Những tờ giấy"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tên gọi đơn vị lưu thông tin trong máy tính.\nDấu hiệu nhận biết: bức ảnh, bài hát, bài văn trong máy tính đều có tên và biểu tượng riêng.\nCách nghĩ: con nhớ lại các loại đã học: văn bản, hình ảnh, âm thanh, video. Chúng được gọi chung là gì?\nTự kiểm tra: nhớ lại phần “Tệp” trong bài – từ con chọn có đúng là tên gọi của những thứ được lưu trong máy không?"
+    },
+    {
+     "id": "t7-q4",
+     "q": "Thư mục trong máy tính dùng để làm gì?",
+     "options": [
+      "Phát ra âm thanh",
+      "Gõ chữ vào máy",
+      "Hiển thị hình ảnh",
+      "Chứa và sắp xếp các tệp, thư mục con"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Công dụng của thư mục.\nDấu hiệu nhận biết: thư mục giống như ngăn tủ hoặc chiếc cặp hồ sơ.\nCách nghĩ: ngăn tủ dùng để làm gì với sách vở, giấy tờ? Trong máy tính, thư mục làm việc giống vậy với cái gì?\nTự kiểm tra: thay câu con chọn vào ví dụ thư mục “Truyen tranh” – câu đó có mô tả đúng việc thư mục ấy đang làm không?"
+    },
+    {
+     "id": "t7-q5",
+     "q": "Một thư mục có thể chứa những gì?",
+     "options": [
+      "Tệp và thư mục con",
+      "Ổ đĩa C và ổ đĩa D",
+      "Màn hình nền",
+      "Bàn phím và chuột"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Những thứ có thể nằm bên trong một thư mục.\nDấu hiệu nhận biết: nhớ thứ tự của cây thư mục: ổ đĩa → thư mục → … → …\nCách nghĩ: trong ví dụ thư mục “Truyen tranh”, bên trong nó có gì? Một thư mục có thể chứa một thư mục khác không?\nTự kiểm tra: bàn phím, chuột là thiết bị thật – có nằm “trong” thư mục được không?"
+    },
+    {
+     "id": "t7-q6",
+     "q": "Các thư mục lồng vào nhau (thư mục chứa thư mục con, thư mục con lại chứa thư mục con khác) tạo thành cấu trúc gọi là gì?",
+     "options": [
+      "Bảng tính",
+      "Cây thư mục",
+      "Danh bạ điện thoại",
+      "Bàn phím"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tên gọi của cấu trúc các thư mục lồng nhau.\nDấu hiệu nhận biết: cấu trúc này giống sơ đồ hình cây: có gốc, có nhánh, nhánh lại có nhánh con.\nCách nghĩ: nếu vẽ các thư mục lồng nhau ra giấy, hình vẽ trông giống sơ đồ gì đã học? Con nhớ lại tên gọi của cấu trúc này trong bài.\nTự kiểm tra: đọc lại tên con chọn: nó có nói đúng cả hai ý – hình dáng giống sơ đồ đã học và được tạo thành từ những gì không?"
+    },
+    {
+     "id": "t7-q7",
+     "q": "Bức ảnh chụp con mèo được lưu trong máy tính là loại tệp nào?",
+     "options": [
+      "Tệp văn bản",
+      "Tệp âm thanh",
+      "Tệp hình ảnh",
+      "Thư mục"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Loại tệp của một bức ảnh.\nDấu hiệu nhận biết: “ảnh chụp” – thứ con xem bằng mắt, không phải đọc chữ hay nghe.\nCách nghĩ: nhớ lại các loại tệp: văn bản, hình ảnh, âm thanh, video. Bức ảnh hợp với loại nào?\nTự kiểm tra: thư mục là nơi chứa tệp, không phải một loại tệp."
+    },
+    {
+     "id": "t7-q8",
+     "q": "Bài hát em lưu trong máy tính để nghe là loại tệp nào?",
+     "options": [
+      "Tệp hình ảnh",
+      "Tệp văn bản",
+      "Thư mục",
+      "Tệp âm thanh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Loại tệp của một bài hát.\nDấu hiệu nhận biết: bài hát là thứ con nghe bằng tai.\nCách nghĩ: thông tin con nghe bằng tai thuộc dạng nào? Tệp chứa dạng đó gọi là gì?\nTự kiểm tra: bài hát có xem được như bức tranh hay đọc được như bài văn không?"
+    },
+    {
+     "id": "t7-q9",
+     "q": "Mỗi tệp trong máy tính có gì để em nhận biết?",
+     "options": [
+      "Tên và biểu tượng riêng",
+      "Bàn phím riêng",
+      "Ổ cắm điện riêng",
+      "Màn hình riêng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Dấu hiệu giúp phân biệt các tệp với nhau.\nDấu hiệu nhận biết: trong một thư mục có thể có rất nhiều tệp nằm cạnh nhau.\nCách nghĩ: các bạn trong lớp phân biệt nhau nhờ tên gọi và khuôn mặt. Khi mở một thư mục, mỗi tệp hiện ra trên màn hình như thế nào để con phân biệt?\nTự kiểm tra: mở một thư mục bất kì ở phòng máy, nhìn các tệp bên trong để kiểm tra lại lựa chọn của con."
+    },
+    {
+     "id": "t7-q10",
+     "q": "Thư mục “Truyen tranh” chứa ba thư mục: “do-re-mon”, “co-nan”, “trang quynh”. Ba thư mục này được gọi là gì của thư mục “Truyen tranh”?",
+     "options": [
+      "Thư mục mẹ",
+      "Thư mục con",
+      "Ổ đĩa",
+      "Tệp âm thanh"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Quan hệ giữa thư mục bên ngoài và các thư mục nằm bên trong nó.\nDấu hiệu nhận biết: ba thư mục nằm BÊN TRONG “Truyen tranh”.\nCách nghĩ: “Truyen tranh” là thư mục chứa ở bên ngoài, ba thư mục kia nằm bên trong nó. Con nhớ lại: thư mục nằm bên trong một thư mục khác được gọi là gì?\nTự kiểm tra: ba thứ trong đề là thư mục hay là tệp, là ổ đĩa? Đọc lại đề nhé."
+    },
+    {
+     "id": "t7-q11",
+     "q": "Sơ đồ hình cây của giá sách: gốc là “Giá sách”, có hai nhánh “Truyện” và “Sách giáo khoa”. “Truyện tranh” và “Truyện cổ tích” nên là nhánh con của nhánh nào?",
+     "options": [
+      "Sách giáo khoa",
+      "Một cây sơ đồ khác",
+      "Truyện",
+      "Không thuộc nhánh nào"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đặt hai loại sách vào đúng nhánh.\nDấu hiệu nhận biết: nhánh con phải thuộc nhóm lớn có cùng loại với nó.\nCách nghĩ: truyện tranh, truyện cổ tích là sách để học trên lớp hay là sách để đọc thêm, đọc giải trí? Nhóm nào trong sơ đồ phù hợp?\nTự kiểm tra: đọc thử: “… gồm truyện tranh và truyện cổ tích” – câu đó nghe có hợp lí không?"
+    },
+    {
+     "id": "t7-q12",
+     "q": "Ổ đĩa trong máy tính thường được đặt tên như thế nào?",
+     "options": [
+      "Tệp 1, Tệp 2",
+      "Hình 1, Hình 2",
+      "Nhạc, Phim",
+      "C:, D:"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách đặt tên của ổ đĩa.\nDấu hiệu nhận biết: ổ đĩa đứng ngoài cùng của cây thư mục; tên của nó rất ngắn, khác hẳn tên thư mục hay tên tệp.\nCách nghĩ: con nhớ lại ví dụ trong bài: bài vẽ của An được lưu ở ổ đĩa có tên gì?\nTự kiểm tra: “Nhạc”, “Phim” giống tên thư mục hơn hay tên ổ đĩa hơn?"
+    },
+    {
+     "id": "t7-q13",
+     "q": "Trong cùng một thư mục, có thể tạo hai thư mục con có tên giống hệt nhau không?",
+     "options": [
+      "Không được",
+      "Được, tạo bao nhiêu cũng được",
+      "Được, nếu tên viết bằng tiếng Anh",
+      "Được, nếu tên thật ngắn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Quy tắc đặt tên thư mục con trong cùng một thư mục.\nDấu hiệu nhận biết: máy tính phải phân biệt được từng thư mục để mở đúng cái em cần.\nCách nghĩ: nếu trong lớp có hai bạn cùng tên, cùng họ, ngồi cạnh nhau, cô gọi tên thì có biết bạn nào đứng lên không? Máy tính cũng gặp khó khăn như vậy.\nTự kiểm tra: tưởng tượng con đúng là có hai thư mục tên giống hệt nhau – lúc cần mở, con có biết chắc mình mở đúng cái nào không?"
+    },
+    {
+     "id": "t7-q14",
+     "q": "Thư mục trong máy tính giống với vật nào ngoài đời?",
+     "options": [
+      "Chiếc loa",
+      "Ngăn tủ hoặc cặp hồ sơ đựng giấy tờ",
+      "Chiếc bút",
+      "Chiếc đèn bàn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm vật có công dụng giống thư mục.\nDấu hiệu nhận biết: thư mục dùng để chứa và sắp xếp các tệp.\nCách nghĩ: ngoài đời, vật nào dùng để “chứa” và xếp gọn nhiều thứ bên trong? Vật đó có giống công dụng của thư mục không?\nTự kiểm tra: vật con chọn có dùng để đựng, cất giữ đồ không?"
+    },
+    {
+     "id": "t7-q15",
+     "q": "Nếu thư mục giống như ngăn tủ, thì tệp giống với gì?",
+     "options": [
+      "Chiếc tủ",
+      "Căn phòng",
+      "Từng tờ giấy, quyển vở được cất trong ngăn tủ",
+      "Chìa khoá tủ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm vật giống tệp trong phép so sánh với tủ đồ.\nDấu hiệu nhận biết: tệp là thứ được chứa BÊN TRONG thư mục.\nCách nghĩ: ngăn tủ chứa những gì bên trong? Những thứ đó mới chính là nội dung, thông tin cần lưu giữ.\nTự kiểm tra: vật con chọn có nằm bên trong ngăn tủ không?"
+    },
+    {
+     "id": "t7-q16",
+     "q": "Vì sao nên xếp các tệp vào các thư mục?",
+     "options": [
+      "Để máy tính nặng hơn",
+      "Để tệp biến mất",
+      "Để màn hình sáng hơn",
+      "Để dễ quản lí và tìm kiếm tệp"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lợi ích của việc dùng thư mục.\nDấu hiệu nhận biết: thư mục giống ngăn tủ – nhớ lại Bài 7 về lợi ích của việc sắp xếp đồ vật.\nCách nghĩ: máy tính có hàng trăm tệp. Để lẫn lộn hết một chỗ thì tìm có dễ không? Chia vào các thư mục theo nhóm thì sao?\nTự kiểm tra: lí do con chọn có giống lợi ích của việc sắp xếp đồ vật ngoài đời không?"
+    },
+    {
+     "id": "t7-q17",
+     "q": "Sơ đồ hình cây: gốc “Đồ dùng” có nhánh “Học tập” (bút, thước) và nhánh “Nhà bếp” (nồi, bát). Đồ vật “thước” nằm ở nhánh nào?",
+     "options": [
+      "Học tập",
+      "Nhà bếp",
+      "Ở gốc",
+      "Không có trong sơ đồ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm nhánh chứa “thước”.\nDấu hiệu nhận biết: trong ngoặc sau mỗi nhánh là các đồ vật thuộc nhánh đó.\nCách nghĩ: con đọc lần lượt các đồ vật trong ngoặc của từng nhánh. “Thước” xuất hiện trong ngoặc nào?\nTự kiểm tra: “thước” có dùng để nấu ăn không? Câu trả lời có khớp với tên nhánh con chọn không?"
+    },
+    {
+     "id": "t7-q18",
+     "q": "Trong sơ đồ hình cây, những nhánh cuối cùng không tách ra nữa giống với phần nào của cây xanh?",
+     "options": [
+      "Gốc cây",
+      "Lá cây",
+      "Rễ cây",
+      "Thân cây"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? So sánh nhánh cuối cùng với một phần của cây xanh.\nDấu hiệu nhận biết: cây xanh: gốc → thân → cành → … Cái gì mọc ở tận cùng của cành?\nCách nghĩ: hãy nhìn một cái cây: đi từ dưới lên, ở đầu ngọn các cành nhỏ có gì?\nTự kiểm tra: phần con chọn có nằm ở tận cùng, không tách ra thêm gì nữa không?"
+    },
+    {
+     "id": "t7-q19",
+     "q": "An lưu bài vẽ vào thư mục “Tranh ve”. Thư mục “Tranh ve” nằm trong thư mục “Hoc tap” trên ổ đĩa D. Để tìm bài vẽ, An mở lần lượt theo thứ tự nào?",
+     "options": [
+      "Tranh ve → Hoc tap → Ổ D",
+      "Hoc tap → Ổ D → Tranh ve",
+      "Ổ D → Hoc tap → Tranh ve",
+      "Ổ D → Tranh ve → Hoc tap"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thứ tự mở để đi tới bài vẽ.\nDấu hiệu nhận biết: cây thư mục đi từ ngoài vào trong: ổ đĩa → thư mục → thư mục con.\nCách nghĩ: thứ nào chứa tất cả, nằm ngoài cùng? Mở nó trước. Tiếp theo là thứ nằm bên trong nó, rồi cứ thế vào sâu dần.\nTự kiểm tra: ở mỗi bước, thứ con mở tiếp theo phải nằm BÊN TRONG thứ vừa mở."
+    },
+    {
+     "id": "t7-q20",
+     "q": "Thư mục “Hoc tap” có hai thư mục con là “Toan” và “Tieng Viet”. Em vừa làm xong bài tập Toán trên máy tính. Em nên lưu vào đâu?",
+     "options": [
+      "Thư mục Tieng Viet",
+      "Màn hình nền",
+      "Thùng rác",
+      "Thư mục Toan"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chỗ lưu đúng cho bài tập môn Toán.\nDấu hiệu nhận biết: mỗi thư mục con được đặt tên theo một môn học.\nCách nghĩ: bài tập thuộc môn nào? Thư mục nào có tên ứng với môn đó?\nTự kiểm tra: lần sau muốn tìm lại bài tập này, con sẽ mở thư mục nào đầu tiên? Nơi đó có khớp với nơi con chọn không?"
+    },
+    {
+     "id": "t7-q21",
+     "q": "Câu nào dưới đây SAI?",
+     "options": [
+      "Một tệp có thể chứa thư mục con bên trong",
+      "Thư mục có thể chứa tệp",
+      "Thư mục có thể chứa thư mục con",
+      "Mỗi tệp có tên riêng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm câu nói SAI về tệp và thư mục.\nDấu hiệu nhận biết: nhớ lại: cái gì dùng để chứa? Cái gì là thứ được chứa?\nCách nghĩ: thư mục giống ngăn tủ, tệp giống tờ giấy trong ngăn tủ. Con dùng hình ảnh đó để đọc lại từng câu: câu nào nghe vô lí?\nTự kiểm tra: đọc lại đề: con đang tìm câu SAI, không phải câu đúng."
+    },
+    {
+     "id": "t7-q22",
+     "q": "Trên máy tính, biểu tượng của thư mục thường có hình gì?",
+     "options": [
+      "Chiếc loa",
+      "Chiếc cặp tài liệu màu vàng",
+      "Bàn phím",
+      "Quả địa cầu"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hình dáng biểu tượng thư mục.\nDấu hiệu nhận biết: biểu tượng thường vẽ giống vật có cùng công dụng ngoài đời.\nCách nghĩ: thư mục dùng để đựng các tệp, giống vật gì ngoài đời dùng để đựng giấy tờ? Biểu tượng sẽ trông giống vật đó.\nTự kiểm tra: mở máy tính ở phòng máy, nhìn vào biểu tượng của một thư mục bất kì để kiểm tra."
+    },
+    {
+     "id": "t7-q23",
+     "q": "Sơ đồ hình cây giúp ích gì cho em?",
+     "options": [
+      "Làm máy tính chạy nhanh hơn",
+      "Giúp gõ phím đúng hơn",
+      "Nhìn rõ cách sắp xếp, phân loại, từ đó dễ tìm kiếm",
+      "Bảo vệ mắt khi dùng máy tính"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lợi ích của sơ đồ hình cây.\nDấu hiệu nhận biết: sơ đồ hình cây là cách vẽ thể hiện các nhóm và nhóm con.\nCách nghĩ: nhìn sơ đồ “Giá sách”, con có biết ngay truyện tranh nằm ở nhóm nào không? Điều đó giúp con làm việc gì nhanh hơn?\nTự kiểm tra: một hình vẽ trên giấy có thể làm máy tính chạy nhanh hay bảo vệ mắt được không?"
+    },
+    {
+     "id": "t7-q24",
+     "q": "Các tệp và thư mục được lưu trữ trên bộ phận nào của máy tính?",
+     "options": [
+      "Màn hình",
+      "Bàn phím",
+      "Chuột",
+      "Ổ đĩa"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nơi cất giữ tệp, thư mục bên trong máy tính.\nDấu hiệu nhận biết: “lưu trữ” là cất giữ lâu dài, khác với việc đưa thông tin vào hay hiện thông tin ra.\nCách nghĩ: nhớ lại cây thư mục: đứng đầu (ngoài cùng) là gì? Các thư mục, tệp đều nằm trong đó.\nTự kiểm tra: nhớ lại ví dụ bài vẽ của An: đường đi bắt đầu từ đâu? Nơi đó có khớp với lựa chọn của con không?"
+    },
+    {
+     "id": "t7-q25",
+     "q": "Thư mục “Am nhac” có hai thư mục con: “Bai hat thieu nhi” và “Nhac khong loi”. Em muốn lưu bài hát “Chú ếch con” (bài hát thiếu nhi có lời). Em lưu vào đâu?",
+     "options": [
+      "Bai hat thieu nhi",
+      "Nhac khong loi",
+      "Một ổ đĩa khác",
+      "Thùng rác"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thư mục con phù hợp với bài hát.\nDấu hiệu nhận biết: “Chú ếch con” là bài hát dành cho các bạn nhỏ và có lời để hát theo.\nCách nghĩ: đọc kĩ tên hai thư mục con. Thư mục nào có tên khớp với đặc điểm của bài hát?\nTự kiểm tra: bài hát có lời thì có hợp với thư mục dành cho nhạc “không lời” không?"
+    },
+    {
+     "id": "t7-q26",
+     "q": "Sơ đồ hình cây: gốc “Lớp 3A” có ba nhánh “Tổ 1”, “Tổ 2”, “Tổ 3”; dưới mỗi tổ ghi tên các bạn trong tổ. Tên các bạn nằm ở đâu trong sơ đồ?",
+     "options": [
+      "Ở gốc của sơ đồ",
+      "Ở các nhánh cuối cùng, dưới mỗi tổ",
+      "Không có trong sơ đồ",
+      "Ở phía trên gốc"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Vị trí của tên các bạn trong sơ đồ.\nDấu hiệu nhận biết: “dưới mỗi tổ ghi tên các bạn”.\nCách nghĩ: gốc là cả lớp, nhánh là từng tổ. Mỗi tổ lại chia nhỏ thành từng bạn. Từng bạn nằm ở tầng nào của sơ đồ?\nTự kiểm tra: gốc chỉ có một ô ghi tên lớp – có đủ chỗ ghi tên tất cả các bạn không?"
+    },
+    {
+     "id": "t7-q27",
+     "q": "Em muốn tạo thư mục chứa ảnh chuyến đi Hạ Long. Tên thư mục nào giúp dễ tìm nhất?",
+     "options": [
+      "abc",
+      "123",
+      "Anh di Ha Long",
+      "xyz"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách đặt tên thư mục cho dễ tìm.\nDấu hiệu nhận biết: tên tốt là tên đọc lên biết ngay bên trong chứa gì.\nCách nghĩ: một tháng sau, con mở máy tìm ảnh đi chơi. Nhìn tên thư mục nào con nhận ra ngay?\nTự kiểm tra: tên con chọn có nói lên nội dung bên trong thư mục không?"
+    },
+    {
+     "id": "t7-q28",
+     "q": "Bài văn em gõ trên máy tính rồi lưu lại là loại tệp nào?",
+     "options": [
+      "Tệp âm thanh",
+      "Tệp hình ảnh",
+      "Ổ đĩa",
+      "Tệp văn bản"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Loại tệp của một bài văn.\nDấu hiệu nhận biết: bài văn gồm các câu chữ, con đọc bằng mắt.\nCách nghĩ: thông tin dạng chữ được lưu thành loại tệp nào trong bốn loại đã học?\nTự kiểm tra: ổ đĩa là nơi lưu trữ, không phải một loại tệp."
+    },
+    {
+     "id": "t7-q29",
+     "q": "Thư mục “Hoc tap” đang chứa lẫn lộn rất nhiều tệp của nhiều môn học. Cách tổ chức nào tốt hơn?",
+     "options": [
+      "Tạo thư mục con cho từng môn rồi chuyển tệp vào đúng thư mục",
+      "Xoá hết các tệp đi",
+      "Đổi tất cả các tệp thành cùng một tên",
+      "Để hết các tệp ra màn hình nền"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách sắp xếp lại các tệp đang lộn xộn.\nDấu hiệu nhận biết: các tệp thuộc nhiều môn khác nhau → có thể chia nhóm theo môn.\nCách nghĩ: nhớ lại cách sắp xếp giá sách: chia loại rồi để mỗi loại một ngăn. Trong máy tính, “ngăn” chính là gì?\nTự kiểm tra: sau khi làm theo cách con chọn, các bài làm của em có còn và có dễ tìm hơn không?"
+    },
+    {
+     "id": "t7-q30",
+     "q": "Ổ đĩa D có thư mục “Gia dinh”, bên trong “Gia dinh” có thư mục “Anh Tet”. Thư mục “Anh Tet” là gì?",
+     "options": [
+      "Một ổ đĩa",
+      "Thư mục con của thư mục “Gia dinh”",
+      "Một tệp âm thanh",
+      "Thư mục chứa thư mục “Gia dinh”"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Vị trí và quan hệ của thư mục “Anh Tet”.\nDấu hiệu nhận biết: chữ “bên trong” trong đề.\nCách nghĩ: thư mục nào chứa thư mục nào? Thư mục nằm bên trong một thư mục khác được gọi là gì?\nTự kiểm tra: con vẽ sơ đồ hình cây: ổ D ở gốc, rồi xếp hai thư mục vào đúng tầng để kiểm tra."
+    }
+   ]
+  }
+ ]
+}

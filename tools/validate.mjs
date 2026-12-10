@@ -172,6 +172,62 @@ export function validateFile(path) {
   return { errors, warnings, stats: { lessons: doc.lessons.length, questions: total } };
 }
 
+const WRITING_KINDS = new Set(['bai-van', 'doan-van']);
+const strList = (v) => Array.isArray(v) && v.length > 0 && v.every(isNonEmptyString);
+
+/** Tập làm văn: { title, intro, types: [{ id, name, kind, prompts, yeuCau, outline{moBai,thanBai,ketBai}, sample }] } */
+export function validateWritingFile(path) {
+  const errors = [];
+  let doc;
+  try {
+    doc = JSON.parse(readFileSync(path, 'utf8'));
+  } catch (e) {
+    return { errors: [`${path}: JSON lỗi - ${e.message}`], stats: null };
+  }
+  if (!doc || typeof doc !== 'object') return { errors: [`${path}: không phải object`], stats: null };
+  if (!isNonEmptyString(doc.title)) errors.push(`${path}: thiếu "title"`);
+  if (!Array.isArray(doc.types) || doc.types.length === 0) return { errors: [...errors, `${path}: "types" rỗng`], stats: null };
+  const ids = new Set();
+  doc.types.forEach((t, i) => {
+    const where = `${path} > types[${i}](${t?.id})`;
+    if (!t || typeof t !== 'object') {
+      errors.push(`${where}: phải là object`);
+      return;
+    }
+    if (!isNonEmptyString(t.id) || !ID_PATTERN.test(t.id) || ids.has(t.id)) errors.push(`${where}: id thiếu/trùng/sai`);
+    ids.add(t.id);
+    if (!isNonEmptyString(t.name)) errors.push(`${where}: thiếu name`);
+    if (!WRITING_KINDS.has(t.kind)) errors.push(`${where}: kind phải là bai-van | doan-van`);
+    if (!strList(t.prompts)) errors.push(`${where}: thiếu prompts`);
+    if (!strList(t.yeuCau)) errors.push(`${where}: thiếu yeuCau`);
+    for (const k of ['moBai', 'thanBai', 'ketBai']) {
+      if (!strList(t.outline?.[k])) errors.push(`${where}: dàn ý thiếu ${k}`);
+    }
+    const s = t.sample || {};
+    if (!strList(s.thanBai)) errors.push(`${where}: bài mẫu thiếu thanBai`);
+    if (t.kind === 'bai-van' && (!strList(s.moBai) || !strList(s.ketBai))) errors.push(`${where}: bài văn mẫu cần đủ mở bài và kết bài`);
+    for (const k of ['moBai', 'ketBai']) {
+      if (s[k] !== undefined && !(Array.isArray(s[k]) && s[k].every(isNonEmptyString))) errors.push(`${where}: sample.${k} sai kiểu`);
+    }
+  });
+  return { errors, stats: { types: doc.types.length } };
+}
+
+function isWritingFile(file) {
+  try {
+    const doc = JSON.parse(readFileSync(file, 'utf8'));
+    return Boolean(doc && Array.isArray(doc.types) && !doc.lessons);
+  } catch {
+    return false;
+  }
+}
+
+function writingFilesFromCatalog() {
+  const catalog = JSON.parse(readFileSync(join(DATA, 'catalog.json'), 'utf8'));
+  return catalog.grades.flatMap((g) => g.subjects.flatMap((s) => s.semesters
+    .filter((sem) => sem.writing).map((sem) => join(DATA, sem.writing))));
+}
+
 function filesFromCatalog() {
   const catalog = JSON.parse(readFileSync(join(DATA, 'catalog.json'), 'utf8'));
   return catalog.grades.flatMap((g) => g.subjects.flatMap((s) => s.semesters.map((sem) => join(DATA, sem.file))));
@@ -186,6 +242,15 @@ function main() {
       failed++;
       continue;
     }
+    if (isWritingFile(file)) {
+      const res = validateWritingFile(file);
+      if (res.errors.length) {
+        failed++;
+        console.log(`✗ ${file}`);
+        res.errors.slice(0, 50).forEach((e) => console.log('   - ' + e));
+      } else console.log(`✓ ${file} — ${res.stats.types} dạng đề tập làm văn`);
+      continue;
+    }
     const { errors, warnings, stats } = validateFile(file);
     if (errors.length) {
       failed++;
@@ -196,6 +261,23 @@ function main() {
       console.log(`✓ ${file} — ${stats.lessons} bài, ${stats.questions} câu`);
     }
     warnings.slice(0, 10).forEach((w) => console.log('   ! ' + w));
+  }
+  if (process.argv.length <= 2) {
+    for (const file of writingFilesFromCatalog()) {
+      if (!existsSync(file)) {
+        console.log(`✗ THIẾU FILE ${file}`);
+        failed++;
+        continue;
+      }
+      const { errors, stats } = validateWritingFile(file);
+      if (errors.length) {
+        failed++;
+        console.log(`✗ ${file}`);
+        errors.slice(0, 50).forEach((e) => console.log('   - ' + e));
+      } else {
+        console.log(`✓ ${file} — ${stats.types} dạng đề tập làm văn`);
+      }
+    }
   }
   process.exit(failed ? 1 : 0);
 }

@@ -3,14 +3,16 @@
 //   2. Danh sách bài:    các bài học, cuối cùng là Ôn tập HK1    (#g=lop3&s=toan&k=hk1)
 //   3a. Bài học:         tab Lý thuyết | Bài tập                 (#...&l=t2&m=lt|bt)
 //   3b. Ôn tập:          đề tổng hợp                             (#...&m=thi)
+//   3c. Tập làm văn:     dạng đề + dàn ý + bài mẫu (nếu môn có)  (#...&m=tlv&l=w1)
 // Bài tập / Ôn tập: mỗi lần mở là 1 đề ngẫu nhiên mới, không lặp câu đã ra cho tới khi hết kho.
 import { el, clear } from './dom.js';
 import { startRouter, toHash } from './router.js';
-import { loadCatalog, loadSubject } from './data.js';
+import { loadCatalog, loadSubject, loadWriting } from './data.js';
 import { buildLessonTest, buildExam } from './quiz-engine.js';
 import { getBest, getLastGrade, setLastGrade, getRound, saveRound } from './storage.js';
 import { theoryBlock } from './views/lesson.js';
 import { quizView } from './views/quiz.js';
+import { writingView } from './views/writing.js';
 
 const app = document.getElementById('app');
 const titleEl = document.getElementById('page-title');
@@ -156,12 +158,33 @@ function lessonPage(catalog, ctx, state) {
   return { title: `Bài ${index + 1}. ${lesson.title}`, back: toHash({ g: grade.id, s: subject.id, k: semester.id }), body };
 }
 
+function examTabs(ctx, mode) {
+  const { grade, subject, semester } = ctx;
+  if (!semester.writing) return null;
+  const base = { g: grade.id, s: subject.id, k: semester.id };
+  return el('nav', { class: 'chips tabs', 'aria-label': 'Phần ôn tập' }, [
+    chip('📝 Trắc nghiệm', toHash({ ...base, m: 'thi' }), mode === 'thi', bestBadge(`${semester.file}:exam`)),
+    chip('✍️ Tập làm văn', toHash({ ...base, m: 'tlv' }), mode === 'tlv'),
+  ]);
+}
+
 function examPage(catalog, ctx) {
   const { grade, subject, semester } = ctx;
   return {
     title: `Ôn tập ${semester.name} – ${subject.name}`,
     back: toHash({ g: grade.id, s: subject.id, k: semester.id }),
-    body: [freshQuiz(catalog, ctx, { isExam: true })],
+    body: [examTabs(ctx, 'thi'), freshQuiz(catalog, ctx, { isExam: true })],
+  };
+}
+
+async function writingPage(ctx, state) {
+  const { grade, subject, semester } = ctx;
+  const base = { g: grade.id, s: subject.id, k: semester.id, m: 'tlv' };
+  const doc = await loadWriting(semester.writing);
+  return {
+    title: `Tập làm văn – ${subject.name} ${grade.name}`,
+    back: toHash({ g: grade.id, s: subject.id, k: semester.id }),
+    body: [examTabs(ctx, 'tlv'), writingView({ doc, typeId: state.l, hashFor: (id) => toHash({ ...base, l: id }) })],
   };
 }
 
@@ -176,6 +199,7 @@ async function resolvePage(state) {
   if (!subject) return indexPage(catalog, grade, state.k);
   const semester = byId(subject.semesters, state.k);
   if (!semester) return indexPage(catalog, grade, state.k);
+  if (state.m === 'tlv' && semester.writing) return writingPage({ grade, subject, semester }, state);
   const ctx = { grade, subject, semester, doc: await loadSubject(semester.file) };
 
   if (state.m === 'thi') return examPage(catalog, ctx);

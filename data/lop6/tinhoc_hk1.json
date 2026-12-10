@@ -1,0 +1,3282 @@
+{
+ "title": "Tin học lớp 6 – Học kỳ 1",
+ "lessons": [
+  {
+   "id": "t1",
+   "title": "Bài 1. Thông tin và dữ liệu",
+   "theory": {
+    "intro": "Bài này con học thông tin là gì, dữ liệu là gì, vật mang tin là gì và mối quan hệ giữa thông tin với dữ liệu. Con cũng hiểu vì sao thông tin lại quan trọng với cuộc sống hằng ngày.",
+    "sections": [
+     {
+      "heading": "1. Thông tin là gì?",
+      "content": "Thông tin là những gì đem lại hiểu biết cho con người về thế giới xung quanh (sự vật, sự kiện...) và về chính bản thân mình.\nCon người tiếp nhận thông tin qua các giác quan: mắt nhìn, tai nghe, mũi ngửi, lưỡi nếm, da cảm nhận.\nVí dụ: nghe bản tin dự báo thời tiết, con biết ngày mai trời mưa; nhìn đèn tín hiệu giao thông, con biết lúc nào được qua đường.",
+      "examples": [
+       "Bảng điểm cuối kì cho con biết mình học tốt môn nào, cần cố gắng môn nào -> đó là thông tin về chính bản thân con.",
+       "Tiếng trống trường báo hiệu giờ ra chơi -> thông tin con nhận được bằng tai."
+      ]
+     },
+     {
+      "heading": "2. Dữ liệu và vật mang tin",
+      "content": "Dữ liệu là những gì được ghi lại, lưu trữ lại: có thể là chữ, con số, hình ảnh, âm thanh, video...\nDữ liệu có thể được ghi trên giấy, trên đĩa, trong thẻ nhớ, trong máy tính...\nVật mang tin là phương tiện dùng để lưu trữ và truyền tải thông tin, ví dụ: tờ giấy, quyển sách, tấm bảng, đĩa CD, USB, thẻ nhớ, đĩa cứng.\nDữ liệu được thể hiện dưới nhiều dạng: chữ (văn bản), số, hình ảnh, âm thanh.",
+      "examples": [
+       "Quyển sổ ghi chép là vật mang tin; những dòng chữ, con số ghi trong sổ là dữ liệu.",
+       "Chiếc USB là vật mang tin; tệp ảnh chụp lớp con lưu trong USB là dữ liệu dạng hình ảnh."
+      ]
+     },
+     {
+      "heading": "3. Quan hệ giữa thông tin và dữ liệu",
+      "content": "Dữ liệu là những gì được ghi lại; khi con người (hoặc máy tính) xử lí dữ liệu, ta thu được thông tin – điều mang lại hiểu biết.\nCùng một dữ liệu có thể đem lại thông tin khác nhau tuỳ người tiếp nhận. Ngược lại, cùng một thông tin có thể được ghi lại bằng nhiều dạng dữ liệu khác nhau.\nVí dụ: con số 38 °C trên nhiệt kế chỉ là dữ liệu; mẹ đọc nó và hiểu \"con bị sốt\" -> đó là thông tin.",
+      "examples": [
+       "Bảng giờ tàu ghi \"SE1 – 19:25\" là dữ liệu. Bố đọc bảng và biết chuyến tàu SE1 khởi hành lúc 19 giờ 25 -> thông tin.",
+       "Thông tin \"ngày mai có mưa\" có thể được ghi bằng chữ trên báo, bằng hình đám mây trên bản đồ thời tiết hoặc bằng lời trên đài."
+      ]
+     },
+     {
+      "heading": "4. Tầm quan trọng của thông tin",
+      "content": "Thông tin đem lại hiểu biết cho con người.\nThông tin giúp con người đưa ra lựa chọn, ra quyết định đúng đắn (mang áo mưa, chọn đường đi, chọn món ăn...).\nThông tin cần đúng, đầy đủ, kịp thời; thông tin sai có thể dẫn tới quyết định sai.",
+      "examples": [
+       "Biết dự báo có bão, người dân chằng chống nhà cửa, ngư dân không ra khơi -> thông tin giúp ra quyết định đảm bảo an toàn.",
+       "Thấy biển báo \"Đường đang sửa\", bố chọn đi đường khác -> thông tin giúp lựa chọn."
+      ]
+     }
+    ],
+    "memorize": [
+     "Thông tin là những gì đem lại hiểu biết cho con người về thế giới xung quanh và về chính mình.",
+     "Dữ liệu là những gì được ghi lại: chữ, số, hình ảnh, âm thanh...",
+     "Vật mang tin là phương tiện để lưu trữ và truyền tải thông tin (giấy, sách, đĩa, USB, thẻ nhớ...).",
+     "Xử lí dữ liệu thì thu được thông tin.",
+     "Thông tin giúp con người hiểu biết, lựa chọn và ra quyết định."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t1-q1",
+     "q": "Thông tin là gì?",
+     "options": [
+      "Chỉ những con số được ghi trên giấy",
+      "Những gì đem lại hiểu biết cho con người về thế giới xung quanh và về chính mình",
+      "Những chiếc máy tính, điện thoại",
+      "Chỉ những tin tức trên tivi"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Định nghĩa thông tin theo sách.\nDấu hiệu nhận biết: thông tin gắn với điều con người \"biết thêm\" sau khi nhìn, nghe, đọc.\nCách nghĩ: khi nghe dự báo thời tiết, con nhận được gì trong đầu? Thông tin chỉ có ở một nơi, một dạng hay có ở khắp nơi quanh ta?\nTự kiểm tra: một đáp án chỉ nói về thiết bị (đồ vật) – thiết bị là công cụ, không phải hiểu biết, nên loại."
+    },
+    {
+     "id": "t1-q2",
+     "q": "Vật nào sau đây là vật mang tin?",
+     "options": [
+      "Cái bút chì chưa dùng",
+      "Quả bóng đá",
+      "Quyển sách giáo khoa",
+      "Chiếc ghế nhựa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm đồ vật dùng để lưu giữ và truyền tải thông tin.\nDấu hiệu nhận biết: vật mang tin là vật trên đó có ghi lại chữ, số, hình ảnh hoặc âm thanh.\nCách nghĩ: nhìn từng vật, tự hỏi: \"Trên vật này có ghi lại điều gì để người khác đọc, xem, nghe được không?\"\nTự kiểm tra: vật con chọn có giúp người khác biết thêm kiến thức khi họ cầm lên xem không?"
+    },
+    {
+     "id": "t1-q3",
+     "q": "Dữ liệu có thể được thể hiện dưới những dạng nào?",
+     "options": [
+      "Chỉ dạng chữ viết",
+      "Chỉ dạng con số",
+      "Chỉ dạng hình ảnh",
+      "Chữ, số, hình ảnh, âm thanh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Các dạng mà dữ liệu có thể có.\nDấu hiệu nhận biết: dữ liệu là mọi thứ được ghi lại để sau này con có thể đọc, nghe hoặc xem lại.\nCách nghĩ: một bài hát lưu trong điện thoại là dữ liệu dạng gì? Một bức ảnh là dạng gì? Một bảng điểm là dạng gì? Vậy dữ liệu có một dạng hay nhiều dạng?\nTự kiểm tra: nghĩ thêm một ví dụ dữ liệu khác con gặp hằng ngày, rồi xem lựa chọn của con có \"chứa\" được cả ví dụ đó không."
+    },
+    {
+     "id": "t1-q4",
+     "q": "Nhiệt kế chỉ 39 °C. Mẹ nhìn và hiểu \"con đang sốt cao, cần cho uống thuốc\". Trong tình huống này, con số 39 °C là:",
+     "options": [
+      "Dữ liệu",
+      "Vật mang tin",
+      "Thiết bị ra",
+      "Quyết định"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Con số hiện trên nhiệt kế đóng vai trò gì.\nDấu hiệu nhận biết: phân biệt cái \"được ghi lại\" với cái \"mẹ hiểu ra\" và cái \"mẹ làm\".\nCách nghĩ: con số tự nó chỉ là kí hiệu được ghi trên nhiệt kế; điều mẹ hiểu ra sau khi đọc là gì? Việc cho uống thuốc là gì? Vậy con số đứng ở bước nào?\nTự kiểm tra: chiếc nhiệt kế là đồ vật chứa con số – đừng nhầm đồ vật với con số hiện trên nó."
+    },
+    {
+     "id": "t1-q5",
+     "q": "Con người tiếp nhận thông tin bằng cách nào?",
+     "options": [
+      "Chỉ bằng mắt",
+      "Chỉ bằng tai",
+      "Bằng các giác quan: thị giác, thính giác, khứu giác, vị giác, xúc giác",
+      "Chỉ bằng máy tính"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Con người nhận thông tin qua những bộ phận nào.\nDấu hiệu nhận biết: nhớ lại những bộ phận trên cơ thể giúp con biết được màu sắc, âm thanh, mùi, vị, nóng lạnh.\nCách nghĩ: ngửi mùi khét, con biết điều gì? Nếm canh mặn, con biết điều gì? Chạm vào cục nước đá, con thấy gì? Mỗi lần như vậy con dùng bộ phận nào?\nTự kiểm tra: đếm xem lựa chọn của con đã kể được hết những cách con vừa nghĩ ra ở trên chưa."
+    },
+    {
+     "id": "t1-q6",
+     "q": "Thấy trời nhiều mây đen, Lan mang theo áo mưa khi đi học. Thông tin \"trời nhiều mây đen\" đã giúp Lan:",
+     "options": [
+      "Đưa ra quyết định phù hợp",
+      "Lưu trữ dữ liệu",
+      "Tính toán nhanh hơn",
+      "Truyền dữ liệu đi xa"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thông tin có tác dụng gì với việc làm của Lan.\nDấu hiệu nhận biết: sau khi nhận thông tin, Lan làm một việc gì đó.\nCách nghĩ: việc mang áo mưa là do Lan tự chọn hay ngẫu nhiên? Nhờ đâu Lan chọn như vậy?\nTự kiểm tra: đọc lại câu chuyện: sau khi thấy mây đen, Lan đã LÀM gì? Lựa chọn của con có giải thích được việc làm đó không?"
+    },
+    {
+     "id": "t1-q7",
+     "q": "Phát biểu nào đúng về quan hệ giữa thông tin và dữ liệu?",
+     "options": [
+      "Thông tin và dữ liệu không liên quan gì nhau",
+      "Xử lí dữ liệu thì thu được thông tin",
+      "Dữ liệu luôn có sau thông tin",
+      "Chỉ máy tính mới có dữ liệu"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Mối liên hệ giữa dữ liệu và thông tin.\nDấu hiệu nhận biết: nhớ ví dụ con số trên nhiệt kế và điều mẹ hiểu ra.\nCách nghĩ: con số được ghi lại trước, rồi mẹ đọc, suy nghĩ về nó; sau bước suy nghĩ đó mẹ có thêm gì?\nTự kiểm tra: quyển vở ghi chép của con có phải là dữ liệu không? Nếu có thì câu \"chỉ máy tính mới có dữ liệu\" đúng hay sai?"
+    },
+    {
+     "id": "t1-q8",
+     "q": "Vật nào KHÔNG phải là vật mang tin?",
+     "options": [
+      "Thẻ nhớ điện thoại",
+      "Tờ báo",
+      "Đĩa CD ca nhạc",
+      "Cốc nước lọc"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm vật không dùng để ghi lại, lưu trữ thông tin.\nDấu hiệu nhận biết: chữ \"KHÔNG\" – tìm vật khác loại với ba vật còn lại.\nCách nghĩ: với mỗi vật, hỏi: \"Có thể đọc, nghe hoặc xem được nội dung gì được ghi trên/trong vật này không?\"\nTự kiểm tra: ba vật còn lại có cùng chung một công dụng là lưu giữ chữ, hình hoặc âm thanh không?"
+    },
+    {
+     "id": "t1-q9",
+     "q": "Bức ảnh chụp cả lớp lưu trong máy tính là dữ liệu ở dạng nào?",
+     "options": [
+      "Văn bản",
+      "Âm thanh",
+      "Con số",
+      "Hình ảnh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Xếp bức ảnh vào đúng dạng dữ liệu.\nDấu hiệu nhận biết: dữ liệu có các dạng: chữ, số, hình, tiếng.\nCách nghĩ: khi mở bức ảnh ra, con dùng giác quan nào để tiếp nhận? Con đọc chữ, nghe tiếng hay nhìn cảnh?\nTự kiểm tra: một bức ảnh có phát ra tiếng không? Loại dạng không hợp."
+    },
+    {
+     "id": "t1-q10",
+     "q": "Tiếng còi xe cứu thương trên đường là:",
+     "options": [
+      "Thông tin dạng âm thanh",
+      "Thông tin dạng hình ảnh",
+      "Thông tin dạng chữ viết",
+      "Một vật mang tin"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tiếng còi thuộc loại thông tin gì.\nDấu hiệu nhận biết: \"tiếng\" -> con nhận nó bằng giác quan nào?\nCách nghĩ: khi nghe tiếng còi, con hiểu ra có xe ưu tiên cần nhường đường – đó là hiểu biết. Con nhận được nó bằng mắt hay tai?\nTự kiểm tra: vật mang tin là đồ vật lưu giữ thông tin; tiếng còi có phải là một đồ vật không?"
+    },
+    {
+     "id": "t1-q11",
+     "q": "Bố đọc bảng giờ tàu và biết chuyến tàu về quê chạy lúc 19 giờ. Trong tình huống này, bảng giờ tàu là:",
+     "options": [
+      "Thông tin",
+      "Vật mang tin",
+      "Bộ xử lí",
+      "Thiết bị vào"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tấm bảng giờ tàu đóng vai trò gì.\nDấu hiệu nhận biết: tấm bảng là đồ vật, trên đó có ghi chữ và số.\nCách nghĩ: điều bố \"biết\" là gì? Còn tấm bảng chứa các dòng chữ số thì có nhiệm vụ gì – giữ lại và đưa tới người đọc?\nTự kiểm tra: nhớ ví dụ quyển sách, tờ báo – chúng được gọi là gì trong bài?"
+    },
+    {
+     "id": "t1-q12",
+     "q": "Cùng một thông tin \"Ngày mai trời mưa\" có thể được thể hiện như thế nào?",
+     "options": [
+      "Chỉ bằng chữ viết trên báo",
+      "Chỉ bằng lời nói trên đài",
+      "Bằng chữ, hình vẽ đám mây mưa hoặc lời nói",
+      "Không thể thể hiện bằng hình ảnh"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Một thông tin có thể được ghi lại bằng mấy cách.\nDấu hiệu nhận biết: nhớ ý \"cùng một thông tin có thể ghi bằng nhiều dạng dữ liệu\".\nCách nghĩ: trên bản tin thời tiết trên tivi, người ta có vẽ biểu tượng gì để báo mưa không? Trên đài có đọc thành lời không?\nTự kiểm tra: nhớ lại một bản tin thời tiết con từng xem trên tivi hoặc nghe trên đài – thông tin mưa được thể hiện bằng những cách nào? So với lựa chọn của con."
+    },
+    {
+     "id": "t1-q13",
+     "q": "Theo em, điều nào sau đây là dữ liệu?",
+     "options": [
+      "Sự hiểu biết của em về loài khủng long",
+      "Quyết định đi chơi công viên của gia đình",
+      "Cảm giác vui khi được điểm tốt",
+      "Dãy số 0912 345 678 ghi trên tờ giấy"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm cái được ghi lại, lưu lại.\nDấu hiệu nhận biết: dữ liệu là chữ, số, hình, tiếng được ghi lại trên một vật.\nCách nghĩ: với mỗi lựa chọn, tự hỏi: cái này chỉ nằm trong đầu, trong lòng một người, hay đã được viết, ghi ra trên một vật để người khác cũng nhìn thấy?\nTự kiểm tra: hiểu biết là thông tin, không phải dữ liệu – loại nó."
+    },
+    {
+     "id": "t1-q14",
+     "q": "Vì sao thông tin quan trọng với con người?",
+     "options": [
+      "Vì thông tin làm máy tính chạy nhanh hơn",
+      "Vì thông tin đem lại hiểu biết và giúp con người ra quyết định",
+      "Vì thông tin luôn đúng tuyệt đối",
+      "Vì thông tin chỉ dùng để giải trí"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lợi ích của thông tin với con người.\nDấu hiệu nhận biết: nhớ phần \"Tầm quan trọng của thông tin\" trong bài.\nCách nghĩ: nhớ ví dụ ngư dân nghe tin bão. Nhờ thông tin, họ hiểu điều gì và làm gì?\nTự kiểm tra: có phải mọi thông tin đều đúng không? Có tin đồn sai không? Từ đó xem lại lựa chọn có chữ \"luôn\"."
+    },
+    {
+     "id": "t1-q15",
+     "q": "Trong các vật sau, vật nào là vật mang tin dùng trong máy tính?",
+     "options": [
+      "Chiếc USB",
+      "Bàn phím",
+      "Con chuột",
+      "Dây sạc"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thiết bị nào dùng để lưu giữ dữ liệu cho máy tính.\nDấu hiệu nhận biết: vật mang tin phải \"chứa\" được dữ liệu và mang đi được.\nCách nghĩ: muốn chép bài trình chiếu từ máy ở nhà sang máy ở trường, con cắm vật gì để mang tệp đi?\nTự kiểm tra: bàn phím dùng để gõ, không giữ lại tệp nào khi rút ra – loại."
+    },
+    {
+     "id": "t1-q16",
+     "q": "Khi xem bản đồ trên điện thoại, Minh biết từ nhà đến trường đi đường nào gần nhất. Điều Minh \"biết\" được gọi là:",
+     "options": [
+      "Dữ liệu",
+      "Vật mang tin",
+      "Thông tin",
+      "Thiết bị"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điều Minh hiểu ra sau khi xem bản đồ gọi là gì.\nDấu hiệu nhận biết: chữ \"biết\" -> nói về sự hiểu biết của con người.\nCách nghĩ: trong câu chuyện có ba thứ: chiếc điện thoại, bản đồ hiện trên màn hình và điều Minh hiểu ra trong đầu. Mỗi thứ ứng với khái niệm nào đã học?\nTự kiểm tra: thay lựa chọn của con vào câu \"Điều Minh biết được gọi là ...\" rồi đối chiếu với định nghĩa trong bài – có khớp không?"
+    },
+    {
+     "id": "t1-q17",
+     "q": "Bạn Hà đọc bảng thực đơn ở căng tin và chọn món cơm gà. Bảng thực đơn giúp Hà:",
+     "options": [
+      "Lưu trữ món ăn",
+      "Có thông tin để lựa chọn",
+      "Nấu món ăn nhanh hơn",
+      "Truyền món ăn đi xa"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thực đơn có ích gì cho việc Hà chọn món.\nDấu hiệu nhận biết: Hà đọc rồi mới chọn.\nCách nghĩ: nếu không có thực đơn, Hà có biết căng tin có những món gì để chọn không? Vậy bảng thực đơn mang lại cho Hà cái gì?\nTự kiểm tra: bảng thực đơn có tự nấu ăn hay mang đồ ăn đi được không? Loại những lựa chọn vô lí."
+    },
+    {
+     "id": "t1-q18",
+     "q": "Một đoạn ghi âm bài giảng của cô giáo lưu trong điện thoại là dữ liệu dạng:",
+     "options": [
+      "Hình ảnh",
+      "Văn bản",
+      "Âm thanh",
+      "Con số"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đoạn ghi âm thuộc dạng dữ liệu nào.\nDấu hiệu nhận biết: \"ghi âm\" -> ghi lại cái gì?\nCách nghĩ: khi mở đoạn ghi âm, con dùng mắt hay tai để tiếp nhận?\nTự kiểm tra: đoạn ghi âm có hiện ra chữ hay hình để con đọc, nhìn không?"
+    },
+    {
+     "id": "t1-q19",
+     "q": "Phát biểu nào sau đây SAI?",
+     "options": [
+      "Thông tin giúp con người ra quyết định",
+      "Dữ liệu có thể là chữ, số, hình ảnh, âm thanh",
+      "Vật mang tin dùng để lưu trữ và truyền tải thông tin",
+      "Mọi thông tin nhận được trên mạng đều đúng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm câu nói sai.\nDấu hiệu nhận biết: chữ \"SAI\" – ba câu đúng với bài học, một câu không đúng.\nCách nghĩ: đọc từng câu, đối chiếu với phần ghi nhớ. Với mỗi câu, thử tìm một ví dụ ngược lại trong đời sống – câu nào tìm được ví dụ ngược lại thì câu đó sai.\nTự kiểm tra: với câu con chọn, hãy nêu cụ thể một ví dụ chứng minh nó sai. Nếu không nêu được, con chọn lại."
+    },
+    {
+     "id": "t1-q20",
+     "q": "Cô giáo ghi điểm kiểm tra của cả lớp vào sổ điểm. Sổ điểm là ...(1)..., các con số điểm ghi trong sổ là ...(2)... Chọn cặp từ đúng:",
+     "options": [
+      "(1) dữ liệu, (2) vật mang tin",
+      "(1) vật mang tin, (2) dữ liệu",
+      "(1) thông tin, (2) vật mang tin",
+      "(1) thiết bị ra, (2) thông tin"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Gọi đúng tên cho quyển sổ và cho các con số trong sổ.\nDấu hiệu nhận biết: một cái là đồ vật, một cái là kí hiệu được ghi lên đồ vật.\nCách nghĩ: đồ vật dùng để giữ lại và chuyển tải nội dung gọi là gì? Những con số, chữ được ghi lên đó gọi là gì?\nTự kiểm tra: đảo vị trí hai từ trong câu – câu có còn hợp lí không? Nếu không, con đã chọn đúng thứ tự."
+    },
+    {
+     "id": "t1-q21",
+     "q": "Tình huống nào cho thấy thông tin giúp con người đảm bảo an toàn?",
+     "options": [
+      "Nghe tin có bão, ngư dân đưa thuyền vào bờ trú ẩn",
+      "Đọc truyện cười để giải trí",
+      "Nghe một bài hát yêu thích",
+      "Xem ảnh đi chơi của gia đình"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tình huống nào thông tin giúp tránh nguy hiểm.\nDấu hiệu nhận biết: \"an toàn\" -> có mối nguy được báo trước.\nCách nghĩ: trong mỗi tình huống, có nguy hiểm nào được báo trước để người ta phòng tránh không?\nTự kiểm tra: tình huống con chọn, nếu thiếu thông tin thì có thể xảy ra chuyện xấu không?"
+    },
+    {
+     "id": "t1-q22",
+     "q": "Trong các ví dụ sau, đâu là thông tin con nhận được bằng xúc giác (da)?",
+     "options": [
+      "Nghe tiếng chuông báo hết giờ",
+      "Ngửi thấy mùi bánh thơm",
+      "Chạm tay vào cốc và biết nước còn nóng",
+      "Nhìn thấy đèn đỏ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thông tin nhận được nhờ cảm giác ở da.\nDấu hiệu nhận biết: xúc giác là giác quan của làn da.\nCách nghĩ: mỗi ví dụ dùng bộ phận nào để nhận biết: tai, mũi, mắt hay da? Da của con cảm nhận được những gì (trơn hay ráp, mềm hay cứng...)?\nTự kiểm tra: trong ví dụ con chọn, bộ phận nào của cơ thể đã nhận ra thông tin? Có đúng là da không?"
+    },
+    {
+     "id": "t1-q23",
+     "q": "Thông tin như thế nào mới giúp ta ra quyết định đúng?",
+     "options": [
+      "Thông tin đúng, đầy đủ và kịp thời",
+      "Thông tin thật nhiều, không cần đúng",
+      "Thông tin cũ từ nhiều năm trước",
+      "Thông tin nghe đồn từ người lạ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thông tin cần có đặc điểm gì để dùng được.\nDấu hiệu nhận biết: \"ra quyết định đúng\" -> thông tin phải đáng tin.\nCách nghĩ: nếu dự báo thời tiết sai, hoặc đến muộn sau khi trời đã mưa, con có quyết định đúng được không?\nTự kiểm tra: tin nghe đồn có chắc chắn đúng không? Xem lại lựa chọn của con có đảm bảo được độ tin cậy không."
+    },
+    {
+     "id": "t1-q24",
+     "q": "Thông tin nào sau đây là thông tin về chính bản thân em?",
+     "options": [
+      "Dự báo thời tiết ngày mai",
+      "Giá rau ở chợ hôm nay",
+      "Bảng điểm cho biết em đang học tốt môn Toán",
+      "Lịch thi đấu của đội bóng đá quốc gia"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm thông tin giúp em hiểu về chính mình, không phải về thế giới xung quanh.\nDấu hiệu nhận biết: nhớ định nghĩa: thông tin đem lại hiểu biết về thế giới xung quanh VÀ về chính bản thân.\nCách nghĩ: với mỗi lựa chọn, tự hỏi: thông tin này nói về ai, về cái gì – về em hay về sự vật, sự kiện bên ngoài?\nTự kiểm tra: thời tiết là chuyện của trời đất bên ngoài, không nói gì về việc học hay sức khoẻ của em."
+    },
+    {
+     "id": "t1-q25",
+     "q": "Cùng xem tờ lịch \"Thứ Hai, 5/9\", bạn An biết hôm nay khai giảng, còn bà nội biết hôm nay là ngày rằm. Ví dụ này cho thấy điều gì?",
+     "options": [
+      "Tờ lịch không có dữ liệu",
+      "Cùng một dữ liệu, mỗi người có thể rút ra thông tin khác nhau",
+      "Thông tin và dữ liệu là một",
+      "Chỉ người lớn mới hiểu được dữ liệu"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Rút ra nhận xét từ việc hai người cùng xem một tờ lịch.\nDấu hiệu nhận biết: hai người cùng nhìn một thứ nhưng \"biết\" ra hai điều khác nhau.\nCách nghĩ: cái hai người cùng nhìn là dữ liệu hay thông tin? Điều mỗi người biết ra là gì? Hai điều đó giống hay khác nhau?\nTự kiểm tra: nếu thông tin và dữ liệu là một thì hai người phải biết điều giống hệt nhau – có đúng như trong ví dụ không?"
+    },
+    {
+     "id": "t1-q26",
+     "q": "Ngày xưa, người ta khắc chữ lên thẻ tre, bia đá. Thẻ tre và bia đá được gọi là:",
+     "options": [
+      "Vật mang tin",
+      "Thông tin",
+      "Thiết bị vào",
+      "Máy tìm kiếm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Gọi tên vai trò của thẻ tre, bia đá.\nDấu hiệu nhận biết: chữ được khắc lên đó để lưu lại cho đời sau đọc.\nCách nghĩ: thời nay ta ghi chữ lên giấy, lưu vào USB. Giấy và USB được gọi là gì? Thẻ tre ngày xưa cũng làm nhiệm vụ tương tự không?\nTự kiểm tra: thẻ tre là đồ vật – một đồ vật không thể tự là \"sự hiểu biết\"."
+    },
+    {
+     "id": "t1-q27",
+     "q": "Biển báo hình tam giác có hình học sinh đi qua đường đặt gần cổng trường cho người lái xe biết điều gì?",
+     "options": [
+      "Đường cấm mọi loại xe",
+      "Phía trước có trẻ em, học sinh qua đường, cần đi chậm chú ý",
+      "Phía trước có trạm xăng",
+      "Đường cao tốc bắt đầu"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Người lái xe hiểu ra điều gì khi nhìn biển báo.\nDấu hiệu nhận biết: hình vẽ trên biển là dữ liệu dạng hình ảnh; điều người lái xe hiểu ra là thông tin.\nCách nghĩ: hình vẽ là học sinh đi qua đường, biển lại đặt gần cổng trường. Vậy người lái xe cần chú ý điều gì?\nTự kiểm tra: lựa chọn của con có liên quan tới hình vẽ trên biển và vị trí cổng trường không?"
+    },
+    {
+     "id": "t1-q28",
+     "q": "Phát biểu nào đúng?",
+     "options": [
+      "Vật mang tin chỉ có thể là giấy",
+      "Dữ liệu chỉ có trong máy tính",
+      "Thông tin chỉ nhận được bằng mắt",
+      "Một thông tin có thể được lưu trên nhiều loại vật mang tin khác nhau"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm câu phát biểu đúng.\nDấu hiệu nhận biết: câu đúng phải khớp với mọi ví dụ đã học, không bị một ví dụ thực tế nào bác bỏ.\nCách nghĩ: với mỗi câu, thử tìm một ví dụ trong đời sống làm câu đó sai. Gợi ý: một bài hát có thể được lưu ở những đâu? Con nhận thông tin bằng những giác quan nào?\nTự kiểm tra: với câu con chọn, hãy tự tìm thêm một ví dụ minh hoạ để chắc chắn."
+    },
+    {
+     "id": "t1-q29",
+     "q": "Bạn Nam muốn ghi lại tiếng chim hót trong vườn để mang đến lớp cho cả lớp nghe. Nam nên dùng cách nào?",
+     "options": [
+      "Vẽ con chim lên giấy",
+      "Viết tên con chim vào vở",
+      "Dùng điện thoại ghi âm tiếng chim",
+      "Chụp ảnh khu vườn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách lưu lại tiếng chim để người khác nghe được.\nDấu hiệu nhận biết: cần lưu dữ liệu dạng âm thanh.\nCách nghĩ: các bạn muốn \"nghe\" thì dữ liệu phải ở dạng nào? Cách nào giữ lại được dạng đó?\nTự kiểm tra: cách con chọn có giữ lại được thứ mà các bạn cần \"nghe\" không?"
+    },
+    {
+     "id": "t1-q30",
+     "q": "Trong các câu sau, câu nào mô tả một quyết định được đưa ra nhờ thông tin?",
+     "options": [
+      "Bảng tin ghi: \"Thứ Bảy nghỉ học\"",
+      "Tờ lịch treo tường",
+      "Chiếc loa của trường",
+      "Biết thứ Bảy được nghỉ học, Mai rủ bạn đi thư viện"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm câu có việc làm/quyết định dựa trên điều đã biết.\nDấu hiệu nhận biết: quyết định là việc con người chọn làm sau khi biết điều gì đó.\nCách nghĩ: lựa chọn nào chỉ là dữ liệu được ghi, lựa chọn nào là đồ vật, lựa chọn nào có người \"biết\" rồi \"làm\"?\nTự kiểm tra: câu con chọn có đủ hai phần: điều đã biết và việc làm tiếp theo không?"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Bài 2. Xử lí thông tin",
+   "theory": {
+    "intro": "Bài này con học các hoạt động xử lí thông tin của con người: thu nhận, xử lí, lưu trữ và truyền thông tin. Con cũng tìm hiểu máy tính xử lí thông tin nhờ những bộ phận nào và vì sao máy tính là công cụ hiệu quả.",
+    "sections": [
+     {
+      "heading": "1. Các hoạt động xử lí thông tin",
+      "content": "Xử lí thông tin gồm 4 hoạt động:\n- Thu nhận thông tin: nhận thông tin từ bên ngoài (con người dùng các giác quan: nhìn, nghe, ngửi, nếm, chạm).\n- Xử lí thông tin: suy nghĩ, tính toán, so sánh, phân tích để biến dữ liệu thành thông tin có ích (con người dùng bộ não).\n- Lưu trữ thông tin: ghi nhớ lại để dùng về sau (ghi nhớ trong đầu, ghi vào sổ, lưu vào máy tính).\n- Truyền thông tin: chia sẻ, gửi thông tin cho người khác (nói, viết, gọi điện, nhắn tin).",
+      "examples": [
+       "Trong giờ chính tả: tai con nghe cô đọc (thu nhận), não hiểu và nhớ cách viết (xử lí), tay viết vào vở (lưu trữ), sau đó đọc bài cho bạn nghe (truyền).",
+       "Thủ môn nhìn quả bóng bay tới (thu nhận), não tính hướng bay (xử lí) và quyết định nhảy sang trái để bắt bóng."
+      ]
+     },
+     {
+      "heading": "2. Máy tính xử lí thông tin như thế nào?",
+      "content": "Máy tính cũng có các bộ phận làm 4 việc giống con người:\n- Thiết bị vào: thu nhận thông tin, ví dụ: bàn phím, chuột, micro, máy quét, camera (webcam), màn hình cảm ứng.\n- Bộ xử lí (CPU): xử lí thông tin, giống như bộ não của máy tính.\n- Bộ nhớ và thiết bị lưu trữ: lưu trữ thông tin, ví dụ: ổ đĩa cứng, USB, thẻ nhớ.\n- Thiết bị ra: đưa thông tin ra cho con người, ví dụ: màn hình, máy in, loa, tai nghe.\nMáy tính còn truyền thông tin qua mạng tới các máy tính khác.",
+      "examples": [
+       "Con gõ phép tính 25 × 4 bằng bàn phím (thiết bị vào), bộ xử lí tính ra kết quả, kết quả hiện trên màn hình (thiết bị ra).",
+       "Máy quét chụp lại trang sách đưa vào máy tính -> máy quét là thiết bị vào; máy in in tờ giấy ra -> máy in là thiết bị ra."
+      ]
+     },
+     {
+      "heading": "3. Dữ liệu được xử lí thành thông tin",
+      "content": "Máy tính nhận dữ liệu vào, xử lí và cho ra thông tin có ích cho con người.\nVí dụ: máy tính nhận điểm các bài kiểm tra (dữ liệu), tính điểm trung bình và xếp loại học lực (thông tin).\nNhờ xử lí, từ rất nhiều con số rời rạc ta có được những kết luận dễ hiểu.",
+      "examples": [
+       "Ứng dụng bản đồ nhận vị trí của con và điểm cần đến (dữ liệu), tính toán rồi chỉ ra đường đi ngắn nhất (thông tin)."
+      ]
+     },
+     {
+      "heading": "4. Máy tính – công cụ hiệu quả để xử lí thông tin",
+      "content": "Ưu điểm của máy tính:\n- Tính toán nhanh: thực hiện hàng tỉ phép tính mỗi giây.\n- Chính xác.\n- Lưu trữ được rất nhiều dữ liệu.\n- Làm việc bền bỉ, không mệt mỏi, có thể chạy suốt ngày đêm.\n- Kết nối mạng giúp truyền thông tin nhanh tới khắp nơi.\nTuy vậy, máy tính chỉ làm theo lệnh của con người; máy tính không tự suy nghĩ, không có cảm xúc như con người.",
+      "examples": [
+       "Tính tổng điểm của 1000 học sinh: người làm mất nhiều ngày và dễ nhầm, máy tính làm trong nháy mắt và chính xác."
+      ]
+     }
+    ],
+    "memorize": [
+     "Xử lí thông tin gồm 4 hoạt động: thu nhận, xử lí, lưu trữ, truyền thông tin.",
+     "Thiết bị vào (bàn phím, chuột, micro, máy quét, webcam) giúp máy tính thu nhận thông tin.",
+     "Bộ xử lí (CPU) là \"bộ não\" xử lí thông tin của máy tính.",
+     "Bộ nhớ, ổ cứng, USB, thẻ nhớ dùng để lưu trữ.",
+     "Thiết bị ra (màn hình, máy in, loa) đưa thông tin ra cho con người.",
+     "Máy tính nhanh, chính xác, lưu trữ nhiều, làm việc bền bỉ nhưng chỉ làm theo lệnh con người."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t2-q1",
+     "q": "Xử lí thông tin gồm những hoạt động nào?",
+     "options": [
+      "Thu nhận, xử lí, lưu trữ, truyền thông tin",
+      "Chỉ có nhìn và nghe",
+      "Mua, bán, trao đổi máy tính",
+      "Gõ phím, nhấp chuột, tắt máy"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Các bước con người (và máy tính) làm với thông tin.\nDấu hiệu nhận biết: có 4 hoạt động, đi theo trình tự từ lúc nhận thông tin đến lúc chia sẻ đi.\nCách nghĩ: nhớ ví dụ giờ chính tả: nghe cô đọc -> hiểu -> viết vào vở -> đọc cho bạn nghe. Mỗi bước tương ứng với hoạt động gì?\nTự kiểm tra: lựa chọn của con có đủ 4 bước và nói về thông tin (không phải về máy móc) không?"
+    },
+    {
+     "id": "t2-q2",
+     "q": "Con người thu nhận thông tin chủ yếu bằng:",
+     "options": [
+      "Đôi chân",
+      "Các giác quan",
+      "Mái tóc",
+      "Quần áo"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Bộ phận giúp con người nhận thông tin từ bên ngoài.\nDấu hiệu nhận biết: nhớ bài 1 – mắt, tai, mũi, lưỡi, da.\nCách nghĩ: mắt, tai, mũi, lưỡi, da được gọi chung là gì?\nTự kiểm tra: bộ phận con chọn có giúp con biết được màu sắc, âm thanh, mùi vị không?"
+    },
+    {
+     "id": "t2-q3",
+     "q": "Ở con người, bộ phận nào làm nhiệm vụ xử lí thông tin?",
+     "options": [
+      "Đôi tay",
+      "Đôi mắt",
+      "Bộ não",
+      "Cái miệng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Bộ phận suy nghĩ, tính toán trong cơ thể.\nDấu hiệu nhận biết: xử lí là suy nghĩ, so sánh, phân tích.\nCách nghĩ: khi con làm bài toán nhẩm, dù không nhìn, không nói gì, vẫn có một bộ phận đang làm việc – đó là bộ phận nào?\nTự kiểm tra: mắt dùng để nhìn – đó là thu nhận, không phải suy nghĩ, tính toán."
+    },
+    {
+     "id": "t2-q4",
+     "q": "Thiết bị nào sau đây là thiết bị vào của máy tính?",
+     "options": [
+      "Màn hình",
+      "Máy in",
+      "Loa",
+      "Bàn phím"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thiết bị giúp đưa thông tin VÀO máy tính.\nDấu hiệu nhận biết: thiết bị vào nhận thông tin từ con người gửi cho máy.\nCách nghĩ: với mỗi thiết bị, hỏi: \"Con dùng nó để ra lệnh/nhập chữ cho máy, hay máy dùng nó để cho con xem, nghe kết quả?\"\nTự kiểm tra: loa phát ra tiếng cho con nghe – thông tin đi từ máy ra ngoài, nên loa không phải thiết bị vào."
+    },
+    {
+     "id": "t2-q5",
+     "q": "Thiết bị nào sau đây là thiết bị ra của máy tính?",
+     "options": [
+      "Chuột",
+      "Micro",
+      "Máy in",
+      "Máy quét"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thiết bị đưa kết quả từ máy tính RA cho con người.\nDấu hiệu nhận biết: thiết bị ra cho con người thấy, nghe, cầm được kết quả.\nCách nghĩ: hỏi với từng thiết bị: thông tin đi từ người vào máy, hay từ máy ra người?\nTự kiểm tra: micro thu tiếng nói của con vào máy – đó là chiều vào, nên loại."
+    },
+    {
+     "id": "t2-q6",
+     "q": "Bộ phận nào được ví như \"bộ não\" của máy tính?",
+     "options": [
+      "Bộ xử lí (CPU)",
+      "Bàn phím",
+      "Màn hình",
+      "Con chuột"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bộ phận trong máy tính làm công việc giống bộ não của con người.\nDấu hiệu nhận biết: bộ não con người làm việc gì: nhìn, nghe hay suy nghĩ, tính toán?\nCách nghĩ: với mỗi bộ phận, tự hỏi: nó giúp đưa thông tin vào máy, đưa kết quả ra cho người xem, hay tự tính toán ra kết quả?\nTự kiểm tra: màn hình chỉ hiện kết quả cho con xem – nó không tự tính ra kết quả."
+    },
+    {
+     "id": "t2-q7",
+     "q": "Khi gọi video với ông bà, máy tính dùng thiết bị nào để thu hình ảnh của em?",
+     "options": [
+      "Loa",
+      "Webcam (camera)",
+      "Máy in",
+      "Màn hình"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thiết bị thu hình ảnh của con đưa vào máy.\nDấu hiệu nhận biết: \"thu hình ảnh\" -> thiết bị vào, làm việc giống đôi mắt.\nCách nghĩ: trên máy tính, bộ phận nào làm việc giống đôi mắt, \"nhìn\" thấy con để gửi hình cho ông bà?\nTự kiểm tra: màn hình cho con xem hình ông bà – đó là chiều ra, không phải thu hình của con."
+    },
+    {
+     "id": "t2-q8",
+     "q": "Bạn Mai ghi số điện thoại của bạn mới vào sổ tay. Việc này thuộc hoạt động nào của xử lí thông tin?",
+     "options": [
+      "Thu nhận thông tin",
+      "Truyền thông tin",
+      "Lưu trữ thông tin",
+      "Xử lí thông tin"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ghi vào sổ là hoạt động gì.\nDấu hiệu nhận biết: ghi lại để sau này còn dùng.\nCách nghĩ: Mai ghi vào sổ để làm gì? Để gửi cho người khác, để tính toán hay để giữ lại khi cần?\nTự kiểm tra: Mai có gửi số đó cho ai không? Nếu không thì loại hoạt động liên quan tới gửi đi."
+    },
+    {
+     "id": "t2-q9",
+     "q": "Bạn Hùng gọi điện báo cho cả nhóm lịch họp nhóm. Việc gọi điện là hoạt động:",
+     "options": [
+      "Lưu trữ thông tin",
+      "Truyền thông tin",
+      "Thu nhận thông tin",
+      "Xử lí thông tin"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Gọi điện báo tin cho bạn là hoạt động gì.\nDấu hiệu nhận biết: thông tin đi từ Hùng sang người khác.\nCách nghĩ: khi gọi điện, thông tin đi theo hướng nào: từ bên ngoài vào Hùng hay từ Hùng tới người khác? Hoạt động nào có hướng đó?\nTự kiểm tra: Hùng có đang ghi chép lại lịch họp không? Nếu không, loại hoạt động liên quan tới ghi lại."
+    },
+    {
+     "id": "t2-q10",
+     "q": "Thủ môn nhìn thấy quả bóng bay tới, phán đoán hướng bóng rồi lao người bắt bóng. Việc \"phán đoán hướng bóng\" thuộc hoạt động:",
+     "options": [
+      "Thu nhận thông tin",
+      "Lưu trữ thông tin",
+      "Truyền thông tin",
+      "Xử lí thông tin"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? \"Phán đoán\" là hoạt động gì.\nDấu hiệu nhận biết: phán đoán diễn ra trong đầu, sau khi mắt đã nhìn thấy bóng.\nCách nghĩ: chia tình huống thành 3 việc: nhìn thấy bóng – phán đoán – lao người bắt. Việc ở giữa do bộ phận nào của cơ thể làm, và bộ phận đó làm hoạt động gì?\nTự kiểm tra: phán đoán có phải là ghi chép lại để dùng về sau không? Loại hoạt động đó."
+    },
+    {
+     "id": "t2-q11",
+     "q": "Thiết bị nào dùng để lưu trữ dữ liệu?",
+     "options": [
+      "Loa",
+      "Ổ đĩa cứng",
+      "Micro",
+      "Bàn phím"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thiết bị giữ lại dữ liệu để dùng sau.\nDấu hiệu nhận biết: tắt máy rồi bật lại, dữ liệu vẫn còn nằm trong thiết bị này.\nCách nghĩ: ảnh, bài làm, trò chơi trong máy tính được cất ở đâu?\nTự kiểm tra: loa và micro chỉ phát/thu âm thanh tức thời, không giữ lại tệp."
+    },
+    {
+     "id": "t2-q12",
+     "q": "Máy quét (scanner) là thiết bị:",
+     "options": [
+      "Thiết bị ra",
+      "Thiết bị lưu trữ",
+      "Thiết bị vào",
+      "Bộ xử lí"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Máy quét thuộc nhóm thiết bị nào.\nDấu hiệu nhận biết: máy quét chụp lại trang giấy và đưa hình đó vào máy tính.\nCách nghĩ: thông tin đi theo chiều nào: từ tờ giấy vào máy hay từ máy ra tờ giấy?\nTự kiểm tra: đừng nhầm với máy in – máy in thì thông tin đi theo chiều ngược lại."
+    },
+    {
+     "id": "t2-q13",
+     "q": "Ưu điểm nào sau đây KHÔNG phải của máy tính?",
+     "options": [
+      "Tính toán nhanh",
+      "Lưu trữ được nhiều dữ liệu",
+      "Làm việc bền bỉ",
+      "Tự suy nghĩ và có cảm xúc như con người"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm điều máy tính KHÔNG làm được.\nDấu hiệu nhận biết: chữ \"KHÔNG\" – ba lựa chọn là ưu điểm thật của máy tính.\nCách nghĩ: máy tính làm việc theo lệnh của ai? Máy tính có biết vui, buồn không?\nTự kiểm tra: đọc lại phần \"Máy tính – công cụ hiệu quả để xử lí thông tin\" trong bài, cả phần ưu điểm lẫn phần \"Tuy vậy\" ở cuối."
+    },
+    {
+     "id": "t2-q14",
+     "q": "Em gõ phép tính 125 × 8 vào máy tính và thấy kết quả hiện trên màn hình. Thứ tự đúng của quá trình là:",
+     "options": [
+      "Màn hình -> bộ xử lí -> bàn phím",
+      "Bàn phím -> bộ xử lí -> màn hình",
+      "Bộ xử lí -> bàn phím -> màn hình",
+      "Bàn phím -> màn hình -> bộ xử lí"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thông tin đi qua các bộ phận theo thứ tự nào.\nDấu hiệu nhận biết: quá trình chung là: thu nhận -> xử lí -> đưa ra.\nCách nghĩ: con nhập phép tính bằng gì trước tiên? Ai tính ra kết quả? Kết quả hiện ra ở đâu cuối cùng?\nTự kiểm tra: kết quả chỉ hiện được sau khi đã được tính – xem trong lựa chọn của con, bước tính có đứng trước bước hiện kết quả không."
+    },
+    {
+     "id": "t2-q15",
+     "q": "Thiết bị nào vừa là thiết bị vào vừa là thiết bị ra?",
+     "options": [
+      "Màn hình cảm ứng",
+      "Loa",
+      "Bàn phím",
+      "Máy in"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thiết bị làm được cả hai chiều: nhận lệnh và hiển thị kết quả.\nDấu hiệu nhận biết: con vừa \"chạm\" vào nó để ra lệnh, vừa \"xem\" kết quả trên nó.\nCách nghĩ: trên điện thoại, con chạm vào đâu để mở ứng dụng và cũng nhìn vào đâu để xem?\nTự kiểm tra: loa chỉ phát tiếng ra, không nhận lệnh từ con."
+    },
+    {
+     "id": "t2-q16",
+     "q": "Micro được dùng để:",
+     "options": [
+      "Phát âm thanh ra ngoài",
+      "In tài liệu",
+      "Thu âm thanh vào máy tính",
+      "Hiển thị hình ảnh"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Công dụng của micro.\nDấu hiệu nhận biết: micro thường được dùng khi hát karaoke, gọi điện hay thu âm trên máy tính.\nCách nghĩ: khi hát karaoke, con nói vào micro hay nghe từ micro? Âm thanh đi vào hay đi ra?\nTự kiểm tra: đừng nhầm micro với loa – hai thiết bị này làm việc ngược chiều nhau."
+    },
+    {
+     "id": "t2-q17",
+     "q": "Cô giáo nhập điểm của cả lớp vào máy tính, máy tính tính điểm trung bình và xếp loại cho từng bạn. Điểm trung bình và xếp loại là:",
+     "options": [
+      "Dữ liệu vào",
+      "Thông tin thu được sau khi xử lí",
+      "Thiết bị ra",
+      "Vật mang tin"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Kết quả máy tính tính ra gọi là gì.\nDấu hiệu nhận biết: có hai thứ: điểm từng bài (nhập vào) và kết quả tính được (đưa ra).\nCách nghĩ: điểm từng bài là cái được nhập vào ban đầu. Còn cái có được sau khi máy tính toán, giúp cô biết bạn nào học tốt, là gì?\nTự kiểm tra: thay lựa chọn của con vào câu: \"Nhờ có ... mà cô biết bạn nào học tốt\" – câu có hợp lí không?"
+    },
+    {
+     "id": "t2-q18",
+     "q": "Hoạt động \"thu nhận thông tin\" ở máy tính do bộ phận nào đảm nhiệm?",
+     "options": [
+      "Thiết bị vào",
+      "Thiết bị ra",
+      "Bộ xử lí",
+      "Bộ nhớ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bộ phận máy tính tương ứng với việc \"thu nhận\".\nDấu hiệu nhận biết: ở con người, thu nhận là việc của các giác quan.\nCách nghĩ: nhớ ví dụ: con gõ phép tính bằng bàn phím, nói vào micro. Ở máy tính, những thiết bị làm việc giống mắt, tai như vậy được xếp vào nhóm nào?\nTự kiểm tra: bộ xử lí làm việc tính toán – đó là một hoạt động khác, không phải thu nhận."
+    },
+    {
+     "id": "t2-q19",
+     "q": "Hoạt động \"lưu trữ thông tin\" ở máy tính do bộ phận nào đảm nhiệm?",
+     "options": [
+      "Bàn phím",
+      "Loa",
+      "Bộ nhớ, ổ đĩa cứng, USB",
+      "Màn hình"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Bộ phận giữ lại dữ liệu trong máy tính.\nDấu hiệu nhận biết: lưu trữ là cất giữ để dùng sau.\nCách nghĩ: khi con lưu một bài vẽ, bài vẽ đó nằm ở đâu để lần sau mở lại được?\nTự kiểm tra: màn hình chỉ hiển thị trong lúc máy bật, tắt đi là mất hình – màn hình có giữ lại được tệp không?"
+    },
+    {
+     "id": "t2-q20",
+     "q": "Trong buổi học, em nghe cô giảng, hiểu bài, ghi vào vở rồi về giảng lại cho em trai. Việc \"giảng lại cho em trai\" là:",
+     "options": [
+      "Thu nhận thông tin",
+      "Xử lí thông tin",
+      "Lưu trữ thông tin",
+      "Truyền thông tin"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Giảng lại cho người khác là hoạt động gì.\nDấu hiệu nhận biết: thông tin đi từ con sang em trai.\nCách nghĩ: hãy gán từng việc: nghe cô giảng – ?, hiểu bài – ?, ghi vào vở – ?, giảng lại – ?\nTự kiểm tra: hoạt động con chọn có phải là chia sẻ cho người khác không?"
+    },
+    {
+     "id": "t2-q21",
+     "q": "Tai nghe là thiết bị:",
+     "options": [
+      "Thiết bị ra",
+      "Thiết bị vào",
+      "Bộ xử lí",
+      "Thiết bị lưu trữ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tai nghe thuộc loại thiết bị nào.\nDấu hiệu nhận biết: tai nghe phát âm thanh cho con nghe.\nCách nghĩ: âm thanh đi từ máy ra tai con, hay từ miệng con vào máy?\nTự kiểm tra: nếu tai nghe có kèm micro thì phần micro mới thu tiếng – nhưng đề chỉ hỏi phần tai nghe."
+    },
+    {
+     "id": "t2-q22",
+     "q": "Vì sao nói máy tính là công cụ hiệu quả để xử lí thông tin?",
+     "options": [
+      "Vì máy tính có nhiều màu sắc đẹp",
+      "Vì máy tính tính toán nhanh, chính xác, lưu trữ nhiều và làm việc bền bỉ",
+      "Vì máy tính không cần điện",
+      "Vì máy tính tự quyết định mọi việc thay con người"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lí do máy tính giúp xử lí thông tin tốt.\nDấu hiệu nhận biết: nhớ phần ưu điểm của máy tính trong bài.\nCách nghĩ: so sánh tính tổng điểm 1000 bạn bằng tay và bằng máy: máy hơn người ở những điểm nào?\nTự kiểm tra: máy tính có tự quyết định mọi việc thay con người không? Đọc lại phần \"Tuy vậy\" ở cuối bài."
+    },
+    {
+     "id": "t2-q23",
+     "q": "Ứng dụng bản đồ nhận vị trí của em và nơi cần đến, rồi chỉ ra đường đi ngắn nhất. Việc \"tìm đường đi ngắn nhất\" là hoạt động:",
+     "options": [
+      "Lưu trữ thông tin",
+      "Thu nhận thông tin",
+      "Xử lí thông tin",
+      "Truyền thông tin"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Việc tìm ra đường ngắn nhất thuộc hoạt động nào.\nDấu hiệu nhận biết: ứng dụng phải so sánh nhiều con đường, tính toán độ dài.\nCách nghĩ: nhận vị trí là bước đầu; tính toán, so sánh để ra kết quả là bước gì?\nTự kiểm tra: ở con người, việc tương tự do bộ não làm – bộ não làm hoạt động nào?"
+    },
+    {
+     "id": "t2-q24",
+     "q": "Em muốn đưa một bức tranh vẽ tay trên giấy vào máy tính để gửi cho bạn. Em nên dùng thiết bị nào?",
+     "options": [
+      "Máy in",
+      "Máy quét",
+      "Loa",
+      "Tai nghe"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thiết bị đưa hình trên giấy vào máy tính.\nDấu hiệu nhận biết: cần một thiết bị vào có thể \"chụp\" lại trang giấy.\nCách nghĩ: chiều đi của bức tranh là từ giấy vào máy. Thiết bị nào làm việc theo chiều đó?\nTự kiểm tra: máy in làm việc theo chiều ngược lại (từ máy ra giấy) – đừng nhầm."
+    },
+    {
+     "id": "t2-q25",
+     "q": "Phát biểu nào đúng?",
+     "options": [
+      "Máy tính có thể làm việc mà không cần ai ra lệnh hay lập trình",
+      "Máy tính chỉ dùng để chơi trò chơi",
+      "Máy tính làm việc theo lệnh của con người",
+      "Máy tính có cảm xúc như con người"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm câu đúng về máy tính.\nDấu hiệu nhận biết: nhớ ý cuối của bài: máy tính có ưu điểm nhưng cũng có giới hạn.\nCách nghĩ: nhớ ý cuối bài: máy tính nhanh, chính xác nhưng vẫn có những điều không tự làm được. Đó là những điều gì?\nTự kiểm tra: máy tính dùng để làm nhiều việc (học tập, làm việc, giải trí) – xem lại lựa chọn có chữ \"chỉ\"."
+    },
+    {
+     "id": "t2-q26",
+     "q": "Chiếc loa máy tính tương ứng với bộ phận nào của con người khi truyền thông tin?",
+     "options": [
+      "Cái miệng (nói ra)",
+      "Đôi tai (nghe)",
+      "Bộ não (suy nghĩ)",
+      "Đôi mắt (nhìn)"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh loa với một bộ phận trên cơ thể người.\nDấu hiệu nhận biết: loa là thiết bị ra, phát ra âm thanh.\nCách nghĩ: ở con người, bộ phận nào phát ra âm thanh để người khác nghe?\nTự kiểm tra: tai thì thu âm thanh vào – tai giống micro hơn hay giống loa hơn?"
+    },
+    {
+     "id": "t2-q27",
+     "q": "Camera giám sát ở cổng trường ghi hình người ra vào và lưu lại suốt ngày đêm. Ưu điểm nào của máy móc được thể hiện rõ nhất?",
+     "options": [
+      "Có cảm xúc",
+      "Biết tự sửa chữa",
+      "Không cần điện",
+      "Làm việc bền bỉ, không mệt mỏi"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ưu điểm nào nổi bật trong tình huống camera.\nDấu hiệu nhận biết: \"suốt ngày đêm\".\nCách nghĩ: một người bảo vệ có thể đứng nhìn cổng 24 giờ liền không nghỉ không? Máy thì sao?\nTự kiểm tra: camera có biết buồn, vui như người không? Loại lựa chọn đó."
+    },
+    {
+     "id": "t2-q28",
+     "q": "Trong các nhóm sau, nhóm nào gồm TOÀN thiết bị vào?",
+     "options": [
+      "Bàn phím, chuột, micro",
+      "Màn hình, loa, máy in",
+      "Bàn phím, loa, máy in",
+      "Chuột, màn hình, tai nghe"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhóm mà cả ba thiết bị đều đưa thông tin vào máy.\nDấu hiệu nhận biết: chữ \"TOÀN\" – chỉ cần một thiết bị sai là cả nhóm sai.\nCách nghĩ: kiểm tra từng thiết bị trong mỗi nhóm: con dùng nó để \"đưa vào\" hay để \"nhận ra\"?\nTự kiểm tra: với nhóm con chọn, đọc lại cả ba thiết bị một lần nữa, chắc chắn không có thiết bị nào phát tiếng hoặc hiện hình ra."
+    },
+    {
+     "id": "t2-q29",
+     "q": "Em chụp ảnh bằng điện thoại rồi gửi ảnh qua Zalo cho mẹ. Việc \"gửi ảnh cho mẹ\" thuộc hoạt động:",
+     "options": [
+      "Thu nhận thông tin",
+      "Lưu trữ thông tin",
+      "Xử lí thông tin",
+      "Truyền thông tin"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Gửi ảnh cho mẹ là hoạt động gì.\nDấu hiệu nhận biết: thông tin đi từ máy của con sang máy của mẹ.\nCách nghĩ: chụp ảnh là bước nào? Ảnh nằm trong máy là bước nào? Còn chuyển cho người khác là bước nào?\nTự kiểm tra: hoạt động con chọn có liên quan đến việc chia sẻ đi xa không?"
+    },
+    {
+     "id": "t2-q30",
+     "q": "Màn hình máy tính có chức năng chính là:",
+     "options": [
+      "Nhập chữ vào máy",
+      "Lưu trữ tệp",
+      "Thu âm thanh",
+      "Hiển thị thông tin cho người dùng xem"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Màn hình dùng để làm gì.\nDấu hiệu nhận biết: màn hình thuộc nhóm thiết bị nào đã học: vào, ra hay lưu trữ?\nCách nghĩ: khi con nhìn vào màn hình, thông tin đi từ máy tới con hay từ con vào máy?\nTự kiểm tra: nhập chữ là việc của bàn phím – đó là chiều vào, không phải việc của màn hình."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Bài 3. Thông tin trong máy tính",
+   "theory": {
+    "intro": "Bài này con học cách máy tính biểu diễn thông tin bằng hai kí hiệu 0 và 1 (bit), các đơn vị đo dung lượng thông tin như byte, KB, MB, GB, TB và cách đổi giữa chúng. Con cũng biết dung lượng của một số thiết bị lưu trữ thường gặp.",
+    "sections": [
+     {
+      "heading": "1. Biểu diễn thông tin bằng dãy bit",
+      "content": "Để máy tính xử lí được, thông tin (chữ, số, hình ảnh, âm thanh) phải được chuyển thành dãy bit, tức là dãy chỉ gồm hai kí hiệu 0 và 1.\nBit là đơn vị nhỏ nhất để biểu diễn và lưu trữ thông tin. Mỗi bit chỉ nhận một trong hai giá trị: 0 hoặc 1.\nViệc chuyển thông tin thành dãy bit gọi là mã hoá thông tin. Có thể hiểu 0 và 1 giống như bóng đèn tắt và bật.\nVới 1 bit có 2 trạng thái; 2 bit có 4 cách sắp xếp (00, 01, 10, 11); 3 bit có 8 cách. Cứ thêm 1 bit thì số cách sắp xếp nhân đôi.",
+      "examples": [
+       "Chữ A trong máy tính được mã hoá thành dãy 8 bit: 01000001.",
+       "Dùng 2 bóng đèn (bật = 1, tắt = 0) có thể tạo ra 4 tín hiệu khác nhau: 00, 01, 10, 11."
+      ]
+     },
+     {
+      "heading": "2. Byte và các đơn vị đo dung lượng thông tin",
+      "content": "Byte (viết tắt B) là đơn vị đo gồm 8 bit: 1 B = 8 bit.\nCác đơn vị lớn hơn (theo sách giáo khoa, mỗi đơn vị gấp 1024 lần đơn vị liền trước):\n- 1 KB (ki-lô-bai) = 1024 B\n- 1 MB (mê-ga-bai) = 1024 KB\n- 1 GB (gi-ga-bai) = 1024 MB\n- 1 TB (tê-ra-bai) = 1024 GB\nVì 1024 gần bằng 1000, người ta thường nói gần đúng: 1 KB khoảng một nghìn byte, 1 MB khoảng một triệu byte, 1 GB khoảng một tỉ byte.\nThứ tự từ nhỏ đến lớn: bit < B < KB < MB < GB < TB.",
+      "examples": [
+       "2 KB = 2 × 1024 B = 2048 B.",
+       "4 B = 4 × 8 bit = 32 bit.",
+       "3 GB = 3 × 1024 MB = 3072 MB.",
+       "1 MB = 1024 KB = 1024 × 1024 B = 1 048 576 B."
+      ]
+     },
+     {
+      "heading": "3. Cách đổi đơn vị",
+      "content": "Đổi từ đơn vị lớn sang đơn vị nhỏ hơn liền kề: nhân với 1024 (riêng byte sang bit thì nhân với 8).\nĐổi từ đơn vị nhỏ sang đơn vị lớn hơn liền kề: chia cho 1024 (riêng bit sang byte thì chia cho 8).\nMẹo: đi xuống bậc nhỏ hơn thì số lớn lên; đi lên bậc lớn hơn thì số nhỏ đi.",
+      "examples": [
+       "5120 KB = 5120 : 1024 MB = 5 MB.",
+       "40 bit = 40 : 8 B = 5 B.",
+       "Một thẻ nhớ 2 GB chứa được bao nhiêu tệp ảnh 2 MB? 2 GB = 2048 MB; 2048 : 2 = 1024 tệp."
+      ]
+     },
+     {
+      "heading": "4. Dung lượng thiết bị lưu trữ",
+      "content": "Dung lượng nhớ cho biết thiết bị lưu được nhiều hay ít dữ liệu.\nMột số thiết bị lưu trữ: đĩa CD (khoảng 700 MB), USB và thẻ nhớ (thường vài GB đến vài trăm GB), ổ đĩa cứng (vài trăm GB đến vài TB).\nTệp văn bản thường chỉ vài chục KB; ảnh chụp thường vài MB; video có thể tới hàng trăm MB hoặc vài GB.\nKhi chọn thiết bị để lưu, cần so sánh dung lượng còn trống với dung lượng các tệp cần lưu (đổi về cùng đơn vị).",
+      "examples": [
+       "USB 8 GB có dung lượng lớn hơn đĩa CD 700 MB vì 8 GB = 8192 MB."
+      ]
+     }
+    ],
+    "memorize": [
+     "Thông tin trong máy tính được biểu diễn bằng dãy bit gồm hai kí hiệu 0 và 1.",
+     "Bit là đơn vị nhỏ nhất để đo lượng thông tin.",
+     "1 byte (B) = 8 bit.",
+     "1 KB = 1024 B; 1 MB = 1024 KB; 1 GB = 1024 MB; 1 TB = 1024 GB.",
+     "Đổi từ lớn sang nhỏ: nhân; từ nhỏ sang lớn: chia.",
+     "Thứ tự tăng dần: bit, B, KB, MB, GB, TB."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t3-q1",
+     "q": "Trong máy tính, thông tin được biểu diễn bằng dãy bit gồm những kí hiệu nào?",
+     "options": [
+      "0 và 1",
+      "1 và 2",
+      "Dấu cộng (+) và dấu trừ (−)",
+      "Các chữ số từ 0 đến 9"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Những kí hiệu tạo nên một dãy bit.\nDấu hiệu nhận biết: mỗi bit chỉ có hai trạng thái, giống bóng đèn tắt và bật.\nCách nghĩ: trong ví dụ bóng đèn, trạng thái \"tắt\" và \"bật\" được kí hiệu bằng hai chữ số nào?\nTự kiểm tra: một bit chỉ có đúng hai giá trị – lựa chọn có mười giá trị chắc chắn không phải."
+    },
+    {
+     "id": "t3-q2",
+     "q": "Đơn vị nhỏ nhất dùng để đo lượng thông tin là:",
+     "options": [
+      "Byte",
+      "Bit",
+      "KB",
+      "MB"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đơn vị bé nhất trong các đơn vị đo thông tin.\nDấu hiệu nhận biết: nhớ thứ tự từ nhỏ đến lớn của các đơn vị.\nCách nghĩ: một byte được tạo bởi mấy phần nhỏ hơn? Phần nhỏ đó có tên là gì?\nTự kiểm tra: đơn vị con chọn có thể chia nhỏ hơn nữa không? Nếu còn chia được thì chưa phải nhỏ nhất."
+    },
+    {
+     "id": "t3-q3",
+     "q": "1 byte bằng bao nhiêu bit?",
+     "options": [
+      "2 bit",
+      "10 bit",
+      "8 bit",
+      "1024 bit"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số bit trong một byte.\nDấu hiệu nhận biết: nhớ ví dụ chữ A được mã hoá thành 01000001.\nCách nghĩ: con đếm xem dãy 01000001 có bao nhiêu chữ số 0 và 1 – đó chính là một byte.\nTự kiểm tra: 1024 là số dùng khi đổi giữa các đơn vị lớn (KB, MB...), không phải giữa byte và bit."
+    },
+    {
+     "id": "t3-q4",
+     "q": "1 KB bằng bao nhiêu byte (theo sách giáo khoa)?",
+     "options": [
+      "100 B",
+      "1000 B",
+      "8 B",
+      "1024 B"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số byte trong một KB theo cách tính của sách.\nDấu hiệu nhận biết: các đơn vị B, KB, MB, GB, TB, mỗi đơn vị gấp đơn vị liền trước bằng một số là lũy thừa của 2 (2 nhân với chính nó nhiều lần).\nCách nghĩ: nhân 2 liên tiếp: 2, 4, 8, 16, 32, 64, 128, 256, 512, ... số tiếp theo là bao nhiêu? Số đó gần một nghìn.\nTự kiểm tra: số gần đúng \"khoảng một nghìn\" chỉ là cách nói nhanh, không phải con số chính xác trong sách."
+    },
+    {
+     "id": "t3-q5",
+     "q": "Sắp xếp các đơn vị sau theo thứ tự từ nhỏ đến lớn:",
+     "options": [
+      "KB, MB, GB, TB",
+      "MB, KB, GB, TB",
+      "TB, GB, MB, KB",
+      "KB, GB, MB, TB"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thứ tự tăng dần của các đơn vị.\nDấu hiệu nhận biết: chữ cái đầu K (ki-lô), M (mê-ga), G (gi-ga), T (tê-ra) chỉ độ lớn tăng dần.\nCách nghĩ: nhớ \"1 MB = 1024 KB\" -> đơn vị nào lớn hơn? \"1 GB = 1024 MB\" -> đơn vị nào lớn hơn?\nTự kiểm tra: đọc dãy con chọn, mỗi đơn vị đứng sau phải lớn hơn đơn vị đứng trước."
+    },
+    {
+     "id": "t3-q6",
+     "q": "1 GB bằng bao nhiêu MB?",
+     "options": [
+      "1000 MB",
+      "1024 MB",
+      "8 MB",
+      "100 MB"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đổi một GB ra MB.\nDấu hiệu nhận biết: GB và MB là hai đơn vị liền kề nhau.\nCách nghĩ: giữa hai đơn vị liền kề (từ KB trở lên), sách dùng hệ số nào? Hệ số đó giống như khi đổi KB ra B.\nTự kiểm tra: con số \"khoảng một nghìn\" chỉ là gần đúng; sách giáo khoa dùng con số chính xác."
+    },
+    {
+     "id": "t3-q7",
+     "q": "4 byte bằng bao nhiêu bit?",
+     "options": [
+      "12 bit",
+      "4096 bit",
+      "32 bit",
+      "16 bit"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đổi byte ra bit.\nDấu hiệu nhận biết: đổi từ đơn vị lớn (byte) sang đơn vị nhỏ (bit) -> làm phép nhân.\nCách nghĩ: 1 byte có mấy bit? Có 4 byte thì lấy số bit của một byte nhân với mấy?\nTự kiểm tra: chia ngược kết quả cho số bit của 1 byte, phải được lại 4."
+    },
+    {
+     "id": "t3-q8",
+     "q": "2 KB bằng bao nhiêu byte?",
+     "options": [
+      "2000 B",
+      "2048 B",
+      "1024 B",
+      "16 B"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đổi KB ra byte.\nDấu hiệu nhận biết: đổi từ KB xuống B là đi xuống một bậc -> nhân.\nCách nghĩ: 1 KB bằng bao nhiêu byte theo sách? Có 2 KB thì nhân số đó với 2.\nTự kiểm tra: kết quả phải lớn hơn số byte của 1 KB vì 2 KB nhiều hơn 1 KB."
+    },
+    {
+     "id": "t3-q9",
+     "q": "40 bit bằng bao nhiêu byte?",
+     "options": [
+      "5 B",
+      "320 B",
+      "8 B",
+      "4 B"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đổi bit ra byte.\nDấu hiệu nhận biết: đổi từ đơn vị nhỏ (bit) lên đơn vị lớn (byte) -> làm phép chia.\nCách nghĩ: cứ mấy bit thì gom được 1 byte? Lấy 40 chia cho số đó.\nTự kiểm tra: lấy kết quả nhân ngược lại với số bit trong 1 byte, phải được 40. Đi lên bậc lớn hơn thì con số phải nhỏ đi."
+    },
+    {
+     "id": "t3-q10",
+     "q": "3 GB bằng bao nhiêu MB?",
+     "options": [
+      "3000 MB",
+      "3024 MB",
+      "3072 MB",
+      "1027 MB"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đổi GB ra MB.\nDấu hiệu nhận biết: GB lớn hơn MB một bậc -> nhân.\nCách nghĩ: 1 GB bằng bao nhiêu MB? Nhân số đó với 3. (Ví dụ mẫu: 2 GB = 2 × 1024 MB.)\nTự kiểm tra: không được cộng 3 với hệ số – đổi đơn vị là phép nhân, không phải phép cộng."
+    },
+    {
+     "id": "t3-q11",
+     "q": "5120 KB bằng bao nhiêu MB?",
+     "options": [
+      "5 MB",
+      "50 MB",
+      "512 MB",
+      "5,12 MB"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đổi KB lên MB.\nDấu hiệu nhận biết: đi từ đơn vị nhỏ lên đơn vị lớn -> chia.\nCách nghĩ: 1 MB = 1024 KB. Lấy 5120 chia cho 1024. Nếu thấy khó, thử nhân 1024 lần lượt với 2, 3, 4... cho tới khi được đúng 5120.\nTự kiểm tra: nhân kết quả với 1024, phải được đúng 5120. Đừng chia cho 1000 vì sách dùng 1024."
+    },
+    {
+     "id": "t3-q12",
+     "q": "Việc chuyển thông tin (chữ, hình, âm thanh) thành dãy bit để máy tính xử lí được gọi là:",
+     "options": [
+      "In thông tin",
+      "Xoá thông tin",
+      "Mã hoá thông tin",
+      "Tìm kiếm thông tin"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tên gọi của việc đổi thông tin thành dãy 0 và 1.\nDấu hiệu nhận biết: đổi chữ, hình, âm thanh thành một dãy kí hiệu mà máy hiểu được – giống trò chơi viết thư bằng kí hiệu bí mật.\nCách nghĩ: trong trò chơi đó, việc đổi chữ thường sang kí hiệu bí mật được gọi là gì? Máy tính cũng làm việc tương tự, chỉ khác là dùng 0 và 1.\nTự kiểm tra: việc này không làm mất thông tin – loại lựa chọn làm mất thông tin."
+    },
+    {
+     "id": "t3-q13",
+     "q": "Dùng 2 bóng đèn, mỗi bóng có hai trạng thái bật (1) hoặc tắt (0), có thể tạo ra bao nhiêu tín hiệu khác nhau?",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đếm số cách bật/tắt khác nhau của hai bóng.\nDấu hiệu nhận biết: mỗi bóng có 2 trạng thái; ghép trạng thái của bóng thứ nhất với bóng thứ hai.\nCách nghĩ: con liệt kê lần lượt: bóng 1 tắt – bóng 2 tắt, bóng 1 tắt – bóng 2 bật, ... rồi đếm xem được bao nhiêu cách.\nTự kiểm tra: đừng quên trường hợp cả hai bóng cùng tắt và cả hai cùng bật."
+    },
+    {
+     "id": "t3-q14",
+     "q": "Dùng 3 bit thì biểu diễn được bao nhiêu trạng thái khác nhau?",
+     "options": [
+      "3",
+      "6",
+      "9",
+      "8"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số dãy khác nhau có thể tạo bằng 3 bit.\nDấu hiệu nhận biết: cứ thêm 1 bit thì số cách sắp xếp nhân đôi.\nCách nghĩ: 1 bit có 2 trạng thái, 2 bit có 4 trạng thái. Thêm 1 bit nữa thì nhân đôi số 4.\nTự kiểm tra: con có thể liệt kê: 000, 001, 010, ... đến 111 rồi đếm."
+    },
+    {
+     "id": "t3-q15",
+     "q": "1 TB bằng:",
+     "options": [
+      "1024 MB",
+      "1024 GB",
+      "1000 KB",
+      "8 GB"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? TB bằng bao nhiêu đơn vị nhỏ hơn liền kề.\nDấu hiệu nhận biết: thứ tự: KB, MB, GB, TB.\nCách nghĩ: đơn vị đứng ngay trước TB là đơn vị nào? Giữa hai đơn vị liền kề, hệ số là bao nhiêu?\nTự kiểm tra: kiểm tra cả con số và tên đơn vị trong lựa chọn: đơn vị có đúng là đơn vị liền trước TB không?"
+    },
+    {
+     "id": "t3-q16",
+     "q": "Thiết bị nào thường có dung lượng lớn nhất?",
+     "options": [
+      "Đĩa CD (khoảng 700 MB)",
+      "Thẻ nhớ 16 GB",
+      "Ổ đĩa cứng 2 TB",
+      "USB 32 GB"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? So sánh dung lượng các thiết bị.\nDấu hiệu nhận biết: các con số đi kèm các đơn vị khác nhau – phải nhìn cả đơn vị.\nCách nghĩ: xếp các đơn vị MB, GB, TB từ nhỏ đến lớn. Đơn vị nào lớn nhất? Một đơn vị của nó gấp bao nhiêu lần GB?\nTự kiểm tra: đừng chỉ so con số (700 lớn hơn 32) mà quên đơn vị."
+    },
+    {
+     "id": "t3-q17",
+     "q": "So sánh nào đúng?",
+     "options": [
+      "1 MB < 1000 B",
+      "1 KB > 1 MB",
+      "1 GB < 1 MB",
+      "1 GB > 1000 KB"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm phép so sánh đúng giữa các đơn vị.\nDấu hiệu nhận biết: nhớ thứ tự bit < B < KB < MB < GB < TB.\nCách nghĩ: với mỗi phép so sánh, xác định đơn vị nào lớn hơn rồi xem dấu có đúng chiều không. 1 GB bằng khoảng bao nhiêu KB?\nTự kiểm tra: đơn vị lớn hơn thì dù chỉ là \"1\" cũng nhiều hơn rất nhiều đơn vị nhỏ."
+    },
+    {
+     "id": "t3-q18",
+     "q": "Một thẻ nhớ 1 GB chứa được tối đa bao nhiêu bức ảnh, nếu mỗi ảnh có dung lượng đúng 2 MB (tính theo 1 GB = 1024 MB)?",
+     "options": [
+      "512 bức",
+      "500 bức",
+      "2048 bức",
+      "1024 bức"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số ảnh 2 MB vừa trong thẻ nhớ 1 GB.\nDấu hiệu nhận biết: hai đơn vị khác nhau (GB và MB) -> phải đổi về cùng một đơn vị trước.\nCách nghĩ: đổi 1 GB ra MB. Sau đó, mỗi ảnh chiếm 2 MB thì lấy tổng số MB chia cho 2.\nTự kiểm tra: nhân số ảnh con tìm được với 2 MB, phải được đúng số MB của thẻ."
+    },
+    {
+     "id": "t3-q19",
+     "q": "Tệp nào sau đây có dung lượng lớn nhất?",
+     "options": [
+      "Tệp văn bản 50 KB",
+      "Tệp ảnh 3 MB",
+      "Tệp nhạc 5 MB",
+      "Tệp video 1 GB"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tệp nào chiếm nhiều chỗ nhất.\nDấu hiệu nhận biết: các tệp ghi bằng KB, MB, GB – so đơn vị trước, rồi mới so con số.\nCách nghĩ: đơn vị nào lớn nhất trong ba đơn vị KB, MB, GB? Tệp ghi bằng đơn vị đó có con số bao nhiêu?\nTự kiểm tra: 50 là con số lớn nhất nhưng đi với đơn vị nhỏ nhất – đừng bị con số đánh lừa."
+    },
+    {
+     "id": "t3-q20",
+     "q": "Phát biểu nào đúng về bit?",
+     "options": [
+      "Mỗi bit có thể nhận 10 giá trị khác nhau",
+      "Bit là đơn vị lớn hơn byte",
+      "Mỗi bit chỉ nhận một trong hai giá trị 0 hoặc 1",
+      "Bit chỉ dùng để biểu diễn chữ cái"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm câu đúng về bit.\nDấu hiệu nhận biết: bit là đơn vị nhỏ nhất, gắn với ví dụ bóng đèn tắt/bật.\nCách nghĩ: đọc từng câu và đối chiếu với phần ghi nhớ về bit. Câu nào nói khác với bài học thì loại.\nTự kiểm tra: nhớ ví dụ bóng đèn: mỗi bóng có mấy trạng thái? Câu con chọn có khớp với ví dụ đó không?"
+    },
+    {
+     "id": "t3-q21",
+     "q": "Vì sao máy tính cần biểu diễn thông tin dưới dạng dãy bit?",
+     "options": [
+      "Vì máy tính chỉ xử lí được dữ liệu ở dạng dãy bit",
+      "Vì dãy bit đẹp hơn chữ viết",
+      "Vì con người chỉ đọc được dãy bit",
+      "Vì dãy bit không chiếm chỗ lưu trữ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lí do phải mã hoá thông tin thành 0 và 1.\nDấu hiệu nhận biết: máy tính là máy điện tử, hoạt động với hai trạng thái có điện/không có điện.\nCách nghĩ: máy tính có \"hiểu\" trực tiếp chữ viết, hình vẽ như con người không? Muốn máy làm việc được, thông tin phải ở dạng nào?\nTự kiểm tra: con người có dễ đọc dãy 01000001 không? Loại lựa chọn nói ngược điều đó."
+    },
+    {
+     "id": "t3-q22",
+     "q": "2048 MB bằng bao nhiêu GB?",
+     "options": [
+      "2 GB",
+      "20 GB",
+      "2,048 GB",
+      "204 GB"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đổi MB lên GB.\nDấu hiệu nhận biết: từ MB lên GB là lên một bậc -> chia.\nCách nghĩ: 1 GB = 1024 MB. Lấy 2048 chia cho 1024 được mấy?\nTự kiểm tra: nhân kết quả với 1024 phải được 2048. Không chia cho 1000 vì sách dùng 1024."
+    },
+    {
+     "id": "t3-q23",
+     "q": "Bạn Lan có USB còn trống 1 GB. Lan muốn chép 3 tệp video, mỗi tệp 400 MB. Nhận xét nào đúng?",
+     "options": [
+      "Chép được cả 3 tệp vì 3 tệp nhỏ hơn 1 GB",
+      "Không chép được cả 3 tệp vì tổng dung lượng lớn hơn chỗ trống",
+      "Chép được vì MB lớn hơn GB",
+      "Không chép được tệp nào"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ba tệp có vừa chỗ trống của USB không.\nDấu hiệu nhận biết: đơn vị khác nhau (GB và MB) -> đổi về cùng đơn vị MB.\nCách nghĩ: tính tổng dung lượng 3 tệp (3 × 400 MB). Đổi 1 GB ra MB. So sánh hai số.\nTự kiểm tra: thử từng tệp: chép 1 tệp có vừa không? 2 tệp thì sao? Như vậy có đúng là \"không chép được tệp nào\" không?"
+    },
+    {
+     "id": "t3-q24",
+     "q": "Chữ \"A\" được mã hoá thành dãy bit 01000001. Dãy này chiếm bao nhiêu byte?",
+     "options": [
+      "8 byte",
+      "2 byte",
+      "1 byte",
+      "4 byte"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Một dãy bit cho trước chiếm bao nhiêu byte.\nDấu hiệu nhận biết: đếm số bit trong dãy rồi đổi sang byte.\nCách nghĩ: dãy 01000001 có bao nhiêu chữ số? Mỗi byte gồm mấy bit? Lấy số bit chia cho số bit của một byte.\nTự kiểm tra: đừng nhầm số bit với số byte – kết quả đổi sang byte phải nhỏ hơn số bit."
+    },
+    {
+     "id": "t3-q25",
+     "q": "Một bài hát có dung lượng 4 MB. Dung lượng đó bằng bao nhiêu KB?",
+     "options": [
+      "4000 KB",
+      "32 KB",
+      "1028 KB",
+      "4096 KB"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đổi MB ra KB.\nDấu hiệu nhận biết: từ MB xuống KB là đi xuống một bậc -> làm phép nhân.\nCách nghĩ: 1 MB bằng bao nhiêu KB theo sách? Lấy số đó nhân với 4. Gợi ý tách: 1024 × 4 = 1000 × 4 + 24 × 4.\nTự kiểm tra: 4000 chỉ là kết quả gần đúng khi coi 1 MB khoảng một nghìn KB; đề tính theo sách."
+    },
+    {
+     "id": "t3-q26",
+     "q": "Theo cách nói gần đúng, 1 MB khoảng bao nhiêu byte?",
+     "options": [
+      "Một nghìn byte",
+      "Một triệu byte",
+      "Một tỉ byte",
+      "Một trăm byte"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ước lượng 1 MB ra byte.\nDấu hiệu nhận biết: mỗi bậc đơn vị gấp khoảng một nghìn lần.\nCách nghĩ: 1 KB khoảng một nghìn byte. 1 MB = 1024 KB, tức là khoảng một nghìn lần một nghìn byte. Một nghìn nhân một nghìn là bao nhiêu?\nTự kiểm tra: KB khoảng một nghìn byte, GB khoảng một tỉ byte – MB phải nằm ở giữa hai mức đó."
+    },
+    {
+     "id": "t3-q27",
+     "q": "Một đĩa CD có dung lượng khoảng 700 MB. Một USB 4 GB chứa được nhiều dữ liệu hơn đĩa CD không?",
+     "options": [
+      "Không, vì 700 lớn hơn 4",
+      "Có, vì 4 GB lớn hơn 700 MB",
+      "Bằng nhau",
+      "Không so sánh được vì khác đơn vị"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? So sánh dung lượng USB và đĩa CD.\nDấu hiệu nhận biết: khác đơn vị -> đổi về cùng đơn vị rồi mới so.\nCách nghĩ: đổi 4 GB ra MB (nhân với 1024). So sánh kết quả với 700 MB.\nTự kiểm tra: khác đơn vị vẫn so sánh được, chỉ cần đổi về cùng một đơn vị trước."
+    },
+    {
+     "id": "t3-q28",
+     "q": "Đổi từ đơn vị lớn sang đơn vị nhỏ hơn liền kề (ví dụ từ MB sang KB), ta làm thế nào?",
+     "options": [
+      "Chia cho 1024",
+      "Nhân với 1024",
+      "Cộng thêm 1024",
+      "Trừ đi 1024"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Phép tính dùng khi đổi xuống đơn vị nhỏ hơn.\nDấu hiệu nhận biết: 1 MB chứa nhiều KB bên trong.\nCách nghĩ: có 2 MB thì có bao nhiêu KB – nhiều hơn hay ít hơn con số 2? Muốn con số lớn lên theo bội thì làm phép gì?\nTự kiểm tra: thử với 1 MB: kết quả phải đúng bằng 1024 KB. Phép tính nào cho ra như vậy?"
+    },
+    {
+     "id": "t3-q29",
+     "q": "Dãy nào sau đây có thể là một dãy bit?",
+     "options": [
+      "10110010",
+      "10210010",
+      "ABCD0101",
+      "12345678"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Dãy nào đúng là dãy bit.\nDấu hiệu nhận biết: dãy bit chỉ được dùng hai kí hiệu.\nCách nghĩ: con đọc từng kí hiệu trong mỗi dãy, nếu gặp kí hiệu khác 0 và 1 thì dãy đó không phải dãy bit.\nTự kiểm tra: soát lại dãy con chọn từng kí tự một, không bỏ sót kí tự nào."
+    },
+    {
+     "id": "t3-q30",
+     "q": "Một cuốn truyện điện tử có dung lượng 512 KB. Mẹ có 2 MB chỗ trống trong điện thoại. Mẹ lưu được tối đa bao nhiêu cuốn truyện như vậy?",
+     "options": [
+      "2 cuốn",
+      "8 cuốn",
+      "1 cuốn",
+      "4 cuốn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số cuốn truyện 512 KB vừa với 2 MB.\nDấu hiệu nhận biết: khác đơn vị (MB và KB) -> đổi 2 MB ra KB trước.\nCách nghĩ: 2 MB = 2 × 1024 KB. Sau đó lấy kết quả chia cho 512.\nTự kiểm tra: nhân số cuốn với 512 KB, phải không vượt quá số KB chỗ trống."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Bài 4. Mạng máy tính",
+   "theory": {
+    "intro": "Bài này con học mạng máy tính là gì, mạng máy tính dùng để làm gì, các thành phần của một mạng máy tính và sự khác nhau giữa mạng có dây với mạng không dây.",
+    "sections": [
+     {
+      "heading": "1. Mạng máy tính là gì?",
+      "content": "Mạng máy tính là một nhóm các máy tính và thiết bị được kết nối với nhau để truyền thông tin cho nhau.\nMạng máy tính giúp người dùng:\n- Chia sẻ, trao đổi dữ liệu (tệp văn bản, ảnh, phim...).\n- Dùng chung thiết bị (ví dụ: nhiều máy dùng chung một máy in).\n- Liên lạc, trao đổi thông tin với nhau (nhắn tin, gọi điện qua mạng).\nMạng có thể nhỏ (vài máy trong một phòng, một gia đình) hoặc lớn (cả trường, cả công ty).",
+      "examples": [
+       "Phòng máy của trường: các máy học sinh nối mạng với máy giáo viên, cô có thể gửi bài tập tới tất cả các máy cùng lúc.",
+       "Cả văn phòng chỉ có một máy in, nhưng 10 máy tính đều in được nhờ nối mạng."
+      ]
+     },
+     {
+      "heading": "2. Các thành phần của mạng máy tính",
+      "content": "Một mạng máy tính gồm 3 thành phần chính:\n- Thiết bị đầu cuối: máy tính, điện thoại thông minh, máy tính bảng, máy in... – nơi gửi và nhận thông tin.\n- Thiết bị kết nối: dây dẫn mạng (cáp mạng), bộ chuyển mạch (switch), bộ định tuyến (router), điểm truy cập không dây (wifi)... – giúp nối các thiết bị lại với nhau và truyền tín hiệu.\n- Phần mềm mạng: các chương trình giúp điều khiển việc truyền dữ liệu giữa các thiết bị.",
+      "examples": [
+       "Ở nhà con: điện thoại, máy tính bảng (thiết bị đầu cuối) kết nối với bộ phát wifi (thiết bị kết nối)."
+      ]
+     },
+     {
+      "heading": "3. Mạng có dây và mạng không dây",
+      "content": "Mạng có dây: các thiết bị nối với nhau bằng dây cáp mạng. Ưu điểm: ổn định, ít bị nhiễu. Nhược điểm: phải đi dây, khó di chuyển thiết bị.\nMạng không dây: các thiết bị kết nối với nhau bằng sóng (ví dụ wifi, Bluetooth), không cần dây nối. Ưu điểm: thuận tiện, có thể di chuyển khi dùng. Nhược điểm: tín hiệu có thể yếu khi ở xa hoặc bị vật cản.\nTrong thực tế, nhiều mạng kết hợp cả có dây và không dây: máy bàn cắm dây, điện thoại dùng wifi.",
+      "examples": [
+       "Máy tính để bàn trong phòng máy cắm cáp mạng -> mạng có dây.",
+       "Điện thoại kết nối wifi ở nhà, tai nghe kết nối Bluetooth với điện thoại -> kết nối không dây."
+      ]
+     },
+     {
+      "heading": "4. Lợi ích và lưu ý khi dùng mạng máy tính",
+      "content": "Lợi ích: tiết kiệm thời gian khi trao đổi dữ liệu, tiết kiệm chi phí nhờ dùng chung thiết bị, giúp làm việc nhóm thuận tiện.\nLưu ý: dữ liệu dùng chung có thể bị người khác xem hoặc xoá nhầm; virus có thể lây qua mạng. Cần đặt mật khẩu wifi, không tuỳ tiện xoá tệp của người khác.",
+      "examples": [
+       "Nhóm học tập của con lưu bài thuyết trình trên máy chung để mọi người cùng sửa, không cần chép qua lại bằng USB."
+      ]
+     }
+    ],
+    "memorize": [
+     "Mạng máy tính là nhóm các máy tính và thiết bị được kết nối để truyền thông tin cho nhau.",
+     "Mạng máy tính giúp chia sẻ dữ liệu, dùng chung thiết bị và liên lạc với nhau.",
+     "Ba thành phần chính: thiết bị đầu cuối, thiết bị kết nối, phần mềm mạng.",
+     "Mạng có dây dùng cáp mạng; mạng không dây dùng sóng (wifi, Bluetooth).",
+     "Thiết bị kết nối: cáp mạng, switch, router, điểm truy cập wifi."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t4-q1",
+     "q": "Mạng máy tính là gì?",
+     "options": [
+      "Một chiếc máy tính có cấu hình mạnh",
+      "Nhóm các máy tính và thiết bị được kết nối để truyền thông tin cho nhau",
+      "Phần mềm dùng để soạn thảo văn bản",
+      "Một loại dây điện"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Định nghĩa mạng máy tính.\nDấu hiệu nhận biết: chữ \"mạng\" gợi đến nhiều thứ nối với nhau, giống mạng nhện.\nCách nghĩ: một chiếc máy đứng riêng lẻ có thể gọi là \"mạng\" không? Mạng cần ít nhất mấy máy và chúng làm gì với nhau?\nTự kiểm tra: nếu chỉ có một chiếc máy đứng riêng, không nối với gì, thì có khớp với điều con chọn không? Nếu vẫn khớp thì con chọn chưa đúng."
+    },
+    {
+     "id": "t4-q2",
+     "q": "Lợi ích nào sau đây là của mạng máy tính?",
+     "options": [
+      "Làm máy tính chạy không cần điện",
+      "Làm màn hình to hơn",
+      "Giúp nhiều máy dùng chung một máy in",
+      "Làm bàn phím có nhiều phím hơn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Mạng máy tính đem lại lợi ích gì.\nDấu hiệu nhận biết: lợi ích của mạng phải là điều có được nhờ các máy KẾT NỐI với nhau.\nCách nghĩ: một chiếc máy đứng riêng thì không làm được việc gì, nhưng khi nhiều máy nối mạng thì làm được?\nTự kiểm tra: lợi ích con chọn có cần nhiều máy cùng kết nối mới có được không?"
+    },
+    {
+     "id": "t4-q3",
+     "q": "Mạng máy tính gồm những thành phần chính nào?",
+     "options": [
+      "Thiết bị đầu cuối, thiết bị kết nối, phần mềm mạng",
+      "Bàn phím, chuột, màn hình",
+      "Sách, vở, bút",
+      "Ổ cứng, USB, thẻ nhớ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Ba thành phần tạo nên một mạng máy tính.\nDấu hiệu nhận biết: đề hỏi thành phần của cả một MẠNG, không phải các bộ phận của một chiếc máy.\nCách nghĩ: ở mạng wifi nhà con: điện thoại là gì? Bộ phát wifi là gì? Ngoài phần cứng còn cần gì để chúng \"nói chuyện\" được với nhau?\nTự kiểm tra: bàn phím, chuột, màn hình là bộ phận của một chiếc máy, không phải thành phần của mạng."
+    },
+    {
+     "id": "t4-q4",
+     "q": "Thiết bị nào sau đây là thiết bị đầu cuối trong mạng?",
+     "options": [
+      "Cáp mạng",
+      "Bộ chuyển mạch (switch)",
+      "Bộ định tuyến (router)",
+      "Điện thoại thông minh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thiết bị nằm ở \"đầu cuối\" – nơi người dùng gửi và nhận thông tin.\nDấu hiệu nhận biết: thiết bị đầu cuối là thiết bị con dùng trực tiếp để xem, gửi, nhận dữ liệu.\nCách nghĩ: thiết bị nào con cầm trên tay để nhắn tin, xem video?\nTự kiểm tra: cáp mạng chỉ là sợi dây nối – con có dùng nó để đọc tin nhắn được không?"
+    },
+    {
+     "id": "t4-q5",
+     "q": "Thiết bị nào sau đây là thiết bị kết nối trong mạng?",
+     "options": [
+      "Máy tính xách tay",
+      "Máy in",
+      "Bộ định tuyến (router)",
+      "Máy tính bảng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thiết bị giúp nối các máy lại với nhau.\nDấu hiệu nhận biết: thiết bị kết nối đứng ở giữa, chuyển tín hiệu giữa các máy, người dùng ít khi thao tác trực tiếp.\nCách nghĩ: nhớ mạng wifi ở nhà: thiết bị nào con dùng trực tiếp để học, chơi? Thiết bị nào đứng giữa để các máy kia vào được mạng?\nTự kiểm tra: máy in là nơi nhận lệnh in – nó là thiết bị dùng chung chứ không làm nhiệm vụ nối mạng."
+    },
+    {
+     "id": "t4-q6",
+     "q": "Mạng không dây truyền tín hiệu bằng:",
+     "options": [
+      "Dây cáp đồng",
+      "Sóng (như wifi, Bluetooth)",
+      "Ống nước",
+      "Giấy viết thư"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Mạng \"không dây\" dùng gì thay cho dây.\nDấu hiệu nhận biết: \"không dây\" -> không cần nối bằng sợi cáp nào.\nCách nghĩ: điện thoại nhà con vào mạng mà không cắm dây – vậy tín hiệu phải đi qua không khí bằng cách nào?\nTự kiểm tra: lựa chọn có \"dây\" thì mâu thuẫn với tên gọi \"không dây\"."
+    },
+    {
+     "id": "t4-q7",
+     "q": "Ưu điểm của mạng không dây so với mạng có dây là:",
+     "options": [
+      "Luôn ổn định hơn và không bao giờ mất tín hiệu",
+      "Không cần đặt mật khẩu",
+      "Thuận tiện, có thể di chuyển thiết bị khi sử dụng",
+      "Không thể bị virus"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điểm mạnh của mạng không dây.\nDấu hiệu nhận biết: không bị dây ràng buộc.\nCách nghĩ: với điện thoại dùng wifi, con có thể mang đi từ phòng khách sang phòng ngủ mà vẫn dùng được không? Máy bàn cắm cáp thì sao?\nTự kiểm tra: khi đi xa bộ phát wifi, sóng có yếu đi không? Như vậy câu \"không bao giờ mất tín hiệu\" có đúng không?"
+    },
+    {
+     "id": "t4-q8",
+     "q": "Trong phòng máy, các máy tính để bàn được nối với nhau bằng cáp mạng. Đây là:",
+     "options": [
+      "Mạng có dây",
+      "Mạng không dây",
+      "Không phải mạng máy tính",
+      "Mạng Bluetooth"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Xác định loại mạng trong phòng máy.\nDấu hiệu nhận biết: \"nối bằng cáp mạng\".\nCách nghĩ: các máy có kết nối để trao đổi thông tin không? Chúng nối bằng gì: sợi cáp hay sóng?\nTự kiểm tra: Bluetooth là một loại sóng – ở đây có dùng sóng không?"
+    },
+    {
+     "id": "t4-q9",
+     "q": "Tai nghe kết nối với điện thoại bằng Bluetooth là kiểu kết nối:",
+     "options": [
+      "Có dây",
+      "Không dây",
+      "Bằng cáp quang",
+      "Bằng USB"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Xếp kiểu kết nối Bluetooth vào đúng loại.\nDấu hiệu nhận biết: tai nghe Bluetooth không cắm vào điện thoại.\nCách nghĩ: giữa tai nghe và điện thoại có sợi dây nào không? Tín hiệu truyền qua sợi dây hay truyền bằng sóng?\nTự kiểm tra: cáp quang là một loại dây – có giống cách tai nghe Bluetooth nối với điện thoại không?"
+    },
+    {
+     "id": "t4-q10",
+     "q": "Phần mềm mạng có vai trò gì?",
+     "options": [
+      "Làm đẹp màn hình nền",
+      "Thay thế cho dây cáp",
+      "Điều khiển việc truyền dữ liệu giữa các thiết bị trong mạng",
+      "Sạc pin cho thiết bị"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhiệm vụ của phần mềm trong mạng.\nDấu hiệu nhận biết: phần mềm là chương trình, không phải đồ vật cầm nắm được.\nCách nghĩ: có máy, có dây nối rồi – nhưng dữ liệu đi từ máy nào tới máy nào, đi theo cách nào thì cần \"ai\" lo liệu? \"Ai\" đó là chương trình hay đồ vật?\nTự kiểm tra: phần mềm không phải là một vật – nó không thể thay cho sợi dây cáp."
+    },
+    {
+     "id": "t4-q11",
+     "q": "Văn phòng có 10 máy tính nhưng chỉ có 1 máy in, tất cả các máy đều in được. Điều này nhờ:",
+     "options": [
+      "Mỗi máy có một máy in riêng",
+      "Các máy tính được kết nối thành mạng",
+      "Máy in có 10 dây cắm",
+      "Mọi người chép tệp ra giấy bằng tay"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Vì sao nhiều máy dùng chung được một máy in.\nDấu hiệu nhận biết: \"dùng chung thiết bị\" là một lợi ích đã học trong bài.\nCách nghĩ: lợi ích đó có được là nhờ điều gì giữa các máy tính?\nTự kiểm tra: đề nói chỉ có 1 máy in – lựa chọn \"mỗi máy có máy in riêng\" có khớp với đề không?"
+    },
+    {
+     "id": "t4-q12",
+     "q": "Bộ phát wifi ở nhà em thuộc thành phần nào của mạng?",
+     "options": [
+      "Thiết bị đầu cuối",
+      "Phần mềm mạng",
+      "Thiết bị ra",
+      "Thiết bị kết nối"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Bộ phát wifi đóng vai trò gì trong mạng gia đình.\nDấu hiệu nhận biết: bộ phát wifi giúp điện thoại, máy tính bảng vào mạng.\nCách nghĩ: con có dùng bộ phát wifi để xem phim, nhắn tin trực tiếp không? Nếu không, nó giúp gì cho điện thoại và máy tính bảng trong nhà?\nTự kiểm tra: bộ phát wifi là đồ vật cầm được – vậy nó có thể là phần mềm không?"
+    },
+    {
+     "id": "t4-q13",
+     "q": "Nhược điểm thường gặp của mạng không dây là:",
+     "options": [
+      "Tín hiệu có thể yếu khi ở xa hoặc có vật cản",
+      "Phải đi dây khắp nhà",
+      "Không thể dùng cho điện thoại",
+      "Không thể truyền ảnh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điểm yếu của mạng không dây.\nDấu hiệu nhận biết: mạng không dây truyền qua sóng.\nCách nghĩ: khi con mang điện thoại ra xa bộ phát wifi, hoặc đứng sau bức tường dày, vạch sóng trên điện thoại thay đổi thế nào?\nTự kiểm tra: \"phải đi dây\" là nhược điểm của loại mạng nào? Có đúng với mạng không dây không?"
+    },
+    {
+     "id": "t4-q14",
+     "q": "Trường hợp nào sau đây KHÔNG phải là mạng máy tính?",
+     "options": [
+      "Phòng máy có 20 máy tính nối với nhau bằng switch",
+      "Điện thoại và máy tính bảng trong nhà cùng kết nối một bộ phát wifi",
+      "Một chiếc máy tính để bàn không kết nối với thiết bị nào khác",
+      "Các máy tính trong công ty nối với nhau và dùng chung máy in"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm trường hợp không tạo thành mạng.\nDấu hiệu nhận biết: mạng phải có từ hai thiết bị trở lên được kết nối.\nCách nghĩ: trong từng trường hợp, đếm xem có bao nhiêu thiết bị và chúng có được nối với nhau không.\nTự kiểm tra: trường hợp con chọn có thể gửi dữ liệu cho máy khác qua kết nối không?"
+    },
+    {
+     "id": "t4-q15",
+     "q": "Cô giáo gửi bài tập từ máy của cô tới tất cả các máy học sinh trong phòng máy. Đây là lợi ích nào của mạng máy tính?",
+     "options": [
+      "Dùng chung máy in",
+      "Tăng tốc độ của bộ xử lí",
+      "Làm máy tính bền hơn",
+      "Chia sẻ, trao đổi dữ liệu"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Việc gửi bài tập thể hiện lợi ích gì.\nDấu hiệu nhận biết: \"gửi bài tập\" -> có tệp dữ liệu đi từ máy này sang máy khác.\nCách nghĩ: thứ được chuyển từ máy của cô sang máy các bạn là gì? Lợi ích nào của mạng nói về việc đó?\nTự kiểm tra: nối mạng có làm bộ xử lí tính nhanh hơn không? Loại lựa chọn đó."
+    },
+    {
+     "id": "t4-q16",
+     "q": "Cáp mạng (dây mạng) thuộc thành phần nào?",
+     "options": [
+      "Thiết bị đầu cuối",
+      "Thiết bị kết nối",
+      "Phần mềm mạng",
+      "Thiết bị lưu trữ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Sợi cáp mạng đóng vai trò gì.\nDấu hiệu nhận biết: sợi cáp nằm giữa hai thiết bị.\nCách nghĩ: con có xem phim trên sợi cáp được không? Sợi cáp làm nhiệm vụ gì giữa các máy?\nTự kiểm tra: cáp là vật cầm nắm được – nó không thể là chương trình."
+    },
+    {
+     "id": "t4-q17",
+     "q": "Vì sao nên đặt mật khẩu cho wifi ở nhà?",
+     "options": [
+      "Để wifi chạy không cần điện",
+      "Để điện thoại không cần sạc pin",
+      "Để màn hình sáng hơn",
+      "Để người lạ không tự ý sử dụng mạng của gia đình"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lí do bảo vệ wifi bằng mật khẩu.\nDấu hiệu nhận biết: mật khẩu dùng để \"khoá\", chỉ người biết mới vào được.\nCách nghĩ: nếu wifi không có mật khẩu, hàng xóm hay người đi đường có vào được không? Điều đó có thể gây ra chuyện gì?\nTự kiểm tra: đọc lại lựa chọn của con: nó có giải thích được vì sao cần \"khoá\" mạng lại không?"
+    },
+    {
+     "id": "t4-q18",
+     "q": "Máy in được nối vào mạng để mọi máy tính cùng in được. Trong mạng, máy in là:",
+     "options": [
+      "Thiết bị kết nối",
+      "Phần mềm mạng",
+      "Thiết bị đầu cuối",
+      "Dây dẫn mạng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Máy in thuộc thành phần nào trong mạng.\nDấu hiệu nhận biết: máy in nhận dữ liệu từ máy tính để in ra giấy.\nCách nghĩ: máy in có làm nhiệm vụ nối các máy tính với nhau không? Hay nó là nơi dữ liệu được gửi tới để sử dụng?\nTự kiểm tra: nhớ ba thành phần của mạng: máy in giống máy tính, điện thoại hay giống router, cáp mạng?"
+    },
+    {
+     "id": "t4-q19",
+     "q": "Trong các thiết bị sau, nhóm nào gồm TOÀN thiết bị kết nối?",
+     "options": [
+      "Máy tính, điện thoại, máy in",
+      "Cáp mạng, switch, router",
+      "Màn hình, loa, micro",
+      "USB, thẻ nhớ, ổ cứng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhóm chỉ gồm các thiết bị dùng để nối mạng.\nDấu hiệu nhận biết: \"TOÀN\" – cả ba thiết bị trong nhóm đều phải đúng.\nCách nghĩ: kiểm tra từng thiết bị: nó dùng để nối/chuyển tín hiệu giữa các máy, hay dùng để gửi nhận, lưu trữ, hiển thị?\nTự kiểm tra: USB, thẻ nhớ là thiết bị lưu trữ đã học ở bài trước – không phải thiết bị kết nối mạng."
+    },
+    {
+     "id": "t4-q20",
+     "q": "Bạn An muốn chuyển ảnh từ điện thoại sang máy tính bảng của bạn Bình đang ngồi cạnh mà không dùng dây. An có thể dùng cách nào?",
+     "options": [
+      "Gửi qua kết nối không dây như Bluetooth",
+      "Cắm cáp mạng vào tai nghe",
+      "In ảnh ra rồi đưa cho Bình",
+      "Chụp lại màn hình bằng tay"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách truyền ảnh giữa hai thiết bị mà không cần dây.\nDấu hiệu nhận biết: \"không dùng dây\" và hai máy ở gần nhau.\nCách nghĩ: nhớ các loại kết nối không dây đã học. Loại nào thường dùng để nối hai thiết bị ở gần nhau?\nTự kiểm tra: cách con chọn có truyền được tệp ảnh từ máy này sang máy kia không?"
+    },
+    {
+     "id": "t4-q21",
+     "q": "Phát biểu nào đúng?",
+     "options": [
+      "Mạng máy tính chỉ có ở các công ty lớn",
+      "Mạng máy tính chỉ dùng dây cáp",
+      "Mạng máy tính có thể vừa có dây vừa không dây",
+      "Mạng máy tính không cần thiết bị kết nối"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm câu đúng về mạng máy tính.\nDấu hiệu nhận biết: câu đúng phải khớp với mọi mạng con từng thấy: ở nhà, ở trường, ở cơ quan của bố mẹ.\nCách nghĩ: nhà con có mạng wifi không? Phòng máy trường con có dây cáp không? Một mạng có thể có cả hai loại không?\nTự kiểm tra: tìm một ví dụ thực tế để kiểm chứng câu con chọn."
+    },
+    {
+     "id": "t4-q22",
+     "q": "Nhóm của Lan lưu bài thuyết trình trên một máy chung trong mạng để cả nhóm cùng sửa. Cách làm này giúp gì?",
+     "options": [
+      "Không cần chép qua lại bằng USB, làm việc nhóm thuận tiện hơn",
+      "Máy tính không cần bật",
+      "Bài thuyết trình tự viết xong",
+      "Không ai có thể sửa bài"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lợi ích của việc dùng chung dữ liệu trên mạng.\nDấu hiệu nhận biết: \"cả nhóm cùng sửa\".\nCách nghĩ: nếu không có mạng, các bạn phải mang bài qua lại cho nhau bằng cách nào? Có mạng thì đỡ được việc gì?\nTự kiểm tra: máy tính có tự viết bài thay người không? Loại lựa chọn không thực tế."
+    },
+    {
+     "id": "t4-q23",
+     "q": "Điều cần lưu ý khi dùng dữ liệu chung trên mạng của lớp là:",
+     "options": [
+      "Được tự ý xoá tệp của bạn khác",
+      "Không tuỳ tiện xoá hay sửa tệp của người khác",
+      "Đổi tên tệp của bạn để đùa",
+      "Chép tệp lạ không rõ nguồn vào máy chung"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách cư xử đúng khi dùng chung dữ liệu.\nDấu hiệu nhận biết: dữ liệu chung thuộc về nhiều người.\nCách nghĩ: nếu bài của con bị bạn khác xoá mất, con thấy thế nào? Vậy mình nên đối xử với tệp của bạn ra sao?\nTự kiểm tra: tệp lạ không rõ nguồn có thể chứa virus và lây qua mạng – đó có phải việc nên làm không?"
+    },
+    {
+     "id": "t4-q24",
+     "q": "Máy tính để bàn cắm dây mạng thường có ưu điểm gì so với điện thoại dùng wifi ở xa bộ phát?",
+     "options": [
+      "Kết nối ổn định hơn, ít bị nhiễu",
+      "Mang đi đâu cũng được",
+      "Không cần thiết bị kết nối",
+      "Không cần điện"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điểm mạnh của kết nối có dây.\nDấu hiệu nhận biết: tín hiệu đi trong dây, không bị tường hay khoảng cách làm yếu đi nhiều.\nCách nghĩ: điện thoại ở xa bộ phát thì sóng thế nào? Còn tín hiệu đi trong dây cáp có bị ảnh hưởng như vậy không?\nTự kiểm tra: máy bàn cắm dây có mang đi lại dễ dàng không? Ưu điểm \"di chuyển được\" thuộc loại mạng nào?"
+    },
+    {
+     "id": "t4-q25",
+     "q": "Thiết bị nào KHÔNG phải là thiết bị đầu cuối?",
+     "options": [
+      "Máy tính xách tay",
+      "Máy tính bảng",
+      "Bộ chuyển mạch (switch)",
+      "Điện thoại thông minh"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm thiết bị không phải nơi người dùng gửi/nhận thông tin.\nDấu hiệu nhận biết: chữ \"KHÔNG\" – ba thiết bị cùng nhóm, một thiết bị khác nhóm.\nCách nghĩ: thiết bị nào con có thể cầm lên để học, chơi, nhắn tin? Thiết bị nào con chưa bao giờ dùng trực tiếp như vậy?\nTự kiểm tra: thiết bị con chọn có màn hình để con dùng trực tiếp không?"
+    },
+    {
+     "id": "t4-q26",
+     "q": "Khi máy tính kết nối mạng, nguy cơ nào có thể xảy ra?",
+     "options": [
+      "Virus có thể lây từ máy này sang máy khác qua mạng",
+      "Máy tính tự to ra",
+      "Bàn phím bị mất phím",
+      "Màn hình đổi màu vĩnh viễn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Rủi ro khi các máy được nối với nhau.\nDấu hiệu nhận biết: mạng giúp dữ liệu đi lại giữa các máy – cả dữ liệu tốt lẫn xấu.\nCách nghĩ: nếu một máy trong mạng có chương trình độc hại, nó có thể theo đường mạng đi đâu?\nTự kiểm tra: nối mạng có làm thay đổi hình dạng, phím bấm của máy không? Loại những lựa chọn vô lí."
+    },
+    {
+     "id": "t4-q27",
+     "q": "Ở nhà, bố dùng máy tính xách tay, mẹ dùng điện thoại, em dùng máy tính bảng, tất cả cùng kết nối wifi. Có bao nhiêu thiết bị đầu cuối được kể đến?",
+     "options": [
+      "1",
+      "2",
+      "4",
+      "3"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đếm số thiết bị đầu cuối trong câu.\nDấu hiệu nhận biết: thiết bị đầu cuối là thiết bị mọi người dùng trực tiếp; bộ phát wifi là thiết bị kết nối, không tính.\nCách nghĩ: gạch chân từng thiết bị mà bố, mẹ, em đang dùng rồi đếm.\nTự kiểm tra: con có lỡ đếm cả bộ phát wifi vào không? Bộ phát wifi thuộc nhóm nào?"
+    },
+    {
+     "id": "t4-q28",
+     "q": "Bluetooth thường được dùng để kết nối các thiết bị:",
+     "options": [
+      "Ở rất xa nhau, khác thành phố",
+      "Ở gần nhau, như điện thoại với tai nghe, loa",
+      "Chỉ bằng dây cáp",
+      "Chỉ trong phòng máy của trường"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Phạm vi hay dùng của Bluetooth.\nDấu hiệu nhận biết: Bluetooth là một kiểu kết nối không dây.\nCách nghĩ: khi con đeo tai nghe Bluetooth đi ra quá xa điện thoại, nhạc còn phát được không? Vậy Bluetooth hợp với thiết bị ở gần hay ở xa?\nTự kiểm tra: Bluetooth có cần dây không? Loại lựa chọn mâu thuẫn với điều đó."
+    },
+    {
+     "id": "t4-q29",
+     "q": "Theo em, mạng máy tính giúp ích gì cho việc học của học sinh?",
+     "options": [
+      "Giúp học sinh trao đổi bài, nhận tài liệu từ thầy cô nhanh chóng",
+      "Giúp học sinh không cần học bài",
+      "Làm bài kiểm tra tự động được điểm cao",
+      "Giúp học sinh không cần đến trường bao giờ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lợi ích thực tế của mạng với việc học.\nDấu hiệu nhận biết: lợi ích chính: chia sẻ dữ liệu và liên lạc.\nCách nghĩ: mạng máy tính giúp gửi, nhận dữ liệu – trong học tập, dữ liệu đó có thể là gì?\nTự kiểm tra: mạng có học thay hay làm bài thay con được không? Loại những lựa chọn phóng đại."
+    },
+    {
+     "id": "t4-q30",
+     "q": "Hai máy tính chỉ được đặt cạnh nhau trên bàn, không có dây nối và không có kết nối không dây nào. Hai máy này:",
+     "options": [
+      "Đã tạo thành mạng máy tính vì ở gần nhau",
+      "Tạo thành mạng không dây",
+      "Tạo thành mạng có dây",
+      "Chưa tạo thành mạng máy tính vì chưa được kết nối"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hai máy để cạnh nhau có thành mạng không.\nDấu hiệu nhận biết: điều kiện của mạng là các máy phải được kết nối để truyền thông tin.\nCách nghĩ: ở gần nhau có giúp hai máy gửi được tệp cho nhau không nếu không có dây hay sóng nào nối chúng?\nTự kiểm tra: mạng có dây cần cáp, mạng không dây cần sóng – đề nói hai máy có những thứ đó không?"
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Bài 5. Internet",
+   "theory": {
+    "intro": "Bài này con học Internet là gì, làm thế nào để kết nối Internet, những đặc điểm chính của Internet, các lợi ích mà Internet mang lại và một số tác hại cần phòng tránh khi sử dụng.",
+    "sections": [
+     {
+      "heading": "1. Internet là gì?",
+      "content": "Internet là mạng kết nối các mạng máy tính trên khắp thế giới.\nNhờ Internet, máy tính của con ở Việt Nam có thể trao đổi thông tin với máy tính ở Nhật Bản, Mỹ, châu Âu...\nNgười dùng kết nối vào Internet thông qua nhà cung cấp dịch vụ Internet (ví dụ: VNPT, Viettel, FPT). Gia đình con trả phí cho nhà cung cấp để được dùng Internet qua đường cáp hoặc qua mạng di động (3G, 4G, 5G).",
+      "examples": [
+       "Con dùng máy tính ở Hà Nội gọi video cho cô chú ở Úc -> thông tin đi qua Internet.",
+       "Mạng wifi ở nhà là một mạng nhỏ; mạng đó được nối với Internet nhờ nhà cung cấp dịch vụ."
+      ]
+     },
+     {
+      "heading": "2. Đặc điểm chính của Internet",
+      "content": "- Tính toàn cầu: Internet có mặt ở khắp nơi trên thế giới, ai ở đâu cũng có thể kết nối.\n- Tính tương tác: người dùng có thể trao đổi qua lại, hỏi – đáp, bình luận, trò chuyện với nhau.\n- Tính dễ tiếp cận: chỉ cần thiết bị có kết nối là có thể truy cập Internet ở mọi lúc, mọi nơi.\n- Tính không chủ sở hữu: không có cá nhân hay tổ chức nào làm chủ toàn bộ Internet.\nNgoài ra, thông tin trên Internet rất đa dạng, phong phú và được cập nhật liên tục.",
+      "examples": [
+       "Bạn ở Nghệ An và bạn ở Pháp cùng tham gia một lớp học trực tuyến -> tính toàn cầu.",
+       "Con đặt câu hỏi trên diễn đàn học tập và được các bạn trả lời -> tính tương tác."
+      ]
+     },
+     {
+      "heading": "3. Lợi ích của Internet",
+      "content": "Internet giúp con người:\n- Tìm kiếm, tra cứu thông tin, học tập trực tuyến.\n- Liên lạc, trao đổi thông tin nhanh: thư điện tử, nhắn tin, gọi video.\n- Giải trí: nghe nhạc, xem phim, đọc truyện.\n- Mua bán, thanh toán trực tuyến; làm việc từ xa.\n- Lưu trữ dữ liệu trên mạng.",
+      "examples": [
+       "Trong mùa dịch, học sinh học trực tuyến qua Internet với thầy cô."
+      ]
+     },
+     {
+      "heading": "4. Tác hại và cách sử dụng an toàn",
+      "content": "Bên cạnh lợi ích, Internet cũng có mặt trái:\n- Dễ bị nghiện Internet, nghiện trò chơi trực tuyến, ảnh hưởng sức khoẻ và học tập.\n- Gặp thông tin sai sự thật, nội dung không phù hợp lứa tuổi.\n- Bị lừa đảo, bị lộ thông tin cá nhân, bị virus tấn công.\nCách phòng tránh: dùng Internet có thời gian hợp lí, có sự hướng dẫn của bố mẹ, thầy cô; không chia sẻ thông tin cá nhân với người lạ; kiểm tra thông tin từ nguồn tin cậy.",
+      "examples": [
+       "Một người lạ nhắn tin hỏi địa chỉ nhà và mật khẩu của con -> không trả lời, báo ngay cho bố mẹ."
+      ]
+     }
+    ],
+    "memorize": [
+     "Internet là mạng kết nối các mạng máy tính trên khắp thế giới.",
+     "Muốn dùng Internet cần kết nối qua nhà cung cấp dịch vụ Internet (VNPT, Viettel, FPT...).",
+     "Đặc điểm chính: tính toàn cầu, tính tương tác, tính dễ tiếp cận, tính không chủ sở hữu.",
+     "Internet giúp học tập, liên lạc, giải trí, mua bán, làm việc.",
+     "Cần dùng Internet hợp lí, an toàn: không nghiện, không chia sẻ thông tin cá nhân với người lạ, kiểm tra nguồn tin."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t5-q1",
+     "q": "Internet là gì?",
+     "options": [
+      "Một chiếc máy tính rất mạnh",
+      "Mạng kết nối các mạng máy tính trên khắp thế giới",
+      "Một phần mềm soạn thảo văn bản",
+      "Mạng máy tính trong một phòng học"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Định nghĩa Internet.\nDấu hiệu nhận biết: so sánh với mạng máy tính ở bài trước: Internet lớn hơn nhiều.\nCách nghĩ: mạng trong một phòng là mạng nhỏ. Nếu nối rất nhiều mạng nhỏ như vậy ở mọi quốc gia lại với nhau thì được gì?\nTự kiểm tra: Internet có phải là một đồ vật hay một chương trình đơn lẻ không?"
+    },
+    {
+     "id": "t5-q2",
+     "q": "Để kết nối Internet, gia đình em thường cần đăng kí với:",
+     "options": [
+      "Nhà cung cấp dịch vụ Internet",
+      "Cửa hàng bán sách",
+      "Công ty sản xuất bàn phím",
+      "Thư viện của trường"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Gia đình cần đăng kí ở đâu để có Internet.\nDấu hiệu nhận biết: nhớ các tên VNPT, Viettel, FPT trong bài.\nCách nghĩ: những công ty đó cung cấp cho gia đình con dịch vụ gì mỗi tháng?\nTự kiểm tra: nơi con chọn có liên quan gì tới đường truyền Internet của nhà con không?"
+    },
+    {
+     "id": "t5-q3",
+     "q": "Đặc điểm nào sau đây là đặc điểm chính của Internet?",
+     "options": [
+      "Chỉ dùng được ở Việt Nam",
+      "Có một người làm chủ toàn bộ",
+      "Tính toàn cầu",
+      "Chỉ dùng được vào ban ngày"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Một đặc điểm chính của Internet.\nDấu hiệu nhận biết: nhớ bốn đặc điểm chính đã học.\nCách nghĩ: nhớ lại bốn đặc điểm chính trong bài, rồi so từng lựa chọn: lựa chọn nào trùng với một trong bốn đặc điểm đó?\nTự kiểm tra: con có gọi video được cho người thân ở nước ngoài không? Vậy câu \"chỉ dùng được ở Việt Nam\" có đúng không?"
+    },
+    {
+     "id": "t5-q4",
+     "q": "\"Không có cá nhân hay tổ chức nào làm chủ toàn bộ Internet.\" Đây là đặc điểm nào?",
+     "options": [
+      "Tính tương tác",
+      "Tính dễ tiếp cận",
+      "Tính toàn cầu",
+      "Tính không chủ sở hữu"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Gọi tên đặc điểm được mô tả.\nDấu hiệu nhận biết: câu nói về chuyện \"ai làm chủ\" Internet.\nCách nghĩ: nhớ lại bốn đặc điểm và ý nghĩa của từng cái. Đặc điểm nào trả lời câu hỏi \"Internet là của ai?\"\nTự kiểm tra: tính toàn cầu nói về phạm vi rộng khắp – có liên quan đến chuyện ai làm chủ không?"
+    },
+    {
+     "id": "t5-q5",
+     "q": "Em đặt câu hỏi trên một diễn đàn học tập và được nhiều bạn trả lời, thảo luận. Điều này thể hiện đặc điểm nào của Internet?",
+     "options": [
+      "Tính tương tác",
+      "Tính không chủ sở hữu",
+      "Tính toàn cầu",
+      "Tính lưu trữ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Việc hỏi – đáp trên diễn đàn thể hiện đặc điểm gì.\nDấu hiệu nhận biết: người dùng trao đổi qua lại với nhau.\nCách nghĩ: trên diễn đàn, thông tin đi một chiều (chỉ đọc) hay hai chiều (hỏi và được đáp lại)? Đặc điểm nào nói về điều đó?\nTự kiểm tra: tình huống có nhắc tới các nước khác không? Nếu không, loại đặc điểm nói về phạm vi khắp thế giới."
+    },
+    {
+     "id": "t5-q6",
+     "q": "Bạn ở Hà Nội và bạn ở Pháp cùng tham gia một lớp học trực tuyến. Điều này thể hiện rõ nhất đặc điểm nào?",
+     "options": [
+      "Tính không chủ sở hữu",
+      "Tính toàn cầu",
+      "Tính tương tác",
+      "Tính bảo mật"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đặc điểm nổi bật khi người ở hai đất nước khác nhau kết nối với nhau.\nDấu hiệu nhận biết: \"Hà Nội\" và \"Pháp\" ở rất xa nhau.\nCách nghĩ: hai bạn ở hai đất nước cách nhau rất xa vẫn học cùng một lớp. Đặc điểm nào của Internet giúp khoảng cách địa lí không còn là trở ngại?\nTự kiểm tra: đề nhấn mạnh khoảng cách địa lí, không nhấn mạnh chuyện ai làm chủ Internet."
+    },
+    {
+     "id": "t5-q7",
+     "q": "Chỉ cần có điện thoại kết nối mạng, em có thể vào Internet ở nhà, ở trường hay ở công viên. Đây là đặc điểm:",
+     "options": [
+      "Tính không chủ sở hữu",
+      "Tính tương tác",
+      "Tính dễ tiếp cận",
+      "Tính bí mật"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đặc điểm nói về việc vào Internet dễ dàng mọi lúc, mọi nơi.\nDấu hiệu nhận biết: \"chỉ cần có điện thoại\", \"ở nhà, ở trường hay ở công viên\" – tình huống nhấn mạnh việc vào Internet có dễ không, có cần ở một chỗ cố định không.\nCách nghĩ: con nhớ lại ý nghĩa của từng đặc điểm (toàn cầu, tương tác, dễ tiếp cận, không chủ sở hữu), rồi so với điều tình huống nhấn mạnh.\nTự kiểm tra: tình huống có việc hỏi – đáp qua lại giữa người dùng không? Nếu không, loại đặc điểm nói về điều đó."
+    },
+    {
+     "id": "t5-q8",
+     "q": "Hoạt động nào sau đây là lợi ích của Internet trong học tập?",
+     "options": [
+      "Chơi trò chơi trực tuyến suốt đêm",
+      "Tra cứu tài liệu, học trực tuyến",
+      "Chia sẻ mật khẩu cho người lạ",
+      "Xem nội dung không phù hợp lứa tuổi"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lợi ích của Internet cho việc học.\nDấu hiệu nhận biết: \"học tập\" – tìm hoạt động giúp con biết thêm kiến thức.\nCách nghĩ: hoạt động nào giúp con hiểu bài hơn, hoạt động nào gây hại?\nTự kiểm tra: chơi suốt đêm có tốt cho sức khoẻ và việc học không?"
+    },
+    {
+     "id": "t5-q9",
+     "q": "Đâu là một tác hại có thể gặp khi sử dụng Internet?",
+     "options": [
+      "Tra cứu được từ điển",
+      "Gọi video cho ông bà",
+      "Học thêm kĩ năng mới",
+      "Bị nghiện trò chơi trực tuyến"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Mặt trái của Internet.\nDấu hiệu nhận biết: \"tác hại\" là điều xấu, gây ảnh hưởng tới sức khoẻ, học tập.\nCách nghĩ: trong các hoạt động, cái nào khiến con mất thời gian, mệt mỏi, sao nhãng học tập?\nTự kiểm tra: ba hoạt động kia có đem lại điều tốt cho con không?"
+    },
+    {
+     "id": "t5-q10",
+     "q": "Một người lạ trên mạng nhắn tin hỏi địa chỉ nhà và mật khẩu tài khoản của em. Em nên làm gì?",
+     "options": [
+      "Gửi ngay cho họ vì họ nói chuyện lịch sự",
+      "Gửi địa chỉ nhưng giữ lại mật khẩu",
+      "Không cung cấp và báo cho bố mẹ, thầy cô",
+      "Hẹn gặp người đó để nói chuyện"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách xử lí an toàn khi người lạ hỏi thông tin cá nhân.\nDấu hiệu nhận biết: \"người lạ\", \"địa chỉ nhà\", \"mật khẩu\" -> thông tin cá nhân cần bảo vệ.\nCách nghĩ: con có biết người đó thật sự là ai không? Nếu họ có ý xấu, những thông tin đó có thể bị dùng làm gì? Ai là người lớn tin cậy có thể giúp con?\nTự kiểm tra: lời nói lịch sự có chứng minh được người đó tốt không?"
+    },
+    {
+     "id": "t5-q11",
+     "q": "Nhà cung cấp dịch vụ Internet nào sau đây có ở Việt Nam?",
+     "options": [
+      "Viettel",
+      "Microsoft Word",
+      "Paint",
+      "Windows"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tên một công ty cung cấp Internet ở Việt Nam.\nDấu hiệu nhận biết: nhà cung cấp dịch vụ Internet là công ty đưa đường truyền mạng (cáp, 4G) tới nhà con, và nhà con trả phí hằng tháng.\nCách nghĩ: trên hoá đơn tiền mạng hay sim điện thoại nhà con có in tên công ty nào?\nTự kiểm tra: với cái tên con chọn, tự hỏi: nhà mình có thể trả tiền cho nơi này để có đường truyền Internet không?"
+    },
+    {
+     "id": "t5-q12",
+     "q": "Phát biểu nào đúng về thông tin trên Internet?",
+     "options": [
+      "Mọi thông tin trên Internet đều chính xác",
+      "Thông tin trên Internet rất phong phú nhưng cần kiểm tra độ tin cậy",
+      "Internet chỉ có thông tin bằng tiếng Việt",
+      "Thông tin trên Internet không bao giờ thay đổi"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhận xét đúng về thông tin trên mạng.\nDấu hiệu nhận biết: câu đúng phải khớp với điều con thấy khi dùng Internet hằng ngày.\nCách nghĩ: với mỗi câu, thử tìm một ví dụ thực tế làm câu đó sai. Câu nào không tìm được ví dụ ngược lại thì đó là câu đúng.\nTự kiểm tra: đọc lại câu con chọn và nêu một ví dụ minh hoạ cho nó."
+    },
+    {
+     "id": "t5-q13",
+     "q": "Mạng wifi ở nhà em có thể truy cập Internet là vì:",
+     "options": [
+      "Bộ phát wifi tự tạo ra Internet",
+      "Mạng ở nhà được kết nối với Internet thông qua nhà cung cấp dịch vụ",
+      "Điện thoại tự có sẵn Internet bên trong",
+      "Wifi không cần nối với mạng nào"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Vì sao mạng gia đình vào được Internet.\nDấu hiệu nhận biết: mạng gia đình là mạng nhỏ, Internet là mạng của các mạng.\nCách nghĩ: nếu nhà con không đóng tiền mạng, bộ phát wifi còn vào được trang web nào không? Mạng nhỏ ở nhà phải nối với cái gì?\nTự kiểm tra: một bộ phát wifi nhỏ có thể tự chứa cả thế giới thông tin không?"
+    },
+    {
+     "id": "t5-q14",
+     "q": "Cách nào giúp em sử dụng Internet an toàn và hợp lí?",
+     "options": [
+      "Dùng Internet cả ngày không nghỉ",
+      "Kết bạn và gửi ảnh cá nhân cho mọi người lạ",
+      "Đặt thời gian dùng hợp lí, có sự hướng dẫn của bố mẹ",
+      "Nhấn vào mọi đường link lạ được gửi đến"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thói quen tốt khi dùng Internet.\nDấu hiệu nhận biết: \"an toàn và hợp lí\" -> vừa không bị hại, vừa không quá mức.\nCách nghĩ: với mỗi lựa chọn, tự hỏi: làm vậy có thể gây hại cho sức khoẻ, cho thông tin cá nhân hay cho máy tính không?\nTự kiểm tra: nhớ lại các cách phòng tránh tác hại trong bài, rồi xem việc con chọn có nằm trong số đó không."
+    },
+    {
+     "id": "t5-q15",
+     "q": "Hoạt động nào KHÔNG cần đến Internet?",
+     "options": [
+      "Gửi thư điện tử cho bạn",
+      "Xem video trực tuyến",
+      "Gọi video qua mạng cho người thân ở nước ngoài",
+      "Vẽ tranh bằng phần mềm Paint có sẵn trên máy"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm việc làm được khi máy không có mạng.\nDấu hiệu nhận biết: chữ \"KHÔNG\" – ba hoạt động cần mạng, một hoạt động thì không.\nCách nghĩ: nếu rút dây mạng, tắt wifi, hoạt động nào vẫn làm được bình thường? Hoạt động nào phải gửi hoặc nhận dữ liệu từ máy ở nơi khác?\nTự kiểm tra: tưởng tượng máy đang mất mạng rồi thử làm việc con chọn – có làm được không?"
+    },
+    {
+     "id": "t5-q16",
+     "q": "Mạng di động 4G, 5G trên điện thoại được dùng để:",
+     "options": [
+      "Kết nối Internet",
+      "Sạc pin điện thoại",
+      "Tăng độ sáng màn hình",
+      "In tài liệu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tác dụng của 4G, 5G.\nDấu hiệu nhận biết: khi không có wifi, điện thoại vẫn lướt web được nhờ đâu?\nCách nghĩ: nhớ lại trong bài: gia đình dùng Internet qua đường cáp hoặc qua mạng gì?\nTự kiểm tra: 4G có liên quan gì đến việc sạc pin không? Loại lựa chọn đó."
+    },
+    {
+     "id": "t5-q17",
+     "q": "Thấy một tin trên mạng nói \"Ngày mai cả nước được nghỉ học\", em nên làm gì?",
+     "options": [
+      "Chia sẻ ngay cho tất cả bạn bè",
+      "Nghỉ học luôn không cần hỏi ai",
+      "Kiểm tra lại từ nguồn tin cậy như nhà trường, thầy cô",
+      "Bình luận chê bai người đăng tin"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách xử lí khi gặp tin chưa rõ thật giả.\nDấu hiệu nhận biết: tin quan trọng nhưng không rõ nguồn.\nCách nghĩ: thông tin trên mạng có phải lúc nào cũng đúng không? Ai là người có thể xác nhận chính xác chuyện nghỉ học?\nTự kiểm tra: nếu tin đó là giả mà con đã chia sẻ rộng rãi thì điều gì sẽ xảy ra?"
+    },
+    {
+     "id": "t5-q18",
+     "q": "Internet khác mạng máy tính trong phòng máy của trường ở điểm nào?",
+     "options": [
+      "Internet không có máy tính nào",
+      "Internet có phạm vi khắp thế giới, kết nối rất nhiều mạng",
+      "Internet chỉ có ở trường học",
+      "Mạng phòng máy lớn hơn Internet"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điểm khác nhau giữa Internet và một mạng nhỏ.\nDấu hiệu nhận biết: so sánh phạm vi (nhỏ hay lớn) của hai mạng.\nCách nghĩ: mạng phòng máy nối các máy trong một phòng. Internet nối những gì, ở đâu?\nTự kiểm tra: Internet có thể nhỏ hơn mạng một phòng học không?"
+    },
+    {
+     "id": "t5-q19",
+     "q": "Lợi ích nào của Internet giúp mẹ em mua đồ mà không cần đến cửa hàng?",
+     "options": [
+      "Mua bán trực tuyến",
+      "Tìm hiểu về lịch sử",
+      "Nghe nhạc",
+      "Học ngoại ngữ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lợi ích gắn với việc mua sắm.\nDấu hiệu nhận biết: \"mua đồ mà không cần đến cửa hàng\".\nCách nghĩ: khi mẹ đặt hàng trên điện thoại rồi người ta giao tới nhà, mẹ đang dùng Internet vào việc gì? Nhóm lợi ích nào trong bài nói về việc này?\nTự kiểm tra: nghe nhạc có giúp mẹ có được món đồ không? Loại lựa chọn đó."
+    },
+    {
+     "id": "t5-q20",
+     "q": "Theo em, vì sao không nên dùng Internet quá nhiều thời gian mỗi ngày?",
+     "options": [
+      "Vì Internet sẽ bị hết",
+      "Vì máy tính sẽ bị đổi màu",
+      "Vì có thể ảnh hưởng sức khoẻ, mắt và việc học",
+      "Vì Internet chỉ mở cửa vài giờ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lí do cần hạn chế thời gian dùng Internet.\nDấu hiệu nhận biết: nhớ phần tác hại của Internet.\nCách nghĩ: ngồi nhìn màn hình nhiều giờ liền, mắt và cơ thể con thấy thế nào? Thời gian học bài, ngủ nghỉ bị ảnh hưởng ra sao?\nTự kiểm tra: Internet có \"đóng cửa\" sau vài giờ như cửa hàng không? Loại lí do không đúng thực tế đó."
+    },
+    {
+     "id": "t5-q21",
+     "q": "Gọi video cho ông bà ở quê qua Internet là lợi ích về:",
+     "options": [
+      "Mua bán trực tuyến",
+      "Lưu trữ dữ liệu",
+      "Liên lạc, trao đổi thông tin",
+      "Làm việc từ xa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Gọi video thuộc nhóm lợi ích nào.\nDấu hiệu nhận biết: \"gọi video cho ông bà\" -> nói chuyện, hỏi thăm nhau.\nCách nghĩ: khi gọi video, con và ông bà đang làm gì với nhau? Nhóm lợi ích nào nói về việc đó?\nTự kiểm tra: trong cuộc gọi, con có mua bán gì không? Loại lựa chọn đó."
+    },
+    {
+     "id": "t5-q22",
+     "q": "Phát biểu nào SAI?",
+     "options": [
+      "Internet giúp học tập trực tuyến",
+      "Internet giúp liên lạc nhanh",
+      "Internet giúp giải trí",
+      "Internet hoàn toàn an toàn, không có nguy cơ nào"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm câu nói không đúng về Internet.\nDấu hiệu nhận biết: chữ \"SAI\" – ba câu là lợi ích thật, một câu nói quá.\nCách nghĩ: nhớ lại phần tác hại của Internet: có lừa đảo, virus, tin giả không?\nTự kiểm tra: câu con chọn có trái với phần \"tác hại\" đã học không?"
+    },
+    {
+     "id": "t5-q23",
+     "q": "Em nhận được tin nhắn \"Bạn đã trúng thưởng điện thoại, hãy gửi số tài khoản ngân hàng của bố mẹ để nhận quà\". Đây có thể là:",
+     "options": [
+      "Một món quà thật từ nhà trường",
+      "Tin nhắn lừa đảo",
+      "Thông báo của thầy cô",
+      "Bài tập về nhà"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhận diện loại tin nhắn này.\nDấu hiệu nhận biết: trúng thưởng bất ngờ + đòi thông tin tài khoản ngân hàng.\nCách nghĩ: con có tham gia cuộc thi nào không? Vì sao người gửi lại cần thông tin tài khoản ngân hàng của bố mẹ con?\nTự kiểm tra: người thật sự muốn tặng quà cho con thì có cần số tài khoản ngân hàng của bố mẹ con không?"
+    },
+    {
+     "id": "t5-q24",
+     "q": "Thông tin trên Internet được cập nhật thường xuyên, ví dụ như tin tức, thời tiết, tỉ số bóng đá. Điều này giúp người dùng:",
+     "options": [
+      "Nắm được thông tin mới, kịp thời",
+      "Không cần đọc tin nữa",
+      "Máy tính chạy chậm hơn",
+      "Quên hết thông tin cũ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lợi ích của việc thông tin được cập nhật liên tục.\nDấu hiệu nhận biết: \"cập nhật\" nghĩa là luôn có cái mới nhất.\nCách nghĩ: muốn biết tỉ số trận bóng đang đá, con xem trên mạng thì có biết ngay không?\nTự kiểm tra: lựa chọn của con có nói về điều tốt mà việc cập nhật mang lại không?"
+    },
+    {
+     "id": "t5-q25",
+     "q": "Bố em làm việc ở nhà, gửi báo cáo cho công ty và họp trực tuyến qua Internet. Đây là lợi ích:",
+     "options": [
+      "Giải trí",
+      "Mua sắm",
+      "Làm việc từ xa",
+      "Nghe nhạc"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lợi ích nào gắn với tình huống của bố.\nDấu hiệu nhận biết: \"làm việc ở nhà\", \"gửi báo cáo cho công ty\", \"họp trực tuyến\".\nCách nghĩ: bố đang ở nhà nhưng vẫn hoàn thành công việc của công ty – công ty ở gần hay ở xa nhà?\nTự kiểm tra: bố có đang mua hàng không? Loại lựa chọn đó."
+    },
+    {
+     "id": "t5-q26",
+     "q": "Khi gặp nội dung không phù hợp lứa tuổi trên Internet, em nên:",
+     "options": [
+      "Tiếp tục xem vì tò mò",
+      "Chia sẻ cho bạn cùng xem",
+      "Lưu lại vào máy tính",
+      "Tắt ngay và nói với bố mẹ, thầy cô"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách cư xử đúng khi gặp nội dung xấu.\nDấu hiệu nhận biết: \"không phù hợp lứa tuổi\" -> nội dung có thể gây hại cho con.\nCách nghĩ: nội dung có hại thì nên tránh xa hay lan truyền? Ai có thể giúp con cài đặt chặn nội dung xấu?\nTự kiểm tra: việc con chọn có làm nội dung xấu lan rộng thêm không?"
+    },
+    {
+     "id": "t5-q27",
+     "q": "Đặc điểm \"tính tương tác\" của Internet có nghĩa là:",
+     "options": [
+      "Internet có ở khắp nơi trên thế giới",
+      "Không ai làm chủ Internet",
+      "Internet rất dễ truy cập",
+      "Người dùng có thể trao đổi, phản hồi qua lại với nhau"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nghĩa của \"tính tương tác\".\nDấu hiệu nhận biết: tiếng \"tương\" giống trong \"tương trợ\", \"tương thân tương ái\" – con thử nhớ nghĩa của tiếng này.\nCách nghĩ: khi con bình luận dưới một bài viết và được người khác trả lời, giữa hai người đang diễn ra điều gì? Đặc điểm nào mô tả điều đó?\nTự kiểm tra: mỗi lựa chọn khác ứng với một đặc điểm khác – con hãy gọi tên từng cái để chắc không nhầm."
+    },
+    {
+     "id": "t5-q28",
+     "q": "Điều gì giúp người dùng truy cập được Internet?",
+     "options": [
+      "Thiết bị có kết nối mạng và đăng kí dịch vụ Internet",
+      "Chỉ cần có bàn phím",
+      "Chỉ cần có máy in",
+      "Chỉ cần bật đèn trong phòng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điều kiện để vào được Internet.\nDấu hiệu nhận biết: cần cả thiết bị và đường kết nối.\nCách nghĩ: nhớ phần \"Internet là gì\": người dùng kết nối thông qua ai? Ngoài ra họ cần có gì trong tay?\nTự kiểm tra: một chiếc bàn phím đơn lẻ có tự vào mạng được không?"
+    },
+    {
+     "id": "t5-q29",
+     "q": "Lan dành 30 phút mỗi tối để tra cứu tài liệu học tập trên Internet, sau đó tắt máy đi ngủ. Nhận xét nào đúng?",
+     "options": [
+      "Lan đang nghiện Internet",
+      "Lan sử dụng Internet hợp lí, có ích",
+      "Lan không nên dùng Internet bao giờ",
+      "Lan đang làm việc từ xa cho công ty"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đánh giá cách dùng Internet của Lan.\nDấu hiệu nhận biết: thời gian ngắn, mục đích học tập, biết dừng đúng giờ.\nCách nghĩ: nghiện là dùng quá nhiều, không dừng được – Lan có như vậy không? Mục đích Lan dùng Internet là gì?\nTự kiểm tra: Lan là học sinh – Lan có đang làm việc cho công ty không?"
+    },
+    {
+     "id": "t5-q30",
+     "q": "Dấu hiệu nào cho thấy một bạn có thể đang nghiện Internet?",
+     "options": [
+      "Dùng Internet 15 phút để tra từ điển tiếng Anh",
+      "Gọi video cho ông bà vào cuối tuần",
+      "Xem bản tin thời tiết buổi sáng trước khi đi học",
+      "Thức khuya, bỏ bữa để chơi trò chơi trực tuyến, kết quả học tập sa sút"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Biểu hiện của việc dùng Internet quá mức, không kiểm soát được.\nDấu hiệu nhận biết: nghiện là khi một việc chiếm quá nhiều thời gian và gây hại cho sức khoẻ, học tập, sinh hoạt.\nCách nghĩ: với mỗi lựa chọn, xem thời gian dùng ngắn hay dài, mục đích có ích hay không.\nTự kiểm tra: với lựa chọn con chọn, tự hỏi: việc này có làm ảnh hưởng tới ăn, ngủ, học không?"
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Bài 6. Mạng thông tin toàn cầu",
+   "theory": {
+    "intro": "Bài này con học về mạng thông tin toàn cầu (World Wide Web, viết tắt WWW): trang web, siêu văn bản, siêu liên kết, website, trang chủ, địa chỉ trang web và trình duyệt web dùng để xem trang web.",
+    "sections": [
+     {
+      "heading": "1. Trang web và siêu văn bản",
+      "content": "Trang web là một siêu văn bản được gán địa chỉ truy cập trên Internet.\nSiêu văn bản là văn bản có thể chứa nhiều dạng thông tin: chữ, hình ảnh, âm thanh, video và đặc biệt là các siêu liên kết.\nSiêu liên kết (liên kết) là phần chữ hoặc hình ảnh trên trang web mà khi nháy chuột vào sẽ chuyển tới một trang web khác (hoặc một vị trí khác). Khi di chuột tới siêu liên kết, con trỏ chuột thường chuyển thành hình bàn tay.",
+      "examples": [
+       "Trên trang báo điện tử, nháy chuột vào tiêu đề một bài báo -> mở ra trang chứa nội dung bài báo đó. Tiêu đề ấy là một siêu liên kết.",
+       "Một trang web về động vật có chữ giới thiệu, ảnh con hổ, đoạn video tiếng hổ gầm -> đó là siêu văn bản."
+      ]
+     },
+     {
+      "heading": "2. Website, trang chủ và địa chỉ",
+      "content": "Website là một tập hợp các trang web có liên quan với nhau, thường của cùng một cơ quan, tổ chức, cá nhân, có chung một địa chỉ truy cập.\nTrang chủ là trang web được mở ra đầu tiên khi truy cập website; từ trang chủ có liên kết tới các trang khác của website.\nMỗi trang web có một địa chỉ riêng, ví dụ: https://www.moet.gov.vn (website Bộ Giáo dục và Đào tạo). Muốn mở trang web, gõ địa chỉ vào thanh địa chỉ của trình duyệt rồi nhấn Enter.",
+      "examples": [
+       "Website của trường con gồm nhiều trang: Giới thiệu, Tin tức, Thời khoá biểu... Trang mở ra đầu tiên là trang chủ."
+      ]
+     },
+     {
+      "heading": "3. Mạng thông tin toàn cầu (WWW)",
+      "content": "Mạng thông tin toàn cầu (World Wide Web – WWW, gọi tắt là Web) là hệ thống các website trên Internet, liên kết với nhau bằng các siêu liên kết.\nWWW là một dịch vụ chạy trên Internet. Internet là mạng kết nối các máy tính; WWW là kho thông tin khổng lồ được đặt trên mạng đó. Ngoài WWW, Internet còn có các dịch vụ khác như thư điện tử, trò chuyện trực tuyến.",
+      "examples": [
+       "Giống như hệ thống đường giao thông (Internet) và các cửa hàng mở dọc đường (các website trên WWW)."
+      ]
+     },
+     {
+      "heading": "4. Trình duyệt web",
+      "content": "Trình duyệt web là phần mềm giúp người dùng truy cập và xem các trang web.\nMột số trình duyệt phổ biến: Google Chrome, Cốc Cốc, Microsoft Edge, Mozilla Firefox, Safari.\nCác thành phần thường gặp của trình duyệt: thanh địa chỉ (gõ địa chỉ trang web), các nút Quay lại / Tiến tới, nút Tải lại trang, các thẻ (tab) để mở nhiều trang cùng lúc.\nCách xem trang web: mở trình duyệt -> gõ địa chỉ vào thanh địa chỉ -> nhấn Enter -> nháy vào các liên kết để chuyển trang.",
+      "examples": [
+       "Muốn xem trang của Bộ Giáo dục, con mở Chrome, gõ moet.gov.vn vào thanh địa chỉ rồi nhấn Enter."
+      ]
+     }
+    ],
+    "memorize": [
+     "Trang web là siêu văn bản được gán địa chỉ truy cập trên Internet.",
+     "Siêu văn bản chứa chữ, hình ảnh, âm thanh, video và siêu liên kết.",
+     "Siêu liên kết: nháy vào thì chuyển đến trang/vị trí khác; con trỏ chuột thường thành hình bàn tay.",
+     "Website là tập hợp các trang web liên quan, có chung địa chỉ; trang chủ là trang mở ra đầu tiên.",
+     "WWW là hệ thống các website liên kết với nhau, là một dịch vụ của Internet.",
+     "Trình duyệt web (Chrome, Cốc Cốc, Edge, Firefox...) là phần mềm để xem trang web."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t6-q1",
+     "q": "Trang web là gì?",
+     "options": [
+      "Một tờ giấy in nội dung",
+      "Một siêu văn bản được gán địa chỉ truy cập trên Internet",
+      "Một phần mềm soạn thảo",
+      "Một thiết bị kết nối mạng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Định nghĩa trang web.\nDấu hiệu nhận biết: trang web nằm trên Internet và có thể mở ra bằng địa chỉ.\nCách nghĩ: con có cầm được trang web trên tay như tờ giấy không? Để mở được trang web, con cần gõ cái gì vào trình duyệt?\nTự kiểm tra: một tờ giấy in ra có nháy vào liên kết được không, có mở được bằng trình duyệt không? Vậy nó có còn là trang web không?"
+    },
+    {
+     "id": "t6-q2",
+     "q": "Siêu văn bản có thể chứa những dạng thông tin nào?",
+     "options": [
+      "Chỉ chữ viết",
+      "Chỉ hình ảnh",
+      "Chữ, hình ảnh, âm thanh, video và siêu liên kết",
+      "Chỉ con số"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thành phần của siêu văn bản.\nDấu hiệu nhận biết: chữ \"siêu\" cho biết nó hơn văn bản thường.\nCách nghĩ: trên một trang báo điện tử, ngoài chữ con còn thấy những gì? Có video không? Có chỗ nháy vào để chuyển trang không?\nTự kiểm tra: nghĩ về một trang web thật con từng xem – trên đó có những dạng thông tin nào? Lựa chọn của con có kể đủ không?"
+    },
+    {
+     "id": "t6-q3",
+     "q": "Khi di chuột tới một siêu liên kết, con trỏ chuột thường biến thành hình gì?",
+     "options": [
+      "Bàn tay",
+      "Đồng hồ cát",
+      "Mũi tên hai chiều",
+      "Chữ I"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Dấu hiệu nhận ra siêu liên kết bằng con trỏ chuột.\nDấu hiệu nhận biết: con trỏ đổi hình để báo \"chỗ này nháy vào được\".\nCách nghĩ: con nhớ lại lúc di chuột lên tiêu đề một bài báo trên mạng: con trỏ có còn là mũi tên bình thường không, nó biến thành hình gì?\nTự kiểm tra: đồng hồ cát (vòng xoay) thường xuất hiện khi máy đang bận – đó không phải dấu hiệu liên kết."
+    },
+    {
+     "id": "t6-q4",
+     "q": "Khi nháy chuột vào một siêu liên kết, điều gì xảy ra?",
+     "options": [
+      "Máy tính tắt",
+      "Trang web bị xoá",
+      "Chuyển tới một trang web hoặc vị trí khác",
+      "Bàn phím bị khoá"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tác dụng của siêu liên kết.\nDấu hiệu nhận biết: \"liên kết\" là nối cái này với cái khác.\nCách nghĩ: siêu liên kết nối trang đang xem với đâu? Khi nháy vào thì con đi theo đường nối đó tới chỗ nào?\nTự kiểm tra: nháy vào liên kết có làm máy tính tắt không? Loại lựa chọn đó."
+    },
+    {
+     "id": "t6-q5",
+     "q": "Website là gì?",
+     "options": [
+      "Một trang web duy nhất",
+      "Tập hợp các trang web có liên quan với nhau, có chung địa chỉ truy cập",
+      "Một trình duyệt web",
+      "Một máy tìm kiếm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Định nghĩa website.\nDấu hiệu nhận biết: so sánh \"trang web\" (một trang) với \"website\" (cả một khu).\nCách nghĩ: website của trường con có mấy trang: Giới thiệu, Tin tức, Thời khoá biểu...? Chúng có cùng thuộc về một trường không?\nTự kiểm tra: trình duyệt là phần mềm dùng để xem – đừng nhầm phần mềm xem với thứ được xem."
+    },
+    {
+     "id": "t6-q6",
+     "q": "Trang chủ của một website là:",
+     "options": [
+      "Trang cuối cùng của website",
+      "Trang được mở ra đầu tiên khi truy cập website",
+      "Trang chỉ người chủ mới xem được",
+      "Trang không có liên kết nào"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Trang chủ là trang nào.\nDấu hiệu nhận biết: trang chủ giống như \"cửa chính\" của một ngôi nhà.\nCách nghĩ: khi con gõ địa chỉ website của trường, trang nào hiện ra trước tiên? Từ trang đó con đi tới các trang khác bằng gì?\nTự kiểm tra: chữ \"chủ\" ở đây là \"chính\", không có nghĩa là chỉ người chủ mới được xem."
+    },
+    {
+     "id": "t6-q7",
+     "q": "Phần mềm nào sau đây là trình duyệt web?",
+     "options": [
+      "Microsoft Word",
+      "Paint",
+      "Google Chrome",
+      "Máy tính bỏ túi (Calculator)"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm phần mềm dùng để xem trang web.\nDấu hiệu nhận biết: trình duyệt có thanh địa chỉ để gõ địa chỉ trang web.\nCách nghĩ: khi muốn vào mạng xem tin tức, con mở phần mềm nào trên máy?\nTự kiểm tra: phần mềm vẽ có thanh để gõ địa chỉ trang web không? Loại lựa chọn đó."
+    },
+    {
+     "id": "t6-q8",
+     "q": "WWW là viết tắt của:",
+     "options": [
+      "World Wide Web",
+      "Wireless Wide Wifi",
+      "Web World Window",
+      "Wide Window Web"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tên tiếng Anh đầy đủ của WWW.\nDấu hiệu nhận biết: tiếng Việt gọi WWW là \"mạng thông tin toàn cầu\" – tức là mạng lưới trải rộng khắp thế giới.\nCách nghĩ: con nhớ lại các từ tiếng Anh: \"thế giới\" là gì? \"rộng\" là gì? Chữ \"web\" trong \"website\" nghĩa là mạng lưới. Ghép lại theo thứ tự nào cho đúng nghĩa?\nTự kiểm tra: đọc kĩ từng từ trong lựa chọn của con: nghĩa ghép lại có thành \"mạng lưới rộng khắp thế giới\" không?"
+    },
+    {
+     "id": "t6-q9",
+     "q": "Để mở một trang web khi đã biết địa chỉ, em gõ địa chỉ vào đâu?",
+     "options": [
+      "Thanh địa chỉ của trình duyệt",
+      "Thanh tác vụ của Windows",
+      "Ô vẽ của Paint",
+      "Màn hình khoá điện thoại"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chỗ gõ địa chỉ trang web.\nDấu hiệu nhận biết: muốn xem trang web phải dùng phần mềm trình duyệt.\nCách nghĩ: trong cửa sổ trình duyệt, ở phía trên cùng có một ô dài để gõ. Ô đó tên là gì?\nTự kiểm tra: Paint là phần mềm vẽ – gõ địa chỉ vào đó có mở được trang web không?"
+    },
+    {
+     "id": "t6-q10",
+     "q": "Phát biểu nào đúng về Internet và WWW?",
+     "options": [
+      "Internet và WWW là một",
+      "WWW là một dịch vụ chạy trên Internet",
+      "Internet là một dịch vụ của WWW",
+      "WWW không cần Internet"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Quan hệ giữa Internet và WWW.\nDấu hiệu nhận biết: nhớ ví dụ \"đường giao thông\" và \"các cửa hàng mở dọc đường\".\nCách nghĩ: cái nào giống con đường (hạ tầng kết nối), cái nào giống cửa hàng (thông tin đặt trên đó)? Cửa hàng cần đường hay đường cần cửa hàng?\nTự kiểm tra: ngoài web, Internet còn có thư điện tử, trò chuyện trực tuyến – vậy Internet và WWW có thể là một không?"
+    },
+    {
+     "id": "t6-q11",
+     "q": "Trên trang báo điện tử, em nháy vào tiêu đề một bài báo và trang nội dung bài báo hiện ra. Tiêu đề đó là:",
+     "options": [
+      "Một siêu liên kết",
+      "Một trình duyệt",
+      "Một thiết bị vào",
+      "Một website"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tiêu đề nháy vào được gọi là gì.\nDấu hiệu nhận biết: nháy vào thì chuyển sang trang khác.\nCách nghĩ: nhớ định nghĩa: phần chữ hoặc hình mà nháy vào sẽ chuyển đến trang khác thì gọi là gì?\nTự kiểm tra: một dòng tiêu đề không phải là phần mềm – loại lựa chọn là tên một loại phần mềm."
+    },
+    {
+     "id": "t6-q12",
+     "q": "Trình duyệt web dùng để làm gì?",
+     "options": [
+      "Soạn thảo văn bản",
+      "Truy cập và xem các trang web",
+      "Vẽ tranh",
+      "Diệt virus"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Công dụng của trình duyệt web.\nDấu hiệu nhận biết: \"duyệt\" nghĩa là xem qua, đi qua từng trang.\nCách nghĩ: Chrome, Cốc Cốc là trình duyệt – con thường dùng chúng để làm gì?\nTự kiểm tra: vẽ tranh là việc của Paint – đó là một phần mềm khác."
+    },
+    {
+     "id": "t6-q13",
+     "q": "Trình duyệt web nào được phát triển bởi công ty Việt Nam?",
+     "options": [
+      "Mozilla Firefox",
+      "Safari",
+      "Microsoft Edge",
+      "Cốc Cốc"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Trình duyệt \"made in Việt Nam\".\nDấu hiệu nhận biết: tên trình duyệt nghe thuần Việt.\nCách nghĩ: đọc to từng cái tên – tên nào là tiếng Việt, tên nào là tiếng Anh?\nTự kiểm tra: trình duyệt con chọn có biểu tượng và tên gọi quen thuộc với người Việt không?"
+    },
+    {
+     "id": "t6-q14",
+     "q": "Website của trường em có các trang: Giới thiệu, Tin tức, Thời khoá biểu, Liên hệ. Các trang này:",
+     "options": [
+      "Là các website khác nhau, không liên quan",
+      "Là các trang web có liên quan, cùng thuộc một website",
+      "Là các trình duyệt",
+      "Là các siêu văn bản không có địa chỉ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Quan hệ giữa các trang trong website của trường.\nDấu hiệu nhận biết: các trang cùng nói về một trường.\nCách nghĩ: nhớ định nghĩa website: tập hợp các trang web như thế nào với nhau?\nTự kiểm tra: mỗi trang web đều có địa chỉ – lựa chọn nói \"không có địa chỉ\" có đúng không?"
+    },
+    {
+     "id": "t6-q15",
+     "q": "Nút \"Quay lại\" (mũi tên sang trái) trên trình duyệt dùng để:",
+     "options": [
+      "Đóng trình duyệt",
+      "Trở về trang web vừa xem trước đó",
+      "Tải lại trang hiện tại",
+      "Mở trang mới"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Công dụng của nút Quay lại.\nDấu hiệu nhận biết: tên nút đã gợi ý hướng di chuyển.\nCách nghĩ: con đang ở trang B (mở từ trang A). Nhấn \"quay lại\" thì con sẽ ở trang nào?\nTự kiểm tra: tải lại trang là nút hình mũi tên vòng tròn – đó là nút khác."
+    },
+    {
+     "id": "t6-q16",
+     "q": "Địa chỉ nào sau đây có thể là địa chỉ của một trang web?",
+     "options": [
+      "nguyenvanan@gmail.com",
+      "0912 345 678",
+      "https://www.moet.gov.vn",
+      "Số 5 phố Hàng Bài, Hà Nội"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhận dạng địa chỉ trang web.\nDấu hiệu nhận biết: địa chỉ trang web thường có dạng gõ được vào thanh địa chỉ của trình duyệt, có các phần ngăn cách bằng dấu chấm.\nCách nghĩ: nhớ lại địa chỉ con từng gõ vào thanh địa chỉ của trình duyệt (ví dụ trang của trường con) có dạng thế nào, rồi so từng lựa chọn với mẫu đó.\nTự kiểm tra: thử tưởng tượng gõ lựa chọn của con vào trình duyệt – có mở ra một trang web không?"
+    },
+    {
+     "id": "t6-q17",
+     "q": "Mạng thông tin toàn cầu (WWW) là:",
+     "options": [
+      "Hệ thống các website trên Internet được liên kết với nhau",
+      "Một chiếc máy tính chứa mọi thông tin",
+      "Một loại dây cáp mạng",
+      "Một trình duyệt web"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Khái niệm WWW.\nDấu hiệu nhận biết: \"mạng thông tin\" -> rất nhiều nguồn thông tin nối với nhau.\nCách nghĩ: nhớ ví dụ \"đường giao thông\" (Internet) và \"các cửa hàng mở dọc đường\". WWW ứng với phần nào trong ví dụ? Các \"cửa hàng\" ấy được nối với nhau bằng gì?\nTự kiểm tra: một chiếc máy hay một sợi cáp có thể chứa hết thông tin toàn cầu không?"
+    },
+    {
+     "id": "t6-q18",
+     "q": "Trình duyệt cho phép mở nhiều trang web cùng lúc, mỗi trang nằm trong một:",
+     "options": [
+      "Thẻ (tab)",
+      "Thư mục",
+      "Bàn phím",
+      "Thanh tác vụ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tên của các ô chứa từng trang web trong trình duyệt.\nDấu hiệu nhận biết: nằm ở phía trên cùng cửa sổ trình duyệt, giống những tờ phân trang trong sổ.\nCách nghĩ: khi mở trang mới bằng dấu \"+\" trên trình duyệt, một ô nhỏ mới xuất hiện phía trên. Ô đó gọi là gì?\nTự kiểm tra: thư mục dùng để chứa tệp trên máy, không phải để chứa trang web đang xem."
+    },
+    {
+     "id": "t6-q19",
+     "q": "Một trang web giới thiệu loài hổ có đoạn chữ, ảnh con hổ, video tiếng hổ gầm và nút \"Xem thêm loài báo\". Nút \"Xem thêm loài báo\" là:",
+     "options": [
+      "Dữ liệu âm thanh",
+      "Trình duyệt",
+      "Trang chủ",
+      "Siêu liên kết"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Vai trò của nút dẫn sang nội dung khác.\nDấu hiệu nhận biết: \"Xem thêm\" -> nháy vào sẽ đi tới nội dung khác.\nCách nghĩ: phần nào trên trang web khi nháy vào sẽ chuyển tới trang khác? Nó có tên gọi là gì?\nTự kiểm tra: nút đó có phát ra tiếng không? Loại lựa chọn đó."
+    },
+    {
+     "id": "t6-q20",
+     "q": "Các bước để xem một trang web khi biết địa chỉ là:",
+     "options": [
+      "Gõ địa chỉ -> mở trình duyệt -> tắt máy",
+      "Mở trình duyệt -> gõ địa chỉ vào thanh địa chỉ -> nhấn Enter",
+      "Nhấn Enter -> mở Paint -> gõ địa chỉ",
+      "Mở Word -> gõ địa chỉ -> in ra giấy"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thứ tự các thao tác mở trang web.\nDấu hiệu nhận biết: phải có phần mềm phù hợp trước, rồi mới gõ địa chỉ.\nCách nghĩ: nếu chưa mở trình duyệt thì con gõ địa chỉ vào đâu? Gõ xong địa chỉ thì nhấn phím gì để trình duyệt đi tới trang?\nTự kiểm tra: phần mềm trong lựa chọn của con có đúng là phần mềm để xem trang web không?"
+    },
+    {
+     "id": "t6-q21",
+     "q": "Điểm khác nhau chính giữa siêu văn bản và văn bản thông thường là:",
+     "options": [
+      "Siêu văn bản không có chữ",
+      "Văn bản thông thường có video",
+      "Siêu văn bản có thể chứa siêu liên kết, âm thanh, video",
+      "Siêu văn bản chỉ in được ra giấy"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Siêu văn bản \"siêu\" hơn ở điểm nào.\nDấu hiệu nhận biết: văn bản thông thường như trang sách giấy.\nCách nghĩ: trang sách giấy có phát video được không? Có nháy vào để chuyển trang được không? Trang web thì sao?\nTự kiểm tra: siêu văn bản vẫn có chữ – loại lựa chọn nói ngược điều đó."
+    },
+    {
+     "id": "t6-q22",
+     "q": "Nút có hình mũi tên vòng tròn trên trình duyệt dùng để:",
+     "options": [
+      "Tải lại (làm mới) trang web hiện tại",
+      "Đóng trình duyệt",
+      "Quay về trang trước",
+      "In trang web"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Công dụng của nút có mũi tên quay vòng.\nDấu hiệu nhận biết: mũi tên vòng tròn gợi ý làm lại một lần nữa.\nCách nghĩ: khi trang web hiển thị bị lỗi hoặc chưa cập nhật, con bấm nút này để trình duyệt làm gì với trang đang xem?\nTự kiểm tra: nút quay về trang trước có hình mũi tên chỉ sang trái, không phải hình vòng tròn."
+    },
+    {
+     "id": "t6-q23",
+     "q": "Trong các dịch vụ sau, dịch vụ nào là dịch vụ của Internet nhưng KHÔNG phải là WWW?",
+     "options": [
+      "Xem trang báo điện tử",
+      "Xem website của trường",
+      "Thư điện tử",
+      "Đọc trang web bách khoa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm dịch vụ chạy trên Internet nhưng không phải là xem trang web.\nDấu hiệu nhận biết: nhớ câu trong bài: \"Ngoài WWW, Internet còn có các dịch vụ khác...\".\nCách nghĩ: WWW là hệ thống các website. Với mỗi lựa chọn, tự hỏi: việc này có phải là mở và xem một trang web không?\nTự kiểm tra: dịch vụ con chọn có còn hoạt động theo cách riêng của nó, không cần đọc trang web của ai không?"
+    },
+    {
+     "id": "t6-q24",
+     "q": "Từ trang chủ của một website, em có thể đi tới các trang khác của website đó bằng cách:",
+     "options": [
+      "Tắt máy rồi bật lại",
+      "Rút dây mạng",
+      "Gõ phím Delete",
+      "Nháy vào các siêu liên kết trên trang chủ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách di chuyển từ trang chủ sang trang khác.\nDấu hiệu nhận biết: trang chủ có các mục như Tin tức, Giới thiệu...\nCách nghĩ: các mục đó khi di chuột tới, con trỏ đổi thành bàn tay. Nháy vào thì sao? Chúng gọi là gì?\nTự kiểm tra: tắt máy có giúp con xem được trang khác không? Loại lựa chọn đó."
+    },
+    {
+     "id": "t6-q25",
+     "q": "Phát biểu nào SAI?",
+     "options": [
+      "Mỗi trang web có một địa chỉ truy cập",
+      "Trình duyệt web dùng để xem trang web",
+      "Siêu liên kết chỉ có thể là chữ, không thể là hình ảnh",
+      "Website gồm nhiều trang web liên quan"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm câu nói không đúng.\nDấu hiệu nhận biết: chữ \"SAI\" – ba câu khớp với bài học, một câu không khớp.\nCách nghĩ: với mỗi câu, nhớ lại một trang web thật. Ví dụ: trên trang báo điện tử, con có thể nháy vào những phần nào để chuyển trang?\nTự kiểm tra: đối chiếu từng câu với phần ghi nhớ; câu đúng thì có trong ghi nhớ."
+    },
+    {
+     "id": "t6-q26",
+     "q": "Website và trang web khác nhau ở điểm nào?",
+     "options": [
+      "Trang web luôn lớn hơn website",
+      "Website không có địa chỉ truy cập",
+      "Trang web không bao giờ chứa siêu liên kết",
+      "Website gồm nhiều trang web có liên quan; mỗi trang web là một trang trong đó"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Phân biệt hai khái niệm \"website\" và \"trang web\".\nDấu hiệu nhận biết: nhớ ví dụ website của trường với các trang Giới thiệu, Tin tức, Thời khoá biểu.\nCách nghĩ: trong ví dụ đó, cái nào là \"cả khu\", cái nào là \"từng trang\"? Cái nào chứa cái nào?\nTự kiểm tra: mỗi trang web đều có địa chỉ và thường có liên kết – đối chiếu lại với phần ghi nhớ."
+    },
+    {
+     "id": "t6-q27",
+     "q": "Khi xem một trang web, phần nào cho em biết địa chỉ của trang đang mở?",
+     "options": [
+      "Thanh địa chỉ",
+      "Nút tải lại",
+      "Thanh cuộn",
+      "Biểu tượng loa"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chỗ hiển thị địa chỉ trang đang xem.\nDấu hiệu nhận biết: chỗ con gõ địa chỉ cũng là chỗ hiện địa chỉ.\nCách nghĩ: phía trên cửa sổ trình duyệt có một ô dài chứa dòng chữ bắt đầu bằng https://... Ô đó tên gì?\nTự kiểm tra: thanh cuộn dùng để kéo trang lên xuống, không chứa địa chỉ."
+    },
+    {
+     "id": "t6-q28",
+     "q": "Lợi ích của siêu liên kết đối với người đọc trang web là:",
+     "options": [
+      "Làm trang web chạy chậm hơn",
+      "Làm mất nội dung trang web",
+      "Bắt buộc phải in trang web ra giấy",
+      "Giúp chuyển nhanh tới thông tin liên quan mà không cần gõ địa chỉ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Siêu liên kết giúp ích gì cho người đọc.\nDấu hiệu nhận biết: siêu liên kết nối các trang lại với nhau.\nCách nghĩ: nếu không có siêu liên kết, muốn sang trang khác con phải làm gì? Có liên kết rồi thì việc đó nhanh hơn thế nào?\nTự kiểm tra: lựa chọn của con có nói tới điều thuận tiện mà liên kết mang lại không?"
+    },
+    {
+     "id": "t6-q29",
+     "q": "Em muốn đọc trang web Bộ Giáo dục và Đào tạo nhưng máy chưa kết nối Internet. Điều gì sẽ xảy ra khi em gõ địa chỉ vào trình duyệt?",
+     "options": [
+      "Trang web vẫn mở bình thường",
+      "Máy tính tự kết nối Internet không cần mạng",
+      "Trang web được in ra giấy",
+      "Trình duyệt báo không thể truy cập vì không có kết nối"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Có xem được trang web khi máy không có mạng không.\nDấu hiệu nhận biết: WWW là dịch vụ chạy trên Internet.\nCách nghĩ: trang web nằm ở máy chủ ở nơi khác. Không có đường kết nối thì dữ liệu của trang có tới được máy con không?\nTự kiểm tra: máy tính có tự tạo ra kết nối Internet mà không cần wifi, cáp hay 4G không?"
+    },
+    {
+     "id": "t6-q30",
+     "q": "Em gõ nhầm một chữ trong địa chỉ trang web. Điều gì có thể xảy ra?",
+     "options": [
+      "Trình duyệt vẫn luôn mở đúng trang em muốn",
+      "Máy tính bị hỏng",
+      "Địa chỉ tự động sửa thành địa chỉ thư điện tử",
+      "Trình duyệt có thể báo lỗi hoặc mở ra một trang khác"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hậu quả của việc gõ sai địa chỉ.\nDấu hiệu nhận biết: mỗi trang web có một địa chỉ riêng, khác nhau dù chỉ một chữ.\nCách nghĩ: giống như ghi sai số nhà khi gửi thư – thư có tới đúng nơi không? Có thể tới nhà người khác hoặc không tới đâu cả?\nTự kiểm tra: gõ sai chữ có làm hỏng phần cứng máy tính không? Loại lựa chọn quá đà."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Bài 7. Tìm kiếm thông tin trên Internet",
+   "theory": {
+    "intro": "Bài này con học về máy tìm kiếm, từ khoá tìm kiếm, các bước tìm thông tin trên Internet và một số mẹo giúp tìm kiếm nhanh, chính xác. Con cũng học cách chọn lọc kết quả đáng tin cậy.",
+    "sections": [
+     {
+      "heading": "1. Máy tìm kiếm",
+      "content": "Máy tìm kiếm là một website đặc biệt giúp người dùng tìm kiếm thông tin trên Internet một cách nhanh chóng theo từ khoá.\nMột số máy tìm kiếm phổ biến: Google (google.com), Bing (bing.com), Cốc Cốc (coccoc.com), Yahoo.\nKết quả tìm kiếm là danh sách các trang web có chứa từ khoá; mỗi kết quả thường có tiêu đề (là một liên kết), địa chỉ trang và một đoạn mô tả ngắn.\nMáy tìm kiếm còn có thể tìm hình ảnh, video, tin tức...",
+      "examples": [
+       "Gõ \"cách trồng cây cà chua\" vào Google -> hiện ra danh sách nhiều trang web hướng dẫn trồng cà chua."
+      ]
+     },
+     {
+      "heading": "2. Từ khoá tìm kiếm",
+      "content": "Từ khoá là từ hoặc cụm từ liên quan đến nội dung cần tìm, do người dùng gõ vào ô tìm kiếm.\nChọn từ khoá tốt:\n- Ngắn gọn, nêu đúng ý chính cần tìm.\n- Cụ thể, đặc trưng; tránh từ quá chung chung.\n- Có thể thêm từ để thu hẹp kết quả (ví dụ thêm địa danh, thời gian).\nMẹo: đặt cụm từ trong dấu ngoặc kép (\" \") để máy tìm kiếm tìm các trang chứa đúng nguyên cụm từ đó theo đúng thứ tự.",
+      "examples": [
+       "Muốn tìm về Vịnh Hạ Long: từ khoá \"Vịnh Hạ Long\" tốt hơn từ khoá \"vịnh\" (quá chung).",
+       "Gõ \"Hồ Hoàn Kiếm\" (có ngoặc kép) -> kết quả chứa đúng cụm từ Hồ Hoàn Kiếm."
+      ]
+     },
+     {
+      "heading": "3. Các bước tìm kiếm thông tin",
+      "content": "Bước 1: Mở trình duyệt, truy cập máy tìm kiếm (ví dụ google.com).\nBước 2: Gõ từ khoá vào ô tìm kiếm.\nBước 3: Nhấn Enter (hoặc nháy nút Tìm kiếm).\nBước 4: Xem danh sách kết quả, nháy vào liên kết phù hợp để đọc thông tin.\nMuốn tìm hình ảnh: sau khi tìm, chọn mục \"Hình ảnh\" ở phía trên danh sách kết quả.",
+      "examples": [
+       "Tìm ảnh con voi: gõ \"con voi\" -> Enter -> chọn mục Hình ảnh."
+      ]
+     },
+     {
+      "heading": "4. Chọn lọc và sử dụng kết quả tìm kiếm",
+      "content": "Không phải mọi kết quả đều chính xác. Nên ưu tiên các trang web tin cậy: trang của cơ quan nhà nước (.gov.vn), trường học, báo chí chính thống, từ điển, bách khoa.\nNên so sánh thông tin từ nhiều nguồn.\nKhi dùng thông tin, hình ảnh của người khác cần ghi rõ nguồn, tôn trọng bản quyền; không chép nguyên văn bài trên mạng để nộp làm bài của mình.",
+      "examples": [
+       "Tìm số dân của Việt Nam: tin trang Tổng cục Thống kê hơn là một bình luận không rõ nguồn trên mạng xã hội."
+      ]
+     }
+    ],
+    "memorize": [
+     "Máy tìm kiếm là website giúp tìm thông tin trên Internet theo từ khoá (Google, Bing, Cốc Cốc...).",
+     "Từ khoá là từ/cụm từ liên quan đến nội dung cần tìm.",
+     "Từ khoá nên ngắn gọn, cụ thể, đúng ý chính.",
+     "Đặt cụm từ trong dấu ngoặc kép để tìm chính xác cụm từ đó.",
+     "Các bước: mở máy tìm kiếm -> gõ từ khoá -> Enter -> chọn kết quả phù hợp.",
+     "Ưu tiên nguồn tin cậy, so sánh nhiều nguồn và ghi rõ nguồn khi sử dụng."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t7-q1",
+     "q": "Máy tìm kiếm là gì?",
+     "options": [
+      "Một chiếc máy tính đặt ở thư viện",
+      "Một website đặc biệt giúp tìm kiếm thông tin trên Internet theo từ khoá",
+      "Một thiết bị kết nối mạng",
+      "Một phần mềm vẽ tranh"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Định nghĩa máy tìm kiếm.\nDấu hiệu nhận biết: dù gọi là \"máy\" nhưng con mở nó bằng trình duyệt, gõ địa chỉ như google.com.\nCách nghĩ: con truy cập google.com giống như truy cập một trang web hay giống như bật một chiếc máy thật? Con dùng nó để làm gì?\nTự kiểm tra: máy tìm kiếm có phải là một thiết bị phần cứng con cầm được, cắm dây được không?"
+    },
+    {
+     "id": "t7-q2",
+     "q": "Đâu là một máy tìm kiếm?",
+     "options": [
+      "Microsoft Word",
+      "Google",
+      "Paint",
+      "Windows"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tên một máy tìm kiếm.\nDấu hiệu nhận biết: máy tìm kiếm có một ô để gõ từ khoá và trả về danh sách trang web.\nCách nghĩ: khi muốn tra cứu \"thủ đô của Nhật Bản\" trên mạng, con thường vào trang nào?\nTự kiểm tra: phần mềm soạn thảo và phần mềm vẽ có tìm được trang web trên Internet không?"
+    },
+    {
+     "id": "t7-q3",
+     "q": "Từ khoá tìm kiếm là:",
+     "options": [
+      "Mật khẩu để mở máy tính",
+      "Từ hoặc cụm từ liên quan đến nội dung cần tìm",
+      "Chiếc chìa khoá mở cửa phòng máy",
+      "Tên của trình duyệt"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nghĩa của \"từ khoá\" trong tìm kiếm.\nDấu hiệu nhận biết: \"khoá\" ở đây là then chốt, quan trọng nhất – không phải ổ khoá.\nCách nghĩ: khi con gõ vào ô tìm kiếm, con gõ những từ nói về điều gì?\nTự kiểm tra: mật khẩu là để bảo vệ, không phải để tìm thông tin – đừng nhầm."
+    },
+    {
+     "id": "t7-q4",
+     "q": "Em muốn tìm thông tin về Vịnh Hạ Long. Từ khoá nào phù hợp nhất?",
+     "options": [
+      "vịnh",
+      "Vịnh Hạ Long",
+      "du lịch",
+      "nước biển"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn từ khoá cụ thể, đúng ý nhất.\nDấu hiệu nhận biết: từ khoá tốt phải cụ thể, đặc trưng cho điều cần tìm.\nCách nghĩ: nếu gõ một từ quá chung, máy sẽ trả về thông tin về rất nhiều nơi khác. Từ khoá nào chỉ đúng một địa danh con cần?\nTự kiểm tra: tưởng tượng kết quả của từ khoá con chọn – phần lớn các trang có nói về đúng nơi con cần không?"
+    },
+    {
+     "id": "t7-q5",
+     "q": "Muốn máy tìm kiếm trả về các trang chứa đúng nguyên cụm từ \"Hồ Hoàn Kiếm\", em nên:",
+     "options": [
+      "Đặt cụm từ trong dấu ngoặc kép",
+      "Viết hoa toàn bộ cụm từ",
+      "Gõ thêm nhiều dấu chấm than",
+      "Gõ cụm từ hai lần"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Mẹo tìm chính xác một cụm từ.\nDấu hiệu nhận biết: nhớ mẹo trong phần \"Từ khoá tìm kiếm\".\nCách nghĩ: nhớ ví dụ \"Hồ Hoàn Kiếm\" trong bài: cụm từ đó được viết như thế nào để kết quả chứa đúng nguyên cụm?\nTự kiểm tra: máy tìm kiếm thường không phân biệt chữ hoa, chữ thường – vậy viết hoa có giúp giữ nguyên cụm từ không?"
+    },
+    {
+     "id": "t7-q6",
+     "q": "Sau khi gõ từ khoá vào ô tìm kiếm, em nhấn phím nào để bắt đầu tìm?",
+     "options": [
+      "Phím Esc",
+      "Phím Delete",
+      "Phím Enter",
+      "Phím Caps Lock"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phím dùng để \"ra lệnh\" tìm kiếm.\nDấu hiệu nhận biết: phím này cũng dùng khi gõ xong địa chỉ trang web.\nCách nghĩ: khi gõ xong địa chỉ trang web, con nhấn phím nào để trình duyệt đi tới trang? Ô tìm kiếm cũng dùng phím đó.\nTự kiểm tra: Delete dùng để xoá – xoá thì không ra lệnh tìm kiếm được."
+    },
+    {
+     "id": "t7-q7",
+     "q": "Kết quả tìm kiếm thường hiển thị dưới dạng:",
+     "options": [
+      "Một bài hát",
+      "Danh sách các trang web, mỗi kết quả có tiêu đề, địa chỉ và mô tả ngắn",
+      "Một tệp văn bản Word",
+      "Một bức ảnh duy nhất"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hình thức trang kết quả tìm kiếm.\nDấu hiệu nhận biết: kết quả có thể có rất nhiều trang web liên quan.\nCách nghĩ: nhớ lại lần con tìm \"cách trồng cà chua\": màn hình hiện ra một trang hay nhiều dòng kết quả xếp dưới nhau? Mỗi dòng gồm những gì?\nTự kiểm tra: kết quả có tự động trở thành một tệp Word trong máy con không?"
+    },
+    {
+     "id": "t7-q8",
+     "q": "Từ khoá nào sau đây quá chung chung, khó cho kết quả đúng ý?",
+     "options": [
+      "Cách gấp hạc giấy",
+      "Lịch sử Chiến thắng Điện Biên Phủ",
+      "con vật",
+      "Đặc điểm loài chim cánh cụt"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm từ khoá kém nhất vì quá rộng.\nDấu hiệu nhận biết: từ khoá chung chung là từ có thể chỉ rất nhiều thứ khác nhau.\nCách nghĩ: với mỗi từ khoá, tự hỏi: máy có biết chính xác mình cần tìm điều gì không, hay sẽ trả về đủ thứ?\nTự kiểm tra: từ khoá con chọn có nói rõ cần tìm về con gì, việc gì cụ thể không?"
+    },
+    {
+     "id": "t7-q9",
+     "q": "Thứ tự đúng các bước tìm kiếm thông tin trên Internet là:",
+     "options": [
+      "Gõ từ khoá -> mở máy tìm kiếm -> nhấn Enter -> chọn kết quả",
+      "Mở máy tìm kiếm -> gõ từ khoá -> nhấn Enter -> chọn kết quả phù hợp",
+      "Chọn kết quả -> gõ từ khoá -> mở máy tìm kiếm -> nhấn Enter",
+      "Nhấn Enter -> chọn kết quả -> gõ từ khoá -> mở máy tìm kiếm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thứ tự các bước tìm kiếm.\nDấu hiệu nhận biết: làm theo logic: chưa có chỗ gõ thì chưa gõ được; chưa tìm thì chưa có kết quả để chọn.\nCách nghĩ: việc nào phải làm đầu tiên để có ô tìm kiếm? Việc nào chỉ làm được ở cuối cùng?\nTự kiểm tra: đọc lựa chọn của con như một câu chuyện, mỗi bước có làm được nhờ bước trước không?"
+    },
+    {
+     "id": "t7-q10",
+     "q": "Em muốn tìm ảnh con voi để làm bài thuyết trình. Sau khi gõ \"con voi\" và nhấn Enter, em nên chọn mục nào?",
+     "options": [
+      "Tin tức",
+      "Bản đồ",
+      "Mua sắm",
+      "Hình ảnh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Mục giúp lọc kết quả là ảnh.\nDấu hiệu nhận biết: phía trên danh sách kết quả có nhiều mục để lọc theo loại thông tin.\nCách nghĩ: con cần loại thông tin nào: chữ, bản đồ, tin tức hay ảnh? Chọn mục có tên tương ứng.\nTự kiểm tra: mục con chọn có cho ra đúng loại thông tin con cần dán vào bài thuyết trình không?"
+    },
+    {
+     "id": "t7-q11",
+     "q": "Trang web nào thường đáng tin cậy hơn khi tìm thông tin về chính sách giáo dục?",
+     "options": [
+      "Một bình luận không rõ tên trên mạng xã hội",
+      "Trang của Bộ Giáo dục và Đào tạo (moet.gov.vn)",
+      "Một tin nhắn được chuyển tiếp nhiều lần",
+      "Một trang quảng cáo bán hàng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nguồn thông tin đáng tin cậy.\nDấu hiệu nhận biết: nguồn tin cậy là trang của cơ quan chính thức, có trách nhiệm với thông tin mình đưa ra.\nCách nghĩ: ai là người ban hành chính sách giáo dục? Trang web của ai sẽ có thông tin chính xác nhất?\nTự kiểm tra: nguồn con chọn có cho biết rõ ai đưa ra thông tin, và người đó có chịu trách nhiệm về thông tin không?"
+    },
+    {
+     "id": "t7-q12",
+     "q": "Khi dùng hình ảnh tìm được trên Internet cho bài thuyết trình, em nên:",
+     "options": [
+      "Ghi rõ nguồn của hình ảnh",
+      "Nói rằng mình tự vẽ",
+      "Xoá tên tác giả trên ảnh",
+      "Bán lại hình ảnh đó"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách dùng tài liệu của người khác cho đúng.\nDấu hiệu nhận biết: hình ảnh trên mạng là sản phẩm do người khác tạo ra.\nCách nghĩ: nếu con vẽ một bức tranh đẹp và người khác dùng mà không nhắc tên con, con thấy thế nào? Vậy mình nên làm gì để tôn trọng người tạo ra ảnh?\nTự kiểm tra: lựa chọn của con có trung thực và tôn trọng tác giả không?"
+    },
+    {
+     "id": "t7-q13",
+     "q": "Để kết quả tìm kiếm về \"lễ hội\" tập trung vào Huế, em nên dùng từ khoá:",
+     "options": [
+      "lễ hội",
+      "lễ hội Huế",
+      "hội",
+      "Việt Nam"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách thu hẹp kết quả tìm kiếm.\nDấu hiệu nhận biết: mẹo: thêm địa danh để kết quả cụ thể hơn.\nCách nghĩ: nếu chỉ gõ một từ chung, kết quả sẽ có lễ hội ở khắp nơi. Muốn chỉ có lễ hội ở một nơi, con cần thêm gì vào từ khoá?\nTự kiểm tra: từ khoá của con có chứa cả \"điều cần tìm\" và \"nơi cần tìm\" không?"
+    },
+    {
+     "id": "t7-q14",
+     "q": "Máy tìm kiếm Cốc Cốc có địa chỉ là:",
+     "options": [
+      "coccoc.com",
+      "google.com",
+      "bing.com",
+      "moet.gov.vn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Địa chỉ trang của máy tìm kiếm Cốc Cốc.\nDấu hiệu nhận biết: địa chỉ của một máy tìm kiếm thường giống tên của nó.\nCách nghĩ: với mỗi địa chỉ, tự hỏi: đây là trang của ai? Trang nào mang tên của Cốc Cốc?\nTự kiểm tra: moet.gov.vn là trang của một cơ quan nhà nước, không phải máy tìm kiếm."
+    },
+    {
+     "id": "t7-q15",
+     "q": "Vì sao nên so sánh thông tin từ nhiều nguồn khác nhau?",
+     "options": [
+      "Để máy tính chạy nhanh hơn",
+      "Để kiểm tra độ chính xác, tránh tin sai",
+      "Để tốn nhiều thời gian hơn",
+      "Để không phải đọc thông tin"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lợi ích của việc đối chiếu nhiều nguồn.\nDấu hiệu nhận biết: trên mạng có cả tin đúng lẫn tin sai.\nCách nghĩ: nếu ba trang web uy tín cùng nói một điều, còn một trang nói khác hẳn, con tin bên nào hơn?\nTự kiểm tra: việc so sánh có liên quan gì đến tốc độ máy tính không?"
+    },
+    {
+     "id": "t7-q16",
+     "q": "Bạn Nam chép nguyên một bài văn trên mạng rồi nộp cho cô và nói là mình tự viết. Việc làm này:",
+     "options": [
+      "Đúng, vì bài trên mạng ai cũng được dùng",
+      "Đúng, vì giúp tiết kiệm thời gian",
+      "Đúng, nếu bài văn hay",
+      "Sai, vì không trung thực và không tôn trọng tác giả"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đánh giá việc làm của Nam.\nDấu hiệu nhận biết: \"nói là mình tự viết\" trong khi thật ra là chép.\nCách nghĩ: Nam có nói thật với cô không? Người viết bài văn gốc có được nhắc tên không?\nTự kiểm tra: một bài văn hay hay tiết kiệm thời gian có làm cho việc nói dối trở thành đúng không?"
+    },
+    {
+     "id": "t7-q17",
+     "q": "Mỗi kết quả trong danh sách tìm kiếm thường có phần tiêu đề. Khi nháy vào tiêu đề đó, em sẽ:",
+     "options": [
+      "Xoá kết quả",
+      "Tắt trình duyệt",
+      "Mở trang web tương ứng",
+      "Gửi thư điện tử"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điều xảy ra khi nháy vào tiêu đề kết quả.\nDấu hiệu nhận biết: tiêu đề kết quả thường có màu xanh, khi di chuột tới con trỏ đổi thành bàn tay.\nCách nghĩ: nhớ bài 6: phần nháy vào được và chuyển trang gọi là siêu liên kết. Vậy nháy vào thì chuyển tới đâu?\nTự kiểm tra: nháy vào liên kết có làm mất kết quả hay đóng trình duyệt không?"
+    },
+    {
+     "id": "t7-q18",
+     "q": "Em muốn biết \"Thủ đô của nước Pháp là thành phố nào\". Từ khoá nào ngắn gọn, đúng ý nhất?",
+     "options": [
+      "nước",
+      "thành phố",
+      "châu Âu",
+      "thủ đô nước Pháp"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Từ khoá ngắn mà vẫn đủ ý chính.\nDấu hiệu nhận biết: ý chính của câu hỏi gồm hai phần: cái cần tìm là gì, của nước nào.\nCách nghĩ: gạch chân những từ quan trọng nhất trong câu hỏi, bỏ những từ phụ. Còn lại những từ nào?\nTự kiểm tra: từ khoá con chọn có đủ cả \"cái cần tìm\" và \"của ai\" không? Thiếu một phần thì kết quả sẽ lan man."
+    },
+    {
+     "id": "t7-q19",
+     "q": "Ngoài trang web, máy tìm kiếm còn có thể giúp em tìm:",
+     "options": [
+      "Hình ảnh, video, tin tức",
+      "Đồ vật bị rơi trong nhà",
+      "Bạn bè đang trốn khi chơi trốn tìm",
+      "Chiếc chìa khoá bị mất"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Những loại thông tin khác máy tìm kiếm tìm được.\nDấu hiệu nhận biết: máy tìm kiếm chỉ tìm được những gì có trên Internet.\nCách nghĩ: phía trên trang kết quả có những mục nào ngoài \"Tất cả\"? Những thứ đó có nằm trên mạng không?\nTự kiểm tra: ở trang kết quả, các mục phía trên (Tất cả, ...) cho biết máy tìm kiếm tìm được những loại nào – lựa chọn của con có khớp với các mục đó không?"
+    },
+    {
+     "id": "t7-q20",
+     "q": "Khi gõ từ khoá \"cách làm diều giấy\", kết quả nào sau đây phù hợp nhất để đọc?",
+     "options": [
+      "Trang bán điện thoại giảm giá",
+      "Trang tin thời tiết",
+      "Trang hướng dẫn từng bước làm diều bằng giấy",
+      "Trang trò chơi điện tử"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn kết quả đúng với mục đích tìm kiếm.\nDấu hiệu nhận biết: từ khoá cho biết con muốn \"cách làm\" một đồ vật.\nCách nghĩ: đọc tiêu đề từng kết quả, tự hỏi: trang này có giúp con làm được chiếc diều không?\nTự kiểm tra: những trang quảng cáo, trò chơi đôi khi cũng hiện ra – chúng có liên quan đến điều con cần không?"
+    },
+    {
+     "id": "t7-q21",
+     "q": "Phát biểu nào đúng?",
+     "options": [
+      "Mọi kết quả tìm kiếm đều chính xác 100%",
+      "Kết quả đứng đầu danh sách luôn là đúng nhất",
+      "Cần chọn lọc kết quả, ưu tiên nguồn tin cậy",
+      "Không cần đọc kết quả, chỉ cần xem số lượng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm câu đúng về kết quả tìm kiếm.\nDấu hiệu nhận biết: máy tìm kiếm chỉ tìm các trang có chứa từ khoá, nó không kiểm tra giúp con trang nào đúng, trang nào sai.\nCách nghĩ: với mỗi câu, thử nghĩ một tình huống thực tế làm câu đó sai. Câu nào không bị tình huống nào bác bỏ?\nTự kiểm tra: đối chiếu câu con chọn với phần \"Chọn lọc và sử dụng kết quả tìm kiếm\" trong bài."
+    },
+    {
+     "id": "t7-q22",
+     "q": "Em gõ từ khoá \"cây\" nhưng nhận được rất nhiều kết quả không liên quan. Em nên làm gì?",
+     "options": [
+      "Tắt máy và không tìm nữa",
+      "Gõ từ khoá bằng chữ in hoa",
+      "Xoá bớt từ khoá thành một chữ cái",
+      "Thêm từ để từ khoá cụ thể hơn, ví dụ \"cây bàng mùa đông\""
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách sửa từ khoá khi kết quả quá nhiều, lan man.\nDấu hiệu nhận biết: từ khoá chỉ có một từ rất chung.\nCách nghĩ: từ khoá càng chung thì kết quả càng rộng. Muốn thu hẹp, con nên làm từ khoá dài hơn, rõ hơn hay ngắn đi?\nTự kiểm tra: chữ in hoa hay chữ thường thường cho kết quả giống nhau – đó không phải cách thu hẹp."
+    },
+    {
+     "id": "t7-q23",
+     "q": "Đâu KHÔNG phải là máy tìm kiếm?",
+     "options": [
+      "Google",
+      "Bing",
+      "Cốc Cốc",
+      "Microsoft Excel"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm cái tên không phải máy tìm kiếm.\nDấu hiệu nhận biết: chữ \"KHÔNG\" – ba tên là máy tìm kiếm, một tên là phần mềm làm việc khác.\nCách nghĩ: nhớ danh sách máy tìm kiếm trong bài. Tên nào không có trong danh sách đó?\nTự kiểm tra: phần mềm con chọn có ô để gõ từ khoá tìm trang web trên Internet không?"
+    },
+    {
+     "id": "t7-q24",
+     "q": "Từ khoá có đặt trong dấu ngoặc kép \"học sinh lớp 6\" sẽ cho kết quả là các trang:",
+     "options": [
+      "Chứa đúng nguyên cụm \"học sinh lớp 6\" theo đúng thứ tự",
+      "Không chứa chữ nào trong cụm từ",
+      "Chỉ chứa chữ \"lớp\"",
+      "Chỉ có hình ảnh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tác dụng của dấu ngoặc kép trong từ khoá.\nDấu hiệu nhận biết: nhớ mẹo tìm kiếm chính xác đã học.\nCách nghĩ: dấu ngoặc kép báo cho máy tìm kiếm phải giữ cụm từ như thế nào – tách rời từng chữ hay giữ nguyên cả cụm?\nTự kiểm tra: dấu ngoặc kép không làm máy bỏ đi các chữ con đã gõ."
+    },
+    {
+     "id": "t7-q25",
+     "q": "Em cần tìm thông tin cho bài \"Các loài chim ở Việt Nam\". Thứ tự làm nào hợp lí nhất?",
+     "options": [
+      "Chọn đại một trang bất kì rồi chép hết",
+      "Chép bài của bạn",
+      "Chọn từ khoá -> tìm kiếm -> đọc, chọn lọc từ nguồn tin cậy -> ghi chép ý chính và ghi nguồn",
+      "Tìm một lần và tin ngay kết quả đầu tiên"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách làm hợp lí khi tìm thông tin cho bài tập.\nDấu hiệu nhận biết: nhớ các bước tìm kiếm và phần chọn lọc kết quả.\nCách nghĩ: nhớ lại các bước tìm kiếm và phần \"Chọn lọc và sử dụng kết quả tìm kiếm\". Lựa chọn nào làm đúng theo tinh thần đó?\nTự kiểm tra: tưởng tượng làm theo lựa chọn của con: bài làm có thông tin chính xác và có trung thực không?"
+    },
+    {
+     "id": "t7-q26",
+     "q": "Ô tìm kiếm trên trang của máy tìm kiếm dùng để:",
+     "options": [
+      "Gõ từ khoá cần tìm",
+      "Gõ mật khẩu thư điện tử",
+      "Vẽ hình",
+      "Hiển thị giờ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Công dụng của ô tìm kiếm.\nDấu hiệu nhận biết: ô dài ở giữa trang google.com.\nCách nghĩ: ở bước 2 của các bước tìm kiếm, con gõ cái gì vào ô đó?\nTự kiểm tra: không bao giờ nên gõ mật khẩu vào nơi không phải ô đăng nhập."
+    },
+    {
+     "id": "t7-q27",
+     "q": "Trường hợp nào sau đây dùng máy tìm kiếm là hợp lí?",
+     "options": [
+      "Tìm hiểu cách phòng tránh đuối nước cho học sinh",
+      "Tìm cách lấy mật khẩu tài khoản của bạn khác",
+      "Tìm trò chơi để chơi trong giờ học",
+      "Tìm bài giải để chép nộp bài kiểm tra"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Mục đích tìm kiếm đúng đắn.\nDấu hiệu nhận biết: dùng Internet phải có mục đích tốt, không làm hại ai, không gian lận.\nCách nghĩ: với mỗi trường hợp, tự hỏi: việc này có giúp ích cho mình mà không gây hại hay gian dối với ai không?\nTự kiểm tra: lấy mật khẩu của người khác có phải là việc đúng không?"
+    },
+    {
+     "id": "t7-q28",
+     "q": "Kết quả tìm kiếm với từ khoá \"bánh chưng\" có hàng triệu trang. Điều này cho thấy:",
+     "options": [
+      "Máy tìm kiếm bị hỏng",
+      "Chỉ có một trang nói về bánh chưng",
+      "Không nên tìm kiếm trên Internet",
+      "Trên Internet có rất nhiều trang chứa từ khoá đó, cần chọn lọc"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ý nghĩa của số lượng kết quả rất lớn.\nDấu hiệu nhận biết: \"hàng triệu trang\".\nCách nghĩ: thông tin trên Internet có phong phú không? Với rất nhiều kết quả như vậy, con có đọc hết được không, hay phải chọn?\nTự kiểm tra: con số hàng triệu có mâu thuẫn với câu \"chỉ có một trang\" không?"
+    },
+    {
+     "id": "t7-q29",
+     "q": "Để tìm từ khoá phù hợp cho câu hỏi \"Sông nào dài nhất Việt Nam?\", cách làm tốt là:",
+     "options": [
+      "Gõ một chữ \"sông\"",
+      "Gõ \"nhất\"",
+      "Gõ tên một bài hát về sông",
+      "Chọn các từ chính: \"sông dài nhất Việt Nam\""
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách rút từ khoá từ một câu hỏi.\nDấu hiệu nhận biết: từ khoá nên giữ các từ chính, bỏ các từ hỏi như \"nào\", dấu chấm hỏi.\nCách nghĩ: gạch chân những từ chính trong câu hỏi: đối tượng cần tìm là gì, đặc điểm gì, ở phạm vi nào? Bỏ các từ để hỏi.\nTự kiểm tra: từ khoá con chọn có giữ đủ ba ý: đối tượng, đặc điểm, phạm vi không?"
+    },
+    {
+     "id": "t7-q30",
+     "q": "Bạn Hoa đọc trên một trang web lạ rằng \"Ăn kẹo giúp răng chắc khoẻ\". Hoa nên làm gì?",
+     "options": [
+      "Tin ngay và ăn thật nhiều kẹo",
+      "Chia sẻ cho cả lớp",
+      "Kiểm tra lại ở các nguồn tin cậy như trang y tế, hỏi bố mẹ, thầy cô",
+      "Viết bình luận chê bai trang web"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách xử lí khi gặp thông tin đáng ngờ.\nDấu hiệu nhận biết: \"trang web lạ\", nội dung trái với điều con đã biết về giữ gìn răng miệng.\nCách nghĩ: thông tin này có đáng tin không? Ai hoặc nguồn nào có thể giúp Hoa kiểm tra lại cho chắc chắn?\nTự kiểm tra: nếu tin sai mà Hoa chia sẻ cho cả lớp thì điều gì có thể xảy ra?"
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "title": "Bài 8. Thư điện tử",
+   "theory": {
+    "intro": "Bài này con học thư điện tử (email) là gì, ưu điểm và nhược điểm của thư điện tử, cấu trúc địa chỉ thư điện tử, cách soạn, gửi, trả lời, chuyển tiếp thư và những quy tắc dùng thư điện tử an toàn.",
+    "sections": [
+     {
+      "heading": "1. Thư điện tử là gì?",
+      "content": "Thư điện tử (email) là dịch vụ gửi và nhận thư thông qua mạng Internet.\nMuốn dùng thư điện tử, con cần có một tài khoản thư điện tử, gồm tên đăng nhập (gắn với địa chỉ thư) và mật khẩu. Tài khoản được tạo miễn phí ở các nhà cung cấp dịch vụ thư như Gmail, Outlook, Yahoo Mail.\nHộp thư điện tử gồm các mục: Hộp thư đến (thư nhận được), Thư đã gửi, Thư nháp, Thư rác (spam), Thùng rác.",
+      "examples": [
+       "Cô giáo gửi bài tập về nhà cho cả lớp qua thư điện tử; mỗi bạn mở Hộp thư đến để nhận."
+      ]
+     },
+     {
+      "heading": "2. Địa chỉ thư điện tử",
+      "content": "Địa chỉ thư điện tử có dạng: <tên đăng nhập>@<tên máy chủ thư>\nKí hiệu @ đọc là \"a còng\" (tiếng Anh: \"at\").\nVí dụ: an.nguyen2013@gmail.com -> tên đăng nhập là an.nguyen2013, tên máy chủ thư là gmail.com.\nMỗi địa chỉ thư điện tử là duy nhất, không có hai người dùng chung một địa chỉ. Địa chỉ thư không có dấu cách và không dùng chữ có dấu tiếng Việt.",
+      "examples": [
+       "hoa.tran@outlook.com là địa chỉ hợp lệ; \"hoa tran@outlook\" không hợp lệ vì có dấu cách và thiếu phần .com."
+      ]
+     },
+     {
+      "heading": "3. Ưu điểm và nhược điểm",
+      "content": "Ưu điểm:\n- Gửi và nhận rất nhanh, gần như ngay lập tức, tới bất kì đâu có Internet.\n- Chi phí thấp (thường miễn phí).\n- Gửi cùng lúc cho nhiều người.\n- Đính kèm được tệp: văn bản, ảnh, âm thanh, video...\n- Thư được lưu lại, dễ tìm kiếm.\nNhược điểm:\n- Cần thiết bị có kết nối Internet.\n- Có thể nhận thư rác, thư quảng cáo, thư lừa đảo, thư chứa virus.\n- Tài khoản có thể bị lộ mật khẩu, bị người khác chiếm.",
+      "examples": [
+       "Gửi một bức ảnh cho bạn ở nước ngoài: gửi bưu điện mất nhiều ngày, gửi thư điện tử chỉ mất vài giây."
+      ]
+     },
+     {
+      "heading": "4. Các thao tác với thư điện tử",
+      "content": "- Đăng nhập: gõ tên đăng nhập và mật khẩu.\n- Soạn thư: nhấn Soạn thư, điền địa chỉ người nhận (ô Đến/To), chủ đề (tiêu đề thư), nội dung; có thể đính kèm tệp (biểu tượng ghim giấy); nhấn Gửi.\n- Đọc thư: mở Hộp thư đến, nháy vào thư cần đọc.\n- Trả lời (Reply): viết thư phản hồi lại người đã gửi thư cho mình.\n- Chuyển tiếp (Forward): gửi một thư mình đã nhận cho người khác.\n- Xoá thư; Đăng xuất khi dùng xong, nhất là trên máy dùng chung.",
+      "examples": [
+       "Bạn Nam gửi cho con ảnh chuyến dã ngoại; con muốn gửi ảnh đó cho bạn Lan -> dùng chức năng Chuyển tiếp."
+      ]
+     },
+     {
+      "heading": "5. Sử dụng thư điện tử an toàn, lịch sự",
+      "content": "- Đặt mật khẩu mạnh (dài, có chữ hoa, chữ thường, số, kí hiệu), không chia sẻ mật khẩu cho người khác.\n- Không mở thư, tệp đính kèm hoặc đường link từ người lạ.\n- Đăng xuất sau khi dùng máy công cộng.\n- Viết thư lịch sự: có chủ đề rõ ràng, lời chào, nội dung ngắn gọn, lời cảm ơn và kí tên.",
+      "examples": [
+       "Mật khẩu \"123456\" rất yếu; mật khẩu \"Meo#Vang2013\" mạnh hơn nhiều."
+      ]
+     }
+    ],
+    "memorize": [
+     "Thư điện tử là dịch vụ gửi và nhận thư qua Internet.",
+     "Địa chỉ thư có dạng <tên đăng nhập>@<tên máy chủ thư>; mỗi địa chỉ là duy nhất.",
+     "Ưu điểm: nhanh, rẻ, gửi nhiều người, đính kèm tệp. Nhược điểm: cần Internet, có thư rác, virus, lừa đảo.",
+     "Trả lời (Reply): phản hồi người gửi. Chuyển tiếp (Forward): gửi thư đã nhận cho người khác.",
+     "Đặt mật khẩu mạnh, không mở thư lạ, đăng xuất khi dùng máy chung."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t8-q1",
+     "q": "Thư điện tử là:",
+     "options": [
+      "Thư viết tay gửi qua bưu điện",
+      "Dịch vụ gửi và nhận thư thông qua mạng Internet",
+      "Một loại điện thoại",
+      "Một trình duyệt web"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Khái niệm thư điện tử.\nDấu hiệu nhận biết: chữ \"điện tử\" cho biết thư không đi bằng giấy.\nCách nghĩ: thư điện tử đi từ máy người gửi tới máy người nhận qua con đường nào?\nTự kiểm tra: trình duyệt là phần mềm để xem trang web – đừng nhầm với dịch vụ gửi thư."
+    },
+    {
+     "id": "t8-q2",
+     "q": "Địa chỉ thư điện tử nào sau đây viết đúng?",
+     "options": [
+      "minhanh.gmail.com",
+      "minh anh@gmail.com",
+      "minhanh@gmail.com",
+      "@minhanhgmail.com"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm địa chỉ thư đúng dạng.\nDấu hiệu nhận biết: dạng chuẩn: <tên đăng nhập>@<tên máy chủ thư>, không có dấu cách.\nCách nghĩ: kiểm tra từng địa chỉ: có kí hiệu @ không? @ có nằm giữa tên đăng nhập và tên máy chủ không? Có dấu cách không?\nTự kiểm tra: một địa chỉ bắt đầu bằng @ thì thiếu phần nào?"
+    },
+    {
+     "id": "t8-q3",
+     "q": "Trong địa chỉ thư hoa.tran@outlook.com, phần \"outlook.com\" là:",
+     "options": [
+      "Tên máy chủ thư",
+      "Tên đăng nhập",
+      "Mật khẩu",
+      "Chủ đề thư"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Gọi tên phần đứng sau @.\nDấu hiệu nhận biết: địa chỉ thư gồm hai phần ngăn cách bởi @.\nCách nghĩ: phần đứng trước @ là của riêng người dùng. Phần đứng sau @ là tên của nhà cung cấp dịch vụ – gọi là gì?\nTự kiểm tra: mật khẩu không bao giờ được viết công khai trong địa chỉ thư."
+    },
+    {
+     "id": "t8-q4",
+     "q": "Kí hiệu @ trong địa chỉ thư điện tử thường được đọc là:",
+     "options": [
+      "chấm",
+      "gạch dưới",
+      "a còng",
+      "thăng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách đọc kí hiệu @ trong tiếng Việt.\nDấu hiệu nhận biết: tên gọi tiếng Việt của @ dựa vào hình dáng của nó: bên trong là một chữ cái, bên ngoài là một nét bao quanh.\nCách nghĩ: con nhìn kĩ hình @: chữ cái bên trong là chữ gì? Nét bao bên ngoài thẳng hay cong? Ghép lại thành tên gọi.\nTự kiểm tra: \"chấm\" là cách đọc dấu \".\" trong địa chỉ – không phải kí hiệu @."
+    },
+    {
+     "id": "t8-q5",
+     "q": "Ưu điểm nào sau đây là của thư điện tử?",
+     "options": [
+      "Không cần kết nối Internet",
+      "Gửi nhanh, có thể gửi cùng lúc cho nhiều người",
+      "Không bao giờ nhận thư rác",
+      "Không cần tài khoản"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điểm mạnh của thư điện tử.\nDấu hiệu nhận biết: nhớ danh sách ưu điểm và nhược điểm trong bài.\nCách nghĩ: so với thư gửi bưu điện, thư điện tử tới nơi nhanh hay chậm? Muốn gửi cho cả lớp có phải viết 40 lá thư không?\nTự kiểm tra: nhớ phần nhược điểm: thư điện tử có cần Internet không? Loại lựa chọn nói ngược điều đó."
+    },
+    {
+     "id": "t8-q6",
+     "q": "Nhược điểm của thư điện tử là:",
+     "options": [
+      "Gửi rất chậm, mất nhiều tháng",
+      "Có thể nhận thư rác, thư lừa đảo hoặc chứa virus",
+      "Không gửi được ảnh",
+      "Chỉ gửi được cho một người"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điểm yếu, rủi ro của thư điện tử.\nDấu hiệu nhận biết: nhược điểm là điều có thể gây phiền hoặc gây hại.\nCách nghĩ: nhược điểm là điều có thể gây phiền hoặc gây hại khi dùng thư. Với mỗi lựa chọn, tự hỏi: điều này có thật sự xảy ra khi dùng thư điện tử không?\nTự kiểm tra: thư điện tử gửi đi mất bao lâu? Loại lựa chọn nói sai về tốc độ."
+    },
+    {
+     "id": "t8-q7",
+     "q": "Khi soạn thư, ô \"Đến\" (To) dùng để điền:",
+     "options": [
+      "Nội dung thư",
+      "Địa chỉ thư điện tử của người nhận",
+      "Mật khẩu của em",
+      "Tên tệp đính kèm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ô \"Đến\" chứa thông tin gì.\nDấu hiệu nhận biết: \"Đến\" -> thư sẽ đi tới ai?\nCách nghĩ: giống như ghi ngoài phong bì thư giấy: chỗ nào ghi nơi thư cần tới? Trong thư điện tử, nơi thư tới được ghi bằng gì?\nTự kiểm tra: mật khẩu tuyệt đối không bao giờ điền vào ô soạn thư."
+    },
+    {
+     "id": "t8-q8",
+     "q": "Bạn Nam gửi thư hỏi em về bài tập. Em muốn viết thư phản hồi lại Nam. Em dùng chức năng nào?",
+     "options": [
+      "Chuyển tiếp",
+      "Xoá thư",
+      "Trả lời",
+      "Đăng xuất"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chức năng để phản hồi lại người đã gửi thư cho mình.\nDấu hiệu nhận biết: người nhận thư phản hồi lại là chính Nam – người đã gửi.\nCách nghĩ: phân biệt hai chức năng: một cái gửi lại cho chính người đã gửi, một cái gửi thư đó cho người thứ ba. Ở đây thư đi về đâu?\nTự kiểm tra: Đăng xuất là thoát khỏi hộp thư – có gửi được gì không?"
+    },
+    {
+     "id": "t8-q9",
+     "q": "Em nhận được thư có ảnh chuyến dã ngoại từ Nam và muốn gửi nguyên thư đó cho Lan. Em dùng chức năng nào?",
+     "options": [
+      "Trả lời",
+      "Chuyển tiếp",
+      "Thư nháp",
+      "Thư rác"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chức năng gửi một thư đã nhận cho người khác.\nDấu hiệu nhận biết: thư cần đi tới Lan – một người mới, không phải người đã gửi thư cho con.\nCách nghĩ: nếu con dùng chức năng phản hồi, thư sẽ quay về ai? Con cần chức năng nào đưa nguyên bức thư đã nhận sang cho một người mới?\nTự kiểm tra: Thư rác là một mục chứa thư, không phải chức năng gửi thư – loại nó."
+    },
+    {
+     "id": "t8-q10",
+     "q": "Để gửi kèm một tệp ảnh trong thư, em nháy vào biểu tượng nào?",
+     "options": [
+      "Thùng rác",
+      "Ghim giấy (đính kèm)",
+      "Ngôi sao",
+      "Mũi tên quay lại"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Biểu tượng dùng để đính kèm tệp.\nDấu hiệu nhận biết: \"đính kèm\" giống như kẹp thêm giấy vào thư.\nCách nghĩ: ngoài đời, muốn kẹp một tấm ảnh vào lá thư giấy, con dùng vật gì? Biểu tượng trên máy được vẽ giống vật đó.\nTự kiểm tra: thùng rác là để xoá – xoá thì không gửi kèm được."
+    },
+    {
+     "id": "t8-q11",
+     "q": "Thư mà em nhận được sẽ nằm ở mục nào trong hộp thư?",
+     "options": [
+      "Thư đã gửi",
+      "Thư nháp",
+      "Hộp thư đến",
+      "Thùng rác"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nơi chứa thư nhận được.\nDấu hiệu nhận biết: thư từ người khác \"đi đến\" hộp thư của con.\nCách nghĩ: tên của mỗi mục cho biết thư trong đó từ đâu tới hoặc đang ở trạng thái nào. Thư người khác gửi cho con thì \"đi\" theo hướng nào?\nTự kiểm tra: Thùng rác chỉ chứa thư đã bị xoá."
+    },
+    {
+     "id": "t8-q12",
+     "q": "Mật khẩu nào sau đây mạnh nhất?",
+     "options": [
+      "123456",
+      "matkhau",
+      "Meo#Vang2013",
+      "abc"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn mật khẩu khó đoán nhất.\nDấu hiệu nhận biết: mật khẩu mạnh: dài, có chữ hoa, chữ thường, chữ số và kí hiệu đặc biệt.\nCách nghĩ: với mỗi mật khẩu, đếm xem nó có đủ bốn loại kí tự không và có dài không. Mật khẩu nào kẻ xấu dễ đoán ra ngay?\nTự kiểm tra: mật khẩu chỉ gồm các số liên tiếp có dễ đoán không? Loại nó."
+    },
+    {
+     "id": "t8-q13",
+     "q": "Em dùng máy tính ở thư viện để kiểm tra thư. Khi dùng xong, em cần:",
+     "options": [
+      "Để nguyên cho người sau dùng tiếp",
+      "Đăng xuất khỏi tài khoản thư",
+      "Ghi mật khẩu lên giấy dán cạnh máy",
+      "Tắt màn hình nhưng vẫn đăng nhập"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc cần làm sau khi dùng thư trên máy công cộng.\nDấu hiệu nhận biết: máy ở thư viện là máy dùng chung, người sau sẽ dùng.\nCách nghĩ: nếu tài khoản vẫn đang mở, người sau có đọc được thư, gửi thư bằng tên con không? Con cần làm gì để \"đóng cửa\" tài khoản lại?\nTự kiểm tra: tắt màn hình có làm tài khoản đóng lại không? Bật màn hình lên thì sao?"
+    },
+    {
+     "id": "t8-q14",
+     "q": "Em nhận được thư từ địa chỉ lạ, có tệp đính kèm tên \"quatang.exe\" và lời mời \"Mở ngay để nhận quà\". Em nên:",
+     "options": [
+      "Mở ngay tệp đính kèm",
+      "Chuyển tiếp cho cả lớp",
+      "Không mở, xoá thư và báo cho người lớn",
+      "Trả lời thư để xin thêm quà"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách xử lí thư lạ đáng ngờ.\nDấu hiệu nhận biết: người gửi lạ + tệp đính kèm lạ + lời mời quà hấp dẫn -> dấu hiệu thường gặp của thư lừa đảo, chứa virus.\nCách nghĩ: nếu tệp đó là virus, mở ra thì máy của con sẽ ra sao? Chuyển cho bạn thì điều gì xảy ra với máy của các bạn?\nTự kiểm tra: việc con chọn có giữ an toàn cho máy của con và của người khác không?"
+    },
+    {
+     "id": "t8-q15",
+     "q": "Phát biểu nào đúng về địa chỉ thư điện tử?",
+     "options": [
+      "Hai người có thể dùng chung một địa chỉ thư giống hệt nhau",
+      "Địa chỉ thư được phép có dấu cách",
+      "Địa chỉ thư không cần kí hiệu @",
+      "Mỗi địa chỉ thư điện tử là duy nhất"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đặc điểm đúng của địa chỉ thư.\nDấu hiệu nhận biết: nhớ phần \"Địa chỉ thư điện tử\" trong bài.\nCách nghĩ: nếu hai người cùng một địa chỉ, khi có thư gửi tới, máy biết đưa thư cho ai? Giống như hai nhà cùng một số nhà trên một con phố.\nTự kiểm tra: nhìn lại các địa chỉ hợp lệ trong bài: có địa chỉ nào có dấu cách không?"
+    },
+    {
+     "id": "t8-q16",
+     "q": "Để sử dụng thư điện tử, trước tiên em cần có:",
+     "options": [
+      "Một tài khoản thư điện tử",
+      "Một máy in",
+      "Một chiếc loa",
+      "Một con tem"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điều kiện đầu tiên để dùng thư điện tử.\nDấu hiệu nhận biết: muốn đăng nhập phải có tên đăng nhập và mật khẩu.\nCách nghĩ: tên đăng nhập và mật khẩu thuộc về cái gì mà con phải đăng kí ở Gmail, Outlook?\nTự kiểm tra: thư điện tử có cần dán tem như thư giấy không?"
+    },
+    {
+     "id": "t8-q17",
+     "q": "Khi viết thư điện tử cho cô giáo, cách viết nào lịch sự nhất?",
+     "options": [
+      "Ghi chủ đề rõ ràng, có lời chào, nội dung ngắn gọn, lời cảm ơn và kí tên",
+      "Không ghi chủ đề, không chào hỏi, chỉ viết \"gửi bài\"",
+      "Viết toàn chữ in hoa cho nổi bật",
+      "Dùng nhiều từ viết tắt khó hiểu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách viết thư lịch sự.\nDấu hiệu nhận biết: viết cho thầy cô cần lễ phép, rõ ràng.\nCách nghĩ: khi gặp cô ngoài đời, con có chào cô trước khi nói chuyện không? Viết thư cũng vậy. Cô cũng cần biết thư nói về việc gì và ai gửi.\nTự kiểm tra: chữ in hoa toàn bộ trên mạng thường được hiểu là đang \"hét\" – có lịch sự không?"
+    },
+    {
+     "id": "t8-q18",
+     "q": "Trong địa chỉ thư an.nguyen2013@gmail.com, tên đăng nhập là:",
+     "options": [
+      "gmail.com",
+      "@",
+      "com",
+      "an.nguyen2013"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Phần nào trong địa chỉ là tên đăng nhập.\nDấu hiệu nhận biết: dạng địa chỉ: <tên đăng nhập>@<tên máy chủ thư>.\nCách nghĩ: tên đăng nhập đứng ở phía nào của kí hiệu @ – trước hay sau?\nTự kiểm tra: phần đứng sau @ là tên nhà cung cấp, nhiều người cùng dùng chung – nó không thể là tên riêng của một người."
+    },
+    {
+     "id": "t8-q19",
+     "q": "Cô giáo muốn gửi cùng một thông báo cho cả 40 học sinh. Dùng thư điện tử có lợi gì?",
+     "options": [
+      "Có thể gửi một lần cho nhiều người nhận cùng lúc",
+      "Phải gửi 40 lần riêng lẻ",
+      "Chỉ gửi được cho 1 học sinh",
+      "Học sinh phải đến bưu điện nhận thư"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lợi ích khi gửi thư cho nhiều người.\nDấu hiệu nhận biết: nhớ các ưu điểm của thư điện tử.\nCách nghĩ: trong ô \"Đến\", có thể điền một hay nhiều địa chỉ? Điều đó giúp cô tiết kiệm gì?\nTự kiểm tra: thư điện tử có cần ra bưu điện để nhận không?"
+    },
+    {
+     "id": "t8-q20",
+     "q": "Bạn thân xin mật khẩu thư điện tử của em để \"xem giúp thư\". Em nên làm gì?",
+     "options": [
+      "Đưa ngay vì là bạn thân",
+      "Viết mật khẩu lên bảng lớp",
+      "Đổi mật khẩu thành tên của bạn",
+      "Không đưa mật khẩu, vì mật khẩu cần được giữ bí mật"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Có nên chia sẻ mật khẩu cho bạn không.\nDấu hiệu nhận biết: mật khẩu là chìa khoá bảo vệ tài khoản.\nCách nghĩ: nếu người khác biết mật khẩu, họ có thể làm gì với tài khoản của con – đọc thư riêng, gửi thư mạo danh? Dù là bạn thân, việc lộ mật khẩu có an toàn không?\nTự kiểm tra: nhớ quy tắc an toàn trong bài: mật khẩu có được chia sẻ cho người khác không?"
+    },
+    {
+     "id": "t8-q21",
+     "q": "Thư em viết dở chưa gửi thường được lưu ở mục:",
+     "options": [
+      "Hộp thư đến",
+      "Thư rác",
+      "Thư nháp",
+      "Thư đã gửi"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nơi lưu thư đang viết dở.\nDấu hiệu nhận biết: \"viết dở\" – giống như bản viết thử trên giấy trước khi chép sạch.\nCách nghĩ: trong giờ Văn, bài viết thử trước khi chép vào vở gọi là bản gì? Mục trong hộp thư có tên tương tự.\nTự kiểm tra: thư chưa gửi thì không thể nằm ở mục \"đã gửi\"."
+    },
+    {
+     "id": "t8-q22",
+     "q": "So với thư gửi qua bưu điện, thư điện tử có ưu điểm gì?",
+     "options": [
+      "Tới nơi nhanh hơn rất nhiều, chi phí thấp",
+      "Phải dán tem",
+      "Cần nhiều ngày mới tới",
+      "Không gửi được ra nước ngoài"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh thư điện tử với thư giấy.\nDấu hiệu nhận biết: thư điện tử đi qua Internet.\nCách nghĩ: gửi ảnh cho bạn ở nước ngoài: bằng bưu điện mất bao lâu, bằng thư điện tử mất bao lâu? Có phải trả tiền tem không?\nTự kiểm tra: lựa chọn của con có thật sự là điều tốt hơn thư giấy không, hay lại là một điểm bất tiện?"
+    },
+    {
+     "id": "t8-q23",
+     "q": "Địa chỉ nào sau đây KHÔNG phải là địa chỉ thư điện tử hợp lệ?",
+     "options": [
+      "lan.pham@gmail.com",
+      "nam_le2013@outlook.com",
+      "binh.vu@yahoo.com",
+      "Hùng Trần@gmail"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm địa chỉ viết sai quy định.\nDấu hiệu nhận biết: địa chỉ thư không có dấu cách, không dùng chữ có dấu tiếng Việt, tên máy chủ thư đầy đủ.\nCách nghĩ: kiểm tra từng địa chỉ theo ba điều trên. Địa chỉ nào vi phạm?\nTự kiểm tra: dấu chấm và dấu gạch dưới được phép xuất hiện trong tên đăng nhập – đừng loại nhầm vì chúng."
+    },
+    {
+     "id": "t8-q24",
+     "q": "Phần \"Chủ đề\" (tiêu đề) của thư điện tử dùng để:",
+     "options": [
+      "Ghi địa chỉ người nhận",
+      "Ghi mật khẩu",
+      "Đính kèm tệp",
+      "Cho người nhận biết ngắn gọn thư nói về việc gì"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tác dụng của ô Chủ đề.\nDấu hiệu nhận biết: chủ đề hiện ra trong danh sách thư ở Hộp thư đến của người nhận.\nCách nghĩ: khi cô nhận 50 thư, cô nhìn vào đâu để biết nhanh mỗi thư về việc gì mà chưa cần mở?\nTự kiểm tra: địa chỉ người nhận được ghi ở ô \"Đến\" – một ô khác."
+    },
+    {
+     "id": "t8-q25",
+     "q": "Thư quảng cáo, thư lạ không mong muốn thường được hộp thư tự động đưa vào mục:",
+     "options": [
+      "Thư rác (Spam)",
+      "Thư đã gửi",
+      "Thư nháp",
+      "Hộp thư đến chính"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nơi chứa thư không mong muốn.\nDấu hiệu nhận biết: thư quảng cáo, thư lạ thường vô ích, có khi nguy hiểm.\nCách nghĩ: thứ không có ích, không mong muốn thường được ví như gì? Hộp thư có một mục mang tên đó.\nTự kiểm tra: thư nháp là thư của chính con viết dở – không phải thư từ người khác."
+    },
+    {
+     "id": "t8-q26",
+     "q": "Điều kiện nào là cần thiết để gửi được thư điện tử?",
+     "options": [
+      "Máy phải có máy in",
+      "Phải có tem thư",
+      "Phải biết địa chỉ nhà người nhận",
+      "Thiết bị có kết nối Internet và tài khoản thư"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Những gì cần có để gửi thư điện tử.\nDấu hiệu nhận biết: thư điện tử là dịch vụ chạy trên Internet và cần đăng nhập.\nCách nghĩ: nếu mất mạng thì thư có đi được không? Nếu không có tài khoản thì con đăng nhập vào đâu để soạn thư?\nTự kiểm tra: thư điện tử gửi tới địa chỉ thư, không phải tới số nhà của người nhận."
+    },
+    {
+     "id": "t8-q27",
+     "q": "Em gửi thư cho bạn nhưng gõ sai một chữ trong địa chỉ người nhận. Điều gì có thể xảy ra?",
+     "options": [
+      "Thư vẫn chắc chắn tới đúng bạn",
+      "Máy tính tự sửa đúng địa chỉ",
+      "Thư tự chuyển thành thư giấy",
+      "Thư có thể không gửi được hoặc tới nhầm người khác"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hậu quả của việc gõ sai địa chỉ thư.\nDấu hiệu nhận biết: mỗi địa chỉ thư là duy nhất – sai một chữ là thành địa chỉ khác.\nCách nghĩ: giống như ghi sai số nhà trên phong bì: lá thư sẽ đi đâu? Địa chỉ bị gõ sai có chắc là của một ai đó không?\nTự kiểm tra: máy tính có biết con định gửi cho ai để tự sửa giúp không?"
+    },
+    {
+     "id": "t8-q28",
+     "q": "Thứ tự đúng để gửi một thư mới là:",
+     "options": [
+      "Gửi -> Soạn thư -> điền người nhận",
+      "Đăng nhập -> Soạn thư -> điền người nhận, chủ đề, nội dung -> Gửi",
+      "Điền nội dung -> Đăng xuất -> Gửi",
+      "Đăng xuất -> Soạn thư -> Gửi"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Trình tự gửi một thư mới.\nDấu hiệu nhận biết: phải vào được hộp thư thì mới soạn được; soạn xong mới gửi.\nCách nghĩ: việc nào phải làm đầu tiên để vào tài khoản? Việc nào phải làm cuối cùng?\nTự kiểm tra: nếu đã đăng xuất rồi thì có soạn và gửi thư được nữa không?"
+    },
+    {
+     "id": "t8-q29",
+     "q": "Tệp nào sau đây có thể đính kèm khi gửi thư điện tử?",
+     "options": [
+      "Chỉ tệp văn bản",
+      "Chỉ tệp ảnh",
+      "Văn bản, ảnh, âm thanh, video",
+      "Không đính kèm được tệp nào"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Loại tệp đính kèm được.\nDấu hiệu nhận biết: nhớ phần ưu điểm: thư điện tử đính kèm được tệp.\nCách nghĩ: cô có thể gửi bài tập dạng văn bản; bạn có thể gửi ảnh dã ngoại, gửi đoạn ghi âm không? Vậy đính kèm được một loại hay nhiều loại?\nTự kiểm tra: tìm hai ví dụ tệp khác loại từng được gửi qua thư – lựa chọn của con có bao gồm cả hai không?"
+    },
+    {
+     "id": "t8-q30",
+     "q": "Em nhận được thư tự xưng là \"ngân hàng\", yêu cầu gửi tên đăng nhập và mật khẩu để \"xác minh tài khoản\". Đây có thể là:",
+     "options": [
+      "Thư lừa đảo nhằm lấy cắp thông tin",
+      "Thư cảm ơn từ bạn bè",
+      "Thư thông báo bài tập",
+      "Thư nháp của em"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhận diện loại thư này.\nDấu hiệu nhận biết: thư đòi mật khẩu – thông tin phải luôn giữ bí mật.\nCách nghĩ: một tổ chức đáng tin có bao giờ xin mật khẩu của con qua thư không? Kẻ xấu muốn có mật khẩu để làm gì?\nTự kiểm tra: nếu con gửi mật khẩu đi, điều gì có thể xảy ra với tài khoản của con? Dựa vào đó để gọi đúng tên loại thư này."
+    }
+   ]
+  }
+ ]
+}

@@ -1,9 +1,9 @@
 // Toàn bộ app là 1 trang. Trạng thái nằm trên URL hash dạng query để F5 / chia sẻ link vẫn giữ nguyên:
 //   #g=lop3&s=toan&k=hk1&m=bt&l=t2
-//   g = lớp, s = môn, k = học kỳ, m = chế độ (lt = lý thuyết, bt = bài tập, thi = ôn thi), l = bài
+//   g = lớp, s = môn, k = học kỳ, m = chế độ (lt = lý thuyết, bt = bài tập, thi = ôn thi, tlv = tập làm văn), l = bài / dạng đề
 const KEYS = ['g', 's', 'k', 'm', 'l'];
 const VALUE = /^[a-z0-9_-]{1,40}$/;
-export const MODES = ['lt', 'bt', 'thi'];
+export const MODES = ['lt', 'bt', 'thi', 'tlv'];
 
 /** @returns {{g?:string,s?:string,k?:string,m?:string,l?:string,d?:string}} only well-formed values */
 export function parseState(hash) {

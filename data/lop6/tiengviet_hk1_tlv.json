@@ -1,0 +1,251 @@
+{
+ "title": "Tập làm văn – Ngữ văn 6 – Học kỳ 1",
+ "intro": "Phần này gồm các kiểu bài Viết con đã học ở Học kỳ 1 (Bài 1 đến Bài 5, sách Kết nối tri thức với cuộc sống) và thường gặp trong đề kiểm tra giữa kì, cuối kì. Với mỗi kiểu bài, con hãy: 1) đọc kĩ các đề thường gặp và phần yêu cầu; 2) chọn một đề, tự lập dàn ý ra giấy theo gợi ý mở bài – thân bài – kết bài; 3) tự viết bài của mình; 4) sau cùng mới mở bài mẫu ra đọc để so sánh, học cách dùng từ, sắp xếp ý. Đừng chép thuộc lòng bài mẫu, hãy viết bằng trải nghiệm và cảm xúc thật của con.",
+ "types": [
+  {
+   "id": "w1",
+   "name": "Kể lại một trải nghiệm của bản thân",
+   "source": "Bài 1 – Tôi và các bạn; Bài 3 – Yêu thương và chia sẻ (Viết bài văn kể lại một trải nghiệm của em)",
+   "kind": "bai-van",
+   "prompts": [
+    "Viết bài văn kể lại một trải nghiệm đáng nhớ của em.",
+    "Kể lại một trải nghiệm đáng nhớ của em với người bạn thân.",
+    "Kể lại một lần em mắc lỗi và được bố mẹ (hoặc thầy cô) tha thứ.",
+    "Kể lại một kỉ niệm đáng nhớ của em với người thân trong gia đình.",
+    "Kể lại một chuyến đi (dã ngoại, về quê, tham quan) để lại cho em nhiều ấn tượng.",
+    "Kể lại một lần em giúp đỡ người khác hoặc được người khác giúp đỡ."
+   ],
+   "yeuCau": [
+    "Kể bằng ngôi thứ nhất: người kể xưng “tôi” hoặc “em”, chính là người trong câu chuyện.",
+    "Chọn MỘT trải nghiệm có thật hoặc gần với đời thật, có ý nghĩa với em; giới thiệu rõ thời gian, không gian, những người có liên quan.",
+    "Kể các sự việc theo trình tự hợp lí (thường là trước – sau): sự việc mở đầu, diễn biến, cao trào, kết thúc.",
+    "Đan xen miêu tả (cảnh, người) và biểu cảm (cảm xúc, suy nghĩ của em lúc đó và bây giờ); nêu được bài học hay ý nghĩa của trải nghiệm.",
+    "Đây là bài văn hoàn chỉnh có 3 phần, độ dài khoảng 1,5 – 2 trang giấy thi (khoảng 400 – 600 chữ)."
+   ],
+   "outline": {
+    "moBai": [
+     "Giới thiệu trải nghiệm định kể: đó là chuyện gì, xảy ra khi nào, ở đâu, có ai.",
+     "Nêu ấn tượng chung, cảm xúc của em về trải nghiệm đó (vì sao em nhớ mãi)."
+    ],
+    "thanBai": [
+     "Hoàn cảnh xảy ra câu chuyện: thời gian, không gian, những người có liên quan.",
+     "Kể lần lượt các sự việc theo trình tự:",
+     "– Sự việc mở đầu: chuyện bắt đầu như thế nào.",
+     "– Diễn biến: các việc tiếp theo, chi tiết lời nói, hành động của em và mọi người.",
+     "– Sự việc quan trọng nhất (cao trào): lúc em lo lắng, hối hận, vui sướng hoặc bất ngờ nhất.",
+     "– Kết thúc câu chuyện: mọi việc được giải quyết ra sao.",
+     "Xen miêu tả ngắn (cảnh vật, nét mặt, dáng điệu) và cảm xúc, suy nghĩ của em trong từng lúc."
+    ],
+    "ketBai": [
+     "Nêu ý nghĩa của trải nghiệm, bài học em rút ra.",
+     "Cảm xúc của em khi nhớ lại; mong muốn hoặc lời hứa với bản thân."
+    ]
+   },
+   "sample": {
+    "prompt": "Kể lại một trải nghiệm đáng nhớ của em với người bạn thân.",
+    "title": "Chiếc diều đứt dây",
+    "moBai": [
+     "Tôi có rất nhiều kỉ niệm với Minh, cậu bạn thân ở cạnh nhà từ hồi mẫu giáo. Nhưng có một buổi chiều hè năm lớp năm mà tôi nhớ mãi, đó là lần tôi làm hỏng chiếc diều của Minh rồi nói dối bạn. Mỗi lần nhớ lại chuyện ấy, tôi vừa thấy xấu hổ, vừa thấy ấm lòng."
+    ],
+    "thanBai": [
+     "Hôm ấy, bố Minh đi công tác về, mua cho Minh một chiếc diều hình con đại bàng rất đẹp. Thân diều màu nâu sẫm, đôi cánh dang rộng, cái đuôi dài phấp phới. Minh khoe với tôi và hẹn chiều mát hai đứa sẽ ra bãi cỏ đầu làng thả diều. Tôi háo hức suốt cả buổi trưa, không sao ngủ được.",
+     "Chiều đến, gió thổi lồng lộng. Minh cầm dây, còn tôi chạy ra xa giữ diều rồi tung lên. Con đại bàng vút lên trời, chao qua chao lại như đang bay thật. Được một lúc, Minh chạy về nhà lấy nước và nhờ tôi cầm dây. Tôi thích quá, cứ muốn diều bay cao hơn nữa nên giật mạnh dây liên tục. Bỗng “phựt” một tiếng, sợi dây đứt. Chiếc diều lảo đảo rồi rơi xuống lùm tre ven sông. Tôi chạy đến thì thấy một bên cánh đã rách toạc, cái khung tre gãy làm đôi.",
+     "Tim tôi đập thình thịch. Tôi sợ Minh giận, sợ bạn không chơi với mình nữa. Khi Minh quay lại, nhìn thấy chiếc diều rách, mặt bạn tái đi. Tôi lúng túng rồi buột miệng nói dối: “Tại gió to quá, dây tự đứt đấy!”. Minh không nói gì, chỉ lặng lẽ ôm chiếc diều về nhà. Tối hôm đó, tôi ăn cơm không thấy ngon, nằm trằn trọc mãi. Hình ảnh đôi mắt buồn của Minh cứ hiện lên trong đầu tôi.",
+     "Sáng hôm sau, tôi lấy hết can đảm sang nhà Minh. Tôi cúi đầu, nói nhỏ: “Minh ơi, hôm qua là tại tớ giật dây mạnh quá. Tớ xin lỗi vì đã nói dối cậu.”. Tôi cứ nghĩ Minh sẽ giận lắm. Nhưng bạn chỉ im lặng một lúc rồi cười: “Tớ biết mà, tớ chỉ chờ cậu nói thật thôi. Mình cùng sửa diều nhé!”. Thế là cả buổi sáng, hai đứa ngồi dưới hiên nhà, dán lại cánh diều bằng giấy báo, buộc lại khung bằng chỉ. Chiếc diều không còn đẹp như trước, nhưng chiều hôm đó, khi nó lại bay lên bầu trời, tôi thấy vui hơn cả lần đầu."
+    ],
+    "ketBai": [
+     "Trải nghiệm ấy đã dạy tôi rằng khi mắc lỗi, điều quan trọng nhất là dám nhận lỗi và nói thật. Tôi cũng hiểu rằng một người bạn tốt luôn sẵn lòng tha thứ cho mình. Đến bây giờ, Minh vẫn là bạn thân nhất của tôi, và tôi tự hứa sẽ luôn trung thực với bạn bè, với mọi người."
+    ]
+   }
+  },
+  {
+   "id": "w2",
+   "name": "Viết đoạn văn ghi lại cảm xúc về một bài thơ có yếu tố tự sự và miêu tả",
+   "source": "Bài 2 – Gõ cửa trái tim",
+   "kind": "doan-van",
+   "prompts": [
+    "Viết đoạn văn (khoảng 150 – 200 chữ) ghi lại cảm xúc của em về bài thơ “Mây và sóng” (Ta-go).",
+    "Viết đoạn văn ghi lại cảm xúc của em về bài thơ “Chuyện cổ tích về loài người” (Xuân Quỳnh).",
+    "Viết đoạn văn nêu cảm nghĩ của em về một đoạn thơ em yêu thích trong bài “Chuyện cổ tích về loài người”.",
+    "Viết đoạn văn ghi lại cảm xúc về bài thơ “Bắt nạt” (Nguyễn Thế Hoàng Linh).",
+    "Viết đoạn văn ghi lại cảm xúc của em về một bài thơ viết về tình mẹ con mà em đã học hoặc đã đọc."
+   ],
+   "yeuCau": [
+    "Viết MỘT đoạn văn (không xuống dòng), mở đầu bằng chữ viết hoa lùi đầu dòng, kết thúc bằng dấu chấm; độ dài theo đề, thường khoảng 150 – 200 chữ.",
+    "Câu mở đoạn phải nêu được tên bài thơ, tên tác giả và cảm xúc chung của em.",
+    "Thân đoạn chỉ ra các chi tiết kể chuyện (tự sự) và tả (miêu tả) trong bài thơ, nói rõ chúng làm em cảm thấy thế nào và có ý nghĩa gì.",
+    "Có thể trích một vài từ ngữ, câu thơ ngắn làm dẫn chứng; dùng ngôi thứ nhất (“em”, “tôi”) để bày tỏ cảm xúc.",
+    "Câu kết đoạn khẳng định lại cảm xúc, ý nghĩa của bài thơ đối với em."
+   ],
+   "outline": {
+    "moBai": [
+     "Mở đoạn: giới thiệu tên bài thơ, tác giả.",
+     "Nêu cảm xúc chung của em (xúc động, yêu thích, ấm áp...)."
+    ],
+    "thanBai": [
+     "Tóm tắt ngắn câu chuyện được kể trong bài thơ (yếu tố tự sự): ai, làm gì, chuyện gì xảy ra.",
+     "Chỉ ra hình ảnh, chi tiết miêu tả đặc sắc và cảm xúc của em về từng chi tiết:",
+     "– Chi tiết 1: trích từ ngữ hoặc câu thơ, nói em hình dung thấy gì, cảm thấy gì.",
+     "– Chi tiết 2: nêu ý nghĩa (thể hiện tình cảm, bài học gì).",
+     "Nhận xét nét đặc sắc của bài thơ: cách kể, hình ảnh, ngôn ngữ, biện pháp tu từ."
+    ],
+    "ketBai": [
+     "Kết đoạn: khẳng định lại cảm xúc, nêu ý nghĩa của bài thơ đối với bản thân em."
+    ]
+   },
+   "sample": {
+    "prompt": "Viết đoạn văn (khoảng 150 – 200 chữ) ghi lại cảm xúc của em về bài thơ “Mây và sóng” (Ta-go).",
+    "title": "Cảm xúc về bài thơ “Mây và sóng”",
+    "moBai": [],
+    "thanBai": [
+     "Bài thơ “Mây và sóng” của nhà thơ Ấn Độ Ta-go đã để lại trong em một cảm xúc thật ấm áp về tình mẹ con. Bài thơ kể lại câu chuyện em bé được những người sống “trên mây” và “trong sóng” rủ đi chơi. Thế giới ấy được miêu tả thật hấp dẫn: được chơi với bình minh vàng, với vầng trăng bạc, được ca hát từ sáng sớm đến hoàng hôn, được ngao du khắp nơi. Đọc đến đây, em cũng thấy mình muốn đi theo. Thế nhưng em bé đã từ chối vì nhớ mẹ đang ở nhà chờ. Chi tiết ấy làm em xúc động, bởi với em bé, không niềm vui nào lớn hơn được ở bên mẹ. Em còn rất thích những trò chơi do em bé tự nghĩ ra: con là mây, mẹ là trăng; con là sóng, mẹ là bến bờ kì lạ. Hình ảnh con “lăn, lăn mãi” rồi cười vang vỡ tan vào lòng mẹ thật đẹp, khiến em hình dung ra vòng tay mẹ dịu dàng, bao la. Nhờ cách kể chuyện xen lời đối thoại và những hình ảnh miêu tả lung linh, bài thơ nhắc em hãy luôn yêu thương mẹ và biết trân trọng mái ấm gia đình của mình."
+    ],
+    "ketBai": []
+   }
+  },
+  {
+   "id": "w3",
+   "name": "Viết đoạn văn thể hiện cảm xúc về một bài thơ lục bát",
+   "source": "Bài 4 – Quê hương yêu dấu",
+   "kind": "doan-van",
+   "prompts": [
+    "Viết đoạn văn (khoảng 150 – 200 chữ) thể hiện cảm xúc của em về bài thơ “Chuyện cổ nước mình” (Lâm Thị Mỹ Dạ).",
+    "Viết đoạn văn ghi lại cảm xúc của em về một bài ca dao trong “Chùm ca dao về quê hương đất nước”.",
+    "Viết đoạn văn nêu cảm nghĩ của em về bài thơ “Việt Nam quê hương ta” (Nguyễn Đình Thi).",
+    "Viết đoạn văn thể hiện cảm xúc của em về một bài thơ lục bát viết về người mẹ (ví dụ: “À ơi tay mẹ”, “Về thăm mẹ”).",
+    "Viết đoạn văn thể hiện cảm xúc về một bài thơ lục bát mà em yêu thích."
+   ],
+   "yeuCau": [
+    "Viết MỘT đoạn văn, khoảng 150 – 200 chữ (hoặc theo số câu đề yêu cầu), dùng ngôi thứ nhất để bày tỏ cảm xúc.",
+    "Mở đoạn giới thiệu tên bài thơ, tác giả (ca dao thì ghi là ca dao) và cảm xúc chung.",
+    "Thân đoạn nêu cảm xúc về nội dung và về nghệ thuật của thể thơ lục bát: vần, nhịp nhàng như lời ru, hình ảnh gần gũi, biện pháp tu từ (so sánh, nhân hóa, điệp ngữ...).",
+    "Dẫn chứng bằng một vài câu thơ hoặc từ ngữ tiêu biểu, không chép cả bài.",
+    "Kết đoạn khẳng định ý nghĩa của bài thơ và tình cảm của em (với quê hương, đất nước, mẹ, ông bà...)."
+   ],
+   "outline": {
+    "moBai": [
+     "Mở đoạn: giới thiệu bài thơ lục bát (tên bài, tác giả) và ấn tượng, cảm xúc chung của em."
+    ],
+    "thanBai": [
+     "Cảm xúc về nội dung: bài thơ nói về ai, về điều gì; tình cảm nào được thể hiện.",
+     "– Trích 1 – 2 câu thơ em thích nhất, nói em hiểu và cảm thấy gì.",
+     "– Liên hệ với bản thân hoặc cuộc sống quanh em.",
+     "Cảm xúc về nghệ thuật: thể lục bát (cặp câu sáu – tám, vần nhịp êm như lời ru), từ ngữ giản dị, hình ảnh gần gũi, biện pháp tu từ."
+    ],
+    "ketBai": [
+     "Kết đoạn: khẳng định lại tình cảm của em với bài thơ và điều bài thơ nhắn gửi."
+    ]
+   },
+   "sample": {
+    "prompt": "Viết đoạn văn (khoảng 150 – 200 chữ) thể hiện cảm xúc của em về bài thơ “Chuyện cổ nước mình” (Lâm Thị Mỹ Dạ).",
+    "title": "Cảm xúc về bài thơ “Chuyện cổ nước mình”",
+    "moBai": [],
+    "thanBai": [
+     "Đọc bài thơ lục bát “Chuyện cổ nước mình” của Lâm Thị Mỹ Dạ, em thấy yêu hơn những câu chuyện cổ mà bà vẫn kể cho em nghe mỗi tối. Nhà thơ đã nói lên tình yêu với truyện cổ, vì truyện cổ vừa nhân hậu vừa sâu xa. Em đặc biệt thích hai câu thơ: “Thương người rồi mới thương ta / Yêu nhau dù mấy cách xa cũng tìm”. Hai câu thơ giản dị mà nhắc em bài học sống phải biết yêu thương, quan tâm đến người khác. Đọc bài thơ, em như gặp lại cô Tấm hiền lành, gặp lại câu chuyện “ở hiền gặp lành” mà ông cha ta gửi gắm. Những truyện cổ ấy không chỉ để kể cho vui mà còn là lời khuyên của người xưa truyền lại cho con cháu. Em rất thích giọng thơ lục bát nhẹ nhàng, các cặp câu sáu – tám nối nhau, vần nhịp êm ái như một lời ru. Từ ngữ trong bài gần gũi, hình ảnh quen thuộc nên em đọc vài lần là đã nhớ. Bài thơ giúp em hiểu rằng truyện cổ là kho báu quý giá của dân tộc, và em tự nhủ sẽ đọc, giữ gìn và kể lại những câu chuyện ấy cho các em nhỏ."
+    ],
+    "ketBai": []
+   }
+  },
+  {
+   "id": "w4",
+   "name": "Viết bài văn tả cảnh sinh hoạt",
+   "source": "Bài 5 – Những nẻo đường xứ sở",
+   "kind": "bai-van",
+   "prompts": [
+    "Tả cảnh gia đình em gói bánh chưng ngày Tết.",
+    "Tả cảnh một phiên chợ quê (hoặc một buổi chợ gần nhà em).",
+    "Tả cảnh sân trường em trong giờ ra chơi.",
+    "Tả cảnh buổi lễ chào cờ đầu tuần ở trường em.",
+    "Tả cảnh bữa cơm tối sum họp của gia đình em.",
+    "Tả cảnh một buổi lao động (dọn vệ sinh, trồng cây) ở trường hoặc ở khu phố em."
+   ],
+   "yeuCau": [
+    "Đối tượng là CẢNH CÓ CON NGƯỜI ĐANG HOẠT ĐỘNG (không chỉ tả cảnh thiên nhiên): phải tả cả khung cảnh lẫn hoạt động của con người.",
+    "Giới thiệu được cảnh sinh hoạt (ở đâu, lúc nào), tả bao quát rồi tả cụ thể theo một trình tự hợp lí: thời gian (trước – trong – sau) hoặc không gian (xa – gần, từ ngoài vào trong).",
+    "Tả các hoạt động cụ thể của con người: dáng vẻ, việc làm, lời nói, nét mặt; có thể chọn tả kĩ vài người tiêu biểu.",
+    "Dùng nhiều từ ngữ miêu tả (từ láy, tính từ chỉ màu sắc, âm thanh, mùi vị) và biện pháp so sánh, nhân hóa; người tả thường xưng “em” hoặc “tôi” và nêu cảm nghĩ.",
+    "Bài văn hoàn chỉnh 3 phần, khoảng 400 – 600 chữ."
+   ],
+   "outline": {
+    "moBai": [
+     "Giới thiệu cảnh sinh hoạt định tả: cảnh gì, diễn ra ở đâu, vào thời gian nào.",
+     "Ấn tượng chung của em về cảnh đó."
+    ],
+    "thanBai": [
+     "Tả bao quát: quang cảnh chung (không gian, thời tiết, âm thanh, không khí).",
+     "Tả cụ thể theo trình tự thời gian hoặc không gian:",
+     "– Lúc bắt đầu: mọi người chuẩn bị những gì.",
+     "– Lúc diễn ra sôi nổi nhất: hoạt động của từng người hoặc từng nhóm (dáng vẻ, việc làm, lời nói, nét mặt).",
+     "– Lúc kết thúc: cảnh vật và con người lúc ấy ra sao.",
+     "Xen cảm xúc, suy nghĩ của em và những chi tiết em ấn tượng nhất."
+    ],
+    "ketBai": [
+     "Cảm nghĩ của em về cảnh sinh hoạt.",
+     "Ý nghĩa của cảnh đó với em; mong ước hoặc lời hứa."
+    ]
+   },
+   "sample": {
+    "prompt": "Tả cảnh gia đình em gói bánh chưng ngày Tết.",
+    "title": "Gói bánh chưng ngày Tết",
+    "moBai": [
+     "Tết năm nào nhà em cũng gói bánh chưng, nhưng em nhớ nhất là buổi gói bánh chiều hai mươi tám Tết năm ngoái ở nhà ông bà nội. Hôm ấy cả đại gia đình quây quần bên nhau, tiếng cười nói rộn ràng cả một góc sân. Đối với em, đó là khung cảnh đầm ấm và đẹp nhất của ngày Tết."
+    ],
+    "thanBai": [
+     "Từ sáng sớm, mọi thứ đã được chuẩn bị đầy đủ. Giữa sân, bố trải một tấm chiếu cói lớn. Trên chiếu là những tàu lá dong xanh mướt đã được rửa sạch, lau khô, xếp ngay ngắn thành chồng. Bên cạnh là thau gạo nếp trắng tinh, hạt nào cũng tròn mẩy, thau đỗ xanh đã đãi vỏ vàng ươm và đĩa thịt ba chỉ thái miếng to, ướp hành tiêu thơm phức. Mấy sợi lạt giang mềm mại được mẹ chẻ sẵn, vắt trên thành ghế.",
+     "Đầu giờ chiều, mọi người bắt đầu gói bánh. Ông nội là người gói khéo nhất nên ngồi ở giữa. Ông đặt bốn sợi lạt xuống mặt mâm, xếp lá dong vào khuôn gỗ, rồi lần lượt cho một lớp gạo, một lớp đỗ, miếng thịt, lại đỗ, lại gạo. Đôi bàn tay gầy guộc, nổi gân xanh của ông gấp lá thoăn thoắt, chỉ một lúc đã được chiếc bánh vuông vức, căng tròn. Ông vừa buộc lạt vừa kể cho chúng em nghe sự tích Lang Liêu dâng bánh chưng, bánh giầy lên vua cha. Bà nội ngồi cạnh, cẩn thận cắt từng tàu lá cho vừa khuôn. Mẹ và cô em thì đong gạo, chia đỗ, tay làm, miệng nói chuyện rôm rả. Bố và chú phụ trách việc xếp bánh vào chiếc nồi to đặt sẵn bên bếp củi.",
+     "Lũ trẻ chúng em cũng được ông cho tập gói. Chiếc bánh đầu tiên của em méo xệch, gạo còn lòi ra ở một góc khiến cả nhà cười ồ. Ông xoa đầu em, kiên nhẫn chỉ lại cách gấp mép lá cho thẳng. Đến chiếc thứ ba, em đã gói được một chiếc bánh tương đối vuông. Em vui sướng đến mức cứ cầm lên ngắm mãi.",
+     "Khi trời nhá nhem tối, nồi bánh được bắc lên bếp. Ngọn lửa bập bùng, reo tí tách, hắt ánh sáng đỏ hồng lên gương mặt mọi người. Mùi lá dong, mùi gạo nếp chín dần thơm lan khắp sân. Cả nhà ngồi quanh bếp lửa, người châm thêm củi, người kể chuyện năm cũ, bọn trẻ thì nướng khoai, háo hức chờ đến sáng mai được bóc chiếc bánh đầu tiên."
+    ],
+    "ketBai": [
+     "Buổi gói bánh chưng đã khép lại nhưng hơi ấm của nó vẫn còn mãi trong lòng em. Em hiểu rằng chiếc bánh chưng không chỉ là món ăn ngày Tết mà còn là sợi dây gắn kết mọi người trong gia đình. Em mong Tết năm nào cả nhà cũng được quây quần bên nồi bánh chưng như thế, và em sẽ cố gắng học cách gói bánh thật đẹp như ông nội."
+    ]
+   }
+  },
+  {
+   "id": "w5",
+   "name": "Tập làm một bài thơ lục bát",
+   "source": "Bài 4 – Quê hương yêu dấu",
+   "kind": "doan-van",
+   "prompts": [
+    "Em hãy làm một bài thơ lục bát (khoảng 4 – 8 dòng) về người bà của em.",
+    "Làm một bài thơ lục bát ngắn về mẹ hoặc về thầy cô giáo.",
+    "Làm một bài thơ lục bát (ít nhất 2 cặp câu) về quê hương em.",
+    "Làm một bài thơ lục bát về mái trường hoặc về một người bạn của em.",
+    "Viết tiếp dòng tám cho dòng sáu sau để thành cặp lục bát: “Quê em có dòng sông xanh”."
+   ],
+   "yeuCau": [
+    "Bài thơ gồm các cặp câu: dòng trên 6 tiếng (lục), dòng dưới 8 tiếng (bát); số cặp tùy đề (thường 2 – 4 cặp).",
+    "Vần: tiếng thứ 6 của dòng sáu vần với tiếng thứ 6 của dòng tám; tiếng thứ 8 của dòng tám lại vần với tiếng thứ 6 của dòng sáu tiếp theo.",
+    "Thanh điệu: tiếng thứ 2, 6, 8 là thanh bằng (không dấu hoặc dấu huyền); tiếng thứ 4 là thanh trắc (sắc, hỏi, ngã, nặng). Tiếng 1, 3, 5, 7 có thể tự do.",
+    "Nhịp thường là nhịp chẵn: 2/2/2, 4/4, 2/2/2/2.",
+    "Chọn MỘT đề tài gần gũi (bà, mẹ, quê hương, trường lớp), dùng hình ảnh cụ thể và thể hiện được tình cảm của em. Làm xong cần đọc lại để kiểm tra vần, luật bằng trắc."
+   ],
+   "outline": {
+    "moBai": [
+     "Chọn đề tài và cảm xúc chính (ví dụ: yêu thương, biết ơn bà).",
+     "Ghi ra giấy những hình ảnh, kỉ niệm gắn với đề tài (mái tóc, câu chuyện, lời ru, bàn tay...)."
+    ],
+    "thanBai": [
+     "Cặp câu đầu: giới thiệu đối tượng bằng một hình ảnh nổi bật.",
+     "Các cặp câu giữa: kể, tả những kỉ niệm, việc làm cụ thể.",
+     "– Mỗi cặp: đếm đủ 6 tiếng – 8 tiếng.",
+     "– Kiểm tra vần: tiếng 6 dòng sáu vần với tiếng 6 dòng tám; tiếng 8 dòng tám vần với tiếng 6 dòng sáu tiếp theo.",
+     "– Kiểm tra luật: tiếng 2 bằng, tiếng 4 trắc, tiếng 6 bằng, tiếng 8 bằng."
+    ],
+    "ketBai": [
+     "Cặp câu cuối: bày tỏ tình cảm, lời hứa hoặc mong ước của em.",
+     "Đặt nhan đề cho bài thơ và đọc lại to thành tiếng để nghe nhịp có êm không."
+    ]
+   },
+   "sample": {
+    "prompt": "Em hãy làm một bài thơ lục bát (khoảng 4 – 8 dòng) về người bà của em.",
+    "title": "Bà của em",
+    "moBai": [],
+    "thanBai": [
+     "Bà tôi tóc trắng như mây\nMiệng nhai trầu đỏ những ngày nắng mưa.\nĐêm hè bà kể chuyện xưa\nRu tôi giấc ngủ gió đưa êm đềm.\nBàn tay bà ấm mà mềm\nXoa lưng cho cháu những đêm trở trời.\nMai này đi khắp muôn nơi\nCháu luôn nhớ mãi những lời bà ru."
+    ],
+    "ketBai": []
+   }
+  }
+ ]
+}

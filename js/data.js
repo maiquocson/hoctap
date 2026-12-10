@@ -24,6 +24,12 @@ export async function loadSubject(file) {
   return doc;
 }
 
+export async function loadWriting(file) {
+  const doc = await fetchJson(file);
+  if (!doc || !Array.isArray(doc.types)) throw new Error(`File tập làm văn sai cấu trúc: ${file}`);
+  return doc;
+}
+
 /** Resolve grade/subject/semester ids against the catalog. Returns null if any id is unknown. */
 export function findInCatalog(catalog, gradeId, subjectId, semesterId) {
   const grade = catalog.grades.find((g) => g.id === gradeId);
