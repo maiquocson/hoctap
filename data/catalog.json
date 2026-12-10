@@ -1,0 +1,104 @@
+{
+  "appTitle": "Bé Học Giỏi",
+  "quiz": {
+    "questionsPerTest": 20
+  },
+  "semesters": [
+    {
+      "id": "hk1",
+      "name": "Học kỳ 1"
+    },
+    {
+      "id": "hk2",
+      "name": "Học kỳ 2"
+    }
+  ],
+  "grades": [
+    {
+      "id": "lop3",
+      "name": "Lớp 3",
+      "student": "Tuấn Minh",
+      "subjects": [
+        {
+          "id": "tiengviet",
+          "name": "Tiếng Việt",
+          "icon": "📖",
+          "semesters": [
+            {
+              "id": "hk1",
+              "name": "Học kỳ 1",
+              "file": "lop3/tiengviet_hk1.json"
+            }
+          ]
+        },
+        {
+          "id": "toan",
+          "name": "Toán",
+          "icon": "🔢",
+          "semesters": [
+            {
+              "id": "hk1",
+              "name": "Học kỳ 1",
+              "file": "lop3/toan_hk1.json"
+            }
+          ]
+        },
+        {
+          "id": "anh",
+          "name": "Tiếng Anh",
+          "icon": "🔤",
+          "semesters": [
+            {
+              "id": "hk1",
+              "name": "Học kỳ 1",
+              "file": "lop3/anh_hk1.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lop6",
+      "name": "Lớp 6",
+      "student": "Nhật Minh",
+      "subjects": [
+        {
+          "id": "tiengviet",
+          "name": "Ngữ văn",
+          "icon": "📖",
+          "semesters": [
+            {
+              "id": "hk1",
+              "name": "Học kỳ 1",
+              "file": "lop6/tiengviet_hk1.json"
+            }
+          ]
+        },
+        {
+          "id": "toan",
+          "name": "Toán",
+          "icon": "🔢",
+          "semesters": [
+            {
+              "id": "hk1",
+              "name": "Học kỳ 1",
+              "file": "lop6/toan_hk1.json"
+            }
+          ]
+        },
+        {
+          "id": "anh",
+          "name": "Tiếng Anh",
+          "icon": "🔤",
+          "semesters": [
+            {
+              "id": "hk1",
+              "name": "Học kỳ 1",
+              "file": "lop6/anh_hk1.json"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

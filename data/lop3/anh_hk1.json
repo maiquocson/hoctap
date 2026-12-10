@@ -1,0 +1,3034 @@
+{
+ "title": "Tiếng Anh lớp 3 – Học kỳ 1",
+ "lessons": [
+  {
+   "id": "t1",
+   "title": "Hello & Our names (Unit 1, Unit 2)",
+   "theory": {
+    "intro": "Bài này con học cách chào hỏi, giới thiệu tên mình, hỏi thăm sức khoẻ, hỏi tên và hỏi tuổi bạn bè bằng tiếng Anh. Con cũng học các số đếm từ 1 đến 10.",
+    "sections": [
+     {
+      "heading": "1. Chào hỏi và tạm biệt",
+      "content": "Khi gặp nhau, con chào: Hello (Xin chào) hoặc Hi (Chào - thân mật hơn).\nSau đó giới thiệu mình: I'm + tên (Tớ là ...). I'm là viết tắt của I am.\nKhi chia tay, con nói: Goodbye (Tạm biệt) hoặc Bye (Tạm biệt - thân mật).",
+      "examples": [
+       "Hello. I'm Mai. (Xin chào. Tớ là Mai.)",
+       "Hi, Mai. I'm Nam. (Chào Mai. Tớ là Nam.)",
+       "Goodbye, Nam. - Bye, Mai. (Tạm biệt Nam. - Tạm biệt Mai.)"
+      ]
+     },
+     {
+      "heading": "2. Hỏi thăm sức khoẻ",
+      "content": "Hỏi: How are you? (Bạn có khoẻ không? / Bạn thế nào?)\nTrả lời: Fine, thank you. (Tớ khoẻ, cảm ơn.) hoặc I'm fine, thanks. (Tớ khoẻ, cảm ơn.)\nCó thể hỏi lại: And you? (Còn bạn thì sao?)\nTừ: fine = khoẻ, thank you / thanks = cảm ơn.",
+      "examples": [
+       "A: How are you, Ben? B: I'm fine, thanks. And you? A: Fine, thank you.",
+       "Nice to meet you. (Rất vui được gặp bạn.) - Nice to meet you, too. (Tớ cũng rất vui được gặp bạn.)"
+      ]
+     },
+     {
+      "heading": "3. Hỏi và nói tên",
+      "content": "Hỏi: What's your name? (Tên bạn là gì?) - What's là viết tắt của What is.\nTrả lời: My name's + tên. (Tên tớ là ...) - My name's = My name is.\nHoặc trả lời ngắn: I'm + tên.\nChú ý: your = của bạn, my = của tớ. Tên riêng luôn viết hoa chữ cái đầu: Mary, Linh, Ben.",
+      "examples": [
+       "A: What's your name? B: My name's Linh.",
+       "A: What's your name? B: I'm Ben."
+      ]
+     },
+     {
+      "heading": "4. Số đếm từ 1 đến 10",
+      "content": "one = 1, two = 2, three = 3, four = 4, five = 5\nsix = 6, seven = 7, eight = 8, nine = 9, ten = 10.\nChú ý chính tả: eight (8) có 'gh', three (3) có 'th', five (5) và nine (9) có chữ 'e' cuối.",
+      "examples": [
+       "3 + 4 = seven (7).",
+       "10 - 2 = eight (8)."
+      ]
+     },
+     {
+      "heading": "5. Hỏi và nói tuổi",
+      "content": "Hỏi: How old are you? (Bạn bao nhiêu tuổi?)\nTrả lời: I'm + số tuổi. (Tớ ... tuổi.) hoặc I'm + số + years old.\nChú ý: hỏi tuổi dùng How old, hỏi sức khoẻ dùng How are you - đừng nhầm.",
+      "examples": [
+       "A: How old are you? B: I'm eight. (Tớ 8 tuổi.)",
+       "A: How old are you, Mary? B: I'm nine years old. (Tớ 9 tuổi.)"
+      ]
+     }
+    ],
+    "memorize": [
+     "Hello / Hi = Xin chào. Goodbye / Bye = Tạm biệt.",
+     "I'm = I am (Tớ là ...).",
+     "How are you? - Fine, thank you. / I'm fine, thanks.",
+     "What's your name? - My name's ... / I'm ...",
+     "How old are you? - I'm (eight).",
+     "one, two, three, four, five, six, seven, eight, nine, ten (1–10).",
+     "Tên riêng luôn viết hoa chữ cái đầu."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t1-q1",
+     "q": "Which word means \"Xin chào\"?",
+     "options": [
+      "Goodbye",
+      "Hello",
+      "Thanks",
+      "Fine"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm từ tiếng Anh dùng để chào khi vừa gặp nhau.\nDấu hiệu nhận biết: \"Xin chào\" là lời nói lúc gặp bạn, không phải lúc chia tay.\nCách nghĩ: Sáng nay đến lớp gặp cô giáo, câu đầu tiên con nói là gì? Từ nào con hay nghe ở đầu bài hát chào nhau?\nTự kiểm tra: Goodbye = Tạm biệt, Thanks = Cảm ơn, Fine = Khoẻ – loại những từ đó."
+    },
+    {
+     "id": "t1-q2",
+     "q": "Which word means \"Tạm biệt\"?",
+     "options": [
+      "Hi",
+      "Hello",
+      "Bye",
+      "Fine"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm từ tiếng Anh nói khi chia tay bạn.\nDấu hiệu nhận biết: \"Tạm biệt\" là lời nói lúc tan học, lúc ra về.\nCách nghĩ: Lời tạm biệt đầy đủ là \"Goodbye\". Bạn bè thân thường nói gọn lại – lựa chọn nào giống phần cuối của \"Goodbye\"?\nTự kiểm tra: Hi và Hello đều dùng khi gặp nhau; Fine nghĩa là khoẻ – loại."
+    },
+    {
+     "id": "t1-q3",
+     "q": "Hello. ___ Mai.",
+     "options": [
+      "I'm",
+      "My",
+      "You",
+      "Name"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điền từ để bạn Mai tự giới thiệu tên mình.\nDấu hiệu nhận biết: Sau chỗ trống là một cái tên – người nói đang giới thiệu chính mình.\nCách nghĩ: Con cần từ mang nghĩa \"Tớ là ...\". My = của tớ, You = bạn, Name = tên – từ nào mới có nghĩa \"tớ là\"?\nTự kiểm tra: Đọc lại cả câu xem có thành \"Xin chào. Tớ là Mai.\" không."
+    },
+    {
+     "id": "t1-q4",
+     "q": "A: How are you? - B: ___",
+     "options": [
+      "I'm eight.",
+      "My name's Ben.",
+      "Goodbye.",
+      "Fine, thank you."
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Trả lời khi bạn hỏi thăm sức khoẻ.\nDấu hiệu nhận biết: \"How are you?\" = Bạn có khoẻ không?\nCách nghĩ: Bạn hỏi con có khoẻ không thì con nói về sức khoẻ và nói lời cảm ơn. Câu nào có từ nghĩa là \"khoẻ\"?\nTự kiểm tra: Câu nói tuổi, câu nói tên, câu tạm biệt đều không trả lời chuyện sức khoẻ – loại."
+    },
+    {
+     "id": "t1-q5",
+     "q": "A: What's your name? - B: ___",
+     "options": [
+      "I'm fine.",
+      "My name's Linh.",
+      "I'm seven.",
+      "Bye, Linh."
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Trả lời khi bạn hỏi tên.\nDấu hiệu nhận biết: \"name\" = tên.\nCách nghĩ: Được hỏi tên thì con nói tên mình. Câu nào vừa có từ \"tên\" vừa có tên một bạn?\nTự kiểm tra: \"I'm fine\" nói sức khoẻ, \"I'm seven\" nói tuổi, \"Bye\" là tạm biệt – loại."
+    },
+    {
+     "id": "t1-q6",
+     "q": "A: How old are you? - B: ___",
+     "options": [
+      "I'm nine.",
+      "I'm Nam.",
+      "Fine, thanks.",
+      "Hello."
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Trả lời khi bạn hỏi tuổi.\nDấu hiệu nhận biết: \"old\" trong câu hỏi cho biết đang hỏi tuổi.\nCách nghĩ: Nói tuổi thì cần một con số. Câu nào có số đếm?\nTự kiểm tra: \"I'm Nam\" là tên, \"Fine, thanks\" là sức khoẻ, \"Hello\" là lời chào – loại."
+    },
+    {
+     "id": "t1-q7",
+     "q": "What is the number \"8\" in English?",
+     "options": [
+      "six",
+      "nine",
+      "eight",
+      "three"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số 8 viết bằng tiếng Anh là từ nào.\nDấu hiệu nhận biết: Cần nhớ chính tả các số đếm từ 1 đến 10.\nCách nghĩ: Con đếm: one, two, three, four, five, six, seven, ... số đứng ngay sau seven là gì? Mẹo: từ này có cặp chữ \"gh\" đọc câm.\nTự kiểm tra: six = 6, nine = 9, three = 3 – loại."
+    },
+    {
+     "id": "t1-q8",
+     "q": "What is the number \"5\" in English?",
+     "options": [
+      "four",
+      "five",
+      "nine",
+      "seven"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số 5 viết bằng tiếng Anh là từ nào.\nDấu hiệu nhận biết: Cần nhớ chính tả các số đếm từ 1 đến 10.\nCách nghĩ: Con đếm: one, two, three, four, ... số đứng ngay sau four là gì? Mẹo: nó bắt đầu bằng chữ f giống four và có chữ e ở cuối.\nTự kiểm tra: four = 4, nine = 9, seven = 7 – loại."
+    },
+    {
+     "id": "t1-q9",
+     "q": "\"ten\" is number ___.",
+     "options": [
+      "2",
+      "7",
+      "1",
+      "10"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? \"ten\" là số mấy.\nDấu hiệu nhận biết: \"ten\" là số cuối cùng trong dãy số đếm con đã học.\nCách nghĩ: Con đếm và giơ ngón tay: one, two, three... mỗi số giơ một ngón. Khi nói đến \"ten\" thì con đã giơ bao nhiêu ngón?\nTự kiểm tra: two = 2, seven = 7, one = 1 – loại."
+    },
+    {
+     "id": "t1-q10",
+     "q": "Choose the correct spelling of the number 3.",
+     "options": [
+      "tree",
+      "three",
+      "thre",
+      "theer"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn cách viết đúng của số 3.\nDấu hiệu nhận biết: Số 3 bắt đầu bằng âm \"th\" (lè lưỡi ra) giống chữ đầu của \"thank you\".\nCách nghĩ: Từ đúng bắt đầu bằng \"th\" hay chỉ có \"t\"? Cuối từ có mấy chữ e đứng liền nhau?\nTự kiểm tra: \"tree\" là cái cây; từ nào thiếu chữ h, thiếu chữ e hoặc đảo thứ tự chữ – loại."
+    },
+    {
+     "id": "t1-q11",
+     "q": "Two + four = ___",
+     "options": [
+      "five",
+      "seven",
+      "six",
+      "eight"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? 2 cộng 4 bằng mấy, rồi viết kết quả bằng tiếng Anh.\nDấu hiệu nhận biết: two = 2, four = 4, dấu + là phép cộng.\nCách nghĩ: Tính ra kết quả trước, rồi đếm bằng tiếng Anh: one, two, three... đến đúng số vừa tính thì dừng lại.\nTự kiểm tra: five = 5, seven = 7, eight = 8 – số nào bằng kết quả con tính thì giữ, còn lại loại."
+    },
+    {
+     "id": "t1-q12",
+     "q": "Ten - three = ___",
+     "options": [
+      "seven",
+      "six",
+      "eight",
+      "nine"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? 10 trừ 3 bằng mấy, rồi viết kết quả bằng tiếng Anh.\nDấu hiệu nhận biết: ten = 10, three = 3, dấu − là phép trừ.\nCách nghĩ: Tính ra kết quả trước, rồi đếm bằng tiếng Anh từ one đến đúng số vừa tính.\nTự kiểm tra: six = 6, eight = 8, nine = 9 – số nào bằng kết quả con tính thì giữ, còn lại loại."
+    },
+    {
+     "id": "t1-q13",
+     "q": "Find the odd one out.",
+     "options": [
+      "one",
+      "nine",
+      "hello",
+      "four"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm từ khác nhóm với ba từ còn lại.\nDấu hiệu nhận biết: Ba từ cùng một loại, chỉ một từ lạc loài.\nCách nghĩ: Con dịch từng từ: one = 1, nine = 9, four = 4... Từ còn lại có phải là một con số không?\nTự kiểm tra: Ba từ con giữ lại phải cùng là số đếm."
+    },
+    {
+     "id": "t1-q14",
+     "q": "Find the odd one out.",
+     "options": [
+      "hi",
+      "hello",
+      "goodbye",
+      "seven"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm từ khác nhóm với ba từ còn lại.\nDấu hiệu nhận biết: Ba từ cùng một loại, chỉ một từ lạc loài.\nCách nghĩ: hi, hello = chào; goodbye = tạm biệt – đều là lời chào. Từ còn lại có phải lời chào không, hay là một con số?\nTự kiểm tra: Ba từ con giữ lại phải đều dùng để chào nhau."
+    },
+    {
+     "id": "t1-q15",
+     "q": "Which question asks about your age?",
+     "options": [
+      "How are you?",
+      "What's your name?",
+      "How old are you?",
+      "Who's that?"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm câu dùng để hỏi tuổi.\nDấu hiệu nhận biết: Câu hỏi tuổi có từ \"old\".\nCách nghĩ: Câu hỏi tuổi thường được trả lời bằng một con số, ví dụ \"I'm eight.\" Câu nào có từ \"old\"?\nTự kiểm tra: How are you? hỏi sức khoẻ; What's your name? hỏi tên; Who's that? hỏi người kia là ai – loại."
+    },
+    {
+     "id": "t1-q16",
+     "q": "\"How are you?\" means:",
+     "options": [
+      "Bạn có khoẻ không?",
+      "Bạn bao nhiêu tuổi?",
+      "Bạn tên là gì?",
+      "Bạn là ai?"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của câu \"How are you?\".\nDấu hiệu nhận biết: How = thế nào; người ta hay trả lời câu này bằng \"Fine, thank you.\"\nCách nghĩ: Nếu bạn trả lời \"Tớ khoẻ, cảm ơn\" thì câu hỏi lúc đầu đang hỏi về điều gì?\nTự kiểm tra: Câu hỏi tuổi phải có \"old\", hỏi tên phải có \"name\", hỏi \"là ai\" phải có \"Who\" – loại."
+    },
+    {
+     "id": "t1-q17",
+     "q": "\"My name's Ben.\" means:",
+     "options": [
+      "Tớ 8 tuổi.",
+      "Tên tớ là Ben.",
+      "Tạm biệt Ben.",
+      "Bạn là Ben à?"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của câu \"My name's Ben.\"\nDấu hiệu nhận biết: My = của tớ, name = tên.\nCách nghĩ: Ghép nghĩa từng từ: \"của tớ\" + \"tên\" + \"là\" + Ben. Câu tiếng Việt nào nói về tên?\nTự kiểm tra: Câu không có số nên không nói tuổi; không có \"Goodbye\" nên không phải tạm biệt; có dấu chấm nên không phải câu hỏi."
+    },
+    {
+     "id": "t1-q18",
+     "q": "What's your ___? - I'm Mary.",
+     "options": [
+      "old",
+      "fine",
+      "name",
+      "you"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điền từ còn thiếu vào câu hỏi.\nDấu hiệu nhận biết: Câu trả lời \"I'm Mary.\" nói ra một cái tên.\nCách nghĩ: Người kia trả lời bằng một cái tên, vậy câu hỏi đang hỏi về cái gì? Từ tiếng Anh nào nghĩa là \"tên\"?\nTự kiểm tra: old = tuổi, fine = khoẻ, you = bạn – không hợp với câu trả lời là tên."
+    },
+    {
+     "id": "t1-q19",
+     "q": "How ___ are you? - I'm seven.",
+     "options": [
+      "old",
+      "name",
+      "fine",
+      "are"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điền từ còn thiếu vào câu hỏi.\nDấu hiệu nhận biết: Câu trả lời \"I'm seven.\" có một con số.\nCách nghĩ: Con số ở đây là tuổi. Từ nào ghép với \"How\" để hỏi tuổi?\nTự kiểm tra: name = tên, fine = khoẻ; \"How are are you\" bị lặp từ – loại."
+    },
+    {
+     "id": "t1-q20",
+     "q": "I'm fine, ___. And you?",
+     "options": [
+      "hello",
+      "thanks",
+      "bye",
+      "name"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điền từ còn thiếu sau khi nói mình khoẻ.\nDấu hiệu nhận biết: \"I'm fine\" là trả lời về sức khoẻ, sau đó lịch sự nói thêm một lời.\nCách nghĩ: Bạn hỏi thăm mình thì sau khi nói \"khoẻ\", con nói gì để lịch sự? Từ nào nghĩa là \"cảm ơn\"?\nTự kiểm tra: hello = xin chào, bye = tạm biệt, name = tên – loại."
+    },
+    {
+     "id": "t1-q21",
+     "q": "\"I'm\" is the short form of:",
+     "options": [
+      "I is",
+      "I are",
+      "I am",
+      "I my"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? \"I'm\" là dạng viết tắt của cụm nào.\nDấu hiệu nhận biết: Dấu ' thay cho một chữ cái bị bỏ đi.\nCách nghĩ: Ví dụ khác: \"It's\" = It + is (chữ i bị bỏ). Trong \"I'm\" còn lại chữ m sau dấu '. Động từ \"là\" nào bắt đầu bằng m và đi với \"I\"?\nTự kiểm tra: \"I is\", \"I are\" sai vì \"I\" không đi với is/are; \"my\" không phải động từ – loại."
+    },
+    {
+     "id": "t1-q22",
+     "q": "\"What's\" is the short form of:",
+     "options": [
+      "What are",
+      "What am",
+      "What has",
+      "What is"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? \"What's\" là dạng viết tắt của cụm nào.\nDấu hiệu nhận biết: Dấu ' thay cho một chữ cái bị bỏ đi, chỉ còn lại chữ s.\nCách nghĩ: Ví dụ khác: \"That's\" = That + is. Vậy chữ 's sau \"What\" là phần còn lại của từ nào?\nTự kiểm tra: \"What are\", \"What am\" không có chữ s; \"What has\" không dùng trong câu hỏi \"What's your name?\" – loại."
+    },
+    {
+     "id": "t1-q23",
+     "q": "Order the words: name's / My / Linh / .",
+     "options": [
+      "Name's my Linh.",
+      "Linh my name's.",
+      "My name's Linh.",
+      "My Linh name's."
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Sắp xếp các từ thành câu đúng.\nDấu hiệu nhận biết: Từ viết hoa (không phải tên người) sẽ đứng đầu câu; dấu chấm ở cuối.\nCách nghĩ: Tiếng Việt: \"Tên của tớ là Linh\". Tiếng Anh nói \"của tớ\" trước, \"tên\" sau, tên người ở cuối.\nTự kiểm tra: Câu đúng mở đầu bằng từ viết hoa và kết thúc bằng tên người + dấu chấm."
+    },
+    {
+     "id": "t1-q24",
+     "q": "Order the words: are / How / you / old / ?",
+     "options": [
+      "How are old you?",
+      "How old are you?",
+      "Old how are you?",
+      "How you are old?"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Sắp xếp các từ thành câu hỏi tuổi.\nDấu hiệu nhận biết: Có dấu ? nên là câu hỏi; \"How\" viết hoa nên đứng đầu.\nCách nghĩ: Nhớ câu \"How are you?\" (hỏi sức khoẻ). Muốn hỏi tuổi thì chèn từ chỉ tuổi vào ngay sau \"How\".\nTự kiểm tra: \"How\" và từ chỉ tuổi phải đứng sát nhau; câu không bắt đầu bằng từ viết thường."
+    },
+    {
+     "id": "t1-q25",
+     "q": "Order the words: you / How / are / ?",
+     "options": [
+      "How are you?",
+      "Are how you?",
+      "You are how?",
+      "How you are?"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Sắp xếp các từ thành câu hỏi thăm sức khoẻ.\nDấu hiệu nhận biết: \"How\" viết hoa nên đứng đầu; có dấu ? nên là câu hỏi.\nCách nghĩ: Câu hỏi: từ hỏi trước, rồi động từ \"are\", rồi người được hỏi. Ví dụ giống mẫu: \"Who are you?\"\nTự kiểm tra: Câu không bắt đầu bằng \"How\" – loại; \"How you are\" là thứ tự câu kể, không phải câu hỏi."
+    },
+    {
+     "id": "t1-q26",
+     "q": "Nam meets his friend in the morning. What does he say first?",
+     "options": [
+      "Goodbye, Mai.",
+      "Hello, Mai.",
+      "I'm eight.",
+      "Fine, thanks."
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nam gặp bạn buổi sáng thì nói câu gì đầu tiên.\nDấu hiệu nhận biết: \"meets\" = gặp; \"first\" = đầu tiên.\nCách nghĩ: Gặp bạn thì việc đầu tiên con làm là gì: chào bạn, nói tuổi hay nói tạm biệt?\nTự kiểm tra: Goodbye dùng khi chia tay; nói tuổi hay \"Fine, thanks\" chỉ nói khi được hỏi – loại."
+    },
+    {
+     "id": "t1-q27",
+     "q": "Mai goes home after school. She says to her friends: ___",
+     "options": [
+      "Hello!",
+      "How are you?",
+      "What's your name?",
+      "Goodbye!"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Mai về nhà sau giờ học thì nói gì với các bạn.\nDấu hiệu nhận biết: \"goes home after school\" = về nhà sau giờ học.\nCách nghĩ: Khi chia tay bạn để về nhà, con nói câu gì? Lời chào lúc gặp và lúc chia tay khác nhau.\nTự kiểm tra: Hello dùng lúc gặp; How are you? hỏi sức khoẻ; What's your name? hỏi tên – loại."
+    },
+    {
+     "id": "t1-q28",
+     "q": "Read: \"Hi. I'm Tom. I'm nine years old.\" How old is Tom?",
+     "options": [
+      "5",
+      "8",
+      "9",
+      "10"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tom bao nhiêu tuổi.\nDấu hiệu nhận biết: Tìm trong bài đọc câu có \"years old\" (tuổi).\nCách nghĩ: Đọc câu đó: số đếm đứng ngay trước \"years old\" là từ nào? Đổi từ tiếng Anh đó ra chữ số.\nTự kiểm tra: Đọc lại dãy one, two, three... để chắc con không nhầm các số na ná nhau."
+    },
+    {
+     "id": "t1-q29",
+     "q": "Find the mistake: \"Hello. I'm mary.\"",
+     "options": [
+      "Hello",
+      "I'm",
+      ".",
+      "mary"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm phần viết sai trong câu.\nDấu hiệu nhận biết: Quy tắc: tên riêng của người luôn viết hoa chữ cái đầu.\nCách nghĩ: Trong câu, phần nào là tên một bạn? Chữ cái đầu của nó đã viết hoa chưa? Ví dụ: \"linh\" phải viết thành \"Linh\".\nTự kiểm tra: \"Hello\" và \"I'm\" đã đúng; dấu chấm cuối câu cũng đúng."
+    },
+    {
+     "id": "t1-q30",
+     "q": "A: Nice to meet you. - B: ___",
+     "options": [
+      "Nice to meet you, too.",
+      "I'm seven.",
+      "My name's Ben.",
+      "How old are you?"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đáp lại khi bạn nói \"Nice to meet you.\"\nDấu hiệu nhận biết: \"Nice to meet you\" = Rất vui được gặp bạn.\nCách nghĩ: Bạn nói \"rất vui được gặp bạn\", con đáp \"tớ cũng vậy\". Câu nào có thêm từ nghĩa là \"cũng\" (too)?\nTự kiểm tra: Câu nói tuổi, nói tên, hỏi tuổi không đáp lại lời bạn vừa nói – loại."
+    },
+    {
+     "id": "t1-q31",
+     "q": "Which number comes after \"six\"?",
+     "options": [
+      "five",
+      "eight",
+      "seven",
+      "nine"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số nào đứng ngay sau \"six\".\nDấu hiệu nhận biết: six = 6; \"after\" = sau.\nCách nghĩ: 6 thêm 1 là mấy? Đếm từ one đến số đó rồi đọc tên tiếng Anh của nó.\nTự kiểm tra: five = 5 (đứng trước six), eight = 8, nine = 9 – loại."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Our friends (Unit 3)",
+   "theory": {
+    "intro": "Bài này con học cách hỏi và trả lời về một người: Đây/Kia là ai? Đây có phải là bạn ... không? Con sẽ phân biệt this (gần) và that (xa).",
+    "sections": [
+     {
+      "heading": "1. Từ vựng",
+      "content": "friend = bạn bè\nteacher = giáo viên, thầy/cô giáo\nthis = đây, người này (ở gần mình)\nthat = kia, người kia (ở xa mình)\nyes = vâng, đúng; no = không\nMr = ông, thầy (dùng trước tên đàn ông); Ms = cô, bà (dùng trước tên phụ nữ).",
+      "examples": [
+       "Mary is my friend. (Mary là bạn của tớ.)",
+       "Ms Hoa is my teacher. (Cô Hoa là cô giáo của tớ.)"
+      ]
+     },
+     {
+      "heading": "2. Phân biệt this và that",
+      "content": "this: dùng cho người/vật ở GẦN mình (có thể chạm tay vào).\nthat: dùng cho người/vật ở XA mình (phải chỉ tay ra xa).\nMẹo: this có chữ i -> 'ở đây'; that có chữ a -> 'ở xa'.",
+      "examples": [
+       "Bạn đứng ngay cạnh con: Who's this? (Đây là ai?)",
+       "Bạn đứng ở cuối sân: Who's that? (Kia là ai?)"
+      ]
+     },
+     {
+      "heading": "3. Hỏi: Đây / Kia là ai?",
+      "content": "Hỏi: Who's this? (Đây là ai?) / Who's that? (Kia là ai?)\nWho's = Who is. Who = ai.\nTrả lời: It's + tên. (Đó là ...) hoặc This is / That is + tên.",
+      "examples": [
+       "A: Who's this? B: It's Mary. (Đây là ai? - Đó là Mary.)",
+       "A: Who's that? B: It's Mr Long. (Kia là ai? - Đó là thầy Long.)"
+      ]
+     },
+     {
+      "heading": "4. Hỏi: Đây / Kia có phải là ... không?",
+      "content": "Hỏi: Is this + tên? / Is that + tên?\nTrả lời đúng: Yes, it is. (Vâng, đúng rồi.)\nTrả lời sai: No, it isn't. (Không, không phải.) isn't = is not.\nNếu sai, có thể nói thêm: It's + tên đúng.",
+      "examples": [
+       "A: Is this Ben? B: Yes, it is.",
+       "A: Is that Lucy? B: No, it isn't. It's Mary."
+      ]
+     },
+     {
+      "heading": "5. Giới thiệu bạn bè",
+      "content": "Để giới thiệu bạn, con nói: This is + tên. (Đây là ...)\nThêm: He's my friend. (Bạn ấy là bạn của tớ - bạn trai) / She's my friend. (bạn gái).\nhe = bạn ấy (con trai), she = bạn ấy (con gái).",
+      "examples": [
+       "This is Nam. He's my friend.",
+       "This is Linh. She's my friend."
+      ]
+     }
+    ],
+    "memorize": [
+     "this = đây (gần), that = kia (xa).",
+     "Who's this/that? - It's (Mary).",
+     "Is this/that (Ben)? - Yes, it is. / No, it isn't.",
+     "Who's = Who is; It's = It is; isn't = is not.",
+     "friend = bạn bè; teacher = giáo viên.",
+     "This is (Nam). He's my friend. / She's my friend."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t2-q1",
+     "q": "\"friend\" means:",
+     "options": [
+      "giáo viên",
+      "bạn bè",
+      "trường học",
+      "gia đình"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"friend\".\nDấu hiệu nhận biết: Câu con đã học: \"He's my friend.\"\nCách nghĩ: Người cùng con học, cùng chơi, cùng nói chuyện giờ ra chơi gọi là gì?\nTự kiểm tra: giáo viên = teacher, trường học = school, gia đình = family – loại."
+    },
+    {
+     "id": "t2-q2",
+     "q": "\"teacher\" means:",
+     "options": [
+      "giáo viên",
+      "học sinh",
+      "bạn bè",
+      "bác sĩ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"teacher\".\nDấu hiệu nhận biết: Từ này có gốc là \"teach\" = dạy.\nCách nghĩ: Ở trường, người đứng trên bục giảng, dạy con đọc, viết, con gọi là \"cô\" hoặc \"thầy\" – đó là ai?\nTự kiểm tra: học sinh = pupil, bạn bè = friend, bác sĩ = doctor – loại."
+    },
+    {
+     "id": "t2-q3",
+     "q": "Which word do we use for a person NEAR us?",
+     "options": [
+      "that",
+      "who",
+      "this",
+      "it"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Từ nào dùng để chỉ người ở GẦN mình.\nDấu hiệu nhận biết: \"NEAR\" = gần.\nCách nghĩ: Tiếng Việt: người ở gần nói \"đây\", ở xa nói \"kia\". Từ tiếng Anh nào nghĩa là \"đây\"?\nTự kiểm tra: that = kia (ở xa), who = ai (từ để hỏi), it = nó – loại."
+    },
+    {
+     "id": "t2-q4",
+     "q": "Your friend is far away. You ask: \"Who's ___?\"",
+     "options": [
+      "this",
+      "that",
+      "you",
+      "name"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Bạn ở xa, con hỏi \"Ai ...?\" thì điền từ nào.\nDấu hiệu nhận biết: \"far away\" = ở xa.\nCách nghĩ: Người ở gần nói \"đây\", ở xa nói \"kia\". Từ tiếng Anh nào nghĩa là \"kia\"?\nTự kiểm tra: this = đây (ở gần), you = bạn, name = tên – loại."
+    },
+    {
+     "id": "t2-q5",
+     "q": "A: Who's this? - B: ___",
+     "options": [
+      "Yes, it is.",
+      "I'm fine.",
+      "I'm eight.",
+      "It's Mary."
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Trả lời câu hỏi \"Who's this?\".\nDấu hiệu nhận biết: Who = ai → đang hỏi về một người.\nCách nghĩ: Hỏi \"Đây là ai?\" thì con trả lời bằng tên một người: \"Đó là ...\".\nTự kiểm tra: \"Yes, it is\" chỉ trả lời câu hỏi Có/Không; \"I'm fine\" là sức khoẻ; \"I'm eight\" là tuổi – loại."
+    },
+    {
+     "id": "t2-q6",
+     "q": "A: Is this Ben? - B: Yes, ___",
+     "options": [
+      "it is.",
+      "it isn't.",
+      "I am.",
+      "he's Ben."
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Trả lời \"Có\" cho câu hỏi \"Is this Ben?\".\nDấu hiệu nhận biết: Câu hỏi bắt đầu bằng \"Is\", câu trả lời bắt đầu bằng \"Yes\".\nCách nghĩ: Câu trả lời ngắn mượn lại động từ của câu hỏi, và thay \"this\" bằng từ \"nó\". Vì là \"Yes\" nên không có \"not\".\nTự kiểm tra: \"it isn't\" là phủ định, không đi với Yes; \"I am\" dùng khi hỏi về chính con; \"he's Ben\" không phải câu trả lời ngắn – loại."
+    },
+    {
+     "id": "t2-q7",
+     "q": "A: Is that Lucy? - B: No, ___",
+     "options": [
+      "it is.",
+      "it isn't.",
+      "I'm not.",
+      "that is."
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Trả lời \"Không\" cho câu hỏi \"Is that Lucy?\".\nDấu hiệu nhận biết: Câu trả lời bắt đầu bằng \"No\".\nCách nghĩ: \"No\" = không phải → câu trả lời cần có \"not\" (viết tắt là n't). Câu hỏi dùng \"Is\" nên câu trả lời mượn lại động từ đó.\nTự kiểm tra: \"it is\" và \"that is\" là đồng ý, không đi với No; \"I'm not\" chỉ dùng khi hỏi về chính con – loại."
+    },
+    {
+     "id": "t2-q8",
+     "q": "___ this? - It's Mr Long.",
+     "options": [
+      "What's",
+      "How's",
+      "Who's",
+      "Is"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điền từ hỏi vào đầu câu.\nDấu hiệu nhận biết: Câu trả lời là tên một người: Mr Long (thầy Long).\nCách nghĩ: Hỏi về người thì dùng từ hỏi \"ai\", hỏi về đồ vật thì dùng \"cái gì\". Thầy Long là người hay đồ vật?\nTự kiểm tra: What's hỏi đồ vật; How's hỏi thế nào; câu trả lời không có Yes/No nên không mở đầu bằng \"Is\" – loại."
+    },
+    {
+     "id": "t2-q9",
+     "q": "___ that Nam? - Yes, it is.",
+     "options": [
+      "Who",
+      "Is",
+      "Are",
+      "What"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điền từ mở đầu câu hỏi.\nDấu hiệu nhận biết: Câu trả lời bắt đầu bằng \"Yes\" → đây là câu hỏi Có/Không.\nCách nghĩ: Câu hỏi Có/Không không dùng từ hỏi \"ai, cái gì\". Con đưa động từ \"là\" lên đầu câu. Ví dụ: \"Are you Nam?\" dùng Are vì đi với you. Với \"that\" thì động từ \"là\" là từ nào?\nTự kiểm tra: Who, What là từ để hỏi (câu trả lời sẽ không có Yes); Are đi với you/they, không đi với that – loại."
+    },
+    {
+     "id": "t2-q10",
+     "q": "\"Who's that?\" means:",
+     "options": [
+      "Đây là cái gì?",
+      "Bạn là ai?",
+      "Đây là ai?",
+      "Kia là ai?"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"Who's that?\".\nDấu hiệu nhận biết: Who = ai; that = kia (người ở xa).\nCách nghĩ: Ghép nghĩa: \"ai\" + \"là\" + \"kia\", rồi đảo lại cho đúng kiểu nói tiếng Việt.\nTự kiểm tra: \"Đây\" là this (ở gần); \"cái gì\" là What; \"Bạn là ai\" phải có you – loại."
+    },
+    {
+     "id": "t2-q11",
+     "q": "\"Is this Mai?\" means:",
+     "options": [
+      "Đây có phải là Mai không?",
+      "Kia là ai?",
+      "Mai bao nhiêu tuổi?",
+      "Mai có khoẻ không?"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"Is this Mai?\".\nDấu hiệu nhận biết: Câu bắt đầu bằng \"Is\" → câu hỏi để xác nhận; this = đây.\nCách nghĩ: Người nghe sẽ trả lời \"Yes\" hoặc \"No\". Câu tiếng Việt nào có dạng \"có phải ... không?\" và nói về người ở gần?\nTự kiểm tra: Không có \"that\" nên không phải \"kia\"; không có \"old\"/\"How\" nên không hỏi tuổi hay sức khoẻ – loại."
+    },
+    {
+     "id": "t2-q12",
+     "q": "\"Who's\" is the short form of:",
+     "options": [
+      "Who are",
+      "Who is",
+      "Who am",
+      "Who has"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? \"Who's\" là dạng viết tắt của cụm nào.\nDấu hiệu nhận biết: Dấu ' thay cho chữ cái bị bỏ đi, chỉ còn chữ s.\nCách nghĩ: Ví dụ khác: \"It's\" = It + is, chữ i bị bỏ đi. Vậy 's sau \"Who\" là phần còn lại của từ nào?\nTự kiểm tra: \"are\", \"am\" không có chữ s; \"has\" không dùng trong câu \"Who's this?\" – loại."
+    },
+    {
+     "id": "t2-q13",
+     "q": "\"isn't\" is the short form of:",
+     "options": [
+      "is not",
+      "it not",
+      "is no",
+      "it is"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? \"isn't\" là dạng viết tắt của cụm nào.\nDấu hiệu nhận biết: \"n't\" là viết tắt của từ phủ định \"không\".\nCách nghĩ: Ví dụ khác: \"don't\" = do + not. Phần đứng trước n't giữ nguyên, n't trở lại thành từ phủ định đầy đủ.\nTự kiểm tra: Cụm nào không có từ phủ định, hoặc dùng \"no\" thay cho \"not\", hoặc đổi mất động từ – loại."
+    },
+    {
+     "id": "t2-q14",
+     "q": "This is Nam. ___ my friend.",
+     "options": [
+      "She's",
+      "I'm",
+      "He's",
+      "It's"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điền từ thay cho Nam trong câu thứ hai.\nDấu hiệu nhận biết: Nam là bạn trai.\nCách nghĩ: Thay cho con trai dùng \"cậu ấy\", con gái dùng \"cô ấy\". Ví dụ: Linh là con gái → \"She's my friend.\" Vậy với Nam thì dùng từ nào?\nTự kiểm tra: She's dùng cho con gái; I'm là chính mình; It's dùng cho đồ vật – loại."
+    },
+    {
+     "id": "t2-q15",
+     "q": "This is Linh. ___ my friend.",
+     "options": [
+      "He's",
+      "She's",
+      "You're",
+      "That's"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điền từ thay cho Linh trong câu thứ hai.\nDấu hiệu nhận biết: Linh là bạn gái.\nCách nghĩ: Thay cho con trai dùng \"cậu ấy\", con gái dùng \"cô ấy\". Ví dụ: Nam là con trai → \"He's my friend.\" Vậy với Linh thì dùng từ nào?\nTự kiểm tra: He's dùng cho con trai; You're = bạn là; That's = kia là – loại."
+    },
+    {
+     "id": "t2-q16",
+     "q": "Order the words: this / Who's / ?",
+     "options": [
+      "This who's?",
+      "Who's this?",
+      "Who this's?",
+      "Is who this?"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Sắp xếp thành câu hỏi \"Đây là ai?\".\nDấu hiệu nhận biết: Có dấu ? → câu hỏi; từ viết hoa đứng đầu.\nCách nghĩ: Tiếng Anh nói từ hỏi \"Ai là\" trước, rồi mới đến \"đây\". Ví dụ cùng mẫu: \"What's that?\"\nTự kiểm tra: Câu đúng bắt đầu bằng từ viết hoa; không gắn 's vào \"this\" – loại các câu sai."
+    },
+    {
+     "id": "t2-q17",
+     "q": "Order the words: Ben / that / Is / ?",
+     "options": [
+      "Is that Ben?",
+      "That is Ben?",
+      "Ben is that?",
+      "Is Ben that?"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Sắp xếp thành câu hỏi \"Kia có phải Ben không?\".\nDấu hiệu nhận biết: \"Is\" viết hoa → đứng đầu câu hỏi Có/Không.\nCách nghĩ: Đưa \"Is\" lên đầu, sau đó là từ chỉ người ở xa, tên người để cuối. Ví dụ cùng mẫu: \"Is this Mai?\"\nTự kiểm tra: \"That is Ben?\" là câu kể gắn dấu hỏi – sai; tên người không đứng ngay sau \"Is\" – loại."
+    },
+    {
+     "id": "t2-q18",
+     "q": "Order the words: Mary / It's / .",
+     "options": [
+      "Mary it's.",
+      "It Mary's.",
+      "It's Mary.",
+      "Mary's it."
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Sắp xếp thành câu \"Đó là Mary.\"\nDấu hiệu nhận biết: \"It's\" viết hoa → đứng đầu; có dấu chấm → câu kể.\nCách nghĩ: \"Đó là\" đứng trước, tên người đứng sau. Ví dụ cùng mẫu: \"It's Ben.\"\nTự kiểm tra: Không tách hay gắn 's vào chỗ khác; tên người không đứng đầu vì \"It's\" mới là từ viết hoa."
+    },
+    {
+     "id": "t2-q19",
+     "q": "Find the odd one out.",
+     "options": [
+      "friend",
+      "teacher",
+      "this",
+      "pupil"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm từ khác nhóm.\nDấu hiệu nhận biết: Ba từ cùng chỉ một loại, một từ lạc loài.\nCách nghĩ: friend = bạn, teacher = thầy cô, pupil = học sinh → đều chỉ người. Từ nào không phải là một người?\nTự kiểm tra: Ba từ con giữ lại phải đều là người."
+    },
+    {
+     "id": "t2-q20",
+     "q": "Find the odd one out.",
+     "options": [
+      "this",
+      "that",
+      "Mary",
+      "it"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm từ khác nhóm.\nDấu hiệu nhận biết: Chú ý chữ viết hoa và viết thường.\nCách nghĩ: this = đây, that = kia, it = nó – đều là từ nhỏ dùng để chỉ hay thay thế. Từ nào là tên riêng của một người?\nTự kiểm tra: Tên riêng luôn viết hoa chữ cái đầu; ba từ kia viết thường."
+    },
+    {
+     "id": "t2-q21",
+     "q": "A: Is that Mr Long? - B: No, it isn't. ___",
+     "options": [
+      "It's Ms Hoa.",
+      "Yes, it is.",
+      "I'm fine.",
+      "Goodbye."
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nói thêm câu gì sau \"No, it isn't.\"\nDấu hiệu nhận biết: \"No, it isn't\" → người kia KHÔNG phải thầy Long.\nCách nghĩ: Sau khi nói \"không phải\", con nên nói thêm người đó thật ra là ai. Câu nào giới thiệu một người khác?\nTự kiểm tra: \"Yes, it is\" mâu thuẫn với \"No\"; \"I'm fine\", \"Goodbye\" không liên quan – loại."
+    },
+    {
+     "id": "t2-q22",
+     "q": "A: Who's that? - B: It's my ___, Mr Nam. He teaches me.",
+     "options": [
+      "friend",
+      "name",
+      "teacher",
+      "school"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điền từ chỉ thầy Nam.\nDấu hiệu nhận biết: \"He teaches me\" = Thầy ấy dạy tớ.\nCách nghĩ: Người dạy con học gọi là gì? Từ nào cùng gốc với động từ \"teach\" (dạy)?\nTự kiểm tra: friend = bạn (không dạy con), name = tên, school = trường – loại."
+    },
+    {
+     "id": "t2-q23",
+     "q": "We use \"Ms\" before the name of a ___.",
+     "options": [
+      "boy",
+      "man",
+      "woman",
+      "dog"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? \"Ms\" đứng trước tên của ai.\nDấu hiệu nhận biết: Mr dùng cho thầy giáo, chú, bác trai.\nCách nghĩ: Cô Hoa là \"Ms Hoa\", thầy Long là \"Mr Long\". Vậy \"Ms\" dùng cho người lớn là nam hay nữ? Tìm từ tiếng Anh chỉ người đó.\nTự kiểm tra: boy = bé trai, man = người đàn ông (dùng Mr), dog = con chó – loại."
+    },
+    {
+     "id": "t2-q24",
+     "q": "Ben is next to you. You ask: \"___ this Ben?\"",
+     "options": [
+      "Who",
+      "Is",
+      "It",
+      "Are"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điền từ mở đầu câu hỏi.\nDấu hiệu nhận biết: Câu hỏi Có/Không, đã có sẵn tên Ben nên không cần từ hỏi \"ai\".\nCách nghĩ: Đưa động từ \"là\" lên đầu câu. Ví dụ: \"Are you Mai?\" dùng Are vì đi với you. Với \"this\" thì động từ \"là\" là từ nào?\nTự kiểm tra: Who hỏi \"ai\" – thừa vì đã có tên Ben; \"It\" không phải động từ; \"Are\" không đi với this – loại."
+    },
+    {
+     "id": "t2-q25",
+     "q": "Which is a correct answer to \"Is this Mary?\"",
+     "options": [
+      "It's Mary.",
+      "Yes, I am.",
+      "Yes, it is.",
+      "No, it is."
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Câu nào trả lời đúng \"Is this Mary?\".\nDấu hiệu nhận biết: Câu hỏi bắt đầu bằng \"Is\" → trả lời bằng Yes/No.\nCách nghĩ: Câu trả lời ngắn: Yes/No + \"nó\" + mượn lại động từ của câu hỏi. Nếu là \"No\" thì phải thêm not.\nTự kiểm tra: \"It's Mary\" không có Yes/No; \"Yes, I am\" là khi hỏi về chính con; \"No, it is\" mâu thuẫn vì No mà không có not – loại."
+    },
+    {
+     "id": "t2-q26",
+     "q": "Read: \"This is Tom. He's my friend. That is Ms Lan. She's my teacher.\" Who is the teacher?",
+     "options": [
+      "Tom",
+      "Ms Lan",
+      "Mary",
+      "Mr Lan"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ai là giáo viên trong bài đọc.\nDấu hiệu nhận biết: Tìm câu có từ \"teacher\".\nCách nghĩ: Đọc câu \"She's my teacher.\" – \"She\" thay cho ai được nhắc ngay ở câu trước?\nTự kiểm tra: Tom là \"my friend\"; Mary không có trong bài; bài dùng \"She\" và \"Ms\" nên không phải \"Mr\" – loại."
+    },
+    {
+     "id": "t2-q27",
+     "q": "Read: \"This is Tom. He's my friend. That is Ms Lan. She's my teacher.\" Who is near the writer?",
+     "options": [
+      "Ms Lan",
+      "The teacher",
+      "Tom",
+      "Mr Long"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ai ở gần người viết.\nDấu hiệu nhận biết: \"near\" = gần. Nhớ: this dùng cho người ở gần, that cho người ở xa.\nCách nghĩ: Trong bài, ai được giới thiệu bằng \"This is ...\"?\nTự kiểm tra: Người được giới thiệu bằng \"That is\" ở xa, đó cũng chính là cô giáo; Mr Long không có trong bài – loại."
+    },
+    {
+     "id": "t2-q28",
+     "q": "Find the mistake: \"Who's that? - Yes, it is.\"",
+     "options": [
+      "Who's",
+      "that",
+      "?",
+      "Yes, it is"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm phần sai trong đoạn hỏi – đáp.\nDấu hiệu nhận biết: Câu hỏi bắt đầu bằng \"Who\" (ai).\nCách nghĩ: Hỏi \"Kia là ai?\" thì phải trả lời bằng tên một người. Câu hỏi bắt đầu bằng từ hỏi thì có trả lời Có/Không được không?\nTự kiểm tra: Phần câu hỏi \"Who's that\" viết đúng, dấu ? cũng đúng – lỗi nằm ở phần trả lời."
+    },
+    {
+     "id": "t2-q29",
+     "q": "A: Is this your friend? - B: ___ This is Minh.",
+     "options": [
+      "Yes, it is.",
+      "No, I'm not.",
+      "It's a book.",
+      "I'm nine."
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Trả lời câu \"Is this your friend?\".\nDấu hiệu nhận biết: Câu sau \"This is Minh.\" đang giới thiệu bạn → người nói đồng ý.\nCách nghĩ: Câu hỏi \"Is ...?\" trả lời bằng Yes/No + \"nó\" + động từ mượn của câu hỏi. Ở đây đồng ý hay không đồng ý?\nTự kiểm tra: \"No, I'm not\" vừa phủ định vừa nói về chính mình; \"It's a book\" là đồ vật; \"I'm nine\" là tuổi – loại."
+    },
+    {
+     "id": "t2-q30",
+     "q": "\"Yes, it is.\" means:",
+     "options": [
+      "Không, không phải.",
+      "Vâng, đúng rồi.",
+      "Đây là ai?",
+      "Tạm biệt."
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"Yes, it is.\"\nDấu hiệu nhận biết: Yes = vâng/có.\nCách nghĩ: Câu bắt đầu bằng Yes là đồng ý hay phản đối? Câu tiếng Việt nào thể hiện sự đồng ý?\nTự kiểm tra: \"Không, không phải\" là No; \"Đây là ai?\" là câu hỏi; \"Tạm biệt\" là Goodbye – loại."
+    },
+    {
+     "id": "t2-q31",
+     "q": "Choose the correct sentence.",
+     "options": [
+      "Who that?",
+      "Is this Ben?",
+      "Who's is this?",
+      "Is Ben this?"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn câu viết đúng.\nDấu hiệu nhận biết: Kiểm tra từng câu: có đủ động từ \"là\" không, thứ tự từ đúng không.\nCách nghĩ: Câu hỏi Có/Không: động từ \"là\" lên đầu, rồi this/that, rồi tên. Câu hỏi \"ai\": Who's + this/that.\nTự kiểm tra: \"Who that?\" thiếu động từ; \"Who's is\" bị lặp vì 's đã là is; tên người không đứng trước this – loại."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Our bodies (Unit 4)",
+   "theory": {
+    "intro": "Bài này con học tên các bộ phận trên khuôn mặt và cơ thể, cách hỏi 'Đây là cái gì?' và làm theo các câu mệnh lệnh như Touch your nose!",
+    "sections": [
+     {
+      "heading": "1. Từ vựng các bộ phận cơ thể",
+      "content": "face = khuôn mặt\neye = mắt\near = tai\nnose = mũi\nmouth = miệng\nhand = bàn tay\nhair = tóc\nChú ý: eyes, ears, hands là số nhiều (2 mắt, 2 tai, 2 bàn tay) - thêm s.",
+      "examples": [
+       "I have two eyes and two ears. (Tớ có hai mắt và hai tai.)",
+       "I have one nose and one mouth. (Tớ có một mũi và một miệng.)"
+      ]
+     },
+     {
+      "heading": "2. Dùng a hay an",
+      "content": "a và an đều nghĩa là 'một', dùng trước danh từ số ít.\nan: dùng trước từ bắt đầu bằng nguyên âm a, e, i, o, u (theo cách đọc): an eye, an ear.\na: dùng trước các từ còn lại: a nose, a mouth, a face, a hand.\nMẹo: nhớ 'u e o a i' -> dùng an.",
+      "examples": [
+       "an ear (một cái tai) - vì ear bắt đầu bằng e.",
+       "a nose (một cái mũi) - vì nose bắt đầu bằng n."
+      ]
+     },
+     {
+      "heading": "3. Hỏi: Đây là cái gì?",
+      "content": "Hỏi: What's this? (Đây là cái gì?) - What = cái gì.\nTrả lời: It's a/an + bộ phận. (Đó là ...)\nChú ý: hỏi đồ vật/bộ phận dùng What; hỏi người dùng Who.",
+      "examples": [
+       "A: What's this? B: It's a nose. (Đó là cái mũi.)",
+       "A: What's this? B: It's an eye. (Đó là con mắt.)"
+      ]
+     },
+     {
+      "heading": "4. Câu mệnh lệnh",
+      "content": "Câu mệnh lệnh bắt đầu bằng động từ, không có chủ ngữ.\nTouch your + bộ phận. (Chạm vào ... của con.)\nOpen your + bộ phận. (Mở ... ra.) - Close your + bộ phận. (Nhắm/khép ... lại.)\nyour = của bạn/của con.\nTừ: touch = chạm, open = mở, close = đóng/nhắm.",
+      "examples": [
+       "Touch your nose! (Chạm vào mũi của con!)",
+       "Open your mouth! (Há miệng ra!)",
+       "Close your eyes! (Nhắm mắt lại!)"
+      ]
+     }
+    ],
+    "memorize": [
+     "face, eye, ear, nose, mouth, hand, hair.",
+     "an + từ bắt đầu bằng a, e, i, o, u: an eye, an ear.",
+     "a + các từ khác: a nose, a mouth, a hand, a face.",
+     "What's this? - It's a nose. / It's an ear.",
+     "Touch your (nose). Open your (mouth). Close your (eyes).",
+     "Có 2 thì thêm s: eyes, ears, hands."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t3-q1",
+     "q": "\"nose\" means:",
+     "options": [
+      "mắt",
+      "mũi",
+      "miệng",
+      "tai"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"nose\".\nDấu hiệu nhận biết: Đây là một bộ phận trên khuôn mặt.\nCách nghĩ: Con chỉ vào bộ phận nằm ở giữa mặt, dùng để thở và ngửi mùi hoa thơm. Nó tên là gì?\nTự kiểm tra: mắt = eye, miệng = mouth, tai = ear – loại."
+    },
+    {
+     "id": "t3-q2",
+     "q": "\"ear\" means:",
+     "options": [
+      "tai",
+      "mắt",
+      "tóc",
+      "tay"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"ear\".\nDấu hiệu nhận biết: Đây là một bộ phận trên đầu.\nCách nghĩ: Bộ phận ở hai bên đầu, con dùng để nghe nhạc, nghe cô giảng bài là gì?\nTự kiểm tra: mắt = eye, tóc = hair, tay = hand – loại."
+    },
+    {
+     "id": "t3-q3",
+     "q": "Which word means \"miệng\"?",
+     "options": [
+      "face",
+      "hand",
+      "mouth",
+      "hair"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm từ tiếng Anh có nghĩa là \"miệng\".\nDấu hiệu nhận biết: Đây là một bộ phận trên khuôn mặt.\nCách nghĩ: Bộ phận con dùng để ăn, nói và cười. Nhớ câu cô dặn khi khám răng: \"Open your ...!\"\nTự kiểm tra: face = khuôn mặt, hand = bàn tay, hair = tóc – loại."
+    },
+    {
+     "id": "t3-q4",
+     "q": "Which word means \"tóc\"?",
+     "options": [
+      "hand",
+      "hair",
+      "ear",
+      "eye"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm từ tiếng Anh có nghĩa là \"tóc\".\nDấu hiệu nhận biết: Đây là thứ mọc trên đầu.\nCách nghĩ: Thứ con chải và buộc gọn mỗi sáng trước khi đi học là gì? Tìm từ tiếng Anh của nó.\nTự kiểm tra: hand = bàn tay, ear = tai, eye = mắt – loại."
+    },
+    {
+     "id": "t3-q5",
+     "q": "Which word means \"bàn tay\"?",
+     "options": [
+      "hair",
+      "face",
+      "nose",
+      "hand"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm từ tiếng Anh có nghĩa là \"bàn tay\".\nDấu hiệu nhận biết: Đây là một bộ phận cơ thể, không nằm trên mặt.\nCách nghĩ: Bộ phận con dùng để cầm bút, vẫy chào và vỗ tay là gì?\nTự kiểm tra: hair = tóc, face = khuôn mặt, nose = mũi – loại."
+    },
+    {
+     "id": "t3-q6",
+     "q": "\"face\" means:",
+     "options": [
+      "khuôn mặt",
+      "bàn chân",
+      "cái đầu",
+      "cái mũi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"face\".\nDấu hiệu nhận biết: Mắt, mũi, miệng đều nằm trên bộ phận này.\nCách nghĩ: Mỗi sáng con soi gương và rửa phần nào? Phần đó có cả mắt, mũi, miệng.\nTự kiểm tra: bàn chân = foot, cái đầu = head, cái mũi = nose – loại."
+    },
+    {
+     "id": "t3-q7",
+     "q": "We see with our ___.",
+     "options": [
+      "ears",
+      "eyes",
+      "hands",
+      "nose"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chúng ta nhìn thấy bằng bộ phận nào.\nDấu hiệu nhận biết: \"see\" = nhìn thấy.\nCách nghĩ: Khi nhắm lại thì con không nhìn thấy gì nữa – đó là bộ phận nào? Đổi sang tiếng Anh.\nTự kiểm tra: ears để nghe, hands để cầm, nose để ngửi – loại."
+    },
+    {
+     "id": "t3-q8",
+     "q": "We hear with our ___.",
+     "options": [
+      "mouth",
+      "hands",
+      "ears",
+      "eyes"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chúng ta nghe bằng bộ phận nào.\nDấu hiệu nhận biết: \"hear\" = nghe.\nCách nghĩ: Lấy tay bịt lại thì con không nghe thấy gì – đó là bộ phận nào? Đổi sang tiếng Anh.\nTự kiểm tra: mouth để ăn nói, hands để cầm, eyes để nhìn – loại."
+    },
+    {
+     "id": "t3-q9",
+     "q": "We eat with our ___.",
+     "options": [
+      "mouth",
+      "ear",
+      "hair",
+      "nose"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chúng ta ăn bằng bộ phận nào.\nDấu hiệu nhận biết: \"eat\" = ăn.\nCách nghĩ: Khi ăn cơm, con đưa thìa vào đâu? Đổi bộ phận đó sang tiếng Anh.\nTự kiểm tra: ear để nghe, hair là tóc, nose để ngửi – loại."
+    },
+    {
+     "id": "t3-q10",
+     "q": "It's ___ ear.",
+     "options": [
+      "a",
+      "an",
+      "two",
+      "the a"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điền mạo từ đúng trước \"ear\".\nDấu hiệu nhận biết: \"ear\" bắt đầu bằng chữ e.\nCách nghĩ: Các chữ a, e, i, o, u là nguyên âm. Trước một từ bắt đầu bằng nguyên âm thì mạo từ phải thêm chữ n. Ví dụ: \"a nose\" (n không phải nguyên âm) – còn \"ear\" thì sao?\nTự kiểm tra: \"two\" thì danh từ phải thêm s; \"the a\" không bao giờ đi cùng nhau; \"a\" chỉ dùng trước phụ âm – loại."
+    },
+    {
+     "id": "t3-q11",
+     "q": "It's ___ nose.",
+     "options": [
+      "an",
+      "two",
+      "a",
+      "is"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điền mạo từ đúng trước \"nose\".\nDấu hiệu nhận biết: \"nose\" bắt đầu bằng chữ n.\nCách nghĩ: a, e, i, o, u là nguyên âm và đi với \"an\". Chữ n có phải nguyên âm không? Nếu không thì dùng mạo từ ngắn hơn.\nTự kiểm tra: \"two nose\" sai vì hai cái phải là noses; \"is\" đã có trong It's – loại."
+    },
+    {
+     "id": "t3-q12",
+     "q": "Which is correct?",
+     "options": [
+      "a eye",
+      "an mouth",
+      "an eye",
+      "a ear"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn cụm từ viết đúng.\nDấu hiệu nhận biết: Nhìn chữ cái đầu của danh từ đứng sau mạo từ.\nCách nghĩ: Nguyên âm (a, e, i, o, u) đi với \"an\", chữ khác đi với \"a\". Ví dụ: \"an apple\", \"a hand\".\nTự kiểm tra: Kiểm tra từng cụm: eye, ear bắt đầu bằng nguyên âm; mouth bắt đầu bằng m. Cụm nào ghép sai thì loại."
+    },
+    {
+     "id": "t3-q13",
+     "q": "A: What's this? - B: ___",
+     "options": [
+      "It's Mary.",
+      "It's a mouth.",
+      "Yes, it is.",
+      "I'm fine."
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Trả lời câu \"What's this?\".\nDấu hiệu nhận biết: What = cái gì → hỏi đồ vật hay bộ phận, không hỏi người.\nCách nghĩ: Trả lời bằng \"Đó là một cái ...\" (It's a/an + tên đồ vật hoặc bộ phận).\nTự kiểm tra: \"It's Mary\" trả lời câu hỏi người; \"Yes, it is\" trả lời câu Có/Không; \"I'm fine\" là sức khoẻ – loại."
+    },
+    {
+     "id": "t3-q14",
+     "q": "___ this? - It's a hand.",
+     "options": [
+      "Who's",
+      "How's",
+      "What's",
+      "Is"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điền từ hỏi vào đầu câu.\nDấu hiệu nhận biết: Câu trả lời là một bộ phận cơ thể (bàn tay), không phải một người.\nCách nghĩ: Hỏi người dùng từ \"ai\", hỏi đồ vật dùng từ \"cái gì\". Bàn tay thuộc loại nào?\nTự kiểm tra: Who's hỏi người; How's hỏi thế nào; câu trả lời không có Yes/No nên không mở đầu bằng \"Is\" – loại."
+    },
+    {
+     "id": "t3-q15",
+     "q": "___ your nose!",
+     "options": [
+      "Touch",
+      "Open",
+      "Sit",
+      "Hello"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điền từ chỉ hành động làm với cái mũi.\nDấu hiệu nhận biết: Câu ra lệnh, có dấu ! ở cuối.\nCách nghĩ: Với cái mũi, con có thể làm gì: mở nó ra, ngồi lên nó, hay đưa ngón tay chạm vào nó?\nTự kiểm tra: Open (mở) dùng cho mắt, miệng, sách; Sit (ngồi) không đi với mũi; Hello là lời chào – loại."
+    },
+    {
+     "id": "t3-q16",
+     "q": "___ your eyes! (Nhắm mắt lại!)",
+     "options": [
+      "Open",
+      "Touch",
+      "Close",
+      "Stand"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điền từ để câu có nghĩa \"Nhắm mắt lại!\".\nDấu hiệu nhận biết: Tiếng Việt đã cho sẵn trong ngoặc.\nCách nghĩ: Nhắm mắt là ngược với mở mắt. \"Mở\" là Open, vậy từ ngược nghĩa với nó là gì? (Giống như mở cửa – đóng cửa.)\nTự kiểm tra: Open = mở, Touch = chạm, Stand = đứng – loại."
+    },
+    {
+     "id": "t3-q17",
+     "q": "\"Open your mouth!\" means:",
+     "options": [
+      "Nhắm miệng lại!",
+      "Há miệng ra!",
+      "Chạm vào miệng!",
+      "Rửa mặt đi!"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"Open your mouth!\".\nDấu hiệu nhận biết: Open = mở; mouth = miệng.\nCách nghĩ: \"Mở miệng\" thì tiếng Việt hay nói thế nào, như lúc bác sĩ khám răng cho con?\nTự kiểm tra: \"Nhắm\" là Close; \"Chạm vào\" là Touch; \"Rửa mặt\" phải có face – loại."
+    },
+    {
+     "id": "t3-q18",
+     "q": "\"Touch your hair!\" means:",
+     "options": [
+      "Chạm vào tóc của con!",
+      "Chạm vào tay của con!",
+      "Chải tóc đi!",
+      "Chạm vào tai của con!"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"Touch your hair!\".\nDấu hiệu nhận biết: Touch = chạm vào.\nCách nghĩ: hair là thứ mọc trên đầu, con chải mỗi sáng. Ghép \"chạm vào\" với thứ đó.\nTự kiểm tra: tay là hand, tai là ear; \"Chải\" không phải Touch – loại."
+    },
+    {
+     "id": "t3-q19",
+     "q": "Find the odd one out.",
+     "options": [
+      "nose",
+      "ear",
+      "friend",
+      "eye"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm từ khác nhóm.\nDấu hiệu nhận biết: Ba từ cùng là bộ phận cơ thể.\nCách nghĩ: nose, ear, eye đều nằm trên khuôn mặt. Từ nào chỉ một người chứ không phải bộ phận cơ thể?\nTự kiểm tra: Ba từ con giữ lại phải đều có trên mặt con."
+    },
+    {
+     "id": "t3-q20",
+     "q": "Find the odd one out.",
+     "options": [
+      "hand",
+      "touch",
+      "face",
+      "hair"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm từ khác nhóm.\nDấu hiệu nhận biết: Ba từ chỉ bộ phận cơ thể, một từ chỉ hành động.\nCách nghĩ: hand, face, hair là bộ phận cơ thể. Từ nào là việc con làm (hành động)?\nTự kiểm tra: Thử nói \"my ...\" với từng từ: từ nào ghép vào nghe không hợp lý thì đó là từ lạc nhóm."
+    },
+    {
+     "id": "t3-q21",
+     "q": "Find the odd one out.",
+     "options": [
+      "open",
+      "close",
+      "touch",
+      "mouth"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm từ khác nhóm.\nDấu hiệu nhận biết: Ba từ chỉ hành động, một từ chỉ bộ phận cơ thể.\nCách nghĩ: open = mở, close = đóng/nhắm, touch = chạm – đều là hành động. Từ nào là một bộ phận cơ thể?\nTự kiểm tra: Thử ghép từng từ vào \"___ your eyes!\" – từ nào không ghép được?"
+    },
+    {
+     "id": "t3-q22",
+     "q": "I have two ___.",
+     "options": [
+      "nose",
+      "mouth",
+      "eyes",
+      "face"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điền bộ phận cơ thể con có hai cái.\nDấu hiệu nhận biết: \"two\" → số nhiều, danh từ phải có đuôi -s.\nCách nghĩ: Trên mặt con, bộ phận nào có hai cái? Trong các lựa chọn, từ nào có thêm s ở cuối?\nTự kiểm tra: nose, mouth, face – mỗi người chỉ có một, lại không có đuôi s – loại."
+    },
+    {
+     "id": "t3-q23",
+     "q": "I have one ___.",
+     "options": [
+      "nose",
+      "ears",
+      "hands",
+      "eyes"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điền bộ phận cơ thể con chỉ có một cái.\nDấu hiệu nhận biết: \"one\" → chỉ một cái, danh từ không có đuôi -s.\nCách nghĩ: Bộ phận nào con chỉ có một cái? Từ nào không có s ở cuối?\nTự kiểm tra: ears, hands, eyes có đuôi s, và mỗi người có hai cái – loại."
+    },
+    {
+     "id": "t3-q24",
+     "q": "Order the words: your / Touch / ear / .",
+     "options": [
+      "Your touch ear.",
+      "Touch ear your.",
+      "Ear your touch.",
+      "Touch your ear."
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Sắp xếp thành câu ra lệnh.\nDấu hiệu nhận biết: \"Touch\" viết hoa → câu bắt đầu bằng hành động.\nCách nghĩ: Mẫu câu: hành động + your + bộ phận. Ví dụ: \"Open your book.\"\nTự kiểm tra: \"your\" phải đứng ngay trước bộ phận cơ thể; câu không bắt đầu bằng từ viết thường."
+    },
+    {
+     "id": "t3-q25",
+     "q": "Order the words: this / What's / ?",
+     "options": [
+      "This what's?",
+      "What's this?",
+      "What this's?",
+      "Is what this?"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Sắp xếp thành câu hỏi \"Đây là cái gì?\".\nDấu hiệu nhận biết: Có dấu ? → câu hỏi; từ viết hoa đứng đầu.\nCách nghĩ: Từ hỏi \"cái gì là\" đứng trước, \"đây\" đứng sau. Ví dụ cùng mẫu: \"Who's that?\"\nTự kiểm tra: Không gắn 's vào \"this\"; câu không bắt đầu bằng từ viết thường – loại."
+    },
+    {
+     "id": "t3-q26",
+     "q": "Order the words: an / It's / eye / .",
+     "options": [
+      "It's an eye.",
+      "An it's eye.",
+      "It's eye an.",
+      "Eye it's an."
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Sắp xếp thành câu \"Đó là một con mắt.\"\nDấu hiệu nhận biết: \"It's\" viết hoa → đứng đầu.\nCách nghĩ: Mẫu: It's + mạo từ + danh từ. Ví dụ: \"It's a nose.\"\nTự kiểm tra: Mạo từ luôn đứng ngay trước danh từ; câu kết thúc bằng danh từ rồi dấu chấm."
+    },
+    {
+     "id": "t3-q27",
+     "q": "The teacher says \"Open your eyes!\". What do you do?",
+     "options": [
+      "Nhắm mắt lại.",
+      "Mở mắt ra.",
+      "Chạm vào mắt.",
+      "Há miệng ra."
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cô nói \"Open your eyes!\" thì con làm gì.\nDấu hiệu nhận biết: Open = mở; eyes = mắt.\nCách nghĩ: Ghép nghĩa: \"mở\" + \"mắt của con\" → con làm hành động gì?\nTự kiểm tra: Nhắm mắt là Close; chạm vào là Touch; há miệng là mouth – loại."
+    },
+    {
+     "id": "t3-q28",
+     "q": "Find the mistake: \"It's a ear.\"",
+     "options": [
+      "It's",
+      "a",
+      "ear",
+      "."
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm phần viết sai trong câu.\nDấu hiệu nhận biết: \"ear\" bắt đầu bằng chữ e – một nguyên âm.\nCách nghĩ: Trước từ bắt đầu bằng nguyên âm (a, e, i, o, u) phải dùng mạo từ có chữ n. Mạo từ trong câu đã đúng chưa?\nTự kiểm tra: \"It's\" và \"ear\" viết đúng; dấu chấm cũng đúng."
+    },
+    {
+     "id": "t3-q29",
+     "q": "Read: \"This is my face. I have two eyes, two ears, one nose and one mouth.\" How many ears?",
+     "options": [
+      "one",
+      "three",
+      "four",
+      "two"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Theo bài đọc, có mấy cái tai.\nDấu hiệu nhận biết: Tìm trong bài từ \"ears\".\nCách nghĩ: Số đứng ngay trước \"ears\" là số mấy? Thực tế mỗi người có mấy cái tai?\nTự kiểm tra: \"one\" là số của nose và mouth; three, four không có trong bài – loại."
+    },
+    {
+     "id": "t3-q30",
+     "q": "Which part is on your face?",
+     "options": [
+      "hand",
+      "nose",
+      "foot",
+      "arm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Bộ phận nào nằm trên khuôn mặt.\nDấu hiệu nhận biết: \"on your face\" = trên mặt của con.\nCách nghĩ: Con soi gương: trên khuôn mặt có những gì? hand = bàn tay, foot = bàn chân, arm = cánh tay có nằm trên mặt không?\nTự kiểm tra: Loại ba bộ phận thuộc tay chân."
+    },
+    {
+     "id": "t3-q31",
+     "q": "Choose the correct spelling.",
+     "options": [
+      "mouht",
+      "mous",
+      "mouth",
+      "maut"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn cách viết đúng của từ \"miệng\".\nDấu hiệu nhận biết: Từ này bắt đầu bằng \"mou\" và kết thúc bằng cặp chữ \"th\" (lè lưỡi) giống chữ đầu của \"three\".\nCách nghĩ: Đọc chậm từng chữ cái: m – o – u – rồi đến cặp chữ cuối. Cặp \"th\" có bị đảo thành \"ht\" không?\nTự kiểm tra: Từ nào đảo chữ, thiếu chữ, hoặc dùng \"s\", \"t\" thay cho \"th\" – loại."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "My hobbies (Unit 5)",
+   "theory": {
+    "intro": "Bài này con học tên các sở thích như bơi, hát, vẽ, nấu ăn và cách hỏi, trả lời về sở thích của mình và của bạn.",
+    "sections": [
+     {
+      "heading": "1. Từ vựng sở thích",
+      "content": "dancing = nhảy, múa\nsinging = hát\ndrawing = vẽ (bằng bút chì)\npainting = vẽ tranh, tô màu (bằng màu, cọ)\nrunning = chạy bộ\nswimming = bơi\nwalking = đi bộ\ncooking = nấu ăn\nhobby = sở thích.",
+      "examples": [
+       "My hobby is swimming. (Sở thích của tớ là bơi.)",
+       "My hobby is cooking. (Sở thích của tớ là nấu ăn.)"
+      ]
+     },
+     {
+      "heading": "2. Đuôi -ing",
+      "content": "Các từ sở thích đều có đuôi -ing (động từ + ing).\nThường: sing -> singing, draw -> drawing, cook -> cooking, walk -> walking, paint -> painting.\nBỏ e rồi thêm ing: dance -> dancing.\nGấp đôi phụ âm cuối: swim -> swimming (2 chữ m), run -> running (2 chữ n).",
+      "examples": [
+       "swim -> swimming (nhớ viết 2 chữ m).",
+       "dance -> dancing (bỏ chữ e)."
+      ]
+     },
+     {
+      "heading": "3. Hỏi về sở thích",
+      "content": "Hỏi: What's your hobby? (Sở thích của bạn là gì?)\nTrả lời: It's + sở thích. (Đó là ...) hoặc My hobby is + sở thích. (Sở thích của tớ là ...)\nhobby = sở thích; your = của bạn; my = của tớ.",
+      "examples": [
+       "A: What's your hobby? B: It's singing.",
+       "A: What's your hobby? B: My hobby is drawing."
+      ]
+     },
+     {
+      "heading": "4. Phân biệt drawing và painting, walking và running",
+      "content": "drawing: vẽ bằng bút chì, bút mực (nét vẽ).\npainting: vẽ tranh bằng màu nước, dùng cọ.\nwalking: đi bộ (chậm); running: chạy (nhanh).\nswimming: bơi dưới nước; dancing: nhảy múa theo nhạc; singing: hát.",
+      "examples": [
+       "I like painting with my brush. (Tớ thích vẽ tranh bằng cọ.)",
+       "Ben likes running in the park. (Ben thích chạy trong công viên.)"
+      ]
+     }
+    ],
+    "memorize": [
+     "dancing, singing, drawing, painting, running, swimming, walking, cooking.",
+     "hobby = sở thích.",
+     "What's your hobby? - It's (swimming). / My hobby is (swimming).",
+     "swim -> swimming, run -> running (gấp đôi chữ cuối).",
+     "dance -> dancing (bỏ e rồi thêm ing)."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t4-q1",
+     "q": "\"swimming\" means:",
+     "options": [
+      "chạy bộ",
+      "bơi",
+      "nhảy múa",
+      "đi bộ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"swimming\".\nDấu hiệu nhận biết: Đây là một hoạt động thể thao.\nCách nghĩ: Hoạt động con làm trong hồ nước, dùng tay chân đạp nước để di chuyển là gì?\nTự kiểm tra: chạy bộ = running, nhảy múa = dancing, đi bộ = walking – loại."
+    },
+    {
+     "id": "t4-q2",
+     "q": "\"cooking\" means:",
+     "options": [
+      "nấu ăn",
+      "hát",
+      "vẽ",
+      "đọc sách"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"cooking\".\nDấu hiệu nhận biết: Đây là một hoạt động làm trong nhà.\nCách nghĩ: Việc mẹ làm trong bếp để có cơm canh cho cả nhà là gì?\nTự kiểm tra: hát = singing, vẽ = drawing, đọc sách = reading – loại."
+    },
+    {
+     "id": "t4-q3",
+     "q": "Which word means \"hát\"?",
+     "options": [
+      "dancing",
+      "drawing",
+      "singing",
+      "swimming"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm từ tiếng Anh có nghĩa là \"hát\".\nDấu hiệu nhận biết: Các lựa chọn đều có đuôi -ing (chỉ hoạt động).\nCách nghĩ: Bài hát tiếng Anh là \"song\". Động từ \"hát\" có âm đầu giống từ đó. Lựa chọn nào?\nTự kiểm tra: dancing = nhảy múa, drawing = vẽ, swimming = bơi – loại."
+    },
+    {
+     "id": "t4-q4",
+     "q": "Which word means \"nhảy, múa\"?",
+     "options": [
+      "walking",
+      "dancing",
+      "running",
+      "cooking"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm từ tiếng Anh có nghĩa là \"nhảy, múa\".\nDấu hiệu nhận biết: Các lựa chọn đều có đuôi -ing (chỉ hoạt động).\nCách nghĩ: Hoạt động con lắc lư chân tay theo điệu nhạc là từ nào?\nTự kiểm tra: walking = đi bộ, running = chạy, cooking = nấu ăn – loại."
+    },
+    {
+     "id": "t4-q5",
+     "q": "Which word means \"đi bộ\"?",
+     "options": [
+      "running",
+      "swimming",
+      "painting",
+      "walking"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm từ tiếng Anh có nghĩa là \"đi bộ\".\nDấu hiệu nhận biết: Các lựa chọn đều có đuôi -ing (chỉ hoạt động).\nCách nghĩ: Đi bộ là đi chậm bằng hai chân, không chạy, không bơi. Từ nào nói đúng hoạt động đó?\nTự kiểm tra: running = chạy, swimming = bơi, painting = tô vẽ – loại."
+    },
+    {
+     "id": "t4-q6",
+     "q": "\"hobby\" means:",
+     "options": [
+      "bạn bè",
+      "trường học",
+      "sở thích",
+      "đồ chơi"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"hobby\".\nDấu hiệu nhận biết: Câu \"What's your hobby?\" thường được trả lời bằng \"It's swimming / dancing\".\nCách nghĩ: Việc con hay làm lúc rảnh rỗi vì con rất thích nó (vẽ, hát, bơi...) gọi là gì?\nTự kiểm tra: bạn bè = friend, trường học = school, đồ chơi = toy – loại."
+    },
+    {
+     "id": "t4-q7",
+     "q": "A: What's your hobby? - B: ___",
+     "options": [
+      "It's swimming.",
+      "I'm eight.",
+      "It's a nose.",
+      "Yes, it is."
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Trả lời câu \"What's your hobby?\".\nDấu hiệu nhận biết: hobby = điều con thích làm lúc rảnh.\nCách nghĩ: Câu trả lời phải nói tên một hoạt động (thường có đuôi -ing).\nTự kiểm tra: \"I'm eight\" là tuổi; \"It's a nose\" là bộ phận cơ thể; \"Yes, it is\" trả lời câu Có/Không – loại."
+    },
+    {
+     "id": "t4-q8",
+     "q": "What's your ___? - It's dancing.",
+     "options": [
+      "name",
+      "hobby",
+      "friend",
+      "old"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điền từ còn thiếu vào câu hỏi.\nDấu hiệu nhận biết: Câu trả lời là một hoạt động: dancing = nhảy múa.\nCách nghĩ: Câu hỏi gì mà được trả lời bằng một hoạt động con yêu thích? Từ nào mang nghĩa đó?\nTự kiểm tra: name = tên, friend = bạn, old = tuổi – không trả lời bằng một hoạt động – loại."
+    },
+    {
+     "id": "t4-q9",
+     "q": "My hobby ___ drawing.",
+     "options": [
+      "are",
+      "am",
+      "is",
+      "be"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điền động từ \"là\" đúng vào câu.\nDấu hiệu nhận biết: Chủ ngữ \"My hobby\" chỉ MỘT sở thích (số ít).\nCách nghĩ: Động từ \"là\" có ba dạng: am đi với I, are đi với you/nhiều người, và một dạng cho một người/một vật. Ví dụ: \"It's red\" – chữ 's chính là dạng đó viết tắt.\nTự kiểm tra: am chỉ đi với I; are đi với you hoặc số nhiều; be không đứng ngay sau chủ ngữ như vậy – loại."
+    },
+    {
+     "id": "t4-q10",
+     "q": "Choose the correct spelling.",
+     "options": [
+      "swiming",
+      "swimmng",
+      "swimming",
+      "swimeing"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn cách viết đúng.\nDấu hiệu nhận biết: Từ gốc \"swim\" kết thúc bằng một nguyên âm + một phụ âm (i + m).\nCách nghĩ: Từ ngắn kiểu này khi thêm -ing thì phải gấp đôi phụ âm cuối. Ví dụ: run → running, sit → sitting.\nTự kiểm tra: Từ chỉ có một chữ m, thiếu chữ i trong -ing, hoặc có chữ e thừa – loại."
+    },
+    {
+     "id": "t4-q11",
+     "q": "Choose the correct spelling.",
+     "options": [
+      "runing",
+      "running",
+      "runnig",
+      "runeing"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn cách viết đúng.\nDấu hiệu nhận biết: Từ gốc \"run\" kết thúc bằng một nguyên âm + một phụ âm (u + n).\nCách nghĩ: Từ ngắn kiểu này khi thêm -ing thì phải gấp đôi phụ âm cuối. Ví dụ: swim → swimming, sit → sitting.\nTự kiểm tra: Từ chỉ có một chữ n, thiếu chữ g, hoặc có chữ e thừa – loại."
+    },
+    {
+     "id": "t4-q12",
+     "q": "Choose the correct spelling.",
+     "options": [
+      "danceing",
+      "dansing",
+      "dancin",
+      "dancing"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chọn cách viết đúng.\nDấu hiệu nhận biết: Từ gốc \"dance\" kết thúc bằng chữ e.\nCách nghĩ: Khi thêm -ing vào từ tận cùng bằng e, ta bỏ chữ e đi. Ví dụ: write → writing, make → making.\nTự kiểm tra: Từ còn giữ chữ e, đổi c thành s, hoặc thiếu chữ g – loại."
+    },
+    {
+     "id": "t4-q13",
+     "q": "Find the odd one out.",
+     "options": [
+      "singing",
+      "dancing",
+      "teacher",
+      "cooking"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm từ khác nhóm.\nDấu hiệu nhận biết: Ba từ có đuôi -ing và là hoạt động.\nCách nghĩ: singing, dancing, cooking đều là sở thích. Từ nào chỉ một người?\nTự kiểm tra: Ba từ con giữ lại phải đều trả lời được câu \"What's your hobby?\"."
+    },
+    {
+     "id": "t4-q14",
+     "q": "Find the odd one out.",
+     "options": [
+      "nose",
+      "running",
+      "walking",
+      "swimming"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm từ khác nhóm.\nDấu hiệu nhận biết: Ba từ có đuôi -ing và là hoạt động vận động.\nCách nghĩ: running, walking, swimming đều là hoạt động. Từ nào là bộ phận cơ thể?\nTự kiểm tra: Ba từ con giữ lại phải đều có đuôi -ing."
+    },
+    {
+     "id": "t4-q15",
+     "q": "I like ___ in the pool. (Tớ thích bơi ở hồ bơi.)",
+     "options": [
+      "cooking",
+      "swimming",
+      "drawing",
+      "singing"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điền hoạt động con thích làm ở hồ bơi.\nDấu hiệu nhận biết: \"in the pool\" = ở hồ bơi; tiếng Việt đã cho sẵn.\nCách nghĩ: Ở hồ nước, người ta làm hoạt động gì? Tìm từ tiếng Anh của nó.\nTự kiểm tra: cooking ở bếp, drawing trên giấy, singing với âm nhạc – loại."
+    },
+    {
+     "id": "t4-q16",
+     "q": "I like ___ in the kitchen with my mum.",
+     "options": [
+      "cooking",
+      "running",
+      "swimming",
+      "dancing"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điền hoạt động con làm trong bếp cùng mẹ.\nDấu hiệu nhận biết: \"kitchen\" = nhà bếp.\nCách nghĩ: Con vào bếp cùng mẹ để làm gì? Tìm từ tiếng Anh của việc đó.\nTự kiểm tra: running, swimming, dancing không làm trong bếp – loại."
+    },
+    {
+     "id": "t4-q17",
+     "q": "Mai likes music. She sings every day. Her hobby is ___.",
+     "options": [
+      "walking",
+      "painting",
+      "cooking",
+      "singing"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Sở thích của Mai là gì.\nDấu hiệu nhận biết: \"likes music\" = thích âm nhạc; \"She sings every day\".\nCách nghĩ: Động từ trong bài là \"sings\". Lựa chọn nào cùng gốc với động từ đó?\nTự kiểm tra: walking, painting, cooking không liên quan đến âm nhạc – loại."
+    },
+    {
+     "id": "t4-q18",
+     "q": "Nam has a pencil and paper. He likes ___.",
+     "options": [
+      "swimming",
+      "drawing",
+      "running",
+      "cooking"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nam thích làm gì.\nDấu hiệu nhận biết: \"a pencil and paper\" = bút chì và giấy.\nCách nghĩ: Có bút chì và giấy, ngoài viết bài ra thì con hay dùng để làm gì cho vui (ví dụ tạo ra hình một con mèo)?\nTự kiểm tra: swimming cần nước, running cần sân, cooking cần bếp – loại."
+    },
+    {
+     "id": "t4-q19",
+     "q": "Lucy uses a brush and colours. Her hobby is ___.",
+     "options": [
+      "painting",
+      "walking",
+      "singing",
+      "swimming"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Sở thích của Lucy là gì.\nDấu hiệu nhận biết: \"brush\" = cây cọ; \"colours\" = màu.\nCách nghĩ: Dùng cọ chấm màu rồi quét lên giấy là hoạt động gì?\nTự kiểm tra: walking, singing, swimming không cần cọ và màu – loại."
+    },
+    {
+     "id": "t4-q20",
+     "q": "\"My hobby is running.\" means:",
+     "options": [
+      "Tớ thích đi bộ.",
+      "Tớ đang chạy.",
+      "Sở thích của tớ là chạy bộ.",
+      "Sở thích của tớ là bơi."
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"My hobby is running.\"\nDấu hiệu nhận biết: My hobby = sở thích của tớ; running là một hoạt động dùng chân.\nCách nghĩ: \"run\" là dùng chân di chuyển thật nhanh. Câu nào vừa nói về sở thích vừa đúng hoạt động đó?\nTự kiểm tra: \"đi bộ\" = walking, \"bơi\" = swimming; \"Tớ đang chạy\" không nói về sở thích – loại."
+    },
+    {
+     "id": "t4-q21",
+     "q": "Order the words: hobby / your / What's / ?",
+     "options": [
+      "Your hobby what's?",
+      "What's hobby your?",
+      "What's your hobby?",
+      "Hobby what's your?"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Sắp xếp thành câu hỏi về sở thích.\nDấu hiệu nhận biết: Có dấu ? → câu hỏi; từ viết hoa đứng đầu.\nCách nghĩ: Từ hỏi đứng đầu, rồi \"của bạn\", rồi \"sở thích\". Ví dụ cùng mẫu: \"What's your name?\"\nTự kiểm tra: \"your\" luôn đứng ngay trước danh từ; câu không bắt đầu bằng từ viết thường."
+    },
+    {
+     "id": "t4-q22",
+     "q": "Order the words: is / My / cooking / hobby / .",
+     "options": [
+      "My hobby is cooking.",
+      "My cooking is hobby.",
+      "Hobby my is cooking.",
+      "Is my hobby cooking."
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Sắp xếp thành câu nói về sở thích.\nDấu hiệu nhận biết: \"My\" viết hoa → đứng đầu; dấu chấm ở cuối.\nCách nghĩ: Mẫu: My + hobby + là + hoạt động. Ví dụ: \"My name is Linh.\"\nTự kiểm tra: \"My\" phải đứng ngay trước \"hobby\"; hoạt động -ing đứng cuối câu."
+    },
+    {
+     "id": "t4-q23",
+     "q": "Order the words: walking / It's / .",
+     "options": [
+      "Walking it's.",
+      "It's walking.",
+      "It walking's.",
+      "Its' walking."
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Sắp xếp thành câu \"Đó là đi bộ.\"\nDấu hiệu nhận biết: \"It's\" viết hoa → đứng đầu.\nCách nghĩ: \"It's\" trước, hoạt động sau. Ví dụ: \"It's dancing.\"\nTự kiểm tra: Dấu ' giữ nguyên trong \"It's\"; không gắn 's vào từ khác – loại các câu sai."
+    },
+    {
+     "id": "t4-q24",
+     "q": "Find the mistake: \"My hobby is swiming.\"",
+     "options": [
+      "My",
+      "hobby",
+      "is",
+      "swiming"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm phần viết sai trong câu.\nDấu hiệu nhận biết: Kiểm tra chính tả từ có đuôi -ing.\nCách nghĩ: Nhớ quy tắc: từ ngắn kết thúc bằng nguyên âm + phụ âm thì gấp đôi phụ âm cuối khi thêm -ing (run → running). Từ nào trong câu bị thiếu một chữ cái?\nTự kiểm tra: My, hobby, is đều viết đúng."
+    },
+    {
+     "id": "t4-q25",
+     "q": "Find the mistake: \"My hobby are dancing.\"",
+     "options": [
+      "My",
+      "are",
+      "hobby",
+      "dancing"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm phần sai trong câu.\nDấu hiệu nhận biết: Chủ ngữ \"My hobby\" chỉ một sở thích (số ít).\nCách nghĩ: Một thứ đi với dạng nào của động từ \"là\"? Ví dụ: \"It is red.\" Động từ trong câu đã đúng chưa?\nTự kiểm tra: My, hobby, dancing đều đúng."
+    },
+    {
+     "id": "t4-q26",
+     "q": "Read: \"Hi, I'm Linh. My hobby is dancing. My friend Ben likes cooking.\" What's Ben's hobby?",
+     "options": [
+      "dancing",
+      "singing",
+      "cooking",
+      "swimming"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Sở thích của Ben là gì.\nDấu hiệu nhận biết: Tìm câu có tên \"Ben\".\nCách nghĩ: Đọc câu \"My friend Ben likes ...\" – từ đứng sau \"likes\" là gì?\nTự kiểm tra: dancing là của Linh; singing, swimming không có trong bài – loại."
+    },
+    {
+     "id": "t4-q27",
+     "q": "Read: \"Hi, I'm Linh. My hobby is dancing. My friend Ben likes cooking.\" What's Linh's hobby?",
+     "options": [
+      "dancing",
+      "cooking",
+      "drawing",
+      "walking"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Sở thích của Linh là gì.\nDấu hiệu nhận biết: Linh là người nói (\"Hi, I'm Linh\") → \"My hobby\" là sở thích của Linh.\nCách nghĩ: Đọc câu \"My hobby is ...\" – từ cuối câu là gì?\nTự kiểm tra: cooking là của Ben; drawing, walking không có trong bài – loại."
+    },
+    {
+     "id": "t4-q28",
+     "q": "Which hobby do you do in water?",
+     "options": [
+      "running",
+      "drawing",
+      "singing",
+      "swimming"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Sở thích nào làm ở dưới nước.\nDấu hiệu nhận biết: \"in water\" = trong nước.\nCách nghĩ: Hoạt động nào phải xuống nước, mặc đồ bơi?\nTự kiểm tra: running trên sân, drawing trên giấy, singing dùng giọng – loại."
+    },
+    {
+     "id": "t4-q29",
+     "q": "Which hobby is with music?",
+     "options": [
+      "cooking",
+      "dancing",
+      "walking",
+      "drawing"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Sở thích nào đi cùng âm nhạc.\nDấu hiệu nhận biết: \"with music\" = cùng với âm nhạc.\nCách nghĩ: Khi bật nhạc lên, con lắc lư chân tay theo nhạc – đó là hoạt động gì?\nTự kiểm tra: cooking ở bếp, walking trên đường, drawing trên giấy – không cần nhạc – loại."
+    },
+    {
+     "id": "t4-q30",
+     "q": "A: What's your hobby? - B: ___ hobby is painting.",
+     "options": [
+      "I",
+      "Your",
+      "My",
+      "It"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điền từ đầu câu trả lời.\nDấu hiệu nhận biết: Câu hỏi \"What's your hobby?\" → người trả lời nói về chính mình.\nCách nghĩ: Bạn hỏi \"sở thích của bạn\" thì con đáp \"sở thích của tớ\". Từ nào nghĩa là \"của tớ\"?\nTự kiểm tra: I = tớ (không có nghĩa \"của\"); Your = của bạn; It = nó – loại."
+    },
+    {
+     "id": "t4-q31",
+     "q": "\"What's your hobby?\" means:",
+     "options": [
+      "Bạn tên là gì?",
+      "Sở thích của bạn là gì?",
+      "Bạn bao nhiêu tuổi?",
+      "Đây là cái gì?"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"What's your hobby?\".\nDấu hiệu nhận biết: What = cái gì; your = của bạn.\nCách nghĩ: Con hay trả lời câu này bằng \"It's swimming / drawing\". Vậy người ta đang hỏi về điều gì của con?\nTự kiểm tra: Hỏi tên có \"name\", hỏi tuổi có \"old\", \"Đây là cái gì\" có \"this\" – loại."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Our school & Classroom instructions (Unit 6, Unit 7)",
+   "theory": {
+    "intro": "Bài này con học tên các phòng trong trường, cách hỏi 'Đây có phải là thư viện của chúng ta không?', rủ bạn đi đến một nơi, các câu mệnh lệnh trong lớp và cách xin phép thầy cô.",
+    "sections": [
+     {
+      "heading": "1. Từ vựng: các nơi trong trường",
+      "content": "school = trường học\nclassroom = lớp học\nlibrary = thư viện\ngym = phòng thể dục\nplayground = sân chơi\nart room = phòng mĩ thuật\nmusic room = phòng âm nhạc\ncomputer room = phòng máy tính\nour = của chúng ta/chúng tớ.",
+      "examples": [
+       "We read books in the library. (Chúng tớ đọc sách ở thư viện.)",
+       "We play in the playground. (Chúng tớ chơi ở sân chơi.)"
+      ]
+     },
+     {
+      "heading": "2. Hỏi: Đây có phải là ... của chúng ta không?",
+      "content": "Hỏi: Is this our + nơi? / Is that our + nơi?\nTrả lời: Yes, it is. (Vâng, đúng rồi.) / No, it isn't. (Không, không phải.)\nour = của chúng ta.",
+      "examples": [
+       "A: Is this our library? B: Yes, it is.",
+       "A: Is that our gym? B: No, it isn't. It's our music room."
+      ]
+     },
+     {
+      "heading": "3. Rủ bạn đi đến một nơi",
+      "content": "Rủ: Let's go to the + nơi. (Chúng mình hãy đi đến ... nhé.) Let's = Let us.\nĐồng ý: OK, let's go. (Được, đi thôi.)\nChú ý: sau go to có the: go to the gym, go to the library.",
+      "examples": [
+       "A: Let's go to the playground. B: OK, let's go.",
+       "A: Let's go to the computer room. B: OK, let's go."
+      ]
+     },
+     {
+      "heading": "4. Câu mệnh lệnh trong lớp học",
+      "content": "Stand up. = Đứng lên.\nSit down. = Ngồi xuống.\nOpen your book. = Mở sách ra.\nClose your book. = Gấp sách lại.\nCome here. = Lại đây.\nDon't talk. = Đừng nói chuyện. (Don't = Do not = Đừng)\nCâu mệnh lệnh bắt đầu bằng động từ; câu cấm bắt đầu bằng Don't.",
+      "examples": [
+       "Stand up, please. (Hãy đứng lên.)",
+       "Don't talk, please. (Đừng nói chuyện nhé.)"
+      ]
+     },
+     {
+      "heading": "5. Xin phép thầy cô",
+      "content": "Xin phép: May I + việc muốn làm? (Con có thể ... được không ạ?)\nMay I come in? = Con vào được không ạ?\nMay I go out? = Con ra ngoài được không ạ?\nMay I ask a question? = Con hỏi một câu được không ạ?\nTrả lời: Yes, you can. (Được.) / No, you can't. (Không được.) can't = cannot.",
+      "examples": [
+       "A: May I come in? B: Yes, you can.",
+       "A: May I go out? B: No, you can't."
+      ]
+     }
+    ],
+    "memorize": [
+     "classroom, library, gym, playground, art room, music room, computer room.",
+     "Is this our (library)? - Yes, it is. / No, it isn't.",
+     "Let's go to the (gym). - OK, let's go.",
+     "Stand up. Sit down. Open/Close your book. Come here. Don't talk.",
+     "May I (come in / go out / ask a question)? - Yes, you can. / No, you can't.",
+     "Don't = Do not (đừng); can't = cannot (không thể)."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t5-q1",
+     "q": "\"library\" means:",
+     "options": [
+      "phòng thể dục",
+      "thư viện",
+      "sân chơi",
+      "lớp học"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"library\".\nDấu hiệu nhận biết: Đây là một nơi trong trường.\nCách nghĩ: Nơi có rất nhiều kệ sách, con vào đó mượn sách và đọc thật yên lặng là gì?\nTự kiểm tra: phòng thể dục = gym, sân chơi = playground, lớp học = classroom – loại."
+    },
+    {
+     "id": "t5-q2",
+     "q": "\"playground\" means:",
+     "options": [
+      "sân chơi",
+      "phòng âm nhạc",
+      "thư viện",
+      "phòng máy tính"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"playground\".\nDấu hiệu nhận biết: \"play\" = chơi; \"ground\" = khoảng đất.\nCách nghĩ: Ghép lại: nơi ngoài trời có khoảng đất rộng để con chạy nhảy giờ ra chơi. Lựa chọn nào đúng nơi đó?\nTự kiểm tra: phòng âm nhạc = music room, thư viện = library, phòng máy tính = computer room – loại."
+    },
+    {
+     "id": "t5-q3",
+     "q": "Which word means \"phòng thể dục\"?",
+     "options": [
+      "art room",
+      "library",
+      "gym",
+      "classroom"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm từ tiếng Anh có nghĩa là \"phòng thể dục\".\nDấu hiệu nhận biết: Đây là một nơi trong trường.\nCách nghĩ: Phòng thể dục là nơi tập thể dục, chơi thể thao trong nhà. Con loại dần những phòng con đã biết nghĩa.\nTự kiểm tra: art room = phòng mỹ thuật, library = thư viện, classroom = lớp học – loại."
+    },
+    {
+     "id": "t5-q4",
+     "q": "Which place means \"phòng máy tính\"?",
+     "options": [
+      "music room",
+      "computer room",
+      "art room",
+      "classroom"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm cụm từ tiếng Anh có nghĩa là \"phòng máy tính\".\nDấu hiệu nhận biết: room = phòng; từ đứng trước room cho biết phòng dùng để làm gì.\nCách nghĩ: Phòng này đặt nhiều máy vi tính để học tin học. Từ đứng trước room nào nói về cái máy đó?\nTự kiểm tra: music room = phòng âm nhạc, art room = phòng mỹ thuật, classroom = lớp học – loại."
+    },
+    {
+     "id": "t5-q5",
+     "q": "We read books in the ___.",
+     "options": [
+      "gym",
+      "playground",
+      "music room",
+      "library"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chúng ta đọc sách ở đâu.\nDấu hiệu nhận biết: \"read books\" = đọc sách.\nCách nghĩ: Ở trường, nơi nào có nhiều sách nhất để con đọc?\nTự kiểm tra: gym để tập thể dục, playground để chơi, music room để hát – loại."
+    },
+    {
+     "id": "t5-q6",
+     "q": "We sing songs in the ___.",
+     "options": [
+      "music room",
+      "computer room",
+      "library",
+      "gym"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chúng ta hát ở phòng nào.\nDấu hiệu nhận biết: \"sing songs\" = hát các bài hát.\nCách nghĩ: Con học hát, chơi đàn trong giờ Âm nhạc. Lựa chọn nào có từ liên quan đến âm nhạc?\nTự kiểm tra: computer room dùng máy tính, library đọc sách, gym tập thể thao – loại."
+    },
+    {
+     "id": "t5-q7",
+     "q": "We draw and paint in the ___.",
+     "options": [
+      "gym",
+      "art room",
+      "playground",
+      "computer room"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chúng ta vẽ và tô màu ở đâu.\nDấu hiệu nhận biết: \"draw and paint\" = vẽ và tô màu.\nCách nghĩ: Con học vẽ trong giờ Mỹ thuật. Phòng của môn đó tên tiếng Anh là gì?\nTự kiểm tra: gym tập thể thao, playground chơi ngoài trời, computer room dùng máy tính – loại."
+    },
+    {
+     "id": "t5-q8",
+     "q": "A: Is this our library? - B: Yes, ___",
+     "options": [
+      "it isn't.",
+      "you can.",
+      "it is.",
+      "let's go."
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Trả lời \"Có\" cho câu \"Is this our library?\".\nDấu hiệu nhận biết: Câu hỏi bắt đầu bằng \"Is\"; câu trả lời bắt đầu bằng \"Yes\".\nCách nghĩ: Câu trả lời ngắn: Yes + \"nó\" + mượn lại động từ của câu hỏi; đã Yes thì không có \"not\".\nTự kiểm tra: \"it isn't\" là phủ định; \"you can\" trả lời câu xin phép; \"let's go\" trả lời lời rủ – loại."
+    },
+    {
+     "id": "t5-q9",
+     "q": "A: Is that our gym? - B: ___ It's our art room.",
+     "options": [
+      "Yes, it is.",
+      "No, it isn't.",
+      "OK, let's go.",
+      "Yes, you can."
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Trả lời câu \"Is that our gym?\".\nDấu hiệu nhận biết: Câu sau nói đó là phòng mỹ thuật, không phải phòng thể dục.\nCách nghĩ: Người hỏi đoán sai → con đồng ý hay không đồng ý? Không đồng ý thì câu trả lời phải có \"not\" (n't).\nTự kiểm tra: \"Yes, it is\" mâu thuẫn với câu sau; \"OK, let's go\" trả lời lời rủ; \"Yes, you can\" trả lời lời xin phép – loại."
+    },
+    {
+     "id": "t5-q10",
+     "q": "Is this ___ classroom? - Yes, it is.",
+     "options": [
+      "our",
+      "we",
+      "us",
+      "I"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điền từ đứng trước \"classroom\".\nDấu hiệu nhận biết: Chỗ trống đứng ngay trước một danh từ → cần từ chỉ \"của ai\".\nCách nghĩ: Cần từ nghĩa là \"của chúng ta\". Ví dụ: my book (sách của tớ), your book (sách của bạn). Từ nào chỉ \"của chúng ta\"?\nTự kiểm tra: we, us = chúng ta nhưng không đứng trước danh từ để chỉ \"của\"; I = tớ – loại."
+    },
+    {
+     "id": "t5-q11",
+     "q": "A: Let's go to the playground. - B: ___",
+     "options": [
+      "Yes, it is.",
+      "No, you can't.",
+      "OK, let's go.",
+      "I'm fine."
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đáp lại lời rủ \"Let's go to the playground.\"\nDấu hiệu nhận biết: \"Let's\" = Chúng ta hãy... → đây là lời rủ.\nCách nghĩ: Bạn rủ con đi chơi, con đồng ý thì nói gì? Câu nào có từ \"OK\" (được thôi)?\nTự kiểm tra: \"Yes, it is\" trả lời câu Is...?; \"No, you can't\" là không cho phép; \"I'm fine\" là sức khoẻ – loại."
+    },
+    {
+     "id": "t5-q12",
+     "q": "___ go to the computer room.",
+     "options": [
+      "Let's",
+      "May I",
+      "Is",
+      "Don't"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điền từ mở đầu câu rủ mọi người đi.\nDấu hiệu nhận biết: Câu có dấu chấm, không phải câu hỏi; đây là lời rủ cùng đi.\nCách nghĩ: Từ nào nghĩa là \"Chúng ta hãy cùng...\"? Đó là từ con dùng khi rủ bạn đi chơi.\nTự kiểm tra: \"May I\" dùng để xin phép (câu hỏi); \"Is\" mở đầu câu hỏi; \"Don't\" là lời cấm – loại."
+    },
+    {
+     "id": "t5-q13",
+     "q": "\"Stand up.\" means:",
+     "options": [
+      "Ngồi xuống.",
+      "Lại đây.",
+      "Đứng lên.",
+      "Mở sách ra."
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"Stand up.\"\nDấu hiệu nhận biết: stand = đứng; up = phía trên.\nCách nghĩ: Ghép nghĩa từng từ. Câu này ngược nghĩa với \"Sit down.\"\nTự kiểm tra: Ngồi xuống = Sit down, Lại đây = Come here, Mở sách = Open your book – loại."
+    },
+    {
+     "id": "t5-q14",
+     "q": "\"Sit down.\" means:",
+     "options": [
+      "Ngồi xuống.",
+      "Đứng lên.",
+      "Đi ra ngoài.",
+      "Gấp sách lại."
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"Sit down.\"\nDấu hiệu nhận biết: sit = ngồi; down = phía dưới.\nCách nghĩ: Cô nói câu này khi muốn cả lớp về chỗ, đặt người lên ghế. Nó ngược nghĩa với \"Stand up\".\nTự kiểm tra: Đứng lên = Stand up; Đi ra ngoài = go out; Gấp sách = Close your book – loại."
+    },
+    {
+     "id": "t5-q15",
+     "q": "___ your book. (Mở sách ra.)",
+     "options": [
+      "Close",
+      "Open",
+      "Touch",
+      "Stand"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điền từ để câu có nghĩa \"Mở sách ra.\"\nDấu hiệu nhận biết: Tiếng Việt đã cho sẵn trong ngoặc.\nCách nghĩ: \"Mở\" là ngược nghĩa với \"đóng/gấp\" (Close). Con nhớ câu \"___ your mouth!\" (Há miệng ra) cũng dùng chính từ này.\nTự kiểm tra: Close = đóng/gấp, Touch = chạm, Stand = đứng – loại."
+    },
+    {
+     "id": "t5-q16",
+     "q": "\"Don't talk.\" means:",
+     "options": [
+      "Hãy nói đi.",
+      "Đừng nói chuyện.",
+      "Lại đây.",
+      "Hỏi một câu."
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"Don't talk.\"\nDấu hiệu nhận biết: \"Don't\" ở đầu câu → lời cấm, bảo ai đó KHÔNG làm gì.\nCách nghĩ: \"talk\" là dùng miệng trò chuyện với bạn. Câu tiếng Việt nào là lời cấm việc đó?\nTự kiểm tra: \"Hãy nói đi\" là bảo làm, không phải cấm; \"Lại đây\" = Come here; \"Hỏi một câu\" = ask a question – loại."
+    },
+    {
+     "id": "t5-q17",
+     "q": "\"Come here.\" means:",
+     "options": [
+      "Đi ra ngoài.",
+      "Ngồi xuống.",
+      "Lại đây.",
+      "Đi vào."
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"Come here.\"\nDấu hiệu nhận biết: come = đến; here = ở chỗ này.\nCách nghĩ: Cô vẫy tay gọi con đến gần chỗ cô đứng thì nói câu này. Tiếng Việt nói thế nào?\nTự kiểm tra: đi ra ngoài = go out; ngồi xuống = Sit down; đi vào = come in – loại."
+    },
+    {
+     "id": "t5-q18",
+     "q": "You are late. You stand at the door and ask the teacher: ___",
+     "options": [
+      "May I go out?",
+      "May I come in?",
+      "Let's go.",
+      "Sit down."
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Con đến muộn, đứng ở cửa lớp thì xin phép thế nào.\nDấu hiệu nhận biết: Con đang ở NGOÀI và muốn vào; xin phép thì dùng \"May I...?\".\nCách nghĩ: \"in\" = vào trong, \"out\" = ra ngoài. Câu xin phép nào đúng hướng con muốn đi?\nTự kiểm tra: \"Let's go\" là lời rủ; \"Sit down\" là lời cô ra lệnh; câu xin ra ngoài thì ngược hướng – loại."
+    },
+    {
+     "id": "t5-q19",
+     "q": "You want to go to the toilet. You ask: ___",
+     "options": [
+      "May I come in?",
+      "Let's go to the gym.",
+      "May I go out?",
+      "Stand up."
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Con muốn đi vệ sinh thì xin phép thế nào.\nDấu hiệu nhận biết: Con đang ở TRONG lớp và muốn đi ra; xin phép thì dùng \"May I...?\".\nCách nghĩ: \"in\" = vào trong, \"out\" = ra ngoài. Câu xin phép nào đúng hướng con muốn đi?\nTự kiểm tra: Câu xin vào lớp thì ngược hướng; \"Let's go to the gym\" là lời rủ; \"Stand up\" là lời ra lệnh – loại."
+    },
+    {
+     "id": "t5-q20",
+     "q": "A: May I ask a question? - B: ___",
+     "options": [
+      "Yes, you can.",
+      "Yes, it is.",
+      "OK, let's go.",
+      "No, it isn't."
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cô trả lời câu \"May I ask a question?\".\nDấu hiệu nhận biết: \"May I ...?\" = Con xin phép được ... không ạ?\nCách nghĩ: Cô cho phép thì nói \"Được, con có thể\". Từ \"có thể\" trong tiếng Anh là can. Câu nào có Yes và can?\nTự kiểm tra: \"Yes, it is\"/\"No, it isn't\" trả lời câu Is...?; \"OK, let's go\" trả lời lời rủ – loại."
+    },
+    {
+     "id": "t5-q21",
+     "q": "___ I come in? - Yes, you can.",
+     "options": [
+      "Let's",
+      "Is",
+      "May",
+      "Don't"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điền từ mở đầu câu xin phép.\nDấu hiệu nhận biết: Câu trả lời \"Yes, you can\" → đây là lời xin phép.\nCách nghĩ: Từ nào dùng để mở đầu câu xin phép lễ phép (\"Con xin phép ... được không ạ?\")? Nhớ câu con hỏi khi muốn ra ngoài.\nTự kiểm tra: Let's là lời rủ; Is không đi với I; Don't là lời cấm – loại."
+    },
+    {
+     "id": "t5-q22",
+     "q": "Find the odd one out.",
+     "options": [
+      "library",
+      "gym",
+      "classroom",
+      "pencil"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm từ khác nhóm.\nDấu hiệu nhận biết: Ba từ là nơi chốn trong trường.\nCách nghĩ: library, gym, classroom đều là phòng trong trường. Từ nào là đồ dùng học tập con cầm trên tay?\nTự kiểm tra: Ba từ con giữ lại phải đều là phòng."
+    },
+    {
+     "id": "t5-q23",
+     "q": "Find the odd one out.",
+     "options": [
+      "stand up",
+      "sit down",
+      "music room",
+      "come here"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm cụm từ khác nhóm.\nDấu hiệu nhận biết: Ba cụm là lời cô ra lệnh trong lớp.\nCách nghĩ: stand up, sit down, come here đều là lời ra lệnh. Cụm nào là tên một căn phòng?\nTự kiểm tra: Ba cụm con giữ lại phải đều là hành động."
+    },
+    {
+     "id": "t5-q24",
+     "q": "Order the words: our / Is / this / library / ?",
+     "options": [
+      "Is our this library?",
+      "This is our library?",
+      "Is this our library?",
+      "Our library is this?"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Sắp xếp thành câu hỏi \"Đây có phải thư viện của chúng ta không?\".\nDấu hiệu nhận biết: \"Is\" viết hoa → đứng đầu câu hỏi Có/Không.\nCách nghĩ: Is + đây + của chúng ta + phòng. Ví dụ cùng mẫu: \"Is that your bag?\"\nTự kiểm tra: \"our\" phải đứng ngay trước tên phòng; \"This is ...?\" là câu kể gắn dấu hỏi – loại."
+    },
+    {
+     "id": "t5-q25",
+     "q": "Order the words: go / Let's / the / to / gym / .",
+     "options": [
+      "Let's go to the gym.",
+      "Let's the go to gym.",
+      "Go let's to the gym.",
+      "Let's go the to gym."
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Sắp xếp thành câu rủ đi phòng thể dục.\nDấu hiệu nhận biết: \"Let's\" viết hoa → đứng đầu.\nCách nghĩ: Mẫu: Let's + go + to + the + nơi chốn. Ví dụ: \"Let's go to the library.\"\nTự kiểm tra: \"go\" đứng ngay sau Let's; \"the\" đứng ngay trước tên nơi chốn – loại các câu sai."
+    },
+    {
+     "id": "t5-q26",
+     "q": "Order the words: out / May / go / I / ?",
+     "options": [
+      "I may go out?",
+      "May go I out?",
+      "May I out go?",
+      "May I go out?"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Sắp xếp thành câu xin phép ra ngoài.\nDấu hiệu nhận biết: \"May\" viết hoa → đứng đầu; dấu ? → câu hỏi.\nCách nghĩ: Mẫu: May + I + hành động. \"go out\" là cụm đi liền nhau. Ví dụ cùng mẫu: \"May I come in?\"\nTự kiểm tra: \"I\" đứng ngay sau May; \"go\" và \"out\" không bị tách rời – loại các câu sai."
+    },
+    {
+     "id": "t5-q27",
+     "q": "Find the mistake: \"May I come in? - Yes, you can't.\"",
+     "options": [
+      "May",
+      "come in",
+      "Yes",
+      "can't"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm phần sai trong đoạn hỏi – đáp.\nDấu hiệu nhận biết: Câu trả lời bắt đầu bằng \"Yes\" (đồng ý).\nCách nghĩ: Đã nói Yes thì phần sau phải cùng ý đồng ý, không được có \"not\". Từ nào trong câu trả lời lại mang nghĩa phủ định?\nTự kiểm tra: May, come in đều đúng; Yes hợp với lời xin phép."
+    },
+    {
+     "id": "t5-q28",
+     "q": "The teacher wants the class to be quiet. She says: ___",
+     "options": [
+      "Don't talk, please.",
+      "Stand up, please.",
+      "Let's go.",
+      "Open your book."
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cô muốn cả lớp trật tự thì nói gì.\nDấu hiệu nhận biết: \"quiet\" = yên lặng.\nCách nghĩ: Muốn cả lớp yên lặng thì cô cấm việc gì? Lời cấm bắt đầu bằng từ nào?\nTự kiểm tra: Stand up là đứng lên; Let's go là rủ đi; Open your book là mở sách – không làm lớp yên lặng – loại."
+    },
+    {
+     "id": "t5-q29",
+     "q": "Read: \"This is our school. That is the library. We read books there. The gym is big. We play sports there.\" Where do they play sports?",
+     "options": [
+      "in the library",
+      "in the gym",
+      "in the art room",
+      "in the music room"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Họ chơi thể thao ở đâu.\nDấu hiệu nhận biết: Tìm câu có \"play sports\".\nCách nghĩ: Câu đứng ngay trước \"We play sports there.\" nói về nơi nào? \"there\" (ở đó) chính là nơi đó.\nTự kiểm tra: library là nơi đọc sách; art room, music room không có trong bài – loại."
+    },
+    {
+     "id": "t5-q30",
+     "q": "Read: \"This is our school. That is the library. We read books there. The gym is big. We play sports there.\" What do they do in the library?",
+     "options": [
+      "play sports",
+      "sing songs",
+      "read books",
+      "draw pictures"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Họ làm gì ở thư viện.\nDấu hiệu nhận biết: Tìm câu nói về library.\nCách nghĩ: Câu ngay sau \"That is the library.\" kể họ làm gì ở đó (\"there\")?\nTự kiểm tra: play sports là ở gym; sing songs, draw pictures không có trong bài – loại."
+    },
+    {
+     "id": "t5-q31",
+     "q": "Choose the correct spelling.",
+     "options": [
+      "libary",
+      "library",
+      "librery",
+      "lybrary"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn cách viết đúng của từ \"thư viện\".\nDấu hiệu nhận biết: Đọc chậm từng phần: li – bra – ry.\nCách nghĩ: Từ này có mấy chữ r? Bắt đầu bằng \"li\" hay \"ly\"? Phần giữa là \"bra\" hay \"bre\"?\nTự kiểm tra: Từ nào thiếu chữ r đầu tiên, hoặc viết \"e\", \"y\" sai chỗ – loại."
+    },
+    {
+     "id": "t5-q32",
+     "q": "\"May I go out?\" means:",
+     "options": [
+      "Con vào được không ạ?",
+      "Mình đi chơi nhé?",
+      "Con ra ngoài được không ạ?",
+      "Con hỏi được không ạ?"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"May I go out?\".\nDấu hiệu nhận biết: \"May I ...?\" = lời xin phép; \"go out\" = đi ra phía ngoài.\nCách nghĩ: Đây là câu xin phép đi ra khỏi lớp. Câu nào vừa là lời xin phép vừa đúng hướng \"ra\"?\nTự kiểm tra: \"vào\" = come in; \"Mình đi chơi nhé\" là lời rủ (Let's); \"hỏi\" = ask – loại."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "School things & Colours (Unit 8, Unit 9)",
+   "theory": {
+    "intro": "Bài này con học tên các đồ dùng học tập, cách nói mình có gì và hỏi bạn có đồ dùng nào không. Con cũng học tên các màu và cách hỏi màu của đồ vật.",
+    "sections": [
+     {
+      "heading": "1. Từ vựng: đồ dùng học tập",
+      "content": "book = quyển sách\nnotebook = quyển vở\npen = bút mực/bút bi\npencil = bút chì\nruler = thước kẻ\neraser = cục tẩy\npencil case = hộp bút\nschool bag = cặp sách.\nNhớ: an eraser (eraser bắt đầu bằng e), còn lại dùng a: a pen, a ruler, a book.",
+      "examples": [
+       "This is my pencil case. (Đây là hộp bút của tớ.)",
+       "I have an eraser. (Tớ có một cục tẩy.)"
+      ]
+     },
+     {
+      "heading": "2. Nói mình có gì - hỏi bạn có không",
+      "content": "Nói: I have a/an + đồ vật. (Tớ có ...)\nHỏi: Do you have a/an + đồ vật? (Bạn có ... không?)\nTrả lời: Yes, I do. (Có.) / No, I don't. (Không.) don't = do not.",
+      "examples": [
+       "I have a ruler. (Tớ có một cái thước.)",
+       "A: Do you have a pencil? B: Yes, I do.",
+       "A: Do you have a school bag? B: No, I don't."
+      ]
+     },
+     {
+      "heading": "3. Từ vựng: màu sắc",
+      "content": "red = đỏ, blue = xanh dương, green = xanh lá cây\nyellow = vàng, black = đen, white = trắng\nbrown = nâu, orange = cam, pink = hồng, purple = tím\ncolour = màu sắc.\nMàu đứng TRƯỚC đồ vật: a red pen (một cái bút màu đỏ), không nói a pen red.",
+      "examples": [
+       "a blue ruler = một cái thước màu xanh dương",
+       "a yellow pencil = một cái bút chì màu vàng"
+      ]
+     },
+     {
+      "heading": "4. Hỏi màu của MỘT đồ vật",
+      "content": "Hỏi: What colour is it? (Nó màu gì?) - dùng is, it cho 1 đồ vật.\nTrả lời: It's + màu. (Nó màu ...)\nCũng hỏi: What colour is your pen? - It's red.",
+      "examples": [
+       "A: What colour is it? B: It's blue.",
+       "A: What colour is your school bag? B: It's black."
+      ]
+     },
+     {
+      "heading": "5. Hỏi màu của NHIỀU đồ vật",
+      "content": "Hỏi: What colour are they? (Chúng màu gì?) - dùng are, they cho 2 đồ vật trở lên.\nTrả lời: They're + màu. (Chúng màu ...) They're = They are.\nSố nhiều thêm s: pens, books, rulers, erasers; pencil case -> pencil cases.",
+      "examples": [
+       "A: What colour are they? B: They're green.",
+       "A: What colour are your pencils? B: They're red."
+      ]
+     }
+    ],
+    "memorize": [
+     "book, notebook, pen, pencil, ruler, eraser, pencil case, school bag.",
+     "I have a (ruler). Do you have a (pencil)? - Yes, I do. / No, I don't.",
+     "red, blue, green, yellow, black, white, brown, orange, pink, purple.",
+     "1 đồ vật: What colour is it? - It's (blue).",
+     "Nhiều đồ vật: What colour are they? - They're (green).",
+     "Màu đứng trước đồ vật: a red pen.",
+     "an eraser (vì eraser bắt đầu bằng e)."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t6-q1",
+     "q": "\"ruler\" means:",
+     "options": [
+      "cục tẩy",
+      "thước kẻ",
+      "bút chì",
+      "cặp sách"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"ruler\".\nDấu hiệu nhận biết: Đây là một đồ dùng học tập.\nCách nghĩ: Đồ dùng dài, thẳng, có vạch số, dùng để kẻ đường thẳng và đo độ dài là gì?\nTự kiểm tra: cục tẩy = eraser, bút chì = pencil, cặp sách = school bag – loại."
+    },
+    {
+     "id": "t6-q2",
+     "q": "\"eraser\" means:",
+     "options": [
+      "cục tẩy",
+      "bút mực",
+      "quyển vở",
+      "hộp bút"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"eraser\".\nDấu hiệu nhận biết: Đây là một đồ dùng học tập.\nCách nghĩ: Đồ dùng nhỏ, mềm, dùng để xoá nét bút chì khi con viết sai là gì?\nTự kiểm tra: bút mực = pen, quyển vở = notebook, hộp bút = pencil case – loại."
+    },
+    {
+     "id": "t6-q3",
+     "q": "Which word means \"cặp sách\"?",
+     "options": [
+      "pencil case",
+      "notebook",
+      "school bag",
+      "book"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm từ tiếng Anh có nghĩa là \"cặp sách\".\nDấu hiệu nhận biết: \"bag\" = cái túi.\nCách nghĩ: Cặp sách là cái túi con đeo đến trường mỗi ngày. Lựa chọn nào là một cái túi gắn với trường học?\nTự kiểm tra: pencil case = hộp bút, notebook = quyển vở, book = quyển sách – loại."
+    },
+    {
+     "id": "t6-q4",
+     "q": "Which word means \"quyển vở\"?",
+     "options": [
+      "book",
+      "notebook",
+      "pen",
+      "ruler"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm từ tiếng Anh có nghĩa là \"quyển vở\".\nDấu hiệu nhận biết: \"note\" = ghi chép.\nCách nghĩ: Vở là quyển để con viết bài, ghi chép (khác với sách để đọc). Lựa chọn nào có phần nghĩa \"ghi chép\"?\nTự kiểm tra: book = sách (để đọc), pen = bút mực, ruler = thước kẻ – loại."
+    },
+    {
+     "id": "t6-q5",
+     "q": "We write with a ___.",
+     "options": [
+      "pen",
+      "ruler",
+      "eraser",
+      "school bag"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chúng ta viết bằng gì.\nDấu hiệu nhận biết: \"write\" = viết.\nCách nghĩ: Đồ dùng có mực, con cầm để viết chữ là gì?\nTự kiểm tra: ruler để kẻ, eraser để tẩy, school bag để đựng đồ – loại."
+    },
+    {
+     "id": "t6-q6",
+     "q": "I have ___ eraser.",
+     "options": [
+      "a",
+      "two",
+      "an",
+      "is"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điền mạo từ đúng trước \"eraser\".\nDấu hiệu nhận biết: \"eraser\" bắt đầu bằng chữ e – một nguyên âm.\nCách nghĩ: a, e, i, o, u là nguyên âm. Trước nguyên âm thì mạo từ phải thêm chữ n – giống như khi nói về con mắt (eye) ở bài trước.\nTự kiểm tra: \"two\" thì danh từ phải thêm s; \"is\" là động từ, không đứng ở đây; \"a\" chỉ dùng trước phụ âm – loại."
+    },
+    {
+     "id": "t6-q7",
+     "q": "A: Do you have a pencil? - B: Yes, ___",
+     "options": [
+      "I don't.",
+      "it is.",
+      "I do.",
+      "I have."
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Trả lời \"Có\" cho câu \"Do you have a pencil?\".\nDấu hiệu nhận biết: Câu hỏi bắt đầu bằng \"Do you...?\".\nCách nghĩ: Hỏi \"you\" thì trả lời bằng \"I\"; câu trả lời ngắn mượn lại từ đứng đầu câu hỏi; đã Yes thì không có not.\nTự kiểm tra: \"I don't\" là phủ định; \"it is\" trả lời câu Is...?; \"I have\" không dùng làm câu trả lời ngắn – loại."
+    },
+    {
+     "id": "t6-q8",
+     "q": "A: Do you have a ruler? - B: No, ___",
+     "options": [
+      "I don't.",
+      "I do.",
+      "it isn't.",
+      "you can't."
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Trả lời \"Không\" cho câu \"Do you have a ruler?\".\nDấu hiệu nhận biết: Câu hỏi bắt đầu bằng \"Do you...?\", câu trả lời bắt đầu bằng \"No\".\nCách nghĩ: Hỏi \"you\" → trả lời \"I\"; câu hỏi mở đầu bằng \"Do\" → mượn lại từ đó; \"No\" → thêm not (viết tắt n't).\nTự kiểm tra: \"I do\" là đồng ý; \"it isn't\" trả lời câu Is...?; \"you can't\" trả lời câu xin phép – loại."
+    },
+    {
+     "id": "t6-q9",
+     "q": "___ you have a notebook? - Yes, I do.",
+     "options": [
+      "Are",
+      "Is",
+      "Do",
+      "Have"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điền từ mở đầu câu hỏi.\nDấu hiệu nhận biết: Câu trả lời ngắn là \"Yes, I ...\" – hãy nhìn từ cuối của câu trả lời.\nCách nghĩ: Câu trả lời ngắn luôn mượn lại từ đứng đầu câu hỏi. Câu có động từ \"have\" (có) thì không dùng Is/Are để hỏi.\nTự kiểm tra: Are, Is mang nghĩa \"là\"; \"Have you have\" bị lặp từ – loại."
+    },
+    {
+     "id": "t6-q10",
+     "q": "I ___ a school bag.",
+     "options": [
+      "am",
+      "have",
+      "is",
+      "do"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điền động từ nghĩa là \"có\".\nDấu hiệu nhận biết: Câu nói con sở hữu một đồ vật: một cái cặp sách.\nCách nghĩ: Con cần từ nghĩa là \"có\". Nhớ câu hỏi \"Do you ... a pencil?\" – từ ở chỗ chấm đó chính là từ con cần.\nTự kiểm tra: am, is nghĩa là \"là\" (\"Tớ là cái cặp\" nghe vô lý); \"do\" không mang nghĩa \"có\" – loại."
+    },
+    {
+     "id": "t6-q11",
+     "q": "\"red\" means:",
+     "options": [
+      "xanh lá",
+      "vàng",
+      "đỏ",
+      "đen"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"red\".\nDấu hiệu nhận biết: Đây là tên một màu.\nCách nghĩ: Màu của quả cà chua chín, màu lá cờ Tổ quốc là màu gì?\nTự kiểm tra: xanh lá = green, vàng = yellow, đen = black – loại."
+    },
+    {
+     "id": "t6-q12",
+     "q": "Which word means \"màu xanh lá cây\"?",
+     "options": [
+      "blue",
+      "green",
+      "brown",
+      "white"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm từ tiếng Anh chỉ màu xanh lá cây.\nDấu hiệu nhận biết: Đây là tên một màu.\nCách nghĩ: Màu của lá cây và cỏ trên sân trường. Từ tiếng Anh nào là màu đó?\nTự kiểm tra: blue = xanh da trời, brown = nâu, white = trắng – loại."
+    },
+    {
+     "id": "t6-q13",
+     "q": "Which word means \"màu trắng\"?",
+     "options": [
+      "black",
+      "pink",
+      "yellow",
+      "white"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm từ tiếng Anh chỉ màu trắng.\nDấu hiệu nhận biết: Đây là tên một màu.\nCách nghĩ: Màu của tờ giấy mới, của đám mây và của sữa. Từ tiếng Anh nào là màu đó?\nTự kiểm tra: black = đen, pink = hồng, yellow = vàng – loại."
+    },
+    {
+     "id": "t6-q14",
+     "q": "The sky is ___.",
+     "options": [
+      "blue",
+      "black",
+      "pink",
+      "brown"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bầu trời có màu gì.\nDấu hiệu nhận biết: \"sky\" = bầu trời.\nCách nghĩ: Ngày nắng đẹp, ngước lên trời con thấy màu gì? Đổi màu đó sang tiếng Anh.\nTự kiểm tra: black là màu đêm tối; pink, brown không phải màu trời ban ngày – loại."
+    },
+    {
+     "id": "t6-q15",
+     "q": "A banana is ___.",
+     "options": [
+      "red",
+      "yellow",
+      "blue",
+      "white"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Quả chuối (chín) có màu gì.\nDấu hiệu nhận biết: \"banana\" = quả chuối.\nCách nghĩ: Nhớ quả chuối chín mẹ mua về: vỏ màu gì? Đổi màu đó sang tiếng Anh.\nTự kiểm tra: red = đỏ, blue = xanh da trời, white = trắng – loại."
+    },
+    {
+     "id": "t6-q16",
+     "q": "Red + white = ___",
+     "options": [
+      "green",
+      "pink",
+      "brown",
+      "purple"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Màu đỏ pha màu trắng thành màu gì.\nDấu hiệu nhận biết: Red = đỏ, white = trắng.\nCách nghĩ: Lấy màu đỏ pha với màu trắng thì màu đỏ nhạt đi thành màu gì? (Đó là màu của hoa đào ngày Tết.)\nTự kiểm tra: green, brown, purple không pha từ đỏ và trắng – loại."
+    },
+    {
+     "id": "t6-q17",
+     "q": "A: What colour is it? - B: ___",
+     "options": [
+      "They're green.",
+      "It's a pen.",
+      "It's green.",
+      "Yes, it is."
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Trả lời câu \"What colour is it?\".\nDấu hiệu nhận biết: \"colour\" = màu; \"it\" → MỘT vật.\nCách nghĩ: Hỏi màu của một vật → trả lời \"It's + màu\".\nTự kiểm tra: \"They're green\" dùng cho nhiều vật; \"It's a pen\" nói tên đồ vật chứ không nói màu; \"Yes, it is\" trả lời câu Có/Không – loại."
+    },
+    {
+     "id": "t6-q18",
+     "q": "A: What colour are they? - B: ___",
+     "options": [
+      "It's red.",
+      "They're red.",
+      "They're pens.",
+      "Yes, they are."
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Trả lời câu \"What colour are they?\".\nDấu hiệu nhận biết: \"they\" → NHIỀU vật.\nCách nghĩ: Hỏi màu của nhiều vật → trả lời \"They're + màu\".\nTự kiểm tra: \"It's red\" chỉ một vật; \"They're pens\" nói tên đồ vật; \"Yes, they are\" trả lời câu Có/Không – loại."
+    },
+    {
+     "id": "t6-q19",
+     "q": "What colour ___ your pencils? - They're brown.",
+     "options": [
+      "is",
+      "am",
+      "are",
+      "do"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điền động từ \"là\" đúng vào câu hỏi màu.\nDấu hiệu nhận biết: \"pencils\" có đuôi s → NHIỀU cây bút chì; câu trả lời bắt đầu bằng \"They\".\nCách nghĩ: Động từ \"là\" có dạng cho một vật và dạng cho nhiều vật. Ví dụ: \"What colour is your bag?\" (một cái cặp). Nhiều vật thì đổi sang dạng nào?\nTự kiểm tra: \"is\" dùng cho một vật; \"am\" chỉ đi với I; \"do\" không có nghĩa \"là\" – loại."
+    },
+    {
+     "id": "t6-q20",
+     "q": "What colour ___ your ruler? - It's orange.",
+     "options": [
+      "are",
+      "is",
+      "do",
+      "they"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điền động từ \"là\" đúng vào câu hỏi màu.\nDấu hiệu nhận biết: \"ruler\" không có đuôi s → MỘT cái thước; câu trả lời bắt đầu bằng \"It\".\nCách nghĩ: Động từ \"là\" có dạng cho một vật và dạng cho nhiều vật. Ví dụ: \"What colour are your pens?\" dùng cho nhiều cây bút. Một vật thì đổi sang dạng nào?\nTự kiểm tra: \"are\" dùng cho nhiều vật; \"do\" không có nghĩa \"là\"; \"they\" không phải động từ – loại."
+    },
+    {
+     "id": "t6-q21",
+     "q": "Which is correct?",
+     "options": [
+      "a pen red",
+      "red a pen",
+      "a red pen",
+      "pen a red"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn cụm từ viết đúng thứ tự.\nDấu hiệu nhận biết: Cụm gồm: mạo từ, màu và tên đồ vật.\nCách nghĩ: Tiếng Việt nói \"một cái bút đỏ\" (màu đứng sau), nhưng tiếng Anh thì màu đứng TRƯỚC đồ vật. Ví dụ: \"a blue bag\".\nTự kiểm tra: \"a\" luôn đứng đầu cụm; màu không đứng sau tên đồ vật – loại các cụm sai."
+    },
+    {
+     "id": "t6-q22",
+     "q": "Find the odd one out.",
+     "options": [
+      "pen",
+      "pencil",
+      "ruler",
+      "yellow"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm từ khác nhóm.\nDấu hiệu nhận biết: Ba từ là đồ dùng học tập.\nCách nghĩ: pen, pencil, ruler đều là đồ dùng học tập. Từ nào là một màu?\nTự kiểm tra: Ba từ con giữ lại phải đều cầm được trên tay."
+    },
+    {
+     "id": "t6-q23",
+     "q": "Find the odd one out.",
+     "options": [
+      "black",
+      "brown",
+      "book",
+      "pink"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm từ khác nhóm.\nDấu hiệu nhận biết: Ba từ là màu sắc.\nCách nghĩ: black, brown, pink đều là màu. Từ nào là một đồ vật?\nTự kiểm tra: Ba từ con giữ lại phải đều trả lời được câu \"What colour is it?\"."
+    },
+    {
+     "id": "t6-q24",
+     "q": "Order the words: have / you / Do / a / pen / ?",
+     "options": [
+      "You do have a pen?",
+      "Do you have a pen?",
+      "Do have you a pen?",
+      "Have you do a pen?"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Sắp xếp thành câu hỏi \"Bạn có cái bút không?\".\nDấu hiệu nhận biết: \"Do\" viết hoa → đứng đầu; dấu ? → câu hỏi.\nCách nghĩ: Mẫu: Do + người được hỏi + \"có\" + đồ vật. Ví dụ cùng mẫu: \"Do you like cats?\"\nTự kiểm tra: \"you\" phải đứng ngay sau \"Do\"; \"a\" đứng ngay trước \"pen\" – loại các câu sai."
+    },
+    {
+     "id": "t6-q25",
+     "q": "Order the words: colour / What / it / is / ?",
+     "options": [
+      "What colour is it?",
+      "What is colour it?",
+      "Colour what is it?",
+      "What it is colour?"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Sắp xếp thành câu hỏi màu.\nDấu hiệu nhận biết: \"What\" viết hoa → đứng đầu.\nCách nghĩ: \"What colour\" (màu gì) đi liền nhau ở đầu câu, sau đó là động từ \"là\", cuối cùng là vật. Ví dụ: \"What colour are they?\"\nTự kiểm tra: \"What\" và \"colour\" không bị tách rời; câu hỏi không kết thúc bằng \"colour\" – loại."
+    },
+    {
+     "id": "t6-q26",
+     "q": "Order the words: blue / They're / .",
+     "options": [
+      "Blue they're.",
+      "They're blue.",
+      "They blue're.",
+      "Blue's they."
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Sắp xếp thành câu \"Chúng màu xanh da trời.\"\nDấu hiệu nhận biết: \"They're\" viết hoa → đứng đầu.\nCách nghĩ: Mẫu: They're + màu. Ví dụ: \"They're green.\"\nTự kiểm tra: Không tách \"They're\" ra; màu đứng cuối câu – loại các câu sai."
+    },
+    {
+     "id": "t6-q27",
+     "q": "Find the mistake: \"What colour are it?\"",
+     "options": [
+      "What",
+      "colour",
+      "are",
+      "it"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm phần sai trong câu.\nDấu hiệu nhận biết: Cuối câu là \"it\" – chỉ MỘT vật.\nCách nghĩ: Một vật thì động từ \"là\" phải dùng dạng nào? Từ nào trong câu không hợp với \"it\"?\nTự kiểm tra: What, colour, it đều đúng."
+    },
+    {
+     "id": "t6-q28",
+     "q": "Read: \"I have a school bag. It's black. I have two pencils. They're green.\" What colour are the pencils?",
+     "options": [
+      "black",
+      "red",
+      "blue",
+      "green"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Bút chì màu gì.\nDấu hiệu nhận biết: Tìm câu có \"pencils\".\nCách nghĩ: Câu ngay sau \"I have two pencils.\" bắt đầu bằng \"They're\" – \"they\" chính là những cây bút chì. Màu ở cuối câu đó là gì?\nTự kiểm tra: black là màu cặp sách; red, blue không có trong bài – loại."
+    },
+    {
+     "id": "t6-q29",
+     "q": "Read: \"I have a school bag. It's black. I have two pencils. They're green.\" What colour is the school bag?",
+     "options": [
+      "black",
+      "green",
+      "white",
+      "brown"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cặp sách màu gì.\nDấu hiệu nhận biết: Tìm câu có \"school bag\".\nCách nghĩ: Câu ngay sau \"I have a school bag.\" bắt đầu bằng \"It's\" – \"it\" chính là cái cặp. Màu ở cuối câu đó là gì?\nTự kiểm tra: green là màu bút chì; white, brown không có trong bài – loại."
+    },
+    {
+     "id": "t6-q30",
+     "q": "\"Do you have a pencil case?\" means:",
+     "options": [
+      "Đây là hộp bút à?",
+      "Hộp bút màu gì?",
+      "Bạn có hộp bút không?",
+      "Tớ có một hộp bút."
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"Do you have a pencil case?\".\nDấu hiệu nhận biết: \"Do you have...?\" = hỏi người kia có cái gì đó hay không; pencil case = hộp bút.\nCách nghĩ: Câu tiếng Việt nào là câu hỏi dạng \"có ... không?\"?\nTự kiểm tra: \"Đây là hộp bút à?\" phải có this; \"màu gì\" phải có colour; \"Tớ có...\" là câu kể – loại."
+    },
+    {
+     "id": "t6-q31",
+     "q": "Choose the correct spelling.",
+     "options": [
+      "yelow",
+      "yellou",
+      "yellow",
+      "yelloe"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn cách viết đúng của từ \"màu vàng\".\nDấu hiệu nhận biết: Từ này có hai chữ cái giống nhau đứng liền nhau.\nCách nghĩ: Có mấy chữ l? Từ kết thúc bằng \"ow\" giống cuối từ \"snow\" hay bằng \"ou\", \"oe\"?\nTự kiểm tra: Từ chỉ có một chữ l, hoặc kết thúc bằng \"ou\", \"oe\" – loại."
+    },
+    {
+     "id": "t6-q32",
+     "q": "Find the mistake: \"Do you have a eraser?\"",
+     "options": [
+      "Do",
+      "have",
+      "a",
+      "eraser"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm phần sai trong câu.\nDấu hiệu nhận biết: \"eraser\" bắt đầu bằng chữ e – một nguyên âm.\nCách nghĩ: Trước nguyên âm phải dùng mạo từ có chữ n. Mạo từ trong câu đã đúng chưa?\nTự kiểm tra: Do, have, eraser đều viết đúng."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Break time activities (Unit 10)",
+   "theory": {
+    "intro": "Bài này con học tên các hoạt động trong giờ ra chơi như đá bóng, chơi cờ, nói chuyện với bạn; cách hỏi bạn làm gì giờ ra chơi và hỏi bạn có thích một hoạt động không.",
+    "sections": [
+     {
+      "heading": "1. Từ vựng: các môn chơi",
+      "content": "play football = chơi bóng đá\nplay basketball = chơi bóng rổ\nplay volleyball = chơi bóng chuyền\nplay badminton = chơi cầu lông\nplay chess = chơi cờ vua\nplay table tennis = chơi bóng bàn\nChú ý: các môn thể thao và trò chơi đi với động từ play, KHÔNG có the: play football (không nói play the football).",
+      "examples": [
+       "I play badminton. (Tớ chơi cầu lông.)",
+       "We play chess. (Chúng tớ chơi cờ vua.)"
+      ]
+     },
+     {
+      "heading": "2. Từ vựng: các hoạt động khác",
+      "content": "chat with friends = nói chuyện với bạn bè\ndo puzzles = chơi xếp hình, giải đố\nplay word puzzles = chơi trò đố chữ\nbreak time = giờ ra chơi\nChú ý: chat đi với with (chat with friends); puzzles đi với do.",
+      "examples": [
+       "I chat with my friends at break time. (Tớ nói chuyện với bạn vào giờ ra chơi.)",
+       "Mai does puzzles. (Mai chơi giải đố.)"
+      ]
+     },
+     {
+      "heading": "3. Hỏi: Bạn làm gì vào giờ ra chơi?",
+      "content": "Hỏi: What do you do at break time? (Bạn làm gì vào giờ ra chơi?)\nTrả lời: I + hoạt động. (Tớ ...)\nChú ý: at break time = vào giờ ra chơi (dùng at).",
+      "examples": [
+       "A: What do you do at break time? B: I play football.",
+       "A: What do you do at break time? B: I chat with my friends."
+      ]
+     },
+     {
+      "heading": "4. Hỏi: Bạn có thích ... không?",
+      "content": "Hỏi: Do you like + hoạt động có đuôi -ing? (Bạn có thích ... không?)\nTrả lời: Yes, I do. (Có, tớ thích.) / No, I don't. (Không, tớ không thích.)\nSau like dùng V-ing: like playing football, like doing puzzles.\nCũng có thể hỏi ngắn: Do you like chess? - Yes, I do.",
+      "examples": [
+       "A: Do you like playing basketball? B: Yes, I do.",
+       "A: Do you like playing chess? B: No, I don't."
+      ]
+     },
+     {
+      "heading": "5. Ôn tập học kì 1 (Review 2)",
+      "content": "Phân biệt các câu hỏi đã học:\nHow are you? - sức khoẻ; How old are you? - tuổi; What's your name? - tên.\nWho's this? - người; What's this? - đồ vật; What's your hobby? - sở thích.\nWhat colour is it? - màu; Do you have ...? / Do you like ...? - trả lời Yes, I do. / No, I don't.\nIs this ...? - trả lời Yes, it is. / No, it isn't. May I ...? - Yes, you can. / No, you can't.",
+      "examples": [
+       "Do you like swimming? - Yes, I do.",
+       "Is this your pen? - No, it isn't."
+      ]
+     }
+    ],
+    "memorize": [
+     "play football / basketball / volleyball / badminton / chess / table tennis.",
+     "chat with friends, do puzzles, play word puzzles.",
+     "What do you do at break time? - I (play chess).",
+     "Do you like (playing football)? - Yes, I do. / No, I don't.",
+     "Môn thể thao, cờ đi với play, không có the.",
+     "Sau like dùng V-ing: like playing, like doing."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t7-q1",
+     "q": "\"play badminton\" means:",
+     "options": [
+      "chơi bóng đá",
+      "chơi cầu lông",
+      "chơi bóng rổ",
+      "chơi cờ vua"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"play badminton\".\nDấu hiệu nhận biết: Đây là một môn thể thao.\nCách nghĩ: Môn dùng vợt để đánh một quả cầu có gắn lông qua tấm lưới là môn gì?\nTự kiểm tra: bóng đá = football, bóng rổ = basketball, cờ vua = chess – loại."
+    },
+    {
+     "id": "t7-q2",
+     "q": "\"play chess\" means:",
+     "options": [
+      "chơi cờ vua",
+      "chơi bóng chuyền",
+      "chơi đố chữ",
+      "chơi bóng bàn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"play chess\".\nDấu hiệu nhận biết: Đây là một trò chơi ngồi tại chỗ.\nCách nghĩ: Trò chơi trên bàn ô đen trắng, di chuyển các quân như vua, hậu, mã là gì?\nTự kiểm tra: bóng chuyền = volleyball, đố chữ = word puzzles, bóng bàn = table tennis – loại."
+    },
+    {
+     "id": "t7-q3",
+     "q": "Which means \"chơi bóng rổ\"?",
+     "options": [
+      "play volleyball",
+      "play football",
+      "play basketball",
+      "play badminton"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm cụm từ tiếng Anh có nghĩa là \"chơi bóng rổ\".\nDấu hiệu nhận biết: \"basket\" nghĩa là cái rổ, cái giỏ.\nCách nghĩ: Môn ném bóng vào rổ – lựa chọn nào có chứa từ \"cái rổ\"?\nTự kiểm tra: volleyball = bóng chuyền, football = bóng đá, badminton = cầu lông – loại."
+    },
+    {
+     "id": "t7-q4",
+     "q": "Which means \"chơi bóng chuyền\"?",
+     "options": [
+      "play basketball",
+      "play volleyball",
+      "play chess",
+      "play football"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm cụm từ tiếng Anh có nghĩa là \"chơi bóng chuyền\".\nDấu hiệu nhận biết: Đây là một môn chơi bằng bóng.\nCách nghĩ: Bóng chuyền là môn dùng tay đập bóng qua tấm lưới cao. Con loại dần những môn con đã biết nghĩa.\nTự kiểm tra: basketball = bóng rổ, chess = cờ vua, football = bóng đá – loại."
+    },
+    {
+     "id": "t7-q5",
+     "q": "\"chat with friends\" means:",
+     "options": [
+      "chơi với bạn",
+      "nói chuyện với bạn bè",
+      "đi học với bạn",
+      "vẽ với bạn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"chat with friends\".\nDấu hiệu nhận biết: \"with friends\" = cùng các bạn; \"chat\" là dùng miệng kể chuyện, hỏi han nhau.\nCách nghĩ: Câu tiếng Việt nào nói đúng việc dùng lời trò chuyện cùng các bạn?\nTự kiểm tra: \"chơi\" = play, \"đi học\" = go to school, \"vẽ\" = draw – loại."
+    },
+    {
+     "id": "t7-q6",
+     "q": "\"break time\" means:",
+     "options": [
+      "giờ học",
+      "giờ ăn trưa",
+      "giờ ra chơi",
+      "giờ về nhà"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"break time\".\nDấu hiệu nhận biết: break = nghỉ; time = thời gian.\nCách nghĩ: Khoảng thời gian nghỉ giữa các tiết học, con chạy ra sân chơi – gọi là gì?\nTự kiểm tra: giờ học = class time, giờ ăn trưa = lunchtime, giờ về nhà = home time – loại."
+    },
+    {
+     "id": "t7-q7",
+     "q": "A: What do you do at break time? - B: ___",
+     "options": [
+      "I play football.",
+      "Yes, I do.",
+      "It's red.",
+      "I'm nine."
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Trả lời câu \"What do you do at break time?\".\nDấu hiệu nhận biết: \"What ... do?\" = Bạn làm gì?\nCách nghĩ: Câu hỏi \"làm gì\" → trả lời bằng một hoạt động: I + hoạt động.\nTự kiểm tra: \"Yes, I do\" trả lời câu Có/Không; \"It's red\" là màu; \"I'm nine\" là tuổi – loại."
+    },
+    {
+     "id": "t7-q8",
+     "q": "A: Do you like playing chess? - B: ___",
+     "options": [
+      "I play chess.",
+      "Yes, it is.",
+      "Yes, I do.",
+      "Yes, you can."
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Trả lời câu \"Do you like playing chess?\".\nDấu hiệu nhận biết: Câu hỏi bắt đầu bằng \"Do you...?\" → câu hỏi Có/Không.\nCách nghĩ: Trả lời ngắn: Yes/No + I + mượn lại từ đứng đầu câu hỏi.\nTự kiểm tra: \"I play chess\" không phải câu trả lời ngắn Yes/No; \"Yes, it is\" trả lời câu Is...?; \"Yes, you can\" trả lời lời xin phép – loại."
+    },
+    {
+     "id": "t7-q9",
+     "q": "A: Do you like playing basketball? - B: No, ___",
+     "options": [
+      "I do.",
+      "I don't.",
+      "it isn't.",
+      "I'm not."
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Trả lời \"Không\" cho câu \"Do you like playing basketball?\".\nDấu hiệu nhận biết: Câu trả lời bắt đầu bằng \"No\".\nCách nghĩ: Hỏi \"Do you...?\" → trả lời \"I\" + mượn lại từ đầu câu hỏi; \"No\" → thêm n't.\nTự kiểm tra: \"I do\" là đồng ý; \"it isn't\" trả lời câu Is...?; \"I'm not\" trả lời câu Are you...? – loại."
+    },
+    {
+     "id": "t7-q10",
+     "q": "What do you do ___ break time?",
+     "options": [
+      "in",
+      "on",
+      "at",
+      "to"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điền giới từ trước \"break time\".\nDấu hiệu nhận biết: Chỗ trống đứng trước một mốc thời gian (giờ ra chơi).\nCách nghĩ: Con nhớ lại câu hỏi mẫu trong bài: \"What do you do ... break time?\" – giới từ nào luôn đi liền với \"break time\"? Nó cũng là từ dùng trước giờ đồng hồ (lúc 7 giờ).\nTự kiểm tra: \"in\" dùng cho buổi, tháng (in the morning); \"on\" dùng cho thứ (on Monday); \"to\" chỉ hướng đi tới – loại."
+    },
+    {
+     "id": "t7-q11",
+     "q": "I ___ with my friends at break time.",
+     "options": [
+      "chat",
+      "do",
+      "am",
+      "have"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điền hoạt động con làm cùng các bạn.\nDấu hiệu nhận biết: \"with my friends\" = cùng các bạn của tớ.\nCách nghĩ: Cần một hoạt động làm cùng bạn mà không cần thêm đồ vật gì phía sau: trò chuyện, kể chuyện với nhau.\nTự kiểm tra: \"do\" và \"have\" cần có thứ đi sau (do puzzles, have a pen); \"am\" là \"là\" – loại."
+    },
+    {
+     "id": "t7-q12",
+     "q": "I ___ puzzles at break time.",
+     "options": [
+      "chat",
+      "do",
+      "am",
+      "go"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điền động từ đi với \"puzzles\".\nDấu hiệu nhận biết: \"puzzles\" = câu đố, trò xếp hình.\nCách nghĩ: Tiếng Anh nói \"LÀM câu đố\" chứ không nói \"chơi câu đố\". Từ nào nghĩa là \"làm\"?\nTự kiểm tra: chat cần \"with\"; am là \"là\"; go là \"đi\" – loại."
+    },
+    {
+     "id": "t7-q13",
+     "q": "___ you like playing volleyball? - Yes, I do.",
+     "options": [
+      "Are",
+      "Is",
+      "What",
+      "Do"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Điền từ mở đầu câu hỏi.\nDấu hiệu nhận biết: Câu trả lời ngắn là \"Yes, I ...\" – hãy nhìn từ cuối của câu trả lời.\nCách nghĩ: Câu trả lời ngắn mượn lại từ đứng đầu câu hỏi. Câu có động từ \"like\" (thích) thì không dùng Are/Is.\nTự kiểm tra: Are, Is mang nghĩa \"là\"; What hỏi \"cái gì\" nên câu trả lời không bắt đầu bằng Yes – loại."
+    },
+    {
+     "id": "t7-q14",
+     "q": "Do you like ___ football?",
+     "options": [
+      "play",
+      "playing",
+      "plays",
+      "to playing"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điền dạng đúng của động từ sau \"like\".\nDấu hiệu nhận biết: Chỗ trống đứng ngay sau \"like\" (thích).\nCách nghĩ: Sau \"like\", động từ thường thêm đuôi -ing. Ví dụ: \"I like swimming.\" \"Do you like dancing?\"\nTự kiểm tra: \"play\" chưa thêm gì; \"plays\" thêm s dùng cho he/she; lựa chọn bắt đầu bằng \"to\" bị thừa một chữ – loại."
+    },
+    {
+     "id": "t7-q15",
+     "q": "Which is correct?",
+     "options": [
+      "play the football",
+      "play football",
+      "do football",
+      "playing the football"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn cụm từ đúng.\nDấu hiệu nhận biết: Đây là tên một môn thể thao chơi bằng bóng.\nCách nghĩ: Tên môn thể thao không có \"the\" phía trước. Môn chơi bằng bóng dùng động từ \"chơi\", không dùng \"làm\". Ví dụ: \"play badminton\".\nTự kiểm tra: Loại cụm có \"the\"; loại cụm dùng \"do\"; loại cụm có -ing đứng một mình – loại."
+    },
+    {
+     "id": "t7-q16",
+     "q": "Find the odd one out.",
+     "options": [
+      "football",
+      "badminton",
+      "volleyball",
+      "library"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm từ khác nhóm.\nDấu hiệu nhận biết: Ba từ là môn thể thao.\nCách nghĩ: football, badminton, volleyball đều là môn thể thao. Từ nào là một căn phòng trong trường?\nTự kiểm tra: Ba từ con giữ lại phải đều đi được sau \"play\"."
+    },
+    {
+     "id": "t7-q17",
+     "q": "Find the odd one out.",
+     "options": [
+      "chess",
+      "basketball",
+      "ruler",
+      "table tennis"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm từ khác nhóm.\nDấu hiệu nhận biết: Ba từ là trò chơi hoặc môn thể thao.\nCách nghĩ: chess, basketball, table tennis đều chơi được. Từ nào là đồ dùng học tập?\nTự kiểm tra: Ba từ con giữ lại phải đều đi được sau \"play\"."
+    },
+    {
+     "id": "t7-q18",
+     "q": "We use a ball and our feet to play ___.",
+     "options": [
+      "chess",
+      "football",
+      "badminton",
+      "word puzzles"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Môn nào chơi bằng quả bóng và đôi chân.\nDấu hiệu nhận biết: \"ball\" = quả bóng; \"feet\" = bàn chân (số nhiều của foot).\nCách nghĩ: Môn nào con dùng chân đá quả bóng vào khung thành?\nTự kiểm tra: chess không dùng bóng; badminton dùng vợt và quả cầu; word puzzles là đố chữ – loại."
+    },
+    {
+     "id": "t7-q19",
+     "q": "We play ___ on a board. We sit and think.",
+     "options": [
+      "chess",
+      "volleyball",
+      "football",
+      "basketball"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Trò chơi nào chơi trên bàn cờ, ngồi và suy nghĩ.\nDấu hiệu nhận biết: \"board\" = bàn cờ; \"sit and think\" = ngồi và suy nghĩ.\nCách nghĩ: Trò chơi nào phải ngồi yên, suy nghĩ để đi từng quân?\nTự kiểm tra: volleyball, football, basketball đều phải chạy nhảy với quả bóng – loại."
+    },
+    {
+     "id": "t7-q20",
+     "q": "Order the words: do / What / you / do / at break time / ?",
+     "options": [
+      "What you do do at break time?",
+      "Do what you do at break time?",
+      "What do you do at break time?",
+      "What do do you at break time?"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Sắp xếp thành câu hỏi \"Bạn làm gì vào giờ ra chơi?\".\nDấu hiệu nhận biết: \"What\" viết hoa → đứng đầu; có hai chữ \"do\".\nCách nghĩ: Mẫu: What + do (trợ động từ) + you + do (làm) + thời gian. Ví dụ cùng mẫu: \"What do you do at home?\"\nTự kiểm tra: \"you\" phải đứng giữa hai chữ \"do\"; cụm thời gian ở cuối câu – loại các câu sai."
+    },
+    {
+     "id": "t7-q21",
+     "q": "Order the words: like / you / Do / playing chess / ?",
+     "options": [
+      "You do like playing chess?",
+      "Do you like playing chess?",
+      "Do like you playing chess?",
+      "Like you do playing chess?"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Sắp xếp thành câu hỏi \"Bạn có thích chơi cờ vua không?\".\nDấu hiệu nhận biết: \"Do\" viết hoa → đứng đầu; dấu ? → câu hỏi.\nCách nghĩ: Mẫu: Do + you + like + hoạt động. Ví dụ cùng mẫu: \"Do you like dancing?\"\nTự kiểm tra: \"you\" đứng ngay sau \"Do\"; \"like\" đứng trước hoạt động – loại các câu sai."
+    },
+    {
+     "id": "t7-q22",
+     "q": "Order the words: badminton / I / play / .",
+     "options": [
+      "I play badminton.",
+      "Play I badminton.",
+      "I badminton play.",
+      "Badminton I play."
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Sắp xếp thành câu \"Tớ chơi cầu lông.\"\nDấu hiệu nhận biết: \"I\" luôn viết hoa; dấu chấm → câu kể.\nCách nghĩ: Câu kể: người làm (I) + hành động + môn chơi. Ví dụ cùng mẫu: \"I play football.\"\nTự kiểm tra: \"I\" đứng đầu câu; môn chơi đứng sau động từ – loại các câu sai."
+    },
+    {
+     "id": "t7-q23",
+     "q": "Find the mistake: \"Do you like playing football? - Yes, I don't.\"",
+     "options": [
+      "Do",
+      "like",
+      "playing",
+      "don't"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm phần sai trong đoạn hỏi – đáp.\nDấu hiệu nhận biết: Câu trả lời bắt đầu bằng \"Yes\" (đồng ý).\nCách nghĩ: Đã Yes là đồng ý thì phần sau không được có \"not\". Từ nào trong câu trả lời mang nghĩa phủ định?\nTự kiểm tra: Do, like, playing ở câu hỏi đều đúng."
+    },
+    {
+     "id": "t7-q24",
+     "q": "\"What do you do at break time?\" means:",
+     "options": [
+      "Bạn có thích giờ ra chơi không?",
+      "Giờ ra chơi là mấy giờ?",
+      "Bạn làm gì vào giờ ra chơi?",
+      "Bạn chơi gì ở nhà?"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm nghĩa tiếng Việt của \"What do you do at break time?\".\nDấu hiệu nhận biết: What = cái gì; do = làm; break time = giờ ra chơi.\nCách nghĩ: Câu này hỏi về việc con làm trong giờ ra chơi. Câu tiếng Việt nào hỏi đúng ý đó?\nTự kiểm tra: \"có thích không\" phải có like; \"mấy giờ\" phải có What time; \"ở nhà\" phải có at home – loại."
+    },
+    {
+     "id": "t7-q25",
+     "q": "Read: \"At break time, Nam plays football. Mai and Linh play chess. Ben chats with his friends.\" What does Nam do?",
+     "options": [
+      "He plays chess.",
+      "He chats with friends.",
+      "He plays football.",
+      "He does puzzles."
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nam làm gì vào giờ ra chơi.\nDấu hiệu nhận biết: Tìm câu có tên Nam.\nCách nghĩ: Đọc câu \"At break time, Nam ...\" – Nam làm hoạt động gì?\nTự kiểm tra: Cờ vua là của Mai và Linh; trò chuyện là của Ben; \"puzzles\" không có trong bài – loại."
+    },
+    {
+     "id": "t7-q26",
+     "q": "Read: \"At break time, Nam plays football. Mai and Linh play chess. Ben chats with his friends.\" Who plays chess?",
+     "options": [
+      "Nam",
+      "Ben",
+      "Mai and Linh",
+      "Nam and Ben"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ai chơi cờ vua.\nDấu hiệu nhận biết: Tìm câu có \"chess\".\nCách nghĩ: Đọc câu đó: ai đứng trước \"play chess\"? Chú ý \"play\" không có s → có nhiều hơn một bạn.\nTự kiểm tra: Nam đá bóng, Ben trò chuyện – loại các lựa chọn có tên Nam hoặc Ben."
+    },
+    {
+     "id": "t7-q27",
+     "q": "Review: A: How old are you? - B: ___",
+     "options": [
+      "I'm fine.",
+      "I'm eight.",
+      "It's blue.",
+      "Yes, I do."
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Trả lời câu \"How old are you?\".\nDấu hiệu nhận biết: \"old\" → câu hỏi tuổi.\nCách nghĩ: Hỏi tuổi → trả lời bằng một con số.\nTự kiểm tra: \"I'm fine\" là sức khoẻ; \"It's blue\" là màu; \"Yes, I do\" trả lời câu Do you...? – loại."
+    },
+    {
+     "id": "t7-q28",
+     "q": "Review: A: What colour is your school bag? - B: ___",
+     "options": [
+      "It's a school bag.",
+      "Yes, it is.",
+      "They're green.",
+      "It's brown."
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Trả lời câu hỏi màu của cặp sách.\nDấu hiệu nhận biết: \"What colour\" = màu gì; \"school bag\" là MỘT cái cặp.\nCách nghĩ: Một vật → trả lời \"It's + màu\".\nTự kiểm tra: \"It's a school bag\" nói tên chứ không nói màu; \"They're\" dùng cho nhiều vật; \"Yes, it is\" trả lời câu Is...? – loại."
+    },
+    {
+     "id": "t7-q29",
+     "q": "Review: A: May I come in? - B: ___",
+     "options": [
+      "Yes, you can.",
+      "Yes, I do.",
+      "OK, let's go.",
+      "Yes, it is."
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Trả lời câu \"May I come in?\".\nDấu hiệu nhận biết: \"May I...?\" → lời xin phép.\nCách nghĩ: Cô cho phép thì trả lời: Yes + \"con\" + \"có thể\" (can).\nTự kiểm tra: \"Yes, I do\" trả lời câu Do you...?; \"OK, let's go\" trả lời lời rủ; \"Yes, it is\" trả lời câu Is...? – loại."
+    },
+    {
+     "id": "t7-q30",
+     "q": "Lan doesn't like sports. At break time she reads and plays games with words. She plays ___.",
+     "options": [
+      "football",
+      "word puzzles",
+      "basketball",
+      "badminton"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lan chơi trò gì.\nDấu hiệu nhận biết: \"doesn't like sports\" = không thích thể thao; \"games with words\" = trò chơi với chữ.\nCách nghĩ: Trò chơi nào không phải thể thao mà dùng chữ cái, từ ngữ để đố nhau?\nTự kiểm tra: football, basketball, badminton đều là thể thao – loại."
+    },
+    {
+     "id": "t7-q31",
+     "q": "Choose the correct spelling.",
+     "options": [
+      "badmintion",
+      "badminton",
+      "badmenton",
+      "batminton"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn cách viết đúng của từ \"cầu lông\".\nDấu hiệu nhận biết: Đọc chậm từng phần: bad – min – ton.\nCách nghĩ: Phần đầu là \"bad\" (chữ d) hay \"bat\"? Phần giữa là \"min\" hay \"men\"? Phần cuối là \"ton\" hay \"tion\"?\nTự kiểm tra: Loại từ có chữ i thừa, chữ e sai chỗ hoặc chữ t thay cho d."
+    }
+   ]
+  }
+ ]
+}

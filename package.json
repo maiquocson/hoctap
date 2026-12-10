@@ -1,0 +1,1 @@
+{ "type": "module", "private": true, "scripts": { "test": "node --test tools/test/*.test.mjs", "validate": "node tools/validate.mjs" } }

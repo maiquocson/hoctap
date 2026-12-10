@@ -1,0 +1,4132 @@
+{
+ "title": "Toán lớp 3 – Học kỳ 1",
+ "lessons": [
+  {
+   "id": "t1",
+   "title": "Ôn tập và bổ sung",
+   "theory": {
+    "intro": "Bài này giúp con ôn lại các số đến 1000, phép cộng, phép trừ có nhớ, cách tìm thành phần chưa biết, các bảng nhân chia 2, 3, 4, 5 và các đơn vị đo độ dài, kg, lít đã học ở lớp 2.",
+    "sections": [
+     {
+      "heading": "1. Đọc, viết, so sánh và cấu tạo số đến 1000",
+      "content": "Số có ba chữ số gồm hàng trăm, hàng chục, hàng đơn vị (viết từ trái sang phải).\nĐọc số: đọc hàng trăm trước, rồi hàng chục, rồi hàng đơn vị. Hàng chục là 0 thì đọc là \"linh\".\nSo sánh hai số có ba chữ số: so sánh hàng trăm trước; nếu hàng trăm bằng nhau thì so sánh hàng chục; nếu hàng chục cũng bằng nhau thì so sánh hàng đơn vị.\nViết số thành tổng: 382 = 300 + 80 + 2.",
+      "examples": [
+       "504 đọc là năm trăm linh tư.",
+       "457 < 475 vì hàng trăm bằng nhau (4 = 4), hàng chục 5 < 7.",
+       "Số gồm 6 trăm, 0 chục, 5 đơn vị viết là 605."
+      ]
+     },
+     {
+      "heading": "2. Cộng, trừ có nhớ trong phạm vi 1000",
+      "content": "Đặt tính thẳng cột: hàng đơn vị thẳng hàng đơn vị, hàng chục thẳng hàng chục, hàng trăm thẳng hàng trăm.\nTính từ phải sang trái (từ hàng đơn vị).\nPhép cộng: nếu tổng một hàng từ 10 trở lên thì viết chữ số hàng đơn vị, nhớ 1 sang hàng bên trái.\nPhép trừ: nếu chữ số trên bé hơn chữ số dưới thì mượn 10, rồi nhớ 1 cộng vào chữ số hàng bên trái của số trừ.",
+      "examples": [
+       "456 + 278: 6 + 8 = 14, viết 4 nhớ 1; 5 + 7 = 12, thêm 1 là 13, viết 3 nhớ 1; 4 + 2 = 6, thêm 1 là 7. Kết quả 734.",
+       "823 − 457: 13 − 7 = 6, nhớ 1; 5 thêm 1 là 6, 12 − 6 = 6, nhớ 1; 4 thêm 1 là 5, 8 − 5 = 3. Kết quả 366."
+      ]
+     },
+     {
+      "heading": "3. Tìm thành phần chưa biết trong phép cộng, phép trừ",
+      "content": "Trong phép cộng: số hạng + số hạng = tổng. Muốn tìm một số hạng, lấy tổng trừ đi số hạng kia.\nTrong phép trừ: số bị trừ − số trừ = hiệu.\nMuốn tìm số bị trừ, lấy hiệu cộng với số trừ.\nMuốn tìm số trừ, lấy số bị trừ trừ đi hiệu.",
+      "examples": [
+       "x + 245 = 610 → x = 610 − 245 = 365.",
+       "x − 136 = 264 → x = 264 + 136 = 400.",
+       "520 − x = 185 → x = 520 − 185 = 335."
+      ]
+     },
+     {
+      "heading": "4. Bảng nhân, bảng chia 2, 3, 4, 5",
+      "content": "Phép nhân là cách viết gọn của phép cộng các số giống nhau: 4 + 4 + 4 = 4 × 3 = 12.\nPhép chia là phép tính ngược của phép nhân: 4 × 3 = 12 nên 12 : 3 = 4 và 12 : 4 = 3.\nCon cần thuộc lòng bảng nhân 2, 3, 4, 5 để suy ra bảng chia.",
+      "figure": {
+       "type": "groups",
+       "count": 3,
+       "each": 4,
+       "icon": "🍎",
+       "caption": "4 + 4 + 4 = 4 × 3 = 12"
+      },
+      "examples": [
+       "3 × 7 = 21 nên 21 : 3 = 7.",
+       "Mỗi hộp 4 cái bánh, 6 hộp có 4 × 6 = 24 cái bánh."
+      ]
+     },
+     {
+      "heading": "5. Ôn hình học và đo lường",
+      "content": "Đường gấp khúc gồm nhiều đoạn thẳng nối tiếp nhau. Độ dài đường gấp khúc bằng tổng độ dài các đoạn thẳng.\nĐơn vị đo độ dài: 1 m = 10 dm = 100 cm; 1 dm = 10 cm; 1 km = 1000 m.\nĐơn vị đo khối lượng: ki-lô-gam (kg). Đơn vị đo dung tích: lít (l).\nKhi tính với số đo, nhớ ghi đơn vị ở kết quả.",
+      "examples": [
+       "Đường gấp khúc ABCD có AB = 12 cm, BC = 15 cm, CD = 20 cm. Độ dài là 12 + 15 + 20 = 47 (cm).",
+       "15 l + 8 l = 23 l."
+      ]
+     }
+    ],
+    "memorize": [
+     "So sánh số: so hàng trăm trước, rồi hàng chục, rồi hàng đơn vị.",
+     "Cộng, trừ: đặt tính thẳng cột, tính từ phải sang trái, nhớ đừng quên.",
+     "Số hạng = Tổng − Số hạng kia.",
+     "Số bị trừ = Hiệu + Số trừ; Số trừ = Số bị trừ − Hiệu.",
+     "Độ dài đường gấp khúc = tổng độ dài các đoạn thẳng.",
+     "1 m = 10 dm = 100 cm; 1 dm = 10 cm; 1 km = 1000 m."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t1-q1",
+     "q": "Số gồm 6 trăm, 0 chục và 5 đơn vị là:",
+     "options": [
+      "650",
+      "605",
+      "65",
+      "6005"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết số khi biết số trăm, số chục và số đơn vị.\nDấu hiệu nhận biết: đề cho \"trăm, chục, đơn vị\" -> viết lần lượt chữ số hàng trăm, hàng chục, hàng đơn vị.\nCách nghĩ: chữ số hàng trăm là mấy? Có 0 chục thì ở giữa con viết chữ số nào? Ví dụ: 3 trăm, 0 chục, 7 đơn vị viết là 307.\nTự kiểm tra: số con viết phải có đủ ba chữ số, không được bỏ quên chữ số 0 ở giữa."
+    },
+    {
+     "id": "t1-q2",
+     "q": "Số 738 đọc là:",
+     "options": [
+      "Bảy trăm ba mươi tám",
+      "Bảy trăm tám mươi ba",
+      "Bảy ba tám",
+      "Bảy trăm ba tám"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách đọc số 738.\nDấu hiệu nhận biết: số có ba chữ số -> đọc hàng trăm trước, rồi hàng chục, rồi hàng đơn vị.\nCách nghĩ: chữ số 7 ở hàng nào, đọc là gì? Chữ số 3 ở hàng chục đọc là \"ba\" hay \"ba mươi\"? Ví dụ: 625 đọc là \"sáu trăm hai mươi lăm\".\nTự kiểm tra: từ cách đọc con chọn, viết lại thành số, phải ra đúng 738."
+    },
+    {
+     "id": "t1-q3",
+     "q": "Số \"năm trăm linh tư\" viết là:",
+     "options": [
+      "5004",
+      "540",
+      "504",
+      "54"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Viết số từ cách đọc \"năm trăm linh tư\".\nDấu hiệu nhận biết: chữ \"linh\" cho biết hàng chục là chữ số 0.\nCách nghĩ: \"năm trăm\" -> hàng trăm là mấy? \"linh\" -> hàng chục viết gì? \"tư\" -> hàng đơn vị là mấy? Ví dụ: \"ba trăm linh hai\" viết là 302.\nTự kiểm tra: đọc lại số con chọn, phải nghe đúng như đề."
+    },
+    {
+     "id": "t1-q4",
+     "q": "Số lớn nhất trong các số 689, 698, 869, 896 là:",
+     "options": [
+      "689",
+      "698",
+      "869",
+      "896"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm số lớn nhất trong bốn số.\nDấu hiệu nhận biết: các số đều có ba chữ số -> so sánh từ hàng trăm.\nCách nghĩ: số nào có chữ số hàng trăm lớn nhất? Nếu có hai số cùng hàng trăm thì so tiếp hàng chục. Ví dụ: 571 và 517 cùng 5 trăm, hàng chục 7 > 1 nên 571 lớn hơn.\nTự kiểm tra: số con chọn phải lớn hơn từng số còn lại."
+    },
+    {
+     "id": "t1-q5",
+     "q": "Dấu thích hợp điền vào chỗ chấm: 457 ... 475",
+     "options": [
+      ">",
+      "không điền được dấu nào",
+      "=",
+      "<"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? So sánh 457 và 475.\nDấu hiệu nhận biết: hai số cùng có ba chữ số -> so từng hàng từ trái sang phải.\nCách nghĩ: hàng trăm có bằng nhau không? Nếu bằng, so tiếp hàng chục: 5 và 7, chữ số nào lớn hơn? Nhớ: miệng dấu luôn mở về phía số lớn hơn.\nTự kiểm tra: đọc lại cả câu \"457 ... 475\" với dấu con chọn xem có đúng không."
+    },
+    {
+     "id": "t1-q6",
+     "q": "Viết số 382 thành tổng các trăm, chục, đơn vị:",
+     "options": [
+      "300 + 8 + 2",
+      "3 + 8 + 2",
+      "300 + 80 + 2",
+      "300 + 20 + 8"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tách số 382 thành tổng các trăm, chục, đơn vị.\nDấu hiệu nhận biết: đề nói \"tổng các trăm, chục, đơn vị\".\nCách nghĩ: chữ số 3 ở hàng trăm có giá trị bao nhiêu? Chữ số 8 ở hàng chục có giá trị bao nhiêu? Ví dụ: 547 = 500 + 40 + 7.\nTự kiểm tra: cộng các số trong tổng con chọn, phải ra đúng 382."
+    },
+    {
+     "id": "t1-q7",
+     "q": "Số liền sau của 799 là:",
+     "options": [
+      "798",
+      "800",
+      "790",
+      "7100"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số đứng ngay sau 799.\nDấu hiệu nhận biết: \"liền sau\" -> thêm 1 đơn vị.\nCách nghĩ: 799 thêm 1: hàng đơn vị 9 + 1 = 10, viết 0 nhớ 1 sang hàng chục; hàng chục cũng là 9, cộng thêm 1 thì sao? Ví dụ: số liền sau của 399 là 400.\nTự kiểm tra: lấy số con chọn bớt đi 1 phải ra 799."
+    },
+    {
+     "id": "t1-q8",
+     "q": "Các số 512, 251, 521, 215 xếp theo thứ tự từ bé đến lớn là:",
+     "options": [
+      "251, 215, 512, 521",
+      "215, 251, 521, 512",
+      "521, 512, 251, 215",
+      "215, 251, 512, 521"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Xếp bốn số theo thứ tự từ bé đến lớn.\nDấu hiệu nhận biết: \"từ bé đến lớn\" -> số bé nhất đứng đầu tiên.\nCách nghĩ: nhìn hàng trăm trước: số nào có 2 trăm, số nào có 5 trăm? Các số cùng hàng trăm thì so tiếp hàng chục.\nTự kiểm tra: trong dãy con chọn, mỗi số phải bé hơn số đứng ngay sau nó."
+    },
+    {
+     "id": "t1-q9",
+     "q": "456 + 278 = ?",
+     "options": [
+      "724",
+      "744",
+      "634",
+      "734"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính tổng 456 + 278.\nDấu hiệu nhận biết: phép cộng có nhớ (6 + 8 vượt quá 10).\nCách nghĩ: đặt tính thẳng cột, cộng từ hàng đơn vị: 6 + 8 được bao nhiêu, viết mấy, nhớ mấy? Sang hàng chục nhớ cộng thêm phần nhớ. Ví dụ: 128 + 35: 8 + 5 = 13, viết 3 nhớ 1.\nTự kiểm tra: lấy kết quả trừ đi 278 phải ra 456."
+    },
+    {
+     "id": "t1-q10",
+     "q": "823 − 457 = ?",
+     "options": [
+      "366",
+      "376",
+      "466",
+      "434"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính hiệu 823 − 457.\nDấu hiệu nhận biết: phép trừ có nhớ (hàng đơn vị 3 bé hơn 7).\nCách nghĩ: 3 không trừ được 7 thì mượn 1 chục thành 13 − 7, rồi nhớ 1 cộng vào hàng chục của số trừ. Làm tiếp như vậy với hàng chục. Ví dụ: 52 − 18: 12 − 8 = 4, nhớ 1; 5 − 2 = 3.\nTự kiểm tra: lấy kết quả cộng với 457 phải ra 823."
+    },
+    {
+     "id": "t1-q11",
+     "q": "Tính: 395 + 405 = ?",
+     "options": [
+      "790",
+      "700",
+      "800",
+      "810"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính tổng 395 + 405.\nDấu hiệu nhận biết: phép cộng có nhớ nhiều lần.\nCách nghĩ: cộng từ hàng đơn vị: 5 + 5 được mấy, viết mấy, nhớ mấy? Hàng chục: 9 + 0 rồi thêm phần nhớ được bao nhiêu? Hàng trăm cũng nhớ cộng thêm.\nTự kiểm tra: lấy kết quả trừ đi 405 phải ra 395."
+    },
+    {
+     "id": "t1-q12",
+     "q": "604 − 275 = ?",
+     "options": [
+      "339",
+      "471",
+      "429",
+      "329"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính hiệu 604 − 275.\nDấu hiệu nhận biết: phép trừ có nhớ, số bị trừ có chữ số 0 ở hàng chục.\nCách nghĩ: hàng đơn vị 4 không trừ được 5 -> mượn thành 14 − 5, nhớ 1. Hàng chục 0 không trừ được (7 + 1) -> mượn thành 10 − 8, nhớ 1. Hàng trăm: 6 trừ (2 + 1).\nTự kiểm tra: lấy kết quả cộng với 275 phải ra 604."
+    },
+    {
+     "id": "t1-q13",
+     "q": "Tìm x, biết: x + 245 = 610",
+     "options": [
+      "855",
+      "365",
+      "375",
+      "465"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm số x, biết x cộng 245 thì được 610.\nDấu hiệu nhận biết: x là một số hạng, 610 là tổng.\nCách nghĩ: muốn tìm một số hạng, con lấy tổng làm phép tính gì với số hạng kia? Ví dụ: x + 3 = 10 thì x = 10 − 3 = 7.\nTự kiểm tra: thay số con tìm được vào chỗ x, cộng với 245 phải ra 610."
+    },
+    {
+     "id": "t1-q14",
+     "q": "Tìm x, biết: x − 136 = 264",
+     "options": [
+      "128",
+      "390",
+      "400",
+      "300"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số x, biết x trừ 136 thì còn 264.\nDấu hiệu nhận biết: x là số bị trừ, 136 là số trừ, 264 là hiệu.\nCách nghĩ: muốn tìm số bị trừ, con lấy hiệu làm phép tính gì với số trừ? Ví dụ: x − 4 = 6 thì x = 6 + 4 = 10.\nTự kiểm tra: lấy số con tìm được trừ đi 136, phải còn 264."
+    },
+    {
+     "id": "t1-q15",
+     "q": "Tìm x, biết: 520 − x = 185",
+     "options": [
+      "705",
+      "345",
+      "335",
+      "435"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số x, biết 520 trừ x thì còn 185.\nDấu hiệu nhận biết: x là số trừ, 520 là số bị trừ, 185 là hiệu.\nCách nghĩ: muốn tìm số trừ, con lấy số bị trừ làm phép tính gì với hiệu? Ví dụ: 12 − x = 5 thì x = 12 − 5 = 7.\nTự kiểm tra: lấy 520 trừ đi số con tìm được, phải còn 185."
+    },
+    {
+     "id": "t1-q16",
+     "q": "Trong phép cộng 125 + 375 = 500, số 125 được gọi là:",
+     "options": [
+      "Tổng",
+      "Số bị trừ",
+      "Hiệu",
+      "Số hạng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Trong phép cộng 125 + 375 = 500, số 125 có tên gọi là gì.\nDấu hiệu nhận biết: đây là phép cộng, nên dùng tên gọi các thành phần của phép cộng.\nCách nghĩ: trong phép cộng, các số đem cộng với nhau gọi là gì, còn kết quả gọi là gì? Ví dụ: trong 2 + 3 = 5, số 5 gọi là tổng.\nTự kiểm tra: \"số bị trừ\", \"số trừ\", \"hiệu\" là tên gọi trong phép trừ, loại các tên đó."
+    },
+    {
+     "id": "t1-q17",
+     "q": "Muốn tìm số trừ, ta lấy:",
+     "options": [
+      "Số bị trừ trừ đi hiệu",
+      "Hiệu cộng với số bị trừ",
+      "Hiệu trừ đi số bị trừ",
+      "Số bị trừ cộng với hiệu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Quy tắc tìm số trừ.\nDấu hiệu nhận biết: số bị trừ − số trừ = hiệu.\nCách nghĩ: thử với ví dụ nhỏ 9 − 4 = 5: nếu che số 4 đi, chỉ biết 9 và 5, con làm phép tính gì để tìm lại số 4? Nói phép tính đó bằng tên các thành phần.\nTự kiểm tra: thử quy tắc con chọn với một phép trừ khác, ví dụ 10 − 3 = 7, xem có tìm lại được số 3 không."
+    },
+    {
+     "id": "t1-q18",
+     "q": "3 × 7 = ?",
+     "options": [
+      "24",
+      "18",
+      "21",
+      "27"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tích của 3 và 7 là bao nhiêu.\nDấu hiệu nhận biết: phép nhân trong bảng nhân 3.\nCách nghĩ: 3 × 7 nghĩa là 3 được lấy 7 lần. Con đếm thêm 3 bắt đầu từ 3, đếm đủ 7 lần. Hoặc nhớ 3 × 6 rồi cộng thêm một lần 3 nữa.\nTự kiểm tra: lấy kết quả chia cho 3 phải được 7."
+    },
+    {
+     "id": "t1-q19",
+     "q": "4 × 8 = ?",
+     "options": [
+      "28",
+      "24",
+      "36",
+      "32"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tích của 4 và 8 là bao nhiêu.\nDấu hiệu nhận biết: phép nhân trong bảng nhân 4.\nCách nghĩ: 4 × 8 nghĩa là 4 được lấy 8 lần. Con đếm thêm 4 bắt đầu từ 4, đếm đủ 8 lần. Hoặc nhớ 4 × 7 rồi cộng thêm một lần 4 nữa.\nTự kiểm tra: lấy kết quả chia cho 4 phải được 8."
+    },
+    {
+     "id": "t1-q20",
+     "q": "36 : 4 = ?",
+     "options": [
+      "8",
+      "7",
+      "32",
+      "9"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? 36 chia cho 4 được mấy.\nDấu hiệu nhận biết: phép chia là phép tính ngược của phép nhân (bảng chia 4).\nCách nghĩ: con tự hỏi: \"4 nhân với mấy thì bằng 36?\". Đếm thêm 4: 4, 8, 12, ... cho tới 36 và đếm xem đã đếm mấy lần.\nTự kiểm tra: lấy thương nhân với 4 phải bằng đúng 36."
+    },
+    {
+     "id": "t1-q21",
+     "q": "24 : 3 = ?",
+     "options": [
+      "6",
+      "7",
+      "8",
+      "21"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? 24 chia cho 3 được mấy.\nDấu hiệu nhận biết: phép chia là phép tính ngược của phép nhân (bảng chia 3).\nCách nghĩ: con tự hỏi: \"3 nhân với mấy thì bằng 24?\". Đếm thêm 3: 3, 6, 9, ... cho tới 24 và đếm xem đã đếm mấy lần.\nTự kiểm tra: lấy thương nhân với 3 phải bằng đúng 24."
+    },
+    {
+     "id": "t1-q22",
+     "q": "5 × 9 = ?",
+     "options": [
+      "40",
+      "45",
+      "54",
+      "50"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tích của 5 và 9 là bao nhiêu.\nDấu hiệu nhận biết: phép nhân trong bảng nhân 5.\nCách nghĩ: đếm thêm 5: 5, 10, 15, ... đếm đủ 9 lần. Mẹo: 5 × 10 = 50, vậy 5 × 9 ít hơn 50 đúng một lần 5.\nTự kiểm tra: lấy kết quả chia cho 5 phải được 9."
+    },
+    {
+     "id": "t1-q23",
+     "q": "Mỗi hộp có 4 cái bánh. Hỏi 6 hộp như thế có bao nhiêu cái bánh?",
+     "figure": {
+      "type": "groups",
+      "count": 6,
+      "each": 4,
+      "icon": "🍪",
+      "caption": "6 hộp, mỗi hộp 4 cái bánh. Tất cả ? cái"
+     },
+     "options": [
+      "10 cái",
+      "20 cái",
+      "24 cái",
+      "28 cái"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? 6 hộp bánh có tất cả bao nhiêu cái bánh.\nDấu hiệu nhận biết: \"mỗi hộp ... 6 hộp như thế\" -> nhiều nhóm bằng nhau -> phép nhân.\nCách nghĩ: mỗi hộp có mấy cái? Có mấy hộp? Lấy số bánh một hộp nhân với số hộp. Ví dụ: 3 đĩa, mỗi đĩa 2 quả thì có 2 × 3 = 6 quả.\nTự kiểm tra: đếm số bánh trên hình, hoặc cộng 4 thêm nhiều lần cho đủ số hộp."
+    },
+    {
+     "id": "t1-q24",
+     "q": "Có 18 quả cam chia đều vào 3 đĩa. Hỏi mỗi đĩa có mấy quả cam?",
+     "figure": {
+      "type": "groups",
+      "count": 3,
+      "each": "?",
+      "icon": "🍊",
+      "caption": "18 quả cam chia đều vào 3 đĩa. Mỗi đĩa ? quả"
+     },
+     "options": [
+      "5 quả",
+      "21 quả",
+      "15 quả",
+      "6 quả"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Mỗi đĩa có mấy quả cam.\nDấu hiệu nhận biết: \"chia đều vào 3 đĩa\" -> phép chia.\nCách nghĩ: có tất cả bao nhiêu quả? Chia đều cho mấy đĩa? Ví dụ: 10 cái kẹo chia đều cho 2 bạn thì mỗi bạn 10 : 2 = 5 cái.\nTự kiểm tra: lấy số cam một đĩa nhân với 3 phải ra 18."
+    },
+    {
+     "id": "t1-q25",
+     "q": "Có 20 học sinh xếp thành các hàng, mỗi hàng 5 bạn. Hỏi xếp được mấy hàng?",
+     "figure": {
+      "type": "groups",
+      "count": "?",
+      "each": 5,
+      "icon": "🧒",
+      "caption": "20 học sinh, mỗi hàng 5 bạn. Xếp được ? hàng"
+     },
+     "options": [
+      "4 hàng",
+      "5 hàng",
+      "15 hàng",
+      "100 hàng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Xếp được bao nhiêu hàng.\nDấu hiệu nhận biết: \"mỗi hàng 5 bạn\" -> chia 20 thành các nhóm 5 -> phép chia.\nCách nghĩ: có tất cả bao nhiêu bạn? Mỗi hàng mấy bạn? Ví dụ: 15 bạn, mỗi nhóm 3 bạn thì được 15 : 3 = 5 nhóm.\nTự kiểm tra: lấy số hàng nhân với 5 phải ra 20."
+    },
+    {
+     "id": "t1-q26",
+     "q": "Đường gấp khúc ABCD có AB = 12 cm, BC = 15 cm, CD = 20 cm. Độ dài đường gấp khúc ABCD là:",
+     "options": [
+      "37 cm",
+      "47 cm",
+      "35 cm",
+      "27 cm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Độ dài cả đường gấp khúc ABCD.\nDấu hiệu nhận biết: độ dài đường gấp khúc bằng tổng độ dài các đoạn thẳng của nó.\nCách nghĩ: đường gấp khúc ABCD có mấy đoạn? Đó là những đoạn nào, dài bao nhiêu? Ví dụ: đường gấp khúc gồm đoạn 2 cm và 3 cm thì dài 2 + 3 = 5 cm.\nTự kiểm tra: con đã cộng đủ cả ba đoạn AB, BC, CD chưa? Kết quả phải dài hơn đoạn dài nhất."
+    },
+    {
+     "id": "t1-q27",
+     "q": "1 m = ... cm. Số thích hợp điền vào chỗ chấm là:",
+     "options": [
+      "10",
+      "1000",
+      "100",
+      "1"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? 1 mét bằng bao nhiêu xăng-ti-mét.\nDấu hiệu nhận biết: đổi từ đơn vị lớn (m) sang đơn vị nhỏ (cm) -> số phải lớn lên.\nCách nghĩ: 1 m bằng mấy dm? 1 dm bằng mấy cm? Vậy 1 m bằng bao nhiêu lần 10 cm?\nTự kiểm tra: trên thước mét, con đếm xem có bao nhiêu vạch xăng-ti-mét."
+    },
+    {
+     "id": "t1-q28",
+     "q": "1 dm = ... cm. Số thích hợp điền vào chỗ chấm là:",
+     "options": [
+      "100",
+      "1",
+      "1000",
+      "10"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? 1 đề-xi-mét bằng bao nhiêu xăng-ti-mét.\nDấu hiệu nhận biết: đổi từ đơn vị lớn (dm) sang đơn vị nhỏ (cm).\nCách nghĩ: nhìn thước kẻ: đoạn dài 1 dm bắt đầu từ vạch 0 và kết thúc ở vạch số mấy? Đếm số ô xăng-ti-mét trong đoạn đó.\nTự kiểm tra: xăng-ti-mét nhỏ hơn đề-xi-mét nên số cần điền phải lớn hơn 1."
+    },
+    {
+     "id": "t1-q29",
+     "q": "Can thứ nhất có 15 l dầu, can thứ hai có 8 l dầu. Hỏi cả hai can có bao nhiêu lít dầu?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "🛢️",
+        "items": [
+         {
+          "icon": "💧",
+          "count": 15
+         }
+        ],
+        "caption": "Can thứ nhất có 15 l dầu"
+       },
+       {
+        "who": "🛢️",
+        "items": [
+         {
+          "icon": "💧",
+          "count": 8
+         }
+        ],
+        "caption": "Can thứ hai có 8 l dầu"
+       },
+       {
+        "who": "🛢️",
+        "items": [
+         {
+          "icon": "💧",
+          "count": "?"
+         }
+        ],
+        "caption": "Cả hai can có ? l dầu"
+       }
+      ]
+     },
+     "options": [
+      "7 l",
+      "22 l",
+      "23 l",
+      "13 l"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cả hai can có bao nhiêu lít dầu.\nDấu hiệu nhận biết: \"cả hai\" -> gộp lại -> phép cộng.\nCách nghĩ: can thứ nhất có mấy lít? Can thứ hai có mấy lít? Gộp hai số đó lại. Ví dụ: 4 l và 3 l thì cả hai là 7 l.\nTự kiểm tra: kết quả phải nhiều hơn số dầu của mỗi can."
+    },
+    {
+     "id": "t1-q30",
+     "q": "Bao gạo nặng 35 kg, bao ngô nhẹ hơn bao gạo 9 kg. Hỏi bao ngô nặng bao nhiêu ki-lô-gam?",
+     "options": [
+      "44 kg",
+      "36 kg",
+      "24 kg",
+      "26 kg"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Bao ngô nặng bao nhiêu ki-lô-gam.\nDấu hiệu nhận biết: \"nhẹ hơn ... 9 kg\" -> bao ngô ít hơn bao gạo -> phép trừ.\nCách nghĩ: bao gạo nặng bao nhiêu? Bao ngô nhẹ hơn bao nhiêu? Nhẹ hơn thì số ki-lô-gam nhiều lên hay ít đi? Ví dụ: 10 kg, nhẹ hơn 3 kg thì còn 7 kg.\nTự kiểm tra: lấy cân nặng bao ngô cộng thêm 9 kg phải bằng bao gạo."
+    },
+    {
+     "id": "t1-q31",
+     "q": "Lớp 3A có 14 quyển sách, lớp 3B có nhiều hơn lớp 3A 8 quyển. Hỏi lớp 3B có bao nhiêu quyển sách?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "📚",
+          "count": 14
+         }
+        ],
+        "caption": "Lớp 3A có 14 quyển sách"
+       },
+       {
+        "who": "👦",
+        "items": [
+         {
+          "icon": "📗",
+          "count": 8
+         }
+        ],
+        "caption": "Lớp 3B nhiều hơn lớp 3A 8 quyển"
+       },
+       {
+        "who": "👦",
+        "items": [
+         {
+          "icon": "📘",
+          "count": "?"
+         }
+        ],
+        "caption": "Lớp 3B có ? quyển sách"
+       }
+      ]
+     },
+     "options": [
+      "22 quyển",
+      "12 quyển",
+      "6 quyển",
+      "23 quyển"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lớp 3B có bao nhiêu quyển sách.\nDấu hiệu nhận biết: \"nhiều hơn ... 8 quyển\" -> lớp 3B có thêm -> phép cộng.\nCách nghĩ: lớp 3A có mấy quyển? Lớp 3B nhiều hơn mấy quyển? Nhiều hơn thì con cộng hay trừ? Nhớ cộng có nhớ khi hàng đơn vị vượt quá 10.\nTự kiểm tra: lấy số sách lớp 3B trừ đi 8 phải ra số sách lớp 3A."
+    },
+    {
+     "id": "t1-q32",
+     "q": "Số bé nhất có ba chữ số là:",
+     "options": [
+      "111",
+      "999",
+      "101",
+      "100"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số bé nhất có ba chữ số.\nDấu hiệu nhận biết: số có ba chữ số thì chữ số hàng trăm không thể là 0.\nCách nghĩ: hàng trăm nhỏ nhất có thể là mấy? Hàng chục và hàng đơn vị nhỏ nhất là chữ số nào?\nTự kiểm tra: bớt số con chọn đi 1 thì phải thành số có hai chữ số (lớn nhất là 99)."
+    },
+    {
+     "id": "t1-q33",
+     "q": "Số 909 gồm:",
+     "options": [
+      "9 trăm, 9 chục",
+      "9 trăm, 0 chục và 9 đơn vị",
+      "9 chục và 9 đơn vị",
+      "90 trăm và 9 đơn vị"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số 909 gồm mấy trăm, mấy chục, mấy đơn vị.\nDấu hiệu nhận biết: số có ba chữ số: chữ số đầu là hàng trăm, giữa là hàng chục, cuối là hàng đơn vị.\nCách nghĩ: chữ số ở giữa của 909 là mấy, vậy có mấy chục? Ví dụ: 706 gồm 7 trăm, 0 chục và 6 đơn vị.\nTự kiểm tra: viết lại số từ câu con chọn, phải ra đúng 909."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Bảng nhân, bảng chia 6–9",
+   "theory": {
+    "intro": "Bài này giúp con thuộc bảng nhân, bảng chia 6, 7, 8, 9; biết tìm thừa số, số bị chia, số chia chưa biết và tìm một phần mấy của một số.",
+    "sections": [
+     {
+      "heading": "1. Bảng nhân 6, 7, 8, 9",
+      "content": "Mỗi bảng nhân bắt đầu bằng số đó nhân 1 và cứ thêm số đó vào kết quả liền trước.\nBảng 6: 6, 12, 18, 24, 30, 36, 42, 48, 54, 60.\nBảng 7: 7, 14, 21, 28, 35, 42, 49, 56, 63, 70.\nBảng 8: 8, 16, 24, 32, 40, 48, 56, 64, 72, 80.\nBảng 9: 9, 18, 27, 36, 45, 54, 63, 72, 81, 90.\nĐổi chỗ các thừa số thì tích không đổi: 6 × 7 = 7 × 6 = 42.",
+      "examples": [
+       "7 × 8: lấy 7 × 7 = 49, thêm 7 được 56.",
+       "9 × 6 = 6 × 9 = 54."
+      ]
+     },
+     {
+      "heading": "2. Bảng chia 6, 7, 8, 9",
+      "content": "Phép chia là phép tính ngược của phép nhân.\nTừ 6 × 7 = 42 ta có 42 : 6 = 7 và 42 : 7 = 6.\nKhi chia, con tự hỏi: \"Số chia nhân với mấy thì bằng số bị chia?\"",
+      "figure": {
+       "type": "groups",
+       "count": 6,
+       "each": 7,
+       "icon": "🍬",
+       "caption": "42 cái kẹo chia đều 6 nhóm, mỗi nhóm 7 cái: 42 : 6 = 7"
+      },
+      "examples": [
+       "56 : 8 = ? Vì 8 × 7 = 56 nên 56 : 8 = 7.",
+       "72 : 9 = 8 vì 9 × 8 = 72."
+      ]
+     },
+     {
+      "heading": "3. Tìm thành phần chưa biết của phép nhân, phép chia",
+      "content": "Phép nhân: thừa số × thừa số = tích. Muốn tìm một thừa số, lấy tích chia cho thừa số kia.\nPhép chia: số bị chia : số chia = thương.\nMuốn tìm số bị chia, lấy thương nhân với số chia.\nMuốn tìm số chia, lấy số bị chia chia cho thương.",
+      "examples": [
+       "x × 7 = 35 → x = 35 : 7 = 5.",
+       "x : 8 = 6 → x = 6 × 8 = 48.",
+       "63 : x = 9 → x = 63 : 9 = 7."
+      ]
+     },
+     {
+      "heading": "4. Một phần mấy",
+      "content": "Chia một hình thành các phần bằng nhau, lấy 1 phần -> được một phần mấy của hình đó.\nVí dụ chia hình thành 4 phần bằng nhau, tô 1 phần -> đã tô 1/4 hình (đọc là một phần tư).\nMuốn tìm một phần mấy của một số, ta lấy số đó chia cho số phần.\nVí dụ 1/3 của 18 là 18 : 3 = 6.",
+      "figure": {
+       "type": "fraction",
+       "parts": 4,
+       "shaded": 1,
+       "style": "circle",
+       "caption": "Tô 1 phần trong 4 phần bằng nhau: 1/4"
+      },
+      "examples": [
+       "1/6 của 42 kg là 42 : 6 = 7 (kg).",
+       "Sợi dây dài 48 m, cắt 1/8 sợi dây: 48 : 8 = 6 (m)."
+      ]
+     }
+    ],
+    "memorize": [
+     "Thuộc lòng bảng nhân 6, 7, 8, 9 cả xuôi và ngược.",
+     "Đổi chỗ các thừa số, tích không thay đổi.",
+     "Thừa số = Tích : Thừa số kia.",
+     "Số bị chia = Thương × Số chia.",
+     "Số chia = Số bị chia : Thương.",
+     "Tìm 1/n của một số: lấy số đó chia cho n."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t2-q1",
+     "q": "6 × 7 = ?",
+     "options": [
+      "36",
+      "42",
+      "48",
+      "49"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tích của 6 và 7 là bao nhiêu.\nDấu hiệu nhận biết: phép nhân trong bảng nhân 6.\nCách nghĩ: 6 × 7 nghĩa là 6 được lấy 7 lần. Con đếm thêm 6 bắt đầu từ 6, đếm đủ 7 lần. Hoặc nhớ 6 × 6 rồi cộng thêm một lần 6 nữa.\nTự kiểm tra: lấy kết quả chia cho 6 phải được 7."
+    },
+    {
+     "id": "t2-q2",
+     "q": "7 × 8 = ?",
+     "options": [
+      "48",
+      "54",
+      "63",
+      "56"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tích của 7 và 8 là bao nhiêu.\nDấu hiệu nhận biết: phép nhân trong bảng nhân 7.\nCách nghĩ: 7 × 8 nghĩa là 7 được lấy 8 lần. Con đếm thêm 7 bắt đầu từ 7, đếm đủ 8 lần. Hoặc nhớ 7 × 7 rồi cộng thêm một lần 7 nữa.\nTự kiểm tra: lấy kết quả chia cho 7 phải được 8."
+    },
+    {
+     "id": "t2-q3",
+     "q": "8 × 9 = ?",
+     "options": [
+      "72",
+      "81",
+      "64",
+      "63"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tích của 8 và 9 là bao nhiêu.\nDấu hiệu nhận biết: phép nhân trong bảng nhân 8.\nCách nghĩ: 8 × 9 nghĩa là 8 được lấy 9 lần. Con đếm thêm 8 bắt đầu từ 8, đếm đủ 9 lần. Hoặc nhớ 8 × 8 rồi cộng thêm một lần 8 nữa.\nTự kiểm tra: lấy kết quả chia cho 8 phải được 9."
+    },
+    {
+     "id": "t2-q4",
+     "q": "9 × 6 = ?",
+     "options": [
+      "45",
+      "56",
+      "54",
+      "63"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tích của 9 và 6 là bao nhiêu.\nDấu hiệu nhận biết: phép nhân trong bảng nhân 9.\nCách nghĩ: 9 × 6 nghĩa là 9 được lấy 6 lần. Con đếm thêm 9 bắt đầu từ 9, đếm đủ 6 lần. Hoặc nhớ 9 × 5 rồi cộng thêm một lần 9 nữa.\nTự kiểm tra: lấy kết quả chia cho 9 phải được 6."
+    },
+    {
+     "id": "t2-q5",
+     "q": "6 × 8 = ?",
+     "options": [
+      "42",
+      "46",
+      "54",
+      "48"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tích của 6 và 8 là bao nhiêu.\nDấu hiệu nhận biết: phép nhân trong bảng nhân 6.\nCách nghĩ: 6 × 8 nghĩa là 6 được lấy 8 lần. Con đếm thêm 6 bắt đầu từ 6, đếm đủ 8 lần. Hoặc nhớ 6 × 7 rồi cộng thêm một lần 6 nữa.\nTự kiểm tra: lấy kết quả chia cho 6 phải được 8."
+    },
+    {
+     "id": "t2-q6",
+     "q": "7 × 7 = ?",
+     "options": [
+      "42",
+      "56",
+      "49",
+      "47"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tích của 7 và 7.\nDấu hiệu nhận biết: phép nhân trong bảng nhân 7.\nCách nghĩ: đếm thêm 7 bắt đầu từ 7, đếm đủ 7 lần. Hoặc nhớ 7 × 6 rồi cộng thêm một lần 7.\nTự kiểm tra: lấy kết quả chia cho 7 phải được 7."
+    },
+    {
+     "id": "t2-q7",
+     "q": "9 × 9 = ?",
+     "options": [
+      "81",
+      "72",
+      "90",
+      "18"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tích của 9 và 9.\nDấu hiệu nhận biết: phép nhân trong bảng nhân 9.\nCách nghĩ: nhớ 9 × 10 = 90, vậy 9 × 9 ít hơn 90 đúng một lần 9. Hoặc nhớ 9 × 8 rồi cộng thêm 9.\nTự kiểm tra: lấy kết quả chia cho 9 phải được 9."
+    },
+    {
+     "id": "t2-q8",
+     "q": "54 : 6 = ?",
+     "options": [
+      "8",
+      "9",
+      "7",
+      "6"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? 54 chia cho 6 được mấy.\nDấu hiệu nhận biết: phép chia là phép tính ngược của phép nhân (bảng chia 6).\nCách nghĩ: con tự hỏi: \"6 nhân với mấy thì bằng 54?\". Đếm thêm 6 bắt đầu từ 6 cho tới khi được 54, xem con đã đếm mấy lần.\nTự kiểm tra: lấy thương nhân với 6 phải bằng đúng 54."
+    },
+    {
+     "id": "t2-q9",
+     "q": "63 : 7 = ?",
+     "options": [
+      "7",
+      "8",
+      "6",
+      "9"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? 63 chia cho 7 được mấy.\nDấu hiệu nhận biết: phép chia là phép tính ngược của phép nhân (bảng chia 7).\nCách nghĩ: con tự hỏi: \"7 nhân với mấy thì bằng 63?\". Đếm thêm 7 bắt đầu từ 7 cho tới khi được 63, xem con đã đếm mấy lần.\nTự kiểm tra: lấy thương nhân với 7 phải bằng đúng 63."
+    },
+    {
+     "id": "t2-q10",
+     "q": "56 : 8 = ?",
+     "options": [
+      "6",
+      "9",
+      "8",
+      "7"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? 56 chia cho 8 được mấy.\nDấu hiệu nhận biết: phép chia là phép tính ngược của phép nhân (bảng chia 8).\nCách nghĩ: con tự hỏi: \"8 nhân với mấy thì bằng 56?\". Đếm thêm 8 bắt đầu từ 8 cho tới khi được 56, xem con đã đếm mấy lần.\nTự kiểm tra: lấy thương nhân với 8 phải bằng đúng 56."
+    },
+    {
+     "id": "t2-q11",
+     "q": "72 : 9 = ?",
+     "options": [
+      "7",
+      "9",
+      "8",
+      "6"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? 72 chia cho 9 được mấy.\nDấu hiệu nhận biết: phép chia là phép tính ngược của phép nhân (bảng chia 9).\nCách nghĩ: con tự hỏi: \"9 nhân với mấy thì bằng 72?\". Đếm thêm 9 bắt đầu từ 9 cho tới khi được 72, xem con đã đếm mấy lần.\nTự kiểm tra: lấy thương nhân với 9 phải bằng đúng 72."
+    },
+    {
+     "id": "t2-q12",
+     "q": "42 : 6 = ?",
+     "options": [
+      "7",
+      "6",
+      "8",
+      "36"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? 42 chia cho 6 được mấy.\nDấu hiệu nhận biết: phép chia là phép tính ngược của phép nhân (bảng chia 6).\nCách nghĩ: con tự hỏi: \"6 nhân với mấy thì bằng 42?\". Đếm thêm 6 bắt đầu từ 6 cho tới khi được 42, xem con đã đếm mấy lần.\nTự kiểm tra: lấy thương nhân với 6 phải bằng đúng 42."
+    },
+    {
+     "id": "t2-q13",
+     "q": "64 : 8 = ?",
+     "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Kết quả phép chia 64 cho số chia trong đề.\nDấu hiệu nhận biết: phép chia là phép tính ngược của phép nhân.\nCách nghĩ: con tự hỏi: \"số chia nhân với mấy thì bằng 64?\". Thử lần lượt các phép nhân trong bảng nhân của số chia cho tới khi được 64.\nTự kiểm tra: lấy thương nhân với số chia phải bằng đúng 64."
+    },
+    {
+     "id": "t2-q14",
+     "q": "45 : 9 = ?",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "36"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? 45 chia cho 9 được mấy.\nDấu hiệu nhận biết: phép chia là phép tính ngược của phép nhân (bảng chia 9).\nCách nghĩ: con tự hỏi: \"9 nhân với mấy thì bằng 45?\". Đếm thêm 9 bắt đầu từ 9 cho tới khi được 45, xem con đã đếm mấy lần.\nTự kiểm tra: lấy thương nhân với 9 phải bằng đúng 45."
+    },
+    {
+     "id": "t2-q15",
+     "q": "Tìm x, biết: x × 7 = 35",
+     "options": [
+      "42",
+      "28",
+      "5",
+      "6"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm x, biết x nhân 7 được 35.\nDấu hiệu nhận biết: x là một thừa số, 35 là tích.\nCách nghĩ: muốn tìm một thừa số, con lấy tích làm phép tính gì với thừa số kia? Ví dụ: x × 3 = 12 thì x = 12 : 3 = 4.\nTự kiểm tra: thay số con tìm được vào chỗ x, nhân với 7 phải ra 35."
+    },
+    {
+     "id": "t2-q16",
+     "q": "Tìm x, biết: x × 6 = 48",
+     "options": [
+      "8",
+      "42",
+      "54",
+      "7"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm x, biết x nhân 6 được 48.\nDấu hiệu nhận biết: x là một thừa số, 48 là tích.\nCách nghĩ: muốn tìm một thừa số, con lấy tích làm phép tính gì với thừa số kia? Ví dụ: x × 2 = 10 thì x = 10 : 2 = 5.\nTự kiểm tra: thay số con tìm được vào chỗ x, nhân với 6 phải ra 48."
+    },
+    {
+     "id": "t2-q17",
+     "q": "Tìm x, biết: x : 8 = 6",
+     "options": [
+      "14",
+      "2",
+      "48",
+      "42"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm x, biết x chia 8 được 6.\nDấu hiệu nhận biết: x là số bị chia, 8 là số chia, 6 là thương.\nCách nghĩ: muốn tìm số bị chia, con lấy thương làm phép tính gì với số chia? Ví dụ: x : 2 = 5 thì x = 5 × 2 = 10.\nTự kiểm tra: lấy số con tìm được chia cho 8 phải được 6."
+    },
+    {
+     "id": "t2-q18",
+     "q": "Tìm x, biết: 63 : x = 9",
+     "options": [
+      "7",
+      "54",
+      "72",
+      "8"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm x, biết 63 chia x được 9.\nDấu hiệu nhận biết: x là số chia, 63 là số bị chia, 9 là thương.\nCách nghĩ: muốn tìm số chia, con lấy số bị chia làm phép tính gì với thương? Ví dụ: 20 : x = 4 thì x = 20 : 4 = 5.\nTự kiểm tra: lấy 63 chia cho số con tìm được phải ra 9."
+    },
+    {
+     "id": "t2-q19",
+     "q": "Tìm x, biết: x : 9 = 4",
+     "options": [
+      "13",
+      "5",
+      "32",
+      "36"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm x, biết x chia 9 được 4.\nDấu hiệu nhận biết: x là số bị chia, 9 là số chia, 4 là thương.\nCách nghĩ: muốn tìm số bị chia, con lấy thương làm phép tính gì với số chia? Ví dụ: x : 3 = 5 thì x = 5 × 3 = 15.\nTự kiểm tra: lấy số con tìm được chia cho 9 phải được 4."
+    },
+    {
+     "id": "t2-q20",
+     "q": "Muốn tìm thừa số chưa biết, ta làm thế nào?",
+     "options": [
+      "Lấy tích nhân với thừa số kia",
+      "Lấy thừa số kia chia cho tích",
+      "Lấy tích trừ đi thừa số kia",
+      "Lấy tích chia cho thừa số kia"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Quy tắc tìm thừa số chưa biết.\nDấu hiệu nhận biết: thừa số × thừa số = tích.\nCách nghĩ: thử với 3 × 4 = 12: nếu che số 4 đi, chỉ biết 12 và 3, con làm phép tính gì để tìm lại 4? Nói phép tính đó bằng tên các thành phần (tích, thừa số).\nTự kiểm tra: thử quy tắc con chọn với 2 × 5 = 10 xem có tìm lại được số 5 không."
+    },
+    {
+     "id": "t2-q21",
+     "q": "Muốn tìm số bị chia, ta làm thế nào?",
+     "options": [
+      "Lấy thương chia cho số chia",
+      "Lấy số chia trừ đi thương",
+      "Lấy thương cộng với số chia",
+      "Lấy thương nhân với số chia"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Quy tắc tìm số bị chia.\nDấu hiệu nhận biết: số bị chia : số chia = thương.\nCách nghĩ: thử với 12 : 3 = 4: nếu che số 12 đi, chỉ biết 3 và 4, con làm phép tính gì để tìm lại 12? Nói phép tính đó bằng tên các thành phần (thương, số chia).\nTự kiểm tra: thử quy tắc con chọn với 10 : 2 = 5 xem có tìm lại được số 10 không."
+    },
+    {
+     "id": "t2-q22",
+     "q": "1/3 của 18 quả cam là bao nhiêu quả?",
+     "figure": {
+      "type": "groups",
+      "count": 3,
+      "each": "?",
+      "icon": "🍊",
+      "caption": "18 quả cam chia thành 3 phần bằng nhau, lấy 1 phần"
+     },
+     "options": [
+      "6 quả",
+      "15 quả",
+      "9 quả",
+      "54 quả"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? 1/3 của 18 quả cam là bao nhiêu quả.\nDấu hiệu nhận biết: \"1/3 của\" -> chia thành 3 phần bằng nhau, lấy 1 phần.\nCách nghĩ: muốn tìm 1/3 của một số, con chia số đó cho mấy? Ví dụ: 1/2 của 10 cái kẹo là 10 : 2 = 5 cái.\nTự kiểm tra: lấy kết quả nhân với 3 phải ra 18."
+    },
+    {
+     "id": "t2-q23",
+     "q": "1/6 của 42 kg là:",
+     "options": [
+      "36 kg",
+      "6 kg",
+      "7 kg",
+      "48 kg"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? 1/6 của 42 kg là bao nhiêu ki-lô-gam.\nDấu hiệu nhận biết: \"1/6 của\" -> chia thành 6 phần bằng nhau, lấy 1 phần.\nCách nghĩ: muốn tìm 1/6 của một số, con chia số đó cho mấy? Ví dụ: 1/4 của 12 kg là 12 : 4 = 3 kg.\nTự kiểm tra: lấy kết quả nhân với 6 phải ra 42."
+    },
+    {
+     "id": "t2-q24",
+     "q": "1/9 của 81 l là:",
+     "options": [
+      "8 l",
+      "9 l",
+      "72 l",
+      "90 l"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? 1/9 của 81 lít là bao nhiêu lít.\nDấu hiệu nhận biết: \"1/9 của\" -> chia thành 9 phần bằng nhau, lấy 1 phần.\nCách nghĩ: muốn tìm 1/9 của một số, con chia số đó cho mấy? Ví dụ: 1/5 của 20 lít là 20 : 5 = 4 lít.\nTự kiểm tra: lấy kết quả nhân với 9 phải ra 81."
+    },
+    {
+     "id": "t2-q25",
+     "q": "Một hình vuông được chia thành 4 phần bằng nhau, tô màu 1 phần. Phần đã tô màu là:",
+     "figure": {
+      "type": "fraction",
+      "parts": 4,
+      "shaded": 1,
+      "style": "bar",
+      "caption": "Chia thành 4 phần bằng nhau, tô màu 1 phần"
+     },
+     "options": [
+      "1/3 hình vuông",
+      "1/2 hình vuông",
+      "1/5 hình vuông",
+      "1/4 hình vuông"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Phần đã tô màu là một phần mấy của hình.\nDấu hiệu nhận biết: hình được chia thành các phần bằng nhau và tô 1 phần.\nCách nghĩ: hình được chia thành mấy phần bằng nhau? Tô mấy phần? Số phần bằng nhau viết dưới gạch ngang. Ví dụ: chia 3 phần bằng nhau, tô 1 phần thì đã tô 1/3 hình.\nTự kiểm tra: đếm lại số ô trên hình xem có khớp với số ở dưới gạch ngang không."
+    },
+    {
+     "id": "t2-q26",
+     "q": "1/7 của 56 phút là:",
+     "options": [
+      "8 phút",
+      "7 phút",
+      "49 phút",
+      "63 phút"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? 1/7 của 56 phút là bao nhiêu phút.\nDấu hiệu nhận biết: \"1/7 của\" -> chia thành 7 phần bằng nhau, lấy 1 phần.\nCách nghĩ: muốn tìm 1/7 của một số, con chia số đó cho mấy? Ví dụ: 1/5 của 20 phút là 20 : 5 = 4 phút.\nTự kiểm tra: lấy kết quả nhân với 7 phải ra 56."
+    },
+    {
+     "id": "t2-q27",
+     "q": "Mỗi túi có 7 quả táo. Hỏi 3 túi như thế có bao nhiêu quả táo?",
+     "figure": {
+      "type": "groups",
+      "count": 3,
+      "each": 7,
+      "icon": "🍎",
+      "caption": "3 túi, mỗi túi 7 quả táo. Tất cả ? quả"
+     },
+     "options": [
+      "10 quả",
+      "18 quả",
+      "24 quả",
+      "21 quả"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? 3 túi có tất cả bao nhiêu quả táo.\nDấu hiệu nhận biết: \"mỗi túi ... 3 túi như thế\" -> nhiều nhóm bằng nhau -> phép nhân.\nCách nghĩ: mỗi túi có mấy quả? Có mấy túi? Ví dụ: 2 túi, mỗi túi 5 quả thì có 5 × 2 = 10 quả. Chú ý không cộng số quả với số túi.\nTự kiểm tra: đếm số táo trên hình, hoặc cộng 7 thêm 3 lần."
+    },
+    {
+     "id": "t2-q28",
+     "q": "Lớp có 54 học sinh chia đều thành 9 nhóm. Hỏi mỗi nhóm có bao nhiêu học sinh?",
+     "figure": {
+      "type": "groups",
+      "count": 9,
+      "each": "?",
+      "icon": "🧒",
+      "caption": "54 học sinh chia đều thành 9 nhóm. Mỗi nhóm ? bạn"
+     },
+     "options": [
+      "5 học sinh",
+      "6 học sinh",
+      "7 học sinh",
+      "45 học sinh"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Mỗi nhóm có bao nhiêu học sinh.\nDấu hiệu nhận biết: \"chia đều thành 9 nhóm\" -> phép chia.\nCách nghĩ: có tất cả bao nhiêu học sinh? Chia đều cho mấy nhóm? Ví dụ: 12 bạn chia đều 3 nhóm thì mỗi nhóm 12 : 3 = 4 bạn.\nTự kiểm tra: lấy số học sinh mỗi nhóm nhân với 9 phải ra 54."
+    },
+    {
+     "id": "t2-q29",
+     "q": "Một tuần lễ có 7 ngày. Hỏi 3 tuần lễ có bao nhiêu ngày?",
+     "figure": {
+      "type": "groups",
+      "count": 3,
+      "each": 7,
+      "icon": "☀️",
+      "caption": "3 tuần lễ, mỗi tuần 7 ngày. Tất cả ? ngày"
+     },
+     "options": [
+      "10 ngày",
+      "18 ngày",
+      "21 ngày",
+      "24 ngày"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? 3 tuần lễ có bao nhiêu ngày.\nDấu hiệu nhận biết: mỗi tuần có 7 ngày, có 3 tuần -> nhiều nhóm bằng nhau -> phép nhân.\nCách nghĩ: một tuần có mấy ngày? Có mấy tuần? Ví dụ: 2 tuần có 7 × 2 = 14 ngày. Chú ý không cộng 7 với 3.\nTự kiểm tra: cộng 7 thêm 3 lần xem có ra cùng kết quả không."
+    },
+    {
+     "id": "t2-q30",
+     "q": "Sợi dây dài 48 m. Người ta cắt đi 1/8 sợi dây. Đoạn dây cắt đi dài bao nhiêu mét?",
+     "figure": {
+      "type": "fraction",
+      "parts": 8,
+      "shaded": 1,
+      "style": "bar",
+      "caption": "Sợi dây 48 m chia 8 phần bằng nhau, cắt đi 1 phần"
+     },
+     "options": [
+      "6 m",
+      "8 m",
+      "40 m",
+      "5 m"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đoạn dây cắt đi dài bao nhiêu mét.\nDấu hiệu nhận biết: \"cắt đi 1/8 sợi dây\" -> tìm 1/8 của 48 m.\nCách nghĩ: muốn tìm 1/8 của một số, con chia số đó cho mấy? Ví dụ: 1/4 của 20 m là 20 : 4 = 5 m.\nTự kiểm tra: lấy kết quả nhân với 8 phải ra 48."
+    },
+    {
+     "id": "t2-q31",
+     "q": "Tính: 7 × 6 + 18 = ?",
+     "options": [
+      "50",
+      "66",
+      "60",
+      "58"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Giá trị của 7 × 6 + 18.\nDấu hiệu nhận biết: biểu thức có cả nhân và cộng -> làm phép nhân trước, cộng sau.\nCách nghĩ: bước 1: 7 × 6 bằng bao nhiêu? Bước 2: lấy kết quả đó cộng với 18. Ví dụ: 2 × 3 + 4 = 6 + 4 = 10.\nTự kiểm tra: con đã làm phép nhân trước chưa? Nếu cộng trước (6 + 18) sẽ ra kết quả sai."
+    },
+    {
+     "id": "t2-q32",
+     "q": "Dấu thích hợp điền vào chỗ chấm: 8 × 5 ... 6 × 7",
+     "options": [
+      ">",
+      "không điền được dấu nào",
+      "=",
+      "<"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? So sánh 8 × 5 và 6 × 7.\nDấu hiệu nhận biết: hai vế đều là phép nhân -> tính từng vế rồi mới so sánh.\nCách nghĩ: vế trái 8 × 5 bằng bao nhiêu? Vế phải 6 × 7 bằng bao nhiêu? Số nào lớn hơn? Miệng dấu mở về phía số lớn hơn.\nTự kiểm tra: đọc lại cả câu với dấu con chọn xem có đúng không."
+    },
+    {
+     "id": "t2-q33",
+     "q": "Có 18 cái kẹo, mẹ cho Lan 1/9 số kẹo. Hỏi Lan được bao nhiêu cái kẹo?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👩",
+        "items": [
+         {
+          "icon": "🍬",
+          "count": 18
+         }
+        ],
+        "caption": "Mẹ có 18 cái kẹo"
+       },
+       {
+        "who": "👩",
+        "to": "👧",
+        "items": [
+         {
+          "icon": "🍬",
+          "count": "?"
+         }
+        ],
+        "caption": "Mẹ cho Lan 1/9 số kẹo"
+       },
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "🍬",
+          "count": "?"
+         }
+        ],
+        "caption": "Lan được ? cái kẹo"
+       }
+      ]
+     },
+     "options": [
+      "3 cái",
+      "2 cái",
+      "9 cái",
+      "27 cái"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lan được bao nhiêu cái kẹo.\nDấu hiệu nhận biết: \"1/9 số kẹo\" -> chia 18 cái kẹo thành 9 phần bằng nhau, lấy 1 phần.\nCách nghĩ: muốn tìm 1/9 của một số, con chia số đó cho mấy? Ví dụ: 1/3 của 12 cái kẹo là 12 : 3 = 4 cái.\nTự kiểm tra: lấy số kẹo của Lan nhân với 9 phải ra 18."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Làm quen với hình phẳng, hình khối",
+   "theory": {
+    "intro": "Bài này giúp con nhận biết điểm ở giữa, trung điểm của đoạn thẳng, hình tròn (tâm, bán kính, đường kính), góc vuông, hình tam giác, tứ giác, hình chữ nhật, hình vuông và khối lập phương, khối hộp chữ nhật.",
+    "sections": [
+     {
+      "heading": "1. Điểm ở giữa, trung điểm của đoạn thẳng",
+      "content": "Ba điểm A, O, B cùng nằm trên một đường thẳng (thẳng hàng), O nằm giữa A và B thì O là điểm ở giữa hai điểm A và B.\nNếu M là điểm ở giữa A và B và MA = MB thì M là trung điểm của đoạn thẳng AB.\nTrung điểm chia đoạn thẳng thành hai đoạn dài bằng nhau, mỗi đoạn dài bằng một nửa đoạn thẳng.",
+      "examples": [
+       "AB = 10 cm, M là trung điểm của AB thì AM = MB = 10 : 2 = 5 (cm).",
+       "I là trung điểm của CD, CI = 7 cm thì CD = 7 × 2 = 14 (cm)."
+      ]
+     },
+     {
+      "heading": "2. Hình tròn: tâm, bán kính, đường kính",
+      "content": "Dùng com-pa để vẽ hình tròn. Đầu nhọn com-pa đặt ở tâm.\nTâm O là điểm chính giữa hình tròn.\nBán kính là đoạn thẳng nối tâm với một điểm trên đường tròn. Các bán kính dài bằng nhau.\nĐường kính là đoạn thẳng đi qua tâm, hai đầu nằm trên đường tròn. Tâm là trung điểm của đường kính.\nĐường kính dài gấp 2 lần bán kính.",
+      "figure": {
+       "type": "shape",
+       "shape": "circle",
+       "labels": [
+        "bán kính"
+       ],
+       "caption": "Hình tròn tâm O và một bán kính"
+      },
+      "examples": [
+       "Bán kính 3 cm thì đường kính 3 × 2 = 6 (cm).",
+       "Đường kính 10 cm thì bán kính 10 : 2 = 5 (cm)."
+      ]
+     },
+     {
+      "heading": "3. Góc vuông, góc không vuông",
+      "content": "Góc được tạo bởi hai cạnh chung một đỉnh.\nDùng ê-ke để kiểm tra: đặt góc vuông của ê-ke trùng đỉnh và một cạnh của góc; nếu cạnh kia trùng với cạnh ê-ke thì đó là góc vuông, nếu không trùng thì là góc không vuông.\nVẽ góc vuông cũng dùng ê-ke.",
+      "examples": [
+       "Kim giờ và kim phút lúc 3 giờ đúng tạo thành một góc vuông.",
+       "Mỗi góc của tờ giấy hình chữ nhật là góc vuông."
+      ]
+     },
+     {
+      "heading": "4. Hình tam giác, tứ giác, hình chữ nhật, hình vuông",
+      "content": "Hình tam giác có 3 cạnh, 3 đỉnh, 3 góc.\nHình tứ giác có 4 cạnh, 4 đỉnh, 4 góc.\nHình chữ nhật có 4 góc vuông, 2 chiều dài bằng nhau và 2 chiều rộng bằng nhau.\nHình vuông có 4 góc vuông và 4 cạnh dài bằng nhau.\nVẽ hình vuông, hình chữ nhật trên giấy ô li: dùng thước và ê-ke để vẽ các góc vuông.",
+      "figure": {
+       "type": "shape",
+       "shape": "rect",
+       "labels": [
+        "8 cm",
+        "",
+        "8 cm",
+        ""
+       ],
+       "caption": "Hình chữ nhật ABCD: AB = 8 cm thì CD = 8 cm"
+      },
+      "examples": [
+       "Hình chữ nhật ABCD có AB = 8 cm thì cạnh đối diện CD cũng dài 8 cm.",
+       "Hình vuông cạnh 6 cm thì cả 4 cạnh đều dài 6 cm."
+      ]
+     },
+     {
+      "heading": "5. Khối lập phương, khối hộp chữ nhật",
+      "content": "Khối lập phương có 8 đỉnh, 12 cạnh, 6 mặt; các mặt đều là hình vuông bằng nhau. Ví dụ: con xúc xắc.\nKhối hộp chữ nhật có 8 đỉnh, 12 cạnh, 6 mặt; các mặt là hình chữ nhật. Ví dụ: hộp sữa giấy, viên gạch, quyển sách.",
+      "examples": [
+       "Con xúc xắc có 6 mặt nên có 6 số chấm khác nhau từ 1 đến 6.",
+       "Bao diêm có dạng khối hộp chữ nhật."
+      ]
+     }
+    ],
+    "memorize": [
+     "Trung điểm M của AB: M nằm giữa A, B và MA = MB.",
+     "Đường kính = bán kính × 2; bán kính = đường kính : 2.",
+     "Dùng ê-ke để kiểm tra và vẽ góc vuông; dùng com-pa để vẽ đường tròn.",
+     "Hình chữ nhật: 4 góc vuông, 2 chiều dài bằng nhau, 2 chiều rộng bằng nhau.",
+     "Hình vuông: 4 góc vuông, 4 cạnh bằng nhau.",
+     "Khối lập phương và khối hộp chữ nhật đều có 8 đỉnh, 12 cạnh, 6 mặt."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t3-q1",
+     "q": "Đoạn thẳng AB dài 10 cm, M là trung điểm của AB. Đoạn AM dài:",
+     "options": [
+      "5 cm",
+      "10 cm",
+      "20 cm",
+      "4 cm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Độ dài đoạn AM khi M là trung điểm của AB.\nDấu hiệu nhận biết: \"trung điểm\" -> M chia AB thành hai đoạn dài bằng nhau.\nCách nghĩ: AB dài bao nhiêu? Chia thành 2 phần bằng nhau thì mỗi phần dài bao nhiêu? Ví dụ: đoạn dài 8 cm thì mỗi nửa dài 4 cm.\nTự kiểm tra: cộng AM với MB (bằng nhau) phải ra đúng độ dài AB."
+    },
+    {
+     "id": "t3-q2",
+     "q": "Điểm M là trung điểm của đoạn thẳng AB khi nào?",
+     "options": [
+      "M nằm ngoài đoạn thẳng AB",
+      "M trùng với điểm A",
+      "M nằm giữa A, B và MA = MB",
+      "M nằm giữa A và B nhưng MA dài hơn MB"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Khi nào một điểm được gọi là trung điểm của đoạn thẳng.\nDấu hiệu nhận biết: trung điểm phải thoả mãn hai điều cùng lúc.\nCách nghĩ: điều thứ nhất: M có phải nằm giữa A và B (thẳng hàng) không? Điều thứ hai: hai đoạn MA và MB như thế nào với nhau?\nTự kiểm tra: loại các câu chỉ nói một điều, hoặc nói hai đoạn không bằng nhau."
+    },
+    {
+     "id": "t3-q3",
+     "q": "Ba điểm A, O, B thẳng hàng, O nằm giữa A và B. Ta gọi O là:",
+     "options": [
+      "Tâm hình tròn",
+      "Điểm ở giữa hai điểm A và B",
+      "Đỉnh của góc vuông",
+      "Điểm nằm ngoài đoạn thẳng AB"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tên gọi của điểm O khi O nằm giữa A và B.\nDấu hiệu nhận biết: ba điểm thẳng hàng, O ở giữa, nhưng đề không nói OA = OB.\nCách nghĩ: muốn gọi là \"trung điểm\" thì cần thêm điều gì nữa? Đề có cho OA bằng OB không? Nếu chưa biết thì O chỉ được gọi là gì?\nTự kiểm tra: loại tên gọi cần thêm điều kiện mà đề không cho."
+    },
+    {
+     "id": "t3-q4",
+     "q": "I là trung điểm của đoạn thẳng CD, CI = 7 cm. Đoạn thẳng CD dài:",
+     "options": [
+      "7 cm",
+      "3 cm",
+      "21 cm",
+      "14 cm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Độ dài đoạn CD khi I là trung điểm và CI = 7 cm.\nDấu hiệu nhận biết: \"trung điểm\" -> CI và ID dài bằng nhau.\nCách nghĩ: CI dài bao nhiêu? ID dài bao nhiêu? CD gồm hai đoạn đó ghép lại. Ví dụ: mỗi nửa dài 3 cm thì cả đoạn dài 3 + 3 = 6 cm.\nTự kiểm tra: lấy độ dài CD chia đôi phải được 7 cm."
+    },
+    {
+     "id": "t3-q5",
+     "q": "Hình tròn tâm O có bán kính 3 cm. Đường kính của hình tròn đó dài:",
+     "figure": {
+      "type": "shape",
+      "shape": "circle",
+      "labels": [
+       "3 cm"
+      ],
+      "caption": "Hình tròn tâm O, bán kính 3 cm. Đường kính = ?"
+     },
+     "options": [
+      "3 cm",
+      "9 cm",
+      "6 cm",
+      "5 cm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đường kính của hình tròn có bán kính 3 cm.\nDấu hiệu nhận biết: đường kính dài gấp 2 lần bán kính.\nCách nghĩ: đường kính gồm mấy bán kính nối liền nhau qua tâm? Ví dụ: bán kính 2 cm thì đường kính 2 × 2 = 4 cm.\nTự kiểm tra: lấy đường kính chia đôi phải ra đúng bán kính 3 cm."
+    },
+    {
+     "id": "t3-q6",
+     "q": "Hình tròn có đường kính 10 cm. Bán kính của hình tròn đó dài:",
+     "figure": {
+      "type": "shape",
+      "shape": "circle",
+      "labels": [
+       "?"
+      ],
+      "caption": "Đường kính 10 cm. Bán kính = ?"
+     },
+     "options": [
+      "20 cm",
+      "5 cm",
+      "10 cm",
+      "15 cm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Bán kính của hình tròn có đường kính 10 cm.\nDấu hiệu nhận biết: bán kính bằng một nửa đường kính.\nCách nghĩ: đường kính chia đôi thì được mấy bán kính? Ví dụ: đường kính 8 cm thì bán kính 8 : 2 = 4 cm.\nTự kiểm tra: lấy bán kính nhân 2 phải ra đúng đường kính 10 cm."
+    },
+    {
+     "id": "t3-q7",
+     "q": "Đoạn thẳng nối tâm với một điểm nằm trên đường tròn gọi là:",
+     "options": [
+      "Đường kính",
+      "Đường gấp khúc",
+      "Cạnh",
+      "Bán kính"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tên của đoạn thẳng nối tâm với một điểm trên đường tròn.\nDấu hiệu nhận biết: đoạn thẳng có một đầu ở tâm, một đầu trên đường tròn.\nCách nghĩ: nhớ lại: đoạn đi xuyên qua tâm, hai đầu nằm trên đường tròn gọi là gì? Còn đoạn chỉ đi từ tâm ra tới đường tròn (bằng một nửa đoạn kia) gọi là gì?\nTự kiểm tra: đoạn này không đi qua hết hình tròn, chỉ dài một nửa đoạn đi qua tâm."
+    },
+    {
+     "id": "t3-q8",
+     "q": "Đoạn thẳng đi qua tâm và có hai đầu nằm trên đường tròn gọi là:",
+     "options": [
+      "Bán kính",
+      "Tâm",
+      "Góc vuông",
+      "Đường kính"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tên của đoạn thẳng đi qua tâm, hai đầu nằm trên đường tròn.\nDấu hiệu nhận biết: đoạn thẳng đi xuyên qua tâm, cắt hình tròn làm hai nửa.\nCách nghĩ: đoạn đi từ tâm ra đường tròn gọi là gì? Đoạn dài gấp đôi đoạn đó, đi qua tâm, gọi là gì?\nTự kiểm tra: đoạn này có tâm nằm chính giữa, hai đầu đều chạm đường tròn."
+    },
+    {
+     "id": "t3-q9",
+     "q": "Trong một hình tròn, các bán kính:",
+     "options": [
+      "Dài khác nhau",
+      "Dài gấp 2 lần đường kính",
+      "Dài bằng đường kính",
+      "Dài bằng nhau"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Các bán kính trong một hình tròn có đặc điểm gì.\nDấu hiệu nhận biết: mọi bán kính đều đi từ tâm tới đường tròn.\nCách nghĩ: khi vẽ bằng com-pa, khẩu độ com-pa có thay đổi không? Vậy khoảng cách từ tâm tới mọi điểm trên đường tròn như thế nào?\nTự kiểm tra: thử đo hai bán kính bất kì trên một hình tròn con vẽ."
+    },
+    {
+     "id": "t3-q10",
+     "q": "Để kiểm tra một góc có phải góc vuông hay không, ta dùng:",
+     "options": [
+      "Com-pa",
+      "Ê-ke",
+      "Cân",
+      "Nhiệt kế"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Dụng cụ kiểm tra góc vuông.\nDấu hiệu nhận biết: cần một dụng cụ có sẵn một góc vuông chuẩn.\nCách nghĩ: trong bộ đồ dùng học toán, dụng cụ nào có hình tam giác và có một góc vuông? Ta đặt góc vuông của nó trùng với góc cần kiểm tra.\nTự kiểm tra: thước thẳng chỉ để đo độ dài, com-pa để vẽ hình tròn – loại các dụng cụ đó."
+    },
+    {
+     "id": "t3-q11",
+     "q": "Dụng cụ dùng để vẽ đường tròn là:",
+     "options": [
+      "Thước kẻ",
+      "Ê-ke",
+      "Com-pa",
+      "Bình chia độ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Dụng cụ dùng để vẽ đường tròn.\nDấu hiệu nhận biết: cần dụng cụ có một đầu nhọn đặt ở tâm và một đầu cắm bút chì quay vòng.\nCách nghĩ: dụng cụ nào có hai chân, một chân giữ cố định ở tâm, một chân quay tròn?\nTự kiểm tra: thước và ê-ke dùng để kẻ đường thẳng và góc vuông – loại đi."
+    },
+    {
+     "id": "t3-q12",
+     "q": "Hình chữ nhật có mấy góc vuông?",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "caption": "Hình chữ nhật"
+     },
+     "options": [
+      "2 góc",
+      "3 góc",
+      "4 góc",
+      "0 góc"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hình chữ nhật có mấy góc vuông.\nDấu hiệu nhận biết: nhớ đặc điểm của hình chữ nhật.\nCách nghĩ: hình chữ nhật có mấy góc tất cả? Dùng ê-ke kiểm tra từng góc thì có góc nào không vuông không? Nhìn hình minh hoạ và đếm.\nTự kiểm tra: đếm lại số góc ở các đỉnh của hình."
+    },
+    {
+     "id": "t3-q13",
+     "q": "Hình tam giác có mấy cạnh?",
+     "figure": {
+      "type": "shape",
+      "shape": "triangle",
+      "caption": "Hình tam giác"
+     },
+     "options": [
+      "3 cạnh",
+      "4 cạnh",
+      "2 cạnh",
+      "5 cạnh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hình tam giác có mấy cạnh.\nDấu hiệu nhận biết: chữ \"tam\" có nghĩa là ba.\nCách nghĩ: nhìn hình tam giác, con đếm số đoạn thẳng bao quanh hình.\nTự kiểm tra: số cạnh bằng số đỉnh của hình."
+    },
+    {
+     "id": "t3-q14",
+     "q": "Hình tứ giác có mấy đỉnh?",
+     "figure": {
+      "type": "shape",
+      "shape": "trapezoid",
+      "caption": "Hình tứ giác"
+     },
+     "options": [
+      "3 đỉnh",
+      "6 đỉnh",
+      "5 đỉnh",
+      "4 đỉnh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hình tứ giác có mấy đỉnh.\nDấu hiệu nhận biết: chữ \"tứ\" có nghĩa là bốn.\nCách nghĩ: nhìn hình, con đếm số điểm góc nơi hai cạnh gặp nhau.\nTự kiểm tra: số đỉnh của một hình bằng số cạnh của hình đó."
+    },
+    {
+     "id": "t3-q15",
+     "q": "Hình vuông có đặc điểm nào sau đây?",
+     "options": [
+      "4 góc vuông, 2 cạnh dài và 2 cạnh ngắn",
+      "3 góc vuông, 4 cạnh dài bằng nhau",
+      "4 góc không vuông, 4 cạnh dài bằng nhau",
+      "4 góc vuông, 4 cạnh dài bằng nhau"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đặc điểm của hình vuông.\nDấu hiệu nhận biết: hình vuông có điều kiện về góc và về cạnh.\nCách nghĩ: hình vuông có mấy góc vuông? Các cạnh của hình vuông có dài bằng nhau không, hay chỉ hai cặp đối diện bằng nhau?\nTự kiểm tra: loại câu nói về hình chữ nhật (chỉ hai cặp cạnh bằng nhau) hoặc câu có ít góc vuông hơn."
+    },
+    {
+     "id": "t3-q16",
+     "q": "Hình chữ nhật có đặc điểm nào sau đây?",
+     "options": [
+      "4 góc vuông, 2 chiều dài bằng nhau, 2 chiều rộng bằng nhau",
+      "4 cạnh bằng nhau, không có góc vuông",
+      "3 cạnh và 3 góc",
+      "2 góc vuông và 2 góc không vuông"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đặc điểm của hình chữ nhật.\nDấu hiệu nhận biết: hình chữ nhật có điều kiện về góc và về cạnh.\nCách nghĩ: hình chữ nhật có mấy góc vuông? Hai chiều dài có bằng nhau không? Hai chiều rộng có bằng nhau không? Cả bốn cạnh có bằng nhau không?\nTự kiểm tra: câu nói \"4 cạnh bằng nhau\" là của hình vuông – loại đi."
+    },
+    {
+     "id": "t3-q17",
+     "q": "Hình chữ nhật ABCD có AB = 8 cm, BC = 5 cm. Cạnh CD dài:",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "labels": [
+       "?",
+       "5 cm",
+       "8 cm",
+       ""
+      ],
+      "caption": "Hình chữ nhật ABCD: AB = 8 cm, BC = 5 cm, CD = ?"
+     },
+     "options": [
+      "5 cm",
+      "8 cm",
+      "13 cm",
+      "3 cm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Độ dài cạnh CD của hình chữ nhật ABCD.\nDấu hiệu nhận biết: trong hình chữ nhật, hai cạnh đối diện dài bằng nhau.\nCách nghĩ: trên hình, cạnh CD nằm đối diện với cạnh nào? Cạnh đó đề cho dài bao nhiêu?\nTự kiểm tra: BC là chiều rộng, không đối diện với CD – đừng nhầm."
+    },
+    {
+     "id": "t3-q18",
+     "q": "Hình vuông MNPQ có cạnh MN = 6 cm. Cạnh PQ dài:",
+     "figure": {
+      "type": "shape",
+      "shape": "square",
+      "labels": [
+       "?",
+       "",
+       "6 cm",
+       ""
+      ],
+      "caption": "Hình vuông MNPQ: MN = 6 cm, PQ = ?"
+     },
+     "options": [
+      "6 cm",
+      "12 cm",
+      "24 cm",
+      "3 cm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Độ dài cạnh PQ của hình vuông MNPQ.\nDấu hiệu nhận biết: hình vuông có bốn cạnh dài bằng nhau.\nCách nghĩ: đề cho cạnh nào dài bao nhiêu? Các cạnh khác của hình vuông so với cạnh đó như thế nào?\nTự kiểm tra: cả bốn cạnh MN, NP, PQ, QM phải dài như nhau."
+    },
+    {
+     "id": "t3-q19",
+     "q": "Khối lập phương có mấy mặt?",
+     "options": [
+      "4 mặt",
+      "12 mặt",
+      "8 mặt",
+      "6 mặt"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Khối lập phương có mấy mặt.\nDấu hiệu nhận biết: mặt là các hình vuông bao quanh khối.\nCách nghĩ: cầm con xúc xắc: có mặt trên, mặt dưới, và mấy mặt xung quanh? Cộng lại.\nTự kiểm tra: con xúc xắc có các số chấm từ 1 đến số lớn nhất – số mặt bằng số lớn nhất đó."
+    },
+    {
+     "id": "t3-q20",
+     "q": "Khối lập phương có mấy đỉnh?",
+     "options": [
+      "12 đỉnh",
+      "6 đỉnh",
+      "4 đỉnh",
+      "8 đỉnh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Khối lập phương có mấy đỉnh.\nDấu hiệu nhận biết: đỉnh là các góc nhọn của khối.\nCách nghĩ: mặt trên có mấy đỉnh? Mặt dưới có mấy đỉnh? Cộng lại.\nTự kiểm tra: đếm lại các góc trên con xúc xắc."
+    },
+    {
+     "id": "t3-q21",
+     "q": "Khối lập phương có mấy cạnh?",
+     "options": [
+      "8 cạnh",
+      "6 cạnh",
+      "12 cạnh",
+      "4 cạnh"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Khối lập phương có mấy cạnh.\nDấu hiệu nhận biết: cạnh là các đường thẳng nơi hai mặt gặp nhau.\nCách nghĩ: mặt trên có mấy cạnh? Mặt dưới có mấy cạnh? Còn mấy cạnh đứng nối mặt trên với mặt dưới? Cộng tất cả lại.\nTự kiểm tra: đếm lại từng nhóm cạnh trên một hộp giấy hình lập phương."
+    },
+    {
+     "id": "t3-q22",
+     "q": "Khối hộp chữ nhật có mấy mặt?",
+     "options": [
+      "4 mặt",
+      "8 mặt",
+      "6 mặt",
+      "12 mặt"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Khối hộp chữ nhật có mấy mặt.\nDấu hiệu nhận biết: khối hộp chữ nhật giống một hộp sữa giấy.\nCách nghĩ: hộp có mặt trên, mặt dưới, mặt trước, mặt sau và hai mặt bên. Con đếm lại xem có tất cả mấy mặt.\nTự kiểm tra: khối hộp chữ nhật có số mặt giống khối lập phương."
+    },
+    {
+     "id": "t3-q23",
+     "q": "Các mặt của khối lập phương đều là hình gì?",
+     "options": [
+      "Hình tròn",
+      "Hình tam giác",
+      "Hình vuông",
+      "Hình tứ giác có 4 cạnh khác nhau"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Các mặt của khối lập phương là hình gì.\nDấu hiệu nhận biết: khối lập phương có mọi cạnh dài bằng nhau.\nCách nghĩ: một mặt có 4 cạnh dài bằng nhau và 4 góc vuông thì đó là hình gì?\nTự kiểm tra: nhìn một mặt của con xúc xắc để kiểm tra."
+    },
+    {
+     "id": "t3-q24",
+     "q": "Đồ vật nào sau đây có dạng khối hộp chữ nhật?",
+     "options": [
+      "Quả bóng",
+      "Hộp sữa tươi bằng giấy",
+      "Cái nón lá",
+      "Lon nước ngọt"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đồ vật nào có dạng khối hộp chữ nhật.\nDấu hiệu nhận biết: khối hộp chữ nhật có 6 mặt là hình chữ nhật, không có mặt cong.\nCách nghĩ: với từng đồ vật, con tưởng tượng: nó có mặt cong (tròn) không? Các mặt có phải hình chữ nhật không?\nTự kiểm tra: loại các đồ vật tròn, lăn được."
+    },
+    {
+     "id": "t3-q25",
+     "q": "Đồ vật nào sau đây có dạng khối lập phương?",
+     "options": [
+      "Con xúc xắc",
+      "Quả bóng",
+      "Quyển sách",
+      "Lon sữa"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đồ vật nào có dạng khối lập phương.\nDấu hiệu nhận biết: khối lập phương có 6 mặt là hình vuông bằng nhau.\nCách nghĩ: đồ vật nào có mọi mặt đều vuông và bằng nhau? Đồ vật nào thường dùng khi chơi cờ cá ngựa?\nTự kiểm tra: loại đồ vật có mặt dài, mặt ngắn khác nhau hoặc có mặt cong."
+    },
+    {
+     "id": "t3-q26",
+     "q": "Lúc 3 giờ đúng, kim giờ và kim phút của đồng hồ tạo thành:",
+     "figure": {
+      "type": "clock",
+      "hour": 3,
+      "minute": 0,
+      "caption": "3 giờ đúng"
+     },
+     "options": [
+      "Góc không vuông",
+      "Hình tam giác",
+      "Một đường tròn",
+      "Góc vuông"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lúc 3 giờ đúng, hai kim đồng hồ tạo thành góc gì.\nDấu hiệu nhận biết: nhìn hình đồng hồ: kim phút chỉ số 12, kim giờ chỉ số 3.\nCách nghĩ: từ số 12 tới số 3 là một phần mấy vòng tròn? Góc giữa hai kim trông giống góc ở mép quyển vở không?\nTự kiểm tra: thử đặt góc của ê-ke vào giữa hai kim trên hình."
+    },
+    {
+     "id": "t3-q27",
+     "q": "Hình tam giác ABC có mấy góc?",
+     "options": [
+      "2 góc",
+      "3 góc",
+      "4 góc",
+      "6 góc"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hình tam giác ABC có mấy góc.\nDấu hiệu nhận biết: mỗi đỉnh của hình tam giác có một góc.\nCách nghĩ: hình tam giác có mấy đỉnh: A, B, C? Mỗi đỉnh có mấy góc?\nTự kiểm tra: số góc bằng số đỉnh và bằng số cạnh của tam giác."
+    },
+    {
+     "id": "t3-q28",
+     "q": "Bạn Nam mở com-pa với khẩu độ 4 cm rồi vẽ một hình tròn. Đường kính của hình tròn đó dài:",
+     "figure": {
+      "type": "shape",
+      "shape": "circle",
+      "labels": [
+       "4 cm"
+      ],
+      "caption": "Khẩu độ com-pa 4 cm. Đường kính = ?"
+     },
+     "options": [
+      "4 cm",
+      "2 cm",
+      "8 cm",
+      "16 cm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đường kính của hình tròn vẽ với khẩu độ com-pa 4 cm.\nDấu hiệu nhận biết: khẩu độ com-pa chính là bán kính hình tròn.\nCách nghĩ: bán kính dài bao nhiêu? Đường kính dài gấp mấy lần bán kính? Ví dụ: bán kính 3 cm thì đường kính 6 cm.\nTự kiểm tra: lấy đường kính chia đôi phải ra đúng khẩu độ com-pa."
+    },
+    {
+     "id": "t3-q29",
+     "q": "Hình tròn tâm O có bán kính OA = 5 cm. OB cũng là bán kính. Vậy OB dài:",
+     "figure": {
+      "type": "shape",
+      "shape": "circle",
+      "labels": [
+       "OA = 5 cm"
+      ],
+      "caption": "OA = 5 cm, OB = ?"
+     },
+     "options": [
+      "10 cm",
+      "15 cm",
+      "4 cm",
+      "5 cm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Độ dài bán kính OB.\nDấu hiệu nhận biết: OA và OB đều là bán kính của cùng một hình tròn.\nCách nghĩ: trong một hình tròn, các bán kính dài như thế nào với nhau? OA dài bao nhiêu?\nTự kiểm tra: đặt khẩu độ com-pa bằng OA rồi đo sang OB xem có khớp không."
+    },
+    {
+     "id": "t3-q30",
+     "q": "Bạn An đi một vòng quanh mảnh vườn hình vuông có cạnh dài 7 m. Hỏi An đi được bao nhiêu mét?",
+     "figure": {
+      "type": "shape",
+      "shape": "square",
+      "labels": [
+       "7 m",
+       "7 m",
+       "7 m",
+       "7 m"
+      ],
+      "caption": "Mảnh vườn hình vuông cạnh 7 m. Đi một vòng: ? m"
+     },
+     "options": [
+      "21 m",
+      "14 m",
+      "28 m",
+      "49 m"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? An đi một vòng quanh vườn được bao nhiêu mét.\nDấu hiệu nhận biết: \"đi một vòng\" -> cộng độ dài tất cả các cạnh của mảnh vườn.\nCách nghĩ: mảnh vườn hình vuông có mấy cạnh? Mỗi cạnh dài bao nhiêu? Các cạnh bằng nhau nên có thể dùng phép nhân. Ví dụ: hình vuông cạnh 2 m thì một vòng là 2 × 4 = 8 m.\nTự kiểm tra: cộng 7 m đủ số cạnh xem có ra cùng kết quả không."
+    },
+    {
+     "id": "t3-q31",
+     "q": "Đoạn thẳng AB dài 12 cm. M là trung điểm của AB, N là trung điểm của AM. Đoạn AN dài:",
+     "options": [
+      "6 cm",
+      "3 cm",
+      "4 cm",
+      "24 cm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Độ dài đoạn AN.\nDấu hiệu nhận biết: hai lần lấy trung điểm: M là trung điểm của AB, N là trung điểm của AM.\nCách nghĩ: bước 1: AM bằng một nửa AB, vậy AM dài bao nhiêu? Bước 2: AN bằng một nửa AM, vậy AN dài bao nhiêu?\nTự kiểm tra: AN phải ngắn hơn AM, và AN × 4 phải bằng AB."
+    },
+    {
+     "id": "t3-q32",
+     "q": "AB là một đường kính của hình tròn tâm O. Điểm O là gì của đoạn thẳng AB?",
+     "options": [
+      "Trung điểm",
+      "Một đầu mút",
+      "Điểm nằm ngoài đoạn thẳng",
+      "Đỉnh của góc vuông"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điểm O là gì của đường kính AB.\nDấu hiệu nhận biết: đường kính đi qua tâm O, OA và OB đều là bán kính.\nCách nghĩ: O có nằm giữa A và B không? OA và OB dài như thế nào với nhau? Một điểm nằm giữa và chia đoạn thẳng thành hai phần bằng nhau gọi là gì?\nTự kiểm tra: tên gọi đúng phải nói được cả hai ý: nằm giữa và chia đôi."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Phép nhân, phép chia trong phạm vi 100",
+   "theory": {
+    "intro": "Bài này giúp con nhân số có hai chữ số với số có một chữ số, chia số có hai chữ số cho số có một chữ số (chia hết và chia có dư), gấp một số lên nhiều lần, giảm một số đi nhiều lần và giải bài toán bằng hai bước tính.",
+    "sections": [
+     {
+      "heading": "1. Nhân số có hai chữ số với số có một chữ số",
+      "content": "Đặt tính thẳng cột, nhân từ phải sang trái: nhân hàng đơn vị trước, rồi nhân hàng chục.\nNếu tích ở hàng đơn vị từ 10 trở lên thì viết chữ số hàng đơn vị và nhớ số chục sang hàng chục.\nKhi nhân hàng chục xong, nhớ cộng thêm số đã nhớ.",
+      "examples": [
+       "23 × 3: 3 × 3 = 9 viết 9; 2 × 3 = 6 viết 6 -> 69.",
+       "16 × 6: 6 × 6 = 36 viết 6 nhớ 3; 1 × 6 = 6, thêm 3 là 9 -> 96."
+      ]
+     },
+     {
+      "heading": "2. Gấp một số lên nhiều lần, giảm một số đi nhiều lần",
+      "content": "Muốn gấp một số lên nhiều lần, ta lấy số đó nhân với số lần.\nMuốn giảm một số đi nhiều lần, ta lấy số đó chia cho số lần.\nChú ý phân biệt: \"gấp lên 3 lần\" (nhân 3) khác \"thêm 3 đơn vị\" (cộng 3); \"giảm đi 4 lần\" (chia 4) khác \"bớt đi 4 đơn vị\" (trừ 4).",
+      "figure": {
+       "type": "groups",
+       "count": 4,
+       "each": 7,
+       "icon": "⭐",
+       "caption": "Gấp 7 lên 4 lần: 7 × 4 = 28"
+      },
+      "examples": [
+       "Gấp 7 lên 4 lần: 7 × 4 = 28.",
+       "Giảm 36 đi 4 lần: 36 : 4 = 9."
+      ]
+     },
+     {
+      "heading": "3. Phép chia hết, phép chia có dư",
+      "content": "Phép chia hết: số dư bằng 0, ví dụ 35 : 5 = 7.\nPhép chia có dư: còn thừa, ví dụ 17 : 5 = 3 (dư 2) vì 5 × 3 = 15, 17 − 15 = 2.\nSố dư luôn bé hơn số chia. Chia cho 6 thì số dư lớn nhất là 5.\nThử lại: thương × số chia + số dư = số bị chia.",
+      "figure": {
+       "type": "groups",
+       "count": 3,
+       "each": 5,
+       "icon": "🍬",
+       "caption": "17 cái kẹo, mỗi nhóm 5 cái: được 3 nhóm, thừa 2 cái (17 : 5 = 3 dư 2)"
+      },
+      "examples": [
+       "29 : 4 = 7 (dư 1) vì 4 × 7 = 28, 29 − 28 = 1.",
+       "Thử lại: 7 × 4 + 1 = 29."
+      ]
+     },
+     {
+      "heading": "4. Chia số có hai chữ số cho số có một chữ số",
+      "content": "Đặt tính và chia từ trái sang phải: chia hàng chục trước, hạ hàng đơn vị xuống rồi chia tiếp.\nMỗi lần chia gồm: chia, nhân, trừ, hạ.",
+      "examples": [
+       "84 : 4: 8 chia 4 được 2; hạ 4, 4 chia 4 được 1 -> 21.",
+       "72 : 3: 7 chia 3 được 2, 2 × 3 = 6, 7 − 6 = 1; hạ 2 được 12, 12 chia 3 được 4 -> 24."
+      ]
+     },
+     {
+      "heading": "5. Bài toán giải bằng hai bước tính",
+      "content": "Đọc kĩ đề, xác định đề cho gì, hỏi gì.\nBước 1: tìm số chưa biết trung gian (thường là phần đề chưa cho sẵn).\nBước 2: dùng kết quả bước 1 để tìm điều đề hỏi.\nCó những bài phải làm tròn lên, ví dụ chở người, xếp bàn: còn dư người thì cần thêm 1 xe/bàn.",
+      "examples": [
+       "Thùng 1 có 24 l, thùng 2 gấp 3 lần thùng 1. Bước 1: thùng 2 có 24 × 3 = 72 (l). Bước 2: cả hai thùng có 24 + 72 = 96 (l).",
+       "31 học sinh, mỗi bàn 2 bạn: 31 : 2 = 15 (dư 1) -> cần 15 + 1 = 16 bàn."
+      ]
+     }
+    ],
+    "memorize": [
+     "Nhân: từ phải sang trái, nhớ sang hàng chục.",
+     "Gấp lên nhiều lần -> nhân; giảm đi nhiều lần -> chia.",
+     "Số dư luôn bé hơn số chia.",
+     "Thử lại phép chia có dư: thương × số chia + số dư = số bị chia.",
+     "Chia: từ trái sang phải, mỗi lượt chia – nhân – trừ – hạ.",
+     "Bài toán hai bước: tìm số trung gian trước, rồi mới tìm điều đề hỏi."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t4-q1",
+     "q": "23 × 3 = ?",
+     "options": [
+      "69",
+      "66",
+      "96",
+      "26"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính tích 23 × 3.\nDấu hiệu nhận biết: nhân số có 2 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 3 lần lượt với từng chữ số của 23, bắt đầu từ hàng đơn vị. Hàng đơn vị: 3 × 3 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 23 gần 20, mà 20 × 3 = 60, nên kết quả phải gần số này. Lấy kết quả chia cho 3 cũng phải ra 23."
+    },
+    {
+     "id": "t4-q2",
+     "q": "14 × 5 = ?",
+     "options": [
+      "50",
+      "70",
+      "65",
+      "75"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính tích 14 × 5.\nDấu hiệu nhận biết: nhân số có 2 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 5 lần lượt với từng chữ số của 14, bắt đầu từ hàng đơn vị. Hàng đơn vị: 4 × 5 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 14 gần 10, mà 10 × 5 = 50, nên kết quả phải gần số này. Lấy kết quả chia cho 5 cũng phải ra 14."
+    },
+    {
+     "id": "t4-q3",
+     "q": "27 × 3 = ?",
+     "options": [
+      "61",
+      "71",
+      "81",
+      "84"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính tích 27 × 3.\nDấu hiệu nhận biết: nhân số có 2 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 3 lần lượt với từng chữ số của 27, bắt đầu từ hàng đơn vị. Hàng đơn vị: 7 × 3 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 27 gần 30, mà 30 × 3 = 90, nên kết quả phải gần số này. Lấy kết quả chia cho 3 cũng phải ra 27."
+    },
+    {
+     "id": "t4-q4",
+     "q": "16 × 6 = ?",
+     "options": [
+      "66",
+      "36",
+      "92",
+      "96"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính tích 16 × 6.\nDấu hiệu nhận biết: nhân số có 2 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 6 lần lượt với từng chữ số của 16, bắt đầu từ hàng đơn vị. Hàng đơn vị: 6 × 6 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 16 gần 20, mà 20 × 6 = 120, nên kết quả phải gần số này. Lấy kết quả chia cho 6 cũng phải ra 16."
+    },
+    {
+     "id": "t4-q5",
+     "q": "45 × 2 = ?",
+     "options": [
+      "47",
+      "80",
+      "95",
+      "90"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính tích 45 × 2.\nDấu hiệu nhận biết: nhân số có 2 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 2 lần lượt với từng chữ số của 45, bắt đầu từ hàng đơn vị. Hàng đơn vị: 5 × 2 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 45 gần 50, mà 50 × 2 = 100, nên kết quả phải gần số này. Lấy kết quả chia cho 2 cũng phải ra 45."
+    },
+    {
+     "id": "t4-q6",
+     "q": "12 × 4 = ?",
+     "options": [
+      "16",
+      "48",
+      "44",
+      "84"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính tích 12 × 4.\nDấu hiệu nhận biết: nhân số có 2 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 4 lần lượt với từng chữ số của 12, bắt đầu từ hàng đơn vị. Hàng đơn vị: 2 × 4 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 12 gần 10, mà 10 × 4 = 40, nên kết quả phải gần số này. Lấy kết quả chia cho 4 cũng phải ra 12."
+    },
+    {
+     "id": "t4-q7",
+     "q": "Gấp 7 lên 4 lần được:",
+     "options": [
+      "11",
+      "24",
+      "3",
+      "28"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Gấp 7 lên 4 lần thì được bao nhiêu.\nDấu hiệu nhận biết: \"gấp lên ... lần\" -> phép nhân (không phải phép cộng).\nCách nghĩ: gấp 7 lên 4 lần nghĩa là lấy 7 bao nhiêu lần? Ví dụ: gấp 5 lên 3 lần được 5 × 3 = 15.\nTự kiểm tra: đừng nhầm với \"thêm 4\" (7 + 4). Lấy kết quả chia cho 4 phải ra 7."
+    },
+    {
+     "id": "t4-q8",
+     "q": "Gấp 15 lên 3 lần được:",
+     "options": [
+      "18",
+      "5",
+      "45",
+      "35"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Gấp 15 lên 3 lần thì được bao nhiêu.\nDấu hiệu nhận biết: \"gấp lên ... lần\" -> phép nhân.\nCách nghĩ: gấp 15 lên 3 lần nghĩa là lấy 15 mấy lần? Có thể cộng 15 + 15 + 15. Ví dụ: gấp 12 lên 2 lần được 12 × 2 = 24.\nTự kiểm tra: lấy kết quả chia cho 3 phải ra 15."
+    },
+    {
+     "id": "t4-q9",
+     "q": "Giảm 36 đi 4 lần được:",
+     "options": [
+      "32",
+      "9",
+      "40",
+      "8"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Giảm 36 đi 4 lần thì còn bao nhiêu.\nDấu hiệu nhận biết: \"giảm đi ... lần\" -> phép chia (không phải phép trừ).\nCách nghĩ: giảm 36 đi 4 lần nghĩa là chia 36 thành 4 phần bằng nhau, lấy 1 phần. 4 nhân mấy bằng 36? Ví dụ: giảm 20 đi 5 lần được 20 : 5 = 4.\nTự kiểm tra: đừng nhầm với \"bớt 4\" (36 − 4). Lấy kết quả nhân 4 phải ra 36."
+    },
+    {
+     "id": "t4-q10",
+     "q": "Giảm 48 kg đi 6 lần được:",
+     "options": [
+      "42 kg",
+      "54 kg",
+      "8 kg",
+      "7 kg"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Giảm 48 kg đi 6 lần thì còn bao nhiêu ki-lô-gam.\nDấu hiệu nhận biết: \"giảm đi ... lần\" -> phép chia.\nCách nghĩ: 6 nhân với mấy thì bằng 48? Ví dụ: giảm 30 kg đi 5 lần được 30 : 5 = 6 kg.\nTự kiểm tra: lấy kết quả nhân 6 phải ra 48 kg. Nhớ ghi đơn vị kg."
+    },
+    {
+     "id": "t4-q11",
+     "q": "17 : 5 = ?",
+     "options": [
+      "3 (dư 2)",
+      "3 (dư 1)",
+      "2 (dư 7)",
+      "4 (dư 3)"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính 17 : 5 và tìm số dư.\nDấu hiệu nhận biết: 17 không có trong bảng nhân 5 -> phép chia có dư.\nCách nghĩ: con tìm số lớn nhất trong bảng nhân 5 mà không vượt quá 17. Đó là 5 nhân với mấy? Phần còn thừa ra chính là số dư. Ví dụ: 23 : 5: 5 × 4 = 20, thừa 3, nên 23 : 5 = 4 (dư 3).\nTự kiểm tra: số dư phải bé hơn 5; thương × 5 + số dư phải bằng 17."
+    },
+    {
+     "id": "t4-q12",
+     "q": "29 : 4 = ?",
+     "options": [
+      "6 (dư 5)",
+      "7 (dư 2)",
+      "8 (dư 1)",
+      "7 (dư 1)"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 29 : 4 và tìm số dư.\nDấu hiệu nhận biết: 29 không có trong bảng nhân 4 -> phép chia có dư.\nCách nghĩ: con tìm số lớn nhất trong bảng nhân 4 mà không vượt quá 29. Đó là 4 nhân với mấy? Phần còn thừa ra chính là số dư. Ví dụ: 23 : 5: 5 × 4 = 20, thừa 3, nên 23 : 5 = 4 (dư 3).\nTự kiểm tra: số dư phải bé hơn 4; thương × 4 + số dư phải bằng 29."
+    },
+    {
+     "id": "t4-q13",
+     "q": "Trong phép chia cho 6, số dư lớn nhất có thể là:",
+     "options": [
+      "6",
+      "7",
+      "4",
+      "5"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số dư lớn nhất khi chia cho 6.\nDấu hiệu nhận biết: quy tắc: số dư luôn bé hơn số chia.\nCách nghĩ: số dư phải bé hơn 6. Vậy những số dư có thể có là những số nào? Số nào lớn nhất trong đó? Ví dụ: chia cho 4 thì số dư chỉ có thể là 0, 1, 2 hoặc 3.\nTự kiểm tra: nếu số dư bằng 6 thì vẫn còn chia được thêm 1 lần nữa – nên không được."
+    },
+    {
+     "id": "t4-q14",
+     "q": "Phép chia nào dưới đây là phép chia hết?",
+     "options": [
+      "23 : 4",
+      "19 : 3",
+      "35 : 5",
+      "41 : 6"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phép chia nào là phép chia hết (số dư bằng 0).\nDấu hiệu nhận biết: chia hết khi số bị chia có trong bảng nhân của số chia.\nCách nghĩ: với từng phép chia, con hỏi: số bị chia có trong bảng nhân của số chia không? Ví dụ: 12 : 4 chia hết vì 4 × 3 = 12; 13 : 4 thì dư 1.\nTự kiểm tra: thử nhân ngược lại: thương × số chia phải bằng đúng số bị chia, không thừa."
+    },
+    {
+     "id": "t4-q15",
+     "q": "84 : 4 = ?",
+     "options": [
+      "21",
+      "22",
+      "12",
+      "24"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính 84 : 4.\nDấu hiệu nhận biết: chia số có 2 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: mỗi lượt làm 4 việc: chia – nhân – trừ – hạ. Lượt đầu: 8 chia cho 4 được mấy? Nhân lại, trừ đi, rồi hạ chữ số tiếp theo xuống và chia tiếp. Lượt nào không đủ chia thì viết 0 vào thương.\nTự kiểm tra: lấy thương nhân với 4, cộng thêm số dư (nếu có), phải ra đúng 84. Số dư phải bé hơn 4."
+    },
+    {
+     "id": "t4-q16",
+     "q": "96 : 3 = ?",
+     "options": [
+      "23",
+      "31",
+      "33",
+      "32"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 96 : 3.\nDấu hiệu nhận biết: chia số có 2 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: mỗi lượt làm 4 việc: chia – nhân – trừ – hạ. Lượt đầu: 9 chia cho 3 được mấy? Nhân lại, trừ đi, rồi hạ chữ số tiếp theo xuống và chia tiếp. Lượt nào không đủ chia thì viết 0 vào thương.\nTự kiểm tra: lấy thương nhân với 3, cộng thêm số dư (nếu có), phải ra đúng 96. Số dư phải bé hơn 3."
+    },
+    {
+     "id": "t4-q17",
+     "q": "72 : 3 = ?",
+     "options": [
+      "26",
+      "24",
+      "23",
+      "21"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính 72 : 3.\nDấu hiệu nhận biết: chia số có 2 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: mỗi lượt làm 4 việc: chia – nhân – trừ – hạ. Lượt đầu: 7 chia cho 3 được mấy? Nhân lại, trừ đi, rồi hạ chữ số tiếp theo xuống và chia tiếp. Lượt nào không đủ chia thì viết 0 vào thương.\nTự kiểm tra: lấy thương nhân với 3, cộng thêm số dư (nếu có), phải ra đúng 72. Số dư phải bé hơn 3."
+    },
+    {
+     "id": "t4-q18",
+     "q": "85 : 5 = ?",
+     "options": [
+      "16",
+      "15",
+      "17",
+      "18"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 85 : 5.\nDấu hiệu nhận biết: chia số có 2 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: mỗi lượt làm 4 việc: chia – nhân – trừ – hạ. Lượt đầu: 8 chia cho 5 được mấy? Nhân lại, trừ đi, rồi hạ chữ số tiếp theo xuống và chia tiếp. Lượt nào không đủ chia thì viết 0 vào thương.\nTự kiểm tra: lấy thương nhân với 5, cộng thêm số dư (nếu có), phải ra đúng 85. Số dư phải bé hơn 5."
+    },
+    {
+     "id": "t4-q19",
+     "q": "91 : 7 = ?",
+     "options": [
+      "12",
+      "19",
+      "14",
+      "13"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 91 : 7.\nDấu hiệu nhận biết: chia số có 2 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: mỗi lượt làm 4 việc: chia – nhân – trừ – hạ. Lượt đầu: 9 chia cho 7 được mấy? Nhân lại, trừ đi, rồi hạ chữ số tiếp theo xuống và chia tiếp. Lượt nào không đủ chia thì viết 0 vào thương.\nTự kiểm tra: lấy thương nhân với 7, cộng thêm số dư (nếu có), phải ra đúng 91. Số dư phải bé hơn 7."
+    },
+    {
+     "id": "t4-q20",
+     "q": "68 : 4 = ?",
+     "options": [
+      "16",
+      "17",
+      "27",
+      "18"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính 68 : 4.\nDấu hiệu nhận biết: chia số có 2 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: mỗi lượt làm 4 việc: chia – nhân – trừ – hạ. Lượt đầu: 6 chia cho 4 được mấy? Nhân lại, trừ đi, rồi hạ chữ số tiếp theo xuống và chia tiếp. Lượt nào không đủ chia thì viết 0 vào thương.\nTự kiểm tra: lấy thương nhân với 4, cộng thêm số dư (nếu có), phải ra đúng 68. Số dư phải bé hơn 4."
+    },
+    {
+     "id": "t4-q21",
+     "q": "50 : 4 = ?",
+     "options": [
+      "12 (dư 2)",
+      "12",
+      "13 (dư 2)",
+      "11 (dư 6)"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính 50 : 4.\nDấu hiệu nhận biết: chia số có 2 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: mỗi lượt làm 4 việc: chia – nhân – trừ – hạ. Lượt đầu: 5 chia cho 4 được mấy? Nhân lại, trừ đi, rồi hạ chữ số tiếp theo xuống và chia tiếp. Lượt nào không đủ chia thì viết 0 vào thương.\nTự kiểm tra: lấy thương nhân với 4, cộng thêm số dư (nếu có), phải ra đúng 50. Số dư phải bé hơn 4."
+    },
+    {
+     "id": "t4-q22",
+     "q": "79 : 8 = ?",
+     "options": [
+      "8 (dư 15)",
+      "9 (dư 6)",
+      "10 (dư 1)",
+      "9 (dư 7)"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 79 : 8.\nDấu hiệu nhận biết: chia số có 2 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: mỗi lượt làm 4 việc: chia – nhân – trừ – hạ. Lượt đầu: 79 chia cho 8 được mấy? Nhân lại, trừ đi, rồi hạ chữ số tiếp theo xuống và chia tiếp. Lượt nào không đủ chia thì viết 0 vào thương.\nTự kiểm tra: lấy thương nhân với 8, cộng thêm số dư (nếu có), phải ra đúng 79. Số dư phải bé hơn 8."
+    },
+    {
+     "id": "t4-q23",
+     "q": "Thùng thứ nhất có 6 l dầu, thùng thứ hai có số dầu gấp 3 lần thùng thứ nhất. Hỏi cả hai thùng có bao nhiêu lít dầu?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "🛢️",
+        "items": [
+         {
+          "icon": "💧",
+          "count": 6
+         }
+        ],
+        "caption": "Thùng thứ nhất có 6 l dầu"
+       },
+       {
+        "who": "🛢️",
+        "items": [
+         {
+          "icon": "💧",
+          "count": "?"
+         }
+        ],
+        "caption": "Thùng thứ hai gấp 3 lần thùng thứ nhất"
+       },
+       {
+        "who": "🛢️",
+        "items": [
+         {
+          "icon": "💧",
+          "count": "?"
+         }
+        ],
+        "caption": "Cả hai thùng có ? l dầu"
+       }
+      ]
+     },
+     "options": [
+      "18 l",
+      "12 l",
+      "9 l",
+      "24 l"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cả hai thùng có bao nhiêu lít dầu.\nDấu hiệu nhận biết: bài toán hai bước: \"gấp 3 lần\" (nhân) rồi \"cả hai\" (cộng).\nCách nghĩ: bước 1: thùng thứ hai gấp 3 lần thùng thứ nhất -> lấy 6 nhân với mấy? Bước 2: cộng số dầu hai thùng. Ví dụ: 2 l và gấp 3 lần thì thùng kia 6 l, cả hai 8 l.\nTự kiểm tra: số dầu thùng thứ hai chưa phải đáp số – con đã cộng thêm thùng thứ nhất chưa?"
+    },
+    {
+     "id": "t4-q24",
+     "q": "Có 24 quyển vở chia đều cho 4 bạn. Sau đó mỗi bạn cho em 2 quyển. Hỏi mỗi bạn còn lại bao nhiêu quyển vở?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "🧑‍🏫",
+        "items": [
+         {
+          "icon": "📒",
+          "count": 24
+         }
+        ],
+        "caption": "Có 24 quyển vở"
+       },
+       {
+        "who": "🧑‍🏫",
+        "to": "👦",
+        "items": [
+         {
+          "icon": "📒",
+          "count": "?"
+         }
+        ],
+        "caption": "Chia đều cho 4 bạn"
+       },
+       {
+        "who": "👦",
+        "to": "👶",
+        "items": [
+         {
+          "icon": "📒",
+          "count": 2
+         }
+        ],
+        "caption": "Mỗi bạn cho em 2 quyển"
+       },
+       {
+        "who": "👦",
+        "items": [
+         {
+          "icon": "📒",
+          "count": "?"
+         }
+        ],
+        "caption": "Mỗi bạn còn lại ? quyển"
+       }
+      ]
+     },
+     "options": [
+      "4 quyển",
+      "6 quyển",
+      "8 quyển",
+      "22 quyển"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Mỗi bạn còn lại bao nhiêu quyển vở.\nDấu hiệu nhận biết: bài toán hai bước: \"chia đều\" (chia) rồi \"cho em\" (trừ).\nCách nghĩ: bước 1: 24 quyển chia đều 4 bạn, mỗi bạn được mấy quyển? Bước 2: mỗi bạn cho em 2 quyển thì số vở nhiều lên hay ít đi? Ví dụ: 12 quyển chia 2 bạn, mỗi bạn 6 quyển, cho em 1 quyển thì còn 5 quyển.\nTự kiểm tra: cộng số vở còn lại với 2 quyển đã cho phải bằng số vở mỗi bạn được lúc đầu."
+    },
+    {
+     "id": "t4-q25",
+     "q": "Lớp có 31 học sinh, mỗi bàn ngồi 2 bạn. Cần ít nhất bao nhiêu bàn để tất cả học sinh đều có chỗ ngồi?",
+     "figure": {
+      "type": "groups",
+      "count": "?",
+      "each": 2,
+      "icon": "🧒",
+      "caption": "31 học sinh, mỗi bàn 2 bạn. Cần ít nhất ? bàn"
+     },
+     "options": [
+      "15 bàn",
+      "16 bàn",
+      "14 bàn",
+      "17 bàn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cần ít nhất bao nhiêu bàn.\nDấu hiệu nhận biết: mỗi bàn 2 bạn -> chia 31 cho 2; phép chia có dư.\nCách nghĩ: 31 : 2 được mấy bàn ngồi đủ 2 bạn và thừa mấy bạn? Bạn thừa ra có cần thêm một bàn nữa không? Ví dụ: 7 bạn, mỗi bàn 2 bạn -> 3 bàn còn thừa 1 bạn, nên cần 4 bàn.\nTự kiểm tra: nhân số bàn với 2: phải đủ chỗ cho cả 31 bạn."
+    },
+    {
+     "id": "t4-q26",
+     "q": "May mỗi bộ quần áo hết 3 m vải. Có 20 m vải thì may được nhiều nhất bao nhiêu bộ và còn thừa mấy mét vải?",
+     "figure": {
+      "type": "groups",
+      "count": "?",
+      "each": 3,
+      "icon": "🧵",
+      "caption": "20 m vải, mỗi bộ quần áo cần 3 m. May được ? bộ, thừa ? m"
+     },
+     "options": [
+      "7 bộ, thừa 1 m",
+      "6 bộ, thừa 1 m",
+      "6 bộ, thừa 2 m",
+      "5 bộ, thừa 5 m"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? May được nhiều nhất bao nhiêu bộ và còn thừa mấy mét vải.\nDấu hiệu nhận biết: mỗi bộ 3 m -> chia 20 cho 3; phép chia có dư.\nCách nghĩ: trong bảng nhân 3, số lớn nhất không vượt quá 20 là 3 nhân mấy? Đó là số bộ may được. Phần còn thừa là số mét vải thừa. Ví dụ: 10 m, mỗi bộ 3 m -> may 3 bộ, thừa 1 m.\nTự kiểm tra: số bộ × 3 + số mét thừa phải bằng 20; số mét thừa phải bé hơn 3."
+    },
+    {
+     "id": "t4-q27",
+     "q": "Mỗi con gà có 2 chân. Hỏi 13 con gà có bao nhiêu chân?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🐔",
+          "count": 13
+         }
+        ],
+        "caption": "13 con gà, mỗi con có 2 chân. Tất cả ? chân"
+       }
+      ]
+     },
+     "options": [
+      "15 chân",
+      "36 chân",
+      "24 chân",
+      "26 chân"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? 13 con gà có tất cả bao nhiêu chân.\nDấu hiệu nhận biết: \"mỗi con ... 13 con\" -> nhiều nhóm bằng nhau -> phép nhân.\nCách nghĩ: mỗi con gà có mấy chân? Có mấy con? Nhân số chân một con với số con. Ví dụ: 4 con gà có 2 × 4 = 8 chân.\nTự kiểm tra: số chân phải là số chẵn và gấp đôi số con gà."
+    },
+    {
+     "id": "t4-q28",
+     "q": "Tìm x, biết: x : 4 = 23",
+     "options": [
+      "92",
+      "27",
+      "19",
+      "82"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm x, biết x chia 4 được 23.\nDấu hiệu nhận biết: x là số bị chia, 4 là số chia, 23 là thương.\nCách nghĩ: muốn tìm số bị chia, con lấy thương làm phép tính gì với số chia? Ví dụ: x : 3 = 12 thì x = 12 × 3 = 36.\nTự kiểm tra: lấy số con tìm được chia cho 4 phải ra 23."
+    },
+    {
+     "id": "t4-q29",
+     "q": "Tìm x, biết: x × 3 = 75",
+     "options": [
+      "72",
+      "25",
+      "78",
+      "225"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm x, biết x nhân 3 được 75.\nDấu hiệu nhận biết: x là một thừa số, 75 là tích.\nCách nghĩ: muốn tìm một thừa số, con lấy tích làm phép tính gì với thừa số kia? Đặt tính chia 75 cho 3. Ví dụ: x × 2 = 36 thì x = 36 : 2 = 18.\nTự kiểm tra: thay số con tìm được vào chỗ x, nhân với 3 phải ra 75."
+    },
+    {
+     "id": "t4-q30",
+     "q": "Lan có 20 nhãn vở. Lan cho bạn 1/5 số nhãn vở. Hỏi Lan còn lại bao nhiêu nhãn vở?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "🏷️",
+          "count": 20
+         }
+        ],
+        "caption": "Lan có 20 nhãn vở"
+       },
+       {
+        "who": "👧",
+        "to": "👦",
+        "items": [
+         {
+          "icon": "🏷️",
+          "count": "?"
+         }
+        ],
+        "caption": "Lan cho bạn 1/5 số nhãn vở"
+       },
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "🏷️",
+          "count": "?"
+         }
+        ],
+        "caption": "Lan còn lại ? nhãn vở"
+       }
+      ]
+     },
+     "options": [
+      "4 nhãn vở",
+      "25 nhãn vở",
+      "15 nhãn vở",
+      "16 nhãn vở"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lan còn lại bao nhiêu nhãn vở.\nDấu hiệu nhận biết: bài toán hai bước: tìm 1/5 (chia) rồi tìm phần còn lại (trừ).\nCách nghĩ: bước 1: 1/5 của 20 nhãn vở là bao nhiêu (chia 20 cho mấy)? Bước 2: Lan cho đi số đó thì còn lại bao nhiêu? Ví dụ: 12 nhãn, cho 1/4 là 3 nhãn, còn 9 nhãn.\nTự kiểm tra: cộng số nhãn còn lại với số nhãn đã cho phải bằng 20."
+    },
+    {
+     "id": "t4-q31",
+     "q": "Thửa ruộng thứ nhất thu được 18 kg rau, thửa ruộng thứ hai thu được ít hơn thửa thứ nhất 5 kg. Hỏi cả hai thửa thu được bao nhiêu ki-lô-gam rau?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👨‍🌾",
+        "items": [
+         {
+          "icon": "🥬",
+          "count": 18
+         }
+        ],
+        "caption": "Thửa thứ nhất thu được 18 kg rau"
+       },
+       {
+        "who": "👨‍🌾",
+        "items": [
+         {
+          "icon": "🥬",
+          "count": "?"
+         }
+        ],
+        "caption": "Thửa thứ hai ít hơn thửa thứ nhất 5 kg"
+       },
+       {
+        "who": "👨‍🌾",
+        "items": [
+         {
+          "icon": "🥬",
+          "count": "?"
+         }
+        ],
+        "caption": "Cả hai thửa thu được ? kg rau"
+       }
+      ]
+     },
+     "options": [
+      "13 kg",
+      "41 kg",
+      "23 kg",
+      "31 kg"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cả hai thửa thu được bao nhiêu ki-lô-gam rau.\nDấu hiệu nhận biết: bài toán hai bước: \"ít hơn 5 kg\" (trừ) rồi \"cả hai\" (cộng).\nCách nghĩ: bước 1: thửa thứ hai ít hơn thửa thứ nhất 5 kg, vậy thửa thứ hai thu được bao nhiêu? Bước 2: cộng số rau hai thửa. Ví dụ: 10 kg và ít hơn 2 kg thì thửa kia 8 kg, cả hai 18 kg.\nTự kiểm tra: số rau thửa thứ hai chưa phải đáp số – con đã cộng cả hai thửa chưa?"
+    },
+    {
+     "id": "t4-q32",
+     "q": "38 × 2 = ?",
+     "options": [
+      "66",
+      "76",
+      "68",
+      "86"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính tích 38 × 2.\nDấu hiệu nhận biết: nhân số có 2 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 2 lần lượt với từng chữ số của 38, bắt đầu từ hàng đơn vị. Hàng đơn vị: 8 × 2 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 38 gần 40, mà 40 × 2 = 80, nên kết quả phải gần số này. Lấy kết quả chia cho 2 cũng phải ra 38."
+    },
+    {
+     "id": "t4-q33",
+     "q": "Trong phép chia 45 : 7, số dư là:",
+     "options": [
+      "3",
+      "6",
+      "2",
+      "4"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số dư của phép chia 45 : 7.\nDấu hiệu nhận biết: 45 không có trong bảng nhân 7 -> phép chia có dư.\nCách nghĩ: trong bảng nhân 7, số lớn nhất không vượt quá 45 là số nào? Lấy 45 trừ số đó được phần thừa. Ví dụ: 22 : 5: 5 × 4 = 20, thừa 2.\nTự kiểm tra: số dư phải bé hơn 7; thương × 7 + số dư phải bằng 45."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Đơn vị đo độ dài, khối lượng, dung tích, nhiệt độ",
+   "theory": {
+    "intro": "Bài này giúp con làm quen với các đơn vị đo mới: mi-li-mét (mm), gam (g), mi-li-lít (ml), độ C (°C); biết đổi đơn vị, đọc nhiệt kế và ước lượng số đo trong cuộc sống.",
+    "sections": [
+     {
+      "heading": "1. Mi-li-mét (mm)",
+      "content": "Mi-li-mét là đơn vị đo độ dài rất nhỏ, viết tắt là mm.\n1 cm = 10 mm; 1 m = 1000 mm.\nĐổi cm ra mm: nhân với 10. Đổi mm ra cm (khi chia hết): chia cho 10.\nĐổi số đo có hai đơn vị: 3 cm 4 mm = 30 mm + 4 mm = 34 mm.",
+      "examples": [
+       "5 cm = 5 × 10 = 50 mm.",
+       "60 mm = 60 : 10 = 6 cm.",
+       "So sánh 8 cm và 79 mm: 8 cm = 80 mm > 79 mm."
+      ]
+     },
+     {
+      "heading": "2. Gam (g)",
+      "content": "Gam là đơn vị đo khối lượng nhỏ, viết tắt là g.\n1 kg = 1000 g.\nCác vật nhẹ như quả trứng, gói kẹo thường đo bằng gam.\nKhi cộng, trừ số đo khối lượng, phải đổi về cùng một đơn vị.",
+      "examples": [
+       "2 kg = 2000 g; 4 kg 200 g = 4200 g.",
+       "Bao đường 1 kg dùng hết 350 g, còn 1000 − 350 = 650 (g)."
+      ]
+     },
+     {
+      "heading": "3. Mi-li-lít (ml)",
+      "content": "Mi-li-lít là đơn vị đo dung tích nhỏ, viết tắt là ml.\n1 l = 1000 ml.\nHộp sữa chua, cốc nước, lọ thuốc thường đo bằng ml.\nDụng cụ đo: ca đong, bình chia độ có vạch chia ml.",
+      "examples": [
+       "3 l = 3000 ml.",
+       "Mỗi cốc 200 ml, 4 cốc: 200 × 4 = 800 (ml)."
+      ]
+     },
+     {
+      "heading": "4. Nhiệt độ, độ C (°C)",
+      "content": "Nhiệt độ cho biết nóng hay lạnh. Đơn vị đo nhiệt độ là độ C, viết là °C.\nDụng cụ đo nhiệt độ là nhiệt kế. Đọc nhiệt kế: xem đầu cột chất lỏng dừng ở vạch số nào.\nMột số mốc cần nhớ: nước đá đang tan khoảng 0°C; người khỏe mạnh khoảng 37°C; nước sôi 100°C.",
+      "examples": [
+       "Cột chất lỏng dừng ở vạch 28 -> nhiệt độ là 28°C.",
+       "Sáng 22°C, trưa tăng thêm 9°C -> trưa là 31°C."
+      ]
+     },
+     {
+      "heading": "5. Thực hành ước lượng",
+      "content": "Ước lượng là đoán gần đúng số đo mà không cần dụng cụ.\nĐộ dày cuốn vở khoảng vài mm; chiếc bút chì dài khoảng 15 cm.\nQuả trứng gà nặng khoảng 50 g; hộp sữa chua khoảng 100 ml.\nChọn đơn vị hợp lí: vật nhỏ dùng mm, g, ml; vật lớn dùng m, kg, l.",
+      "figure": {
+       "type": "story",
+       "scenes": [
+        {
+         "items": [
+          {
+           "icon": "✏️",
+           "count": 1
+          }
+         ],
+         "caption": "Bút chì dài khoảng 15 cm"
+        },
+        {
+         "items": [
+          {
+           "icon": "🥚",
+           "count": 1
+          }
+         ],
+         "caption": "Quả trứng gà nặng khoảng 50 g"
+        }
+       ]
+      },
+      "examples": [
+       "Chiếc bút chì dài khoảng 15 cm (không phải 15 mm hay 15 m).",
+       "Quả trứng gà nặng khoảng 50 g (không phải 50 kg)."
+      ]
+     }
+    ],
+    "memorize": [
+     "1 cm = 10 mm; 1 m = 1000 mm.",
+     "1 kg = 1000 g.",
+     "1 l = 1000 ml.",
+     "Nhiệt độ đo bằng nhiệt kế, đơn vị °C.",
+     "Nước đá tan 0°C, thân nhiệt người khỏe 37°C, nước sôi 100°C.",
+     "Cộng, trừ, so sánh số đo phải đổi về cùng một đơn vị."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t5-q1",
+     "q": "1 cm = ... mm. Số thích hợp điền vào chỗ chấm là:",
+     "options": [
+      "100",
+      "10",
+      "1000",
+      "1"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? 1 xăng-ti-mét bằng bao nhiêu mi-li-mét.\nDấu hiệu nhận biết: đổi từ đơn vị lớn (cm) sang đơn vị nhỏ (mm) -> số phải lớn lên.\nCách nghĩ: nhìn thước kẻ: giữa hai vạch xăng-ti-mét liền nhau có bao nhiêu khoảng nhỏ mi-li-mét? Con đếm thử.\nTự kiểm tra: mi-li-mét nhỏ hơn xăng-ti-mét nên số cần điền phải lớn hơn 1."
+    },
+    {
+     "id": "t5-q2",
+     "q": "1 m = ... mm. Số thích hợp điền vào chỗ chấm là:",
+     "options": [
+      "100",
+      "10",
+      "1000",
+      "10000"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? 1 mét bằng bao nhiêu mi-li-mét.\nDấu hiệu nhận biết: đổi từ đơn vị lớn (m) sang đơn vị rất nhỏ (mm).\nCách nghĩ: 1 m bằng mấy cm? Mỗi cm lại bằng mấy mm? Vậy 1 m bằng bao nhiêu lần 10 mm?\nTự kiểm tra: số cần điền phải lớn hơn số xăng-ti-mét trong 1 m."
+    },
+    {
+     "id": "t5-q3",
+     "q": "5 cm = ... mm",
+     "options": [
+      "5",
+      "500",
+      "50",
+      "15"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? 5 cm bằng bao nhiêu mi-li-mét.\nDấu hiệu nhận biết: đổi cm ra mm -> nhân với số mi-li-mét trong 1 cm.\nCách nghĩ: 1 cm bằng mấy mm? Vậy 5 cm bằng 5 lần số đó. Ví dụ: 3 cm = 3 × 10 = 30 mm.\nTự kiểm tra: chia số con tìm được cho 10 phải ra 5."
+    },
+    {
+     "id": "t5-q4",
+     "q": "3 cm 4 mm = ... mm",
+     "options": [
+      "34",
+      "304",
+      "7",
+      "340"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? 3 cm 4 mm bằng bao nhiêu mi-li-mét.\nDấu hiệu nhận biết: số đo có hai đơn vị -> đổi phần cm ra mm rồi cộng phần mm.\nCách nghĩ: bước 1: 3 cm bằng bao nhiêu mm? Bước 2: cộng thêm 4 mm. Ví dụ: 2 cm 5 mm = 20 mm + 5 mm = 25 mm.\nTự kiểm tra: con đã cộng phần 4 mm chưa? Đừng viết thành 3 + 4."
+    },
+    {
+     "id": "t5-q5",
+     "q": "60 mm = ... cm",
+     "options": [
+      "60",
+      "600",
+      "6",
+      "16"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? 60 mm bằng bao nhiêu xăng-ti-mét.\nDấu hiệu nhận biết: đổi từ đơn vị nhỏ (mm) sang đơn vị lớn (cm) -> số phải nhỏ đi.\nCách nghĩ: cứ 10 mm là 1 cm. Trong 60 mm có mấy lần 10 mm? Ví dụ: 40 mm = 4 cm.\nTự kiểm tra: nhân số con tìm được với 10 phải ra 60."
+    },
+    {
+     "id": "t5-q6",
+     "q": "1 kg = ... g. Số thích hợp điền vào chỗ chấm là:",
+     "options": [
+      "10",
+      "100",
+      "10000",
+      "1000"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? 1 ki-lô-gam bằng bao nhiêu gam.\nDấu hiệu nhận biết: đổi từ đơn vị lớn (kg) sang đơn vị nhỏ (g) -> số rất lớn.\nCách nghĩ: nhớ lại: \"ki-lô\" có nghĩa là một nghìn lần. Vậy 1 ki-lô-gam là bao nhiêu lần 1 gam?\nTự kiểm tra: giống như 1 m bằng bao nhiêu mm – cùng một số."
+    },
+    {
+     "id": "t5-q7",
+     "q": "2 kg = ... g",
+     "options": [
+      "200",
+      "2100",
+      "20",
+      "2000"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? 2 kg bằng bao nhiêu gam.\nDấu hiệu nhận biết: đổi kg ra g -> nhân với số gam trong 1 kg.\nCách nghĩ: 1 kg bằng bao nhiêu gam? 2 kg gấp đôi số đó. Ví dụ: 3 kg = 3 nghìn gam.\nTự kiểm tra: kết quả phải gấp 2 lần số gam trong 1 kg."
+    },
+    {
+     "id": "t5-q8",
+     "q": "500 g + 350 g = ?",
+     "options": [
+      "850 g",
+      "805 g",
+      "8 kg 50 g",
+      "750 g"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính tổng 500 g + 350 g.\nDấu hiệu nhận biết: hai số đo cùng đơn vị gam -> cộng các số rồi giữ nguyên đơn vị.\nCách nghĩ: cộng 500 với 350 như cộng hai số bình thường: hàng trăm, hàng chục, hàng đơn vị. Ví dụ: 200 g + 150 g = 350 g.\nTự kiểm tra: nhớ ghi đơn vị g; lấy kết quả trừ 350 g phải ra 500 g."
+    },
+    {
+     "id": "t5-q9",
+     "q": "Dấu thích hợp điền vào chỗ chấm: 1 kg ... 900 g",
+     "options": [
+      ">",
+      "<",
+      "=",
+      "không điền được dấu nào"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh 1 kg và 900 g.\nDấu hiệu nhận biết: hai số đo khác đơn vị -> đổi về cùng đơn vị gam rồi mới so sánh.\nCách nghĩ: 1 kg bằng bao nhiêu gam? Số đó so với 900 thì lớn hơn hay bé hơn? Miệng dấu mở về phía số lớn hơn.\nTự kiểm tra: đừng so 1 với 900 khi chưa đổi đơn vị."
+    },
+    {
+     "id": "t5-q10",
+     "q": "1 l = ... ml. Số thích hợp điền vào chỗ chấm là:",
+     "options": [
+      "100",
+      "1000",
+      "10",
+      "500"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? 1 lít bằng bao nhiêu mi-li-lít.\nDấu hiệu nhận biết: đổi từ đơn vị lớn (l) sang đơn vị nhỏ (ml).\nCách nghĩ: \"mi-li\" có nghĩa là một phần nghìn. Vậy 1 lít bằng bao nhiêu mi-li-lít? Giống như 1 kg bằng bao nhiêu gam.\nTự kiểm tra: số cần điền là số tròn nghìn nhỏ nhất."
+    },
+    {
+     "id": "t5-q11",
+     "q": "3 l = ... ml",
+     "options": [
+      "300",
+      "30",
+      "3000",
+      "3100"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? 3 lít bằng bao nhiêu mi-li-lít.\nDấu hiệu nhận biết: đổi l ra ml -> nhân với số ml trong 1 l.\nCách nghĩ: 1 l bằng bao nhiêu ml? 3 l gấp 3 lần số đó. Ví dụ: 2 l bằng hai nghìn ml.\nTự kiểm tra: kết quả phải gấp 3 lần số ml trong 1 l."
+    },
+    {
+     "id": "t5-q12",
+     "q": "Mỗi chai nước chứa 500 ml. Hai chai như thế chứa tất cả:",
+     "figure": {
+      "type": "groups",
+      "count": 2,
+      "each": 1,
+      "icon": "🍼",
+      "caption": "Mỗi chai chứa 500 ml. Hai chai chứa ?"
+     },
+     "options": [
+      "1 l",
+      "100 ml",
+      "700 ml",
+      "2 l"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hai chai nước chứa tất cả bao nhiêu.\nDấu hiệu nhận biết: mỗi chai 500 ml, có 2 chai -> cộng hoặc nhân.\nCách nghĩ: bước 1: 500 ml + 500 ml được bao nhiêu ml? Bước 2: số mi-li-lít đó đổi ra lít được mấy lít? Nhớ: một nghìn ml là một lít.\nTự kiểm tra: nếu đáp số tính bằng ml, con có thể đổi sang lít xem có khớp với lựa chọn không."
+    },
+    {
+     "id": "t5-q13",
+     "q": "750 ml + 250 ml = ?",
+     "options": [
+      "900 ml",
+      "100 ml",
+      "1500 ml",
+      "1000 ml"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính tổng 750 ml + 250 ml.\nDấu hiệu nhận biết: hai số đo cùng đơn vị ml -> cộng các số, giữ nguyên đơn vị.\nCách nghĩ: cộng từ hàng đơn vị: 0 + 0, rồi hàng chục 5 + 5 (nhớ 1), rồi hàng trăm. Ví dụ: 600 ml + 300 ml = 900 ml.\nTự kiểm tra: lấy kết quả trừ đi 250 ml phải còn 750 ml."
+    },
+    {
+     "id": "t5-q14",
+     "q": "Đơn vị đo nhiệt độ là:",
+     "options": [
+      "kg",
+      "ml",
+      "°C",
+      "mm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đơn vị dùng để đo nhiệt độ (nóng, lạnh).\nDấu hiệu nhận biết: nhiệt độ cho biết nóng hay lạnh, khác với độ dài, cân nặng, dung tích.\nCách nghĩ: cm dùng đo độ dài, kg đo cân nặng, l đo lượng nước. Vậy đơn vị nào đọc là \"độ C\"?\nTự kiểm tra: loại các đơn vị đo độ dài, khối lượng và dung tích."
+    },
+    {
+     "id": "t5-q15",
+     "q": "Dụng cụ dùng để đo nhiệt độ là:",
+     "options": [
+      "Cân",
+      "Nhiệt kế",
+      "Bình chia độ",
+      "Thước kẻ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Dụng cụ dùng để đo nhiệt độ.\nDấu hiệu nhận biết: cần dụng cụ có cột chất lỏng dâng lên khi nóng, hạ xuống khi lạnh.\nCách nghĩ: khi con bị sốt, mẹ dùng dụng cụ gì kẹp vào nách để biết con nóng bao nhiêu độ?\nTự kiểm tra: cân dùng để đo cân nặng, thước để đo độ dài – loại đi."
+    },
+    {
+     "id": "t5-q16",
+     "q": "Nhiệt độ cơ thể của một người khỏe mạnh khoảng:",
+     "options": [
+      "100°C",
+      "10°C",
+      "50°C",
+      "37°C"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhiệt độ cơ thể người khoẻ mạnh.\nDấu hiệu nhận biết: người khoẻ có nhiệt độ ấm, không lạnh như nước đá, không nóng như nước sôi.\nCách nghĩ: nước đá tan khoảng 0 độ, nước sôi khoảng 100 độ. Thân nhiệt người khoẻ là một số ở giữa, cao hơn 36 một chút. Con nhớ lại số trên nhiệt kế khi đi khám.\nTự kiểm tra: loại các nhiệt độ quá lạnh hoặc quá nóng, không thể là thân nhiệt."
+    },
+    {
+     "id": "t5-q17",
+     "q": "Nước sôi ở nhiệt độ:",
+     "options": [
+      "0°C",
+      "37°C",
+      "100°C",
+      "50°C"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nước sôi ở nhiệt độ bao nhiêu.\nDấu hiệu nhận biết: nước sôi là rất nóng – mốc nhiệt độ cao cần nhớ.\nCách nghĩ: nước đá tan ở mốc thấp nhất trong các mốc đã học. Nước sôi ở mốc cao nhất, là một số tròn trăm. Đó là số nào?\nTự kiểm tra: thân nhiệt người khoẻ chưa đến 40 độ, nên nước sôi phải nóng hơn nhiều."
+    },
+    {
+     "id": "t5-q18",
+     "q": "Cốc nước có đá đang tan có nhiệt độ khoảng:",
+     "options": [
+      "0°C",
+      "10°C",
+      "37°C",
+      "100°C"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhiệt độ của cốc nước có đá đang tan.\nDấu hiệu nhận biết: nước đá đang tan là một mốc nhiệt độ rất lạnh cần nhớ.\nCách nghĩ: mốc nhiệt độ nào là nơi nước bắt đầu đóng băng, cũng là nơi đá bắt đầu tan? Đó là số nhỏ nhất trên nhiệt kế thường gặp.\nTự kiểm tra: loại các nhiệt độ ấm như nhiệt độ phòng hay thân nhiệt."
+    },
+    {
+     "id": "t5-q19",
+     "q": "Hôm nay nhiệt độ là 30°C, hôm qua là 25°C. Hôm nay nóng hơn hôm qua bao nhiêu độ?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "☀️",
+        "caption": "Hôm nay: 30°C"
+       },
+       {
+        "who": "⛅",
+        "caption": "Hôm qua: 25°C"
+       },
+       {
+        "who": "🌡️",
+        "items": [
+         {
+          "icon": "🌡️",
+          "count": "?"
+         }
+        ],
+        "caption": "Hôm nay nóng hơn ? độ"
+       }
+      ]
+     },
+     "options": [
+      "5°C",
+      "55°C",
+      "15°C",
+      "25°C"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hôm nay nóng hơn hôm qua bao nhiêu độ.\nDấu hiệu nhận biết: \"nóng hơn bao nhiêu\" -> tìm phần chênh lệch -> phép trừ.\nCách nghĩ: hôm nay bao nhiêu độ? Hôm qua bao nhiêu độ? Lấy số lớn trừ số bé. Ví dụ: 28 độ và 26 độ thì chênh nhau 2 độ.\nTự kiểm tra: cộng nhiệt độ hôm qua với số độ con tìm được phải ra nhiệt độ hôm nay."
+    },
+    {
+     "id": "t5-q20",
+     "q": "Chiếc bút chì mới dài khoảng:",
+     "options": [
+      "15 mm",
+      "150 cm",
+      "15 m",
+      "15 cm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chiếc bút chì mới dài khoảng bao nhiêu.\nDấu hiệu nhận biết: ước lượng độ dài một đồ vật quen thuộc.\nCách nghĩ: bút chì dài hơn hay ngắn hơn gang tay con? Gang tay con khoảng 12–14 cm. Bút chì có dài tới 1 mét không? Có ngắn chỉ bằng vài mi-li-mét không?\nTự kiểm tra: loại các số đo quá dài (bằng mét) hoặc quá ngắn (bằng mm)."
+    },
+    {
+     "id": "t5-q21",
+     "q": "Một cuốn vở mỏng dày khoảng:",
+     "options": [
+      "5 m",
+      "5 dm",
+      "5 mm",
+      "50 cm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Một cuốn vở mỏng dày khoảng bao nhiêu.\nDấu hiệu nhận biết: ước lượng độ dày – rất nhỏ, thường đo bằng mm.\nCách nghĩ: cuốn vở mỏng có dày bằng một gang tay không? Hay chỉ dày khoảng vài vạch nhỏ trên thước? Con thử đặt thước cạnh cuốn vở.\nTự kiểm tra: loại các số đo bằng cm, dm quá lớn so với độ dày cuốn vở."
+    },
+    {
+     "id": "t5-q22",
+     "q": "Một quả trứng gà nặng khoảng:",
+     "options": [
+      "50 g",
+      "50 kg",
+      "5 kg",
+      "500 kg"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Một quả trứng gà nặng khoảng bao nhiêu.\nDấu hiệu nhận biết: ước lượng cân nặng vật nhẹ – thường đo bằng gam.\nCách nghĩ: quả trứng có nặng bằng một bao gạo (nhiều ki-lô-gam) không? Khoảng 20 quả trứng mới nặng được 1 kg. Vậy một quả nặng khoảng mấy chục gam?\nTự kiểm tra: loại các số đo bằng kg và các số gam quá lớn."
+    },
+    {
+     "id": "t5-q23",
+     "q": "Một hộp sữa chua chứa khoảng:",
+     "options": [
+      "100 l",
+      "10 l",
+      "1000 l",
+      "100 ml"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Một hộp sữa chua chứa khoảng bao nhiêu.\nDấu hiệu nhận biết: ước lượng dung tích vật nhỏ – thường đo bằng ml.\nCách nghĩ: hộp sữa chua nhỏ hơn nhiều so với chai nước 1 lít. Khoảng 10 hộp sữa chua mới bằng 1 lít. Vậy một hộp khoảng bao nhiêu ml?\nTự kiểm tra: loại các số đo bằng lít quá lớn hoặc vài ml quá ít."
+    },
+    {
+     "id": "t5-q24",
+     "q": "Can có 5 l nước. Người ta rót ra 2 l 500 ml. Trong can còn lại:",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "🪣",
+        "items": [
+         {
+          "icon": "💧",
+          "count": 5
+         }
+        ],
+        "caption": "Can có 5 l nước"
+       },
+       {
+        "who": "🪣",
+        "to": "🫙",
+        "items": [
+         {
+          "icon": "💧",
+          "count": "?"
+         }
+        ],
+        "caption": "Rót ra 2 l 500 ml"
+       },
+       {
+        "who": "🪣",
+        "items": [
+         {
+          "icon": "💧",
+          "count": "?"
+         }
+        ],
+        "caption": "Trong can còn lại ?"
+       }
+      ]
+     },
+     "options": [
+      "3 l 500 ml",
+      "2 l 500 ml",
+      "2 l",
+      "3 l"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Trong can còn lại bao nhiêu nước.\nDấu hiệu nhận biết: \"rót ra\" -> lượng nước bớt đi -> phép trừ; số đo có hai đơn vị.\nCách nghĩ: đổi về cùng đơn vị ml: can có 5 l là bao nhiêu ml? Lượng rót ra là bao nhiêu ml? Trừ đi rồi đổi lại thành \"... l ... ml\". Ví dụ: 3 l − 1 l 200 ml = 3000 ml − 1200 ml = 1800 ml = 1 l 800 ml.\nTự kiểm tra: cộng lượng còn lại với lượng đã rót ra phải bằng 5 l."
+    },
+    {
+     "id": "t5-q25",
+     "q": "Mỗi gói kẹo nặng 250 g. Bốn gói kẹo như thế nặng:",
+     "figure": {
+      "type": "groups",
+      "count": 4,
+      "each": 1,
+      "icon": "🍬",
+      "caption": "4 gói kẹo, mỗi gói nặng 250 g. Bốn gói nặng ?"
+     },
+     "options": [
+      "800 g",
+      "100 g",
+      "1 kg",
+      "1 kg 250 g"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Bốn gói kẹo nặng bao nhiêu.\nDấu hiệu nhận biết: mỗi gói 250 g, có 4 gói -> phép nhân (hoặc cộng 4 lần).\nCách nghĩ: bước 1: 250 g × 4 được bao nhiêu gam? Bước 2: đổi số gam đó ra ki-lô-gam. Ví dụ: 4 gói, mỗi gói 500 g là 2000 g = 2 kg.\nTự kiểm tra: cộng 250 g bốn lần xem có ra cùng kết quả không."
+    },
+    {
+     "id": "t5-q26",
+     "q": "Túi đường nặng 1 kg, mẹ đã dùng 350 g. Hỏi túi đường còn lại bao nhiêu gam?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👩",
+        "items": [
+         {
+          "icon": "🛍️",
+          "count": 1
+         }
+        ],
+        "caption": "Túi đường nặng 1 kg"
+       },
+       {
+        "who": "👩",
+        "items": [
+         {
+          "icon": "🥄",
+          "count": 1
+         }
+        ],
+        "caption": "Mẹ đã dùng 350 g"
+       },
+       {
+        "who": "👩",
+        "items": [
+         {
+          "icon": "🛍️",
+          "count": "?"
+         }
+        ],
+        "caption": "Túi đường còn lại ? g"
+       }
+      ]
+     },
+     "options": [
+      "650 g",
+      "750 g",
+      "350 g",
+      "1350 g"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Túi đường còn lại bao nhiêu gam.\nDấu hiệu nhận biết: \"đã dùng\" -> bớt đi -> phép trừ; hai số đo khác đơn vị.\nCách nghĩ: bước 1: đổi cân nặng túi đường ra gam (ki-lô-gam bằng bao nhiêu gam?). Bước 2: trừ đi 350 g. Ví dụ: 2 kg dùng 500 g thì còn 2000 g − 500 g = 1500 g.\nTự kiểm tra: cộng số gam còn lại với 350 g phải bằng cân nặng túi đường lúc đầu."
+    },
+    {
+     "id": "t5-q27",
+     "q": "Sợi dây dài 1 m, cắt đi 250 mm. Sợi dây còn lại dài:",
+     "options": [
+      "850 mm",
+      "75 mm",
+      "250 mm",
+      "750 mm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Sợi dây còn lại dài bao nhiêu.\nDấu hiệu nhận biết: \"cắt đi\" -> bớt đi -> phép trừ; hai số đo khác đơn vị.\nCách nghĩ: bước 1: đổi 1 m ra mi-li-mét. Bước 2: trừ đi 250 mm. Ví dụ: 1 m cắt đi 400 mm thì còn 600 mm.\nTự kiểm tra: cộng phần còn lại với 250 mm phải bằng đúng 1 m."
+    },
+    {
+     "id": "t5-q28",
+     "q": "Dấu thích hợp điền vào chỗ chấm: 8 cm ... 79 mm",
+     "options": [
+      "<",
+      "=",
+      ">",
+      "không điền được dấu nào"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? So sánh 8 cm và 79 mm.\nDấu hiệu nhận biết: hai số đo khác đơn vị -> đổi về cùng mm rồi so sánh.\nCách nghĩ: 8 cm bằng bao nhiêu mm? Số đó so với 79 thì lớn hơn hay bé hơn? Đừng so 8 với 79 khi chưa đổi.\nTự kiểm tra: đọc lại cả câu với dấu con chọn xem có đúng không."
+    },
+    {
+     "id": "t5-q29",
+     "q": "4 kg 200 g = ... g",
+     "options": [
+      "4200",
+      "4020",
+      "420",
+      "6200"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? 4 kg 200 g bằng bao nhiêu gam.\nDấu hiệu nhận biết: số đo có hai đơn vị -> đổi phần kg ra g rồi cộng phần g.\nCách nghĩ: bước 1: 4 kg bằng bao nhiêu gam? Bước 2: cộng thêm 200 g. Ví dụ: 2 kg 500 g = 2000 g + 500 g = 2500 g.\nTự kiểm tra: con đã cộng phần 200 g chưa?"
+    },
+    {
+     "id": "t5-q30",
+     "q": "Buổi sáng nhiệt độ là 22°C, đến trưa tăng thêm 9°C. Buổi trưa nhiệt độ là:",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "🌅",
+        "caption": "Buổi sáng: 22°C"
+       },
+       {
+        "who": "☀️",
+        "caption": "Đến trưa tăng thêm 9°C"
+       },
+       {
+        "who": "🌡️",
+        "items": [
+         {
+          "icon": "🌡️",
+          "count": "?"
+         }
+        ],
+        "caption": "Buổi trưa: ?°C"
+       }
+      ]
+     },
+     "options": [
+      "13°C",
+      "31°C",
+      "29°C",
+      "21°C"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Buổi trưa nhiệt độ là bao nhiêu.\nDấu hiệu nhận biết: \"tăng thêm\" -> nhiệt độ nhiều lên -> phép cộng.\nCách nghĩ: buổi sáng bao nhiêu độ? Tăng thêm mấy độ? Tăng thêm thì cộng hay trừ? Ví dụ: 20 độ tăng thêm 5 độ thành 25 độ.\nTự kiểm tra: lấy nhiệt độ buổi trưa trừ 9 độ phải ra nhiệt độ buổi sáng."
+    },
+    {
+     "id": "t5-q31",
+     "q": "Mỗi cốc chứa 200 ml nước. Muốn rót đầy 4 cốc như thế cần bao nhiêu mi-li-lít nước?",
+     "figure": {
+      "type": "groups",
+      "count": 4,
+      "each": 1,
+      "icon": "🥛",
+      "caption": "Mỗi cốc chứa 200 ml. Rót đầy 4 cốc cần ? ml"
+     },
+     "options": [
+      "600 ml",
+      "204 ml",
+      "800 ml",
+      "8 l"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Rót đầy 4 cốc cần bao nhiêu mi-li-lít.\nDấu hiệu nhận biết: \"mỗi cốc ... 4 cốc\" -> nhiều nhóm bằng nhau -> phép nhân.\nCách nghĩ: mỗi cốc chứa bao nhiêu ml? Có mấy cốc? Nhân hai số đó. Ví dụ: 3 cốc, mỗi cốc 100 ml thì cần 300 ml.\nTự kiểm tra: cộng 200 ml bốn lần xem có ra cùng kết quả không."
+    },
+    {
+     "id": "t5-q32",
+     "q": "Quả dưa nặng 1 kg 200 g, quả bưởi nặng 800 g. Quả dưa nặng hơn quả bưởi bao nhiêu gam?",
+     "options": [
+      "1000 g",
+      "200 g",
+      "2 kg",
+      "400 g"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Quả dưa nặng hơn quả bưởi bao nhiêu gam.\nDấu hiệu nhận biết: \"nặng hơn bao nhiêu\" -> tìm phần chênh lệch -> phép trừ; hai số đo khác đơn vị.\nCách nghĩ: bước 1: đổi cân nặng quả dưa ra gam (1 kg 200 g bằng bao nhiêu gam?). Bước 2: lấy số đó trừ 800 g. Ví dụ: 1 kg 500 g hơn 700 g là 1500 g − 700 g = 800 g.\nTự kiểm tra: cộng cân nặng quả bưởi với số gam con tìm được phải bằng cân nặng quả dưa."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Phép nhân, phép chia trong phạm vi 1000",
+   "theory": {
+    "intro": "Bài này giúp con nhân số có ba chữ số với số có một chữ số, chia số có ba chữ số cho số có một chữ số, tính giá trị biểu thức số và so sánh số lớn gấp mấy lần số bé.",
+    "sections": [
+     {
+      "heading": "1. Nhân số có ba chữ số với số có một chữ số",
+      "content": "Đặt tính thẳng cột, nhân lần lượt từ phải sang trái: hàng đơn vị, hàng chục, hàng trăm.\nTích ở hàng nào từ 10 trở lên thì viết chữ số hàng đơn vị, nhớ số chục sang hàng bên trái.\nNhớ cộng số đã nhớ vào kết quả nhân của hàng tiếp theo.",
+      "examples": [
+       "124 × 4: 4 × 4 = 16 viết 6 nhớ 1; 2 × 4 = 8 thêm 1 là 9; 1 × 4 = 4 -> 496.",
+       "238 × 3: 8 × 3 = 24 viết 4 nhớ 2; 3 × 3 = 9 thêm 2 là 11 viết 1 nhớ 1; 2 × 3 = 6 thêm 1 là 7 -> 714."
+      ]
+     },
+     {
+      "heading": "2. Chia số có ba chữ số cho số có một chữ số",
+      "content": "Chia từ trái sang phải, mỗi lượt: chia – nhân – trừ – hạ.\nNếu chữ số hàng trăm bé hơn số chia thì lấy hai chữ số đầu để chia.\nNếu sau khi hạ, số bị chia ở lượt đó bé hơn số chia thì viết 0 vào thương rồi hạ tiếp (thương có chữ số 0).\nPhép chia có dư: số dư phải bé hơn số chia.",
+      "examples": [
+       "816 : 8: 8 chia 8 được 1; hạ 1, 1 chia 8 được 0, viết 0; hạ 6 được 16, 16 chia 8 được 2 -> 102.",
+       "432 : 6: 4 bé hơn 6 nên lấy 43 chia 6 được 7, dư 1; hạ 2 được 12, chia 6 được 2 -> 72.",
+       "245 : 4 = 61 (dư 1) vì 61 × 4 = 244."
+      ]
+     },
+     {
+      "heading": "3. Biểu thức số và cách tính giá trị",
+      "content": "Biểu thức chỉ có cộng, trừ (hoặc chỉ có nhân, chia): tính lần lượt từ trái sang phải.\nBiểu thức có cả cộng, trừ và nhân, chia: thực hiện nhân, chia trước; cộng, trừ sau.\nBiểu thức có dấu ngoặc ( ): thực hiện phép tính trong ngoặc trước.",
+      "examples": [
+       "125 + 37 − 62 = 162 − 62 = 100.",
+       "60 + 40 × 3 = 60 + 120 = 180.",
+       "(60 + 40) × 3 = 100 × 3 = 300."
+      ]
+     },
+     {
+      "heading": "4. So sánh số lớn gấp mấy lần số bé",
+      "content": "Muốn biết số lớn gấp mấy lần số bé, ta lấy số lớn chia cho số bé.\nChú ý khác với \"hơn bao nhiêu\" (lấy số lớn trừ số bé).",
+      "figure": {
+       "type": "story",
+       "scenes": [
+        {
+         "who": "🦢",
+         "items": [
+          {
+           "icon": "🧱",
+           "count": 8
+          }
+         ],
+         "caption": "Ngỗng nặng 8 kg"
+        },
+        {
+         "who": "🐔",
+         "items": [
+          {
+           "icon": "🧱",
+           "count": 2
+          }
+         ],
+         "caption": "Gà nặng 2 kg"
+        },
+        {
+         "caption": "8 : 2 = 4 → ngỗng nặng gấp 4 lần gà"
+        }
+       ]
+      },
+      "examples": [
+       "42 gấp 6 số lần là 42 : 6 = 7 (lần).",
+       "Con ngỗng 8 kg, con gà 2 kg: ngỗng nặng gấp 8 : 2 = 4 (lần) con gà."
+      ]
+     }
+    ],
+    "memorize": [
+     "Nhân: từ phải sang trái; chia: từ trái sang phải.",
+     "Mỗi lượt chia: chia – nhân – trừ – hạ; không chia được thì viết 0 vào thương.",
+     "Chỉ có +, − (hoặc chỉ có ×, :): tính từ trái sang phải.",
+     "Có cả +, − và ×, :: nhân, chia trước; cộng, trừ sau.",
+     "Có dấu ngoặc: tính trong ngoặc trước.",
+     "Số lớn gấp số bé bao nhiêu lần: lấy số lớn chia cho số bé."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t6-q1",
+     "q": "213 × 3 = ?",
+     "options": [
+      "639",
+      "636",
+      "693",
+      "216"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính tích 213 × 3.\nDấu hiệu nhận biết: nhân số có 3 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 3 lần lượt với từng chữ số của 213, bắt đầu từ hàng đơn vị. Hàng đơn vị: 3 × 3 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 213 gần 200, mà 200 × 3 = 600, nên kết quả phải gần số này. Lấy kết quả chia cho 3 cũng phải ra 213."
+    },
+    {
+     "id": "t6-q2",
+     "q": "124 × 4 = ?",
+     "options": [
+      "486",
+      "496",
+      "4816",
+      "128"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính tích 124 × 4.\nDấu hiệu nhận biết: nhân số có 3 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 4 lần lượt với từng chữ số của 124, bắt đầu từ hàng đơn vị. Hàng đơn vị: 4 × 4 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 124 gần 100, mà 100 × 4 = 400, nên kết quả phải gần số này. Lấy kết quả chia cho 4 cũng phải ra 124."
+    },
+    {
+     "id": "t6-q3",
+     "q": "105 × 6 = ?",
+     "options": [
+      "605",
+      "63",
+      "630",
+      "636"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính tích 105 × 6.\nDấu hiệu nhận biết: nhân số có 3 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 6 lần lượt với từng chữ số của 105, bắt đầu từ hàng đơn vị. Hàng đơn vị: 5 × 6 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 105 gần 100, mà 100 × 6 = 600, nên kết quả phải gần số này. Lấy kết quả chia cho 6 cũng phải ra 105."
+    },
+    {
+     "id": "t6-q4",
+     "q": "238 × 3 = ?",
+     "options": [
+      "694",
+      "241",
+      "614",
+      "714"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính tích 238 × 3.\nDấu hiệu nhận biết: nhân số có 3 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 3 lần lượt với từng chữ số của 238, bắt đầu từ hàng đơn vị. Hàng đơn vị: 8 × 3 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 238 gần 200, mà 200 × 3 = 600, nên kết quả phải gần số này. Lấy kết quả chia cho 3 cũng phải ra 238."
+    },
+    {
+     "id": "t6-q5",
+     "q": "156 × 5 = ?",
+     "options": [
+      "750",
+      "705",
+      "580",
+      "780"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính tích 156 × 5.\nDấu hiệu nhận biết: nhân số có 3 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 5 lần lượt với từng chữ số của 156, bắt đầu từ hàng đơn vị. Hàng đơn vị: 6 × 5 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 156 gần 200, mà 200 × 5 = 1000, nên kết quả phải gần số này. Lấy kết quả chia cho 5 cũng phải ra 156."
+    },
+    {
+     "id": "t6-q6",
+     "q": "369 : 3 = ?",
+     "options": [
+      "123",
+      "122",
+      "133",
+      "121"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính 369 : 3.\nDấu hiệu nhận biết: chia số có 3 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: mỗi lượt làm 4 việc: chia – nhân – trừ – hạ. Lượt đầu: 3 chia cho 3 được mấy? Nhân lại, trừ đi, rồi hạ chữ số tiếp theo xuống và chia tiếp. Lượt nào không đủ chia thì viết 0 vào thương.\nTự kiểm tra: lấy thương nhân với 3, cộng thêm số dư (nếu có), phải ra đúng 369. Số dư phải bé hơn 3."
+    },
+    {
+     "id": "t6-q7",
+     "q": "848 : 4 = ?",
+     "options": [
+      "221",
+      "212",
+      "202",
+      "122"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính 848 : 4.\nDấu hiệu nhận biết: chia số có 3 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: mỗi lượt làm 4 việc: chia – nhân – trừ – hạ. Lượt đầu: 8 chia cho 4 được mấy? Nhân lại, trừ đi, rồi hạ chữ số tiếp theo xuống và chia tiếp. Lượt nào không đủ chia thì viết 0 vào thương.\nTự kiểm tra: lấy thương nhân với 4, cộng thêm số dư (nếu có), phải ra đúng 848. Số dư phải bé hơn 4."
+    },
+    {
+     "id": "t6-q8",
+     "q": "615 : 5 = ?",
+     "options": [
+      "113",
+      "610",
+      "132",
+      "123"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 615 : 5.\nDấu hiệu nhận biết: chia số có 3 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: mỗi lượt làm 4 việc: chia – nhân – trừ – hạ. Lượt đầu: 6 chia cho 5 được mấy? Nhân lại, trừ đi, rồi hạ chữ số tiếp theo xuống và chia tiếp. Lượt nào không đủ chia thì viết 0 vào thương.\nTự kiểm tra: lấy thương nhân với 5, cộng thêm số dư (nếu có), phải ra đúng 615. Số dư phải bé hơn 5."
+    },
+    {
+     "id": "t6-q9",
+     "q": "816 : 8 = ?",
+     "options": [
+      "12",
+      "102",
+      "120",
+      "112"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính 816 : 8.\nDấu hiệu nhận biết: chia số có 3 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: mỗi lượt làm 4 việc: chia – nhân – trừ – hạ. Lượt đầu: 8 chia cho 8 được mấy? Nhân lại, trừ đi, rồi hạ chữ số tiếp theo xuống và chia tiếp. Lượt nào không đủ chia thì viết 0 vào thương.\nTự kiểm tra: lấy thương nhân với 8, cộng thêm số dư (nếu có), phải ra đúng 816. Số dư phải bé hơn 8."
+    },
+    {
+     "id": "t6-q10",
+     "q": "560 : 7 = ?",
+     "options": [
+      "80",
+      "8",
+      "800",
+      "81"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính 560 : 7.\nDấu hiệu nhận biết: chia số có 3 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: mỗi lượt làm 4 việc: chia – nhân – trừ – hạ. Lượt đầu: 56 chia cho 7 được mấy? Nhân lại, trừ đi, rồi hạ chữ số tiếp theo xuống và chia tiếp. Lượt nào không đủ chia thì viết 0 vào thương.\nTự kiểm tra: lấy thương nhân với 7, cộng thêm số dư (nếu có), phải ra đúng 560. Số dư phải bé hơn 7."
+    },
+    {
+     "id": "t6-q11",
+     "q": "432 : 6 = ?",
+     "options": [
+      "62",
+      "82",
+      "72",
+      "71"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 432 : 6.\nDấu hiệu nhận biết: chia số có 3 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: mỗi lượt làm 4 việc: chia – nhân – trừ – hạ. Lượt đầu: 43 chia cho 6 được mấy? Nhân lại, trừ đi, rồi hạ chữ số tiếp theo xuống và chia tiếp. Lượt nào không đủ chia thì viết 0 vào thương.\nTự kiểm tra: lấy thương nhân với 6, cộng thêm số dư (nếu có), phải ra đúng 432. Số dư phải bé hơn 6."
+    },
+    {
+     "id": "t6-q12",
+     "q": "245 : 4 = ?",
+     "options": [
+      "60 (dư 5)",
+      "61",
+      "62 (dư 3)",
+      "61 (dư 1)"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 245 : 4.\nDấu hiệu nhận biết: chia số có 3 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: mỗi lượt làm 4 việc: chia – nhân – trừ – hạ. Lượt đầu: 24 chia cho 4 được mấy? Nhân lại, trừ đi, rồi hạ chữ số tiếp theo xuống và chia tiếp. Lượt nào không đủ chia thì viết 0 vào thương.\nTự kiểm tra: lấy thương nhân với 4, cộng thêm số dư (nếu có), phải ra đúng 245. Số dư phải bé hơn 4."
+    },
+    {
+     "id": "t6-q13",
+     "q": "734 : 7 = ?",
+     "options": [
+      "14 (dư 6)",
+      "105 (dư 1)",
+      "104",
+      "104 (dư 6)"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 734 : 7.\nDấu hiệu nhận biết: chia số có 3 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: mỗi lượt làm 4 việc: chia – nhân – trừ – hạ. Lượt đầu: 7 chia cho 7 được mấy? Nhân lại, trừ đi, rồi hạ chữ số tiếp theo xuống và chia tiếp. Lượt nào không đủ chia thì viết 0 vào thương.\nTự kiểm tra: lấy thương nhân với 7, cộng thêm số dư (nếu có), phải ra đúng 734. Số dư phải bé hơn 7."
+    },
+    {
+     "id": "t6-q14",
+     "q": "Giá trị của biểu thức 125 + 37 − 62 là:",
+     "options": [
+      "100",
+      "24",
+      "150",
+      "110"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Giá trị của biểu thức 125 + 37 − 62.\nDấu hiệu nhận biết: chỉ có phép cộng và phép trừ -> tính lần lượt từ trái sang phải.\nCách nghĩ: bước 1: 125 + 37 bằng bao nhiêu? Bước 2: lấy kết quả đó trừ 62. Ví dụ: 20 + 5 − 3 = 25 − 3 = 22.\nTự kiểm tra: con đã tính từ trái sang phải chưa? Lấy kết quả cộng 62 phải bằng 125 + 37."
+    },
+    {
+     "id": "t6-q15",
+     "q": "Giá trị của biểu thức 8 × 9 : 6 là:",
+     "options": [
+      "72",
+      "12",
+      "48",
+      "13"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Giá trị của biểu thức 8 × 9 : 6.\nDấu hiệu nhận biết: chỉ có phép nhân và phép chia -> tính lần lượt từ trái sang phải.\nCách nghĩ: bước 1: 8 × 9 bằng bao nhiêu? Bước 2: lấy kết quả đó chia cho 6. Ví dụ: 2 × 5 : 2 = 10 : 2 = 5.\nTự kiểm tra: lấy kết quả nhân 6 phải bằng 8 × 9."
+    },
+    {
+     "id": "t6-q16",
+     "q": "Giá trị của biểu thức 60 + 40 × 3 là:",
+     "options": [
+      "300",
+      "140",
+      "220",
+      "180"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Giá trị của biểu thức 60 + 40 × 3.\nDấu hiệu nhận biết: có cả cộng và nhân, không có ngoặc -> nhân trước, cộng sau.\nCách nghĩ: bước 1: 40 × 3 bằng bao nhiêu? Bước 2: cộng thêm 60. Ví dụ: 10 + 5 × 2 = 10 + 10 = 20.\nTự kiểm tra: nếu con cộng 60 + 40 trước là làm sai thứ tự."
+    },
+    {
+     "id": "t6-q17",
+     "q": "Giá trị của biểu thức (60 + 40) × 3 là:",
+     "options": [
+      "300",
+      "180",
+      "200",
+      "220"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Giá trị của biểu thức (60 + 40) × 3.\nDấu hiệu nhận biết: có dấu ngoặc -> tính trong ngoặc trước.\nCách nghĩ: bước 1: trong ngoặc 60 + 40 bằng bao nhiêu? Bước 2: nhân kết quả với 3. Ví dụ: (10 + 5) × 2 = 15 × 2 = 30.\nTự kiểm tra: so sánh với bài không có ngoặc: dấu ngoặc làm kết quả khác đi."
+    },
+    {
+     "id": "t6-q18",
+     "q": "Giá trị của biểu thức 100 − 36 : 4 là:",
+     "options": [
+      "16",
+      "96",
+      "91",
+      "9"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Giá trị của biểu thức 100 − 36 : 4.\nDấu hiệu nhận biết: có cả trừ và chia, không có ngoặc -> chia trước, trừ sau.\nCách nghĩ: bước 1: 36 : 4 bằng bao nhiêu? Bước 2: lấy 100 trừ kết quả đó. Ví dụ: 20 − 8 : 2 = 20 − 4 = 16.\nTự kiểm tra: nếu con trừ 100 − 36 trước là làm sai thứ tự."
+    },
+    {
+     "id": "t6-q19",
+     "q": "Giá trị của biểu thức (100 − 36) : 4 là:",
+     "options": [
+      "91",
+      "16",
+      "25",
+      "61"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Giá trị của biểu thức (100 − 36) : 4.\nDấu hiệu nhận biết: có dấu ngoặc -> tính trong ngoặc trước.\nCách nghĩ: bước 1: trong ngoặc 100 − 36 bằng bao nhiêu? Bước 2: chia kết quả cho 4. Ví dụ: (20 − 8) : 2 = 12 : 2 = 6.\nTự kiểm tra: lấy kết quả nhân 4 phải bằng giá trị trong ngoặc."
+    },
+    {
+     "id": "t6-q20",
+     "q": "Khi tính giá trị biểu thức có cả cộng, trừ, nhân, chia và không có dấu ngoặc, ta làm thế nào?",
+     "options": [
+      "Thực hiện từ trái sang phải bất kể phép tính nào",
+      "Thực hiện cộng, trừ trước; nhân, chia sau",
+      "Thực hiện phép tính có số lớn nhất trước",
+      "Thực hiện nhân, chia trước; cộng, trừ sau"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thứ tự tính biểu thức có cả cộng, trừ, nhân, chia, không có ngoặc.\nDấu hiệu nhận biết: biểu thức \"trộn\" bốn phép tính, không có dấu ngoặc.\nCách nghĩ: thử với 2 + 3 × 4: nếu tính từ trái sang phải được bao nhiêu? Nếu nhân trước được bao nhiêu? Quy tắc đã học là làm phép nào trước?\nTự kiểm tra: loại câu nói \"từ trái sang phải\" – đó là quy tắc khi chỉ có cộng, trừ (hoặc chỉ có nhân, chia)."
+    },
+    {
+     "id": "t6-q21",
+     "q": "Khi biểu thức có dấu ngoặc, ta thực hiện:",
+     "options": [
+      "Phép tính trong ngoặc trước",
+      "Phép tính ngoài ngoặc trước",
+      "Bỏ ngoặc đi rồi tính từ trái sang phải",
+      "Tính từ phải sang trái"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Khi biểu thức có dấu ngoặc thì làm phần nào trước.\nDấu hiệu nhận biết: có dấu ngoặc ( ).\nCách nghĩ: dấu ngoặc giống như \"ô ưu tiên\". Ví dụ: (2 + 3) × 4: con làm 2 + 3 trước hay 3 × 4 trước?\nTự kiểm tra: thử tính ví dụ theo cách con chọn xem có giống cách làm trong bài học không."
+    },
+    {
+     "id": "t6-q22",
+     "q": "Giá trị của biểu thức 450 − 50 × 2 là:",
+     "options": [
+      "800",
+      "250",
+      "400",
+      "350"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Giá trị của biểu thức 450 − 50 × 2.\nDấu hiệu nhận biết: có cả trừ và nhân, không có ngoặc -> nhân trước, trừ sau.\nCách nghĩ: bước 1: 50 × 2 bằng bao nhiêu? Bước 2: lấy 450 trừ kết quả đó. Ví dụ: 30 − 5 × 2 = 30 − 10 = 20.\nTự kiểm tra: nếu con trừ 450 − 50 trước là làm sai thứ tự."
+    },
+    {
+     "id": "t6-q23",
+     "q": "Số 42 gấp mấy lần số 6?",
+     "options": [
+      "36 lần",
+      "48 lần",
+      "7 lần",
+      "6 lần"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số 42 gấp mấy lần số 6.\nDấu hiệu nhận biết: \"gấp mấy lần\" -> lấy số lớn chia cho số bé (không phải phép trừ).\nCách nghĩ: số lớn là bao nhiêu? Số bé là bao nhiêu? Số bé nhân với mấy thì bằng số lớn? Ví dụ: 10 gấp 10 : 2 = 5 lần 2.\nTự kiểm tra: lấy số bé nhân với số lần con tìm được phải ra đúng số lớn. Đừng nhầm với \"hơn bao nhiêu\" (42 − 6)."
+    },
+    {
+     "id": "t6-q24",
+     "q": "Con gà nặng 2 kg, con ngỗng nặng 8 kg. Hỏi con ngỗng nặng gấp mấy lần con gà?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "🐔",
+        "items": [
+         {
+          "icon": "🧱",
+          "count": 2
+         }
+        ],
+        "caption": "Con gà nặng 2 kg"
+       },
+       {
+        "who": "🦢",
+        "items": [
+         {
+          "icon": "🧱",
+          "count": 8
+         }
+        ],
+        "caption": "Con ngỗng nặng 8 kg"
+       },
+       {
+        "who": "🦢",
+        "items": [
+         {
+          "icon": "🐔",
+          "count": "?"
+         }
+        ],
+        "caption": "Ngỗng nặng gấp ? lần con gà"
+       }
+      ]
+     },
+     "options": [
+      "6 lần",
+      "4 lần",
+      "10 lần",
+      "16 lần"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Con ngỗng nặng gấp mấy lần con gà.\nDấu hiệu nhận biết: \"gấp mấy lần\" -> lấy số lớn chia cho số bé (không phải phép trừ).\nCách nghĩ: số lớn là bao nhiêu kg? Số bé là bao nhiêu kg? Số bé nhân với mấy thì bằng số lớn? Ví dụ: 10 gấp 10 : 2 = 5 lần 2.\nTự kiểm tra: lấy số bé nhân với số lần con tìm được phải ra đúng số lớn. Đừng nhầm với \"hơn bao nhiêu\" (8 − 2)."
+    },
+    {
+     "id": "t6-q25",
+     "q": "Đoạn thẳng AB dài 30 cm, đoạn thẳng CD dài 5 cm. Đoạn AB dài gấp mấy lần đoạn CD?",
+     "options": [
+      "25 lần",
+      "35 lần",
+      "5 lần",
+      "6 lần"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đoạn AB dài gấp mấy lần đoạn CD.\nDấu hiệu nhận biết: \"gấp mấy lần\" -> lấy số lớn chia cho số bé (không phải phép trừ).\nCách nghĩ: số lớn là bao nhiêu cm? Số bé là bao nhiêu cm? Số bé nhân với mấy thì bằng số lớn? Ví dụ: 10 gấp 10 : 2 = 5 lần 2.\nTự kiểm tra: lấy số bé nhân với số lần con tìm được phải ra đúng số lớn. Đừng nhầm với \"hơn bao nhiêu\" (30 − 5)."
+    },
+    {
+     "id": "t6-q26",
+     "q": "Mỗi thùng có 6 hộp sữa. Hỏi 4 thùng như thế có bao nhiêu hộp sữa?",
+     "figure": {
+      "type": "groups",
+      "count": 4,
+      "each": 6,
+      "icon": "🧃",
+      "caption": "4 thùng, mỗi thùng 6 hộp sữa. Tất cả ? hộp"
+     },
+     "options": [
+      "24 hộp",
+      "10 hộp",
+      "20 hộp",
+      "28 hộp"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? 4 thùng có tất cả bao nhiêu hộp sữa.\nDấu hiệu nhận biết: \"mỗi thùng ... 4 thùng như thế\" -> nhiều nhóm bằng nhau -> phép nhân.\nCách nghĩ: mỗi thùng có mấy hộp? Có mấy thùng? Nhân hai số đó. Ví dụ: 3 thùng, mỗi thùng 5 hộp thì có 5 × 3 = 15 hộp. Chú ý không cộng 6 với 4.\nTự kiểm tra: đếm số hộp trên hình, hoặc cộng 6 bốn lần."
+    },
+    {
+     "id": "t6-q27",
+     "q": "Có 24 bao gạo chia đều vào 4 kho. Hỏi mỗi kho có bao nhiêu bao gạo?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🍚",
+          "count": 24
+         }
+        ],
+        "caption": "Có 24 bao gạo"
+       },
+       {
+        "items": [
+         {
+          "icon": "🏠",
+          "count": 4
+         }
+        ],
+        "caption": "Chia đều vào 4 kho"
+       },
+       {
+        "who": "🏠",
+        "items": [
+         {
+          "icon": "🍚",
+          "count": "?"
+         }
+        ],
+        "caption": "Mỗi kho có ? bao gạo"
+       }
+      ]
+     },
+     "options": [
+      "8 bao",
+      "20 bao",
+      "4 bao",
+      "6 bao"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Mỗi kho có bao nhiêu bao gạo.\nDấu hiệu nhận biết: \"chia đều vào 4 kho\" -> phép chia.\nCách nghĩ: có tất cả bao nhiêu bao? Chia đều cho mấy kho? 4 nhân với mấy thì bằng 24? Ví dụ: 15 bao chia đều 3 kho thì mỗi kho 15 : 3 = 5 bao.\nTự kiểm tra: lấy số bao một kho nhân với 4 phải ra 24."
+    },
+    {
+     "id": "t6-q28",
+     "q": "Cửa hàng có 18 quả trứng, đã bán 1/3 số trứng. Hỏi cửa hàng còn lại bao nhiêu quả trứng?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "🏪",
+        "items": [
+         {
+          "icon": "🥚",
+          "count": 18
+         }
+        ],
+        "caption": "Cửa hàng có 18 quả trứng"
+       },
+       {
+        "who": "🏪",
+        "to": "🧑",
+        "items": [
+         {
+          "icon": "🥚",
+          "count": "?"
+         }
+        ],
+        "caption": "Đã bán 1/3 số trứng"
+       },
+       {
+        "who": "🏪",
+        "items": [
+         {
+          "icon": "🥚",
+          "count": "?"
+         }
+        ],
+        "caption": "Còn lại ? quả trứng"
+       }
+      ]
+     },
+     "options": [
+      "6 quả",
+      "12 quả",
+      "15 quả",
+      "9 quả"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cửa hàng còn lại bao nhiêu quả trứng.\nDấu hiệu nhận biết: bài toán hai bước: tìm 1/3 (chia) rồi tìm phần còn lại (trừ).\nCách nghĩ: bước 1: 1/3 của 18 quả là bao nhiêu (chia 18 cho mấy)? Đó là số đã bán. Bước 2: lấy 18 trừ số đã bán. Ví dụ: 8 quả, bán 1/4 là 2 quả, còn 6 quả.\nTự kiểm tra: số trứng đã bán chưa phải đáp số. Cộng số còn lại với số đã bán phải bằng 18."
+    },
+    {
+     "id": "t6-q29",
+     "q": "Tìm x, biết: x : 5 = 142",
+     "options": [
+      "710",
+      "147",
+      "705",
+      "137"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm x, biết x chia 5 được 142.\nDấu hiệu nhận biết: x là số bị chia, 5 là số chia, 142 là thương.\nCách nghĩ: muốn tìm số bị chia, con lấy thương làm phép tính gì với số chia? Ví dụ: x : 2 = 31 thì x = 31 × 2 = 62.\nTự kiểm tra: lấy số con tìm được chia cho 5 phải ra 142."
+    },
+    {
+     "id": "t6-q30",
+     "q": "Tìm x, biết: x × 4 = 908",
+     "options": [
+      "912",
+      "217",
+      "227",
+      "904"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm x, biết x nhân 4 được 908.\nDấu hiệu nhận biết: x là một thừa số, 908 là tích.\nCách nghĩ: muốn tìm một thừa số, con lấy tích làm phép tính gì với thừa số kia? Đặt tính chia 908 cho 4, nhớ quy tắc chia – nhân – trừ – hạ. Ví dụ: x × 2 = 84 thì x = 84 : 2 = 42.\nTự kiểm tra: thay số con tìm được vào chỗ x, nhân với 4 phải ra 908."
+    },
+    {
+     "id": "t6-q31",
+     "q": "Giá trị của biểu thức 7 × (48 − 39) là:",
+     "options": [
+      "63",
+      "297",
+      "9",
+      "56"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Giá trị của biểu thức 7 × (48 − 39).\nDấu hiệu nhận biết: có dấu ngoặc -> tính trong ngoặc trước.\nCách nghĩ: bước 1: trong ngoặc 48 − 39 bằng bao nhiêu? Bước 2: lấy 7 nhân kết quả đó. Ví dụ: 3 × (10 − 6) = 3 × 4 = 12.\nTự kiểm tra: con đã làm phép trừ trong ngoặc trước chưa?"
+    },
+    {
+     "id": "t6-q32",
+     "q": "Lớp 3A có 4 tổ, mỗi tổ trồng được 5 cây. Sau đó cả lớp trồng thêm 6 cây. Hỏi lớp 3A trồng được tất cả bao nhiêu cây?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "👥",
+          "count": 4
+         }
+        ],
+        "caption": "Lớp 3A có 4 tổ"
+       },
+       {
+        "who": "👥",
+        "items": [
+         {
+          "icon": "🌳",
+          "count": 5
+         }
+        ],
+        "caption": "Mỗi tổ trồng được 5 cây"
+       },
+       {
+        "who": "🧒",
+        "items": [
+         {
+          "icon": "🌳",
+          "count": 6
+         }
+        ],
+        "caption": "Cả lớp trồng thêm 6 cây"
+       },
+       {
+        "items": [
+         {
+          "icon": "🌳",
+          "count": "?"
+         }
+        ],
+        "caption": "Tất cả trồng được ? cây"
+       }
+      ]
+     },
+     "options": [
+      "20 cây",
+      "14 cây",
+      "15 cây",
+      "26 cây"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lớp 3A trồng được tất cả bao nhiêu cây.\nDấu hiệu nhận biết: bài toán hai bước: \"4 tổ, mỗi tổ 5 cây\" (nhân) rồi \"trồng thêm\" (cộng).\nCách nghĩ: bước 1: 4 tổ trồng được bao nhiêu cây? Bước 2: cộng thêm 6 cây. Ví dụ: 2 tổ, mỗi tổ 3 cây, trồng thêm 4 cây thì có 6 + 4 = 10 cây.\nTự kiểm tra: số cây của 4 tổ chưa phải đáp số – con đã cộng phần trồng thêm chưa?"
+    },
+    {
+     "id": "t6-q33",
+     "q": "Biểu thức nào dưới đây có giá trị bằng 200?",
+     "options": [
+      "40 + 5",
+      "400 : 5",
+      "40 × 5",
+      "205 − 15"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Biểu thức nào có giá trị bằng 200.\nDấu hiệu nhận biết: phải tính giá trị từng biểu thức rồi so với 200.\nCách nghĩ: với từng biểu thức, con tính ra kết quả (nhớ nhân, chia trước; cộng, trừ sau). Biểu thức nào ra đúng 200?\nTự kiểm tra: loại ngay các biểu thức mà kết quả rõ ràng lớn hơn hoặc nhỏ hơn nhiều so với 200."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Ôn tập học kì 1",
+   "theory": {
+    "intro": "Bài này giúp con ôn lại toàn bộ kiến thức học kì 1: nhân, chia trong phạm vi 100 và 1000, biểu thức số, hình học, đo lường và giải bài toán hai bước tính.",
+    "sections": [
+     {
+      "heading": "1. Ôn nhân, chia trong phạm vi 100 và 1000",
+      "content": "Nhân: đặt tính thẳng cột, nhân từ phải sang trái, nhớ sang hàng bên trái.\nChia: chia từ trái sang phải, mỗi lượt chia – nhân – trừ – hạ; lượt nào không chia được thì viết 0 vào thương.\nPhép chia có dư: số dư bé hơn số chia; thử lại: thương × số chia + số dư = số bị chia.",
+      "examples": [
+       "207 × 4 = 828.",
+       "618 : 6 = 103 (thương có chữ số 0).",
+       "457 : 5 = 91 (dư 2) vì 91 × 5 + 2 = 457."
+      ]
+     },
+     {
+      "heading": "2. Ôn gấp, giảm, một phần mấy, gấp mấy lần",
+      "content": "Gấp một số lên nhiều lần: nhân. Giảm một số đi nhiều lần: chia.\nTìm 1/n của một số: lấy số đó chia cho n.\nSố lớn gấp mấy lần số bé: lấy số lớn chia số bé.",
+      "figure": {
+       "type": "fraction",
+       "parts": 4,
+       "shaded": 1,
+       "style": "circle",
+       "caption": "1/4 của 84 là 84 : 4 = 21"
+      },
+      "examples": [
+       "Gấp 125 lên 3 lần: 125 × 3 = 375.",
+       "1/4 của 84 là 84 : 4 = 21.",
+       "48 gấp 8 số lần là 48 : 8 = 6 (lần)."
+      ]
+     },
+     {
+      "heading": "3. Ôn biểu thức số",
+      "content": "Chỉ có +, − hoặc chỉ có ×, : -> tính từ trái sang phải.\nCó cả +, − và ×, : -> nhân, chia trước; cộng, trừ sau.\nCó ngoặc -> tính trong ngoặc trước.",
+      "examples": [
+       "15 + 5 × 8 = 15 + 40 = 55.",
+       "(15 + 5) × 8 = 20 × 8 = 160.",
+       "81 : 9 × 7 = 9 × 7 = 63."
+      ]
+     },
+     {
+      "heading": "4. Ôn hình học và đo lường",
+      "content": "Trung điểm chia đoạn thẳng thành hai phần bằng nhau. Đường kính = bán kính × 2.\nHình vuông: 4 góc vuông, 4 cạnh bằng nhau. Hình chữ nhật: 4 góc vuông, 2 dài bằng nhau, 2 rộng bằng nhau.\nKhối lập phương, khối hộp chữ nhật: 8 đỉnh, 12 cạnh, 6 mặt.\nĐổi đơn vị: 1 cm = 10 mm; 1 m = 1000 mm; 1 kg = 1000 g; 1 l = 1000 ml. Nhiệt độ đo bằng °C.",
+      "figure": {
+       "type": "shape",
+       "shape": "circle",
+       "labels": [
+        "7 cm"
+       ],
+       "caption": "Bán kính 7 cm → đường kính 14 cm"
+      },
+      "examples": [
+       "Bán kính 7 cm -> đường kính 14 cm.",
+       "2 l 300 ml = 2300 ml; 4 cm 5 mm = 45 mm."
+      ]
+     },
+     {
+      "heading": "5. Giải bài toán hai bước tính",
+      "content": "Bước 1: đọc kĩ đề, gạch chân cái đã cho và cái phải tìm.\nBước 2: tìm số trung gian mà đề chưa cho.\nBước 3: tìm đáp số và ghi đúng đơn vị.\nVới bài \"cần ít nhất bao nhiêu xe/bàn\", phần dư cũng cần thêm 1 xe/bàn.",
+      "examples": [
+       "Bác Hà có 96 quả bưởi, bán 1/4 số bưởi. Đã bán 96 : 4 = 24 (quả); còn lại 96 − 24 = 72 (quả).",
+       "50 người, mỗi chuyến chở 8 người: 50 : 8 = 6 (dư 2) -> cần 7 chuyến."
+      ]
+     }
+    ],
+    "memorize": [
+     "Nhân từ phải sang trái; chia từ trái sang phải.",
+     "Số dư luôn bé hơn số chia.",
+     "Gấp lên -> nhân; giảm đi -> chia; gấp mấy lần -> chia số lớn cho số bé.",
+     "Biểu thức: trong ngoặc trước, rồi nhân chia, sau cùng cộng trừ.",
+     "1 cm = 10 mm; 1 kg = 1000 g; 1 l = 1000 ml.",
+     "Đường kính = bán kính × 2; trung điểm chia đôi đoạn thẳng.",
+     "Bài toán hai bước: tìm số trung gian trước, ghi đúng đơn vị ở đáp số."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t7-q1",
+     "q": "46 × 2 = ?",
+     "options": [
+      "82",
+      "92",
+      "86",
+      "48"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính tích 46 × 2.\nDấu hiệu nhận biết: nhân số có 2 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 2 lần lượt với từng chữ số của 46, bắt đầu từ hàng đơn vị. Hàng đơn vị: 6 × 2 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 46 gần 50, mà 50 × 2 = 100, nên kết quả phải gần số này. Lấy kết quả chia cho 2 cũng phải ra 46."
+    },
+    {
+     "id": "t7-q2",
+     "q": "25 × 4 = ?",
+     "options": [
+      "100",
+      "90",
+      "29",
+      "80"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính tích 25 × 4.\nDấu hiệu nhận biết: nhân số có 2 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 4 lần lượt với từng chữ số của 25, bắt đầu từ hàng đơn vị. Hàng đơn vị: 5 × 4 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 25 gần 30, mà 30 × 4 = 120, nên kết quả phải gần số này. Lấy kết quả chia cho 4 cũng phải ra 25."
+    },
+    {
+     "id": "t7-q3",
+     "q": "98 : 7 = ?",
+     "options": [
+      "13",
+      "91",
+      "15",
+      "14"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 98 : 7.\nDấu hiệu nhận biết: chia số có 2 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: mỗi lượt làm 4 việc: chia – nhân – trừ – hạ. Lượt đầu: 9 chia cho 7 được mấy? Nhân lại, trừ đi, rồi hạ chữ số tiếp theo xuống và chia tiếp. Lượt nào không đủ chia thì viết 0 vào thương.\nTự kiểm tra: lấy thương nhân với 7, cộng thêm số dư (nếu có), phải ra đúng 98. Số dư phải bé hơn 7."
+    },
+    {
+     "id": "t7-q4",
+     "q": "75 : 6 = ?",
+     "options": [
+      "11 (dư 9)",
+      "12",
+      "12 (dư 3)",
+      "13 (dư 3)"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 75 : 6.\nDấu hiệu nhận biết: chia số có 2 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: mỗi lượt làm 4 việc: chia – nhân – trừ – hạ. Lượt đầu: 7 chia cho 6 được mấy? Nhân lại, trừ đi, rồi hạ chữ số tiếp theo xuống và chia tiếp. Lượt nào không đủ chia thì viết 0 vào thương.\nTự kiểm tra: lấy thương nhân với 6, cộng thêm số dư (nếu có), phải ra đúng 75. Số dư phải bé hơn 6."
+    },
+    {
+     "id": "t7-q5",
+     "q": "207 × 4 = ?",
+     "options": [
+      "828",
+      "808",
+      "288",
+      "211"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính tích 207 × 4.\nDấu hiệu nhận biết: nhân số có 3 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 4 lần lượt với từng chữ số của 207, bắt đầu từ hàng đơn vị. Hàng đơn vị: 7 × 4 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 207 gần 200, mà 200 × 4 = 800, nên kết quả phải gần số này. Lấy kết quả chia cho 4 cũng phải ra 207."
+    },
+    {
+     "id": "t7-q6",
+     "q": "963 : 3 = ?",
+     "options": [
+      "312",
+      "960",
+      "331",
+      "321"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 963 : 3.\nDấu hiệu nhận biết: chia số có 3 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: mỗi lượt làm 4 việc: chia – nhân – trừ – hạ. Lượt đầu: 9 chia cho 3 được mấy? Nhân lại, trừ đi, rồi hạ chữ số tiếp theo xuống và chia tiếp. Lượt nào không đủ chia thì viết 0 vào thương.\nTự kiểm tra: lấy thương nhân với 3, cộng thêm số dư (nếu có), phải ra đúng 963. Số dư phải bé hơn 3."
+    },
+    {
+     "id": "t7-q7",
+     "q": "618 : 6 = ?",
+     "options": [
+      "13",
+      "103",
+      "130",
+      "113"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính 618 : 6.\nDấu hiệu nhận biết: chia số có 3 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: mỗi lượt làm 4 việc: chia – nhân – trừ – hạ. Lượt đầu: 6 chia cho 6 được mấy? Nhân lại, trừ đi, rồi hạ chữ số tiếp theo xuống và chia tiếp. Lượt nào không đủ chia thì viết 0 vào thương.\nTự kiểm tra: lấy thương nhân với 6, cộng thêm số dư (nếu có), phải ra đúng 618. Số dư phải bé hơn 6."
+    },
+    {
+     "id": "t7-q8",
+     "q": "457 : 5 = ?",
+     "options": [
+      "90 (dư 7)",
+      "91",
+      "92 (dư 3)",
+      "91 (dư 2)"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 457 : 5.\nDấu hiệu nhận biết: chia số có 3 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: mỗi lượt làm 4 việc: chia – nhân – trừ – hạ. Lượt đầu: 45 chia cho 5 được mấy? Nhân lại, trừ đi, rồi hạ chữ số tiếp theo xuống và chia tiếp. Lượt nào không đủ chia thì viết 0 vào thương.\nTự kiểm tra: lấy thương nhân với 5, cộng thêm số dư (nếu có), phải ra đúng 457. Số dư phải bé hơn 5."
+    },
+    {
+     "id": "t7-q9",
+     "q": "Giá trị của biểu thức 15 + 5 × 8 là:",
+     "options": [
+      "160",
+      "28",
+      "48",
+      "55"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Giá trị của biểu thức 15 + 5 × 8.\nDấu hiệu nhận biết: có cả cộng và nhân, không có ngoặc -> nhân trước, cộng sau.\nCách nghĩ: bước 1: 5 × 8 bằng bao nhiêu? Bước 2: cộng thêm 15. Ví dụ: 10 + 2 × 3 = 10 + 6 = 16.\nTự kiểm tra: nếu con cộng 15 + 5 trước là làm sai thứ tự."
+    },
+    {
+     "id": "t7-q10",
+     "q": "Giá trị của biểu thức (15 + 5) × 8 là:",
+     "options": [
+      "160",
+      "55",
+      "120",
+      "28"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Giá trị của biểu thức (15 + 5) × 8.\nDấu hiệu nhận biết: có dấu ngoặc -> tính trong ngoặc trước.\nCách nghĩ: bước 1: trong ngoặc 15 + 5 bằng bao nhiêu? Bước 2: nhân kết quả với 8. Ví dụ: (10 + 2) × 3 = 12 × 3 = 36.\nTự kiểm tra: so với bài không có ngoặc, kết quả phải khác."
+    },
+    {
+     "id": "t7-q11",
+     "q": "Giá trị của biểu thức 81 : 9 × 7 là:",
+     "options": [
+      "56",
+      "72",
+      "63",
+      "9"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Giá trị của biểu thức 81 : 9 × 7.\nDấu hiệu nhận biết: chỉ có chia và nhân -> tính lần lượt từ trái sang phải.\nCách nghĩ: bước 1: 81 : 9 bằng bao nhiêu? Bước 2: nhân kết quả với 7. Ví dụ: 12 : 4 × 5 = 3 × 5 = 15.\nTự kiểm tra: con đã làm phép chia đứng trước rồi mới nhân chưa?"
+    },
+    {
+     "id": "t7-q12",
+     "q": "Giá trị của biểu thức 240 − 120 : 4 là:",
+     "options": [
+      "30",
+      "210",
+      "236",
+      "120"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Giá trị của biểu thức 240 − 120 : 4.\nDấu hiệu nhận biết: có cả trừ và chia, không có ngoặc -> chia trước, trừ sau.\nCách nghĩ: bước 1: 120 : 4 bằng bao nhiêu? Bước 2: lấy 240 trừ kết quả đó. Ví dụ: 50 − 20 : 2 = 50 − 10 = 40.\nTự kiểm tra: nếu con trừ 240 − 120 trước là làm sai thứ tự."
+    },
+    {
+     "id": "t7-q13",
+     "q": "Gấp 125 lên 3 lần được:",
+     "options": [
+      "128",
+      "122",
+      "365",
+      "375"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Gấp 125 lên 3 lần thì được bao nhiêu.\nDấu hiệu nhận biết: \"gấp lên ... lần\" -> phép nhân.\nCách nghĩ: gấp 125 lên 3 lần nghĩa là lấy 125 mấy lần? Đặt tính 125 × 3, nhân từ hàng đơn vị, nhớ sang hàng bên trái. Ví dụ: gấp 110 lên 2 lần được 220.\nTự kiểm tra: đừng nhầm với \"thêm 3\" (125 + 3). Lấy kết quả chia 3 phải ra 125."
+    },
+    {
+     "id": "t7-q14",
+     "q": "Giảm 96 đi 8 lần được:",
+     "options": [
+      "88",
+      "104",
+      "12",
+      "13"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Giảm 96 đi 8 lần thì còn bao nhiêu.\nDấu hiệu nhận biết: \"giảm đi ... lần\" -> phép chia.\nCách nghĩ: giảm 96 đi 8 lần nghĩa là chia 96 thành 8 phần bằng nhau, lấy 1 phần. Đặt tính 96 : 8. Ví dụ: giảm 40 đi 4 lần được 10.\nTự kiểm tra: đừng nhầm với \"bớt 8\" (96 − 8). Lấy kết quả nhân 8 phải ra 96."
+    },
+    {
+     "id": "t7-q15",
+     "q": "1/4 của 84 là:",
+     "options": [
+      "21",
+      "80",
+      "88",
+      "24"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? 1/4 của 84 là bao nhiêu.\nDấu hiệu nhận biết: \"1/4 của\" -> chia thành 4 phần bằng nhau, lấy 1 phần.\nCách nghĩ: muốn tìm 1/4 của một số, con chia số đó cho mấy? Đặt tính chia 84 cho số đó. Ví dụ: 1/4 của 48 là 48 : 4 = 12.\nTự kiểm tra: lấy kết quả nhân với 4 phải ra 84."
+    },
+    {
+     "id": "t7-q16",
+     "q": "3 kg = ... g",
+     "options": [
+      "300",
+      "3000",
+      "30",
+      "3100"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? 3 kg bằng bao nhiêu gam.\nDấu hiệu nhận biết: đổi kg ra g -> nhân với số gam trong 1 kg.\nCách nghĩ: 1 kg bằng bao nhiêu gam? 3 kg gấp 3 lần số đó. Ví dụ: 2 kg bằng hai nghìn gam.\nTự kiểm tra: kết quả phải gấp 3 lần số gam trong 1 kg."
+    },
+    {
+     "id": "t7-q17",
+     "q": "2 l 300 ml = ... ml",
+     "options": [
+      "2030",
+      "230",
+      "3200",
+      "2300"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? 2 l 300 ml bằng bao nhiêu mi-li-lít.\nDấu hiệu nhận biết: số đo có hai đơn vị -> đổi phần lít ra ml rồi cộng phần ml.\nCách nghĩ: bước 1: 2 l bằng bao nhiêu ml? Bước 2: cộng thêm 300 ml. Ví dụ: 1 l 500 ml = 1000 ml + 500 ml = 1500 ml.\nTự kiểm tra: con đã cộng phần 300 ml chưa?"
+    },
+    {
+     "id": "t7-q18",
+     "q": "4 cm 5 mm = ... mm",
+     "options": [
+      "45",
+      "405",
+      "9",
+      "450"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? 4 cm 5 mm bằng bao nhiêu mi-li-mét.\nDấu hiệu nhận biết: số đo có hai đơn vị -> đổi phần cm ra mm rồi cộng phần mm.\nCách nghĩ: bước 1: 4 cm bằng bao nhiêu mm? Bước 2: cộng thêm 5 mm. Ví dụ: 3 cm 2 mm = 30 mm + 2 mm = 32 mm.\nTự kiểm tra: con đã cộng phần 5 mm chưa? Đừng viết thành 4 + 5."
+    },
+    {
+     "id": "t7-q19",
+     "q": "Khối hộp chữ nhật có mấy đỉnh?",
+     "options": [
+      "6 đỉnh",
+      "4 đỉnh",
+      "12 đỉnh",
+      "8 đỉnh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Khối hộp chữ nhật có mấy đỉnh.\nDấu hiệu nhận biết: đỉnh là các góc nhọn của khối (giống hộp sữa giấy).\nCách nghĩ: mặt trên của hộp có mấy góc? Mặt dưới có mấy góc? Cộng lại.\nTự kiểm tra: khối hộp chữ nhật có số đỉnh giống khối lập phương."
+    },
+    {
+     "id": "t7-q20",
+     "q": "Hình tròn có bán kính 7 cm. Đường kính của hình tròn đó dài:",
+     "figure": {
+      "type": "shape",
+      "shape": "circle",
+      "labels": [
+       "7 cm"
+      ],
+      "caption": "Bán kính 7 cm. Đường kính = ?"
+     },
+     "options": [
+      "7 cm",
+      "21 cm",
+      "14 cm",
+      "3 cm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đường kính của hình tròn có bán kính 7 cm.\nDấu hiệu nhận biết: đường kính dài gấp 2 lần bán kính.\nCách nghĩ: đường kính gồm mấy bán kính nối liền nhau qua tâm? Ví dụ: bán kính 5 cm thì đường kính 5 × 2 = 10 cm.\nTự kiểm tra: lấy đường kính chia đôi phải ra đúng bán kính."
+    },
+    {
+     "id": "t7-q21",
+     "q": "Đoạn thẳng MN dài 16 cm, I là trung điểm của MN. Đoạn IM dài:",
+     "options": [
+      "8 cm",
+      "16 cm",
+      "32 cm",
+      "4 cm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Độ dài đoạn IM khi I là trung điểm của MN.\nDấu hiệu nhận biết: \"trung điểm\" -> I chia MN thành hai đoạn dài bằng nhau.\nCách nghĩ: MN dài bao nhiêu? Chia đôi thì mỗi phần dài bao nhiêu? Ví dụ: đoạn dài 10 cm thì mỗi nửa dài 5 cm.\nTự kiểm tra: cộng IM với IN (bằng nhau) phải ra đúng độ dài MN."
+    },
+    {
+     "id": "t7-q22",
+     "q": "Hình nào có 4 góc vuông và 4 cạnh dài bằng nhau?",
+     "options": [
+      "Hình tam giác",
+      "Hình vuông",
+      "Hình tròn",
+      "Hình tứ giác có các cạnh khác nhau"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hình nào có 4 góc vuông và 4 cạnh dài bằng nhau.\nDấu hiệu nhận biết: hình phải thoả mãn cả hai điều: 4 góc vuông VÀ 4 cạnh bằng nhau.\nCách nghĩ: hình chữ nhật có 4 góc vuông nhưng các cạnh có bằng nhau hết không? Hình tam giác có mấy cạnh? Hình nào thoả mãn đủ cả hai điều?\nTự kiểm tra: loại hình chỉ đúng một điều, hoặc hình không có 4 cạnh."
+    },
+    {
+     "id": "t7-q23",
+     "q": "Cửa hàng có 5 bao đường. Cửa hàng nhập thêm số bao đường gấp 2 lần số bao đang có. Hỏi lúc này cửa hàng có tất cả bao nhiêu bao đường?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "🏪",
+        "items": [
+         {
+          "icon": "🛍️",
+          "count": 5
+         }
+        ],
+        "caption": "Cửa hàng có 5 bao đường"
+       },
+       {
+        "who": "🚚",
+        "to": "🏪",
+        "items": [
+         {
+          "icon": "🛍️",
+          "count": "?"
+         }
+        ],
+        "caption": "Nhập thêm gấp 2 lần số bao đang có"
+       },
+       {
+        "who": "🏪",
+        "items": [
+         {
+          "icon": "🛍️",
+          "count": "?"
+         }
+        ],
+        "caption": "Lúc này có tất cả ? bao đường"
+       }
+      ]
+     },
+     "options": [
+      "10 bao",
+      "7 bao",
+      "12 bao",
+      "15 bao"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lúc này cửa hàng có tất cả bao nhiêu bao đường.\nDấu hiệu nhận biết: bài toán hai bước: \"gấp 2 lần\" (nhân) rồi \"tất cả\" (cộng).\nCách nghĩ: bước 1: số bao nhập thêm gấp 2 lần 5 bao, đó là bao nhiêu bao? Bước 2: cộng với 5 bao đang có. Ví dụ: có 3 bao, nhập thêm gấp 2 lần là 6 bao, tất cả 9 bao.\nTự kiểm tra: số bao nhập thêm chưa phải đáp số – con đã cộng số bao lúc đầu chưa?"
+    },
+    {
+     "id": "t7-q24",
+     "q": "Bác Hà thu được 20 quả bưởi, bác đã bán 1/4 số bưởi. Hỏi bác Hà còn lại bao nhiêu quả bưởi?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👨",
+        "items": [
+         {
+          "icon": "🍈",
+          "count": 20
+         }
+        ],
+        "caption": "Bác Hà thu được 20 quả bưởi"
+       },
+       {
+        "who": "👨",
+        "to": "🧑",
+        "items": [
+         {
+          "icon": "🍈",
+          "count": "?"
+         }
+        ],
+        "caption": "Bác đã bán 1/4 số bưởi"
+       },
+       {
+        "who": "👨",
+        "items": [
+         {
+          "icon": "🍈",
+          "count": "?"
+         }
+        ],
+        "caption": "Bác Hà còn lại ? quả"
+       }
+      ]
+     },
+     "options": [
+      "5 quả",
+      "16 quả",
+      "24 quả",
+      "15 quả"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Bác Hà còn lại bao nhiêu quả bưởi.\nDấu hiệu nhận biết: bài toán hai bước: tìm 1/4 (chia) rồi tìm phần còn lại (trừ).\nCách nghĩ: bước 1: 1/4 của 20 quả là bao nhiêu (chia 20 cho mấy)? Đó là số đã bán. Bước 2: lấy 20 trừ số đã bán. Ví dụ: 12 quả, bán 1/3 là 4 quả, còn 8 quả.\nTự kiểm tra: cộng số bưởi còn lại với số đã bán phải bằng 20."
+    },
+    {
+     "id": "t7-q25",
+     "q": "Có 3 hộp bút, mỗi hộp có 8 cái. Số bút đó chia đều cho 6 bạn. Hỏi mỗi bạn được bao nhiêu cái bút?",
+     "figure": {
+      "type": "groups",
+      "count": 3,
+      "each": 8,
+      "icon": "✏️",
+      "caption": "3 hộp, mỗi hộp 8 cái bút. Chia đều cho 6 bạn: mỗi bạn ? cái"
+     },
+     "options": [
+      "4 cái",
+      "24 cái",
+      "5 cái",
+      "2 cái"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Mỗi bạn được bao nhiêu cái bút.\nDấu hiệu nhận biết: bài toán hai bước: \"3 hộp, mỗi hộp 8 cái\" (nhân) rồi \"chia đều cho 6 bạn\" (chia).\nCách nghĩ: bước 1: có tất cả bao nhiêu cái bút? Bước 2: chia đều số bút đó cho 6 bạn. Ví dụ: 2 hộp, mỗi hộp 5 cái là 10 cái, chia đều 5 bạn thì mỗi bạn 2 cái.\nTự kiểm tra: tổng số bút chưa phải đáp số. Lấy số bút mỗi bạn nhân 6 phải bằng tổng số bút."
+    },
+    {
+     "id": "t7-q26",
+     "q": "Túi gạo nặng 2 kg, túi đỗ nặng 500 g. Cả hai túi nặng:",
+     "options": [
+      "502 g",
+      "7 kg",
+      "2 kg 500 g",
+      "2 kg 50 g"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cả hai túi nặng bao nhiêu.\nDấu hiệu nhận biết: \"cả hai\" -> cộng; hai số đo khác đơn vị (kg và g).\nCách nghĩ: túi gạo nặng mấy ki-lô-gam? Túi đỗ nặng mấy gam? Khi cộng, phần ki-lô-gam giữ ở chỗ ki-lô-gam, phần gam ghi ở chỗ gam. Ví dụ: 1 kg và 300 g là 1 kg 300 g.\nTự kiểm tra: đừng cộng 2 với 500 thành một số – hai số khác đơn vị."
+    },
+    {
+     "id": "t7-q27",
+     "q": "Số 48 gấp mấy lần số 8?",
+     "options": [
+      "40 lần",
+      "6 lần",
+      "56 lần",
+      "5 lần"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số 48 gấp mấy lần số 8.\nDấu hiệu nhận biết: \"gấp mấy lần\" -> lấy số lớn chia cho số bé.\nCách nghĩ: 8 nhân với mấy thì bằng 48? Ví dụ: 20 gấp 20 : 4 = 5 lần 4.\nTự kiểm tra: lấy 8 nhân số lần con tìm được phải ra 48. Đừng nhầm với \"hơn bao nhiêu\" (48 − 8)."
+    },
+    {
+     "id": "t7-q28",
+     "q": "Tìm x, biết: x × 6 = 474",
+     "options": [
+      "79",
+      "468",
+      "480",
+      "89"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm x, biết x nhân 6 được 474.\nDấu hiệu nhận biết: x là một thừa số, 474 là tích.\nCách nghĩ: muốn tìm một thừa số, con lấy tích làm phép tính gì với thừa số kia? Đặt tính chia 474 cho 6; vì 4 bé hơn 6 nên lấy 47 chia trước. Ví dụ: x × 3 = 96 thì x = 96 : 3 = 32.\nTự kiểm tra: thay số con tìm được vào chỗ x, nhân với 6 phải ra 474."
+    },
+    {
+     "id": "t7-q29",
+     "q": "Tìm x, biết: x : 3 = 208",
+     "options": [
+      "205",
+      "211",
+      "624",
+      "604"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm x, biết x chia 3 được 208.\nDấu hiệu nhận biết: x là số bị chia, 3 là số chia, 208 là thương.\nCách nghĩ: muốn tìm số bị chia, con lấy thương làm phép tính gì với số chia? Ví dụ: x : 2 = 104 thì x = 104 × 2 = 208.\nTự kiểm tra: lấy số con tìm được chia cho 3 phải ra 208."
+    },
+    {
+     "id": "t7-q30",
+     "q": "Buổi sáng nhiệt độ là 24°C, buổi tối nhiệt độ giảm đi 6°C. Buổi tối nhiệt độ là:",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "🌅",
+        "caption": "Buổi sáng: 24°C"
+       },
+       {
+        "who": "🌙",
+        "caption": "Buổi tối giảm đi 6°C"
+       },
+       {
+        "who": "🌡️",
+        "items": [
+         {
+          "icon": "🌡️",
+          "count": "?"
+         }
+        ],
+        "caption": "Buổi tối: ?°C"
+       }
+      ]
+     },
+     "options": [
+      "30°C",
+      "16°C",
+      "20°C",
+      "18°C"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Buổi tối nhiệt độ là bao nhiêu.\nDấu hiệu nhận biết: \"giảm đi 6°C\" ở đây là bớt đi 6 độ -> phép trừ.\nCách nghĩ: buổi sáng bao nhiêu độ? Giảm đi mấy độ? Nhiệt độ thấp đi thì cộng hay trừ? Ví dụ: 30 độ giảm đi 5 độ còn 25 độ.\nTự kiểm tra: cộng nhiệt độ buổi tối với 6 độ phải ra nhiệt độ buổi sáng."
+    },
+    {
+     "id": "t7-q31",
+     "q": "Mỗi chuyến xe chở được 8 người. Có 50 người cần đi. Hỏi cần ít nhất bao nhiêu chuyến xe?",
+     "figure": {
+      "type": "groups",
+      "count": "?",
+      "each": 8,
+      "icon": "🧑",
+      "caption": "50 người, mỗi chuyến xe chở 8 người. Cần ít nhất ? chuyến"
+     },
+     "options": [
+      "7 chuyến",
+      "6 chuyến",
+      "8 chuyến",
+      "5 chuyến"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cần ít nhất bao nhiêu chuyến xe.\nDấu hiệu nhận biết: mỗi chuyến 8 người -> chia 50 cho 8; phép chia có dư.\nCách nghĩ: 50 : 8 được mấy chuyến chở đầy và còn thừa mấy người? Số người thừa có cần thêm một chuyến nữa không? Ví dụ: 13 người, mỗi chuyến 5 người -> 2 chuyến đầy, thừa 3 người, nên cần 3 chuyến.\nTự kiểm tra: nhân số chuyến với 8: phải đủ chở cả 50 người."
+    },
+    {
+     "id": "t7-q32",
+     "q": "Giá trị của biểu thức 500 − (125 + 75) là:",
+     "options": [
+      "450",
+      "300",
+      "200",
+      "350"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Giá trị của biểu thức 500 − (125 + 75).\nDấu hiệu nhận biết: có dấu ngoặc -> tính trong ngoặc trước.\nCách nghĩ: bước 1: trong ngoặc 125 + 75 bằng bao nhiêu? Bước 2: lấy 500 trừ kết quả đó. Ví dụ: 100 − (30 + 20) = 100 − 50 = 50.\nTự kiểm tra: con đã cộng trong ngoặc trước chưa?"
+    },
+    {
+     "id": "t7-q33",
+     "q": "Sợi dây dài 1 m được cắt thành 4 đoạn bằng nhau. Mỗi đoạn dài:",
+     "figure": {
+      "type": "fraction",
+      "parts": 4,
+      "shaded": 1,
+      "style": "bar",
+      "caption": "Sợi dây 1 m cắt thành 4 đoạn bằng nhau. Mỗi đoạn dài ?"
+     },
+     "options": [
+      "25 cm",
+      "4 cm",
+      "250 cm",
+      "20 cm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Mỗi đoạn dây dài bao nhiêu.\nDấu hiệu nhận biết: \"cắt thành 4 đoạn bằng nhau\" -> phép chia; cần đổi 1 m ra cm.\nCách nghĩ: bước 1: 1 m bằng bao nhiêu cm? Bước 2: chia số đó cho 4. Ví dụ: 1 m cắt thành 2 đoạn bằng nhau thì mỗi đoạn 50 cm.\nTự kiểm tra: lấy độ dài một đoạn nhân với 4 phải bằng 1 m."
+    }
+   ]
+  }
+ ]
+}

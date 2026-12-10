@@ -1,0 +1,203 @@
+#!/usr/bin/env node
+// Kiểm tra dữ liệu bài học JSON.
+// Dùng: node tools/validate.mjs                 (kiểm tra mọi file trong catalog)
+//       node tools/validate.mjs data/lop3/toan_hk1.json   (kiểm tra 1 file)
+import { readFileSync, existsSync } from 'node:fs';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const DATA = join(ROOT, 'data');
+const MIN_QUESTIONS_PER_LESSON = 25;
+const OPTION_COUNT = 4;
+const MIN_HINT_LENGTH = 40;
+const MIN_MEMORIZE = 3;
+// Đáp án bị xáo trộn khi hiển thị nên không được nhắc tới vị trí/chữ cái.
+const POSITIONAL_OPTION = /(đáp án|ý) (trên|dưới)|\bcả [abcd] (và|,) [abcd]\b|^[abcd]\s*(và|,)\s*[abcd]\s*$|all of the above|none of the above|tất cả (các )?(đáp án|ý)/iu;
+const ID_PATTERN = /^[a-z0-9_-]+$/;
+
+const isNonEmptyString = (v) => typeof v === 'string' && v.trim().length > 0;
+
+function validateTheory(theory, where, errors) {
+  if (!theory || typeof theory !== 'object') {
+    errors.push(`${where}: thiếu "theory"`);
+    return;
+  }
+  if (!isNonEmptyString(theory.intro)) errors.push(`${where}: theory.intro rỗng`);
+  if (!Array.isArray(theory.sections) || theory.sections.length === 0) {
+    errors.push(`${where}: theory.sections phải có ít nhất 1 mục`);
+  } else {
+    theory.sections.forEach((s, i) => {
+      if (!isNonEmptyString(s.heading)) errors.push(`${where}: sections[${i}].heading rỗng`);
+      if (!isNonEmptyString(s.content)) errors.push(`${where}: sections[${i}].content rỗng`);
+      validateFigure(s.figure, `${where}: sections[${i}]`, errors);
+      if (s.examples !== undefined && !(Array.isArray(s.examples) && s.examples.every(isNonEmptyString))) {
+        errors.push(`${where}: sections[${i}].examples phải là mảng chuỗi`);
+      }
+    });
+  }
+  if (!Array.isArray(theory.memorize) || theory.memorize.length < MIN_MEMORIZE || !theory.memorize.every(isNonEmptyString)) {
+    errors.push(`${where}: theory.memorize cần >= ${MIN_MEMORIZE} ý (chuỗi)`);
+  }
+}
+
+const FIGURE_TYPES = new Set(['story', 'groups', 'bar', 'shape', 'clock', 'fraction', 'numberline']);
+const SHAPE_NAMES = new Set(['rect', 'square', 'triangle', 'circle', 'rhombus', 'parallelogram', 'trapezoid', 'hexagon']);
+const isCount = (v) => v === '?' || (Number.isInteger(v) && v >= 0 && v <= 100);
+const isNum = (v) => typeof v === 'number' && Number.isFinite(v);
+
+/** Validate the optional "figure" (hình minh hoạ) spec. See docs/FIGURES.md */
+export function validateFigure(fig, where, errors) {
+  if (fig === undefined) return;
+  const bad = (msg) => errors.push(`${where}: figure ${msg}`);
+  if (!fig || typeof fig !== 'object' || !FIGURE_TYPES.has(fig.type)) return bad(`type phải là một trong ${[...FIGURE_TYPES].join(', ')}`);
+  const items = (list) => Array.isArray(list) && list.every((it) => it && isNonEmptyString(it.icon) && it.icon.length <= 8 && isCount(it.count));
+  switch (fig.type) {
+    case 'story':
+      if (!Array.isArray(fig.scenes) || fig.scenes.length < 1 || fig.scenes.length > 5) return bad('story cần 1-5 scenes');
+      fig.scenes.forEach((sc, i) => { if (!sc || (sc.items !== undefined && !items(sc.items))) bad(`scenes[${i}].items sai (icon + count số/"?")`); });
+      break;
+    case 'groups':
+      if (!isCount(fig.count) || !isCount(fig.each) || !isNonEmptyString(fig.icon)) bad('groups cần count, each (số hoặc "?") và icon');
+      break;
+    case 'bar':
+      if (!Array.isArray(fig.rows) || fig.rows.length === 0) return bad('bar cần rows');
+      fig.rows.forEach((r, i) => {
+        if (!isNonEmptyString(r.label) || !Array.isArray(r.segments) || r.segments.length === 0 || !r.segments.every((sg) => isNum(sg.size) && sg.size > 0)) {
+          bad(`rows[${i}] cần label và segments [{size>0, text}]`);
+        }
+      });
+      break;
+    case 'shape':
+      if (!SHAPE_NAMES.has(fig.shape)) bad(`shape phải là ${[...SHAPE_NAMES].join(', ')}`);
+      if (fig.labels !== undefined && !(Array.isArray(fig.labels) && fig.labels.every((l) => typeof l === 'string'))) bad('labels phải là mảng chuỗi');
+      break;
+    case 'clock':
+      if (!Number.isInteger(fig.hour) || fig.hour < 0 || fig.hour > 23 || !Number.isInteger(fig.minute ?? 0) || (fig.minute ?? 0) < 0 || (fig.minute ?? 0) > 59) bad('clock cần hour 0-23, minute 0-59');
+      break;
+    case 'fraction':
+      if (!Number.isInteger(fig.parts) || fig.parts < 1 || fig.parts > 24 || !Number.isInteger(fig.shaded) || fig.shaded < 0 || fig.shaded > fig.parts) bad('fraction cần parts 1-24, shaded 0..parts');
+      break;
+    case 'numberline':
+      if (!isNum(fig.from) || !isNum(fig.to) || fig.to <= fig.from || (fig.step !== undefined && !(isNum(fig.step) && fig.step > 0))) return bad('numberline cần from < to, step > 0');
+      if ((fig.to - fig.from) / (fig.step || 1) > 40) bad('numberline quá nhiều vạch (> 40)');
+      break;
+    default:
+      break;
+  }
+}
+
+const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+/** True when the hint contains the correct option verbatim (the hint must never give the answer away). */
+export function hintRevealsAnswer(q) {
+  if (!Array.isArray(q.options) || !Number.isInteger(q.answer) || typeof q.hint !== 'string') return false;
+  const answer = String(q.options[q.answer] ?? '').trim().toLowerCase();
+  if (answer.length < 2 && !/^\d$/.test(answer)) return false; // single letters like "a" are too common to judge
+  const hint = q.hint.toLowerCase();
+  // whole-token match: "17" must not match inside "170" or "1,7"
+  const re = new RegExp(`(^|[^\\p{L}\\p{N}])${escapeRe(answer)}($|[^\\p{L}\\p{N}])`, 'u');
+  if (!re.test(hint)) return false;
+  // Repeating a value the question itself already gives (e.g. "chia hết cho 3" when the answer is 3) is not a leak.
+  if (re.test(String(q.q).toLowerCase())) return false;
+  // if the hint quotes every option equally (e.g. explains all choices), the answer is still revealed only by context;
+  // count it as a leak anyway: authors must rephrase.
+  return true;
+}
+
+function validateQuestion(q, where, seenIds, errors, warnings) {
+  validateFigure(q.figure, where, errors);
+  if (hintRevealsAnswer(q)) warnings.push(`${where}: LỘ ĐÁP ÁN – gợi ý chứa nguyên văn đáp án đúng "${q.options[q.answer]}"`);
+  if (typeof q.hint === 'string' && /(chọn|đáp án( đúng)? là|đáp án)\s+[ABCD]\b/u.test(q.hint)) {
+    warnings.push(`${where}: LỘ ĐÁP ÁN – gợi ý nhắc tới chữ cái đáp án (đáp án bị xáo trộn, và không được nói đáp án)`);
+  }
+  if (!isNonEmptyString(q.id) || !ID_PATTERN.test(q.id)) errors.push(`${where}: id không hợp lệ "${q.id}"`);
+  else if (seenIds.has(q.id)) errors.push(`${where}: trùng id câu hỏi "${q.id}"`);
+  else seenIds.add(q.id);
+
+  if (!isNonEmptyString(q.q)) errors.push(`${where}: thiếu nội dung câu hỏi "q"`);
+  if (!Array.isArray(q.options) || q.options.length !== OPTION_COUNT || !q.options.every(isNonEmptyString)) {
+    errors.push(`${where}: options phải có đúng ${OPTION_COUNT} chuỗi`);
+    return;
+  }
+  const normalized = q.options.map((o) => o.trim()); // case-sensitive: 'Hà Nội' vs 'hà nội' are different answers
+  if (new Set(normalized).size !== OPTION_COUNT) errors.push(`${where}: có đáp án trùng nhau`);
+  q.options.forEach((o, i) => {
+    if (POSITIONAL_OPTION.test(o.trim())) errors.push(`${where}: options[${i}] nhắc vị trí đáp án (sẽ sai khi xáo trộn): "${o}"`);
+  });
+  if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= OPTION_COUNT) errors.push(`${where}: answer phải là số 0-3`);
+  if (!isNonEmptyString(q.hint) || q.hint.trim().length < MIN_HINT_LENGTH) errors.push(`${where}: hint quá ngắn (< ${MIN_HINT_LENGTH} ký tự)`);
+}
+
+export function validateFile(path) {
+  const errors = [];
+  const warnings = [];
+  let doc;
+  try {
+    doc = JSON.parse(readFileSync(path, 'utf8'));
+  } catch (e) {
+    return { errors: [`${path}: JSON lỗi - ${e.message}`], warnings, stats: null };
+  }
+  if (!isNonEmptyString(doc.title)) errors.push(`${path}: thiếu "title"`);
+  if (!Array.isArray(doc.lessons) || doc.lessons.length === 0) {
+    errors.push(`${path}: "lessons" rỗng`);
+    return { errors, warnings, stats: null };
+  }
+  const lessonIds = new Set();
+  const questionIds = new Set();
+  let total = 0;
+  doc.lessons.forEach((lesson, li) => {
+    const where = `${path} > lessons[${li}](${lesson.id})`;
+    if (!isNonEmptyString(lesson.id) || !ID_PATTERN.test(lesson.id)) errors.push(`${where}: id bài không hợp lệ`);
+    else if (lessonIds.has(lesson.id)) errors.push(`${where}: trùng id bài`);
+    else lessonIds.add(lesson.id);
+    if (!isNonEmptyString(lesson.title)) errors.push(`${where}: thiếu title`);
+    validateTheory(lesson.theory, where, errors);
+    if (!Array.isArray(lesson.questions)) {
+      errors.push(`${where}: thiếu questions`);
+      return;
+    }
+    if (lesson.questions.length < MIN_QUESTIONS_PER_LESSON) {
+      errors.push(`${where}: chỉ có ${lesson.questions.length} câu, cần >= ${MIN_QUESTIONS_PER_LESSON}`);
+    }
+    const qTexts = new Set();
+    lesson.questions.forEach((q, qi) => {
+      validateQuestion(q, `${where} > q[${qi}](${q.id})`, questionIds, errors, warnings);
+      const key = `${String(q.q).trim().toLowerCase()}|${(q.options || []).join('|')}`;
+      if (qTexts.has(key)) warnings.push(`${where} > q[${qi}]: câu hỏi trùng nội dung`);
+      qTexts.add(key);
+    });
+    total += lesson.questions.length;
+  });
+  return { errors, warnings, stats: { lessons: doc.lessons.length, questions: total } };
+}
+
+function filesFromCatalog() {
+  const catalog = JSON.parse(readFileSync(join(DATA, 'catalog.json'), 'utf8'));
+  return catalog.grades.flatMap((g) => g.subjects.flatMap((s) => s.semesters.map((sem) => join(DATA, sem.file))));
+}
+
+function main() {
+  const targets = process.argv.length > 2 ? process.argv.slice(2).map((p) => resolve(p)) : filesFromCatalog();
+  let failed = 0;
+  for (const file of targets) {
+    if (!existsSync(file)) {
+      console.log(`✗ THIẾU FILE ${file}`);
+      failed++;
+      continue;
+    }
+    const { errors, warnings, stats } = validateFile(file);
+    if (errors.length) {
+      failed++;
+      console.log(`✗ ${file}`);
+      errors.slice(0, 50).forEach((e) => console.log('   - ' + e));
+      if (errors.length > 50) console.log(`   ... và ${errors.length - 50} lỗi khác`);
+    } else {
+      console.log(`✓ ${file} — ${stats.lessons} bài, ${stats.questions} câu`);
+    }
+    warnings.slice(0, 10).forEach((w) => console.log('   ! ' + w));
+  }
+  process.exit(failed ? 1 : 0);
+}
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();

@@ -1,0 +1,4531 @@
+{
+ "title": "Toán lớp 6 – Học kỳ 1",
+ "lessons": [
+  {
+   "id": "t1",
+   "title": "Tập hợp và số tự nhiên",
+   "theory": {
+    "intro": "Bài này giúp con làm quen với tập hợp, cách viết một tập hợp, tập hợp các số tự nhiên N và N*, cách ghi số trong hệ thập phân, số La Mã và thứ tự của các số tự nhiên trên tia số.",
+    "sections": [
+     {
+      "heading": "1. Tập hợp và phần tử",
+      "content": "Tập hợp là một nhóm các đối tượng xác định (gọi là phần tử). Người ta đặt tên tập hợp bằng chữ cái in hoa: A, B, C...\nCác phần tử được viết trong dấu ngoặc nhọn { }, cách nhau bởi dấu chấm phẩy ;\nNếu x là phần tử của A, ta viết x ∈ A (đọc: x thuộc A).\nNếu y không là phần tử của A, ta viết y ∉ A (đọc: y không thuộc A).\nMỗi phần tử chỉ được liệt kê một lần, thứ tự liệt kê tuỳ ý.",
+      "examples": [
+       "A là tập hợp các chữ cái trong từ HOA: A = {H; O; A}. Ta có H ∈ A, B ∉ A.",
+       "B là tập hợp các số tự nhiên nhỏ hơn 4: B = {0; 1; 2; 3}. Ta có 3 ∈ B, 4 ∉ B."
+      ]
+     },
+     {
+      "heading": "2. Hai cách mô tả một tập hợp",
+      "content": "Cách 1 – Liệt kê các phần tử: viết tất cả phần tử trong dấu { }.\nCách 2 – Chỉ ra tính chất đặc trưng: viết {x | tính chất của x}.\nKhi tập hợp có quá nhiều phần tử, ta nên dùng cách 2.",
+      "examples": [
+       "Liệt kê: C = {5; 6; 7; 8; 9}.",
+       "Tính chất đặc trưng: C = {x ∈ N | 4 < x < 10}. Hai cách viết này cho cùng một tập hợp."
+      ]
+     },
+     {
+      "heading": "3. Tập hợp N và N*",
+      "content": "N là tập hợp các số tự nhiên: N = {0; 1; 2; 3; ...}.\nN* là tập hợp các số tự nhiên khác 0: N* = {1; 2; 3; ...}.\nSố 0 thuộc N nhưng không thuộc N*.",
+      "figure": {
+       "type": "numberline",
+       "from": 0,
+       "to": 10,
+       "step": 1,
+       "marks": [
+        {
+         "at": 0,
+         "text": "0"
+        }
+       ],
+       "caption": "Tia số biểu diễn các số tự nhiên; 0 là số nhỏ nhất"
+      },
+      "examples": [
+       "0 ∈ N, 0 ∉ N*, 5 ∈ N*.",
+       "{x ∈ N* | x ≤ 3} = {1; 2; 3}."
+      ]
+     },
+     {
+      "heading": "4. Cách ghi số tự nhiên – hệ thập phân",
+      "content": "Dùng 10 chữ số 0, 1, 2, ..., 9 để ghi mọi số tự nhiên. Cứ 10 đơn vị ở một hàng thì bằng 1 đơn vị ở hàng liền trước.\nGiá trị của mỗi chữ số phụ thuộc vào vị trí của nó trong số.\nVí dụ: abc (có gạch trên) = a × 100 + b × 10 + c.\nCần phân biệt chữ số hàng trăm với số trăm: 3 452 có chữ số hàng trăm là 4, nhưng số trăm là 34.",
+      "examples": [
+       "2 024 = 2 × 1000 + 0 × 100 + 2 × 10 + 4.",
+       "Trong số 5 837: chữ số 8 có giá trị 800; số chục là 583."
+      ]
+     },
+     {
+      "heading": "5. Số La Mã",
+      "content": "Các chữ số La Mã cơ bản: I = 1, V = 5, X = 10.\nGhép đặc biệt: IV = 4, IX = 9.\nViết thêm I vào bên phải để cộng: VI = 6, VII = 7, VIII = 8; XI = 11, XII = 12...\nMột chữ số (I hoặc X) không được viết liền nhau quá 3 lần.\nTừ 1 đến 30: lấy X, XX, XXX ghép với I đến IX.",
+      "examples": [
+       "14 = X + IV = XIV; 19 = XIX; 26 = XXVI.",
+       "XXVIII = 10 + 10 + 5 + 3 = 28."
+      ]
+     },
+     {
+      "heading": "6. Thứ tự trong tập hợp số tự nhiên",
+      "content": "Trên tia số nằm ngang, số nhỏ hơn nằm bên trái số lớn hơn.\nNếu a < b và b < c thì a < c (tính chất bắc cầu).\nMỗi số tự nhiên có đúng một số liền sau; mỗi số tự nhiên khác 0 có đúng một số liền trước. Số 0 là số tự nhiên nhỏ nhất, không có số tự nhiên lớn nhất.\na ≤ b nghĩa là a < b hoặc a = b.",
+      "figure": {
+       "type": "numberline",
+       "from": 0,
+       "to": 10,
+       "step": 1,
+       "marks": [
+        {
+         "at": 3,
+         "text": "a"
+        },
+        {
+         "at": 7,
+         "text": "b"
+        }
+       ],
+       "caption": "a nằm bên trái b nên a < b"
+      },
+      "examples": [
+       "Số liền sau của 99 là 100; số liền trước của 1 000 là 999.",
+       "{x ∈ N | x ≤ 2} = {0; 1; 2}."
+      ]
+     }
+    ],
+    "memorize": [
+     "x ∈ A: x thuộc A; x ∉ A: x không thuộc A.",
+     "Hai cách viết tập hợp: liệt kê phần tử hoặc chỉ ra tính chất đặc trưng.",
+     "N = {0; 1; 2; 3; ...}; N* = {1; 2; 3; ...} (không có số 0).",
+     "Mỗi phần tử chỉ liệt kê một lần, thứ tự tuỳ ý, ngăn cách bằng dấu ;",
+     "La Mã: I = 1, V = 5, X = 10, IV = 4, IX = 9; không viết một chữ số quá 3 lần liền.",
+     "Số 0 là số tự nhiên nhỏ nhất; không có số tự nhiên lớn nhất.",
+     "Hai số tự nhiên liên tiếp hơn kém nhau 1 đơn vị."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t1-q1",
+     "q": "Cho A = {2; 4; 6; 8}. Khẳng định nào đúng?",
+     "options": [
+      "5 ∈ A",
+      "6 ∈ A",
+      "8 ∉ A",
+      "2 ∉ A"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Trong 4 cách viết, cách nào nói đúng về việc một số có nằm trong tập A hay không.\nDấu hiệu nhận biết: kí hiệu ∈ đọc là \"thuộc\" (có trong tập), ∉ đọc là \"không thuộc\".\nCách nghĩ: với mỗi cách viết, con nhìn số đó rồi dò trong dấu { } của A: số ấy có được liệt kê không? Có thì phải dùng ∈, không có thì phải dùng ∉.\nTự kiểm tra: cách viết đúng là cách mà kí hiệu khớp với việc con vừa dò thấy hay không thấy số đó trong A."
+    },
+    {
+     "id": "t1-q2",
+     "q": "Tập hợp các số tự nhiên nhỏ hơn 5 viết bằng cách liệt kê là:",
+     "options": [
+      "{1; 2; 3; 4}",
+      "{0; 1; 2; 3; 4; 5}",
+      "{0; 1; 2; 3; 4}",
+      "{1; 2; 3; 4; 5}"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Liệt kê hết các số tự nhiên bé hơn 5.\nDấu hiệu nhận biết: \"số tự nhiên\" -> bắt đầu từ số nhỏ nhất của N; \"nhỏ hơn\" -> không lấy chính số đó.\nCách nghĩ: số tự nhiên nhỏ nhất là số nào? Con đếm lên dần, dừng ngay trước khi chạm tới 5. Ví dụ: các số tự nhiên nhỏ hơn 3 là những số nào?\nTự kiểm tra: tập đúng phải có số tự nhiên nhỏ nhất và không được chứa số 5."
+    },
+    {
+     "id": "t1-q3",
+     "q": "Tập hợp N* là:",
+     "options": [
+      "{1; 2; 3; ...}",
+      "{0; 1; 2; 3; ...}",
+      "{0}",
+      "{0; 2; 4; ...}"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? N* (N có dấu sao) gồm những số nào.\nDấu hiệu nhận biết: dấu * sau chữ N nghĩa là bỏ đi một số đặc biệt khỏi N.\nCách nghĩ: N = {0; 1; 2; ...}. Dấu * bỏ số nào đi? Sau khi bỏ, tập bắt đầu từ số mấy?\nTự kiểm tra: tập đúng vẫn phải có đủ mọi số tự nhiên còn lại (không bỏ sót các số lẻ hay số chẵn), chỉ thiếu đúng một số."
+    },
+    {
+     "id": "t1-q4",
+     "q": "Khẳng định nào sai?",
+     "options": [
+      "0 ∈ N",
+      "5 ∈ N*",
+      "0 ∈ N*",
+      "12 ∈ N"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm khẳng định SAI.\nDấu hiệu nhận biết: có cả N và N*; chú ý chữ \"sai\".\nCách nghĩ: nhớ lại N bắt đầu từ số nào, N* bắt đầu từ số nào. Với từng khẳng định, hỏi: số này có nằm trong tập đó không?\nTự kiểm tra: ba khẳng định đúng, chỉ một khẳng định sai – khẳng định sai thường dính tới số không có trong N*."
+    },
+    {
+     "id": "t1-q5",
+     "q": "Cho B = {x ∈ N | 3 < x < 8}. Viết B bằng cách liệt kê:",
+     "figure": {
+      "type": "numberline",
+      "from": 0,
+      "to": 10,
+      "step": 1,
+      "marks": [
+       {
+        "at": 3,
+        "text": "3"
+       },
+       {
+        "at": 8,
+        "text": "8"
+       }
+      ],
+      "caption": "Các số tự nhiên x nằm giữa 3 và 8"
+     },
+     "options": [
+      "{3; 4; 5; 6; 7; 8}",
+      "{3; 4; 5; 6; 7}",
+      "{4; 5; 6; 7; 8}",
+      "{4; 5; 6; 7}"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Viết B bằng cách liệt kê các số x.\nDấu hiệu nhận biết: dấu \"<\" ở cả hai bên -> không lấy hai số ở hai đầu.\nCách nghĩ: nhìn tia số, số tự nhiên nào lớn hơn 3 và nhỏ hơn 8? Ví dụ: {x ∈ N | 1 < x < 5} = {2; 3; 4}.\nTự kiểm tra: kiểm tra số đầu và số cuối trong tập: chúng phải thật sự lớn hơn 3 và nhỏ hơn 8."
+    },
+    {
+     "id": "t1-q6",
+     "q": "Cho C = {x ∈ N | x ≤ 4}. Tập C có bao nhiêu phần tử?",
+     "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đếm số phần tử của C.\nDấu hiệu nhận biết: \"x ≤ 4\" -> được lấy cả số 4; x ∈ N -> được lấy cả số không.\nCách nghĩ: con liệt kê C ra trước, rồi đếm từng phần tử. Ví dụ {x ∈ N | x ≤ 2} = {0; 1; 2} có 3 phần tử.\nTự kiểm tra: đếm lại bằng ngón tay, nhớ đừng quên số không ở đầu."
+    },
+    {
+     "id": "t1-q7",
+     "q": "Tập hợp các chữ cái trong từ TOAN HOC là:",
+     "options": [
+      "{T; O; A; N; H; O; C}",
+      "{T; O; A; N; H; C}",
+      "{T; A; N; H; C}",
+      "{TOAN; HOC}"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Liệt kê các chữ cái có trong cụm \"TOAN HOC\".\nDấu hiệu nhận biết: tập hợp -> mỗi phần tử chỉ viết một lần; phần tử là từng chữ cái chứ không phải cả từ.\nCách nghĩ: đọc lần lượt từng chữ cái; chữ nào đã viết rồi thì gặp lại có viết nữa không?\nTự kiểm tra: tập đúng không có chữ nào lặp lại và không thiếu chữ cái nào xuất hiện trong cụm từ."
+    },
+    {
+     "id": "t1-q8",
+     "q": "Tập hợp D = {1; 3; 5; 7; 9} được mô tả bằng tính chất đặc trưng là:",
+     "options": [
+      "{x ∈ N | x là số lẻ, x < 10}",
+      "{x ∈ N | x < 10}",
+      "{x ∈ N | x là số chẵn, x < 10}",
+      "{x ∈ N | x là số lẻ, x < 9}"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm tính chất chung của các số 1; 3; 5; 7; 9.\nDấu hiệu nhận biết: các số cách nhau 2 đơn vị và đều không chia hết cho 2.\nCách nghĩ: các số này chẵn hay lẻ? Số lớn nhất là 9 – vậy điều kiện \"x < ...\" phải giữ lại được số 9 không?\nTự kiểm tra: liệt kê thử tập theo từng tính chất, xem tập nào ra đúng {1; 3; 5; 7; 9}, không thừa không thiếu."
+    },
+    {
+     "id": "t1-q9",
+     "q": "Số La Mã XIV có giá trị là:",
+     "options": [
+      "16",
+      "9",
+      "14",
+      "15"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đổi số La Mã XIV sang số thường.\nDấu hiệu nhận biết: có chữ I đứng TRƯỚC chữ V (chữ nhỏ đứng trước chữ lớn).\nCách nghĩ: X = 10, V = 5, I = 1. Tách XIV thành X và IV. IV nghĩa là 5 bớt 1 hay 5 thêm 1? Ví dụ: XIX = X + IX = 10 + 9.\nTự kiểm tra: viết lại số con tìm được sang La Mã, phải ra đúng XIV."
+    },
+    {
+     "id": "t1-q10",
+     "q": "Số 29 viết bằng số La Mã là:",
+     "options": [
+      "XXVIIII",
+      "XXXI",
+      "IXXX",
+      "XXIX"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Viết 29 bằng chữ số La Mã.\nDấu hiệu nhận biết: không được viết một chữ quá 3 lần liền; số 9 viết bằng cách \"10 bớt 1\".\nCách nghĩ: tách 29 = 20 + 9. 20 là mấy chữ X? 9 viết thế nào (chữ I đặt trước X)? Ví dụ: 19 = X + IX.\nTự kiểm tra: đọc lại số La Mã con viết ra, cộng giá trị từng phần xem có bằng 29 không; loại cách có 4 chữ I liền nhau."
+    },
+    {
+     "id": "t1-q11",
+     "q": "Số La Mã XXVI có giá trị là:",
+     "options": [
+      "26",
+      "24",
+      "16",
+      "21"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đổi XXVI sang số thường.\nDấu hiệu nhận biết: các chữ xếp từ lớn đến nhỏ (X, X, V, I) -> chỉ việc cộng lại.\nCách nghĩ: X = 10, V = 5, I = 1. Có mấy chữ X? Cộng thêm V và I là bao nhiêu? Ví dụ: XVII = 10 + 5 + 1 + 1 = 17.\nTự kiểm tra: viết số con tìm được trở lại thành La Mã, phải khớp XXVI."
+    },
+    {
+     "id": "t1-q12",
+     "q": "Số 19 viết bằng số La Mã là:",
+     "options": [
+      "XVIIII",
+      "XIX",
+      "IXX",
+      "XXI"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết 19 bằng số La Mã.\nDấu hiệu nhận biết: số 9 không viết VIIII mà dùng chữ nhỏ đặt trước chữ lớn.\nCách nghĩ: tách 19 = 10 + 9. 10 viết là gì? 9 = 10 − 1 viết thế nào? Ví dụ: 14 = X + IV.\nTự kiểm tra: loại cách có 4 chữ I liền nhau; đọc lại số La Mã, xem có ra 19 không."
+    },
+    {
+     "id": "t1-q13",
+     "q": "Trong số 7 352, chữ số 3 có giá trị là:",
+     "options": [
+      "3",
+      "30",
+      "300",
+      "3 000"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chữ số 3 trong số 7 352 đáng giá bao nhiêu.\nDấu hiệu nhận biết: \"giá trị của chữ số\" phụ thuộc vào hàng mà chữ số đó đứng.\nCách nghĩ: đếm từ phải sang: hàng đơn vị, hàng chục, hàng trăm, hàng nghìn. Chữ số 3 đứng ở hàng nào? Ví dụ: trong 5 837, chữ số 8 đứng hàng trăm nên có giá trị 800.\nTự kiểm tra: viết 7 352 thành tổng theo các hàng, nhìn số hạng chứa chữ số 3."
+    },
+    {
+     "id": "t1-q14",
+     "q": "Số 4 615 có số trăm là:",
+     "options": [
+      "6",
+      "4",
+      "461",
+      "46"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số 4 615 có bao nhiêu trăm (số trăm), KHÔNG phải chữ số hàng trăm.\nDấu hiệu nhận biết: \"số trăm\" khác \"chữ số hàng trăm\".\nCách nghĩ: số trăm = bỏ hai chữ số cuối (hàng chục, hàng đơn vị), lấy phần còn lại. Ví dụ: 3 452 có số trăm là 34, còn chữ số hàng trăm là 4.\nTự kiểm tra: lấy số trăm con tìm được nhân 100, phải ra một số gần với 4 615 và không vượt quá nó."
+    },
+    {
+     "id": "t1-q15",
+     "q": "Số 3 078 viết thành tổng theo các hàng là:",
+     "options": [
+      "3 × 1000 + 7 × 10 + 8",
+      "3 × 1000 + 7 × 100 + 8",
+      "3 × 100 + 7 × 10 + 8",
+      "3 × 1000 + 78 × 100"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Viết 3 078 thành tổng theo hàng nghìn, trăm, chục, đơn vị.\nDấu hiệu nhận biết: có chữ số 0 ở hàng trăm.\nCách nghĩ: chữ số 3 ở hàng nào? Chữ số 7 ở hàng nào – trăm hay chục? Hàng có chữ số 0 thì có cần viết vào tổng không? Ví dụ: 2 024 = 2 × 1000 + 2 × 10 + 4.\nTự kiểm tra: tính tổng ở đáp án con chọn, phải ra đúng 3 078."
+    },
+    {
+     "id": "t1-q16",
+     "q": "Số tự nhiên lớn nhất có ba chữ số khác nhau là:",
+     "options": [
+      "999",
+      "987",
+      "990",
+      "978"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số lớn nhất có 3 chữ số mà 3 chữ số đều khác nhau.\nDấu hiệu nhận biết: \"khác nhau\" -> không được lặp chữ số.\nCách nghĩ: muốn số lớn nhất thì hàng trăm chọn chữ số lớn nhất có thể. Hàng chục chọn chữ số lớn nhất còn lại, hàng đơn vị cũng vậy.\nTự kiểm tra: loại các số có chữ số lặp lại; trong các số còn lại, so sánh từng hàng từ trái sang."
+    },
+    {
+     "id": "t1-q17",
+     "q": "Số tự nhiên nhỏ nhất có bốn chữ số là:",
+     "options": [
+      "0000",
+      "1234",
+      "1000",
+      "1111"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số nhỏ nhất có đúng bốn chữ số.\nDấu hiệu nhận biết: chữ số đầu tiên của một số không được là 0.\nCách nghĩ: hàng nghìn nhỏ nhất được là chữ số mấy (khác 0)? Các hàng còn lại chọn chữ số nhỏ nhất là gì? Ví dụ: số nhỏ nhất có ba chữ số là 100.\nTự kiểm tra: lấy số con chọn trừ đi 1, kết quả phải chỉ còn ba chữ số."
+    },
+    {
+     "id": "t1-q18",
+     "q": "Số liền trước của 2 000 là:",
+     "figure": {
+      "type": "numberline",
+      "from": 1995,
+      "to": 2002,
+      "step": 1,
+      "marks": [
+       {
+        "at": 1999,
+        "text": "?"
+       },
+       {
+        "at": 2000,
+        "text": "2 000"
+       }
+      ],
+      "labels": false,
+      "caption": "Số liền trước của 2 000"
+     },
+     "options": [
+      "2 001",
+      "1 000",
+      "1 990",
+      "1 999"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số đứng ngay trước 2 000.\nDấu hiệu nhận biết: \"liền trước\" -> kém 1 đơn vị.\nCách nghĩ: số liền trước của a là a − 1. Ví dụ: liền trước của 500 là 499.\nTự kiểm tra: cộng số con chọn thêm 1, phải ra đúng 2 000."
+    },
+    {
+     "id": "t1-q19",
+     "q": "Số tự nhiên nào không có số liền trước trong tập N?",
+     "options": [
+      "0",
+      "1",
+      "10",
+      "Số lớn nhất"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số tự nhiên nào không có số nào đứng ngay trước nó trong N.\nDấu hiệu nhận biết: số liền trước = số đó trừ 1; phải còn là số tự nhiên.\nCách nghĩ: số tự nhiên nhỏ nhất là số nào? Lấy số đó trừ 1 thì còn là số tự nhiên không? Nhớ: không có \"số tự nhiên lớn nhất\".\nTự kiểm tra: thử lấy từng lựa chọn trừ 1: nếu vẫn ra số tự nhiên thì số đó có số liền trước."
+    },
+    {
+     "id": "t1-q20",
+     "q": "Ba số tự nhiên liên tiếp tăng dần là:",
+     "options": [
+      "15; 16; 18",
+      "20; 21; 22",
+      "30; 29; 28",
+      "7; 9; 11"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ba số liền nhau, xếp từ bé đến lớn.\nDấu hiệu nhận biết: \"liên tiếp\" -> hai số cạnh nhau hơn kém đúng 1; \"tăng dần\" -> số sau lớn hơn số trước.\nCách nghĩ: với mỗi bộ ba số, số thứ hai có bằng số thứ nhất cộng 1 không? Số thứ ba có bằng số thứ hai cộng 1 không? Ví dụ: 8; 9; 10.\nTự kiểm tra: loại bộ số giảm dần và bộ số cách nhau 2."
+    },
+    {
+     "id": "t1-q21",
+     "q": "Cho a < b và b < 12. Khẳng định nào chắc chắn đúng?",
+     "options": [
+      "a > 12",
+      "a = 12",
+      "a < 12",
+      "b > a + 12"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Từ a < b và b < 12, suy ra điều gì về a.\nDấu hiệu nhận biết: hai bất đẳng thức nối nhau qua b (tính chất bắc cầu).\nCách nghĩ: a nhỏ hơn b, mà b lại nhỏ hơn 12. Vậy a đứng ở đâu so với 12? Thử với số cụ thể: a = 3, b = 7 thì sao?\nTự kiểm tra: thử thêm một cặp số khác thỏa đề (ví dụ a = 10, b = 11), xem khẳng định con chọn còn đúng không."
+    },
+    {
+     "id": "t1-q22",
+     "q": "Trên tia số nằm ngang, điểm biểu diễn số 7 nằm ở đâu so với điểm biểu diễn số 4?",
+     "figure": {
+      "type": "numberline",
+      "from": 0,
+      "to": 10,
+      "step": 1,
+      "marks": [
+       {
+        "at": 4,
+        "text": "4"
+       },
+       {
+        "at": 7,
+        "text": "7"
+       }
+      ]
+     },
+     "options": [
+      "Bên trái",
+      "Trùng nhau",
+      "Bên dưới",
+      "Bên phải"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Vị trí của điểm 7 so với điểm 4 trên tia số nằm ngang.\nDấu hiệu nhận biết: trên tia số, số càng lớn thì càng xa gốc theo chiều mũi tên.\nCách nghĩ: 7 lớn hơn hay nhỏ hơn 4? Mũi tên của tia số chỉ về phía nào? Số lớn hơn nằm về phía mũi tên hay phía gốc?\nTự kiểm tra: nhìn hình tia số, tìm vạch 4 và vạch 7 rồi so sánh vị trí."
+    },
+    {
+     "id": "t1-q23",
+     "q": "Tập hợp E = {x ∈ N* | x < 4} là:",
+     "options": [
+      "{1; 2; 3}",
+      "{0; 1; 2; 3}",
+      "{1; 2; 3; 4}",
+      "{0; 1; 2; 3; 4}"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Liệt kê các phần tử của E.\nDấu hiệu nhận biết: N* -> không có số không; \"x < 4\" -> không lấy số 4.\nCách nghĩ: số nhỏ nhất trong N* là số mấy? Đếm lên đến khi nào thì dừng? Ví dụ: {x ∈ N* | x < 3} = {1; 2}.\nTự kiểm tra: tập đúng không chứa số không và không chứa số 4."
+    },
+    {
+     "id": "t1-q24",
+     "q": "Cho M = {a; b; c}. Cách viết nào đúng?",
+     "options": [
+      "a ⊂ M",
+      "d ∈ M",
+      "c ∈ M",
+      "b ∉ M"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách viết kí hiệu nào đúng với tập M.\nDấu hiệu nhận biết: ∈ (thuộc) dùng cho một phần tử; ⊂ dùng giữa hai tập hợp, không dùng cho một phần tử.\nCách nghĩ: với mỗi cách viết, chữ cái đó có nằm trong M không? Kí hiệu được dùng có hợp với điều đó không?\nTự kiểm tra: loại cách dùng ⊂ cho một phần tử; loại cách nói chữ có trong M là \"không thuộc\" và ngược lại."
+    },
+    {
+     "id": "t1-q25",
+     "q": "Dùng ba chữ số 0, 3, 5 viết được bao nhiêu số có ba chữ số khác nhau?",
+     "options": [
+      "6",
+      "3",
+      "5",
+      "4"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đếm số có ba chữ số khác nhau lập từ 0, 3, 5.\nDấu hiệu nhận biết: có chữ số 0 -> chữ số 0 không được đứng đầu.\nCách nghĩ: hàng trăm được chọn những chữ số nào? Với mỗi cách chọn hàng trăm, viết hết các số còn lại ra. Ví dụ với 0, 1, 2: các số là 102, 120, 201, 210.\nTự kiểm tra: liệt kê ra giấy rồi đếm; gạch bỏ số nào bắt đầu bằng 0."
+    },
+    {
+     "id": "t1-q26",
+     "q": "Đồng hồ có mặt số La Mã, kim giờ chỉ vào số IX. Đó là:",
+     "options": [
+      "11 giờ",
+      "9 giờ",
+      "4 giờ",
+      "6 giờ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số La Mã IX là mấy giờ.\nDấu hiệu nhận biết: chữ I (nhỏ) đứng trước chữ X (lớn) -> lấy chữ lớn bớt đi chữ nhỏ.\nCách nghĩ: X = 10, I = 1. Chữ nhỏ đứng trước thì cộng hay trừ? Ví dụ: IV = 5 − 1.\nTự kiểm tra: phân biệt IX (chữ I trước) với XI (chữ I sau) – hai số này khác nhau."
+    },
+    {
+     "id": "t1-q27",
+     "q": "Có bao nhiêu số tự nhiên x thỏa mãn 12 ≤ x ≤ 20?",
+     "figure": {
+      "type": "numberline",
+      "from": 10,
+      "to": 22,
+      "step": 1,
+      "marks": [
+       {
+        "at": 12,
+        "text": "12"
+       },
+       {
+        "at": 20,
+        "text": "20"
+       }
+      ],
+      "caption": "Các số tự nhiên x từ 12 đến 20"
+     },
+     "options": [
+      "8",
+      "7",
+      "9",
+      "10"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đếm các số tự nhiên từ 12 đến 20, lấy cả hai đầu.\nDấu hiệu nhận biết: dấu \"≤\" ở cả hai bên -> lấy cả 12 và 20.\nCách nghĩ: công thức đếm: (số cuối − số đầu) + 1. Ví dụ: từ 3 đến 7 có 7 − 3 + 1 = 5 số.\nTự kiểm tra: liệt kê 12, 13, ... đến 20 rồi đếm lại."
+    },
+    {
+     "id": "t1-q28",
+     "q": "Số La Mã nào viết đúng?",
+     "options": [
+      "IIII",
+      "VV",
+      "XXXX",
+      "XXIII"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách viết số La Mã nào đúng quy tắc.\nDấu hiệu nhận biết: I, X được viết liền nhau tối đa 3 lần; V không bao giờ viết liền 2 lần.\nCách nghĩ: với mỗi cách viết, đếm xem có chữ nào lặp quá số lần cho phép không? Muốn viết 4 thì phải viết IV chứ không viết IIII.\nTự kiểm tra: cách đúng là cách không vi phạm quy tắc nào và đọc ra được một số."
+    },
+    {
+     "id": "t1-q29",
+     "q": "Với a là số tự nhiên, số liền sau của a là:",
+     "options": [
+      "a + 1",
+      "a – 1",
+      "a + 2",
+      "2a"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số đứng ngay sau a.\nDấu hiệu nhận biết: \"liền sau\" -> hơn số đó 1 đơn vị.\nCách nghĩ: thử với số cụ thể: liền sau của 7 là 8. Từ 7 tới 8 ta làm phép tính gì? Áp dụng y như vậy cho a.\nTự kiểm tra: thay a = 10 vào từng biểu thức, xem biểu thức nào ra 11."
+    },
+    {
+     "id": "t1-q30",
+     "q": "Bạn An viết tập hợp các tháng có 30 ngày trong năm. Tập hợp đó có bao nhiêu phần tử?",
+     "options": [
+      "7",
+      "4",
+      "5",
+      "12"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đếm số tháng có đúng 30 ngày.\nDấu hiệu nhận biết: mỗi tháng có 28/29, 30 hoặc 31 ngày.\nCách nghĩ: dùng mẹo nắm tay: các đốt lồi là tháng 31 ngày, chỗ lõm là tháng ít ngày hơn. Tháng 2 có 30 ngày không?\nTự kiểm tra: liệt kê tên các tháng 30 ngày ra rồi đếm; tổng các tháng 31 ngày + tháng 30 ngày + tháng 2 phải đủ 12 tháng."
+    },
+    {
+     "id": "t1-q31",
+     "q": "Cho F = {x ∈ N | x là số chẵn, 10 < x < 20}. Số phần tử của F là:",
+     "options": [
+      "5",
+      "3",
+      "4",
+      "6"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đếm số chẵn nằm giữa 10 và 20.\nDấu hiệu nhận biết: dấu \"<\" -> không lấy 10 và 20; \"số chẵn\" -> chia hết cho 2.\nCách nghĩ: liệt kê các số chẵn lớn hơn 10, nhỏ hơn 20. Ví dụ: số chẵn nằm giữa 20 và 28 là 22; 24; 26.\nTự kiểm tra: kiểm tra tập vừa liệt kê không chứa 10 và 20, rồi đếm lại."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Phép tính với số tự nhiên, luỹ thừa",
+   "theory": {
+    "intro": "Bài này ôn và mở rộng bốn phép tính với số tự nhiên, các tính chất giúp tính nhanh, phép chia có dư, luỹ thừa với số mũ tự nhiên và thứ tự thực hiện các phép tính.",
+    "sections": [
+     {
+      "heading": "1. Phép cộng và phép trừ",
+      "content": "a + b = c: a, b là các số hạng, c là tổng.\nTính chất: giao hoán a + b = b + a; kết hợp (a + b) + c = a + (b + c); a + 0 = a.\nPhép trừ a – b = c chỉ thực hiện được trong N khi a ≥ b. a là số bị trừ, b là số trừ, c là hiệu.\nTìm số bị trừ: lấy hiệu cộng số trừ. Tìm số trừ: lấy số bị trừ trừ hiệu.",
+      "examples": [
+       "Tính nhanh: 125 + 37 + 75 = (125 + 75) + 37 = 200 + 37 = 237.",
+       "x – 27 = 58 nên x = 58 + 27 = 85."
+      ]
+     },
+     {
+      "heading": "2. Phép nhân và phép chia",
+      "content": "a × b = c: a, b là thừa số, c là tích.\nTính chất: giao hoán, kết hợp, nhân với 1, và phân phối của phép nhân với phép cộng (phép trừ): a × (b + c) = a × b + a × c; a × (b – c) = a × b – a × c.\nPhép chia hết: a = b × q (b ≠ 0).\nPhép chia có dư: a = b × q + r với 0 < r < b. Số dư luôn nhỏ hơn số chia.\nKhông có phép chia cho 0.",
+      "figure": {
+       "type": "bar",
+       "rows": [
+        {
+         "label": "47",
+         "segments": [
+          {
+           "size": 45,
+           "text": "5 × 9"
+          },
+          {
+           "size": 2,
+           "text": "dư 2"
+          }
+         ]
+        }
+       ],
+       "caption": "47 : 5 được thương 9, dư 2 vì 47 = 5 × 9 + 2"
+      },
+      "examples": [
+       "25 × 17 × 4 = (25 × 4) × 17 = 100 × 17 = 1 700.",
+       "47 × 36 + 47 × 64 = 47 × (36 + 64) = 47 × 100 = 4 700.",
+       "47 : 5 được thương 9, dư 2 vì 47 = 5 × 9 + 2."
+      ]
+     },
+     {
+      "heading": "3. Luỹ thừa với số mũ tự nhiên",
+      "content": "Luỹ thừa bậc n của a là tích của n thừa số bằng nhau, mỗi thừa số bằng a: aⁿ = a × a × ... × a (n thừa số).\na là cơ số, n là số mũ. Quy ước a¹ = a.\na² đọc là a bình phương, a³ đọc là a lập phương.\nLuỹ thừa của 10: 10ⁿ là số 1 theo sau n chữ số 0.",
+      "figure": {
+       "type": "shape",
+       "shape": "square",
+       "labels": [
+        "a",
+        "a"
+       ],
+       "caption": "a² = a × a (diện tích hình vuông cạnh a)"
+      },
+      "examples": [
+       "2⁵ = 2 × 2 × 2 × 2 × 2 = 32 (không phải 2 × 5 = 10).",
+       "10⁴ = 10 000; 3⁴ = 81; 5³ = 125."
+      ]
+     },
+     {
+      "heading": "4. Nhân và chia hai luỹ thừa cùng cơ số",
+      "content": "Nhân: giữ nguyên cơ số, cộng các số mũ: aᵐ × aⁿ = aᵐ⁺ⁿ.\nChia: giữ nguyên cơ số, trừ các số mũ: aᵐ : aⁿ = aᵐ⁻ⁿ (a ≠ 0, m ≥ n).\nQuy ước a⁰ = 1 (a ≠ 0).",
+      "examples": [
+       "5² × 5³ = 5⁵ = 3 125.",
+       "7⁹ : 7⁴ = 7⁵; 2³ × 2² : 2⁴ = 2¹ = 2."
+      ]
+     },
+     {
+      "heading": "5. Thứ tự thực hiện các phép tính",
+      "content": "Không có dấu ngoặc: luỹ thừa → nhân và chia → cộng và trừ.\nNếu chỉ có cộng, trừ (hoặc chỉ có nhân, chia) thì làm từ trái sang phải.\nCó dấu ngoặc: ( ) → [ ] → { }, làm trong ngoặc trước.",
+      "examples": [
+       "80 – 5 × 2³ = 80 – 5 × 8 = 80 – 40 = 40.",
+       "100 – [60 – (8 – 3)²] = 100 – [60 – 25] = 100 – 35 = 65."
+      ]
+     }
+    ],
+    "memorize": [
+     "a × (b + c) = a × b + a × c (tính chất phân phối).",
+     "Phép chia có dư: a = b × q + r, với 0 < r < b.",
+     "aⁿ = a × a × ... × a (n thừa số a); a¹ = a; a⁰ = 1 (a ≠ 0).",
+     "aᵐ × aⁿ = aᵐ⁺ⁿ; aᵐ : aⁿ = aᵐ⁻ⁿ.",
+     "Thứ tự: luỹ thừa → nhân, chia → cộng, trừ.",
+     "Dấu ngoặc: ( ) → [ ] → { }.",
+     "10ⁿ = 1 và n chữ số 0 phía sau."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t2-q1",
+     "q": "Tính nhanh: 125 + 37 + 75 = ?",
+     "options": [
+      "227",
+      "237",
+      "247",
+      "337"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính tổng ba số một cách nhanh.\nDấu hiệu nhận biết: có hai số cộng lại ra số tròn trăm.\nCách nghĩ: số nào cộng với 125 thì tròn trăm? Dùng tính chất giao hoán, kết hợp để nhóm hai số đó trước, rồi cộng số còn lại. Ví dụ: 64 + 19 + 36 = (64 + 36) + 19 = 100 + 19.\nTự kiểm tra: ước lượng: 125 + 75 là khoảng mấy trăm, cộng thêm vài chục thì kết quả phải nằm gần đó."
+    },
+    {
+     "id": "t2-q2",
+     "q": "Tính nhanh: 25 × 17 × 4 = ?",
+     "options": [
+      "1 700",
+      "170",
+      "1 070",
+      "17 000"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính tích ba số một cách nhanh.\nDấu hiệu nhận biết: có cặp 25 và 4 – nhân với nhau ra số tròn trăm.\nCách nghĩ: 25 × 4 bằng bao nhiêu? Đổi chỗ các thừa số để nhân cặp đó trước, rồi nhân với 17. Ví dụ: 4 × 13 × 25 = (4 × 25) × 13 = 100 × 13.\nTự kiểm tra: nhân một số với 100 thì chỉ cần viết thêm mấy chữ số 0 vào cuối? Đếm số chữ số 0 trong đáp án."
+    },
+    {
+     "id": "t2-q3",
+     "q": "Tính: 47 × 36 + 47 × 64 = ?",
+     "options": [
+      "470",
+      "47 000",
+      "4 700",
+      "4 070"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 47 × 36 + 47 × 64.\nDấu hiệu nhận biết: hai tích có chung thừa số 47.\nCách nghĩ: dùng tính chất phân phối: a × b + a × c = a × (b + c). 36 + 64 bằng bao nhiêu? Ví dụ: 12 × 7 + 12 × 3 = 12 × 10.\nTự kiểm tra: ước lượng 47 × 36 khoảng 50 × 36 = 1 800, 47 × 64 khoảng 50 × 64 = 3 200; tổng phải gần cỡ đó."
+    },
+    {
+     "id": "t2-q4",
+     "q": "Tính nhanh: 23 × 99 + 23 = ?",
+     "options": [
+      "2 277",
+      "2 323",
+      "230",
+      "2 300"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 23 × 99 + 23.\nDấu hiệu nhận biết: số 23 đứng một mình chính là 23 × 1.\nCách nghĩ: viết 23 thành 23 × 1 rồi đặt 23 ra ngoài: 23 × (99 + 1). 99 + 1 bằng mấy? Ví dụ: 15 × 9 + 15 = 15 × 10.\nTự kiểm tra: kết quả phải là số tròn trăm vì nhân 23 với số tròn trăm."
+    },
+    {
+     "id": "t2-q5",
+     "q": "Giá trị của 2⁵ là:",
+     "options": [
+      "10",
+      "32",
+      "25",
+      "16"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Giá trị của luỹ thừa 2⁵.\nDấu hiệu nhận biết: số mũ 5 -> nhân số 2 với chính nó 5 lần, KHÔNG phải 2 × 5.\nCách nghĩ: nhân dần: 2 × 2 = 4, rồi × 2, rồi × 2 ... cho đủ 5 thừa số. Ví dụ: 3³ = 3 × 3 × 3 = 27.\nTự kiểm tra: loại đáp án bằng 2 × 5 và đáp án bằng 5 × 5 – đó là các lỗi hay gặp."
+    },
+    {
+     "id": "t2-q6",
+     "q": "Giá trị của 3⁴ là:",
+     "options": [
+      "12",
+      "27",
+      "81",
+      "64"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Giá trị của 3⁴.\nDấu hiệu nhận biết: luỹ thừa: 3⁴ là tích của 4 thừa số 3.\nCách nghĩ: 3 × 3 = 9, rồi nhân tiếp với 3, rồi nhân tiếp với 3. Ví dụ: 2⁴ = 2 × 2 × 2 × 2 = 16.\nTự kiểm tra: loại 3 × 4 và 3³; đếm lại xem con đã nhân đủ 4 thừa số 3 chưa."
+    },
+    {
+     "id": "t2-q7",
+     "q": "Viết gọn tích 7 × 7 × 7 × 7 dưới dạng luỹ thừa:",
+     "options": [
+      "7⁴",
+      "4⁷",
+      "7 × 4",
+      "28"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Viết tích nhiều số 7 giống nhau thành luỹ thừa.\nDấu hiệu nhận biết: tích các thừa số bằng nhau -> dùng luỹ thừa aⁿ.\nCách nghĩ: số được nhân lặp lại là cơ số (viết to bên dưới). Đếm xem có mấy thừa số – đó là số mũ (viết nhỏ phía trên). Ví dụ: 2 × 2 × 2 = 2³.\nTự kiểm tra: cẩn thận đừng đổi chỗ cơ số và số mũ; luỹ thừa khác với phép nhân thường."
+    },
+    {
+     "id": "t2-q8",
+     "q": "Trong luỹ thừa 5³, số 5 gọi là:",
+     "options": [
+      "số mũ",
+      "tích",
+      "thừa số phụ",
+      "cơ số"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tên gọi của số 5 trong 5³.\nDấu hiệu nhận biết: luỹ thừa aⁿ có hai phần: số viết to và số viết nhỏ phía trên.\nCách nghĩ: số viết nhỏ phía trên cho biết nhân mấy lần, gọi là số mũ. Còn số viết to – số được nhân lặp lại – gọi là gì?\nTự kiểm tra: đọc 5³ là \"5 mũ 3\": chữ \"mũ\" đi với số nào thì số đó là số mũ; số kia mang tên còn lại."
+    },
+    {
+     "id": "t2-q9",
+     "q": "10⁶ bằng:",
+     "options": [
+      "60",
+      "100 000",
+      "1 000 000",
+      "10 000 000"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Viết 10⁶ thành số thường.\nDấu hiệu nhận biết: luỹ thừa của 10 -> số mũ bằng số chữ số 0.\nCách nghĩ: 10² = 100 (hai chữ số 0), 10³ = 1 000 (ba chữ số 0). Vậy 10⁶ có mấy chữ số 0 sau chữ số 1?\nTự kiểm tra: đếm số chữ số 0 trong mỗi lựa chọn, so với số mũ."
+    },
+    {
+     "id": "t2-q10",
+     "q": "Kết quả của a³ × a⁵ dưới dạng một luỹ thừa là:",
+     "options": [
+      "a¹⁵",
+      "a⁸",
+      "a²",
+      "2a⁸"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhân hai luỹ thừa cùng cơ số a.\nDấu hiệu nhận biết: cùng cơ số, phép nhân.\nCách nghĩ: aᵐ × aⁿ = aᵐ⁺ⁿ – giữ nguyên cơ số, số mũ cộng hay nhân? Ví dụ: a² × a⁴ = a⁶.\nTự kiểm tra: viết ra bằng tay: a³ là 3 chữ a nhân nhau, a⁵ là 5 chữ a; đếm tổng số chữ a."
+    },
+    {
+     "id": "t2-q11",
+     "q": "Kết quả của 7⁹ : 7⁴ dưới dạng một luỹ thừa là:",
+     "options": [
+      "7⁵",
+      "7¹³",
+      "1⁵",
+      "7³⁶"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chia hai luỹ thừa cùng cơ số 7.\nDấu hiệu nhận biết: cùng cơ số, phép chia.\nCách nghĩ: aᵐ : aⁿ = aᵐ⁻ⁿ – giữ nguyên cơ số, số mũ làm phép gì? Ví dụ: 3⁸ : 3² = 3⁶.\nTự kiểm tra: nhân ngược lại: kết quả × 7⁴ phải ra 7⁹ (cộng số mũ)."
+    },
+    {
+     "id": "t2-q12",
+     "q": "Tính 5² × 5³:",
+     "options": [
+      "625",
+      "15 625",
+      "250",
+      "3 125"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính giá trị 5² × 5³.\nDấu hiệu nhận biết: cùng cơ số 5 -> gộp thành một luỹ thừa trước.\nCách nghĩ: cộng số mũ để được một luỹ thừa của 5, rồi nhân dần: 5, 25, 125, ... Ví dụ: 2² × 2³ = 2⁵ = 32.\nTự kiểm tra: tính riêng 5² = 25 và 5³ = 125 rồi nhân lại, so với kết quả vừa tìm."
+    },
+    {
+     "id": "t2-q13",
+     "q": "Kết quả của 2³ × 2² : 2⁴ là:",
+     "options": [
+      "1",
+      "4",
+      "2",
+      "8"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 2³ × 2² : 2⁴.\nDấu hiệu nhận biết: tất cả cùng cơ số -> làm với số mũ.\nCách nghĩ: nhân thì cộng số mũ, chia thì trừ số mũ, làm từ trái sang phải. Số mũ cuối cùng là bao nhiêu? Nhớ: a¹ = a.\nTự kiểm tra: tính thật: 2³ = 8, 2² = 4, 2⁴ = 16; lấy 8 × 4 rồi chia 16, so với kết quả."
+    },
+    {
+     "id": "t2-q14",
+     "q": "Số 81 viết dưới dạng luỹ thừa của 3 là:",
+     "options": [
+      "3³",
+      "3⁵",
+      "3⁹",
+      "3⁴"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? 81 bằng 3 mũ mấy.\nDấu hiệu nhận biết: viết một số thành luỹ thừa của 3 -> nhân 3 liên tiếp đến khi được số đó.\nCách nghĩ: 3, 9, 27, ... – mỗi lần nhân thêm 3, con đếm số lần cho tới khi ra 81. Ví dụ: 8 = 2 × 2 × 2 = 2³.\nTự kiểm tra: tính lại luỹ thừa con chọn, phải ra đúng 81."
+    },
+    {
+     "id": "t2-q15",
+     "q": "Tìm số tự nhiên x biết 2ˣ = 32.",
+     "options": [
+      "5",
+      "4",
+      "6",
+      "16"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? 2 mũ mấy thì bằng 32.\nDấu hiệu nhận biết: x nằm ở vị trí số mũ.\nCách nghĩ: lập bảng: 2¹ = 2, 2² = 4, 2³ = 8, ... nhân 2 tiếp cho tới khi ra 32. Đếm xem đó là 2 mũ mấy.\nTự kiểm tra: thay x vào 2ˣ và tính, phải ra đúng 32. Đừng nhầm 2ˣ với 2 × x."
+    },
+    {
+     "id": "t2-q16",
+     "q": "Tính: 80 – 5 × 2³ = ?",
+     "options": [
+      "600",
+      "40",
+      "70",
+      "0"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính 80 – 5 × 2³.\nDấu hiệu nhận biết: có luỹ thừa, nhân và trừ -> nhớ thứ tự thực hiện phép tính.\nCách nghĩ: thứ tự: luỹ thừa -> nhân, chia -> cộng, trừ. Tính 2³ trước, rồi nhân với 5, cuối cùng lấy 80 trừ đi. Ví dụ: 50 – 3 × 2² = 50 – 12 = 38.\nTự kiểm tra: nếu con làm 80 – 5 trước là sai thứ tự; kết quả đúng phải nhỏ hơn 80."
+    },
+    {
+     "id": "t2-q17",
+     "q": "Tính: 36 : 4 × 3 = ?",
+     "options": [
+      "3",
+      "12",
+      "27",
+      "48"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 36 : 4 × 3.\nDấu hiệu nhận biết: chỉ có nhân và chia -> làm từ trái sang phải.\nCách nghĩ: phép tính nào đứng bên trái thì làm trước. 36 : 4 bằng mấy? Rồi nhân tiếp với 3. Ví dụ: 20 : 2 × 5 = 10 × 5 = 50.\nTự kiểm tra: nếu con nhân 4 × 3 trước là làm sai thứ tự."
+    },
+    {
+     "id": "t2-q18",
+     "q": "Tính: 100 – [60 – (8 – 3)²] = ?",
+     "options": [
+      "65",
+      "35",
+      "75",
+      "15"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính biểu thức có ngoặc tròn, ngoặc vuông.\nDấu hiệu nhận biết: ( ) nằm trong [ ].\nCách nghĩ: làm ngoặc tròn trước -> luỹ thừa -> rồi ngoặc vuông -> cuối cùng phép trừ ngoài cùng. (8 – 3) bằng mấy? Bình phương lên là bao nhiêu?\nTự kiểm tra: thay ngược: lấy 100 trừ kết quả con tìm được phải ra giá trị trong ngoặc vuông."
+    },
+    {
+     "id": "t2-q19",
+     "q": "Tính: 15 + 3 × (20 – 12) : 4 = ?",
+     "options": [
+      "36",
+      "21",
+      "18",
+      "27"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính 15 + 3 × (20 – 12) : 4.\nDấu hiệu nhận biết: có ngoặc, có nhân chia và cộng.\nCách nghĩ: ngoặc trước; sau đó nhân, chia từ trái sang phải; cộng sau cùng. (20 – 12) bằng mấy? 3 nhân số đó rồi chia 4 được bao nhiêu?\nTự kiểm tra: nếu con cộng 15 + 3 trước là sai thứ tự; kết quả phải lớn hơn 15 một chút."
+    },
+    {
+     "id": "t2-q20",
+     "q": "Tính: 2 × 5² – 3 × 2³ = ?",
+     "options": [
+      "76",
+      "26",
+      "2",
+      "46"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính 2 × 5² – 3 × 2³.\nDấu hiệu nhận biết: có luỹ thừa, nhân, trừ.\nCách nghĩ: tính luỹ thừa trước: 5² = ?, 2³ = ?. Rồi tính hai tích. Cuối cùng lấy tích thứ nhất trừ tích thứ hai.\nTự kiểm tra: cộng kết quả với 3 × 2³ phải ra lại 2 × 5²."
+    },
+    {
+     "id": "t2-q21",
+     "q": "So sánh (3 + 5)² và 3² + 5²:",
+     "options": [
+      "(3 + 5)² = 3² + 5²",
+      "(3 + 5)² < 3² + 5²",
+      "Không so sánh được",
+      "(3 + 5)² > 3² + 5²"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? So sánh bình phương của một tổng với tổng các bình phương.\nDấu hiệu nhận biết: (a + b)² khác a² + b².\nCách nghĩ: tính riêng từng vế: vế trái cộng 3 + 5 trước rồi bình phương; vế phải bình phương từng số rồi cộng. Ví dụ: (1 + 2)² = 9, còn 1² + 2² = 5.\nTự kiểm tra: tính thật ra hai con số rồi so sánh – đừng đoán là \"bằng nhau\"."
+    },
+    {
+     "id": "t2-q22",
+     "q": "Trong phép chia 47 : 5, thương và số dư là:",
+     "options": [
+      "Thương 9, dư 2",
+      "Thương 8, dư 7",
+      "Thương 9, dư 3",
+      "Thương 10, dư 3"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thương và số dư khi chia 47 cho 5.\nDấu hiệu nhận biết: phép chia có dư: a = b × q + r, với số dư r nhỏ hơn số chia b.\nCách nghĩ: 5 nhân mấy thì gần 47 nhất mà không vượt quá 47? Phần còn thiếu là số dư. Ví dụ: 23 : 4 được thương 5, dư 3 vì 4 × 5 + 3 = 23.\nTự kiểm tra: số dư phải nhỏ hơn 5; thử lại: 5 × thương + dư phải bằng 47."
+    },
+    {
+     "id": "t2-q23",
+     "q": "Một phép chia có số chia 6, thương 12, số dư 5. Số bị chia là:",
+     "options": [
+      "72",
+      "67",
+      "77",
+      "82"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số bị chia.\nDấu hiệu nhận biết: biết số chia, thương và số dư.\nCách nghĩ: số bị chia = số chia × thương + số dư. Ví dụ: số chia 4, thương 10, dư 3 thì số bị chia là 4 × 10 + 3 = 43.\nTự kiểm tra: lấy số con tìm được chia cho 6, xem có được thương 12 và dư 5 không."
+    },
+    {
+     "id": "t2-q24",
+     "q": "Trong phép chia cho 7, số dư có thể là số nào?",
+     "options": [
+      "7",
+      "8",
+      "9",
+      "6"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Khi chia cho 7, số dư có thể là số nào.\nDấu hiệu nhận biết: số dư luôn nhỏ hơn số chia.\nCách nghĩ: số dư có thể là 0, 1, 2, ... đến số nào? Nếu số dư bằng hoặc lớn hơn 7 thì có thể chia thêm được nữa không?\nTự kiểm tra: loại các số lớn hơn hoặc bằng 7."
+    },
+    {
+     "id": "t2-q25",
+     "q": "Tìm x biết 3x – 7 = 20.",
+     "options": [
+      "9",
+      "13",
+      "27",
+      "6"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm x trong 3x – 7 = 20.\nDấu hiệu nhận biết: 3x là \"3 nhân x\"; làm ngược từ ngoài vào trong.\nCách nghĩ: số nào trừ 7 thì được 20? Đó là giá trị của 3x. Rồi số nào nhân 3 thì được giá trị đó? Ví dụ: 2x – 4 = 10 -> 2x = 14 -> x = 7.\nTự kiểm tra: thay x vào: 3 × x – 7 phải ra đúng 20."
+    },
+    {
+     "id": "t2-q26",
+     "q": "Tìm x biết x – 27 = 58.",
+     "options": [
+      "31",
+      "85",
+      "75",
+      "95"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm x trong x – 27 = 58.\nDấu hiệu nhận biết: x là số bị trừ.\nCách nghĩ: số bị trừ = hiệu + số trừ. Ví dụ: x – 10 = 30 thì x = 30 + 10 = 40.\nTự kiểm tra: lấy x vừa tìm trừ 27, phải ra 58."
+    },
+    {
+     "id": "t2-q27",
+     "q": "Lớp 6A có 125 học sinh đi tham quan, mỗi xe chở được 40 học sinh. Cần ít nhất bao nhiêu xe?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Học sinh",
+        "segments": [
+         {
+          "size": 125,
+          "text": "125 học sinh"
+         }
+        ]
+       },
+       {
+        "label": "1 xe",
+        "segments": [
+         {
+          "size": 40,
+          "text": "40 học sinh"
+         }
+        ],
+        "total": "Cần ? xe"
+       }
+      ]
+     },
+     "options": [
+      "3 xe",
+      "5 xe",
+      "4 xe",
+      "6 xe"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số xe ít nhất để chở hết 125 học sinh.\nDấu hiệu nhận biết: chia có dư và chữ \"ít nhất\" – học sinh dư ra vẫn cần thêm xe.\nCách nghĩ: 125 : 40 được thương bao nhiêu, dư bao nhiêu? Số học sinh dư có được bỏ lại không? Ví dụ: 50 bạn, xe chở 20 bạn -> 2 xe đầy, còn 10 bạn nên cần thêm 1 xe.\nTự kiểm tra: nhân số xe con chọn với 40, phải đủ hoặc hơn 125; bớt đi một xe thì phải không đủ."
+    },
+    {
+     "id": "t2-q28",
+     "q": "Mẹ mua 3 quyển vở giá 12 000 đồng một quyển và 2 chiếc bút giá 5 000 đồng một chiếc. Mẹ phải trả bao nhiêu tiền?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Vở",
+        "segments": [
+         {
+          "size": 12,
+          "text": "12 000"
+         },
+         {
+          "size": 12,
+          "text": "12 000"
+         },
+         {
+          "size": 12,
+          "text": "12 000"
+         }
+        ]
+       },
+       {
+        "label": "Bút",
+        "segments": [
+         {
+          "size": 5,
+          "text": "5 000"
+         },
+         {
+          "size": 5,
+          "text": "5 000"
+         }
+        ]
+       },
+       {
+        "label": "Tất cả",
+        "segments": [
+         {
+          "size": 36,
+          "text": "tiền vở"
+         },
+         {
+          "size": 10,
+          "text": "bút"
+         }
+        ],
+        "total": "? đồng"
+       }
+      ],
+      "caption": "3 quyển vở và 2 chiếc bút (đơn vị: đồng)"
+     },
+     "options": [
+      "46 000 đồng",
+      "17 000 đồng",
+      "51 000 đồng",
+      "41 000 đồng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tổng số tiền mua vở và bút.\nDấu hiệu nhận biết: mỗi loại có giá một chiếc và số lượng -> nhân rồi cộng.\nCách nghĩ: tiền vở = số vở × giá một quyển; tiền bút = số bút × giá một chiếc. Rồi cộng hai số tiền lại.\nTự kiểm tra: tiền vở phải gấp 3 lần 12 000, tiền bút gấp 2 lần 5 000; cộng lại rồi so với từng lựa chọn."
+    },
+    {
+     "id": "t2-q29",
+     "q": "Phép tính nào không thực hiện được trong tập N?",
+     "options": [
+      "0 : 5",
+      "15 – 20",
+      "5 × 0",
+      "20 – 15"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Phép tính nào cho kết quả không phải số tự nhiên.\nDấu hiệu nhận biết: trong N, phép trừ chỉ làm được khi số bị trừ lớn hơn hoặc bằng số trừ.\nCách nghĩ: với mỗi phép tính, kết quả có là một số tự nhiên không? Phép trừ nào lấy số bé trừ số lớn? Nhớ: 0 chia cho một số khác 0 vẫn được.\nTự kiểm tra: ba phép tính còn lại đều ra được số tự nhiên."
+    },
+    {
+     "id": "t2-q30",
+     "q": "Giá trị của 13² là:",
+     "options": [
+      "26",
+      "139",
+      "196",
+      "169"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 13².\nDấu hiệu nhận biết: bình phương = nhân số đó với chính nó, không phải nhân 2.\nCách nghĩ: 13 × 13 = 13 × 10 + 13 × 3. Ví dụ: 12² = 12 × 10 + 12 × 2 = 144.\nTự kiểm tra: loại 13 × 2; chữ số tận cùng của 13 × 13 phải giống chữ số tận cùng của 3 × 3."
+    },
+    {
+     "id": "t2-q31",
+     "q": "Tìm x biết x : 4 = 15.",
+     "options": [
+      "60",
+      "19",
+      "11",
+      "45"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm x khi x chia 4 được 15.\nDấu hiệu nhận biết: x là số bị chia.\nCách nghĩ: số bị chia = thương × số chia. Ví dụ: x : 3 = 7 thì x = 7 × 3 = 21.\nTự kiểm tra: lấy x vừa tìm chia cho 4, phải ra 15."
+    },
+    {
+     "id": "t2-q32",
+     "q": "Viết kết quả 3⁸ : 3⁸ dưới dạng số:",
+     "options": [
+      "0",
+      "3",
+      "1",
+      "8"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Kết quả 3⁸ : 3⁸.\nDấu hiệu nhận biết: một số chia cho chính nó (số đó khác 0).\nCách nghĩ: trừ số mũ: 8 – 8 bằng mấy? Quy ước: a⁰ bằng bao nhiêu? Hoặc nghĩ: 7 : 7 = ?, 25 : 25 = ?\nTự kiểm tra: số chia cho chính nó không bao giờ ra 0 và không còn là luỹ thừa của 3."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Quan hệ chia hết, dấu hiệu chia hết, số nguyên tố",
+   "theory": {
+    "intro": "Bài này giúp con hiểu thế nào là chia hết, tìm ước và bội, dùng tính chất chia hết của một tổng, nhận biết nhanh số chia hết cho 2, 5, 3, 9, phân biệt số nguyên tố với hợp số và phân tích một số ra thừa số nguyên tố.",
+    "sections": [
+     {
+      "heading": "1. Quan hệ chia hết, ước và bội",
+      "content": "Số tự nhiên a chia hết cho số tự nhiên b (b ≠ 0) nếu có số tự nhiên q sao cho a = b × q. Kí hiệu a ⋮ b; nếu không chia hết, viết a ⋮̸ b.\nKhi a ⋮ b thì a là bội của b, b là ước của a.\nƯ(a): tập hợp các ước của a. Tìm ước: chia a lần lượt cho 1, 2, 3, ..., a, phép chia nào hết thì số chia là ước.\nB(b): tập hợp các bội của b. Tìm bội: nhân b lần lượt với 0, 1, 2, 3, ...",
+      "figure": {
+       "type": "numberline",
+       "from": 0,
+       "to": 40,
+       "step": 1,
+       "marks": [
+        {
+         "at": 0,
+         "text": "0"
+        },
+        {
+         "at": 7,
+         "text": "7"
+        },
+        {
+         "at": 14,
+         "text": "14"
+        },
+        {
+         "at": 21,
+         "text": "21"
+        },
+        {
+         "at": 28,
+         "text": "28"
+        },
+        {
+         "at": 35,
+         "text": "35"
+        }
+       ],
+       "caption": "Các bội của 7 nhỏ hơn 40: cứ nhảy 7 bước một"
+      },
+      "examples": [
+       "Ư(12) = {1; 2; 3; 4; 6; 12}.",
+       "Các bội của 7 nhỏ hơn 40: 0; 7; 14; 21; 28; 35."
+      ]
+     },
+     {
+      "heading": "2. Tính chất chia hết của một tổng",
+      "content": "Tính chất 1: nếu tất cả các số hạng của tổng đều chia hết cho cùng một số thì tổng chia hết cho số đó.\nTính chất 2: nếu chỉ có đúng một số hạng không chia hết cho số đó, còn các số hạng khác đều chia hết thì tổng không chia hết cho số đó.\nTính chất cũng đúng với hiệu (số bị trừ ≥ số trừ).",
+      "figure": {
+       "type": "bar",
+       "rows": [
+        {
+         "label": "Tổng",
+         "segments": [
+          {
+           "size": 15,
+           "text": "15 ⋮ 5"
+          },
+          {
+           "size": 35,
+           "text": "35 ⋮ 5"
+          }
+         ],
+         "total": "⋮ 5"
+        }
+       ],
+       "caption": "Mọi số hạng chia hết cho 5 thì tổng chia hết cho 5"
+      },
+      "examples": [
+       "15 + 35 ⋮ 5 vì 15 ⋮ 5 và 35 ⋮ 5.",
+       "24 + 17 không chia hết cho 4 vì 24 ⋮ 4 nhưng 17 không chia hết cho 4."
+      ]
+     },
+     {
+      "heading": "3. Dấu hiệu chia hết cho 2 và cho 5",
+      "content": "Chia hết cho 2: chữ số tận cùng là 0, 2, 4, 6, 8 (số chẵn).\nChia hết cho 5: chữ số tận cùng là 0 hoặc 5.\nChia hết cho cả 2 và 5 (tức chia hết cho 10): chữ số tận cùng là 0.",
+      "examples": [
+       "1 358 chia hết cho 2 (tận cùng 8), không chia hết cho 5.",
+       "2 470 chia hết cho cả 2 và 5 vì tận cùng là 0."
+      ]
+     },
+     {
+      "heading": "4. Dấu hiệu chia hết cho 3 và cho 9",
+      "content": "Chia hết cho 9: tổng các chữ số chia hết cho 9.\nChia hết cho 3: tổng các chữ số chia hết cho 3.\nSố chia hết cho 9 thì chắc chắn chia hết cho 3, nhưng số chia hết cho 3 chưa chắc chia hết cho 9.",
+      "examples": [
+       "1 287 có tổng chữ số 1 + 2 + 8 + 7 = 18 ⋮ 9 nên 1 287 ⋮ 9.",
+       "2 451 có tổng 2 + 4 + 5 + 1 = 12: chia hết cho 3, không chia hết cho 9."
+      ]
+     },
+     {
+      "heading": "5. Số nguyên tố và hợp số",
+      "content": "Số nguyên tố là số tự nhiên lớn hơn 1, chỉ có hai ước là 1 và chính nó.\nHợp số là số tự nhiên lớn hơn 1, có nhiều hơn hai ước.\nSố 0 và số 1 không là số nguyên tố, cũng không là hợp số.\nSố 2 là số nguyên tố chẵn duy nhất.\nCác số nguyên tố nhỏ hơn 30: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.",
+      "examples": [
+       "13 là số nguyên tố vì Ư(13) = {1; 13}.",
+       "91 là hợp số vì 91 = 7 × 13."
+      ]
+     },
+     {
+      "heading": "6. Phân tích một số ra thừa số nguyên tố",
+      "content": "Phân tích một số tự nhiên lớn hơn 1 ra thừa số nguyên tố là viết số đó thành tích các thừa số nguyên tố.\nCách làm (sơ đồ cột): chia số đó lần lượt cho các số nguyên tố từ nhỏ đến lớn (2, 3, 5, 7, ...) đến khi thương bằng 1.\nViết gọn bằng luỹ thừa, các thừa số xếp từ nhỏ đến lớn.",
+      "examples": [
+       "60 : 2 = 30; 30 : 2 = 15; 15 : 3 = 5; 5 : 5 = 1. Vậy 60 = 2² × 3 × 5.",
+       "120 = 2³ × 3 × 5; 225 = 3² × 5²."
+      ]
+     }
+    ],
+    "memorize": [
+     "a ⋮ b thì a là bội của b, b là ước của a.",
+     "Mọi số hạng chia hết cho m thì tổng chia hết cho m; chỉ một số hạng không chia hết thì tổng không chia hết.",
+     "Chia hết cho 2: tận cùng 0, 2, 4, 6, 8. Chia hết cho 5: tận cùng 0 hoặc 5.",
+     "Chia hết cho 3 (cho 9): tổng các chữ số chia hết cho 3 (cho 9).",
+     "Số nguyên tố: lớn hơn 1, chỉ có ước 1 và chính nó.",
+     "0 và 1 không là số nguyên tố, không là hợp số; 2 là số nguyên tố chẵn duy nhất.",
+     "Phân tích ra thừa số nguyên tố: chia dần cho 2, 3, 5, 7, ... đến khi được 1."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t3-q1",
+     "q": "Tập hợp Ư(12) là:",
+     "options": [
+      "{2; 3; 4; 6}",
+      "{1; 2; 3; 4; 6; 12}",
+      "{1; 2; 3; 4; 6}",
+      "{0; 12; 24; 36}"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm TẤT CẢ các ước của 12.\nDấu hiệu nhận biết: Ư(12) là tập các số mà 12 chia hết cho chúng.\nCách nghĩ: lần lượt chia 12 cho 1, 2, 3, ... đến chính 12; phép chia nào không dư thì số chia là ước. Ước luôn đi theo cặp: 1 đi với 12, 2 đi với mấy? Ví dụ: Ư(10) = {1; 2; 5; 10}.\nTự kiểm tra: tập ước luôn có số 1 và chính số đó, không có số 0, và không có số lớn hơn 12."
+    },
+    {
+     "id": "t3-q2",
+     "q": "Các bội của 7 nhỏ hơn 30 là:",
+     "options": [
+      "0; 7; 14; 21; 28",
+      "7; 14; 21; 28; 35",
+      "1; 7",
+      "7; 14; 21"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Liệt kê các bội của 7 mà nhỏ hơn 30.\nDấu hiệu nhận biết: bội của 7 = 7 × 0, 7 × 1, 7 × 2, ...\nCách nghĩ: nhân 7 lần lượt với 0, 1, 2, 3, ... và dừng khi kết quả sắp vượt 30. Nhớ: số 0 là bội của mọi số. Ví dụ: các bội của 5 nhỏ hơn 16 là 0; 5; 10; 15.\nTự kiểm tra: mỗi số trong dãy phải chia hết cho 7 và nhỏ hơn 30; xem có bỏ sót số 0 không."
+    },
+    {
+     "id": "t3-q3",
+     "q": "Khẳng định nào đúng?",
+     "options": [
+      "4 là bội của 12",
+      "12 là ước của 4",
+      "12 là bội của 4",
+      "4 không là ước của 12"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Câu nào nói đúng về quan hệ ước – bội giữa 4 và 12.\nDấu hiệu nhận biết: nếu a chia hết cho b thì a là bội của b, b là ước của a.\nCách nghĩ: số nào chia hết cho số nào: 12 chia cho 4, hay 4 chia cho 12? Số lớn hơn (chia hết cho số kia) là \"bội\", số nhỏ là \"ước\".\nTự kiểm tra: đọc lại câu con chọn và thử phép chia tương ứng – phải chia hết."
+    },
+    {
+     "id": "t3-q4",
+     "q": "Tổng nào chia hết cho 5?",
+     "options": [
+      "15 + 35",
+      "15 + 32",
+      "21 + 35",
+      "10 + 13"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tổng nào chia hết cho 5.\nDấu hiệu nhận biết: nếu mọi số hạng đều chia hết cho 5 thì tổng chia hết cho 5.\nCách nghĩ: với từng tổng, xét từng số hạng: số đó có tận cùng 0 hoặc 5 không? Nếu có một số hạng không chia hết cho 5 (còn lại đều chia hết) thì tổng không chia hết.\nTự kiểm tra: cộng thật ra rồi nhìn chữ số tận cùng của tổng."
+    },
+    {
+     "id": "t3-q5",
+     "q": "Không tính tổng, cho biết 24 + 40 + 17 có chia hết cho 8 không?",
+     "options": [
+      "Có, vì 24 và 40 chia hết cho 8",
+      "Có, vì tổng là số chẵn",
+      "Không, vì 24 không chia hết cho 8",
+      "Không, vì 17 không chia hết cho 8"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tổng 24 + 40 + 17 có chia hết cho 8 không, và vì sao.\nDấu hiệu nhận biết: tính chất chia hết của một tổng: chỉ MỘT số hạng không chia hết, các số hạng khác đều chia hết -> tổng không chia hết.\nCách nghĩ: xét từng số: 24 có chia hết cho 8 không? 40 thì sao? 17 thì sao? Có mấy số hạng không chia hết cho 8?\nTự kiểm tra: lý do đúng phải nói về đúng số hạng gây ra kết luận; \"số chẵn\" không đủ để chia hết cho 8."
+    },
+    {
+     "id": "t3-q6",
+     "q": "Số nào chia hết cho 2?",
+     "options": [
+      "1 357",
+      "2 469",
+      "3 584",
+      "4 125"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số nào chia hết cho 2.\nDấu hiệu nhận biết: dấu hiệu chia hết cho 2 – chỉ cần nhìn chữ số tận cùng.\nCách nghĩ: số chia hết cho 2 có chữ số tận cùng là 0, 2, 4, 6, 8. Nhìn chữ số cuối của từng số.\nTự kiểm tra: số tận cùng là 1, 3, 5, 7, 9 là số lẻ – loại."
+    },
+    {
+     "id": "t3-q7",
+     "q": "Số nào chia hết cho 5 nhưng không chia hết cho 2?",
+     "options": [
+      "2 470",
+      "1 235",
+      "3 452",
+      "5 008"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số chia hết cho 5 nhưng KHÔNG chia hết cho 2.\nDấu hiệu nhận biết: chia hết cho 5 -> tận cùng 0 hoặc 5; không chia hết cho 2 -> số lẻ.\nCách nghĩ: tận cùng là chữ số nào thì vừa chia hết cho 5, vừa là số lẻ? Tìm số có chữ số cuối như thế.\nTự kiểm tra: số tận cùng 0 chia hết cho cả 2 – loại; số tận cùng 2, 8 không chia hết cho 5 – loại."
+    },
+    {
+     "id": "t3-q8",
+     "q": "Số chia hết cho cả 2 và 5 có chữ số tận cùng là:",
+     "options": [
+      "5",
+      "2",
+      "0 hoặc 5",
+      "0"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số chia hết cho CẢ 2 và 5 thì tận cùng là chữ số gì.\nDấu hiệu nhận biết: chữ \"cả\" -> phải thỏa hai dấu hiệu cùng lúc.\nCách nghĩ: viết ra danh sách chữ số tận cùng của số chia hết cho 2 (các chữ số chẵn), và danh sách chữ số tận cùng của số chia hết cho 5. Chữ số nào có mặt trong CẢ HAI danh sách?\nTự kiểm tra: thử số 15 – có chia hết cho 2 không? Thử 20, 30, 40 – có chia hết cho cả hai không?"
+    },
+    {
+     "id": "t3-q9",
+     "q": "Số nào chia hết cho 9?",
+     "options": [
+      "1 287",
+      "1 234",
+      "2 451",
+      "3 336"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số nào chia hết cho 9.\nDấu hiệu nhận biết: dấu hiệu chia hết cho 9 dựa vào TỔNG các chữ số.\nCách nghĩ: cộng các chữ số của từng số; tổng có chia hết cho 9 không? Ví dụ: 342 có 3 + 4 + 2 = 9 nên chia hết cho 9.\nTự kiểm tra: chia thật số con chọn cho 9, xem có dư không."
+    },
+    {
+     "id": "t3-q10",
+     "q": "Số nào chia hết cho 3 nhưng không chia hết cho 9?",
+     "options": [
+      "729",
+      "2 451",
+      "1 802",
+      "4 500"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số chia hết cho 3 nhưng KHÔNG chia hết cho 9.\nDấu hiệu nhận biết: tổng chữ số chia hết cho 3 nhưng không chia hết cho 9.\nCách nghĩ: tính tổng các chữ số từng số. Tổng nào chia hết cho 3 mà không chia hết cho 9? Ví dụ: 120 có tổng 3 -> chia hết cho 3 nhưng không chia hết cho 9.\nTự kiểm tra: loại số có tổng chữ số chia hết cho 9 (chia hết cho cả 9) và số có tổng không chia hết cho 3."
+    },
+    {
+     "id": "t3-q11",
+     "q": "Điền chữ số vào dấu * để số 5*8 chia hết cho 9:",
+     "options": [
+      "4",
+      "6",
+      "5",
+      "0"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm chữ số thay cho dấu * để số có ba chữ số trong đề chia hết cho 9.\nDấu hiệu nhận biết: chia hết cho 9 -> tổng các chữ số chia hết cho 9.\nCách nghĩ: hai chữ số đã biết cộng lại được 13, nên tổng các chữ số là 13 + *. Cần cộng thêm bao nhiêu vào 13 để được một số chia hết cho 9 (như 18, 27)? * chỉ là một chữ số từ 0 đến 9.\nTự kiểm tra: thay chữ số vào, cộng lại các chữ số xem có chia hết cho 9 không."
+    },
+    {
+     "id": "t3-q12",
+     "q": "Điền chữ số vào dấu * để số 34* chia hết cho cả 2 và 5:",
+     "options": [
+      "5",
+      "2",
+      "4",
+      "0"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chữ số * để 34* chia hết cho cả 2 và 5.\nDấu hiệu nhận biết: chia hết cho cả 2 và 5 -> chỉ phụ thuộc chữ số tận cùng.\nCách nghĩ: chữ số tận cùng nào làm số chia hết cho 2? Chữ số nào làm số chia hết cho 5? Chữ số nào có mặt ở cả hai?\nTự kiểm tra: thay vào, chia thật cho 2 và cho 5 – cả hai đều không được dư."
+    },
+    {
+     "id": "t3-q13",
+     "q": "Chữ số * nào làm cho số 7*2 chia hết cho 3?",
+     "options": [
+      "3",
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chữ số * để 7*2 chia hết cho ba.\nDấu hiệu nhận biết: chia hết cho ba -> tổng các chữ số chia hết cho ba.\nCách nghĩ: tổng là 7 + * + 2 = 9 + *. Số 9 đã chia hết cho ba rồi, vậy * phải là chữ số như thế nào thì tổng vẫn chia hết cho ba?\nTự kiểm tra: thay từng lựa chọn vào, cộng các chữ số rồi xem tổng có nằm trong bảng nhân ba không."
+    },
+    {
+     "id": "t3-q14",
+     "q": "Tổng 1 236 + 72 có chia hết cho 9 không?",
+     "options": [
+      "Có, vì 72 chia hết cho 9",
+      "Có, vì cả hai số chia hết cho 3",
+      "Không, vì 1 236 không chia hết cho 9",
+      "Không, vì tổng là số chẵn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? 1 236 + 72 có chia hết cho 9 không và lý do.\nDấu hiệu nhận biết: tính chất chia hết của tổng: một số hạng chia hết, số hạng kia không -> tổng không chia hết.\nCách nghĩ: 72 có chia hết cho 9 không? Cộng các chữ số của 1 236 – tổng đó có chia hết cho 9 không?\nTự kiểm tra: lý do đúng phải nói đúng số hạng gây ra kết luận; \"số chẵn\" không liên quan tới chia hết cho 9."
+    },
+    {
+     "id": "t3-q15",
+     "q": "Số nào là số nguyên tố?",
+     "options": [
+      "21",
+      "27",
+      "17",
+      "15"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số nào là số nguyên tố.\nDấu hiệu nhận biết: số nguyên tố lớn hơn 1 và chỉ có hai ước là 1 và chính nó.\nCách nghĩ: với từng số, thử chia cho 2, 3, 5, 7: có chia hết cho số nào không? Ví dụ: 21 = 3 × 7 nên 21 có thêm ước 3 và 7.\nTự kiểm tra: số nguyên tố không được viết thành tích hai số nhỏ hơn nó."
+    },
+    {
+     "id": "t3-q16",
+     "q": "Khẳng định nào đúng?",
+     "options": [
+      "Số 1 là số nguyên tố",
+      "Số 2 là số nguyên tố chẵn duy nhất",
+      "Mọi số lẻ đều là số nguyên tố",
+      "Số 0 là hợp số"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Câu nào đúng về số nguyên tố và hợp số.\nDấu hiệu nhận biết: nhớ định nghĩa: số nguyên tố > 1, có đúng 2 ước; số 0 và 1 là trường hợp đặc biệt.\nCách nghĩ: số 1 có mấy ước? Có phải số lẻ nào cũng nguyên tố không – thử với 9, 15? Số 0 có phải hợp số không? Có số nguyên tố nào là số chẵn không?\nTự kiểm tra: tìm một ví dụ phản bác cho mỗi câu sai; câu đúng là câu không tìm được ví dụ phản bác."
+    },
+    {
+     "id": "t3-q17",
+     "q": "Có bao nhiêu số nguyên tố nhỏ hơn 20?",
+     "options": [
+      "7",
+      "9",
+      "10",
+      "8"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đếm các số nguyên tố bé hơn 20.\nDấu hiệu nhận biết: cần liệt kê số nguyên tố từ 2 đến 19.\nCách nghĩ: viết các số từ 2 đến 19, gạch các số chia hết cho 2 (trừ 2), cho 3 (trừ 3)... Số không bị gạch là số nguyên tố. Đừng quên số 2.\nTự kiểm tra: kiểm tra lại từng số còn lại: chỉ có 2 ước là 1 và chính nó; rồi đếm."
+    },
+    {
+     "id": "t3-q18",
+     "q": "Số 91 là:",
+     "options": [
+      "hợp số, vì 91 = 7 × 13",
+      "số nguyên tố, vì 91 là số lẻ",
+      "số nguyên tố, vì không chia hết cho 2, 3, 5",
+      "không là số nguyên tố, không là hợp số"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số 91 là số nguyên tố hay hợp số, và vì sao.\nDấu hiệu nhận biết: \"số lẻ\" hay \"không chia hết cho 2, 3, 5\" CHƯA đủ để kết luận là số nguyên tố.\nCách nghĩ: thử chia 91 cho 7, 11, 13 – có chia hết cho số nào không? Nếu có thêm ước khác 1 và 91 thì đó là loại số nào?\nTự kiểm tra: nhân ngược lại hai thừa số con tìm được phải ra 91."
+    },
+    {
+     "id": "t3-q19",
+     "q": "Phân tích 60 ra thừa số nguyên tố được:",
+     "options": [
+      "2 × 30",
+      "2² × 3 × 5",
+      "4 × 3 × 5",
+      "2 × 3 × 10"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết 60 thành tích các thừa số NGUYÊN TỐ.\nDấu hiệu nhận biết: mọi thừa số trong kết quả phải là số nguyên tố (2, 3, 5, 7...).\nCách nghĩ: chia liên tiếp cho số nguyên tố nhỏ nhất: 60 : 2 = 30, 30 : 2 = ?, ... đến khi ra 1. Gom các thừa số giống nhau thành luỹ thừa. Ví dụ: 18 = 2 × 3².\nTự kiểm tra: loại kết quả còn chứa 4, 10, 30 (không phải số nguyên tố); nhân lại phải ra 60."
+    },
+    {
+     "id": "t3-q20",
+     "q": "Phân tích 84 ra thừa số nguyên tố được:",
+     "options": [
+      "2² × 3 × 7",
+      "2 × 3 × 7",
+      "2² × 21",
+      "2³ × 3 × 7"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phân tích 84 ra thừa số nguyên tố.\nDấu hiệu nhận biết: thừa số phải toàn là số nguyên tố.\nCách nghĩ: 84 : 2 = 42, 42 : 2 = ?, rồi chia tiếp cho 3, 7... Đếm xem có mấy thừa số 2. Ví dụ: 90 = 2 × 3² × 5.\nTự kiểm tra: nhân các thừa số trong lựa chọn của con, phải ra đúng 84; loại lựa chọn còn có 21 (21 = 3 × 7)."
+    },
+    {
+     "id": "t3-q21",
+     "q": "Phân tích 120 ra thừa số nguyên tố được:",
+     "options": [
+      "2² × 3 × 5",
+      "2³ × 15",
+      "2³ × 3 × 5",
+      "2⁴ × 3 × 5"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phân tích 120 ra thừa số nguyên tố.\nDấu hiệu nhận biết: thừa số phải đều là số nguyên tố; số giống nhau gộp thành luỹ thừa.\nCách nghĩ: chia 120 cho 2 nhiều lần đến khi không chia được nữa – chia được mấy lần? Phần còn lại phân tích tiếp cho 3, 5.\nTự kiểm tra: nhân các thừa số lại phải bằng 120; loại lựa chọn có 15 (không nguyên tố)."
+    },
+    {
+     "id": "t3-q22",
+     "q": "Số nào có dạng phân tích ra thừa số nguyên tố là 3² × 5²?",
+     "options": [
+      "30",
+      "150",
+      "45",
+      "225"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? 3² × 5² bằng số nào.\nDấu hiệu nhận biết: chỉ cần tính giá trị của tích luỹ thừa.\nCách nghĩ: 3² = ?, 5² = ? rồi nhân hai kết quả. Hoặc 3² × 5² = (3 × 5)². Ví dụ: 2² × 3² = 4 × 9 = 36.\nTự kiểm tra: phân tích ngược số con chọn ra thừa số nguyên tố, phải đúng là hai thừa số 3 và hai thừa số 5."
+    },
+    {
+     "id": "t3-q23",
+     "q": "Tập hợp Ư(17) là:",
+     "options": [
+      "{1; 17}",
+      "{17}",
+      "{1; 7; 17}",
+      "{0; 17; 34}"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Liệt kê các ước của 17.\nDấu hiệu nhận biết: 17 là số nguyên tố.\nCách nghĩ: số nguyên tố có đúng mấy ước? Đó là những ước nào (luôn có một số nhỏ nhất và chính nó)?\nTự kiểm tra: tập ước không chứa số 0 và không chứa số lớn hơn 17; 17 có chia hết cho 7 không?"
+    },
+    {
+     "id": "t3-q24",
+     "q": "Có 30 quả cam muốn chia đều cho các bạn, không thừa quả nào. Số bạn có thể là:",
+     "figure": {
+      "type": "groups",
+      "count": "?",
+      "each": "?",
+      "icon": "🍊",
+      "caption": "30 quả cam chia đều cho ? bạn, không thừa quả nào"
+     },
+     "options": [
+      "4",
+      "6",
+      "7",
+      "8"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chia 30 quả cam đều cho một số bạn, không thừa: số bạn là bao nhiêu?\nDấu hiệu nhận biết: \"chia đều, không thừa\" -> số bạn phải là ước của 30.\nCách nghĩ: với mỗi lựa chọn, 30 có chia hết cho số bạn đó không? Ví dụ: 12 cái kẹo chia đều cho 4 bạn được vì 12 : 4 = 3.\nTự kiểm tra: số bạn × số cam mỗi bạn phải bằng đúng 30."
+    },
+    {
+     "id": "t3-q25",
+     "q": "Số nhỏ nhất có ba chữ số chia hết cho 9 là:",
+     "options": [
+      "100",
+      "999",
+      "108",
+      "117"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số có ba chữ số nhỏ nhất mà chia hết cho 9.\nDấu hiệu nhận biết: số có ba chữ số nhỏ nhất là 100; cần tổng chữ số chia hết cho 9.\nCách nghĩ: bắt đầu từ 100, tăng dần: 100, 101, 102... số đầu tiên có tổng chữ số bằng 9 là số nào? Hoặc: 9 × 11 = 99 (còn 2 chữ số), vậy 9 × 12 = ?\nTự kiểm tra: số con chọn phải có ba chữ số, chia hết cho 9, và trừ đi 9 thì chỉ còn hai chữ số."
+    },
+    {
+     "id": "t3-q26",
+     "q": "Số nào vừa chia hết cho 2, vừa chia hết cho 3?",
+     "options": [
+      "124",
+      "135",
+      "142",
+      "126"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số chia hết cho cả 2 và 3.\nDấu hiệu nhận biết: chia hết cho 2 -> tận cùng chẵn; chia hết cho 3 -> tổng chữ số chia hết cho 3.\nCách nghĩ: trước hết loại số lẻ. Với các số chẵn còn lại, cộng các chữ số xem có chia hết cho 3 không.\nTự kiểm tra: chia thật số con chọn cho 6 – phải không dư."
+    },
+    {
+     "id": "t3-q27",
+     "q": "Trong các số 2, 9, 11, 25, 31, số nào là hợp số?",
+     "options": [
+      "9 và 25",
+      "2 và 11",
+      "11 và 31",
+      "2 và 9"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Trong các số đã cho, số nào là hợp số.\nDấu hiệu nhận biết: hợp số là số lớn hơn 1 có nhiều hơn hai ước.\nCách nghĩ: với từng số, tìm xem có ước nào khác 1 và chính nó không. Ví dụ: 15 = 3 × 5 nên 15 là hợp số.\nTự kiểm tra: số 2, 11, 31 chỉ chia hết cho 1 và chính nó – đó là số nguyên tố, không phải hợp số."
+    },
+    {
+     "id": "t3-q28",
+     "q": "Số 1 là:",
+     "options": [
+      "số nguyên tố",
+      "hợp số",
+      "không là số nguyên tố, không là hợp số",
+      "số nguyên tố nhỏ nhất"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số 1 thuộc loại nào.\nDấu hiệu nhận biết: số nguyên tố cần đúng 2 ước; hợp số cần nhiều hơn 2 ước; cả hai đều phải lớn hơn 1.\nCách nghĩ: số 1 có mấy ước? Số đó có đủ điều kiện làm số nguyên tố không? Có đủ điều kiện làm hợp số không?\nTự kiểm tra: số nguyên tố nhỏ nhất là 2, nên số nhỏ hơn 2 không thể là số nguyên tố."
+    },
+    {
+     "id": "t3-q29",
+     "q": "Lớp 6B có 36 học sinh xếp thành các hàng đều nhau, mỗi hàng nhiều hơn 5 và ít hơn 10 bạn. Mỗi hàng có thể có:",
+     "figure": {
+      "type": "groups",
+      "count": "?",
+      "each": "?",
+      "icon": "🧑",
+      "caption": "36 học sinh xếp thành các hàng đều nhau, mỗi hàng nhiều hơn 5 và ít hơn 10 bạn"
+     },
+     "options": [
+      "8 bạn",
+      "7 bạn",
+      "9 bạn",
+      "5 bạn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Mỗi hàng có bao nhiêu bạn để 36 bạn xếp đều.\nDấu hiệu nhận biết: \"xếp đều\" -> số bạn mỗi hàng là ước của 36; thêm điều kiện lớn hơn 5 và nhỏ hơn 10.\nCách nghĩ: liệt kê các ước của 36, rồi giữ lại ước nằm giữa 5 và 10 (không lấy 5 và 10).\nTự kiểm tra: 36 chia cho số bạn mỗi hàng phải không dư; số đó phải lớn hơn 5 và nhỏ hơn 10."
+    },
+    {
+     "id": "t3-q30",
+     "q": "Số 2 × 3 × 5 + 7 là:",
+     "options": [
+      "số chia hết cho 2",
+      "số chia hết cho 3",
+      "số chia hết cho 5",
+      "số không chia hết cho 2, 3 và 5"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số 2 × 3 × 5 + 7 chia hết cho số nào trong 2, 3, 5.\nDấu hiệu nhận biết: tổng gồm một tích (chia hết cho 2, 3, 5) cộng với 7.\nCách nghĩ: tích 2 × 3 × 5 chia hết cho 2, 3, 5. Còn 7 có chia hết cho 2? cho 3? cho 5? Áp dụng: một số hạng chia hết, số hạng kia không -> tổng thế nào?\nTự kiểm tra: tính thật giá trị biểu thức rồi thử chia cho 2, 3, 5."
+    },
+    {
+     "id": "t3-q31",
+     "q": "Số nào chia hết cho cả 2, 3, 5 và 9?",
+     "options": [
+      "2 340",
+      "1 230",
+      "3 450",
+      "1 125"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số chia hết cho cả 2, 3, 5 và 9.\nDấu hiệu nhận biết: chia hết cho 2 và 5 -> tận cùng 0; chia hết cho 9 (thì cũng chia hết cho 3) -> tổng chữ số chia hết cho 9.\nCách nghĩ: loại số không tận cùng bằng 0. Với số còn lại, cộng các chữ số xem có chia hết cho 9 không.\nTự kiểm tra: số đúng phải thỏa cả hai điều kiện cùng lúc."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Ước chung, ƯCLN, Bội chung, BCNN",
+   "theory": {
+    "intro": "Bài này giúp con tìm ước chung, ước chung lớn nhất (ƯCLN), bội chung, bội chung nhỏ nhất (BCNN), dùng ƯCLN để rút gọn phân số, dùng BCNN để quy đồng mẫu và giải các bài toán thực tế.",
+    "sections": [
+     {
+      "heading": "1. Ước chung và ước chung lớn nhất",
+      "content": "Ước chung của hai hay nhiều số là số vừa là ước của tất cả các số đó. Kí hiệu ƯC(a, b).\nƯCLN(a, b) là số lớn nhất trong tập hợp ƯC(a, b).\nTất cả các ước chung đều là ước của ƯCLN. Vì vậy muốn tìm ƯC, ta tìm ƯCLN rồi tìm các ước của nó.\nNếu ƯCLN(a, b) = 1 thì a và b là hai số nguyên tố cùng nhau.",
+      "examples": [
+       "Ư(12) = {1; 2; 3; 4; 6; 12}, Ư(18) = {1; 2; 3; 6; 9; 18}. ƯC(12, 18) = {1; 2; 3; 6}, ƯCLN(12, 18) = 6.",
+       "ƯCLN(15, 28) = 1 nên 15 và 28 nguyên tố cùng nhau."
+      ]
+     },
+     {
+      "heading": "2. Cách tìm ƯCLN bằng phân tích ra thừa số nguyên tố",
+      "content": "Bước 1: phân tích mỗi số ra thừa số nguyên tố.\nBước 2: chọn các thừa số nguyên tố CHUNG.\nBước 3: lấy mỗi thừa số chung với số mũ NHỎ NHẤT, rồi nhân lại.\nTrường hợp đặc biệt: nếu a ⋮ b thì ƯCLN(a, b) = b; ƯCLN(a, 1) = 1.",
+      "examples": [
+       "24 = 2³ × 3; 36 = 2² × 3². Thừa số chung 2 và 3, số mũ nhỏ nhất: 2² × 3 = 12. Vậy ƯCLN(24, 36) = 12.",
+       "Rút gọn phân số: chia cả tử và mẫu cho ƯCLN. 24/36 = (24 : 12)/(36 : 12) = 2/3 (phân số tối giản)."
+      ]
+     },
+     {
+      "heading": "3. Bội chung và bội chung nhỏ nhất",
+      "content": "Bội chung của hai hay nhiều số là số vừa là bội của tất cả các số đó. Kí hiệu BC(a, b).\nBCNN(a, b) là số nhỏ nhất khác 0 trong tập hợp BC(a, b).\nTất cả các bội chung đều là bội của BCNN. Muốn tìm BC, ta tìm BCNN rồi nhân với 0, 1, 2, 3, ...",
+      "figure": {
+       "type": "numberline",
+       "from": 0,
+       "to": 36,
+       "step": 1,
+       "marks": [
+        {
+         "at": 12,
+         "text": "12"
+        },
+        {
+         "at": 24,
+         "text": "24"
+        },
+        {
+         "at": 36,
+         "text": "36"
+        }
+       ],
+       "caption": "BC(4, 6) = {0; 12; 24; 36; ...}, BCNN(4, 6) = 12"
+      },
+      "examples": [
+       "BCNN(4, 6) = 12, nên BC(4, 6) = {0; 12; 24; 36; 48; ...}.",
+       "Nếu a ⋮ b thì BCNN(a, b) = a, ví dụ BCNN(12, 24) = 24."
+      ]
+     },
+     {
+      "heading": "4. Cách tìm BCNN bằng phân tích ra thừa số nguyên tố",
+      "content": "Bước 1: phân tích mỗi số ra thừa số nguyên tố.\nBước 2: chọn các thừa số nguyên tố CHUNG và RIÊNG.\nBước 3: lấy mỗi thừa số với số mũ LỚN NHẤT, rồi nhân lại.\nNếu a và b nguyên tố cùng nhau thì BCNN(a, b) = a × b.\nQuy đồng mẫu: lấy mẫu chung là BCNN của các mẫu.",
+      "examples": [
+       "12 = 2² × 3; 18 = 2 × 3². BCNN = 2² × 3² = 36.",
+       "Quy đồng 1/6 và 3/8: BCNN(6, 8) = 24; 1/6 = 4/24; 3/8 = 9/24."
+      ]
+     },
+     {
+      "heading": "5. Bài toán thực tế",
+      "content": "Dạng ƯCLN: chia đều nhiều loại đồ vào nhiều phần nhất, cắt thành hình vuông lớn nhất, xếp hàng sao cho mỗi hàng nhiều nhất... (tìm số LỚN NHẤT mà các số đã cho đều chia hết).\nDạng BCNN: hai sự việc lặp lại sau những khoảng thời gian, hỏi lần gần nhất trùng nhau; số học sinh xếp hàng 2, 3, 4... đều vừa đủ (tìm số NHỎ NHẤT chia hết cho các số đã cho).",
+      "figure": {
+       "type": "bar",
+       "rows": [
+        {
+         "label": "Xe 1",
+         "segments": [
+          {
+           "size": 12,
+           "text": "12 phút"
+          },
+          {
+           "size": 12,
+           "text": "12 phút"
+          },
+          {
+           "size": 12,
+           "text": "12 phút"
+          }
+         ]
+        },
+        {
+         "label": "Xe 2",
+         "segments": [
+          {
+           "size": 18,
+           "text": "18 phút"
+          },
+          {
+           "size": 18,
+           "text": "18 phút"
+          }
+         ],
+         "total": "36 phút"
+        }
+       ],
+       "caption": "Sau BCNN(12, 18) = 36 phút hai xe lại cùng xuất bến"
+      },
+      "examples": [
+       "Có 24 bút và 36 vở chia đều thành nhiều phần quà nhất: ƯCLN(24, 36) = 12 phần, mỗi phần 2 bút, 3 vở.",
+       "Hai xe buýt cứ 12 phút và 18 phút lại xuất bến, cùng xuất bến lúc 6 giờ. Lần tiếp theo cùng xuất bến sau BCNN(12, 18) = 36 phút, tức 6 giờ 36 phút."
+      ]
+     }
+    ],
+    "memorize": [
+     "ƯCLN: thừa số CHUNG, số mũ NHỎ NHẤT.",
+     "BCNN: thừa số CHUNG và RIÊNG, số mũ LỚN NHẤT.",
+     "ƯC là ước của ƯCLN; BC là bội của BCNN.",
+     "ƯCLN(a, b) = 1 thì a, b nguyên tố cùng nhau và BCNN(a, b) = a × b.",
+     "Nếu a ⋮ b thì ƯCLN(a, b) = b và BCNN(a, b) = a.",
+     "Rút gọn phân số: chia tử và mẫu cho ƯCLN; quy đồng mẫu: mẫu chung là BCNN các mẫu.",
+     "Lớn nhất, nhiều nhất → ƯCLN; nhỏ nhất, gần nhất, lặp lại → BCNN."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t4-q1",
+     "q": "ƯC(12, 18) là:",
+     "options": [
+      "{1; 2; 3; 6}",
+      "{1; 2; 3; 4; 6}",
+      "{2; 3; 6; 9}",
+      "{6; 12; 18; 36}"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Các ước chung của 12 và 18.\nDấu hiệu nhận biết: ƯC = những số vừa là ước của 12, vừa là ước của 18.\nCách nghĩ: liệt kê Ư(12) và Ư(18) ra, rồi khoanh những số có mặt ở cả hai tập. Ví dụ: ƯC(8, 10) = {1; 2}.\nTự kiểm tra: mỗi số trong tập con chọn phải chia hết cả 12 lẫn 18; tập ước chung luôn có số 1."
+    },
+    {
+     "id": "t4-q2",
+     "q": "ƯCLN(12, 18) bằng:",
+     "options": [
+      "3",
+      "36",
+      "6",
+      "2"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ước chung LỚN NHẤT của 12 và 18.\nDấu hiệu nhận biết: ƯCLN = số lớn nhất trong tập ước chung.\nCách nghĩ: tìm các ước chung của 12 và 18, rồi lấy số lớn nhất. Hoặc phân tích: 12 = 2² × 3, 18 = 2 × 3², lấy thừa số chung với số mũ nhỏ nhất.\nTự kiểm tra: 12 và 18 đều phải chia hết cho số con chọn; không có số nào lớn hơn mà vẫn chia hết cả hai."
+    },
+    {
+     "id": "t4-q3",
+     "q": "ƯCLN(24, 36) bằng:",
+     "options": [
+      "6",
+      "12",
+      "72",
+      "4"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? ƯCLN(24, 36).\nDấu hiệu nhận biết: tìm ƯCLN -> phân tích ra thừa số nguyên tố, lấy thừa số CHUNG, số mũ NHỎ NHẤT.\nCách nghĩ: 24 = 2³ × 3, 36 = 2² × 3². Thừa số chung là những số nào? Mỗi thừa số lấy số mũ nhỏ hơn rồi nhân lại.\nTự kiểm tra: chia 24 và 36 cho số con tìm được – đều phải không dư; ƯCLN không lớn hơn số nhỏ hơn (24)."
+    },
+    {
+     "id": "t4-q4",
+     "q": "ƯCLN(56, 140) bằng:",
+     "options": [
+      "14",
+      "7",
+      "56",
+      "28"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? ƯCLN(56, 140).\nDấu hiệu nhận biết: hai số khá lớn -> nên phân tích ra thừa số nguyên tố.\nCách nghĩ: 56 = 2³ × 7, 140 = 2² × 5 × 7. Lấy thừa số chung với số mũ nhỏ nhất rồi nhân lại.\nTự kiểm tra: 56 có chia hết cho kết quả không? 140 có chia hết không? Thử xem có số nào lớn hơn cũng chia hết cả hai không."
+    },
+    {
+     "id": "t4-q5",
+     "q": "ƯCLN(16, 24, 40) bằng:",
+     "options": [
+      "8",
+      "4",
+      "2",
+      "16"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? ƯCLN của ba số 16, 24, 40.\nDấu hiệu nhận biết: ba số đều chẵn -> có thừa số 2 chung.\nCách nghĩ: phân tích: 16 = 2⁴, 24 = 2³ × 3, 40 = 2³ × 5. Thừa số nào có mặt ở CẢ BA số? Lấy số mũ nhỏ nhất.\nTự kiểm tra: chia cả ba số cho kết quả, đều phải không dư."
+    },
+    {
+     "id": "t4-q6",
+     "q": "Cặp số nào là hai số nguyên tố cùng nhau?",
+     "options": [
+      "12 và 18",
+      "15 và 25",
+      "15 và 28",
+      "14 và 21"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cặp số nào nguyên tố cùng nhau.\nDấu hiệu nhận biết: hai số nguyên tố cùng nhau khi ƯCLN của chúng bằng 1 (không có ước chung nào khác 1).\nCách nghĩ: với mỗi cặp, thử tìm một ước chung lớn hơn 1: cả hai cùng chẵn? cùng chia hết cho 3? cho 5? cho 7?\nTự kiểm tra: cặp đúng là cặp mà con không tìm được ước chung nào ngoài 1."
+    },
+    {
+     "id": "t4-q7",
+     "q": "Cho a = 2² × 3 × 5 và b = 2 × 3² × 7. ƯCLN(a, b) là:",
+     "options": [
+      "2² × 3²",
+      "2 × 3",
+      "2 × 3 × 5 × 7",
+      "2² × 3² × 5 × 7"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? ƯCLN khi a, b đã phân tích sẵn ra thừa số nguyên tố.\nDấu hiệu nhận biết: ƯCLN -> chỉ lấy thừa số CHUNG, mỗi thừa số lấy số mũ NHỎ NHẤT.\nCách nghĩ: thừa số nào có ở cả a và b? Thừa số 5 có ở b không? 7 có ở a không? Với mỗi thừa số chung, số mũ nào nhỏ hơn?\nTự kiểm tra: kết quả phải chia hết được cả a và b; nếu có 5 hoặc 7 trong kết quả là sai."
+    },
+    {
+     "id": "t4-q8",
+     "q": "Cho a = 2² × 3 × 5 và b = 2 × 3² × 7. BCNN(a, b) là:",
+     "options": [
+      "2 × 3",
+      "2² × 3²",
+      "2 × 3 × 5 × 7",
+      "2² × 3² × 5 × 7"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? BCNN khi a, b đã phân tích sẵn.\nDấu hiệu nhận biết: BCNN -> lấy TẤT CẢ thừa số (chung và riêng), mỗi thừa số lấy số mũ LỚN NHẤT.\nCách nghĩ: liệt kê mọi thừa số nguyên tố xuất hiện ở a hoặc b. Với mỗi thừa số, số mũ lớn nhất là bao nhiêu? Ví dụ: BCNN(2² × 5, 2 × 3) = 2² × 3 × 5.\nTự kiểm tra: kết quả phải chia hết cho a và cho b; thiếu thừa số riêng nào là sai."
+    },
+    {
+     "id": "t4-q9",
+     "q": "BCNN(6, 8) bằng:",
+     "options": [
+      "24",
+      "48",
+      "2",
+      "14"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? BCNN(6, 8).\nDấu hiệu nhận biết: bội chung nhỏ nhất khác 0.\nCách nghĩ: viết các bội của 8: 8, 16, ... và xem bội nào chia hết cho 6 đầu tiên. Ví dụ: BCNN(4, 6) = 12.\nTự kiểm tra: số con chọn phải chia hết cho 6 và cho 8; không có số nhỏ hơn (khác 0) làm được như vậy."
+    },
+    {
+     "id": "t4-q10",
+     "q": "BCNN(12, 18) bằng:",
+     "options": [
+      "6",
+      "216",
+      "36",
+      "72"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? BCNN(12, 18).\nDấu hiệu nhận biết: BCNN -> lấy thừa số chung và riêng, số mũ lớn nhất.\nCách nghĩ: 12 = 2² × 3, 18 = 2 × 3². Thừa số 2 lấy số mũ lớn nhất là mấy? Thừa số 3 lấy số mũ lớn nhất là mấy? Nhân lại.\nTự kiểm tra: kết quả chia hết cho cả 12 và 18; tích 12 × 18 là một bội chung nhưng chưa chắc nhỏ nhất."
+    },
+    {
+     "id": "t4-q11",
+     "q": "BCNN(4, 6, 9) bằng:",
+     "options": [
+      "216",
+      "36",
+      "72",
+      "18"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? BCNN của 4, 6, 9.\nDấu hiệu nhận biết: ba số -> phân tích từng số ra thừa số nguyên tố.\nCách nghĩ: 4 = 2², 6 = 2 × 3, 9 = 3². Lấy mỗi thừa số với số mũ lớn nhất rồi nhân.\nTự kiểm tra: chia kết quả lần lượt cho 4, 6, 9 – đều phải không dư; thử một bội chung nhỏ hơn xem có được không."
+    },
+    {
+     "id": "t4-q12",
+     "q": "BCNN(5, 7) bằng:",
+     "options": [
+      "12",
+      "1",
+      "70",
+      "35"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? BCNN(5, 7).\nDấu hiệu nhận biết: 5 và 7 đều là số nguyên tố -> nguyên tố cùng nhau.\nCách nghĩ: hai số nguyên tố cùng nhau thì BCNN bằng tích của chúng. Ví dụ: BCNN(3, 4) = 3 × 4 = 12.\nTự kiểm tra: kết quả phải chia hết cho cả 5 và 7, và là số nhỏ nhất (khác 0) như vậy."
+    },
+    {
+     "id": "t4-q13",
+     "q": "BCNN(12, 24) bằng:",
+     "options": [
+      "12",
+      "24",
+      "48",
+      "288"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? BCNN(12, số lớn trong cặp).\nDấu hiệu nhận biết: số lớn chia hết cho số nhỏ.\nCách nghĩ: nếu a chia hết cho b thì BCNN(a, b) chính là số nào trong hai số? Ví dụ: BCNN(5, 15) = 15.\nTự kiểm tra: kết quả phải chia hết cho cả hai số; nhân hai số với nhau thì ra một bội chung nhưng quá lớn."
+    },
+    {
+     "id": "t4-q14",
+     "q": "Các bội chung của 4 và 6 nhỏ hơn 50 là:",
+     "options": [
+      "0; 12; 24; 36; 48",
+      "12; 24; 36",
+      "0; 24; 48",
+      "4; 6; 12; 24"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Các bội chung của 4 và 6 nhỏ hơn 50.\nDấu hiệu nhận biết: bội chung = bội của BCNN; nhớ số 0 cũng là bội chung.\nCách nghĩ: tìm BCNN(4, 6) trước, rồi nhân nó với 0, 1, 2, 3, ... dừng khi gần vượt 50. Ví dụ: bội chung của 2 và 5 nhỏ hơn 25 là 0; 10; 20.\nTự kiểm tra: mỗi số trong dãy phải chia hết cho cả 4 và 6 và nhỏ hơn 50; kiểm tra có thiếu số nào không."
+    },
+    {
+     "id": "t4-q15",
+     "q": "Tìm các ước chung của 36 và 48:",
+     "options": [
+      "{1; 2; 3; 4; 6}",
+      "{1; 2; 3; 4; 6; 8; 12}",
+      "{2; 3; 4; 6; 12}",
+      "{1; 2; 3; 4; 6; 12}"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tất cả các ước chung của 36 và 48.\nDấu hiệu nhận biết: ƯC(a, b) = tập các ước của ƯCLN(a, b).\nCách nghĩ: tìm ƯCLN(36, 48) trước, rồi liệt kê đủ tất cả các ước của nó.\nTự kiểm tra: mỗi số trong tập phải chia hết cả 36 và 48; tập phải có số 1 và có chính ƯCLN; 8 có chia hết 36 không?"
+    },
+    {
+     "id": "t4-q16",
+     "q": "Rút gọn phân số 24/36 về phân số tối giản:",
+     "options": [
+      "12/18",
+      "4/6",
+      "2/3",
+      "6/9"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Rút gọn 24/36 đến khi không rút gọn được nữa.\nDấu hiệu nhận biết: \"tối giản\" -> tử và mẫu không còn ước chung nào khác 1.\nCách nghĩ: chia cả tử và mẫu cho ƯCLN(24, 36). Hoặc chia dần cho 2, cho 3... đến khi không chia được nữa. Ví dụ: 18/24 = 3/4 (chia cả hai cho 6).\nTự kiểm tra: phân số con chọn phải tối giản (tử, mẫu không cùng chia hết cho số nào khác 1) và bằng 24/36."
+    },
+    {
+     "id": "t4-q17",
+     "q": "Rút gọn phân số 18/42 về phân số tối giản:",
+     "options": [
+      "3/7",
+      "9/21",
+      "6/14",
+      "2/7"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Rút gọn 18/42 về tối giản.\nDấu hiệu nhận biết: tử và mẫu đều chẵn, đều chia hết cho 3.\nCách nghĩ: ƯCLN(18, 42) là bao nhiêu? Chia cả tử và mẫu cho số đó. Ví dụ: 12/30 chia cả hai cho 6 được 2/5.\nTự kiểm tra: phân số nhận được không rút gọn thêm được nữa; nhân ngược tử và mẫu với ƯCLN phải ra lại 18/42."
+    },
+    {
+     "id": "t4-q18",
+     "q": "Quy đồng mẫu hai phân số 1/6 và 3/8 với mẫu chung nhỏ nhất, ta được:",
+     "options": [
+      "8/48 và 18/48",
+      "1/24 và 3/24",
+      "4/24 và 9/24",
+      "4/24 và 6/24"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Quy đồng 1/6 và 3/8 với mẫu chung nhỏ nhất.\nDấu hiệu nhận biết: mẫu chung nhỏ nhất = BCNN của các mẫu.\nCách nghĩ: BCNN(6, 8) bằng bao nhiêu? Mẫu 6 cần nhân với mấy để ra mẫu chung? Nhân CẢ TỬ lẫn MẪU với số đó. Làm tương tự với 3/8.\nTự kiểm tra: rút gọn hai phân số mới phải ra lại đúng 1/6 và 3/8."
+    },
+    {
+     "id": "t4-q19",
+     "q": "Tính 5/12 + 3/8:",
+     "options": [
+      "8/20",
+      "19/24",
+      "8/24",
+      "17/24"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cộng hai phân số khác mẫu.\nDấu hiệu nhận biết: mẫu 12 và 8 khác nhau -> phải quy đồng.\nCách nghĩ: mẫu chung nhỏ nhất là BCNN(12, 8). Quy đồng từng phân số, rồi cộng tử, giữ nguyên mẫu. Không được cộng tử với tử, mẫu với mẫu.\nTự kiểm tra: ước lượng: 5/12 gần nửa, 3/8 gần nửa -> tổng nhỏ hơn 1 nhưng gần 1."
+    },
+    {
+     "id": "t4-q20",
+     "q": "Cô có 24 bút và 36 quyển vở, muốn chia đều thành các phần quà như nhau. Chia được nhiều nhất bao nhiêu phần?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Bút",
+        "segments": [
+         {
+          "size": 24,
+          "text": "24 bút"
+         }
+        ]
+       },
+       {
+        "label": "Vở",
+        "segments": [
+         {
+          "size": 36,
+          "text": "36 quyển vở"
+         }
+        ]
+       }
+      ],
+      "caption": "Chia đều thành nhiều phần quà nhất: ? phần"
+     },
+     "options": [
+      "6 phần",
+      "72 phần",
+      "36 phần",
+      "12 phần"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số phần quà nhiều nhất.\nDấu hiệu nhận biết: \"chia đều\", \"nhiều nhất\" -> tìm ƯCLN.\nCách nghĩ: số phần quà phải là ước của 24 (bút) và của 36 (vở). Muốn nhiều phần nhất thì lấy ước chung lớn nhất.\nTự kiểm tra: chia 24 và 36 cho số phần, đều phải không dư."
+    },
+    {
+     "id": "t4-q21",
+     "q": "Hai xe buýt cứ 12 phút và 18 phút lại xuất bến một lần. Lúc 6 giờ hai xe cùng xuất bến. Lần gần nhất tiếp theo hai xe cùng xuất bến là lúc:",
+     "figure": {
+      "type": "clock",
+      "hour": 6,
+      "minute": 0,
+      "caption": "6 giờ: hai xe cùng xuất bến (xe 1 cứ 12 phút, xe 2 cứ 18 phút một lần)"
+     },
+     "options": [
+      "6 giờ 36 phút",
+      "6 giờ 6 phút",
+      "6 giờ 30 phút",
+      "9 giờ 36 phút"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lần gần nhất sau 6 giờ hai xe cùng xuất bến.\nDấu hiệu nhận biết: \"cứ ... phút lại\", \"cùng lúc lần tiếp theo\" -> tìm BCNN.\nCách nghĩ: thời gian chờ phải là bội của 12 và của 18. Bội chung nhỏ nhất là bao nhiêu phút? Cộng số phút đó vào 6 giờ.\nTự kiểm tra: số phút chờ chia hết cho 12 và 18; nếu chưa quá 60 phút thì giờ vẫn là 6 giờ."
+    },
+    {
+     "id": "t4-q22",
+     "q": "Số học sinh của một khối xếp hàng 3, hàng 4, hàng 5 đều vừa đủ. Biết số học sinh từ 100 đến 150. Số học sinh là:",
+     "figure": {
+      "type": "numberline",
+      "from": 100,
+      "to": 150,
+      "step": 5,
+      "marks": [
+       {
+        "at": 100,
+        "text": "100"
+       },
+       {
+        "at": 150,
+        "text": "150"
+       }
+      ],
+      "caption": "Số học sinh từ 100 đến 150, xếp hàng 3, hàng 4, hàng 5 đều vừa đủ"
+     },
+     "options": [
+      "60",
+      "100",
+      "150",
+      "120"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số học sinh từ 100 đến 150, xếp hàng 3, 4, 5 đều vừa đủ.\nDấu hiệu nhận biết: \"vừa đủ\" -> số học sinh là bội chung của 3, 4, 5.\nCách nghĩ: tìm BCNN(3, 4, 5), rồi liệt kê các bội của nó, chọn bội nằm trong khoảng 100 – 150.\nTự kiểm tra: chia số con chọn cho 3, 4, 5 – đều không dư, và số đó nằm trong khoảng đề cho."
+    },
+    {
+     "id": "t4-q23",
+     "q": "Một mảnh vườn hình chữ nhật dài 96 m, rộng 60 m được chia thành các ô vuông bằng nhau, không thừa. Cạnh ô vuông lớn nhất là:",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "labels": [
+       "96 m",
+       "60 m"
+      ],
+      "caption": "Chia thành các ô vuông bằng nhau, cạnh lớn nhất ? m"
+     },
+     "options": [
+      "6 m",
+      "12 m",
+      "24 m",
+      "480 m"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cạnh ô vuông lớn nhất chia vườn 96 m × 60 m không thừa.\nDấu hiệu nhận biết: \"không thừa\", \"lớn nhất\" -> ƯCLN.\nCách nghĩ: cạnh ô vuông phải chia hết cả chiều dài và chiều rộng. Tìm ƯCLN(96, 60).\nTự kiểm tra: 96 và 60 chia cho cạnh ô vuông đều không dư; thử gấp đôi cạnh đó lên xem còn chia hết cả hai không."
+    },
+    {
+     "id": "t4-q24",
+     "q": "Tìm x, biết x ⋮ 6, x ⋮ 9 và 0 < x < 40.",
+     "options": [
+      "x ∈ {18; 36}",
+      "x ∈ {0; 18; 36}",
+      "x ∈ {3}",
+      "x ∈ {54}"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm x là bội chung của 6 và 9, với 0 < x < 40.\nDấu hiệu nhận biết: x ⋮ 6 và x ⋮ 9 -> x ∈ BC(6, 9).\nCách nghĩ: tìm BCNN(6, 9), liệt kê các bội của nó, giữ lại số lớn hơn 0 và nhỏ hơn 40.\nTự kiểm tra: số 0 có thỏa \"0 < x\" không? Các số trong tập có chia hết cho cả 6 và 9 không?"
+    },
+    {
+     "id": "t4-q25",
+     "q": "Tìm số tự nhiên x lớn nhất biết 48 ⋮ x và 72 ⋮ x.",
+     "options": [
+      "12",
+      "144",
+      "24",
+      "6"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số x lớn nhất mà 48 và 72 đều chia hết cho x.\nDấu hiệu nhận biết: \"48 ⋮ x và 72 ⋮ x\", \"lớn nhất\" -> ƯCLN.\nCách nghĩ: 48 = 2⁴ × 3, 72 = 2³ × 3². Lấy thừa số chung với số mũ nhỏ nhất.\nTự kiểm tra: x không thể lớn hơn 48; chia 48 và 72 cho x đều không dư."
+    },
+    {
+     "id": "t4-q26",
+     "q": "ƯCLN(45, 75) bằng:",
+     "options": [
+      "5",
+      "15",
+      "25",
+      "225"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? ƯCLN(45, 75).\nDấu hiệu nhận biết: cả hai số đều tận cùng là 5 và chia hết cho 3.\nCách nghĩ: 45 = 3² × 5, 75 = 3 × 5². Lấy thừa số chung với số mũ nhỏ nhất.\nTự kiểm tra: 45 và 75 đều chia hết cho kết quả; thử số lớn hơn (ví dụ gấp đôi) xem có còn chia hết không."
+    },
+    {
+     "id": "t4-q27",
+     "q": "Với mọi số tự nhiên a khác 0, ƯCLN(a, 1) bằng:",
+     "options": [
+      "a",
+      "0",
+      "a + 1",
+      "1"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? ƯCLN của một số a bất kỳ (khác 0) với số một.\nDấu hiệu nhận biết: số một chỉ có đúng một ước.\nCách nghĩ: ước chung của a và số một phải là ước của số một. Số một có những ước nào? Thử với số cụ thể: ƯCLN(7, số một), ƯCLN(20, số một).\nTự kiểm tra: kết quả không phụ thuộc a là bao nhiêu."
+    },
+    {
+     "id": "t4-q28",
+     "q": "Hai số a và b có ƯCLN(a, b) = 4 và a × b = 96. BCNN(a, b) bằng:",
+     "options": [
+      "24",
+      "92",
+      "384",
+      "100"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm BCNN khi biết ƯCLN và tích a × b.\nDấu hiệu nhận biết: có công thức liên hệ: ƯCLN(a, b) × BCNN(a, b) = a × b.\nCách nghĩ: thay số vào: 4 × BCNN = 96. Số nào nhân 4 bằng 96? Ví dụ: a = 6, b = 10 có ƯCLN 2, tích 60, nên BCNN = 60 : 2 = 30.\nTự kiểm tra: nhân kết quả với 4 phải ra 96; BCNN phải chia hết cho ƯCLN."
+    },
+    {
+     "id": "t4-q29",
+     "q": "Bạn Lan cứ 8 ngày đi thư viện một lần, bạn Mai cứ 12 ngày đi một lần. Hôm nay hai bạn cùng đi. Sau ít nhất bao nhiêu ngày hai bạn lại cùng đi thư viện?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Lan",
+        "segments": [
+         {
+          "size": 8,
+          "text": "8 ngày"
+         }
+        ]
+       },
+       {
+        "label": "Mai",
+        "segments": [
+         {
+          "size": 12,
+          "text": "12 ngày"
+         }
+        ]
+       }
+      ],
+      "caption": "Lan cứ 8 ngày, Mai cứ 12 ngày đi thư viện một lần. Sau ít nhất ? ngày lại cùng đi"
+     },
+     "options": [
+      "4 ngày",
+      "20 ngày",
+      "96 ngày",
+      "24 ngày"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Sau ít nhất mấy ngày hai bạn lại cùng đi thư viện.\nDấu hiệu nhận biết: \"cứ ... ngày\", \"lại cùng\", \"ít nhất\" -> BCNN.\nCách nghĩ: số ngày phải là bội của 8 và của 12. Liệt kê bội của 12: 12, ... bội nào chia hết cho 8 đầu tiên?\nTự kiểm tra: số ngày chia hết cho 8 và 12; 8 × 12 cũng là bội chung nhưng chưa phải nhỏ nhất."
+    },
+    {
+     "id": "t4-q30",
+     "q": "Khẳng định nào đúng?",
+     "options": [
+      "Mọi bội chung của a và b đều là bội của BCNN(a, b)",
+      "ƯCLN của hai số luôn lớn hơn mỗi số",
+      "BCNN của hai số luôn bằng tích hai số",
+      "Hai số chẵn có thể nguyên tố cùng nhau"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Câu nào đúng về ƯCLN, BCNN.\nDấu hiệu nhận biết: dùng ví dụ cụ thể để thử từng câu.\nCách nghĩ: thử với 4 và 6: ƯCLN có lớn hơn mỗi số không? BCNN có bằng 4 × 6 không? Hai số chẵn luôn có ước chung nào? Các bội chung của 4 và 6 (0, 12, 24...) có liên hệ gì với BCNN?\nTự kiểm tra: câu đúng là câu con không tìm được ví dụ nào làm nó sai."
+    },
+    {
+     "id": "t4-q31",
+     "q": "Có 18 quả cam, 30 quả quýt và 24 quả lê chia đều vào các đĩa. Số đĩa nhiều nhất là:",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Cam",
+        "segments": [
+         {
+          "size": 18,
+          "text": "18 quả"
+         }
+        ]
+       },
+       {
+        "label": "Quýt",
+        "segments": [
+         {
+          "size": 30,
+          "text": "30 quả"
+         }
+        ]
+       },
+       {
+        "label": "Lê",
+        "segments": [
+         {
+          "size": 24,
+          "text": "24 quả"
+         }
+        ]
+       }
+      ],
+      "caption": "Chia đều vào nhiều đĩa nhất: ? đĩa"
+     },
+     "options": [
+      "3 đĩa",
+      "6 đĩa",
+      "12 đĩa",
+      "2 đĩa"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số đĩa nhiều nhất để chia đều cam, quýt, lê.\nDấu hiệu nhận biết: \"chia đều\", \"nhiều nhất\" -> ƯCLN của ba số.\nCách nghĩ: số đĩa phải là ước của 18, 30 và 24. Tìm ƯCLN(18, 30, 24) bằng cách phân tích ra thừa số nguyên tố.\nTự kiểm tra: chia 18, 30, 24 cho số đĩa – đều không dư; mỗi đĩa có số cam, quýt, lê là số tự nhiên."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Số nguyên, cộng trừ số nguyên",
+   "theory": {
+    "intro": "Bài này giới thiệu số nguyên âm, tập hợp số nguyên Z, cách biểu diễn trên trục số, số đối, so sánh số nguyên, cách cộng, trừ số nguyên và quy tắc dấu ngoặc.",
+    "sections": [
+     {
+      "heading": "1. Số nguyên âm và tập hợp Z",
+      "content": "Số nguyên âm là số có dấu trừ phía trước: –1, –2, –3, ... (đọc là âm 1, âm 2, ...).\nSố nguyên âm dùng để chỉ: nhiệt độ dưới 0°C, độ cao dưới mực nước biển, số tiền nợ, năm trước Công nguyên...\nTập hợp số nguyên Z = {...; –3; –2; –1; 0; 1; 2; 3; ...}.\nSố 0 không là số nguyên âm, cũng không là số nguyên dương.",
+      "figure": {
+       "type": "numberline",
+       "from": -5,
+       "to": 5,
+       "step": 1,
+       "marks": [
+        {
+         "at": -4,
+         "text": "–4°C"
+        }
+       ],
+       "caption": "4 độ dưới 0°C là –4°C"
+      },
+      "examples": [
+       "Nhiệt độ 4 độ dưới 0°C viết là –4°C.",
+       "Tàu ngầm ở độ sâu 150 m dưới mực nước biển: độ cao –150 m."
+      ]
+     },
+     {
+      "heading": "2. Trục số, số đối, so sánh số nguyên",
+      "content": "Trên trục số nằm ngang: số dương ở bên phải điểm 0, số âm ở bên trái điểm 0.\nHai số nằm hai bên điểm 0 và cách đều điểm 0 gọi là hai số đối nhau. Số đối của a là –a; số đối của 0 là 0; –(–a) = a.\nSo sánh: điểm nằm bên trái biểu diễn số nhỏ hơn.\nMọi số nguyên âm đều nhỏ hơn 0 và nhỏ hơn mọi số nguyên dương.\nVới hai số âm, số nào có phần số tự nhiên lớn hơn thì số đó nhỏ hơn.",
+      "figure": {
+       "type": "numberline",
+       "from": -6,
+       "to": 6,
+       "step": 1,
+       "marks": [
+        {
+         "at": -5,
+         "text": "–5"
+        },
+        {
+         "at": 5,
+         "text": "5"
+        }
+       ],
+       "caption": "–5 và 5 cách đều điểm 0: hai số đối nhau"
+      },
+      "examples": [
+       "Số đối của –5 là 5; số đối của 7 là –7.",
+       "–9 < –3 vì 9 > 3. Sắp xếp tăng dần: –5; –2; 0; 3."
+      ]
+     },
+     {
+      "heading": "3. Cộng hai số nguyên",
+      "content": "Cùng dấu: cộng hai phần số tự nhiên, rồi đặt dấu chung trước kết quả.\nKhác dấu: lấy phần số tự nhiên lớn trừ phần số tự nhiên nhỏ, rồi đặt dấu của số có phần số tự nhiên lớn hơn.\nHai số đối nhau có tổng bằng 0: a + (–a) = 0.\nPhép cộng số nguyên có tính chất giao hoán, kết hợp, cộng với 0.",
+      "examples": [
+       "(–7) + (–5) = –(7 + 5) = –12.",
+       "(–15) + 9 = –(15 – 9) = –6; 23 + (–30) = –7; (–8) + 8 = 0."
+      ]
+     },
+     {
+      "heading": "4. Trừ hai số nguyên",
+      "content": "Muốn trừ số nguyên a cho số nguyên b, ta cộng a với số đối của b: a – b = a + (–b).\nTrong Z, phép trừ luôn thực hiện được.",
+      "examples": [
+       "12 – (–5) = 12 + 5 = 17.",
+       "–9 – 6 = (–9) + (–6) = –15; (–20) – (–14) = (–20) + 14 = –6."
+      ]
+     },
+     {
+      "heading": "5. Quy tắc dấu ngoặc",
+      "content": "Bỏ dấu ngoặc có dấu + đằng trước: giữ nguyên dấu các số hạng trong ngoặc.\nBỏ dấu ngoặc có dấu – đằng trước: đổi dấu tất cả các số hạng trong ngoặc (+ thành –, – thành +).\nTa có thể nhóm các số hạng thích hợp vào trong ngoặc để tính nhanh.",
+      "examples": [
+       "–(a – b + c) = –a + b – c.",
+       "(35 – 17) – (35 + 13) = 35 – 17 – 35 – 13 = (35 – 35) – (17 + 13) = –30."
+      ]
+     }
+    ],
+    "memorize": [
+     "Z = {...; –2; –1; 0; 1; 2; ...}; số 0 không âm, không dương.",
+     "Số âm < 0 < số dương; trên trục số, bên trái nhỏ hơn.",
+     "Số đối của a là –a; a + (–a) = 0; –(–a) = a.",
+     "Cùng dấu: cộng phần số, giữ dấu chung.",
+     "Khác dấu: lớn trừ nhỏ, lấy dấu của số có phần số lớn hơn.",
+     "a – b = a + (–b).",
+     "Trước ngoặc có dấu –: bỏ ngoặc thì đổi dấu mọi số hạng trong ngoặc."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t5-q1",
+     "q": "Nhiệt độ 5 độ dưới 0°C được viết là:",
+     "figure": {
+      "type": "numberline",
+      "from": -6,
+      "to": 2,
+      "step": 1,
+      "marks": [
+       {
+        "at": 0,
+        "text": "0°C"
+       },
+       {
+        "at": -5,
+        "text": "?"
+       }
+      ],
+      "labels": false,
+      "caption": "5 độ dưới 0°C"
+     },
+     "options": [
+      "5°C",
+      "–5°C",
+      "0,5°C",
+      "–50°C"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết nhiệt độ \"5 độ dưới không độ C\" bằng số.\nDấu hiệu nhận biết: \"dưới không độ\" -> nhiệt độ âm, phải có dấu \"–\" đằng trước.\nCách nghĩ: nhiệt độ trên không độ viết là số dương, dưới không độ viết thêm dấu trừ phía trước. Ví dụ: 3 độ dưới không độ viết là –3°C.\nTự kiểm tra: nhìn nhiệt kế: vạch đó nằm dưới vạch không; loại cách viết có dấu phẩy hoặc thừa chữ số."
+    },
+    {
+     "id": "t5-q2",
+     "q": "Khẳng định nào đúng?",
+     "options": [
+      "–3 ∈ N",
+      "0 là số nguyên âm",
+      "–3 ∈ Z",
+      "5 ∉ Z"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Câu nào đúng về N, Z và số âm.\nDấu hiệu nhận biết: N chỉ có số tự nhiên (không âm); Z gồm số nguyên âm, số không và số nguyên dương.\nCách nghĩ: số âm có thuộc N không? Có thuộc Z không? Số không là số âm, số dương hay không phải cả hai? Số dương có thuộc Z không?\nTự kiểm tra: với mỗi câu, thử đặt số đó vào đúng \"ngăn\" của nó rồi xem câu nói có khớp không."
+    },
+    {
+     "id": "t5-q3",
+     "q": "Số đối của –8 là:",
+     "figure": {
+      "type": "numberline",
+      "from": -10,
+      "to": 10,
+      "step": 1,
+      "marks": [
+       {
+        "at": -8,
+        "text": "–8"
+       },
+       {
+        "at": 0,
+        "text": "0"
+       },
+       {
+        "at": 8,
+        "text": "?"
+       }
+      ],
+      "labels": false
+     },
+     "options": [
+      "8",
+      "–8",
+      "0",
+      "1/8"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số đối của số âm trong đề.\nDấu hiệu nhận biết: số đối = số cách đều số không nhưng nằm ở phía bên kia trục số.\nCách nghĩ: số đối của a là –a. Số âm thì số đối của nó âm hay dương? Ví dụ: số đối của –3 là 3, số đối của 7 là –7.\nTự kiểm tra: cộng số đã cho với số đối con tìm được, phải ra số không."
+    },
+    {
+     "id": "t5-q4",
+     "q": "Số đối của 0 là:",
+     "options": [
+      "1",
+      "–1",
+      "Không có",
+      "0"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số đối của số không.\nDấu hiệu nhận biết: số không nằm ngay gốc của trục số.\nCách nghĩ: số đối là số cách gốc một khoảng như nhau ở phía bên kia. Số không cách gốc bao xa? Số nào cách gốc đúng khoảng đó?\nTự kiểm tra: cộng số không với số con chọn, tổng phải bằng số không."
+    },
+    {
+     "id": "t5-q5",
+     "q": "So sánh –9 và –3:",
+     "figure": {
+      "type": "numberline",
+      "from": -10,
+      "to": 0,
+      "step": 1,
+      "marks": [
+       {
+        "at": -9,
+        "text": "–9"
+       },
+       {
+        "at": -3,
+        "text": "–3"
+       }
+      ]
+     },
+     "options": [
+      "–9 > –3",
+      "–9 < –3",
+      "–9 = –3",
+      "Không so sánh được"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? So sánh hai số âm –9 và –3.\nDấu hiệu nhận biết: hai số đều âm -> số nào xa số không hơn thì NHỎ hơn.\nCách nghĩ: trên trục số, số nào nằm bên trái hơn thì nhỏ hơn. –9 và –3, số nào nằm xa gốc về bên trái hơn? Ví dụ: –7 < –2.\nTự kiểm tra: nghĩ về nhiệt độ: âm 9 độ lạnh hơn hay ấm hơn âm 3 độ? Lạnh hơn thì nhỏ hơn."
+    },
+    {
+     "id": "t5-q6",
+     "q": "Sắp xếp các số 3; –2; 0; –5 theo thứ tự tăng dần:",
+     "figure": {
+      "type": "numberline",
+      "from": -6,
+      "to": 4,
+      "step": 1,
+      "caption": "Đặt các số 3; –2; 0; –5 lên trục số"
+     },
+     "options": [
+      "–2; –5; 0; 3",
+      "0; –2; 3; –5",
+      "–5; –2; 0; 3",
+      "3; 0; –2; –5"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Xếp 3; –2; 0; –5 từ nhỏ đến lớn.\nDấu hiệu nhận biết: \"tăng dần\" -> số nhỏ nhất đứng đầu.\nCách nghĩ: số âm < số không < số dương. Trong hai số âm, số nào xa số không hơn thì nhỏ hơn. Đặt các số lên trục số rồi đọc từ trái sang phải.\nTự kiểm tra: kiểm tra từng cặp đứng cạnh nhau trong dãy con chọn: số trước phải nhỏ hơn số sau."
+    },
+    {
+     "id": "t5-q7",
+     "q": "Trên trục số nằm ngang, điểm –4 nằm ở đâu?",
+     "options": [
+      "Bên trái điểm 0, cách 0 bốn đơn vị",
+      "Bên phải điểm 0, cách 0 bốn đơn vị",
+      "Trùng với điểm 0",
+      "Bên phải điểm 4"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vị trí của điểm –4 trên trục số nằm ngang.\nDấu hiệu nhận biết: số âm nằm về một phía của gốc, số dương nằm phía còn lại.\nCách nghĩ: số dương nằm bên phải gốc. Vậy số âm nằm phía nào? Từ gốc đến –4 là mấy đơn vị?\nTự kiểm tra: vẽ trục số ra nháp, đánh dấu các số từ –5 đến 5 rồi tìm điểm –4."
+    },
+    {
+     "id": "t5-q8",
+     "q": "Có bao nhiêu số nguyên x thỏa mãn –3 < x < 4?",
+     "figure": {
+      "type": "numberline",
+      "from": -5,
+      "to": 5,
+      "step": 1,
+      "marks": [
+       {
+        "at": -3,
+        "text": "–3"
+       },
+       {
+        "at": 4,
+        "text": "4"
+       }
+      ],
+      "caption": "Các số nguyên x nằm giữa –3 và 4"
+     },
+     "options": [
+      "7",
+      "8",
+      "5",
+      "6"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đếm các số nguyên nằm giữa –3 và 4 (không lấy hai đầu).\nDấu hiệu nhận biết: dấu \"<\" hai bên -> không lấy –3 và không lấy 4.\nCách nghĩ: liệt kê các số nguyên lớn hơn –3, nhỏ hơn 4 trên trục số, nhớ có cả số không. Ví dụ: –2 < x < 2 có các số –1; 0; 1.\nTự kiểm tra: đếm lại trên trục số trong hình; kiểm tra không lấy hai đầu mút."
+    },
+    {
+     "id": "t5-q9",
+     "q": "Số nguyên lớn nhất nhỏ hơn –4 là:",
+     "figure": {
+      "type": "numberline",
+      "from": -8,
+      "to": 0,
+      "step": 1,
+      "marks": [
+       {
+        "at": -4,
+        "text": "–4"
+       }
+      ],
+      "caption": "Các số nhỏ hơn –4 nằm bên trái –4"
+     },
+     "options": [
+      "–3",
+      "–5",
+      "–4",
+      "0"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số nguyên lớn nhất mà vẫn nhỏ hơn –4.\nDấu hiệu nhận biết: \"nhỏ hơn –4\" -> nằm bên trái –4 trên trục số; \"lớn nhất\" -> gần –4 nhất.\nCách nghĩ: các số nhỏ hơn –4 là những số nào? Trong đó số nào đứng sát –4 nhất?\nTự kiểm tra: số con chọn phải thật sự nhỏ hơn –4 (nằm bên trái), không được bằng –4."
+    },
+    {
+     "id": "t5-q10",
+     "q": "Tính (–7) + (–5):",
+     "options": [
+      "–12",
+      "12",
+      "–2",
+      "2"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cộng hai số nguyên âm.\nDấu hiệu nhận biết: hai số cùng dấu âm.\nCách nghĩ: cộng hai số âm: cộng hai phần số (bỏ dấu) rồi đặt dấu \"–\" trước kết quả. Ví dụ: (–4) + (–6) = –10.\nTự kiểm tra: nợ 7 nghìn rồi nợ thêm 5 nghìn – tổng là nợ, nên kết quả phải là số âm."
+    },
+    {
+     "id": "t5-q11",
+     "q": "Tính (–15) + 9:",
+     "options": [
+      "–24",
+      "6",
+      "–6",
+      "24"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cộng một số âm với một số dương.\nDấu hiệu nhận biết: hai số khác dấu.\nCách nghĩ: lấy phần số lớn trừ phần số nhỏ (15 và 9), rồi đặt dấu của số có phần số lớn hơn. Ví dụ: (–10) + 3 = –7.\nTự kiểm tra: nợ 15 nghìn, trả được 9 nghìn – còn nợ hay đã dư tiền? Dấu kết quả phải khớp."
+    },
+    {
+     "id": "t5-q12",
+     "q": "Tính 23 + (–30):",
+     "options": [
+      "53",
+      "–53",
+      "7",
+      "–7"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 23 + (–30).\nDấu hiệu nhận biết: hai số khác dấu.\nCách nghĩ: so sánh phần số: 30 và 23, số nào lớn hơn? Lấy số lớn trừ số nhỏ, đặt dấu của số có phần số lớn hơn. Ví dụ: 10 + (–14) = –4.\nTự kiểm tra: có 23 nghìn, phải trả 30 nghìn – đủ tiền không? Kết quả âm hay dương?"
+    },
+    {
+     "id": "t5-q13",
+     "q": "Tính (–8) + 8:",
+     "options": [
+      "16",
+      "0",
+      "–16",
+      "8"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cộng một số với số đối của nó.\nDấu hiệu nhận biết: (–8) và 8 là hai số đối nhau.\nCách nghĩ: tổng của hai số đối nhau luôn bằng bao nhiêu? Ví dụ: (–3) + 3 = ? , (–100) + 100 = ?\nTự kiểm tra: trên trục số: từ gốc đi trái 8 bước rồi đi phải 8 bước thì về đâu?"
+    },
+    {
+     "id": "t5-q14",
+     "q": "Tính 12 – (–5):",
+     "options": [
+      "7",
+      "–7",
+      "17",
+      "–17"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 12 trừ đi một số âm.\nDấu hiệu nhận biết: \"trừ một số âm\".\nCách nghĩ: a – b = a + (số đối của b). Số đối của –5 là gì? Vậy phép trừ biến thành phép cộng nào? Ví dụ: 4 – (–3) = 4 + 3.\nTự kiểm tra: trừ đi một số âm thì kết quả lớn lên hay nhỏ đi so với 12?"
+    },
+    {
+     "id": "t5-q15",
+     "q": "Tính –9 – 6:",
+     "options": [
+      "–15",
+      "–3",
+      "3",
+      "15"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính –9 – 6.\nDấu hiệu nhận biết: số âm trừ tiếp số dương -> càng âm hơn.\nCách nghĩ: –9 – 6 = (–9) + (–6). Cộng hai số âm: cộng phần số, giữ dấu trừ. Ví dụ: –2 – 3 = –5.\nTự kiểm tra: nhiệt độ âm 9 độ, giảm thêm 6 độ – lạnh hơn hay ấm hơn? Kết quả phải nhỏ hơn –9."
+    },
+    {
+     "id": "t5-q16",
+     "q": "Tính (–20) – (–14):",
+     "options": [
+      "–34",
+      "34",
+      "6",
+      "–6"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính (–20) – (–14).\nDấu hiệu nhận biết: trừ một số âm.\nCách nghĩ: đổi thành (–20) + 14. Hai số khác dấu: lấy phần số lớn trừ phần số nhỏ, đặt dấu của số có phần số lớn hơn. Ví dụ: (–10) – (–4) = (–10) + 4.\nTự kiểm tra: cộng kết quả với (–14) phải ra lại –20."
+    },
+    {
+     "id": "t5-q17",
+     "q": "Tính (–6) – (–6):",
+     "options": [
+      "–12",
+      "0",
+      "12",
+      "–36"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Một số trừ đi chính nó.\nDấu hiệu nhận biết: số bị trừ và số trừ giống hệt nhau.\nCách nghĩ: một số trừ chính nó luôn ra bao nhiêu? Ví dụ: 9 – 9 = ?, (–2) – (–2) = (–2) + 2 = ?\nTự kiểm tra: đổi phép trừ thành cộng số đối: hai số đối nhau cộng lại ra bao nhiêu?"
+    },
+    {
+     "id": "t5-q18",
+     "q": "Buổi sáng nhiệt độ là –3°C, đến trưa tăng thêm 5°C. Nhiệt độ buổi trưa là:",
+     "figure": {
+      "type": "numberline",
+      "from": -5,
+      "to": 5,
+      "step": 1,
+      "marks": [
+       {
+        "at": -3,
+        "text": "Sáng"
+       }
+      ],
+      "caption": "Sáng –3°C, đến trưa tăng thêm 5°C: trưa ?°C"
+     },
+     "options": [
+      "–8°C",
+      "8°C",
+      "2°C",
+      "–2°C"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhiệt độ buổi trưa.\nDấu hiệu nhận biết: \"tăng thêm\" -> phép cộng; nhiệt độ ban đầu âm.\nCách nghĩ: lập phép tính (–3) + 5. Hai số khác dấu: phần số nào lớn hơn? Lấy lớn trừ nhỏ và đặt dấu của số đó. Trên nhiệt kế: từ –3 đi lên 5 vạch.\nTự kiểm tra: đếm vạch trên nhiệt kế: lên 3 vạch tới vạch không, còn lên tiếp mấy vạch nữa?"
+    },
+    {
+     "id": "t5-q19",
+     "q": "Một tàu ngầm đang ở độ cao –50 m, lặn sâu thêm 30 m. Độ cao mới của tàu là:",
+     "figure": {
+      "type": "numberline",
+      "from": -100,
+      "to": 0,
+      "step": 10,
+      "marks": [
+       {
+        "at": -50,
+        "text": "Tàu"
+       },
+       {
+        "at": 0,
+        "text": "Mặt nước"
+       }
+      ],
+      "caption": "Tàu ở –50 m, lặn sâu thêm 30 m: độ cao mới ? m"
+     },
+     "options": [
+      "–80 m",
+      "–20 m",
+      "80 m",
+      "20 m"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Độ cao mới của tàu ngầm sau khi lặn sâu thêm.\nDấu hiệu nhận biết: \"lặn sâu thêm\" -> độ cao giảm, càng âm hơn.\nCách nghĩ: lập phép tính (–50) – 30, tức là (–50) + (–30). Cộng hai số âm thế nào?\nTự kiểm tra: lặn sâu hơn thì độ cao mới phải nhỏ hơn –50."
+    },
+    {
+     "id": "t5-q20",
+     "q": "Thang máy đang ở tầng 3, đi xuống 5 tầng. Thang máy dừng ở tầng:",
+     "figure": {
+      "type": "numberline",
+      "from": -4,
+      "to": 5,
+      "step": 1,
+      "marks": [
+       {
+        "at": 3,
+        "text": "Tầng 3"
+       }
+      ],
+      "caption": "Đi xuống 5 tầng: dừng ở tầng ?"
+     },
+     "options": [
+      "8",
+      "–8",
+      "2",
+      "–2"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thang máy dừng ở tầng nào.\nDấu hiệu nhận biết: \"đi xuống\" -> phép trừ; tầng hầm được kí hiệu bằng số âm.\nCách nghĩ: lập phép tính 3 – 5. Đếm từng tầng đi xuống: 3 -> 2 -> 1 -> tầng trệt (số không) -> ... đủ 5 lần.\nTự kiểm tra: xuống nhiều tầng hơn số tầng đang ở thì thang máy phải xuống tầng hầm (số âm)."
+    },
+    {
+     "id": "t5-q21",
+     "q": "Bạn Minh có 500 nghìn đồng trong tài khoản, rút ra 700 nghìn đồng (ngân hàng cho nợ). Số tiền trong tài khoản là:",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Có",
+        "segments": [
+         {
+          "size": 500,
+          "text": "500"
+         }
+        ]
+       },
+       {
+        "label": "Rút ra",
+        "segments": [
+         {
+          "size": 700,
+          "text": "700"
+         }
+        ]
+       }
+      ],
+      "caption": "Đơn vị: nghìn đồng. Trong tài khoản còn ? nghìn đồng"
+     },
+     "options": [
+      "200 nghìn đồng",
+      "–200 nghìn đồng",
+      "1 200 nghìn đồng",
+      "–1 200 nghìn đồng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số tiền còn trong tài khoản sau khi rút.\nDấu hiệu nhận biết: rút nhiều hơn số tiền đang có -> bị nợ, số tiền âm.\nCách nghĩ: lập phép tính 500 – 700. Số bé trừ số lớn: lấy số lớn trừ số bé rồi đặt dấu \"–\". Ví dụ: 300 – 400 = –100.\nTự kiểm tra: lấy kết quả cộng lại 700 phải ra 500."
+    },
+    {
+     "id": "t5-q22",
+     "q": "Bỏ dấu ngoặc: –(a – b + c) bằng:",
+     "options": [
+      "–a – b + c",
+      "a – b + c",
+      "–a + b – c",
+      "–a – b – c"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Bỏ ngoặc có dấu \"–\" đằng trước.\nDấu hiệu nhận biết: dấu \"–\" trước ngoặc -> đổi dấu TẤT CẢ các số hạng trong ngoặc.\nCách nghĩ: trong ngoặc có a (dấu +), b (dấu –), c (dấu +). Đổi dấu từng số hạng: + thành –, – thành +. Ví dụ: –(x + y – z) = –x – y + z.\nTự kiểm tra: thay a = 1, b = 2, c = 3 vào cả biểu thức gốc và biểu thức con chọn, hai kết quả phải bằng nhau."
+    },
+    {
+     "id": "t5-q23",
+     "q": "Tính nhanh: (35 – 17) – (35 + 13):",
+     "options": [
+      "–30",
+      "30",
+      "–4",
+      "4"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính nhanh (35 – 17) – (35 + 13).\nDấu hiệu nhận biết: có hai số 35 có thể triệt tiêu.\nCách nghĩ: bỏ ngoặc (ngoặc sau có dấu \"–\" đứng trước nên đổi dấu các số hạng trong ngoặc), rồi nhóm 35 – 35 lại. Phần còn lại là –17 – 13, tức là cộng hai số âm.\nTự kiểm tra: tính theo cách thường: tính từng ngoặc rồi trừ, so với kết quả tính nhanh."
+    },
+    {
+     "id": "t5-q24",
+     "q": "Tính nhanh: 37 – (37 + 45):",
+     "options": [
+      "45",
+      "119",
+      "–45",
+      "–119"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính nhanh 37 – (37 + 45).\nDấu hiệu nhận biết: có hai số 37 triệt tiêu nhau.\nCách nghĩ: bỏ ngoặc có dấu \"–\" đằng trước: đổi dấu các số hạng trong ngoặc. 37 – 37 bằng mấy? Còn lại số hạng nào, mang dấu gì?\nTự kiểm tra: tính thường: 37 + 45 trước, rồi lấy 37 trừ đi; so sánh."
+    },
+    {
+     "id": "t5-q25",
+     "q": "Tính: (–12) + 5 + (–8) + 12:",
+     "options": [
+      "–37",
+      "3",
+      "37",
+      "–3"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính tổng bốn số nguyên.\nDấu hiệu nhận biết: có cặp số đối nhau (–12) và 12.\nCách nghĩ: nhóm các số đối nhau trước – tổng của chúng bằng bao nhiêu? Còn lại 5 + (–8): hai số khác dấu, lấy phần số lớn trừ phần số nhỏ, đặt dấu của số có phần số lớn hơn.\nTự kiểm tra: cộng lần lượt từ trái sang phải để kiểm tra lại kết quả."
+    },
+    {
+     "id": "t5-q26",
+     "q": "Tìm số nguyên x biết x + 7 = 3.",
+     "options": [
+      "10",
+      "–4",
+      "4",
+      "–10"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm x biết x + 7 = 3.\nDấu hiệu nhận biết: x là số hạng chưa biết.\nCách nghĩ: số hạng = tổng – số hạng kia: x = 3 – 7. Số bé trừ số lớn ra số âm. Ví dụ: x + 5 = 2 thì x = 2 – 5.\nTự kiểm tra: thay x vào x + 7, phải ra 3."
+    },
+    {
+     "id": "t5-q27",
+     "q": "Tìm số nguyên x biết x – 5 = –8.",
+     "options": [
+      "–3",
+      "3",
+      "–13",
+      "13"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm x biết x – 5 = –8.\nDấu hiệu nhận biết: x là số bị trừ.\nCách nghĩ: số bị trừ = hiệu + số trừ: x = (–8) + 5. Hai số khác dấu: phần số nào lớn hơn? Đặt dấu của số đó.\nTự kiểm tra: thay x vào x – 5, phải ra –8."
+    },
+    {
+     "id": "t5-q28",
+     "q": "Tổng các số nguyên x thỏa mãn –4 ≤ x ≤ 4 là:",
+     "figure": {
+      "type": "numberline",
+      "from": -4,
+      "to": 4,
+      "step": 1,
+      "caption": "Các số nguyên x từ –4 đến 4"
+     },
+     "options": [
+      "4",
+      "–4",
+      "0",
+      "8"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tổng tất cả số nguyên từ –4 đến 4.\nDấu hiệu nhận biết: dãy số đối xứng quanh số không trên trục số.\nCách nghĩ: ghép từng cặp số đối: (–4) với 4, (–3) với 3, ... Mỗi cặp cộng lại bằng bao nhiêu? Còn số nào không có cặp?\nTự kiểm tra: thử với dãy nhỏ hơn: tổng các số nguyên từ –2 đến 2 bằng bao nhiêu?"
+    },
+    {
+     "id": "t5-q29",
+     "q": "Nhà toán học Pythagore sinh năm 570 trước Công nguyên. Năm đó được viết bằng số nguyên là:",
+     "options": [
+      "570",
+      "–570",
+      "+570",
+      "–5 700"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết năm \"trước Công nguyên\" bằng số nguyên.\nDấu hiệu nhận biết: \"trước Công nguyên\" -> mốc là năm Công nguyên, năm trước mốc dùng số âm.\nCách nghĩ: năm sau Công nguyên viết số dương, năm trước Công nguyên viết thêm dấu gì? Ví dụ: năm 100 trước Công nguyên viết là –100.\nTự kiểm tra: kiểm tra con không viết thừa hay thiếu chữ số so với năm 570."
+    },
+    {
+     "id": "t5-q30",
+     "q": "Khẳng định nào sai?",
+     "options": [
+      "Mọi số nguyên âm đều nhỏ hơn 0",
+      "Số nguyên âm nhỏ hơn số nguyên dương",
+      "–(–7) = 7",
+      "Tổng hai số nguyên âm là số nguyên dương"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm câu SAI.\nDấu hiệu nhận biết: dùng ví dụ cụ thể để thử từng câu.\nCách nghĩ: số âm có nhỏ hơn số không không? Số âm có nhỏ hơn số dương không? Số đối của –7 là gì? Thử cộng hai số âm, như (–2) + (–3), xem ra số âm hay dương.\nTự kiểm tra: câu sai là câu tìm được ví dụ làm nó sai."
+    },
+    {
+     "id": "t5-q31",
+     "q": "Tính: 125 – (25 + 70):",
+     "options": [
+      "30",
+      "170",
+      "220",
+      "–30"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính 125 – (25 + 70).\nDấu hiệu nhận biết: có ngoặc -> làm trong ngoặc trước (hoặc bỏ ngoặc, đổi dấu).\nCách nghĩ: 25 + 70 bằng mấy? Rồi lấy 125 trừ đi. Hoặc: 125 – 25 – 70, tính 125 – 25 trước cho tròn.\nTự kiểm tra: số bị trừ lớn hơn số trừ nên kết quả là số dương; cộng kết quả với 95 phải ra 125."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Nhân, chia số nguyên; ước và bội trong Z",
+   "theory": {
+    "intro": "Bài này giúp con nhân hai số nguyên theo quy tắc dấu, dùng tính chất của phép nhân để tính nhanh, thực hiện phép chia hết và tìm ước, bội của một số nguyên.",
+    "sections": [
+     {
+      "heading": "1. Nhân hai số nguyên",
+      "content": "Nhân hai số khác dấu: nhân hai phần số tự nhiên rồi đặt dấu – trước kết quả. Tích là số âm.\nNhân hai số cùng dấu: nhân hai phần số tự nhiên, kết quả là số dương.\nMọi số nhân với 0 đều bằng 0.\nMẹo nhớ: (+)(+) = (+); (–)(–) = (+); (+)(–) = (–); (–)(+) = (–).",
+      "figure": {
+       "type": "bar",
+       "rows": [
+        {
+         "label": "(–4) × 5",
+         "segments": [
+          {
+           "size": 4,
+           "text": "–4"
+          },
+          {
+           "size": 4,
+           "text": "–4"
+          },
+          {
+           "size": 4,
+           "text": "–4"
+          },
+          {
+           "size": 4,
+           "text": "–4"
+          },
+          {
+           "size": 4,
+           "text": "–4"
+          }
+         ],
+         "total": "= –20"
+        }
+       ],
+       "caption": "(–4) × 5: năm lần –4 được –20"
+      },
+      "examples": [
+       "(–4) × 5 = –20; 7 × (–3) = –21.",
+       "(–6) × (–7) = 42; (–15) × 0 = 0."
+      ]
+     },
+     {
+      "heading": "2. Dấu của một tích nhiều thừa số",
+      "content": "Đếm số thừa số âm trong tích (các thừa số đều khác 0):\n- Số thừa số âm chẵn → tích mang dấu +.\n- Số thừa số âm lẻ → tích mang dấu –.\nNếu có một thừa số bằng 0 thì tích bằng 0.",
+      "examples": [
+       "(–5) × (–4) × (–2): có 3 thừa số âm (lẻ) → tích âm: –40.",
+       "(–2) × (–2) × (–2) = –8; (–3) × (–3) = 9."
+      ]
+     },
+     {
+      "heading": "3. Tính chất của phép nhân số nguyên",
+      "content": "Giao hoán: a × b = b × a.\nKết hợp: (a × b) × c = a × (b × c).\nNhân với 1: a × 1 = a.\nPhân phối: a × (b + c) = a × b + a × c; a × (b – c) = a × b – a × c.\nDùng tính chất để ghép các thừa số tròn chục, tròn trăm.",
+      "examples": [
+       "(–25) × 37 × 4 = [(–25) × 4] × 37 = (–100) × 37 = –3 700.",
+       "(–17) × 23 + (–17) × 77 = (–17) × (23 + 77) = (–17) × 100 = –1 700."
+      ]
+     },
+     {
+      "heading": "4. Phép chia hết hai số nguyên",
+      "content": "Với a, b ∈ Z, b ≠ 0: nếu có số nguyên q để a = b × q thì a chia hết cho b, thương là q.\nQuy tắc dấu của thương giống phép nhân: cùng dấu → dương; khác dấu → âm.",
+      "examples": [
+       "(–36) : 9 = –4; 56 : (–7) = –8.",
+       "(–48) : (–6) = 8."
+      ]
+     },
+     {
+      "heading": "5. Ước và bội của một số nguyên",
+      "content": "Nếu a ⋮ b (a, b ∈ Z, b ≠ 0) thì a là bội của b, b là ước của a.\nNếu a là ước của b thì –a cũng là ước của b. Vì vậy số ước nguyên gấp đôi số ước tự nhiên.\nCách tìm ước nguyên của a: tìm ước tự nhiên rồi thêm các số đối.\nBội của b: 0; ±b; ±2b; ±3b; ...",
+      "figure": {
+       "type": "numberline",
+       "from": -12,
+       "to": 12,
+       "step": 1,
+       "marks": [
+        {
+         "at": -12,
+         "text": "–12"
+        },
+        {
+         "at": -8,
+         "text": "–8"
+        },
+        {
+         "at": -4,
+         "text": "–4"
+        },
+        {
+         "at": 0,
+         "text": "0"
+        },
+        {
+         "at": 4,
+         "text": "4"
+        },
+        {
+         "at": 8,
+         "text": "8"
+        },
+        {
+         "at": 12,
+         "text": "12"
+        }
+       ],
+       "caption": "Các bội của –4: 0; ±4; ±8; ±12; ..."
+      },
+      "examples": [
+       "Ư(6) = {±1; ±2; ±3; ±6} (8 ước).",
+       "Các bội của –4: 0; ±4; ±8; ±12; ..."
+      ]
+     }
+    ],
+    "memorize": [
+     "Cùng dấu nhân (chia) ra dương; khác dấu nhân (chia) ra âm.",
+     "Số thừa số âm chẵn → tích dương; lẻ → tích âm.",
+     "a × 0 = 0; a × 1 = a.",
+     "a × (b + c) = a × b + a × c (cả với số nguyên).",
+     "a = b × q thì a ⋮ b, a là bội của b, b là ước của a.",
+     "Nếu a là ước của b thì –a cũng là ước của b.",
+     "Ước nguyên = ước tự nhiên và các số đối của chúng."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t6-q1",
+     "q": "Tính (–4) × 5:",
+     "options": [
+      "20",
+      "–20",
+      "1",
+      "–9"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhân một số âm với một số dương.\nDấu hiệu nhận biết: hai thừa số khác dấu.\nCách nghĩ: bước 1: nhân hai phần số (bỏ dấu) với nhau. Bước 2: khác dấu thì tích mang dấu gì? Ví dụ: (–3) × 6 = –18.\nTự kiểm tra: (–4) × 5 nghĩa là cộng 5 lần số –4: (–4) + (–4) + ... ; kết quả phải cùng dấu với tổng đó."
+    },
+    {
+     "id": "t6-q2",
+     "q": "Tính (–6) × (–7):",
+     "options": [
+      "–42",
+      "–13",
+      "42",
+      "13"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhân hai số âm.\nDấu hiệu nhận biết: hai thừa số cùng dấu âm.\nCách nghĩ: nhân hai phần số: 6 × 7 = ? Nhớ quy tắc: cùng dấu thì tích dương, khác dấu thì tích âm. Ví dụ: (–2) × (–9) = 18.\nTự kiểm tra: loại các kết quả là tổng (cộng) chứ không phải tích; kiểm tra dấu theo quy tắc."
+    },
+    {
+     "id": "t6-q3",
+     "q": "Tính 7 × (–3):",
+     "options": [
+      "–21",
+      "21",
+      "4",
+      "–10"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính 7 × (–3).\nDấu hiệu nhận biết: một số dương nhân một số âm.\nCách nghĩ: nhân phần số 7 × 3 = ? Hai số khác dấu thì tích mang dấu nào? Ví dụ: 5 × (–4) = –20.\nTự kiểm tra: 7 × (–3) là cộng 7 lần số –3 – kết quả phải âm, và không phải 7 + (–3)."
+    },
+    {
+     "id": "t6-q4",
+     "q": "Tính (–15) × 0:",
+     "options": [
+      "–15",
+      "15",
+      "1",
+      "0"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhân một số với số không.\nDấu hiệu nhận biết: có thừa số bằng số không.\nCách nghĩ: bất kỳ số nào nhân với số không cũng ra bao nhiêu? Dấu âm của số kia có làm thay đổi điều đó không? Ví dụ: 99 × (số không) = ?\nTự kiểm tra: kết quả không phụ thuộc vào số –15."
+    },
+    {
+     "id": "t6-q5",
+     "q": "Tích của hai số nguyên khác dấu luôn là:",
+     "options": [
+      "số dương",
+      "số âm",
+      "số 0",
+      "số chẵn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tích hai số nguyên khác dấu luôn có dấu gì.\nDấu hiệu nhận biết: \"khác dấu\" -> một thừa số dương, một thừa số mang dấu trừ.\nCách nghĩ: thử vài ví dụ: (–2) × 3, 4 × (–5), (–1) × 10. Các kết quả có dấu gì? Rút ra quy tắc.\nTự kiểm tra: tích hai số khác số không thì không thể bằng số không; \"số chẵn\" không nói về dấu."
+    },
+    {
+     "id": "t6-q6",
+     "q": "Tính (–5) × (–4) × (–2):",
+     "options": [
+      "40",
+      "–11",
+      "–40",
+      "11"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tích ba số nguyên âm.\nDấu hiệu nhận biết: đếm số thừa số âm.\nCách nghĩ: nhân phần số: 5 × 4 × 2 = ? Có mấy thừa số âm – chẵn hay lẻ? Số thừa số âm lẻ thì tích mang dấu gì? Ví dụ: (–1) × (–3) × (–2) = –6.\nTự kiểm tra: nhân từng bước: hai số đầu ra dương, nhân tiếp với số âm thì đổi dấu."
+    },
+    {
+     "id": "t6-q7",
+     "q": "Tính (–2) × (–2) × (–2):",
+     "options": [
+      "–8",
+      "8",
+      "–6",
+      "6"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tích ba thừa số (–2).\nDấu hiệu nhận biết: ba thừa số âm giống nhau -> đó chính là (–2)³.\nCách nghĩ: phần số: 2 × 2 × 2 = ? Có 3 thừa số âm – số lẻ hay chẵn? Lẻ thì tích dương hay âm? Ví dụ: (–3) × (–3) × (–3) = –27.\nTự kiểm tra: nhân từng bước: (–2) × (–2) trước, rồi nhân tiếp với (–2); loại kết quả là tổng."
+    },
+    {
+     "id": "t6-q8",
+     "q": "Tính (–2) × 3 × (–5) × (–1):",
+     "options": [
+      "30",
+      "–30",
+      "–5",
+      "5"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tích bốn số nguyên.\nDấu hiệu nhận biết: đếm số thừa số âm để biết dấu của tích.\nCách nghĩ: phần số: 2 × 3 × 5 × 1 = ? Đếm số thừa số âm: (–2), (–5), (–1) – là mấy số? Chẵn thì dương, lẻ thì âm.\nTự kiểm tra: nhân lần lượt từ trái sang, theo dõi dấu sau mỗi bước."
+    },
+    {
+     "id": "t6-q9",
+     "q": "Tính (–12) × (–12):",
+     "options": [
+      "–144",
+      "–24",
+      "24",
+      "144"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính (–12) × (–12).\nDấu hiệu nhận biết: hai số âm giống nhau -> bình phương của –12.\nCách nghĩ: 12 × 12 = ? (12 × 10 + 12 × 2). Cùng dấu thì tích mang dấu gì? Ví dụ: (–11) × (–11) = 121.\nTự kiểm tra: bình phương của một số nguyên luôn không âm; loại các kết quả là tổng hoặc mang dấu trừ."
+    },
+    {
+     "id": "t6-q10",
+     "q": "Tính nhanh (–25) × 37 × 4:",
+     "options": [
+      "3 700",
+      "–3 700",
+      "–370",
+      "–37 000"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính nhanh (–25) × 37 × 4.\nDấu hiệu nhận biết: có cặp 25 và 4 -> nhân ra số tròn trăm.\nCách nghĩ: nhóm (–25) × 4 trước – bằng bao nhiêu? Rồi nhân với 37. Ví dụ: (–25) × 13 × 4 = (–100) × 13.\nTự kiểm tra: chỉ có một thừa số âm -> tích mang dấu gì? Đếm số chữ số 0 cho đúng."
+    },
+    {
+     "id": "t6-q11",
+     "q": "Tính nhanh (–17) × 23 + (–17) × 77:",
+     "options": [
+      "–1 700",
+      "1 700",
+      "–170",
+      "–17 000"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính nhanh (–17) × 23 + (–17) × 77.\nDấu hiệu nhận biết: hai tích có chung thừa số (–17).\nCách nghĩ: đặt (–17) ra ngoài: (–17) × (23 + 77). Tổng trong ngoặc là số tròn bao nhiêu? Ví dụ: (–3) × 45 + (–3) × 55 = (–3) × 100.\nTự kiểm tra: kết quả mang dấu của (–17) nhân với số dương; đếm số chữ số 0."
+    },
+    {
+     "id": "t6-q12",
+     "q": "Tính nhanh 15 × (–4) – 15 × 6:",
+     "options": [
+      "30",
+      "150",
+      "–150",
+      "–30"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính nhanh 15 × (–4) – 15 × 6.\nDấu hiệu nhận biết: chung thừa số 15 -> dùng tính chất phân phối.\nCách nghĩ: 15 × (–4) – 15 × 6 = 15 × [(–4) – 6]. Trong ngoặc bằng bao nhiêu? Ví dụ: 7 × (–2) – 7 × 8 = 7 × (–10).\nTự kiểm tra: tính riêng: 15 × (–4) = –60, 15 × 6 = 90, rồi lấy –60 – 90."
+    },
+    {
+     "id": "t6-q13",
+     "q": "Tính (–125) × 8:",
+     "options": [
+      "1 000",
+      "–1 000",
+      "–100",
+      "–133"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính (–125) × 8.\nDấu hiệu nhận biết: 125 × 8 là một tích \"đẹp\" ra số tròn.\nCách nghĩ: nhân phần số 125 × 8 = ? (125 × 2 = 250, × 2 nữa, × 2 nữa). Khác dấu thì tích mang dấu gì?\nTự kiểm tra: loại kết quả không mang dấu đúng và kết quả là tổng (–125) + 8."
+    },
+    {
+     "id": "t6-q14",
+     "q": "Tính (–36) : 9:",
+     "options": [
+      "4",
+      "–27",
+      "–4",
+      "–45"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chia một số âm cho một số dương.\nDấu hiệu nhận biết: khác dấu -> quy tắc dấu giống phép nhân.\nCách nghĩ: chia phần số: 36 : 9 = ? Khác dấu thì thương mang dấu gì? Ví dụ: (–20) : 4 = –5.\nTự kiểm tra: nhân ngược: thương × 9 phải ra –36."
+    },
+    {
+     "id": "t6-q15",
+     "q": "Tính (–48) : (–6):",
+     "options": [
+      "8",
+      "–8",
+      "–42",
+      "42"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chia một số âm cho một số âm.\nDấu hiệu nhận biết: cùng dấu.\nCách nghĩ: chia phần số: 48 : 6 = ? Cùng dấu thì thương dương hay âm? Ví dụ: (–30) : (–5) = 6.\nTự kiểm tra: nhân ngược: thương × (–6) phải ra đúng –48."
+    },
+    {
+     "id": "t6-q16",
+     "q": "Tính 56 : (–7):",
+     "options": [
+      "8",
+      "49",
+      "–49",
+      "–8"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chia một số dương cho một số âm.\nDấu hiệu nhận biết: khác dấu.\nCách nghĩ: chia phần số: 56 : 7 = ? Khác dấu thì thương mang dấu gì? Ví dụ: 35 : (–5) = –7.\nTự kiểm tra: nhân ngược: thương × (–7) phải ra 56."
+    },
+    {
+     "id": "t6-q17",
+     "q": "Tìm số nguyên x biết (–3) × x = 21.",
+     "options": [
+      "7",
+      "–7",
+      "18",
+      "–63"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm x biết (–3) × x = 21.\nDấu hiệu nhận biết: x là thừa số chưa biết.\nCách nghĩ: x = 21 : (–3). Chia phần số, rồi xét dấu: khác dấu -> âm, cùng dấu -> dương. Ví dụ: (–2) × x = 10 thì x = 10 : (–2) = –5.\nTự kiểm tra: thay x vào (–3) × x, phải ra đúng 21 (số dương)."
+    },
+    {
+     "id": "t6-q18",
+     "q": "Tìm số nguyên x biết x : (–5) = 4.",
+     "options": [
+      "–20",
+      "20",
+      "–1",
+      "9"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm x biết x : (–5) = 4.\nDấu hiệu nhận biết: x là số bị chia.\nCách nghĩ: số bị chia = thương × số chia: x = 4 × (–5). Khác dấu thì tích mang dấu gì? Ví dụ: x : (–3) = 2 thì x = 2 × (–3) = –6.\nTự kiểm tra: lấy x chia cho (–5), phải ra 4."
+    },
+    {
+     "id": "t6-q19",
+     "q": "Tìm số nguyên x biết 2x + 5 = –9.",
+     "options": [
+      "–2",
+      "7",
+      "–7",
+      "2"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm x biết 2x + 5 = –9.\nDấu hiệu nhận biết: hai bước: tìm 2x trước, rồi tìm x.\nCách nghĩ: 2x = –9 – 5 = ? (số âm trừ tiếp thì càng âm). Rồi x = 2x : 2. Ví dụ: 2x + 3 = –5 -> 2x = –8 -> x = –4.\nTự kiểm tra: thay x vào: 2 × x + 5 phải ra –9."
+    },
+    {
+     "id": "t6-q20",
+     "q": "Tập hợp các ước nguyên của 6 là:",
+     "options": [
+      "{1; 2; 3; 6}",
+      "{–1; –2; –3; –6}",
+      "{0; ±6; ±12}",
+      "{±1; ±2; ±3; ±6}"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tất cả các ước nguyên của 6.\nDấu hiệu nhận biết: \"ước nguyên\" -> gồm cả ước dương và ước âm.\nCách nghĩ: tìm các ước dương của 6 trước. Mỗi ước dương a đều đi kèm ước âm –a. Ví dụ: ước nguyên của 4 là ±1; ±2; ±4.\nTự kiểm tra: tập đúng có cả ước dương lẫn ước âm, không có số không, không có bội của 6 như 12."
+    },
+    {
+     "id": "t6-q21",
+     "q": "Số –10 có bao nhiêu ước nguyên?",
+     "options": [
+      "4",
+      "8",
+      "6",
+      "10"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số –10 có bao nhiêu ước nguyên.\nDấu hiệu nhận biết: ước của –10 cũng chính là ước của 10, gồm cả dương và âm.\nCách nghĩ: liệt kê ước dương của 10, rồi nhân đôi số lượng vì mỗi ước dương có một ước âm đi kèm. Ví dụ: 4 có ước dương 1, 2, 4 -> có 6 ước nguyên.\nTự kiểm tra: viết hết ra: ±..., ±... rồi đếm."
+    },
+    {
+     "id": "t6-q22",
+     "q": "Số nào là bội của –4?",
+     "options": [
+      "–12",
+      "–6",
+      "2",
+      "10"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số nào là bội của –4.\nDấu hiệu nhận biết: bội của –4 là số chia hết cho –4 (cũng là chia hết cho 4).\nCách nghĩ: với từng số, chia cho 4 xem có dư không. Ví dụ: –8 là bội của –4 vì (–8) : (–4) = 2.\nTự kiểm tra: số đúng chia cho –4 ra một số nguyên; –6 chia 4 thì có dư."
+    },
+    {
+     "id": "t6-q23",
+     "q": "Có bao nhiêu bội của 5 nằm giữa –20 và 20 (không kể –20 và 20)?",
+     "figure": {
+      "type": "numberline",
+      "from": -20,
+      "to": 20,
+      "step": 1,
+      "marks": [
+       {
+        "at": -20,
+        "text": "–20"
+       },
+       {
+        "at": 20,
+        "text": "20"
+       }
+      ],
+      "caption": "Bội của 5 nằm giữa –20 và 20"
+     },
+     "options": [
+      "6",
+      "8",
+      "7",
+      "9"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đếm bội của 5 nằm giữa –20 và 20, không kể hai đầu.\nDấu hiệu nhận biết: bội của 5 gồm cả số âm, số không và số dương.\nCách nghĩ: liệt kê: –15, –10, ... đi qua số không ... đến số lớn nhất nhỏ hơn 20. Nhớ số không cũng là bội của 5.\nTự kiểm tra: kiểm tra không lấy –20 và 20; dùng trục số trong hình để đếm lại."
+    },
+    {
+     "id": "t6-q24",
+     "q": "Nhiệt độ một phòng lạnh giảm đều 2°C mỗi giờ. Sau 4 giờ, nhiệt độ thay đổi bao nhiêu?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "4 giờ",
+        "segments": [
+         {
+          "size": 2,
+          "text": "–2°C"
+         },
+         {
+          "size": 2,
+          "text": "–2°C"
+         },
+         {
+          "size": 2,
+          "text": "–2°C"
+         },
+         {
+          "size": 2,
+          "text": "–2°C"
+         }
+        ],
+        "total": "? °C"
+       }
+      ],
+      "caption": "Mỗi giờ giảm 2°C"
+     },
+     "options": [
+      "8°C",
+      "–6°C",
+      "6°C",
+      "–8°C"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhiệt độ thay đổi bao nhiêu sau 4 giờ.\nDấu hiệu nhận biết: \"giảm\" -> mỗi giờ thay đổi –2°C; giảm đều nhiều giờ -> phép nhân.\nCách nghĩ: thay đổi = (thay đổi mỗi giờ) × (số giờ) = (–2) × 4. Khác dấu thì tích mang dấu gì?\nTự kiểm tra: giảm nhiệt độ thì sự thay đổi phải là số âm; kiểm tra phần số bằng 2 × 4."
+    },
+    {
+     "id": "t6-q25",
+     "q": "Trong một cuộc thi, mỗi câu đúng được 5 điểm, mỗi câu sai bị trừ 2 điểm. Bạn Hà làm đúng 8 câu, sai 2 câu. Số điểm của Hà là:",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Đúng",
+        "segments": [
+         {
+          "size": 5,
+          "text": "+5"
+         },
+         {
+          "size": 5,
+          "text": "+5"
+         },
+         {
+          "size": 5,
+          "text": "+5"
+         },
+         {
+          "size": 5,
+          "text": "+5"
+         },
+         {
+          "size": 5,
+          "text": "+5"
+         },
+         {
+          "size": 5,
+          "text": "+5"
+         },
+         {
+          "size": 5,
+          "text": "+5"
+         },
+         {
+          "size": 5,
+          "text": "+5"
+         }
+        ]
+       },
+       {
+        "label": "Sai",
+        "segments": [
+         {
+          "size": 2,
+          "text": "–2"
+         },
+         {
+          "size": 2,
+          "text": "–2"
+         }
+        ]
+       }
+      ],
+      "caption": "8 câu đúng, mỗi câu +5 điểm; 2 câu sai, mỗi câu –2 điểm. Hà được ? điểm"
+     },
+     "options": [
+      "44",
+      "36",
+      "40",
+      "30"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tổng điểm của Hà.\nDấu hiệu nhận biết: câu đúng được cộng, câu sai bị trừ -> câu sai ứng với điểm âm.\nCách nghĩ: điểm câu đúng = 8 × 5 = ?; điểm câu sai = 2 × (–2) = ?. Cộng hai phần lại.\nTự kiểm tra: tổng phải nhỏ hơn số điểm có được từ các câu đúng (vì bị trừ điểm)."
+    },
+    {
+     "id": "t6-q26",
+     "q": "Cho a, b là hai số nguyên khác 0 và a × b > 0. Khẳng định nào đúng?",
+     "options": [
+      "a và b cùng dấu",
+      "a và b khác dấu",
+      "a dương, b âm",
+      "a âm, b dương"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tích a × b dương thì a, b có dấu thế nào.\nDấu hiệu nhận biết: a × b > 0 -> tích dương.\nCách nghĩ: nhớ quy tắc dấu: (+) × (+) = ?, (–) × (–) = ?, (+) × (–) = ?. Trường hợp nào cho tích dương?\nTự kiểm tra: thử ví dụ cụ thể với mỗi lựa chọn, như a = 2, b = –3 thì tích dương không?"
+    },
+    {
+     "id": "t6-q27",
+     "q": "Tích (–1) × (–2) × (–3) × (–4) × (–5) mang dấu gì?",
+     "options": [
+      "Dương",
+      "Bằng 0",
+      "Âm",
+      "Không xác định"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tích năm thừa số mang dấu trừ thì kết quả mang dấu gì.\nDấu hiệu nhận biết: đếm số thừa số mang dấu trừ.\nCách nghĩ: quy tắc: số thừa số mang dấu trừ là chẵn thì tích mang dấu cộng; là lẻ thì tích mang dấu trừ. Năm là số chẵn hay lẻ?\nTự kiểm tra: không có thừa số nào bằng số không nên tích không thể bằng số không; nhân thử từng cặp để theo dõi dấu."
+    },
+    {
+     "id": "t6-q28",
+     "q": "Tính (–8) × (–25) × (–3):",
+     "options": [
+      "600",
+      "–36",
+      "–600",
+      "36"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính (–8) × (–25) × (–3).\nDấu hiệu nhận biết: 8 × 25 ra số tròn trăm; có ba thừa số âm.\nCách nghĩ: nhân (–8) × (–25) trước = ? (cùng dấu -> dương). Rồi nhân với (–3). Ba thừa số âm – số lẻ – tích mang dấu gì?\nTự kiểm tra: phần số phải bằng 8 × 25 × 3; loại các kết quả là tổng."
+    },
+    {
+     "id": "t6-q29",
+     "q": "Khẳng định nào đúng?",
+     "options": [
+      "–12 không chia hết cho 3",
+      "Số 0 là ước của mọi số nguyên",
+      "Nếu 3 là ước của 12 thì –3 cũng là ước của 12",
+      "Mỗi số nguyên chỉ có ước dương"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Câu nào đúng về ước của số nguyên.\nDấu hiệu nhận biết: số nguyên có cả ước dương và ước âm.\nCách nghĩ: thử từng câu: –12 chia 3 có ra số nguyên không? Có chia được cho số không không? 12 : (–3) ra số nguyên không? Số nguyên có ước âm không?\nTự kiểm tra: câu đúng là câu mà con không tìm được ví dụ phản bác."
+    },
+    {
+     "id": "t6-q30",
+     "q": "Tìm số nguyên x biết (x – 2) × (x + 3) = 0.",
+     "options": [
+      "x = –2 hoặc x = 3",
+      "x = 2 hoặc x = –3",
+      "x = 2",
+      "x = –3"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm x để tích hai ngoặc bằng số không.\nDấu hiệu nhận biết: A × B = 0 -> A = 0 hoặc B = 0.\nCách nghĩ: cho ngoặc thứ nhất bằng số không: x trừ 2 bằng không thì x là mấy? Cho ngoặc thứ hai bằng số không: x cộng 3 bằng không thì x là mấy? Ví dụ: (x – 1) × (x + 4) = 0 -> x = 1 hoặc x = –4.\nTự kiểm tra: thay từng giá trị x vào, một trong hai ngoặc phải bằng số không; cần lấy cả hai giá trị."
+    },
+    {
+     "id": "t6-q31",
+     "q": "Một chiếc tàu lặn mỗi phút xuống sâu thêm 6 m. Sau 5 phút kể từ mặt nước, độ cao của tàu là:",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "5 phút",
+        "segments": [
+         {
+          "size": 6,
+          "text": "6 m"
+         },
+         {
+          "size": 6,
+          "text": "6 m"
+         },
+         {
+          "size": 6,
+          "text": "6 m"
+         },
+         {
+          "size": 6,
+          "text": "6 m"
+         },
+         {
+          "size": 6,
+          "text": "6 m"
+         }
+        ],
+        "total": "? m"
+       }
+      ],
+      "caption": "Từ mặt nước, mỗi phút lặn sâu thêm 6 m"
+     },
+     "options": [
+      "–30 m",
+      "30 m",
+      "–11 m",
+      "–1 m"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Độ cao của tàu sau 5 phút.\nDấu hiệu nhận biết: \"xuống sâu\" -> mỗi phút độ cao thay đổi –6 m; mặt nước là độ cao số không.\nCách nghĩ: độ cao = (–6) × 5. Khác dấu thì tích mang dấu gì? Phần số là 6 × 5.\nTự kiểm tra: tàu ở dưới mặt nước nên độ cao phải là số âm; loại kết quả là tổng (–6) + 5."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Một số hình phẳng trong thực tiễn",
+   "theory": {
+    "intro": "Bài này giúp con nhận biết tam giác đều, hình vuông, lục giác đều, hình chữ nhật, hình thoi, hình bình hành, hình thang cân qua cạnh, góc, đường chéo và tính chu vi, diện tích của các hình đó.",
+    "sections": [
+     {
+      "heading": "1. Tam giác đều, hình vuông, lục giác đều",
+      "content": "Tam giác đều: 3 cạnh bằng nhau, 3 góc bằng nhau (mỗi góc 60°).\nHình vuông: 4 cạnh bằng nhau, 4 góc vuông, hai cạnh đối song song, hai đường chéo bằng nhau.\nLục giác đều: 6 cạnh bằng nhau, 6 góc bằng nhau (mỗi góc 120°), ba đường chéo chính bằng nhau. Lục giác đều ghép được từ 6 tam giác đều.\nVẽ tam giác đều bằng thước và compa: vẽ cạnh AB, quay hai cung tròn tâm A và tâm B bán kính AB, giao điểm là C.",
+      "figure": {
+       "type": "shape",
+       "shape": "hexagon",
+       "caption": "Lục giác đều: 6 cạnh bằng nhau, 6 góc bằng nhau"
+      },
+      "examples": [
+       "Tổ ong, mặt đá hoa thường có dạng lục giác đều.",
+       "Tam giác đều cạnh 9 cm có chu vi 9 × 3 = 27 cm."
+      ]
+     },
+     {
+      "heading": "2. Hình chữ nhật và hình thoi",
+      "content": "Hình chữ nhật: 4 góc vuông; các cạnh đối song song và bằng nhau; hai đường chéo bằng nhau.\nHình thoi: 4 cạnh bằng nhau; các cạnh đối song song; các góc đối bằng nhau; hai đường chéo vuông góc với nhau.",
+      "examples": [
+       "Mặt bàn học, quyển sách thường có dạng hình chữ nhật.",
+       "Mắt lưới của hàng rào thường có dạng hình thoi."
+      ]
+     },
+     {
+      "heading": "3. Hình bình hành và hình thang cân",
+      "content": "Hình bình hành: các cạnh đối song song và bằng nhau; các góc đối bằng nhau; hai đường chéo cắt nhau tại trung điểm của mỗi đường.\nHình thang cân: hai cạnh đáy song song; hai cạnh bên bằng nhau; hai đường chéo bằng nhau; hai góc kề một đáy bằng nhau.",
+      "examples": [
+       "Hình vuông, hình chữ nhật, hình thoi đều có các tính chất của hình bình hành.",
+       "Mặt cắt của chiếc xô, cái thang chữ A thường có dạng hình thang cân."
+      ]
+     },
+     {
+      "heading": "4. Công thức chu vi và diện tích",
+      "content": "Hình vuông cạnh a: C = 4 × a; S = a × a.\nHình chữ nhật dài a, rộng b: C = 2 × (a + b); S = a × b.\nHình thoi cạnh a, hai đường chéo m, n: C = 4 × a; S = (m × n) : 2.\nHình bình hành cạnh a, b, đáy a, chiều cao h: C = 2 × (a + b); S = a × h.\nHình thang cân hai đáy a, b, chiều cao h: S = (a + b) × h : 2; C = tổng bốn cạnh.\nChú ý: các độ dài phải cùng đơn vị.",
+      "figure": {
+       "type": "shape",
+       "shape": "rect",
+       "labels": [
+        "a",
+        "b"
+       ],
+       "caption": "Hình chữ nhật: C = 2 × (a + b); S = a × b"
+      },
+      "examples": [
+       "Hình thoi có hai đường chéo 8 cm và 6 cm: S = 8 × 6 : 2 = 24 cm².",
+       "Hình thang cân đáy 8 m, 12 m, cao 5 m: S = (8 + 12) × 5 : 2 = 50 m²."
+      ]
+     },
+     {
+      "heading": "5. Bài toán thực tế",
+      "content": "Bước 1: nhận ra hình (vuông, chữ nhật, thoi...).\nBước 2: chọn công thức chu vi (rào xung quanh, viền) hay diện tích (lát nền, sơn, trồng cỏ).\nBước 3: đổi cùng đơn vị rồi tính.",
+      "examples": [
+       "Nền nhà 6 m × 4 m lát gạch vuông cạnh 40 cm: diện tích nền 240 000 cm², mỗi viên 1 600 cm², cần 240 000 : 1 600 = 150 viên.",
+       "Rào vườn 20 m × 15 m, chừa cửa 2 m: 2 × (20 + 15) – 2 = 68 m."
+      ]
+     }
+    ],
+    "memorize": [
+     "Tam giác đều: 3 cạnh, 3 góc bằng nhau (60°). Lục giác đều: 6 cạnh, 6 góc bằng nhau (120°).",
+     "Hình chữ nhật, hình vuông, hình thang cân: hai đường chéo bằng nhau.",
+     "Hình thoi: 4 cạnh bằng nhau, hai đường chéo vuông góc.",
+     "Hình bình hành: cạnh đối song song và bằng nhau, đường chéo cắt nhau tại trung điểm mỗi đường.",
+     "S hình thoi = tích hai đường chéo chia 2; S hình bình hành = đáy × chiều cao.",
+     "S hình thang = (đáy lớn + đáy bé) × chiều cao : 2.",
+     "Rào xung quanh → chu vi; lát, sơn, trồng → diện tích."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t7-q1",
+     "q": "Tam giác đều có đặc điểm nào?",
+     "options": [
+      "Có một góc vuông",
+      "Ba cạnh bằng nhau, ba góc bằng nhau",
+      "Chỉ hai cạnh bằng nhau",
+      "Ba góc đều bằng 90°"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đặc điểm của tam giác đều.\nDấu hiệu nhận biết: chữ \"đều\" -> mọi thứ cùng loại trong hình đều giống nhau.\nCách nghĩ: tam giác có mấy cạnh, mấy góc? \"Đều\" thì các cạnh thế nào với nhau? Các góc thế nào với nhau? Tổng ba góc tam giác là 180°, vậy ba góc có thể cùng là 90° không?\nTự kiểm tra: nhìn một tam giác đều (như biển báo giao thông hình tam giác): đo thử các cạnh xem có giống nhau không."
+    },
+    {
+     "id": "t7-q2",
+     "q": "Mỗi góc của tam giác đều bằng:",
+     "options": [
+      "90°",
+      "120°",
+      "60°",
+      "45°"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số đo mỗi góc của tam giác đều.\nDấu hiệu nhận biết: tổng ba góc của một tam giác luôn là 180°; tam giác đều có ba góc bằng nhau.\nCách nghĩ: chia đều 180° cho 3 góc thì mỗi góc được bao nhiêu độ?\nTự kiểm tra: nhân số đo một góc với 3 phải ra 180°."
+    },
+    {
+     "id": "t7-q3",
+     "q": "Lục giác đều có bao nhiêu cạnh?",
+     "options": [
+      "6",
+      "5",
+      "8",
+      "4"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lục giác đều có mấy cạnh.\nDấu hiệu nhận biết: tên hình: \"tam\" = ba, \"tứ\" = bốn, \"ngũ\" = năm, \"lục\" = ?\nCách nghĩ: \"lục\" là số mấy trong tiếng Hán Việt (như \"lục bát\", \"tháng lục\")? Hình lục giác có bao nhiêu cạnh thì có bấy nhiêu đỉnh.\nTự kiểm tra: nghĩ tới tổ ong – mỗi ô là một lục giác đều; đếm thử số cạnh của một ô."
+    },
+    {
+     "id": "t7-q4",
+     "q": "Mỗi góc của lục giác đều bằng:",
+     "options": [
+      "60°",
+      "90°",
+      "100°",
+      "120°"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số đo mỗi góc của lục giác đều.\nDấu hiệu nhận biết: lục giác đều ghép từ các tam giác đều chung đỉnh ở tâm.\nCách nghĩ: mỗi góc của lục giác đều được ghép từ mấy góc của tam giác đều? Mỗi góc tam giác đều là bao nhiêu độ? Cộng lại.\nTự kiểm tra: góc của lục giác đều lớn hơn góc vuông (90°) – nhìn hình tổ ong để thấy góc \"tù\"."
+    },
+    {
+     "id": "t7-q5",
+     "q": "Lục giác đều được ghép từ bao nhiêu tam giác đều bằng nhau (chung một đỉnh ở tâm)?",
+     "options": [
+      "4",
+      "6",
+      "3",
+      "8"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lục giác đều gồm mấy tam giác đều ghép lại.\nDấu hiệu nhận biết: các tam giác chung một đỉnh ở tâm, mỗi tam giác có một cạnh là một cạnh của lục giác.\nCách nghĩ: lục giác đều có mấy cạnh? Mỗi cạnh ứng với đúng một tam giác. Hoặc: quanh tâm có 360°, mỗi góc tam giác đều là 60°, vừa đủ bao nhiêu tam giác?\nTự kiểm tra: vẽ lục giác, nối tâm với các đỉnh rồi đếm các tam giác."
+    },
+    {
+     "id": "t7-q6",
+     "q": "Hình nào có bốn cạnh bằng nhau và bốn góc vuông?",
+     "options": [
+      "Hình chữ nhật",
+      "Hình thoi",
+      "Hình vuông",
+      "Hình thang cân"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hình nào vừa có bốn cạnh bằng nhau, vừa có bốn góc vuông.\nDấu hiệu nhận biết: phải thỏa CẢ HAI điều kiện cùng lúc.\nCách nghĩ: hình chữ nhật có bốn góc vuông nhưng các cạnh có bằng nhau hết không? Hình thoi có bốn cạnh bằng nhau nhưng góc có vuông không? Hình nào có cả hai?\nTự kiểm tra: hình thang cân thường không có bốn cạnh bằng nhau – loại."
+    },
+    {
+     "id": "t7-q7",
+     "q": "Hai đường chéo của hình thoi:",
+     "options": [
+      "vuông góc với nhau",
+      "luôn bằng nhau",
+      "song song với nhau",
+      "không cắt nhau"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính chất hai đường chéo của hình thoi.\nDấu hiệu nhận biết: hình thoi có bốn cạnh bằng nhau; hai đường chéo nối các đỉnh đối diện.\nCách nghĩ: vẽ một hình thoi (như hình con diều cân đối), kẻ hai đường chéo. Chúng cắt nhau tạo thành góc như thế nào? Dùng ê ke đo thử góc đó.\nTự kiểm tra: hai đường chéo của một tứ giác luôn cắt nhau bên trong; đo hai đường chéo xem chúng có dài bằng nhau không."
+    },
+    {
+     "id": "t7-q8",
+     "q": "Hình chữ nhật có tính chất nào?",
+     "options": [
+      "Bốn cạnh bằng nhau",
+      "Hai đường chéo vuông góc",
+      "Chỉ có một góc vuông",
+      "Hai đường chéo bằng nhau"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính chất của hình chữ nhật.\nDấu hiệu nhận biết: hình chữ nhật có bốn góc vuông, hai cạnh đối bằng nhau.\nCách nghĩ: hình chữ nhật có nhất thiết bốn cạnh bằng nhau không? Có bao nhiêu góc vuông? Vẽ hai đường chéo và đo: chúng có vuông góc không? Độ dài chúng thế nào?\nTự kiểm tra: loại câu sai với một tờ giấy A4 (hình chữ nhật không vuông)."
+    },
+    {
+     "id": "t7-q9",
+     "q": "Trong hình bình hành, hai đường chéo:",
+     "options": [
+      "luôn bằng nhau",
+      "cắt nhau tại trung điểm của mỗi đường",
+      "luôn vuông góc",
+      "song song"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính chất hai đường chéo của hình bình hành.\nDấu hiệu nhận biết: hình bình hành có các cạnh đối song song và bằng nhau.\nCách nghĩ: vẽ hình bình hành \"nghiêng\", kẻ hai đường chéo. Đo từ giao điểm tới bốn đỉnh: đoạn nào bằng đoạn nào? Hai đường chéo có bằng nhau không, có vuông góc không?\nTự kiểm tra: hai đường chéo luôn cắt nhau nên không thể song song."
+    },
+    {
+     "id": "t7-q10",
+     "q": "Hình thang cân có đặc điểm nào?",
+     "options": [
+      "Bốn cạnh bằng nhau",
+      "Hai cạnh bên song song",
+      "Hai cạnh bên bằng nhau, hai đường chéo bằng nhau",
+      "Bốn góc vuông"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đặc điểm của hình thang cân.\nDấu hiệu nhận biết: hình thang có hai đáy song song; \"cân\" -> hai phía trái phải giống nhau.\nCách nghĩ: hai cạnh bên của hình thang cân dài thế nào với nhau? Hai đường chéo có liên hệ gì? Nếu hai cạnh bên cũng song song thì nó thành hình gì rồi?\nTự kiểm tra: hình thang cân thường không có bốn cạnh bằng nhau và không có bốn góc vuông."
+    },
+    {
+     "id": "t7-q11",
+     "q": "Hình nào có hai đường chéo bằng nhau?",
+     "options": [
+      "Hình thang cân",
+      "Hình thoi (không vuông)",
+      "Hình bình hành (không chữ nhật)",
+      "Tam giác đều"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hình nào có hai đường chéo dài bằng nhau.\nDấu hiệu nhận biết: nhớ tính chất đường chéo của từng hình đã học.\nCách nghĩ: hình thoi (không vuông) có đường chéo dài, đường chéo ngắn. Hình bình hành nghiêng cũng vậy. Tam giác có đường chéo không? Hình nào còn lại có tính đối xứng trái – phải?\nTự kiểm tra: vẽ từng hình ra nháp, đo hai đường chéo bằng thước."
+    },
+    {
+     "id": "t7-q12",
+     "q": "Chu vi hình vuông cạnh 7 cm là:",
+     "figure": {
+      "type": "shape",
+      "shape": "square",
+      "labels": [
+       "7 cm",
+       "7 cm",
+       "7 cm",
+       "7 cm"
+      ],
+      "caption": "Chu vi ? cm"
+     },
+     "options": [
+      "49 cm",
+      "14 cm",
+      "21 cm",
+      "28 cm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chu vi hình vuông cạnh 7 cm.\nDấu hiệu nhận biết: \"chu vi\" -> tổng độ dài các cạnh (đường bao quanh).\nCách nghĩ: hình vuông có mấy cạnh bằng nhau? Chu vi = cạnh × 4. Ví dụ: cạnh 3 cm thì chu vi 12 cm.\nTự kiểm tra: đừng nhầm với diện tích (cạnh × cạnh); đơn vị chu vi là cm, không có số mũ."
+    },
+    {
+     "id": "t7-q13",
+     "q": "Diện tích hình vuông cạnh 7 cm là:",
+     "options": [
+      "28 cm²",
+      "49 cm²",
+      "14 cm²",
+      "49 cm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Diện tích hình vuông cạnh 7 cm.\nDấu hiệu nhận biết: \"diện tích\" -> phần mặt phẳng bên trong; đơn vị có mũ 2 (cm²).\nCách nghĩ: diện tích hình vuông = cạnh × cạnh. Ví dụ: cạnh 5 cm thì diện tích 25 cm².\nTự kiểm tra: đơn vị phải là cm²; loại kết quả của cạnh × 4 (đó là chu vi)."
+    },
+    {
+     "id": "t7-q14",
+     "q": "Hình chữ nhật có chiều dài 12 cm, chiều rộng 5 cm. Chu vi là:",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "labels": [
+       "12 cm",
+       "5 cm"
+      ],
+      "caption": "Chu vi ? cm"
+     },
+     "options": [
+      "17 cm",
+      "60 cm",
+      "34 cm",
+      "24 cm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chu vi hình chữ nhật dài 12 cm, rộng 5 cm.\nDấu hiệu nhận biết: \"chu vi\" -> đi một vòng quanh hình.\nCách nghĩ: chu vi = (dài + rộng) × 2. Ví dụ: dài 6 cm, rộng 4 cm thì chu vi (6 + 4) × 2 = 20 cm.\nTự kiểm tra: cộng cả bốn cạnh: 12 + 5 + 12 + 5; loại kết quả chỉ cộng hai cạnh hoặc nhân dài × rộng."
+    },
+    {
+     "id": "t7-q15",
+     "q": "Hình chữ nhật có chiều dài 12 cm, chiều rộng 5 cm. Diện tích là:",
+     "options": [
+      "60 cm²",
+      "34 cm²",
+      "17 cm²",
+      "120 cm²"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Diện tích hình chữ nhật dài 12 cm, rộng 5 cm.\nDấu hiệu nhận biết: \"diện tích\" -> đơn vị cm².\nCách nghĩ: diện tích hình chữ nhật = dài × rộng. Ví dụ: dài 8 cm, rộng 3 cm thì diện tích 24 cm².\nTự kiểm tra: loại kết quả bằng chu vi hoặc nửa chu vi; kiểm tra 12 × 5 bằng phép cộng 12 năm lần."
+    },
+    {
+     "id": "t7-q16",
+     "q": "Hình thoi có hai đường chéo dài 8 cm và 6 cm. Diện tích hình thoi là:",
+     "options": [
+      "48 cm²",
+      "14 cm²",
+      "28 cm²",
+      "24 cm²"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Diện tích hình thoi khi biết hai đường chéo.\nDấu hiệu nhận biết: hình thoi + hai đường chéo -> công thức có chia 2.\nCách nghĩ: S = (đường chéo thứ nhất × đường chéo thứ hai) : 2. Ví dụ: hai đường chéo 4 cm và 10 cm thì S = 40 : 2 = 20 cm².\nTự kiểm tra: nếu con quên chia 2 sẽ ra gấp đôi kết quả đúng; loại kết quả là tổng hai đường chéo."
+    },
+    {
+     "id": "t7-q17",
+     "q": "Hình thoi có cạnh 5 cm. Chu vi hình thoi là:",
+     "options": [
+      "25 cm",
+      "20 cm",
+      "10 cm",
+      "15 cm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chu vi hình thoi cạnh 5 cm.\nDấu hiệu nhận biết: hình thoi có bốn cạnh bằng nhau.\nCách nghĩ: chu vi = cạnh × 4 (giống hình vuông). Ví dụ: hình thoi cạnh 3 cm có chu vi 12 cm.\nTự kiểm tra: loại kết quả của 5 × 5 (đó không phải chu vi)."
+    },
+    {
+     "id": "t7-q18",
+     "q": "Hình bình hành có độ dài đáy 10 cm, chiều cao tương ứng 6 cm. Diện tích là:",
+     "figure": {
+      "type": "shape",
+      "shape": "parallelogram",
+      "labels": [
+       "10 cm"
+      ],
+      "caption": "Đáy 10 cm, chiều cao 6 cm. Diện tích ? cm²"
+     },
+     "options": [
+      "30 cm²",
+      "32 cm²",
+      "60 cm²",
+      "16 cm²"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Diện tích hình bình hành.\nDấu hiệu nhận biết: biết đáy và chiều cao tương ứng.\nCách nghĩ: S = đáy × chiều cao (không chia 2, khác với tam giác). Ví dụ: đáy 7 cm, cao 4 cm thì S = 28 cm².\nTự kiểm tra: loại kết quả chia 2 (đó là công thức tam giác) và kết quả là chu vi."
+    },
+    {
+     "id": "t7-q19",
+     "q": "Hình bình hành có hai cạnh kề dài 10 cm và 7 cm. Chu vi là:",
+     "figure": {
+      "type": "shape",
+      "shape": "parallelogram",
+      "labels": [
+       "10 cm",
+       "7 cm"
+      ],
+      "caption": "Chu vi ? cm"
+     },
+     "options": [
+      "34 cm",
+      "17 cm",
+      "70 cm",
+      "27 cm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chu vi hình bình hành khi biết hai cạnh kề.\nDấu hiệu nhận biết: hình bình hành có hai cặp cạnh đối bằng nhau.\nCách nghĩ: chu vi = (cạnh này + cạnh kề) × 2. Ví dụ: hai cạnh kề 6 cm và 4 cm thì chu vi 20 cm.\nTự kiểm tra: cộng đủ bốn cạnh: 10 + 7 + 10 + 7; loại kết quả nhân hai cạnh."
+    },
+    {
+     "id": "t7-q20",
+     "q": "Hình thang cân có hai đáy 8 m và 12 m, chiều cao 5 m. Diện tích là:",
+     "figure": {
+      "type": "shape",
+      "shape": "trapezoid",
+      "labels": [
+       "12 m",
+       "",
+       "8 m"
+      ],
+      "caption": "Hai đáy 8 m và 12 m, chiều cao 5 m. Diện tích ? m²"
+     },
+     "options": [
+      "100 m²",
+      "25 m²",
+      "480 m²",
+      "50 m²"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Diện tích hình thang cân.\nDấu hiệu nhận biết: biết hai đáy và chiều cao.\nCách nghĩ: S = (đáy lớn + đáy bé) × chiều cao : 2. Ví dụ: hai đáy 4 m và 6 m, cao 3 m thì S = 10 × 3 : 2 = 15 m².\nTự kiểm tra: nhớ chia 2 – quên chia sẽ ra gấp đôi; đơn vị là m²."
+    },
+    {
+     "id": "t7-q21",
+     "q": "Lục giác đều có cạnh 4 cm. Chu vi là:",
+     "figure": {
+      "type": "shape",
+      "shape": "hexagon",
+      "labels": [
+       "4 cm",
+       "4 cm",
+       "4 cm",
+       "4 cm",
+       "4 cm",
+       "4 cm"
+      ],
+      "caption": "Chu vi ? cm"
+     },
+     "options": [
+      "16 cm",
+      "24 cm",
+      "20 cm",
+      "12 cm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chu vi lục giác đều cạnh 4 cm.\nDấu hiệu nhận biết: lục giác đều có sáu cạnh bằng nhau.\nCách nghĩ: chu vi = cạnh × số cạnh. Ví dụ: lục giác đều cạnh 2 cm có chu vi 2 × 6 = 12 cm.\nTự kiểm tra: đếm lại số cạnh của lục giác; đừng nhân với 4 như hình vuông."
+    },
+    {
+     "id": "t7-q22",
+     "q": "Tam giác đều có cạnh 9 cm. Chu vi là:",
+     "figure": {
+      "type": "shape",
+      "shape": "triangle",
+      "labels": [
+       "9 cm",
+       "9 cm",
+       "9 cm"
+      ],
+      "caption": "Chu vi ? cm"
+     },
+     "options": [
+      "18 cm",
+      "36 cm",
+      "27 cm",
+      "81 cm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chu vi tam giác đều cạnh 9 cm.\nDấu hiệu nhận biết: tam giác đều có ba cạnh bằng nhau.\nCách nghĩ: chu vi = cạnh × 3. Ví dụ: tam giác đều cạnh 5 cm có chu vi 15 cm.\nTự kiểm tra: cộng ba cạnh 9 + 9 + 9; loại kết quả nhân 2, nhân 4 hay 9 × 9."
+    },
+    {
+     "id": "t7-q23",
+     "q": "Một hình vuông có chu vi 36 cm. Diện tích hình vuông đó là:",
+     "figure": {
+      "type": "shape",
+      "shape": "square",
+      "labels": [
+       "?"
+      ],
+      "caption": "Chu vi 36 cm. Diện tích ? cm²"
+     },
+     "options": [
+      "81 cm²",
+      "36 cm²",
+      "144 cm²",
+      "9 cm²"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Diện tích hình vuông khi biết chu vi 36 cm.\nDấu hiệu nhận biết: hai bước: từ chu vi tìm cạnh, rồi từ cạnh tìm diện tích.\nCách nghĩ: cạnh = chu vi : 4 = ? Diện tích = cạnh × cạnh. Ví dụ: chu vi 20 cm -> cạnh 5 cm -> diện tích 25 cm².\nTự kiểm tra: tính lại chu vi từ cạnh con tìm được phải ra 36 cm."
+    },
+    {
+     "id": "t7-q24",
+     "q": "Hình chữ nhật có diện tích 96 cm², chiều dài 12 cm. Chu vi hình chữ nhật là:",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "labels": [
+       "12 cm",
+       "?"
+      ],
+      "caption": "Diện tích 96 cm². Chu vi ? cm"
+     },
+     "options": [
+      "20 cm",
+      "48 cm",
+      "36 cm",
+      "40 cm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chu vi hình chữ nhật biết diện tích và chiều dài.\nDấu hiệu nhận biết: hai bước: tìm chiều rộng từ diện tích, rồi tính chu vi.\nCách nghĩ: chiều rộng = diện tích : chiều dài = 96 : 12 = ? Rồi chu vi = (dài + rộng) × 2. Ví dụ: S = 24 cm², dài 6 cm -> rộng 4 cm -> chu vi 20 cm.\nTự kiểm tra: kiểm lại: dài × rộng phải ra 96."
+    },
+    {
+     "id": "t7-q25",
+     "q": "Hình thoi có diện tích 30 cm², một đường chéo dài 10 cm. Đường chéo còn lại dài:",
+     "options": [
+      "3 cm",
+      "6 cm",
+      "20 cm",
+      "15 cm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm đường chéo còn lại của hình thoi.\nDấu hiệu nhận biết: biết diện tích và một đường chéo -> làm ngược công thức.\nCách nghĩ: S = d₁ × d₂ : 2 nên d₁ × d₂ = S × 2. Vậy d₂ = (S × 2) : d₁. Ví dụ: S = 20 cm², d₁ = 8 cm -> d₂ = 40 : 8 = 5 cm.\nTự kiểm tra: thay lại: 10 × d₂ : 2 phải bằng 30."
+    },
+    {
+     "id": "t7-q26",
+     "q": "Một mảnh vườn hình chữ nhật dài 20 m, rộng 15 m. Người ta rào xung quanh, chừa một cửa ra vào rộng 2 m. Hàng rào dài:",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "labels": [
+       "20 m",
+       "15 m"
+      ],
+      "caption": "Rào xung quanh, chừa cửa rộng 2 m. Hàng rào dài ? m"
+     },
+     "options": [
+      "70 m",
+      "72 m",
+      "68 m",
+      "300 m"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Độ dài hàng rào quanh vườn, có chừa cửa.\nDấu hiệu nhận biết: \"rào xung quanh\" -> chu vi; \"chừa cửa\" -> bớt đi phần cửa.\nCách nghĩ: chu vi vườn = (dài + rộng) × 2 = ? Rồi bớt đi độ rộng cửa. Ví dụ: vườn chu vi 40 m, cửa 3 m thì rào dài 37 m.\nTự kiểm tra: hàng rào phải ngắn hơn chu vi; loại kết quả là diện tích (dài × rộng)."
+    },
+    {
+     "id": "t7-q27",
+     "q": "Nền nhà hình chữ nhật 6 m × 4 m được lát bằng gạch hình vuông cạnh 40 cm. Cần bao nhiêu viên gạch (không kể mạch vữa)?",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "labels": [
+       "6 m",
+       "4 m"
+      ],
+      "caption": "Lát gạch hình vuông cạnh 40 cm. Cần ? viên"
+     },
+     "options": [
+      "150 viên",
+      "60 viên",
+      "1 500 viên",
+      "15 viên"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số viên gạch để lát nền.\nDấu hiệu nhận biết: đơn vị khác nhau (m và cm) -> đổi về cùng đơn vị trước.\nCách nghĩ: đổi 6 m, 4 m ra cm. Một hàng dọc chiều dài xếp được mấy viên (chiều dài : 40)? Theo chiều rộng xếp được mấy hàng? Nhân lại. Hoặc: diện tích nền : diện tích một viên.\nTự kiểm tra: nhân số viên với diện tích một viên (cm²) phải bằng diện tích nền đổi ra cm²."
+    },
+    {
+     "id": "t7-q28",
+     "q": "Một tấm bìa hình thang cân có đáy lớn 14 cm, đáy bé 6 cm, cạnh bên 5 cm. Chu vi tấm bìa là:",
+     "figure": {
+      "type": "shape",
+      "shape": "trapezoid",
+      "labels": [
+       "14 cm",
+       "5 cm",
+       "6 cm",
+       "5 cm"
+      ],
+      "caption": "Chu vi ? cm"
+     },
+     "options": [
+      "25 cm",
+      "20 cm",
+      "35 cm",
+      "30 cm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chu vi tấm bìa hình thang cân.\nDấu hiệu nhận biết: chu vi -> cộng tất cả các cạnh; hình thang cân có hai cạnh bên bằng nhau.\nCách nghĩ: chu vi = đáy lớn + đáy bé + cạnh bên + cạnh bên. Có mấy cạnh bên dài 5 cm?\nTự kiểm tra: đếm đủ 4 cạnh – loại kết quả chỉ cộng 3 cạnh."
+    },
+    {
+     "id": "t7-q29",
+     "q": "Hình nào có bốn cạnh bằng nhau nhưng các góc có thể không vuông?",
+     "options": [
+      "Hình chữ nhật",
+      "Hình thoi",
+      "Hình thang cân",
+      "Tam giác đều"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hình có bốn cạnh bằng nhau nhưng góc có thể không vuông.\nDấu hiệu nhận biết: bốn cạnh bằng nhau là đặc điểm của hai hình đã học; một hình buộc phải có góc vuông.\nCách nghĩ: hình nào có bốn cạnh bằng nhau? Trong đó, hình nào luôn có bốn góc vuông, hình nào có thể \"nghiêng\" đi? Tam giác có bốn cạnh không?\nTự kiểm tra: hình chữ nhật và hình thang cân thường không có bốn cạnh bằng nhau – loại."
+    },
+    {
+     "id": "t7-q30",
+     "q": "Một hình bình hành có diện tích 72 cm², độ dài đáy 9 cm. Chiều cao tương ứng là:",
+     "figure": {
+      "type": "shape",
+      "shape": "parallelogram",
+      "labels": [
+       "9 cm"
+      ],
+      "caption": "Diện tích 72 cm², đáy 9 cm. Chiều cao ? cm"
+     },
+     "options": [
+      "16 cm",
+      "63 cm",
+      "8 cm",
+      "81 cm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chiều cao hình bình hành khi biết diện tích và đáy.\nDấu hiệu nhận biết: làm ngược công thức S = đáy × chiều cao.\nCách nghĩ: chiều cao = diện tích : đáy = 72 : 9. Bảng nhân 9: 9 nhân mấy bằng 72? Ví dụ: S = 35 cm², đáy 7 cm thì chiều cao 5 cm.\nTự kiểm tra: lấy đáy × chiều cao con tìm được, phải ra 72."
+    },
+    {
+     "id": "t7-q31",
+     "q": "Bác An muốn sơn một bức tường hình chữ nhật dài 5 m, cao 3 m, trừ một cửa sổ hình vuông cạnh 1 m. Diện tích cần sơn là:",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "labels": [
+       "5 m",
+       "3 m"
+      ],
+      "caption": "Tường 5 m × 3 m, trừ cửa sổ vuông cạnh 1 m. Diện tích cần sơn ? m²"
+     },
+     "options": [
+      "14 m²",
+      "15 m²",
+      "16 m²",
+      "11 m²"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Diện tích tường cần sơn (trừ cửa sổ).\nDấu hiệu nhận biết: \"trừ một cửa sổ\" -> lấy diện tích lớn bớt diện tích nhỏ.\nCách nghĩ: diện tích tường = dài × cao = ? Diện tích cửa sổ = cạnh × cạnh = ? Lấy hai kết quả trừ nhau.\nTự kiểm tra: diện tích cần sơn phải nhỏ hơn diện tích cả bức tường một chút."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "title": "Tính đối xứng của hình phẳng",
+   "theory": {
+    "intro": "Bài này giúp con nhận biết hình có trục đối xứng, hình có tâm đối xứng, tìm trục và tâm đối xứng của các hình đã học, thấy vẻ đẹp đối xứng trong tự nhiên, nghệ thuật, kiến trúc và ôn lại kiến thức trọng tâm cuối học kỳ 1.",
+    "sections": [
+     {
+      "heading": "1. Hình có trục đối xứng",
+      "content": "Một hình có trục đối xứng nếu có một đường thẳng d chia hình thành hai phần mà khi gấp theo d thì hai phần chồng khít lên nhau. Đường thẳng d gọi là trục đối xứng.\nMột hình có thể có 0, 1, nhiều hoặc vô số trục đối xứng.\nCách kiểm tra: gấp giấy, hoặc tưởng tượng đặt gương dọc theo đường thẳng.",
+      "examples": [
+       "Chữ A có một trục đối xứng thẳng đứng; chữ H có hai trục (dọc và ngang).",
+       "Con bướm, chiếc lá có trục đối xứng ở giữa."
+      ]
+     },
+     {
+      "heading": "2. Trục đối xứng của các hình đã học",
+      "content": "Tam giác đều: 3 trục đối xứng.\nHình vuông: 4 trục (2 đường chéo và 2 đường nối trung điểm các cạnh đối).\nHình chữ nhật: 2 trục (đường nối trung điểm các cạnh đối).\nHình thoi: 2 trục (hai đường chéo).\nHình thang cân: 1 trục (đường nối trung điểm hai đáy).\nLục giác đều: 6 trục. Hình tròn: vô số trục (mọi đường thẳng qua tâm).\nHình bình hành (không phải chữ nhật, không phải thoi): không có trục đối xứng.",
+      "figure": {
+       "type": "shape",
+       "shape": "square",
+       "caption": "Hình vuông có 4 trục đối xứng: 2 đường chéo và 2 đường nối trung điểm các cạnh đối"
+      },
+      "examples": [
+       "Đường chéo của hình chữ nhật (không vuông) KHÔNG phải trục đối xứng.",
+       "Hình vuông có nhiều trục đối xứng hơn hình chữ nhật: 4 so với 2."
+      ]
+     },
+     {
+      "heading": "3. Hình có tâm đối xứng",
+      "content": "Một hình có tâm đối xứng O nếu khi quay hình nửa vòng (180°) quanh điểm O thì hình trùng với chính nó.\nCác hình có tâm đối xứng: đoạn thẳng (tâm là trung điểm), hình tròn (tâm hình tròn), hình bình hành, hình chữ nhật, hình thoi, hình vuông (tâm là giao điểm hai đường chéo), lục giác đều (tâm là giao điểm các đường chéo chính).\nCác hình không có tâm đối xứng: tam giác đều, hình thang cân.",
+      "figure": {
+       "type": "shape",
+       "shape": "parallelogram",
+       "caption": "Hình bình hành có tâm đối xứng là giao điểm hai đường chéo"
+      },
+      "examples": [
+       "Chữ N, chữ S, chữ Z có tâm đối xứng nhưng không có trục đối xứng.",
+       "Chữ H, chữ O, chữ X vừa có trục đối xứng, vừa có tâm đối xứng."
+      ]
+     },
+     {
+      "heading": "4. Đối xứng trong tự nhiên và cuộc sống",
+      "content": "Trong tự nhiên: cánh bướm, lá cây, bông hoa, bông tuyết, sao biển đều có tính đối xứng.\nTrong nghệ thuật và kiến trúc: đình chùa, cổng làng, hoa văn gạch lát, logo, biển báo thường được thiết kế đối xứng để cân đối, đẹp mắt.\nPhân biệt: trục đối xứng là một đường thẳng (gấp đôi); tâm đối xứng là một điểm (quay nửa vòng).",
+      "examples": [
+       "Sao biển 5 cánh có 5 trục đối xứng nhưng không có tâm đối xứng.",
+       "Bông tuyết 6 cánh vừa có trục đối xứng, vừa có tâm đối xứng."
+      ]
+     },
+     {
+      "heading": "5. Ôn tập nhanh cuối học kỳ 1",
+      "content": "Số tự nhiên: thứ tự thực hiện phép tính (luỹ thừa → nhân chia → cộng trừ), aᵐ × aⁿ = aᵐ⁺ⁿ.\nChia hết: dấu hiệu chia hết cho 2, 3, 5, 9; ƯCLN lấy thừa số chung số mũ nhỏ nhất, BCNN lấy chung và riêng số mũ lớn nhất.\nSố nguyên: cùng dấu cộng giữ dấu; khác dấu lấy lớn trừ nhỏ; nhân chia cùng dấu ra dương, khác dấu ra âm.\nHình học: nhớ công thức chu vi, diện tích và các tính chất đối xứng.",
+      "examples": [
+       "ƯCLN(18, 30) = 6; BCNN(18, 30) = 90.",
+       "(–3) × (–4) + (–5) = 12 + (–5) = 7."
+      ]
+     }
+    ],
+    "memorize": [
+     "Trục đối xứng: gấp theo đường thẳng, hai nửa trùng khít.",
+     "Tâm đối xứng: quay nửa vòng quanh điểm, hình trùng chính nó.",
+     "Số trục: tam giác đều 3, hình vuông 4, hình chữ nhật 2, hình thoi 2, thang cân 1, lục giác đều 6, hình tròn vô số.",
+     "Có tâm đối xứng: hình bình hành, chữ nhật, thoi, vuông, lục giác đều, hình tròn, đoạn thẳng.",
+     "Tam giác đều và hình thang cân không có tâm đối xứng.",
+     "Hình bình hành thường có tâm đối xứng nhưng không có trục đối xứng.",
+     "Tâm đối xứng của hình bình hành (chữ nhật, thoi, vuông) là giao điểm hai đường chéo."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t8-q1",
+     "q": "Một hình có trục đối xứng d nếu:",
+     "options": [
+      "quay hình nửa vòng quanh d thì trùng chính nó",
+      "gấp hình theo d thì hai phần chồng khít lên nhau",
+      "d chia hình thành hai phần bất kì",
+      "d đi qua một đỉnh của hình"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Khi nào đường thẳng d là trục đối xứng của một hình.\nDấu hiệu nhận biết: \"trục\" đối xứng gắn với việc GẤP hình; \"tâm\" đối xứng gắn với việc QUAY hình.\nCách nghĩ: nhớ lại hoạt động cắt hình trái tim: con gấp đôi tờ giấy rồi cắt, mở ra thì nếp gấp là gì? Hai nửa hai bên nếp gấp như thế nào với nhau?\nTự kiểm tra: một đường chia hình thành hai phần \"bất kì\" chưa chắc đã là trục; câu nói về \"quay\" là của tâm đối xứng."
+    },
+    {
+     "id": "t8-q2",
+     "q": "Một hình có tâm đối xứng O nếu:",
+     "options": [
+      "gấp đôi qua O thì hai nửa trùng nhau",
+      "O là một đỉnh của hình",
+      "quay hình nửa vòng quanh O thì hình trùng với chính nó",
+      "O nằm ngoài hình"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Khi nào điểm O là tâm đối xứng của một hình.\nDấu hiệu nhận biết: \"tâm\" đối xứng gắn với việc QUAY hình quanh một điểm; \"trục\" gắn với GẤP.\nCách nghĩ: thử với hình chữ nhật và điểm giữa của nó: nếu con xoay tờ giấy quanh điểm đó một nửa vòng (180°) thì hình mới có trùng hình cũ không?\nTự kiểm tra: câu nói về \"gấp\" là của trục đối xứng; tâm đối xứng nằm bên trong hình, thường không phải một đỉnh."
+    },
+    {
+     "id": "t8-q3",
+     "q": "Tam giác đều có bao nhiêu trục đối xứng?",
+     "figure": {
+      "type": "shape",
+      "shape": "triangle",
+      "caption": "Tam giác đều"
+     },
+     "options": [
+      "3",
+      "1",
+      "0",
+      "6"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm trục đối xứng của tam giác đều.\nDấu hiệu nhận biết: tam giác đều – các cạnh và các góc đều bằng nhau, nên mỗi đỉnh \"giống hệt\" nhau.\nCách nghĩ: một trục đối xứng đi qua một đỉnh và trung điểm cạnh đối diện. Tam giác đều có mấy đỉnh? Mỗi đỉnh cho mấy trục như vậy?\nTự kiểm tra: cắt một tam giác đều bằng giấy, gấp thử theo từng cách sao cho hai nửa chồng khít, rồi đếm số nếp gấp."
+    },
+    {
+     "id": "t8-q4",
+     "q": "Hình vuông có bao nhiêu trục đối xứng?",
+     "figure": {
+      "type": "shape",
+      "shape": "square",
+      "caption": "Hình vuông"
+     },
+     "options": [
+      "2",
+      "1",
+      "8",
+      "4"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đếm trục đối xứng của hình vuông.\nDấu hiệu nhận biết: hình vuông vừa là hình chữ nhật, vừa là hình thoi.\nCách nghĩ: có bao nhiêu đường nối trung điểm hai cạnh đối diện (gấp ngang, gấp dọc)? Có bao nhiêu đường chéo (gấp chéo)? Cộng lại.\nTự kiểm tra: cắt hình vuông bằng giấy, gấp thử ngang, dọc, chéo; đếm số nếp gấp làm hai nửa chồng khít."
+    },
+    {
+     "id": "t8-q5",
+     "q": "Hình chữ nhật (không phải hình vuông) có bao nhiêu trục đối xứng?",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "caption": "Hình chữ nhật (không phải hình vuông)"
+     },
+     "options": [
+      "4",
+      "2",
+      "1",
+      "0"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đếm trục đối xứng của hình chữ nhật (không vuông).\nDấu hiệu nhận biết: hình chữ nhật dài hơn rộng.\nCách nghĩ: gấp ngang (nối trung điểm hai cạnh dài) có chồng khít không? Gấp dọc thì sao? Gấp theo đường chéo thì hai nửa có chồng khít không?\nTự kiểm tra: lấy một tờ giấy A4 gấp thử theo đường chéo – con sẽ thấy hai góc bị lòi ra."
+    },
+    {
+     "id": "t8-q6",
+     "q": "Trục đối xứng của hình thoi là:",
+     "figure": {
+      "type": "shape",
+      "shape": "rhombus",
+      "caption": "Hình thoi"
+     },
+     "options": [
+      "các cạnh của hình thoi",
+      "đường nối trung điểm hai cạnh đối",
+      "hai đường chéo",
+      "không có trục"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đường nào là trục đối xứng của hình thoi.\nDấu hiệu nhận biết: hình thoi có bốn cạnh bằng nhau, giống hình con diều cân đối.\nCách nghĩ: thử gấp hình thoi bằng giấy: gấp sao cho đỉnh này chồng lên đỉnh đối diện, nếp gấp đi qua những điểm nào? Gấp theo đường nối trung điểm hai cạnh đối có chồng khít không?\nTự kiểm tra: cạnh của hình nằm ở mép ngoài nên không thể chia hình thành hai nửa – loại."
+    },
+    {
+     "id": "t8-q7",
+     "q": "Hình thang cân có bao nhiêu trục đối xứng?",
+     "figure": {
+      "type": "shape",
+      "shape": "trapezoid",
+      "caption": "Hình thang cân"
+     },
+     "options": [
+      "1",
+      "2",
+      "0",
+      "4"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm trục đối xứng của hình thang cân.\nDấu hiệu nhận biết: \"cân\" -> hai cạnh bên bằng nhau, hình cân đối trái – phải.\nCách nghĩ: đường nào nối trung điểm hai đáy? Gấp theo đường đó có chồng khít không? Có đường gấp nằm ngang hay đường chéo nào làm chồng khít được không (đáy trên ngắn hơn đáy dưới)?\nTự kiểm tra: vẽ hình thang cân ra giấy, cắt ra và gấp thử từng cách."
+    },
+    {
+     "id": "t8-q8",
+     "q": "Lục giác đều có bao nhiêu trục đối xứng?",
+     "figure": {
+      "type": "shape",
+      "shape": "hexagon",
+      "caption": "Lục giác đều"
+     },
+     "options": [
+      "3",
+      "12",
+      "2",
+      "6"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đếm trục đối xứng của lục giác đều.\nDấu hiệu nhận biết: hai loại trục: nối hai đỉnh đối diện, và nối trung điểm hai cạnh đối diện.\nCách nghĩ: lục giác đều có mấy cặp đỉnh đối diện? Có mấy cặp cạnh đối diện? Mỗi cặp cho một trục. Cộng lại. (Cách đếm giống hình vuông: 2 loại trục.)\nTự kiểm tra: đếm trên hình vẽ, cẩn thận đừng đếm một trục hai lần."
+    },
+    {
+     "id": "t8-q9",
+     "q": "Hình tròn có bao nhiêu trục đối xứng?",
+     "figure": {
+      "type": "shape",
+      "shape": "circle",
+      "caption": "Hình tròn"
+     },
+     "options": [
+      "1",
+      "Vô số",
+      "2",
+      "4"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hình tròn có bao nhiêu trục đối xứng.\nDấu hiệu nhận biết: hình tròn không có đỉnh, không có góc, đều đặn theo mọi hướng.\nCách nghĩ: mọi đường thẳng đi qua tâm (đường kính) đều chia hình tròn thành hai nửa chồng khít. Con có thể vẽ được bao nhiêu đường kính?\nTự kiểm tra: gấp một tờ giấy tròn theo đường kính bất kì – thử xoay một chút rồi gấp lại, có còn chồng khít không?"
+    },
+    {
+     "id": "t8-q10",
+     "q": "Hình nào KHÔNG có trục đối xứng?",
+     "options": [
+      "Hình chữ nhật",
+      "Hình thang cân",
+      "Hình bình hành (không phải chữ nhật, không phải thoi)",
+      "Tam giác đều"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hình nào KHÔNG gấp được để hai nửa chồng khít.\nDấu hiệu nhận biết: chú ý chữ \"KHÔNG\"; hình \"nghiêng\" thường không có trục đối xứng.\nCách nghĩ: với từng hình, tìm thử một nếp gấp làm hai nửa chồng khít. Hình chữ nhật, hình thang cân, tam giác đều – con tìm được nếp gấp không? Hình bình hành nghiêng thì sao?\nTự kiểm tra: cắt hình bình hành nghiêng bằng giấy và gấp thử theo đường chéo, đường giữa – có chồng khít không?"
+    },
+    {
+     "id": "t8-q11",
+     "q": "Hình nào KHÔNG có tâm đối xứng?",
+     "options": [
+      "Tam giác đều",
+      "Hình vuông",
+      "Hình thoi",
+      "Hình tròn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hình nào KHÔNG có tâm đối xứng.\nDấu hiệu nhận biết: có tâm đối xứng = quay nửa vòng (180°) quanh tâm thì trùng chính nó.\nCách nghĩ: quay hình vuông, hình thoi, hình tròn nửa vòng quanh điểm giữa – có trùng không? Hình nào có một đỉnh chỉ lên, quay nửa vòng lại chỉ xuống?\nTự kiểm tra: hình có số đỉnh lẻ thường không có tâm đối xứng – nghĩ xem hình nào có số đỉnh lẻ."
+    },
+    {
+     "id": "t8-q12",
+     "q": "Tâm đối xứng của hình bình hành là:",
+     "figure": {
+      "type": "shape",
+      "shape": "parallelogram",
+      "caption": "Hình bình hành"
+     },
+     "options": [
+      "một đỉnh của hình",
+      "trung điểm một cạnh",
+      "giao điểm hai đường chéo",
+      "điểm bất kì trong hình"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tâm đối xứng của hình bình hành nằm ở đâu.\nDấu hiệu nhận biết: tâm đối xứng nằm chính giữa hình.\nCách nghĩ: nhớ lại tính chất: hai đường chéo của hình bình hành cắt nhau tại trung điểm mỗi đường. Điểm nào nằm \"chính giữa\" và cách đều các đỉnh đối diện?\nTự kiểm tra: quay hình nửa vòng quanh điểm con chọn – mỗi đỉnh phải về đúng chỗ đỉnh đối diện."
+    },
+    {
+     "id": "t8-q13",
+     "q": "Tâm đối xứng của đoạn thẳng AB là:",
+     "options": [
+      "điểm A",
+      "trung điểm của AB",
+      "điểm B",
+      "một điểm nằm ngoài AB"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tâm đối xứng của một đoạn thẳng AB.\nDấu hiệu nhận biết: quay đoạn thẳng nửa vòng thì A phải về chỗ B và B về chỗ A.\nCách nghĩ: điểm quay phải cách A và cách B bao xa so với nhau? Điểm như vậy nằm ở đâu trên đoạn AB?\nTự kiểm tra: nếu quay quanh điểm A thì B có chạy về đúng chỗ A không? Thử tưởng tượng."
+    },
+    {
+     "id": "t8-q14",
+     "q": "Hình nào vừa có trục đối xứng vừa có tâm đối xứng?",
+     "options": [
+      "Tam giác đều",
+      "Hình thang cân",
+      "Hình bình hành thường",
+      "Hình chữ nhật"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hình nào có CẢ trục đối xứng LẪN tâm đối xứng.\nDấu hiệu nhận biết: phải thỏa hai điều kiện cùng lúc.\nCách nghĩ: với từng hình, hỏi hai câu: gấp được cho chồng khít không? Quay nửa vòng có trùng không? Tam giác đều quay nửa vòng thì sao? Hình thang cân quay nửa vòng thì sao? Hình bình hành thường gấp được không?\nTự kiểm tra: hình đúng phải trả lời \"có\" cho cả hai câu hỏi."
+    },
+    {
+     "id": "t8-q15",
+     "q": "Hình nào có tâm đối xứng nhưng không có trục đối xứng?",
+     "options": [
+      "Hình bình hành (không phải chữ nhật, không phải thoi)",
+      "Hình vuông",
+      "Hình thang cân",
+      "Tam giác đều"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hình có tâm đối xứng nhưng KHÔNG có trục đối xứng.\nDấu hiệu nhận biết: quay nửa vòng thì trùng, nhưng gấp kiểu nào cũng không chồng khít.\nCách nghĩ: hình vuông có trục không? Hình thang cân, tam giác đều có tâm không? Hình nào \"nghiêng\" nhưng quay nửa vòng lại trùng chính nó?\nTự kiểm tra: kiểm tra hai điều kiện với hình con chọn: có tâm – đúng; không có trục – đúng."
+    },
+    {
+     "id": "t8-q16",
+     "q": "Chữ cái in hoa nào có trục đối xứng thẳng đứng?",
+     "options": [
+      "N",
+      "S",
+      "A",
+      "Z"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chữ in hoa nào gấp theo đường dọc ở giữa thì hai nửa chồng khít.\nDấu hiệu nhận biết: trục đối xứng thẳng đứng -> nửa trái là \"ảnh trong gương\" của nửa phải.\nCách nghĩ: viết từng chữ ra, kẻ một đường dọc ở giữa. Hai nửa có giống nhau như soi gương không? Các chữ \"ngoằn ngoèo\" hay chéo một bên thường không đối xứng dọc.\nTự kiểm tra: đặt chữ trước gương: chữ nào trong gương trông y như cũ?"
+    },
+    {
+     "id": "t8-q17",
+     "q": "Chữ cái in hoa nào có tâm đối xứng nhưng không có trục đối xứng?",
+     "options": [
+      "N",
+      "A",
+      "M",
+      "T"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chữ nào quay nửa vòng thì trùng chính nó, nhưng gấp kiểu nào cũng không chồng khít.\nDấu hiệu nhận biết: có tâm (quay 180°) nhưng không có trục (gấp).\nCách nghĩ: viết từng chữ ra giấy, xoay tờ giấy ngược đầu – chữ nào vẫn đọc như cũ? Trong các chữ đó, chữ nào gấp dọc hay gấp ngang đều không khít?\nTự kiểm tra: chữ có trục dọc (như chữ giống \"ảnh gương\") thì không thỏa \"không có trục\" – loại."
+    },
+    {
+     "id": "t8-q18",
+     "q": "Chữ cái in hoa nào vừa có trục đối xứng vừa có tâm đối xứng?",
+     "options": [
+      "E",
+      "H",
+      "K",
+      "Z"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chữ nào vừa gấp được (có trục) vừa quay nửa vòng trùng nhau (có tâm).\nDấu hiệu nhận biết: cần cả hai tính chất.\nCách nghĩ: thử từng chữ: gấp dọc hoặc ngang có khít không? Xoay ngược đầu tờ giấy có còn đọc như cũ không? Chữ nào được \"có\" cả hai lần?\nTự kiểm tra: chữ chỉ có trục ngang mà xoay ngược đầu bị lộn thì loại; chữ chỉ có tâm mà gấp không khít thì cũng loại."
+    },
+    {
+     "id": "t8-q19",
+     "q": "Chữ cái in hoa E có bao nhiêu trục đối xứng?",
+     "options": [
+      "0",
+      "2",
+      "1",
+      "4"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đếm trục đối xứng của chữ E in hoa.\nDấu hiệu nhận biết: chữ E có ba nét ngang quay về cùng một phía.\nCách nghĩ: gấp chữ E theo đường dọc – hai nửa có giống nhau không? Gấp theo đường ngang ở giữa – nửa trên và nửa dưới có chồng khít không?\nTự kiểm tra: viết chữ E thật to ra giấy, cắt ra và gấp thử."
+    },
+    {
+     "id": "t8-q20",
+     "q": "Trong tự nhiên, hình ảnh nào có trục đối xứng rõ nhất?",
+     "options": [
+      "Một hòn đá vỡ",
+      "Đám mây",
+      "Vết mực loang",
+      "Con bướm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hình ảnh tự nhiên nào cân đối hai bên rõ nhất.\nDấu hiệu nhận biết: trục đối xứng -> hai nửa giống nhau như soi gương.\nCách nghĩ: hình nào có hai bên trái – phải gần như giống hệt nhau? Hòn đá vỡ, đám mây, vết mực loang có hình dạng đều đặn không?\nTự kiểm tra: tưởng tượng kẻ một đường ở giữa mỗi hình ảnh: hai bên có giống nhau không?"
+    },
+    {
+     "id": "t8-q21",
+     "q": "Sao biển 5 cánh đều nhau có bao nhiêu trục đối xứng?",
+     "options": [
+      "1",
+      "5",
+      "10",
+      "0"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Sao biển có năm cánh đều nhau có bao nhiêu trục đối xứng.\nDấu hiệu nhận biết: mỗi cánh giống hệt nhau, giống tam giác đều có các đỉnh giống nhau.\nCách nghĩ: mỗi trục đi qua đỉnh một cánh và chỗ lõm đối diện. Tam giác đều có ba đỉnh thì có ba trục. Vậy sao biển có năm cánh thì sao?\nTự kiểm tra: vẽ ngôi sao, kẻ đường đi qua đỉnh mỗi cánh và tâm, rồi đếm."
+    },
+    {
+     "id": "t8-q22",
+     "q": "Khẳng định nào đúng?",
+     "options": [
+      "Hình thang cân có tâm đối xứng",
+      "Hình chữ nhật có 4 trục đối xứng",
+      "Hình thoi có hai đường chéo là hai trục đối xứng",
+      "Đường chéo hình chữ nhật là trục đối xứng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Câu nào đúng về trục / tâm đối xứng.\nDấu hiệu nhận biết: kiểm tra từng câu bằng cách gấp hoặc quay hình.\nCách nghĩ: hình thang cân quay nửa vòng có trùng không? Hình chữ nhật có mấy trục (gấp chéo có khít không)? Hình thoi gấp theo đường chéo có khít không?\nTự kiểm tra: câu đúng là câu con kiểm tra bằng giấy gấp đều thấy đúng."
+    },
+    {
+     "id": "t8-q23",
+     "q": "Hình nào có nhiều trục đối xứng nhất?",
+     "options": [
+      "Hình tròn",
+      "Lục giác đều",
+      "Hình vuông",
+      "Tam giác đều"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hình nào có nhiều trục đối xứng nhất.\nDấu hiệu nhận biết: so sánh số trục của từng hình.\nCách nghĩ: tam giác đều có mấy trục? Hình vuông có mấy trục? Lục giác đều có mấy trục? Có hình nào mà đường nào đi qua tâm cũng là trục không?\nTự kiểm tra: hình có số trục \"đếm không hết\" thì nhiều hơn mọi hình có số trục cụ thể."
+    },
+    {
+     "id": "t8-q24",
+     "q": "Tâm đối xứng của lục giác đều là:",
+     "options": [
+      "một đỉnh của lục giác",
+      "trung điểm một cạnh",
+      "lục giác đều không có tâm đối xứng",
+      "giao điểm ba đường chéo chính"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tâm đối xứng của lục giác đều ở đâu.\nDấu hiệu nhận biết: tâm đối xứng là điểm \"chính giữa\" hình.\nCách nghĩ: lục giác đều quay nửa vòng quanh điểm giữa có trùng không? Nối các cặp đỉnh đối diện – các đường đó gặp nhau ở đâu?\nTự kiểm tra: quay quanh một đỉnh hay một trung điểm cạnh thì hình sẽ bị lệch ra ngoài – loại."
+    },
+    {
+     "id": "t8-q25",
+     "q": "Để kiểm tra một hình có tâm đối xứng hay không, ta làm thế nào?",
+     "options": [
+      "Gấp đôi hình theo một đường thẳng",
+      "Quay hình nửa vòng quanh một điểm",
+      "Đo độ dài các cạnh",
+      "Đếm số đỉnh của hình"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách kiểm tra một hình có tâm đối xứng.\nDấu hiệu nhận biết: \"tâm\" đi với QUAY, \"trục\" đi với GẤP.\nCách nghĩ: định nghĩa tâm đối xứng nói gì: hình trùng với chính nó khi làm gì quanh điểm O? Đo cạnh hay đếm đỉnh có cho biết điều đó không?\nTự kiểm tra: cách \"gấp đôi\" là để kiểm tra trục đối xứng, không phải tâm."
+    },
+    {
+     "id": "t8-q26",
+     "q": "Từ nào sau đây (viết in hoa) có trục đối xứng thẳng đứng?",
+     "options": [
+      "SEN",
+      "BÉ",
+      "MẸ",
+      "TOT"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Từ in hoa nào gấp theo đường dọc ở giữa từ thì hai nửa chồng khít.\nDấu hiệu nhận biết: cả từ có trục dọc khi từng chữ có trục dọc VÀ các chữ xếp đối xứng (chữ đầu giống chữ cuối...).\nCách nghĩ: với mỗi từ, chữ đầu và chữ cuối có giống nhau không? Từng chữ có đối xứng dọc không? Chữ S, E, B có đối xứng dọc không? Dấu thanh có làm lệch không?\nTự kiểm tra: soi từ đó vào gương – từ trong gương có giống hệt từ ban đầu không?"
+    },
+    {
+     "id": "t8-q27",
+     "q": "Ôn tập: Tính ƯCLN(18, 30) và BCNN(18, 30).",
+     "options": [
+      "ƯCLN = 6, BCNN = 90",
+      "ƯCLN = 3, BCNN = 540",
+      "ƯCLN = 6, BCNN = 540",
+      "ƯCLN = 9, BCNN = 90"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính ƯCLN và BCNN của 18 và 30.\nDấu hiệu nhận biết: phân tích ra thừa số nguyên tố: 18 = 2 × 3², 30 = 2 × 3 × 5.\nCách nghĩ: ƯCLN: lấy thừa số chung, số mũ nhỏ nhất. BCNN: lấy tất cả thừa số, số mũ lớn nhất.\nTự kiểm tra: ƯCLN × BCNN phải bằng 18 × 30; BCNN phải chia hết cho cả 18 và 30."
+    },
+    {
+     "id": "t8-q28",
+     "q": "Ôn tập: Tính (–3) × (–4) + (–5).",
+     "options": [
+      "–17",
+      "17",
+      "7",
+      "–7"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính (–3) × (–4) + (–5).\nDấu hiệu nhận biết: nhân trước, cộng sau.\nCách nghĩ: (–3) × (–4): cùng dấu, tích mang dấu gì? Phần số là 3 × 4. Rồi cộng với (–5): hai số khác dấu, lấy phần số lớn trừ phần số nhỏ, đặt dấu của số lớn hơn.\nTự kiểm tra: cộng kết quả với 5 phải ra lại tích (–3) × (–4)."
+    },
+    {
+     "id": "t8-q29",
+     "q": "Ôn tập: Tính 2³ × 3 – 4² : 2.",
+     "options": [
+      "4",
+      "16",
+      "40",
+      "8"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính 2³ × 3 – 4² : 2.\nDấu hiệu nhận biết: có luỹ thừa, nhân, chia, trừ -> nhớ thứ tự thực hiện.\nCách nghĩ: tính luỹ thừa trước: 2³ = ?, 4² = ?. Rồi nhân, chia: 2³ × 3 = ?, 4² : 2 = ?. Cuối cùng trừ.\nTự kiểm tra: nếu con trừ trước khi chia là sai thứ tự; kết quả phải nhỏ hơn 2³ × 3."
+    },
+    {
+     "id": "t8-q30",
+     "q": "Ôn tập: Một hình vuông có cạnh 6 cm. Hình vuông đó có bao nhiêu trục đối xứng và diện tích bao nhiêu?",
+     "figure": {
+      "type": "shape",
+      "shape": "square",
+      "labels": [
+       "6 cm"
+      ],
+      "caption": "Hình vuông cạnh 6 cm"
+     },
+     "options": [
+      "2 trục, 36 cm²",
+      "4 trục, 24 cm²",
+      "4 trục, 36 cm²",
+      "2 trục, 24 cm²"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số trục đối xứng và diện tích của hình vuông cạnh 6 cm.\nDấu hiệu nhận biết: hai câu hỏi trong một: đếm trục và tính diện tích.\nCách nghĩ: trục: đếm đường gấp dọc, gấp ngang và các đường chéo. Diện tích: cạnh × cạnh (không phải cạnh × 4 – đó là chu vi).\nTự kiểm tra: lựa chọn đúng phải đúng CẢ HAI phần; loại lựa chọn có số cm² bằng chu vi."
+    },
+    {
+     "id": "t8-q31",
+     "q": "Hình nào sau đây có đúng một trục đối xứng?",
+     "options": [
+      "Hình chữ nhật",
+      "Tam giác cân (không đều)",
+      "Hình tròn",
+      "Hình vuông"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hình nào có ĐÚNG MỘT trục đối xứng.\nDấu hiệu nhận biết: \"đúng một\" -> không nhiều hơn, không ít hơn.\nCách nghĩ: hình chữ nhật có mấy trục? Hình vuông có mấy trục? Hình tròn có bao nhiêu? Tam giác có hai cạnh bằng nhau (không đều) gấp được theo đường nào?\nTự kiểm tra: đếm trục của từng hình; chỉ giữ lại hình có số trục bằng đúng một."
+    }
+   ]
+  }
+ ]
+}
