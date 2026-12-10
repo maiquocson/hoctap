@@ -242,3 +242,11 @@ fieldset.question { margin-inline: 0; min-width: 0; }
 .fig--shape .fig-svg { max-width: 260px; }
 .fig--clock .fig-svg, .fig--fraction .fig-svg { max-width: 150px; }
 .fig--fraction .fig-svg[viewBox^="0 0 260"] { max-width: 280px; }
+
+/* Từ vựng trong gợi ý Tiếng Anh */
+.vocab { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; margin: 6px 0 4px; }
+.vocab-title { font-size: 0.8rem; font-weight: 800; color: var(--primary-dark); margin-right: 2px; }
+.vocab-item {
+  font-size: 0.82rem; padding: 1px 8px; border-radius: 999px;
+  background: #fff; border: 1px solid #c9d6f5; color: var(--text);
+}

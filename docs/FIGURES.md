@@ -81,6 +81,6 @@ Cạnh cần tìm ghi `"?"`.
 ```json
 "figure": { "type": "numberline", "from": -3, "to": 5, "step": 1, "marks": [{ "at": -2, "text": "A" }, { "at": 3, "text": "?" }] }
 ```
-Tối đa 40 vạch. `"labels": false` để ẩn số dưới các vạch (khi đề hỏi chính số đó).
+Tối đa 40 khoảng (41 vạch). `"labels": false` để ẩn số dưới các vạch (khi đề hỏi chính số đó).
 
 Kiểm tra sau khi thêm: `node tools/validate.mjs`.

@@ -76,6 +76,9 @@ Viết 3–5 dòng, theo khung:
 4. `Tự kiểm tra:` — cách bé thử lại / loại đáp án sai mà không chỉ ra đáp án đúng.
 
 **Cấm:** viết kết quả cuối cùng, chép nguyên văn đáp án đúng, viết "chọn A/B/C/D", viết "đáp án là...".
+**Cũng tránh (bé sẽ không phải nghĩ):**
+- `Tự kiểm tra` liệt kê và loại **hết** các đáp án sai, chỉ còn lại đáp án đúng. Hãy đưa cách tự kiểm tra chung (thử lại, tính ngược, đọc lại câu đã chọn), loại tối đa **một** kiểu sai hiển nhiên.
+- `Dấu hiệu nhận biết` chỉ vào một từ/đơn vị **chỉ có trong đáp án đúng** (vd "câu nêu lí do có chữ 'vì'" khi chỉ một lựa chọn có "vì"). Hãy chỉ vào **khái niệm** để bé phải hiểu, không dò chữ.
 Tự kiểm tra bằng `node tools/merge-parts.mjs ...` hoặc `node tools/validate.mjs`: số dòng `LỘ ĐÁP ÁN` phải bằng 0.
 
 **Ví dụ Toán** — "Mẹ có 5 viên kẹo, mẹ cho bé 2 viên. Hỏi mẹ còn mấy viên?" (đáp án 3)
@@ -93,6 +96,11 @@ Tự kiểm tra bằng `node tools/merge-parts.mjs ...` hoặc `node tools/valid
   `Dấu hiệu nhận biết: "every day" -> thì hiện tại đơn; chủ ngữ là "She".`
   `Cách nghĩ: với He / She / It ở hiện tại đơn, động từ phải thêm gì ở cuối? Động từ tận cùng bằng -o thì thêm -s hay -es? (Ví dụ: do -> does)`
   `Tự kiểm tra: loại các dạng có -ing hoặc dạng quá khứ vì câu nói về thói quen hằng ngày.`
+
+**Tiếng Anh: thêm dòng `Từ vựng:` ở cuối mỗi gợi ý** — giải nghĩa 2–6 từ/cụm quan trọng trong ĐỀ BÀI (từ dấu hiệu, động từ, tính từ, trạng từ, danh từ chính), kèm loại từ:
+  `Từ vựng: every day (adv) = mỗi ngày; school (n) = trường học; go (v) = đi.`
+- Ký hiệu: (n) danh từ, (v) động từ, (adj) tính từ, (adv) trạng từ, (prep) giới từ, (pron) đại từ, (phr) cụm từ.
+- **Không** dịch đáp án đúng, và với câu hỏi về nghĩa của từ thì **không** dịch các lựa chọn (sẽ lộ đáp án). Chỉ dịch từ trong đề và từ dấu hiệu.
 
 **Ví dụ Tiếng Việt** — "Từ nào là từ chỉ hoạt động?" (đáp án "chạy")
 - ❌ Sai: "'Chạy' là từ chỉ hoạt động."

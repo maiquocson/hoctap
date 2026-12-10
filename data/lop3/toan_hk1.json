@@ -209,7 +209,7 @@
       "329"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tính hiệu 604 − 275.\nDấu hiệu nhận biết: phép trừ có nhớ, số bị trừ có chữ số 0 ở hàng chục.\nCách nghĩ: hàng đơn vị 4 không trừ được 5 -> mượn thành 14 − 5, nhớ 1. Hàng chục 0 không trừ được (7 + 1) -> mượn thành 10 − 8, nhớ 1. Hàng trăm: 6 trừ (2 + 1).\nTự kiểm tra: lấy kết quả cộng với 275 phải ra 604."
+     "hint": "Đề hỏi gì? Tính hiệu 604 − 275.\nDấu hiệu nhận biết: phép trừ có nhớ, số bị trừ có chữ số 0 ở hàng chục.\nCách nghĩ: đặt tính rồi trừ từ hàng đơn vị. 4 có trừ được 5 không? Nếu không, con mượn 1 chục và nhớ 1 sang hàng chục của số trừ. Sang hàng chục: 0 có trừ được số đó không, con phải làm sao? Ví dụ: 503 − 128: 13 − 8 = 5, nhớ 1; 10 − 3 = 7, nhớ 1; 5 − 2 = 3, được 375.\nTự kiểm tra: lấy kết quả cộng với 275 phải ra 604."
     },
     {
      "id": "t1-q13",
@@ -257,7 +257,7 @@
       "Số hạng"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Trong phép cộng 125 + 375 = 500, số 125 có tên gọi là gì.\nDấu hiệu nhận biết: đây là phép cộng, nên dùng tên gọi các thành phần của phép cộng.\nCách nghĩ: trong phép cộng, các số đem cộng với nhau gọi là gì, còn kết quả gọi là gì? Ví dụ: trong 2 + 3 = 5, số 5 gọi là tổng.\nTự kiểm tra: \"số bị trừ\", \"số trừ\", \"hiệu\" là tên gọi trong phép trừ, loại các tên đó."
+     "hint": "Đề hỏi gì? Trong phép cộng 125 + 375 = 500, số 125 có tên gọi là gì.\nDấu hiệu nhận biết: đây là phép cộng, nên dùng tên gọi các thành phần của phép cộng.\nCách nghĩ: số 125 là một trong hai số đem cộng với nhau, hay là kết quả của phép cộng? Nhớ lại tên gọi của từng loại.\nTự kiểm tra: tên con chọn phải là tên trong phép cộng, không phải tên trong phép trừ."
     },
     {
      "id": "t1-q17",
@@ -774,7 +774,7 @@
       "9"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Kết quả phép chia 64 cho số chia trong đề.\nDấu hiệu nhận biết: phép chia là phép tính ngược của phép nhân.\nCách nghĩ: con tự hỏi: \"số chia nhân với mấy thì bằng 64?\". Thử lần lượt các phép nhân trong bảng nhân của số chia cho tới khi được 64.\nTự kiểm tra: lấy thương nhân với số chia phải bằng đúng 64."
+     "hint": "Đề hỏi gì? 64 chia cho 8 được mấy.\nDấu hiệu nhận biết: phép chia là phép tính ngược của phép nhân (bảng chia 8).\nCách nghĩ: con tự hỏi: \"8 nhân với mấy thì bằng 64?\". Đếm thêm 8 bắt đầu từ 8 cho tới khi được 64, xem con đã đếm mấy lần.\nTự kiểm tra: lấy thương nhân với 8 phải bằng đúng 64."
     },
     {
      "id": "t2-q14",
@@ -1194,7 +1194,7 @@
       "M nằm giữa A và B nhưng MA dài hơn MB"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Khi nào một điểm được gọi là trung điểm của đoạn thẳng.\nDấu hiệu nhận biết: trung điểm phải thoả mãn hai điều cùng lúc.\nCách nghĩ: điều thứ nhất: M có phải nằm giữa A và B (thẳng hàng) không? Điều thứ hai: hai đoạn MA và MB như thế nào với nhau?\nTự kiểm tra: loại các câu chỉ nói một điều, hoặc nói hai đoạn không bằng nhau."
+     "hint": "Đề hỏi gì? Khi nào một điểm được gọi là trung điểm của đoạn thẳng.\nDấu hiệu nhận biết: trung điểm phải thoả mãn hai điều cùng lúc.\nCách nghĩ: điều thứ nhất: M có phải nằm giữa A và B (thẳng hàng) không? Điều thứ hai: hai đoạn MA và MB như thế nào với nhau?\nTự kiểm tra: vẽ thử một đoạn thẳng AB, chấm điểm M đúng như câu con chọn, rồi đo MA và MB xem M có chia đôi đoạn AB không."
     },
     {
      "id": "t3-q3",
@@ -1206,7 +1206,7 @@
       "Điểm nằm ngoài đoạn thẳng AB"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tên gọi của điểm O khi O nằm giữa A và B.\nDấu hiệu nhận biết: ba điểm thẳng hàng, O ở giữa, nhưng đề không nói OA = OB.\nCách nghĩ: muốn gọi là \"trung điểm\" thì cần thêm điều gì nữa? Đề có cho OA bằng OB không? Nếu chưa biết thì O chỉ được gọi là gì?\nTự kiểm tra: loại tên gọi cần thêm điều kiện mà đề không cho."
+     "hint": "Đề hỏi gì? Gọi tên điểm O khi A, O, B thẳng hàng và O nằm giữa A và B.\nDấu hiệu nhận biết: đề chỉ cho biết vị trí của O: ba điểm thẳng hàng và O nằm giữa.\nCách nghĩ: con kẻ một đường thẳng, chấm A ở bên trái, B ở bên phải, O ở chỗ giữa A và B. Nhìn hình con vẽ, O nằm ở đâu so với A và B?\nTự kiểm tra: tên gọi con chọn phải nói đúng điều đề cho, không thêm điều đề không nói tới."
     },
     {
      "id": "t3-q4",
@@ -1270,7 +1270,7 @@
       "Bán kính"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tên của đoạn thẳng nối tâm với một điểm trên đường tròn.\nDấu hiệu nhận biết: đoạn thẳng có một đầu ở tâm, một đầu trên đường tròn.\nCách nghĩ: nhớ lại: đoạn đi xuyên qua tâm, hai đầu nằm trên đường tròn gọi là gì? Còn đoạn chỉ đi từ tâm ra tới đường tròn (bằng một nửa đoạn kia) gọi là gì?\nTự kiểm tra: đoạn này không đi qua hết hình tròn, chỉ dài một nửa đoạn đi qua tâm."
+     "hint": "Đề hỏi gì? Tên của đoạn thẳng nối tâm với một điểm trên đường tròn.\nDấu hiệu nhận biết: đoạn thẳng có một đầu ở tâm, một đầu trên đường tròn.\nCách nghĩ: con vẽ một hình tròn, chấm tâm O, rồi nối O với một điểm trên đường tròn. Khi vẽ bằng com-pa, đoạn này dài đúng bằng khẩu độ com-pa. Nhớ lại: đoạn như vậy tên là gì?\nTự kiểm tra: đoạn con vừa vẽ có xuyên qua tâm sang tận phía bên kia hình tròn không? Tên con chọn phải đúng với đoạn đó."
     },
     {
      "id": "t3-q8",
@@ -1282,7 +1282,7 @@
       "Đường kính"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tên của đoạn thẳng đi qua tâm, hai đầu nằm trên đường tròn.\nDấu hiệu nhận biết: đoạn thẳng đi xuyên qua tâm, cắt hình tròn làm hai nửa.\nCách nghĩ: đoạn đi từ tâm ra đường tròn gọi là gì? Đoạn dài gấp đôi đoạn đó, đi qua tâm, gọi là gì?\nTự kiểm tra: đoạn này có tâm nằm chính giữa, hai đầu đều chạm đường tròn."
+     "hint": "Đề hỏi gì? Tên của đoạn thẳng đi qua tâm, hai đầu nằm trên đường tròn.\nDấu hiệu nhận biết: đoạn thẳng xuyên qua tâm, chia hình tròn thành hai nửa bằng nhau.\nCách nghĩ: con vẽ hình tròn tâm O, kẻ một đoạn thẳng đi qua O, hai đầu chạm đường tròn. Đoạn này dài bằng mấy lần khẩu độ com-pa? Nhớ lại tên của đoạn thẳng như thế.\nTự kiểm tra: đoạn thẳng chỉ đi từ tâm ra tới đường tròn thì có tên khác – đừng nhầm hai tên này."
     },
     {
      "id": "t3-q9",
@@ -1306,7 +1306,7 @@
       "Nhiệt kế"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Dụng cụ kiểm tra góc vuông.\nDấu hiệu nhận biết: cần một dụng cụ có sẵn một góc vuông chuẩn.\nCách nghĩ: trong bộ đồ dùng học toán, dụng cụ nào có hình tam giác và có một góc vuông? Ta đặt góc vuông của nó trùng với góc cần kiểm tra.\nTự kiểm tra: thước thẳng chỉ để đo độ dài, com-pa để vẽ hình tròn – loại các dụng cụ đó."
+     "hint": "Đề hỏi gì? Dụng cụ kiểm tra góc vuông.\nDấu hiệu nhận biết: cần một dụng cụ có sẵn một góc vuông chuẩn.\nCách nghĩ: trong bộ đồ dùng học toán, dụng cụ nào có hình tam giác và có một góc vuông? Ta đặt góc vuông của nó trùng với góc cần kiểm tra.\nTự kiểm tra: nhớ lại mỗi dụng cụ trong các lựa chọn dùng để làm gì; dụng cụ con chọn phải có sẵn một góc vuông để áp vào góc cần kiểm tra."
     },
     {
      "id": "t3-q11",
@@ -1318,7 +1318,7 @@
       "Bình chia độ"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Dụng cụ dùng để vẽ đường tròn.\nDấu hiệu nhận biết: cần dụng cụ có một đầu nhọn đặt ở tâm và một đầu cắm bút chì quay vòng.\nCách nghĩ: dụng cụ nào có hai chân, một chân giữ cố định ở tâm, một chân quay tròn?\nTự kiểm tra: thước và ê-ke dùng để kẻ đường thẳng và góc vuông – loại đi."
+     "hint": "Đề hỏi gì? Dụng cụ dùng để vẽ đường tròn.\nDấu hiệu nhận biết: cần dụng cụ có một đầu nhọn đặt ở tâm và một đầu cắm bút chì quay vòng.\nCách nghĩ: dụng cụ nào có hai chân, một chân giữ cố định ở tâm, một chân quay tròn?\nTự kiểm tra: nhớ lại mỗi dụng cụ trong các lựa chọn dùng để làm gì; dụng cụ con chọn phải vẽ được một đường cong khép kín, mọi điểm cách đều tâm."
     },
     {
      "id": "t3-q12",
@@ -1352,7 +1352,7 @@
       "5 cạnh"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Hình tam giác có mấy cạnh.\nDấu hiệu nhận biết: chữ \"tam\" có nghĩa là ba.\nCách nghĩ: nhìn hình tam giác, con đếm số đoạn thẳng bao quanh hình.\nTự kiểm tra: số cạnh bằng số đỉnh của hình."
+     "hint": "Đề hỏi gì? Hình tam giác có mấy cạnh.\nDấu hiệu nhận biết: cạnh là các đoạn thẳng bao quanh hình.\nCách nghĩ: nhìn hình tam giác, con dùng bút chỉ lần lượt từng đoạn thẳng bao quanh hình và đếm, nhớ đánh dấu đoạn đã đếm để không đếm trùng.\nTự kiểm tra: đếm số đỉnh (điểm góc) của hình – số cạnh phải bằng số đỉnh."
     },
     {
      "id": "t3-q14",
@@ -1369,7 +1369,7 @@
       "4 đỉnh"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Hình tứ giác có mấy đỉnh.\nDấu hiệu nhận biết: chữ \"tứ\" có nghĩa là bốn.\nCách nghĩ: nhìn hình, con đếm số điểm góc nơi hai cạnh gặp nhau.\nTự kiểm tra: số đỉnh của một hình bằng số cạnh của hình đó."
+     "hint": "Đề hỏi gì? Hình tứ giác có mấy đỉnh.\nDấu hiệu nhận biết: đỉnh là điểm góc, nơi hai cạnh gặp nhau.\nCách nghĩ: nhìn hình, con chỉ tay vào từng điểm góc và đếm, bắt đầu từ một góc rồi đi vòng quanh hình.\nTự kiểm tra: đếm số cạnh của hình – số đỉnh phải bằng số cạnh."
     },
     {
      "id": "t3-q15",
@@ -1381,7 +1381,7 @@
       "4 góc vuông, 4 cạnh dài bằng nhau"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Đặc điểm của hình vuông.\nDấu hiệu nhận biết: hình vuông có điều kiện về góc và về cạnh.\nCách nghĩ: hình vuông có mấy góc vuông? Các cạnh của hình vuông có dài bằng nhau không, hay chỉ hai cặp đối diện bằng nhau?\nTự kiểm tra: loại câu nói về hình chữ nhật (chỉ hai cặp cạnh bằng nhau) hoặc câu có ít góc vuông hơn."
+     "hint": "Đề hỏi gì? Đặc điểm của hình vuông.\nDấu hiệu nhận biết: hình vuông có điều kiện về góc và về cạnh.\nCách nghĩ: hình vuông có mấy góc vuông? Các cạnh của hình vuông có dài bằng nhau không, hay chỉ hai cặp đối diện bằng nhau?\nTự kiểm tra: câu con chọn phải đúng cả hai ý – về góc và về cạnh. Thử dùng ê-ke và thước kiểm tra một viên gạch lát nền hình vuông."
     },
     {
      "id": "t3-q16",
@@ -1393,7 +1393,7 @@
       "2 góc vuông và 2 góc không vuông"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Đặc điểm của hình chữ nhật.\nDấu hiệu nhận biết: hình chữ nhật có điều kiện về góc và về cạnh.\nCách nghĩ: hình chữ nhật có mấy góc vuông? Hai chiều dài có bằng nhau không? Hai chiều rộng có bằng nhau không? Cả bốn cạnh có bằng nhau không?\nTự kiểm tra: câu nói \"4 cạnh bằng nhau\" là của hình vuông – loại đi."
+     "hint": "Đề hỏi gì? Đặc điểm của hình chữ nhật.\nDấu hiệu nhận biết: hình chữ nhật có điều kiện về góc và về cạnh.\nCách nghĩ: hình chữ nhật có mấy góc vuông? Hai chiều dài có bằng nhau không? Hai chiều rộng có bằng nhau không? Cả bốn cạnh có bằng nhau không?\nTự kiểm tra: câu con chọn phải đúng cả hai ý – về góc và về cạnh. Thử đối chiếu với mặt bàn hoặc quyển sách hình chữ nhật."
     },
     {
      "id": "t3-q17",
@@ -1451,7 +1451,7 @@
       "6 mặt"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Khối lập phương có mấy mặt.\nDấu hiệu nhận biết: mặt là các hình vuông bao quanh khối.\nCách nghĩ: cầm con xúc xắc: có mặt trên, mặt dưới, và mấy mặt xung quanh? Cộng lại.\nTự kiểm tra: con xúc xắc có các số chấm từ 1 đến số lớn nhất – số mặt bằng số lớn nhất đó."
+     "hint": "Đề hỏi gì? Khối lập phương có mấy mặt.\nDấu hiệu nhận biết: mặt là các hình vuông bao quanh khối.\nCách nghĩ: cầm con xúc xắc: có mặt trên, mặt dưới, và mấy mặt xung quanh? Cộng lại.\nTự kiểm tra: đếm lại trên con xúc xắc hoặc một hộp hình lập phương, đánh dấu mỗi mặt đã đếm để không đếm trùng."
     },
     {
      "id": "t3-q20",
@@ -1487,7 +1487,7 @@
       "12 mặt"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Khối hộp chữ nhật có mấy mặt.\nDấu hiệu nhận biết: khối hộp chữ nhật giống một hộp sữa giấy.\nCách nghĩ: hộp có mặt trên, mặt dưới, mặt trước, mặt sau và hai mặt bên. Con đếm lại xem có tất cả mấy mặt.\nTự kiểm tra: khối hộp chữ nhật có số mặt giống khối lập phương."
+     "hint": "Đề hỏi gì? Khối hộp chữ nhật có mấy mặt.\nDấu hiệu nhận biết: khối hộp chữ nhật giống một hộp sữa giấy.\nCách nghĩ: đặt một hộp sữa giấy lên bàn. Con đếm mặt trên, mặt dưới, rồi xoay hộp một vòng để đếm các mặt xung quanh. Cộng tất cả lại.\nTự kiểm tra: đếm lại một lần nữa theo thứ tự khác, đánh dấu mặt đã đếm để không sót, không trùng."
     },
     {
      "id": "t3-q23",
@@ -1511,7 +1511,7 @@
       "Lon nước ngọt"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Đồ vật nào có dạng khối hộp chữ nhật.\nDấu hiệu nhận biết: khối hộp chữ nhật có 6 mặt là hình chữ nhật, không có mặt cong.\nCách nghĩ: với từng đồ vật, con tưởng tượng: nó có mặt cong (tròn) không? Các mặt có phải hình chữ nhật không?\nTự kiểm tra: loại các đồ vật tròn, lăn được."
+     "hint": "Đề hỏi gì? Đồ vật nào có dạng khối hộp chữ nhật.\nDấu hiệu nhận biết: khối hộp chữ nhật có 6 mặt là hình chữ nhật, không có mặt cong.\nCách nghĩ: với từng đồ vật, con tưởng tượng: nó có mặt cong (tròn) không? Các mặt có phải hình chữ nhật không?\nTự kiểm tra: tưởng tượng đặt đồ vật con chọn lên bàn: nó phải có góc, có cạnh rõ ràng và các mặt đều là hình chữ nhật."
     },
     {
      "id": "t3-q25",
@@ -1523,7 +1523,7 @@
       "Lon sữa"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Đồ vật nào có dạng khối lập phương.\nDấu hiệu nhận biết: khối lập phương có 6 mặt là hình vuông bằng nhau.\nCách nghĩ: đồ vật nào có mọi mặt đều vuông và bằng nhau? Đồ vật nào thường dùng khi chơi cờ cá ngựa?\nTự kiểm tra: loại đồ vật có mặt dài, mặt ngắn khác nhau hoặc có mặt cong."
+     "hint": "Đề hỏi gì? Đồ vật nào có dạng khối lập phương.\nDấu hiệu nhận biết: khối lập phương có 6 mặt là hình vuông bằng nhau.\nCách nghĩ: với từng đồ vật, con tưởng tượng các mặt của nó: có mặt cong không? Các mặt có phải đều là hình vuông và to bằng nhau không?\nTự kiểm tra: khối lập phương có 6 mặt vuông bằng nhau – đồ vật con chọn phải giống như vậy ở mọi mặt."
     },
     {
      "id": "t3-q26",
@@ -1541,7 +1541,7 @@
       "Góc vuông"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Lúc 3 giờ đúng, hai kim đồng hồ tạo thành góc gì.\nDấu hiệu nhận biết: nhìn hình đồng hồ: kim phút chỉ số 12, kim giờ chỉ số 3.\nCách nghĩ: từ số 12 tới số 3 là một phần mấy vòng tròn? Góc giữa hai kim trông giống góc ở mép quyển vở không?\nTự kiểm tra: thử đặt góc của ê-ke vào giữa hai kim trên hình."
+     "hint": "Đề hỏi gì? Lúc 3 giờ đúng, hai kim đồng hồ tạo thành góc gì.\nDấu hiệu nhận biết: nhìn hình đồng hồ: kim phút chỉ số 12, kim giờ chỉ số 3.\nCách nghĩ: hai kim cùng xuất phát từ tâm đồng hồ nên tạo thành một góc. Từ số 12 tới số 3 là một phần mấy vòng đồng hồ? Góc đó có đặc điểm gì?\nTự kiểm tra: thử đặt góc của ê-ke vào giữa hai kim trên hình."
     },
     {
      "id": "t3-q27",
@@ -1737,7 +1737,7 @@
       "75"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tính tích 14 × 5.\nDấu hiệu nhận biết: nhân số có 2 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 5 lần lượt với từng chữ số của 14, bắt đầu từ hàng đơn vị. Hàng đơn vị: 4 × 5 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 14 gần 10, mà 10 × 5 = 50, nên kết quả phải gần số này. Lấy kết quả chia cho 5 cũng phải ra 14."
+     "hint": "Đề hỏi gì? Tính tích 14 × 5.\nDấu hiệu nhận biết: nhân số có 2 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 5 lần lượt với từng chữ số của 14, bắt đầu từ hàng đơn vị. Hàng đơn vị: 4 × 5 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 14 nằm giữa 10 và 20, nên kết quả phải nằm giữa 10 × 5 = 50 và 20 × 5 = 100. Lấy kết quả chia cho 5 cũng phải ra 14."
     },
     {
      "id": "t4-q3",
@@ -1761,7 +1761,7 @@
       "96"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tính tích 16 × 6.\nDấu hiệu nhận biết: nhân số có 2 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 6 lần lượt với từng chữ số của 16, bắt đầu từ hàng đơn vị. Hàng đơn vị: 6 × 6 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 16 gần 20, mà 20 × 6 = 120, nên kết quả phải gần số này. Lấy kết quả chia cho 6 cũng phải ra 16."
+     "hint": "Đề hỏi gì? Tính tích 16 × 6.\nDấu hiệu nhận biết: nhân số có 2 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 6 lần lượt với từng chữ số của 16, bắt đầu từ hàng đơn vị. Hàng đơn vị: 6 × 6 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 16 nằm giữa 10 và 20, nên kết quả phải nằm giữa 10 × 6 = 60 và 20 × 6 = 120. Lấy kết quả chia cho 6 cũng phải ra 16."
     },
     {
      "id": "t4-q5",
@@ -1977,7 +1977,7 @@
       "9 (dư 7)"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tính 79 : 8.\nDấu hiệu nhận biết: chia số có 2 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: mỗi lượt làm 4 việc: chia – nhân – trừ – hạ. Lượt đầu: 79 chia cho 8 được mấy? Nhân lại, trừ đi, rồi hạ chữ số tiếp theo xuống và chia tiếp. Lượt nào không đủ chia thì viết 0 vào thương.\nTự kiểm tra: lấy thương nhân với 8, cộng thêm số dư (nếu có), phải ra đúng 79. Số dư phải bé hơn 8."
+     "hint": "Đề hỏi gì? Tính 79 : 8.\nDấu hiệu nhận biết: chia số có 2 chữ số cho số có một chữ số -> đặt tính, chia từ trái sang phải.\nCách nghĩ: chữ số hàng chục 7 bé hơn 8 nên chưa chia được, con lấy cả 79 để chia. Trong bảng nhân 8, số lớn nhất không vượt quá 79 là 8 nhân mấy? Lấy 79 trừ số đó được số dư. Ví dụ: 46 : 7: 7 × 6 = 42, thừa 4, nên 46 : 7 = 6 (dư 4).\nTự kiểm tra: lấy thương nhân với 8, cộng thêm số dư (nếu có), phải ra đúng 79. Số dư phải bé hơn 8."
     },
     {
      "id": "t4-q23",
@@ -2445,7 +2445,7 @@
       "1000"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? 1 ki-lô-gam bằng bao nhiêu gam.\nDấu hiệu nhận biết: đổi từ đơn vị lớn (kg) sang đơn vị nhỏ (g) -> số rất lớn.\nCách nghĩ: nhớ lại: \"ki-lô\" có nghĩa là một nghìn lần. Vậy 1 ki-lô-gam là bao nhiêu lần 1 gam?\nTự kiểm tra: giống như 1 m bằng bao nhiêu mm – cùng một số."
+     "hint": "Đề hỏi gì? 1 ki-lô-gam bằng bao nhiêu gam.\nDấu hiệu nhận biết: đổi từ đơn vị lớn (kg) sang đơn vị nhỏ (g) -> số rất lớn.\nCách nghĩ: nhớ lại: \"ki-lô\" có nghĩa là một nghìn lần. Vậy 1 ki-lô-gam là bao nhiêu lần 1 gam?\nTự kiểm tra: đọc to số con chọn bằng chữ, phải nghe đúng với nghĩa của chữ \"ki-lô\"."
     },
     {
      "id": "t5-q7",
@@ -2493,7 +2493,7 @@
       "500"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? 1 lít bằng bao nhiêu mi-li-lít.\nDấu hiệu nhận biết: đổi từ đơn vị lớn (l) sang đơn vị nhỏ (ml).\nCách nghĩ: \"mi-li\" có nghĩa là một phần nghìn. Vậy 1 lít bằng bao nhiêu mi-li-lít? Giống như 1 kg bằng bao nhiêu gam.\nTự kiểm tra: số cần điền là số tròn nghìn nhỏ nhất."
+     "hint": "Đề hỏi gì? 1 lít bằng bao nhiêu mi-li-lít.\nDấu hiệu nhận biết: đổi từ đơn vị lớn (l) sang đơn vị nhỏ (ml).\nCách nghĩ: \"mi-li\" có nghĩa là chia nhỏ thành một nghìn phần. Vậy 1 lít được chia thành bao nhiêu mi-li-lít?\nTự kiểm tra: đọc to số con chọn bằng chữ, xem có đúng với nghĩa của chữ \"mi-li\" không."
     },
     {
      "id": "t5-q11",
@@ -2548,7 +2548,7 @@
       "mm"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Đơn vị dùng để đo nhiệt độ (nóng, lạnh).\nDấu hiệu nhận biết: nhiệt độ cho biết nóng hay lạnh, khác với độ dài, cân nặng, dung tích.\nCách nghĩ: cm dùng đo độ dài, kg đo cân nặng, l đo lượng nước. Vậy đơn vị nào đọc là \"độ C\"?\nTự kiểm tra: loại các đơn vị đo độ dài, khối lượng và dung tích."
+     "hint": "Đề hỏi gì? Đơn vị dùng để đo nhiệt độ (nóng, lạnh).\nDấu hiệu nhận biết: nhiệt độ cho biết nóng hay lạnh, khác với độ dài, cân nặng, dung tích.\nCách nghĩ: nhớ lại bản tin thời tiết trên ti vi: \"Hôm nay trời nóng, nhiệt độ khoảng 35 ...\". Người ta đọc đơn vị gì sau số 35?\nTự kiểm tra: với từng đơn vị, con hỏi: \"đơn vị này dùng để đo cái gì?\" – đơn vị con chọn phải đo được độ nóng, lạnh."
     },
     {
      "id": "t5-q15",
@@ -2560,7 +2560,7 @@
       "Thước kẻ"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Dụng cụ dùng để đo nhiệt độ.\nDấu hiệu nhận biết: cần dụng cụ có cột chất lỏng dâng lên khi nóng, hạ xuống khi lạnh.\nCách nghĩ: khi con bị sốt, mẹ dùng dụng cụ gì kẹp vào nách để biết con nóng bao nhiêu độ?\nTự kiểm tra: cân dùng để đo cân nặng, thước để đo độ dài – loại đi."
+     "hint": "Đề hỏi gì? Dụng cụ dùng để đo nhiệt độ.\nDấu hiệu nhận biết: cần dụng cụ có cột chất lỏng dâng lên khi nóng, hạ xuống khi lạnh.\nCách nghĩ: khi con bị sốt, mẹ dùng dụng cụ gì kẹp vào nách để biết con nóng bao nhiêu độ?\nTự kiểm tra: với từng dụng cụ, con hỏi: \"dụng cụ này đo cái gì?\" – dụng cụ con chọn phải cho biết nóng, lạnh bao nhiêu độ."
     },
     {
      "id": "t5-q16",
@@ -2572,7 +2572,7 @@
       "37°C"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Nhiệt độ cơ thể người khoẻ mạnh.\nDấu hiệu nhận biết: người khoẻ có nhiệt độ ấm, không lạnh như nước đá, không nóng như nước sôi.\nCách nghĩ: nước đá tan khoảng 0 độ, nước sôi khoảng 100 độ. Thân nhiệt người khoẻ là một số ở giữa, cao hơn 36 một chút. Con nhớ lại số trên nhiệt kế khi đi khám.\nTự kiểm tra: loại các nhiệt độ quá lạnh hoặc quá nóng, không thể là thân nhiệt."
+     "hint": "Đề hỏi gì? Nhiệt độ cơ thể người khoẻ mạnh.\nDấu hiệu nhận biết: người khoẻ có nhiệt độ ấm, không lạnh như nước đá, không nóng như nước sôi.\nCách nghĩ: nhớ hai mốc: nước đá đang tan khoảng 0 độ, nước sôi khoảng 100 độ. Cơ thể con ấm hơn nước đá nhiều nhưng không bỏng như nước sôi. Con nhớ lại số trên nhiệt kế khi mẹ đo cho con lúc khoẻ.\nTự kiểm tra: tự hỏi: nước có nhiệt độ con chọn sờ vào thấy ấm vừa phải như da người không?"
     },
     {
      "id": "t5-q17",
@@ -2584,7 +2584,7 @@
       "50°C"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Nước sôi ở nhiệt độ bao nhiêu.\nDấu hiệu nhận biết: nước sôi là rất nóng – mốc nhiệt độ cao cần nhớ.\nCách nghĩ: nước đá tan ở mốc thấp nhất trong các mốc đã học. Nước sôi ở mốc cao nhất, là một số tròn trăm. Đó là số nào?\nTự kiểm tra: thân nhiệt người khoẻ chưa đến 40 độ, nên nước sôi phải nóng hơn nhiều."
+     "hint": "Đề hỏi gì? Nước sôi ở nhiệt độ bao nhiêu.\nDấu hiệu nhận biết: nước sôi là rất nóng – mốc nhiệt độ cao cần nhớ.\nCách nghĩ: nhớ hai mốc nhiệt độ của nước đã học: một mốc khi nước đóng băng, một mốc khi nước sôi. Mốc nào nóng hơn? Con nhớ lại số của mốc đó.\nTự kiểm tra: nước sôi nóng bỏng tay, nóng hơn rất nhiều so với cơ thể người – số con chọn phải hợp với điều này."
     },
     {
      "id": "t5-q18",
@@ -2596,7 +2596,7 @@
       "100°C"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Nhiệt độ của cốc nước có đá đang tan.\nDấu hiệu nhận biết: nước đá đang tan là một mốc nhiệt độ rất lạnh cần nhớ.\nCách nghĩ: mốc nhiệt độ nào là nơi nước bắt đầu đóng băng, cũng là nơi đá bắt đầu tan? Đó là số nhỏ nhất trên nhiệt kế thường gặp.\nTự kiểm tra: loại các nhiệt độ ấm như nhiệt độ phòng hay thân nhiệt."
+     "hint": "Đề hỏi gì? Nhiệt độ của cốc nước có đá đang tan.\nDấu hiệu nhận biết: nước đá đang tan là một mốc nhiệt độ rất lạnh cần nhớ.\nCách nghĩ: nhớ hai mốc nhiệt độ của nước: mốc nước đóng băng (cũng là lúc đá tan) và mốc nước sôi. Đá đang tan ứng với mốc nào? Số của mốc đó là bao nhiêu?\nTự kiểm tra: cốc nước đá cầm rất lạnh tay, lạnh hơn nhiều so với cơ thể người – số con chọn phải hợp với điều này."
     },
     {
      "id": "t5-q19",
@@ -2643,7 +2643,7 @@
       "15 cm"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Chiếc bút chì mới dài khoảng bao nhiêu.\nDấu hiệu nhận biết: ước lượng độ dài một đồ vật quen thuộc.\nCách nghĩ: bút chì dài hơn hay ngắn hơn gang tay con? Gang tay con khoảng 12–14 cm. Bút chì có dài tới 1 mét không? Có ngắn chỉ bằng vài mi-li-mét không?\nTự kiểm tra: loại các số đo quá dài (bằng mét) hoặc quá ngắn (bằng mm)."
+     "hint": "Đề hỏi gì? Chiếc bút chì mới dài khoảng bao nhiêu.\nDấu hiệu nhận biết: ước lượng độ dài một đồ vật quen thuộc.\nCách nghĩ: đặt bút chì mới cạnh thước kẻ 20 cm của con: bút chì dài gần bằng cái thước. Vậy độ dài của nó đo bằng đơn vị nào thì hợp: mm, cm hay m? Rồi xem con số đi kèm có hợp không.\nTự kiểm tra: tưởng tượng 1 m dài bằng một sải tay người lớn, 1 mm chỉ mỏng như đồng xu. Số đo con chọn phải hợp với cái bút chì cầm vừa tay."
     },
     {
      "id": "t5-q21",
@@ -2655,7 +2655,7 @@
       "50 cm"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Một cuốn vở mỏng dày khoảng bao nhiêu.\nDấu hiệu nhận biết: ước lượng độ dày – rất nhỏ, thường đo bằng mm.\nCách nghĩ: cuốn vở mỏng có dày bằng một gang tay không? Hay chỉ dày khoảng vài vạch nhỏ trên thước? Con thử đặt thước cạnh cuốn vở.\nTự kiểm tra: loại các số đo bằng cm, dm quá lớn so với độ dày cuốn vở."
+     "hint": "Đề hỏi gì? Một cuốn vở mỏng dày khoảng bao nhiêu.\nDấu hiệu nhận biết: ước lượng độ dày – rất nhỏ, thường đo bằng mm.\nCách nghĩ: trên thước, 1 cm có 10 vạch nhỏ, mỗi vạch là 1 mm. Đặt cuốn vở mỏng cạnh thước: nó dày bằng cả mấy xăng-ti-mét hay chỉ vài vạch nhỏ?\nTự kiểm tra: tưởng tượng một vật dày bằng số đo con chọn – có còn là \"một cuốn vở mỏng\" không?"
     },
     {
      "id": "t5-q22",
@@ -2667,7 +2667,7 @@
       "500 kg"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Một quả trứng gà nặng khoảng bao nhiêu.\nDấu hiệu nhận biết: ước lượng cân nặng vật nhẹ – thường đo bằng gam.\nCách nghĩ: quả trứng có nặng bằng một bao gạo (nhiều ki-lô-gam) không? Khoảng 20 quả trứng mới nặng được 1 kg. Vậy một quả nặng khoảng mấy chục gam?\nTự kiểm tra: loại các số đo bằng kg và các số gam quá lớn."
+     "hint": "Đề hỏi gì? Một quả trứng gà nặng khoảng bao nhiêu.\nDấu hiệu nhận biết: ước lượng cân nặng vật nhẹ – thường đo bằng gam.\nCách nghĩ: con cầm một quả trứng và một túi đường 1 kg: cái nào nặng hơn, nặng hơn nhiều hay ít? Vật nhẹ hơn 1 kg nhiều thì nên đo bằng gam hay ki-lô-gam?\nTự kiểm tra: tưởng tượng vật nặng bằng số đo con chọn: con có cầm nhẹ tênh trong lòng bàn tay như quả trứng không?"
     },
     {
      "id": "t5-q23",
@@ -2679,7 +2679,7 @@
       "100 ml"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Một hộp sữa chua chứa khoảng bao nhiêu.\nDấu hiệu nhận biết: ước lượng dung tích vật nhỏ – thường đo bằng ml.\nCách nghĩ: hộp sữa chua nhỏ hơn nhiều so với chai nước 1 lít. Khoảng 10 hộp sữa chua mới bằng 1 lít. Vậy một hộp khoảng bao nhiêu ml?\nTự kiểm tra: loại các số đo bằng lít quá lớn hoặc vài ml quá ít."
+     "hint": "Đề hỏi gì? Một hộp sữa chua chứa khoảng bao nhiêu.\nDấu hiệu nhận biết: ước lượng dung tích vật nhỏ – thường đo bằng ml.\nCách nghĩ: so hộp sữa chua với chai nước 1 lít: hộp sữa chua to hơn hay nhỏ hơn nhiều? Vật chứa ít hơn 1 lít thì nên đo bằng lít hay mi-li-lít?\nTự kiểm tra: con ăn hết một hộp sữa chua chỉ trong vài thìa – số đo con chọn phải hợp với điều đó."
     },
     {
      "id": "t5-q24",
@@ -3024,7 +3024,7 @@
       "714"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tính tích 238 × 3.\nDấu hiệu nhận biết: nhân số có 3 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 3 lần lượt với từng chữ số của 238, bắt đầu từ hàng đơn vị. Hàng đơn vị: 8 × 3 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 238 gần 200, mà 200 × 3 = 600, nên kết quả phải gần số này. Lấy kết quả chia cho 3 cũng phải ra 238."
+     "hint": "Đề hỏi gì? Tính tích 238 × 3.\nDấu hiệu nhận biết: nhân số có 3 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 3 lần lượt với từng chữ số của 238, bắt đầu từ hàng đơn vị. Hàng đơn vị: 8 × 3 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 238 nằm giữa 200 và 300, nên kết quả phải nằm giữa 200 × 3 = 600 và 300 × 3 = 900. Lấy kết quả chia cho 3 cũng phải ra 238."
     },
     {
      "id": "t6-q5",
@@ -3036,7 +3036,7 @@
       "780"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tính tích 156 × 5.\nDấu hiệu nhận biết: nhân số có 3 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 5 lần lượt với từng chữ số của 156, bắt đầu từ hàng đơn vị. Hàng đơn vị: 6 × 5 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 156 gần 200, mà 200 × 5 = 1000, nên kết quả phải gần số này. Lấy kết quả chia cho 5 cũng phải ra 156."
+     "hint": "Đề hỏi gì? Tính tích 156 × 5.\nDấu hiệu nhận biết: nhân số có 3 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 5 lần lượt với từng chữ số của 156, bắt đầu từ hàng đơn vị. Hàng đơn vị: 6 × 5 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 156 nằm giữa 100 và 200, nên kết quả phải nằm giữa 100 × 5 = 500 và 200 × 5 = 1000. Lấy kết quả chia cho 5 cũng phải ra 156."
     },
     {
      "id": "t6-q6",
@@ -3628,7 +3628,7 @@
       "80"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tính tích 25 × 4.\nDấu hiệu nhận biết: nhân số có 2 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 4 lần lượt với từng chữ số của 25, bắt đầu từ hàng đơn vị. Hàng đơn vị: 5 × 4 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 25 gần 30, mà 30 × 4 = 120, nên kết quả phải gần số này. Lấy kết quả chia cho 4 cũng phải ra 25."
+     "hint": "Đề hỏi gì? Tính tích 25 × 4.\nDấu hiệu nhận biết: nhân số có 2 chữ số với số có một chữ số -> đặt tính thẳng cột.\nCách nghĩ: nhân 4 lần lượt với từng chữ số của 25, bắt đầu từ hàng đơn vị. Hàng đơn vị: 5 × 4 được bao nhiêu, có phải nhớ sang hàng bên trái không? Nhớ cộng phần nhớ vào tích của hàng tiếp theo.\nTự kiểm tra: ước lượng: 25 nằm giữa 20 và 30, nên kết quả phải nằm giữa 20 × 4 = 80 và 30 × 4 = 120. Lấy kết quả chia cho 4 cũng phải ra 25."
     },
     {
      "id": "t7-q3",
@@ -3876,7 +3876,7 @@
       "Hình tứ giác có các cạnh khác nhau"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Hình nào có 4 góc vuông và 4 cạnh dài bằng nhau.\nDấu hiệu nhận biết: hình phải thoả mãn cả hai điều: 4 góc vuông VÀ 4 cạnh bằng nhau.\nCách nghĩ: hình chữ nhật có 4 góc vuông nhưng các cạnh có bằng nhau hết không? Hình tam giác có mấy cạnh? Hình nào thoả mãn đủ cả hai điều?\nTự kiểm tra: loại hình chỉ đúng một điều, hoặc hình không có 4 cạnh."
+     "hint": "Đề hỏi gì? Hình nào có 4 góc vuông và 4 cạnh dài bằng nhau.\nDấu hiệu nhận biết: hình phải thoả mãn cả hai điều: 4 góc vuông VÀ 4 cạnh bằng nhau.\nCách nghĩ: với từng hình, con hỏi hai câu: \"Có đủ 4 góc vuông không?\" và \"4 cạnh có dài bằng nhau không?\". Hình đúng phải trả lời \"có\" ở cả hai câu.\nTự kiểm tra: vẽ thử hình con chọn, dùng ê-ke kiểm tra các góc và dùng thước đo các cạnh."
     },
     {
      "id": "t7-q23",
@@ -4003,7 +4003,7 @@
       "2 kg 50 g"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Cả hai túi nặng bao nhiêu.\nDấu hiệu nhận biết: \"cả hai\" -> cộng; hai số đo khác đơn vị (kg và g).\nCách nghĩ: túi gạo nặng mấy ki-lô-gam? Túi đỗ nặng mấy gam? Khi cộng, phần ki-lô-gam giữ ở chỗ ki-lô-gam, phần gam ghi ở chỗ gam. Ví dụ: 1 kg và 300 g là 1 kg 300 g.\nTự kiểm tra: đừng cộng 2 với 500 thành một số – hai số khác đơn vị."
+     "hint": "Đề hỏi gì? Cả hai túi nặng bao nhiêu.\nDấu hiệu nhận biết: \"cả hai\" -> cộng; hai số đo khác đơn vị (kg và g).\nCách nghĩ: túi gạo nặng mấy ki-lô-gam? Túi đỗ nặng mấy gam? Khi gộp hai số đo khác đơn vị, mỗi phần giữ đơn vị của mình. Ví dụ: 3 m và 40 cm gộp lại viết là 3 m 40 cm.\nTự kiểm tra: đừng cộng 2 với 500 thành một số – hai số khác đơn vị."
     },
     {
      "id": "t7-q27",
@@ -4039,7 +4039,7 @@
       "604"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm x, biết x chia 3 được 208.\nDấu hiệu nhận biết: x là số bị chia, 3 là số chia, 208 là thương.\nCách nghĩ: muốn tìm số bị chia, con lấy thương làm phép tính gì với số chia? Ví dụ: x : 2 = 104 thì x = 104 × 2 = 208.\nTự kiểm tra: lấy số con tìm được chia cho 3 phải ra 208."
+     "hint": "Đề hỏi gì? Tìm x, biết x chia 3 được 208.\nDấu hiệu nhận biết: x là số bị chia, 3 là số chia, 208 là thương.\nCách nghĩ: muốn tìm số bị chia, con lấy thương làm phép tính gì với số chia? Ví dụ: x : 2 = 103 thì x = 103 × 2 = 206.\nTự kiểm tra: lấy số con tìm được chia cho 3 phải ra 208."
     },
     {
      "id": "t7-q30",

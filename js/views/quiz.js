@@ -7,8 +7,23 @@ import { figure } from './figure.js';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 
+const VOCAB_PREFIX = /^Từ vựng:\s*/u;
+
+/** "Từ vựng: go (v) = đi; school (n) = trường học" -> a row of small word chips. */
+function vocabLine(line) {
+  const items = line.replace(VOCAB_PREFIX, '').split(';').map((x) => x.trim()).filter(Boolean);
+  return el('div', { class: 'vocab' }, [
+    el('span', { class: 'vocab-title' }, ['📖 Từ vựng']),
+    ...items.map((item) => el('span', { class: 'vocab-item' }, [item])),
+  ]);
+}
+
 function hintBox(hint, open = false) {
-  return el('details', { class: 'hint', open }, [el('summary', {}, ['💡 Gợi ý']), ...paragraphs(hint)]);
+  const lines = String(hint).split('\n').map((l) => l.trim()).filter(Boolean);
+  return el('details', { class: 'hint', open }, [
+    el('summary', {}, ['💡 Gợi ý']),
+    ...lines.map((line) => (VOCAB_PREFIX.test(line) ? vocabLine(line) : el('p', {}, [line]))),
+  ]);
 }
 
 function questionCard(question, index, total, onPick) {

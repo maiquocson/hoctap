@@ -69,7 +69,7 @@
       "nhanh nhẹn"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm từ gọi tên một sự vật (người, con vật, đồ vật, cây cối, hoa quả...).\nDấu hiệu nhận biết: từ chỉ sự vật trả lời được câu hỏi “Cái gì? Con gì? Ai?”.\nCách nghĩ: con hỏi “Cái gì?” với từng từ. Ví dụ: “quyển vở” – cái gì? – quyển vở, nên là sự vật. Từ nào con có thể cầm, nhìn thấy như một vật?\nTự kiểm tra: từ nào trả lời “làm gì?” (việc làm) hoặc “thế nào?” (màu sắc, tính nết) thì loại."
+     "hint": "Đề hỏi gì? Tìm từ gọi tên một sự vật (người, con vật, đồ vật, cây cối, hoa quả...).\nDấu hiệu nhận biết: từ chỉ sự vật trả lời được câu hỏi “Cái gì? Con gì? Ai?”.\nCách nghĩ: con hỏi “Cái gì?” với từng từ. Ví dụ: “quyển vở” – cái gì? – quyển vở, nên là sự vật. Từ nào gọi tên một thứ con nhìn thấy, chạm vào được?\nTự kiểm tra: ghép từ con chọn vào câu “Đây là ...”. Nghe hợp lý thì đúng là tên sự vật."
     },
     {
      "id": "t1-q2",
@@ -81,7 +81,7 @@
       "con trâu"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm từ chỉ một việc làm, hành động.\nDấu hiệu nhận biết: từ chỉ hoạt động trả lời câu hỏi “làm gì?”.\nCách nghĩ: con ghép từng từ vào câu “Bác nông dân đang ...”. Ví dụ: “Bác nông dân đang cày ruộng.” – cày ruộng là việc làm. Từ nào ghép vào nghe hợp lý?\nTự kiểm tra: từ gọi tên nơi chốn, con vật (cái gì? con gì?) và từ tả dáng vẻ (thế nào?) thì loại."
+     "hint": "Đề hỏi gì? Tìm từ chỉ một việc làm, hành động.\nDấu hiệu nhận biết: từ chỉ hoạt động trả lời câu hỏi “làm gì?”.\nCách nghĩ: con ghép từng từ vào câu “Bác nông dân đang ...”. Ví dụ: “Bác nông dân đang cày ruộng.” – cày ruộng là việc làm. Từ nào ghép vào nghe hợp lý?\nTự kiểm tra: từ trả lời “cái gì? con gì?” hay “thế nào?” thì không phải việc làm – loại."
     },
     {
      "id": "t1-q3",
@@ -141,7 +141,7 @@
       "nhìn thấy"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm từ cho biết bạn Lan làm gì.\nDấu hiệu nhận biết: từ chỉ hoạt động trả lời câu hỏi “Ai làm gì?”.\nCách nghĩ: con hỏi “Bạn Lan làm gì với biển?”. Ví dụ: “Mèo đuổi chuột.” – Mèo làm gì? – đuổi. Con làm tương tự với câu trong đề.\nTự kiểm tra: tên người, tên cảnh vật trả lời “Ai? Cái gì?”; từ chỉ số lần không phải việc làm – loại."
+     "hint": "Đề hỏi gì? Tìm từ cho biết bạn Lan làm gì.\nDấu hiệu nhận biết: từ chỉ hoạt động trả lời câu hỏi “Ai làm gì?”.\nCách nghĩ: Ví dụ: “Mèo đuổi chuột.” – Mèo làm gì? – đuổi. Con hỏi tương tự với câu trong đề: “Bạn Lan làm gì?”.\nTự kiểm tra: thay từ con chọn vào câu “Bạn ấy đang ... ” – nghe ra một việc làm thì đúng."
     },
     {
      "id": "t1-q8",
@@ -153,7 +153,7 @@
       "vàng óng"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm từ cho biết tia nắng trông thế nào.\nDấu hiệu nhận biết: từ chỉ đặc điểm trả lời câu hỏi “thế nào?”, thường nói về màu sắc.\nCách nghĩ: Ví dụ “Quả bóng đỏ chót.” – Quả bóng thế nào? – đỏ chót. Con hỏi tương tự: “Những tia nắng thế nào?”\nTự kiểm tra: từ gọi tên sự vật (cái gì?) và từ chỉ việc làm (làm gì?) thì loại."
+     "hint": "Đề hỏi gì? Tìm từ cho biết tia nắng trông thế nào.\nDấu hiệu nhận biết: từ chỉ đặc điểm trả lời câu hỏi “thế nào?”.\nCách nghĩ: Ví dụ “Quả bóng đỏ chót.” – Quả bóng thế nào? – đỏ chót. Con hỏi tương tự: “Những tia nắng thế nào?”\nTự kiểm tra: từ gọi tên sự vật (cái gì?) và từ chỉ việc làm (làm gì?) thì loại."
     },
     {
      "id": "t1-q9",
@@ -165,7 +165,7 @@
       "trên"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tìm từ gọi tên một sự vật có trong câu.\nDấu hiệu nhận biết: từ chỉ sự vật trả lời “Cái gì? Con gì?”.\nCách nghĩ: Ví dụ “Con mèo nằm trên ghế.” – mèo nằm trên cái gì? – ghế, đó là sự vật. Con hỏi tương tự: chú gà đứng gáy ở trên cái gì?\nTự kiểm tra: từ chỉ việc làm (làm gì?), từ tả tiếng kêu (thế nào?) và từ chỉ vị trí (trên, dưới) không phải tên sự vật – loại."
+     "hint": "Đề hỏi gì? Tìm từ gọi tên một sự vật có trong câu.\nDấu hiệu nhận biết: từ chỉ sự vật trả lời “Cái gì? Con gì?”.\nCách nghĩ: Ví dụ “Con mèo nằm trên ghế.” – từ “ghế” trả lời được “cái gì?” nên là sự vật. Con hỏi “Cái gì?” với từng lựa chọn trong đề.\nTự kiểm tra: ghép từ con chọn vào câu “Đây là ...” – nghe hợp lý thì đó đúng là tên sự vật."
     },
     {
      "id": "t1-q10",
@@ -177,7 +177,7 @@
       "trong xanh"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm từ điền vào chỗ trống cho câu đúng và hay.\nDấu hiệu nhận biết: chữ “và mặn chát” – mặn chát là đặc điểm, nên từ đứng trước chữ “và” cũng phải là từ chỉ đặc điểm.\nCách nghĩ: Nước biển thế nào? Từ nào tả được màu sắc của nước biển?\nTự kiểm tra: đọc lại cả câu với từng từ; từ chỉ việc làm hay tên sự vật ghép vào nghe không hợp lý thì loại."
+     "hint": "Đề hỏi gì? Tìm từ điền vào chỗ trống cho câu đúng và hay.\nDấu hiệu nhận biết: chữ “và mặn chát” – mặn chát là đặc điểm, nên từ đứng trước chữ “và” cũng phải là từ chỉ đặc điểm.\nCách nghĩ: con hỏi “Nước biển thế nào?” – từ nào trả lời được câu hỏi này?\nTự kiểm tra: đọc lại cả câu với từ con chọn; câu phải nghe tự nhiên, nói đúng về nước biển."
     },
     {
      "id": "t1-q11",
@@ -201,7 +201,7 @@
       "tím biếc"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Trong các từ, ba từ chỉ màu sắc; tìm từ KHÔNG chỉ màu sắc.\nDấu hiệu nhận biết: từ chỉ màu sắc ghép được sau chữ “màu ...” và trả lời “thế nào?”.\nCách nghĩ: Ví dụ “đỏ thắm, vàng tươi, cái bàn” – “cái bàn” lạc nhóm vì là tên đồ vật. Từ nào trong đề là tên của một vật con ăn được, cầm được?\nTự kiểm tra: hỏi “Cái gì? Quả gì?” – từ nào trả lời được thì đó là sự vật, không phải màu."
+     "hint": "Đề hỏi gì? Trong các từ, ba từ chỉ màu sắc; tìm từ KHÔNG chỉ màu sắc.\nDấu hiệu nhận biết: từ chỉ màu sắc ghép được sau chữ “màu ...” và trả lời “thế nào?”.\nCách nghĩ: Ví dụ “đỏ thắm, vàng tươi, cái bàn” – “cái bàn” lạc nhóm vì là tên đồ vật. Con ghép từng từ trong đề vào sau chữ “màu ...”: từ nào ghép vào nghe không ổn?\nTự kiểm tra: hỏi “Cái gì?” với từ con chọn – trả lời được thì nó là sự vật, không phải màu."
     },
     {
      "id": "t1-q13",
@@ -225,7 +225,7 @@
       "Chỉ ghi ngày tháng"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Một tin nhắn đầy đủ gồm những phần nào.\nDấu hiệu nhận biết: tin nhắn phải ngắn gọn nhưng người đọc hiểu ngay.\nCách nghĩ: tưởng tượng mẹ đọc mảnh giấy con để lại. Mẹ có biết con nhắn cho ai không? Con nhắn việc gì? Nếu không ghi tên, mẹ có biết ai viết không?\nTự kiểm tra: ý nào làm tin nhắn quá dài dòng, hoặc chỉ có một chi tiết thì người đọc không hiểu – loại."
+     "hint": "Đề hỏi gì? Một tin nhắn đầy đủ gồm những phần nào.\nDấu hiệu nhận biết: tin nhắn phải ngắn gọn nhưng người đọc hiểu ngay.\nCách nghĩ: tưởng tượng mẹ đọc mảnh giấy con để lại. Mẹ có biết con nhắn cho ai không? Con nhắn việc gì? Nếu không ghi tên, mẹ có biết ai viết không?\nTự kiểm tra: thử viết một tin nhắn theo ý con chọn rồi đọc lại: người đọc đã hiểu đủ chưa?"
     },
     {
      "id": "t1-q15",
@@ -237,7 +237,7 @@
       "Hôm nay trời nắng đẹp quá!"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Chọn tin nhắn giúp mẹ biết rõ con đi đâu.\nDấu hiệu nhận biết: tin nhắn tốt có gọi người nhận, có nội dung rõ ràng và có tên người viết.\nCách nghĩ: đọc từng tin nhắn và tự hỏi: mẹ đọc xong có biết con ở đâu, làm gì, mấy giờ về, ai nhắn không?\nTự kiểm tra: tin nhắn quá cụt, chỉ hỏi lại mẹ, hoặc nói chuyện thời tiết thì không báo được việc con đi – loại."
+     "hint": "Đề hỏi gì? Chọn tin nhắn giúp mẹ biết rõ con đi đâu.\nDấu hiệu nhận biết: tin nhắn tốt có gọi người nhận, có nội dung rõ ràng và có tên người viết.\nCách nghĩ: đọc từng tin nhắn và tự hỏi: mẹ đọc xong có biết con ở đâu, làm gì, mấy giờ về, ai nhắn không?\nTự kiểm tra: con đóng vai mẹ đọc tin nhắn con chọn – mẹ có còn phải lo lắng hay hỏi lại điều gì không?"
     },
     {
      "id": "t1-q16",
@@ -261,7 +261,7 @@
       "Kể về một bạn trong lớp"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Câu mở đầu đoạn văn kể nên nói điều gì.\nDấu hiệu nhận biết: câu mở đầu giúp người đọc biết câu chuyện kể về việc gì.\nCách nghĩ: Ví dụ: “Sáng chủ nhật, em cùng bố đi câu cá.” Câu này cho người đọc biết những gì? Con so với các lựa chọn.\nTự kiểm tra: cảm xúc sau khi làm xong thường để ở cuối đoạn; chuyện không liên quan tới hoạt động thì loại."
+     "hint": "Đề hỏi gì? Câu mở đầu đoạn văn kể nên nói điều gì.\nDấu hiệu nhận biết: câu mở đầu giúp người đọc biết câu chuyện kể về việc gì.\nCách nghĩ: Ví dụ: “Sáng chủ nhật, em cùng bố đi câu cá.” Câu này cho người đọc biết những gì? Con so với các lựa chọn.\nTự kiểm tra: nếu chỉ đọc câu đầu tiên, người đọc đã biết đoạn văn sắp kể về chuyện gì chưa?"
     },
     {
      "id": "t1-q18",
@@ -273,7 +273,7 @@
       "Sau đó, em tưới nước cho cây."
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Câu nào hợp để kết thúc đoạn văn.\nDấu hiệu nhận biết: câu kết thường nói cảm xúc, suy nghĩ của em sau khi làm xong việc.\nCách nghĩ: xếp các câu theo thứ tự: câu nào giới thiệu? Câu nào kể việc đang làm? Câu nào nói em cảm thấy thế nào?\nTự kiểm tra: câu có thời gian (“Chủ nhật tuần trước”) hợp để mở đầu; câu có “sau đó” hay kể việc đang làm thì nằm ở giữa – loại."
+     "hint": "Đề hỏi gì? Câu nào hợp để kết thúc đoạn văn.\nDấu hiệu nhận biết: câu kết thường nói cảm xúc, suy nghĩ của em sau khi làm xong việc.\nCách nghĩ: xếp các câu theo thứ tự: câu nào giới thiệu? Câu nào kể việc đang làm? Câu nào nói em cảm thấy thế nào?\nTự kiểm tra: đọc cả đoạn với câu con chọn đặt ở cuối – đoạn văn có khép lại tự nhiên, không còn dở dang không?"
     },
     {
      "id": "t1-q19",
@@ -285,7 +285,7 @@
       "đầu tiên, sau đó, cuối cùng"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm nhóm từ giúp người đọc biết việc nào làm trước, việc nào làm sau.\nDấu hiệu nhận biết: từ chỉ thứ tự thường đứng đầu câu, trước mỗi việc làm.\nCách nghĩ: khi kể “Em đánh răng. Em rửa mặt. Em ăn sáng.”, con thêm những từ nào vào đầu mỗi câu để người nghe biết thứ tự?\nTự kiểm tra: từ chỉ cảm xúc, màu sắc hay đồ vật không cho biết thứ tự – loại."
+     "hint": "Đề hỏi gì? Tìm nhóm từ giúp người đọc biết việc nào làm trước, việc nào làm sau.\nDấu hiệu nhận biết: từ chỉ thứ tự thường đứng đầu câu, trước mỗi việc làm.\nCách nghĩ: khi kể “Em đánh răng. Em rửa mặt. Em ăn sáng.”, con thêm những từ nào vào đầu mỗi câu để người nghe biết thứ tự?\nTự kiểm tra: lắp nhóm từ con chọn vào ba câu trên – người nghe có biết việc nào trước, việc nào sau không?"
     },
     {
      "id": "t1-q20",
@@ -309,7 +309,7 @@
       "Ơ"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm chữ hoa có dấu mũ (^) ở trên đầu.\nDấu hiệu nhận biết: dấu mũ nhọn như cái nón úp, khác dấu cong hình vòng cung và khác cái “râu”.\nCách nghĩ: con viết chữ thường của từng chữ ra nháp: chữ nào có hình ^ ở trên đầu? Ví dụ chữ ê, ô cũng có dấu mũ.\nTự kiểm tra: chữ không có gì trên đầu, chữ có dấu cong, chữ có râu bên phải – loại."
+     "hint": "Đề hỏi gì? Tìm chữ hoa có dấu mũ (^) ở trên đầu.\nDấu hiệu nhận biết: dấu mũ nhọn như cái nón úp, khác dấu cong hình vòng cung và khác cái “râu”.\nCách nghĩ: con viết chữ thường của từng chữ ra nháp: chữ nào có hình ^ ở trên đầu? Ví dụ chữ ê, ô cũng có dấu mũ.\nTự kiểm tra: đọc to chữ con chọn – tên của nó có đọc là “... mũ” không?"
     },
     {
      "id": "t1-q22",
@@ -381,7 +381,7 @@
       "ch – ch"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Điền tr hay ch vào hai chỗ trống, theo đúng thứ tự.\nDấu hiệu nhận biết: mỗi lựa chọn có hai phần: phần đầu cho chỗ trống thứ nhất, phần sau cho chỗ trống thứ hai.\nCách nghĩ: tiếng thứ nhất giống tiếng trong từ “bầu ...ời” con hay viết. Tiếng thứ hai là tiếng dùng để gọi thân mật con vật, như “...ú mèo”, “...ú cún”. Con viết thử cả hai cách xem cách nào quen mắt.\nTự kiểm tra: điền xong, đọc lại cả câu và so với cách viết trong sách."
+     "hint": "Đề hỏi gì? Điền tr hay ch vào hai chỗ trống, theo đúng thứ tự.\nDấu hiệu nhận biết: mỗi lựa chọn có hai phần: phần đầu cho chỗ trống thứ nhất, phần sau cho chỗ trống thứ hai.\nCách nghĩ: làm từng chỗ trống một. Con viết thử cả hai cách (tr và ch) của tiếng đó ra nháp, cách nào con đã gặp trong sách vở thì chọn. Ví dụ: “quả ...anh” – viết “chanh” mới quen mắt.\nTự kiểm tra: điền xong, đọc lại cả câu và so với cách viết trong sách."
     },
     {
      "id": "t1-q28",
@@ -429,7 +429,7 @@
       "Em đọc truyện."
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm câu có từ nói về đặc điểm (màu sắc, hình dáng...).\nDấu hiệu nhận biết: từ chỉ đặc điểm trả lời “thế nào?”.\nCách nghĩ: Ví dụ “Lá cây xanh mướt.” – lá cây thế nào? – xanh mướt. Con đặt câu hỏi “... thế nào?” cho từng câu.\nTự kiểm tra: câu chỉ có việc làm (ngủ, đi, đọc...) là câu nói về hoạt động – loại."
+     "hint": "Đề hỏi gì? Tìm câu có từ nói về đặc điểm (màu sắc, hình dáng...).\nDấu hiệu nhận biết: từ chỉ đặc điểm trả lời “thế nào?”.\nCách nghĩ: Ví dụ “Lá cây xanh mướt.” – lá cây thế nào? – xanh mướt. Con đặt câu hỏi “... thế nào?” cho từng câu.\nTự kiểm tra: tìm trong câu con chọn từ trả lời “thế nào?” – nếu chỉ thấy từ trả lời “làm gì?” thì chọn lại."
     },
     {
      "id": "t1-q32",
@@ -510,7 +510,7 @@
       "nhặt rau, thái thịt, luộc"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm nhóm từ chỉ những việc làm trong bếp khi nấu ăn.\nDấu hiệu nhận biết: từ chỉ hoạt động trả lời câu hỏi “làm gì?”.\nCách nghĩ: con ghép từng từ vào câu “Mẹ đang ... trong bếp.” Ví dụ: “Mẹ đang nấu cơm, rán cá.” Nhóm nào cả ba từ ghép vào đều hợp lý?\nTự kiểm tra: nhóm gồm tên đồ dùng (cái gì?) hoặc tả mùi vị (thế nào?) thì loại."
+     "hint": "Đề hỏi gì? Tìm nhóm từ chỉ những việc làm trong bếp khi nấu ăn.\nDấu hiệu nhận biết: từ chỉ hoạt động trả lời câu hỏi “làm gì?”.\nCách nghĩ: con ghép từng từ vào câu “Mẹ đang ... trong bếp.” Ví dụ: “Mẹ đang nấu cơm, rán cá.” Nhóm nào cả ba từ ghép vào đều hợp lý?\nTự kiểm tra: chỉ cần một từ trong nhóm trả lời “cái gì?” hay “thế nào?” là cả nhóm không đúng."
     },
     {
      "id": "t2-q2",
@@ -522,7 +522,7 @@
       "bơi lội"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm từ chỉ một hoạt động thể thao (việc con làm để rèn luyện cơ thể).\nDấu hiệu nhận biết: từ chỉ hoạt động trả lời “làm gì?”.\nCách nghĩ: ghép từng từ vào câu “Hè này, em đi học ...”. Ví dụ: “Em đi học võ, đi chạy bộ.” Từ nào là một môn con có thể tập?\nTự kiểm tra: tên nơi chơi, tên dụng cụ (cái gì?) và từ tả sức khỏe (thế nào?) thì loại."
+     "hint": "Đề hỏi gì? Tìm từ chỉ một hoạt động thể thao (việc con làm để rèn luyện cơ thể).\nDấu hiệu nhận biết: từ chỉ hoạt động trả lời “làm gì?”.\nCách nghĩ: ghép từng từ vào câu “Hè này, em đi học ...”. Ví dụ: “Em đi học võ, đi chạy bộ.” Từ nào ghép vào nghe hợp lý?\nTự kiểm tra: hỏi “Em làm gì?” – từ con chọn phải trả lời được câu hỏi này."
     },
     {
      "id": "t2-q3",
@@ -546,7 +546,7 @@
       "vàng"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm từ chỉ việc làm với quả trứng trước khi rán.\nDấu hiệu nhận biết: chỗ trống đứng trước chữ “trứng” – cần một từ chỉ hoạt động (làm gì với trứng?).\nCách nghĩ: trước khi đổ vào chảo, mẹ cầm đũa khuấy thật nhanh cho trứng tan đều – việc đó gọi là gì? Ví dụ khác: “Mẹ dạy em ... rau.” – nhặt rau.\nTự kiểm tra: từ chỉ mùi, màu (thế nào?) và tên đồ dùng (cái gì?) không chỉ việc làm – loại."
+     "hint": "Đề hỏi gì? Tìm từ chỉ việc làm với quả trứng trước khi rán.\nDấu hiệu nhận biết: chỗ trống đứng trước chữ “trứng” – cần một từ chỉ hoạt động (làm gì với trứng?).\nCách nghĩ: Ví dụ khác: “Mẹ dạy em ... rau.” – nhặt rau. Con nhớ lại lúc mẹ làm trứng rán: sau khi đập trứng vào bát, mẹ làm gì với trứng?\nTự kiểm tra: đọc lại cả câu với từ con chọn – câu phải nói được mẹ dạy em làm một việc."
     },
     {
      "id": "t2-q5",
@@ -558,7 +558,7 @@
       "Bơi thật lâu không nghỉ"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Việc phải làm đầu tiên khi tập bơi.\nDấu hiệu nhận biết: chữ “trước tiên” và chuyện an toàn khi xuống nước.\nCách nghĩ: trước giờ chạy hay đá bóng, thầy cô thể dục luôn cho cả lớp làm gì? Vì sao cần làm như vậy trước khi vận động mạnh?\nTự kiểm tra: việc nào có thể nguy hiểm (một mình ra chỗ sâu, nhảy vội, bơi quá sức) thì loại."
+     "hint": "Đề hỏi gì? Việc phải làm đầu tiên khi tập bơi.\nDấu hiệu nhận biết: chữ “trước tiên” và chuyện an toàn khi xuống nước.\nCách nghĩ: trước giờ chạy hay đá bóng, thầy cô thể dục luôn cho cả lớp làm gì? Vì sao cần làm như vậy trước khi vận động mạnh?\nTự kiểm tra: tự hỏi “Làm việc này trước tiên thì có an toàn cho mình không?” – việc nào có thể nguy hiểm thì loại."
     },
     {
      "id": "t2-q6",
@@ -570,7 +570,7 @@
       "tuyết, áo bông, lò sưởi"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm nhóm gồm những thứ hay gặp vào mùa hè.\nDấu hiệu nhận biết: mùa hè trời nóng, học sinh được nghỉ, sân trường có hoa nở đỏ.\nCách nghĩ: con nhớ mùa hè: hoa gì nở khi sắp nghỉ hè? Con gì kêu râm ran trên cây? Quả gì ăn mát lạnh? Nhóm nào khớp cả ba?\nTự kiểm tra: nhóm có đồ ngày Tết, cảnh mùa thu hoặc đồ chống rét mùa đông thì loại."
+     "hint": "Đề hỏi gì? Tìm nhóm gồm những thứ hay gặp vào mùa hè.\nDấu hiệu nhận biết: mùa hè trời nóng, học sinh được nghỉ học.\nCách nghĩ: với mỗi nhóm, con hỏi: những thứ này con hay gặp vào dịp nào – ngày Tết, mùa thu, mùa đông hay mùa hè?\nTự kiểm tra: nhóm con chọn phải hợp với mùa hè ở CẢ ba thứ, không được lẫn một thứ của mùa khác."
     },
     {
      "id": "t2-q7",
@@ -582,7 +582,7 @@
       "mát mẻ"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tìm từ tả thời tiết của mùa hè.\nDấu hiệu nhận biết: mùa hè trời nóng – từ cần tìm phải tả cái nóng.\nCách nghĩ: con hỏi “Trời mùa hè thế nào?”. Từ nào cho cảm giác nóng, ngột ngạt, khó chịu?\nTự kiểm tra: từ tả trời lạnh hoặc mát dịu dễ chịu thì là của mùa khác – loại."
+     "hint": "Đề hỏi gì? Tìm từ tả thời tiết của mùa hè.\nDấu hiệu nhận biết: từ chỉ đặc điểm trả lời “thế nào?”; con nghĩ xem mùa hè trời nóng hay lạnh.\nCách nghĩ: con hỏi “Trời mùa hè thế nào?”. Với từng từ, con nghĩ: từ này làm mình thấy nóng, mát hay lạnh?\nTự kiểm tra: đọc câu “Trưa hè, trời ...” với từ con chọn – nghe có đúng cảm giác buổi trưa hè không?"
     },
     {
      "id": "t2-q8",
@@ -594,7 +594,7 @@
       "u ám"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm từ tả nắng mùa hè.\nDấu hiệu nhận biết: chữ “Nắng hè” – nắng mùa hè rất gắt, sáng lóa mắt.\nCách nghĩ: nắng hè mạnh hay yếu? Nhìn lên có bị lóa mắt không? Từ nào tả được ánh nắng như thế?\nTự kiểm tra: từ tả cái lạnh, cái ướt hay trời tối âm u không hợp với nắng – loại."
+     "hint": "Đề hỏi gì? Tìm từ tả nắng mùa hè.\nDấu hiệu nhận biết: chữ “Nắng hè” – con nhớ lại nắng buổi trưa hè mạnh hay yếu.\nCách nghĩ: từ cần điền phải tả được ánh nắng. Con thử ghép từng từ vào “nắng ...” – từ nào nói về ánh nắng hè?\nTự kiểm tra: đọc lại cả câu với từ con chọn – câu có tả đúng nắng mùa hè không?"
     },
     {
      "id": "t2-q9",
@@ -606,7 +606,7 @@
       "nóng nực"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm từ chỉ một trò vui chơi của bạn nhỏ trong hè.\nDấu hiệu nhận biết: từ chỉ hoạt động trả lời “làm gì?”.\nCách nghĩ: ghép từng từ vào câu “Hè này, chúng em được ...”. Ví dụ: “Hè này, chúng em được đi cắm trại.” Từ nào ghép vào hợp lý?\nTự kiểm tra: tên hoa, tên con vật (cái gì? con gì?) và từ tả thời tiết (thế nào?) thì loại."
+     "hint": "Đề hỏi gì? Tìm từ chỉ một trò vui chơi của bạn nhỏ trong hè.\nDấu hiệu nhận biết: từ chỉ hoạt động trả lời “làm gì?”.\nCách nghĩ: ghép từng từ vào câu “Hè này, chúng em được ...”. Ví dụ: “Hè này, chúng em được đi cắm trại.” Từ nào ghép vào hợp lý?\nTự kiểm tra: hỏi “Chúng em làm gì?” – từ con chọn phải trả lời được câu này."
     },
     {
      "id": "t2-q10",
@@ -618,7 +618,7 @@
       "góc sân"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm từ cho biết hoa phượng nở trông thế nào.\nDấu hiệu nhận biết: từ chỉ đặc điểm trả lời “thế nào?” – ở đây là màu sắc.\nCách nghĩ: Ví dụ “Lúa chín vàng óng cả cánh đồng.” – lúa thế nào? – vàng óng. Con hỏi tương tự: hoa phượng nở thế nào?\nTự kiểm tra: tên sự vật (cái gì?) và từ chỉ hoạt động (làm gì?) thì loại."
+     "hint": "Đề hỏi gì? Tìm từ cho biết hoa phượng nở trông thế nào.\nDấu hiệu nhận biết: từ chỉ đặc điểm trả lời “thế nào?”.\nCách nghĩ: Ví dụ “Lúa chín vàng óng cả cánh đồng.” – lúa thế nào? – vàng óng. Con hỏi tương tự: hoa phượng nở thế nào?\nTự kiểm tra: tên sự vật (cái gì?) và từ chỉ hoạt động (làm gì?) thì loại."
     },
     {
      "id": "t2-q11",
@@ -642,7 +642,7 @@
       "Thay cho dấu chấm"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Dấu hai chấm trong câu này có nhiệm vụ gì.\nDấu hiệu nhận biết: phần sau dấu hai chấm được đặt trong dấu ngoặc kép.\nCách nghĩ: phần trong ngoặc kép là gì – một danh sách nhiều thứ, hay là câu ai đó nói ra? Ai đã “reo lên”?\nTự kiểm tra: phía sau không có danh sách cách nhau bằng dấu phẩy; dấu hai chấm cũng không đứng cuối câu – loại các ý không khớp."
+     "hint": "Đề hỏi gì? Dấu hai chấm trong câu này có nhiệm vụ gì.\nDấu hiệu nhận biết: phần sau dấu hai chấm được đặt trong dấu ngoặc kép.\nCách nghĩ: phần trong ngoặc kép là gì – một danh sách nhiều thứ, hay là câu ai đó nói ra? Ai đã “reo lên”?\nTự kiểm tra: đọc lại phần sau dấu hai chấm và kiểm tra xem ý con chọn có đúng với phần đó không."
     },
     {
      "id": "t2-q13",
@@ -678,7 +678,7 @@
       "Bé ngủ ngon"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Câu nào thiếu dấu hai chấm.\nDấu hiệu nhận biết: câu có lời nói của nhân vật trong ngoặc kép, hoặc câu có danh sách nhiều thứ.\nCách nghĩ: con tìm câu có một người nói ra lời của mình (có dấu ngoặc kép). Ví dụ: Bà bảo: “Cháu ngoan quá!” – trước lời nói có dấu hai chấm.\nTự kiểm tra: câu ngắn chỉ kể một việc, không có lời nói, không có danh sách thì không cần dấu hai chấm – loại."
+     "hint": "Đề hỏi gì? Câu nào thiếu dấu hai chấm.\nDấu hiệu nhận biết: dấu hai chấm đứng trước lời nói của nhân vật hoặc trước phần kể ra nhiều thứ.\nCách nghĩ: Ví dụ: Bà bảo: “Cháu ngoan quá!” – trước lời bà nói có dấu hai chấm. Con xem câu nào có phần giống như vậy.\nTự kiểm tra: thêm dấu hai chấm vào câu con chọn rồi đọc lại – phía sau dấu có phải lời nói hoặc danh sách không?"
     },
     {
      "id": "t2-q16",
@@ -690,7 +690,7 @@
       "Giá tiền của món ăn"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Sau khi giới thiệu món ăn, phần nào nên viết tiếp theo.\nDấu hiệu nhận biết: đoạn văn hướng dẫn cách làm phải theo thứ tự như khi làm thật.\nCách nghĩ: muốn nấu một món, trước khi bắt tay vào làm, trong bếp con phải có sẵn những gì?\nTự kiểm tra: cảm nghĩ khi ăn thường để cuối đoạn; tên bạn hay giá tiền không liên quan tới cách làm – loại."
+     "hint": "Đề hỏi gì? Sau khi giới thiệu món ăn, phần nào nên viết tiếp theo.\nDấu hiệu nhận biết: đoạn văn hướng dẫn cách làm phải theo thứ tự như khi làm thật.\nCách nghĩ: muốn nấu một món, trước khi bắt tay vào làm, trong bếp con phải có sẵn những gì?\nTự kiểm tra: người đọc làm theo bài của con – phần con chọn có giúp họ bắt đầu nấu được không?"
     },
     {
      "id": "t2-q17",
@@ -726,7 +726,7 @@
       "Nguyên liệu gồm rau muống, lạc rang, chanh."
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Câu nào hợp để kết thúc đoạn văn nêu cách làm món ăn.\nDấu hiệu nhận biết: câu kết thường là nhận xét, cảm nghĩ về món ăn sau khi làm xong.\nCách nghĩ: câu nào kể một bước làm? Câu nào nói nguyên liệu? Câu nào nói món ăn ngon thế nào, mọi người thấy ra sao?\nTự kiểm tra: câu bắt đầu bằng từ chỉ thứ tự (đầu tiên, tiếp theo) và câu kể nguyên liệu nằm ở đầu hoặc giữa – loại."
+     "hint": "Đề hỏi gì? Câu nào hợp để kết thúc đoạn văn nêu cách làm món ăn.\nDấu hiệu nhận biết: câu kết thường là nhận xét, cảm nghĩ về món ăn sau khi làm xong.\nCách nghĩ: câu nào kể một bước làm? Câu nào nói nguyên liệu? Câu nào nói về món ăn sau khi đã làm xong?\nTự kiểm tra: đặt câu con chọn ở cuối đoạn rồi đọc lại – đoạn văn có khép lại tự nhiên không?"
     },
     {
      "id": "t2-q20",
@@ -738,7 +738,7 @@
       "Giới thiệu bạn, điều em quý ở bạn và tình cảm của em"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Đoạn văn nêu cảm nghĩ về một người bạn cần viết những gì.\nDấu hiệu nhận biết: chữ “cảm nghĩ” – em phải nói ra suy nghĩ, tình cảm của mình về bạn.\nCách nghĩ: lựa chọn nào giúp người đọc biết bạn là ai, và em nghĩ gì, cảm thấy thế nào về bạn?\nTự kiểm tra: chỉ kể đồ chơi, con vật, hoặc chỉ kể chuyện của riêng em thì chưa nói về tình cảm với bạn – loại."
+     "hint": "Đề hỏi gì? Đoạn văn nêu cảm nghĩ về một người bạn cần viết những gì.\nDấu hiệu nhận biết: chữ “cảm nghĩ” – em phải nói ra suy nghĩ, tình cảm của mình về bạn.\nCách nghĩ: lựa chọn nào giúp người đọc biết bạn là ai, và em nghĩ gì, cảm thấy thế nào về bạn?\nTự kiểm tra: đọc đoạn văn viết theo ý con chọn, người đọc có biết em quý bạn thế nào không?"
     },
     {
      "id": "t2-q21",
@@ -750,7 +750,7 @@
       "Minh có một chiếc cặp màu xanh."
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm câu nói lên tình cảm của em với bạn.\nDấu hiệu nhận biết: câu có từ chỉ tình cảm như: yêu, quý, thương, mến...\nCách nghĩ: đọc từng câu và hỏi: câu này chỉ cho biết thông tin về bạn, hay nói ra em cảm thấy thế nào về bạn?\nTự kiểm tra: câu chỉ nói lớp học, nhà ở, đồ dùng của bạn là câu giới thiệu – loại."
+     "hint": "Đề hỏi gì? Tìm câu nói lên tình cảm của em với bạn.\nDấu hiệu nhận biết: câu nói tình cảm cho biết em cảm thấy thế nào về bạn, không chỉ kể thông tin.\nCách nghĩ: đọc từng câu và hỏi: câu này chỉ cho biết thông tin về bạn (học lớp nào, ở đâu, có đồ gì), hay nói ra lòng em đối với bạn?\nTự kiểm tra: đọc câu con chọn rồi hỏi “Em thấy bạn thế nào?” – câu đã trả lời chưa?"
     },
     {
      "id": "t2-q22",
@@ -786,7 +786,7 @@
       "nàn dó"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm từ viết đúng (l hay n, d hay gi).\nDấu hiệu nhận biết: mỗi từ có hai tiếng – con phải kiểm tra cả hai.\nCách nghĩ: tiếng thứ hai chỉ không khí chuyển động làm mát người – con nhớ cách viết trong bài “cơn ... mùa hè”. Tiếng thứ nhất giống tiếng trong “một ... khói bay lên”.\nTự kiểm tra: loại từ sai tiếng đầu, rồi loại từ sai tiếng sau."
+     "hint": "Đề hỏi gì? Tìm từ viết đúng (l hay n, d hay gi).\nDấu hiệu nhận biết: mỗi từ có hai tiếng – con phải kiểm tra cả hai.\nCách nghĩ: làm từng tiếng một. Con đọc to, viết thử tiếng đầu với l và với n, tiếng sau với d và với gi ra nháp – cách viết nào con từng gặp trong sách vở?\nTự kiểm tra: loại từ sai tiếng đầu, rồi loại từ sai tiếng sau."
     },
     {
      "id": "t2-q25",
@@ -798,7 +798,7 @@
       "lấp lánh"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm từ viết SAI (nhầm l và n).\nDấu hiệu nhận biết: có hai từ gần giống nhau – một đúng, một sai.\nCách nghĩ: từ láy tả ánh sáng nhấp nháy thường có hai tiếng cùng âm đầu. Ví dụ: “lung linh”, “long lanh”. Con so hai từ gần giống nhau trong đề.\nTự kiểm tra: các từ tả trời nóng con đã viết nhiều trong bài – đọc lại xem có quen mắt không; từ nào hai tiếng không “vần” với nhau thì đáng ngờ."
+     "hint": "Đề hỏi gì? Tìm từ viết SAI (nhầm l và n).\nDấu hiệu nhận biết: có hai từ gần giống nhau – một đúng, một sai.\nCách nghĩ: từ láy tả ánh sáng nhấp nháy thường có hai tiếng cùng âm đầu. Ví dụ: “lung linh”, “long lanh”. Con so hai từ gần giống nhau trong đề.\nTự kiểm tra: từ láy kiểu này hai tiếng lặp lại âm đầu – từ nào hai tiếng lại có âm đầu khác nhau thì đáng ngờ."
     },
     {
      "id": "t2-q26",
@@ -810,7 +810,7 @@
       "gi – d"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Điền r, d hay gi vào hai chỗ trống theo thứ tự.\nDấu hiệu nhận biết: mỗi lựa chọn có hai phần cho hai chỗ trống.\nCách nghĩ: tiếng thứ nhất chỉ không khí thổi nhè nhẹ – con nhớ cách viết như trong “cơn ... mát”. Tiếng thứ hai trái nghĩa với “hẹp” – con nhẩm lại cách viết trong vở.\nTự kiểm tra: điền xong đọc lại cả câu, so với cách viết các từ con đã học trong sách."
+     "hint": "Đề hỏi gì? Điền r, d hay gi vào hai chỗ trống theo thứ tự.\nDấu hiệu nhận biết: mỗi lựa chọn có hai phần cho hai chỗ trống.\nCách nghĩ: làm từng chỗ trống một. Con đọc to tiếng cần điền, viết thử với r, d, gi ra nháp – cách viết nào con từng gặp trong sách vở?\nTự kiểm tra: điền xong đọc lại cả câu, so với cách viết các từ con đã học trong sách."
     },
     {
      "id": "t2-q27",
@@ -858,7 +858,7 @@
       "Bố không dạy Lan nữa"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Câu văn cho thấy điều gì về Lan.\nDấu hiệu nhận biết: so sánh Lan lúc đầu và Lan sau một tuần.\nCách nghĩ: ngày đầu Lan thế nào? Sau một tuần Lan làm được gì? Sự thay đổi tốt lên đó gọi là gì, và nhờ đâu mà có?\nTự kiểm tra: đoạn văn có nói Lan ốm, Lan ghét học bơi, hay không ai dạy Lan nữa không? Nếu không thì loại."
+     "hint": "Đề hỏi gì? Câu văn cho thấy điều gì về Lan.\nDấu hiệu nhận biết: so sánh Lan lúc đầu và Lan sau một tuần.\nCách nghĩ: ngày đầu Lan thế nào? Sau một tuần Lan làm được gì? Sự thay đổi đó là tốt lên hay xấu đi, và nhờ đâu mà có?\nTự kiểm tra: ý con chọn phải có trong đoạn văn – con tìm lại câu văn làm bằng chứng."
     },
     {
      "id": "t2-q31",
@@ -870,7 +870,7 @@
       "ấm áp"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm từ có nghĩa giống “nóng nực”.\nDấu hiệu nhận biết: “cùng nghĩa” là hai từ nói về cùng một cảm giác, thay cho nhau được.\nCách nghĩ: Ví dụ: “to lớn” cùng nghĩa với “khổng lồ”. “Nóng nực” là cảm giác nóng khó chịu – từ nào cũng tả cái nóng khó chịu đó?\nTự kiểm tra: thay từ vào câu “Trưa hè trời ...” – từ nào nghe đúng ý? Từ tả cái lạnh, cái mát hay cái ấm dễ chịu thì loại."
+     "hint": "Đề hỏi gì? Tìm từ có nghĩa giống “nóng nực”.\nDấu hiệu nhận biết: “cùng nghĩa” là hai từ nói về cùng một cảm giác, thay cho nhau được.\nCách nghĩ: Ví dụ: “to lớn” cùng nghĩa với “khổng lồ”. “Nóng nực” là cảm giác nóng hay lạnh, dễ chịu hay khó chịu? Từ nào cũng tả cảm giác đó?\nTự kiểm tra: thay từ con chọn vào câu “Trưa hè trời nóng nực.” – ý câu có giữ nguyên không?"
     }
    ]
   },
@@ -951,7 +951,7 @@
       "tròn xoe"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm từ nói về tính nết (thói quen, cách cư xử) của một người.\nDấu hiệu nhận biết: tính nết là cái bên trong, không nhìn thấy ngay bằng mắt như dáng người hay màu da.\nCách nghĩ: Ví dụ: hiền lành, thật thà là tính nết. Con thử ghép vào câu “Bạn Hoa là người rất ...” – từ nào nói về cách bạn ấy học tập, làm việc?\nTự kiểm tra: từ tả vóc dáng, nước da, hình dáng bên ngoài thì không phải tính nết – loại."
+     "hint": "Đề hỏi gì? Tìm từ nói về tính nết (thói quen, cách cư xử) của một người.\nDấu hiệu nhận biết: tính nết là cái bên trong, không nhìn thấy ngay bằng mắt như dáng người hay màu da.\nCách nghĩ: Ví dụ: hiền lành, thật thà là tính nết. Với mỗi từ, con tự hỏi: muốn biết điều này, chỉ cần nhìn qua là thấy, hay phải sống cùng người đó mới biết?\nTự kiểm tra: ghép từ con chọn vào câu “Bạn Hoa có tính ...” – nghe hợp lý thì đúng."
     },
     {
      "id": "t3-q3",
@@ -975,7 +975,7 @@
       "hiền hậu, vui tính, ân cần"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm nhóm mà TẤT CẢ các từ đều chỉ đặc điểm.\nDấu hiệu nhận biết: chữ “toàn” – chỉ cần một từ lạc loại là cả nhóm sai.\nCách nghĩ: các nhóm giống nhau nhiều từ; con nhìn từ khác biệt của mỗi nhóm và hỏi: “Cô giáo thế nào?” – từ đó có trả lời được không?\nTự kiểm tra: nhóm có từ chỉ đồ vật, chỉ người (cái gì? ai?) hoặc chỉ việc làm (làm gì?) thì loại."
+     "hint": "Đề hỏi gì? Tìm nhóm mà TẤT CẢ các từ đều chỉ đặc điểm.\nDấu hiệu nhận biết: chữ “toàn” – chỉ cần một từ lạc loại là cả nhóm sai.\nCách nghĩ: các nhóm giống nhau nhiều từ; con nhìn từ khác biệt của mỗi nhóm và hỏi: “Cô giáo thế nào?” – từ đó có trả lời được không?\nTự kiểm tra: với nhóm con chọn, hỏi “Cô giáo thế nào?” lần lượt cho cả ba từ – từ nào cũng phải trả lời được."
     },
     {
      "id": "t3-q5",
@@ -987,7 +987,7 @@
       "buộc"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tìm từ chỉ đặc điểm điền vào câu tả mái tóc bà.\nDấu hiệu nhận biết: chữ “như cước” – cước là loại sợi màu trắng; câu đang so sánh màu tóc.\nCách nghĩ: mái tóc bà thế nào? Tóc người già thường có màu gì?\nTự kiểm tra: từ chỉ việc làm với tóc (làm gì?) và tên đồ dùng chải tóc (cái gì?) thì loại."
+     "hint": "Đề hỏi gì? Tìm từ chỉ đặc điểm điền vào câu tả mái tóc bà.\nDấu hiệu nhận biết: đề yêu cầu từ chỉ đặc điểm – từ trả lời câu hỏi “thế nào?”.\nCách nghĩ: con hỏi “Mái tóc của bà thế nào?”. Ví dụ khác: “Đôi má em bé hồng hào như quả đào.” – hồng hào cho biết đôi má thế nào.\nTự kiểm tra: đọc lại cả câu với từ con chọn – câu phải tả được mái tóc của bà."
     },
     {
      "id": "t3-q6",
@@ -999,7 +999,7 @@
       "thợ may"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tìm người làm việc ở trường học.\nDấu hiệu nhận biết: nghĩ tới nơi làm việc của từng nghề.\nCách nghĩ: mỗi ngày ở lớp, ai đứng trên bục giảng dạy các con học?\nTự kiểm tra: người làm việc ở cánh đồng, bệnh viện, tiệm may thì loại."
+     "hint": "Đề hỏi gì? Tìm người làm việc ở trường học.\nDấu hiệu nhận biết: nghĩ tới nơi làm việc của từng nghề.\nCách nghĩ: với mỗi nghề, con hỏi: người này hằng ngày làm việc ở đâu – ngoài đồng, bệnh viện, tiệm may hay trường học?\nTự kiểm tra: nhớ lại một ngày ở trường – con có gặp người làm nghề con chọn ở đó không?"
     },
     {
      "id": "t3-q7",
@@ -1011,7 +1011,7 @@
       "bút, thước kẻ, vở"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm nhóm từ chỉ đồ dùng con mang theo để học.\nDấu hiệu nhận biết: đồ dùng học tập là những thứ con xếp vào cặp sách.\nCách nghĩ: tối nay con soạn cặp: con cần những thứ gì để viết, để kẻ, để ghi bài?\nTự kiểm tra: nhóm đồ chơi, đồ nấu bếp, đồ làm ruộng thì loại."
+     "hint": "Đề hỏi gì? Tìm nhóm từ chỉ đồ dùng con mang theo để học.\nDấu hiệu nhận biết: đồ dùng học tập là những thứ con xếp vào cặp sách.\nCách nghĩ: tối nay con soạn cặp: con cần những thứ gì để viết, để kẻ, để ghi bài?\nTự kiểm tra: tưởng tượng con xếp cả ba thứ trong nhóm con chọn vào cặp – thứ nào cũng phải dùng được trong giờ học."
     },
     {
      "id": "t3-q8",
@@ -1023,7 +1023,7 @@
       "thân thiện"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm từ chỉ một việc làm ở trường.\nDấu hiệu nhận biết: từ chỉ hoạt động trả lời câu hỏi “làm gì?”.\nCách nghĩ: ghép từng từ vào câu “Ở trường, chúng em ...”. Ví dụ: “Ở trường, chúng em tập thể dục giữa giờ.”\nTự kiểm tra: tên phòng, tên đồ vật (cái gì?) và từ tả tính cách (thế nào?) thì loại."
+     "hint": "Đề hỏi gì? Tìm từ chỉ một việc làm ở trường.\nDấu hiệu nhận biết: từ chỉ hoạt động trả lời câu hỏi “làm gì?”.\nCách nghĩ: ghép từng từ vào câu “Ở trường, chúng em ...”. Ví dụ: “Ở trường, chúng em tập thể dục giữa giờ.”\nTự kiểm tra: hỏi “Chúng em làm gì?” – từ con chọn phải trả lời được câu này."
     },
     {
      "id": "t3-q9",
@@ -1047,7 +1047,7 @@
       "trống trường"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm vật phát ra tiếng báo giờ ra chơi.\nDấu hiệu nhận biết: chữ “Tiếng ... vang lên” – vật cần điền phải kêu thành tiếng to.\nCách nghĩ: ở trường, đến giờ ra chơi con nghe tiếng gì “tùng tùng tùng”? Tiếng đó phát ra từ vật nào?\nTự kiểm tra: đồ vật nào không tự phát ra tiếng vang thì loại."
+     "hint": "Đề hỏi gì? Tìm vật phát ra tiếng báo giờ ra chơi.\nDấu hiệu nhận biết: chữ “Tiếng ... vang lên” – vật cần điền phải kêu thành tiếng to.\nCách nghĩ: con nhớ lại ở trường con: đến giờ vào lớp hay ra chơi, con nghe thấy âm thanh gì? Âm thanh đó phát ra từ vật nào?\nTự kiểm tra: vật con chọn có tự phát ra tiếng vang to để cả trường nghe thấy không?"
     },
     {
      "id": "t3-q11",
@@ -1079,7 +1079,7 @@
      "options": [
       "Hôm nay ai trực nhật.",
       "Hôm nay ai trực nhật?",
-      "Em là học sinh lớp 3?",
+      "Bạn tên là gì.",
       "Sân trường rộng quá?"
      ],
      "answer": 1,
@@ -1095,7 +1095,7 @@
       "muộn"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm từ dùng để hỏi trong câu.\nDấu hiệu nhận biết: từ để hỏi là những từ như: ai, gì, đâu, nào, khi nào, tại sao...\nCách nghĩ: Ví dụ “Tại sao trời mưa?” – từ để hỏi là “tại sao”, hỏi về lí do. Trong câu của đề, từ nào hỏi về lí do bạn đến muộn?\nTự kiểm tra: từ chỉ người, việc làm hay đặc điểm không phải từ để hỏi – loại."
+     "hint": "Đề hỏi gì? Tìm từ dùng để hỏi trong câu.\nDấu hiệu nhận biết: từ để hỏi là những từ như: ai, gì, đâu, nào, khi nào, tại sao...\nCách nghĩ: Ví dụ “Tại sao trời mưa?” – từ để hỏi là “tại sao”, hỏi về lí do. Trong câu của đề, từ nào đang hỏi?\nTự kiểm tra: bỏ từ con chọn ra khỏi câu – câu có còn là câu hỏi nữa không?"
     },
     {
      "id": "t3-q15",
@@ -1107,7 +1107,7 @@
       "Cái bút này của ai?"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Câu hỏi nào hỏi về thời gian.\nDấu hiệu nhận biết: câu hỏi về thời gian dùng từ như: khi nào, lúc nào, mấy giờ...\nCách nghĩ: đọc từng câu và tự trả lời thử: câu nào con phải trả lời bằng một ngày, một giờ (ví dụ “thứ bảy tuần sau”)?\nTự kiểm tra: từ “đâu” hỏi nơi chốn, “ai” hỏi người, “của ai” hỏi chủ của đồ vật – loại."
+     "hint": "Đề hỏi gì? Câu hỏi nào hỏi về thời gian.\nDấu hiệu nhận biết: câu hỏi về thời gian dùng từ như: khi nào, lúc nào, mấy giờ...\nCách nghĩ: đọc từng câu và tự trả lời thử: câu nào con phải trả lời bằng một ngày, một giờ (ví dụ “thứ bảy tuần sau”)?\nTự kiểm tra: trả lời thử câu con chọn – câu trả lời của con có phải là một mốc thời gian không?"
     },
     {
      "id": "t3-q16",
@@ -1119,7 +1119,7 @@
       "Lan đọc sách khi nào?"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Đặt câu hỏi cho phần viết in hoa (in đậm).\nDấu hiệu nhận biết: phần in đậm chỉ một nơi chốn.\nCách nghĩ: Ví dụ: “Mèo nằm ngủ ở GẦM BÀN.” – hỏi nơi chốn thì thay phần in đậm bằng từ hỏi nơi chốn. Từ nào dùng để hỏi nơi chốn?\nTự kiểm tra: câu hỏi đúng phải giữ nguyên các phần khác, chỉ thay phần in đậm; câu hỏi về người, việc làm, thời gian thì loại."
+     "hint": "Đề hỏi gì? Đặt câu hỏi cho phần viết in hoa (in đậm).\nDấu hiệu nhận biết: phần in đậm chỉ một nơi chốn.\nCách nghĩ: Ví dụ: “Mèo nằm ngủ ở GẦM BÀN.” – hỏi nơi chốn thì thay phần in đậm bằng từ hỏi nơi chốn. Từ nào dùng để hỏi nơi chốn?\nTự kiểm tra: trả lời câu hỏi con chọn – câu trả lời phải đúng là phần in đậm."
     },
     {
      "id": "t3-q17",
@@ -1131,7 +1131,7 @@
       "Các đồ dùng học tập"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Câu kết đoạn văn nêu tình cảm nên nói gì.\nDấu hiệu nhận biết: đề là đoạn văn nêu “tình cảm” về người em yêu quý.\nCách nghĩ: câu cuối đoạn là lúc em khép lại bài viết – em muốn nói gì từ trái tim mình về người ấy?\nTự kiểm tra: thông tin không liên quan tới người ấy (trường học, thời tiết, đồ dùng) thì loại."
+     "hint": "Đề hỏi gì? Câu kết đoạn văn nêu tình cảm nên nói gì.\nDấu hiệu nhận biết: đề là đoạn văn nêu “tình cảm” về người em yêu quý.\nCách nghĩ: câu cuối đoạn là lúc em khép lại bài viết – em muốn nói gì từ trái tim mình về người ấy?\nTự kiểm tra: ý con chọn có nói về người em yêu quý không? Không liên quan tới người ấy thì loại."
     },
     {
      "id": "t3-q18",
@@ -1143,7 +1143,7 @@
       "Cô đi xe đạp đến trường."
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Câu nào nói lên cảm xúc của em về cô giáo.\nDấu hiệu nhận biết: câu có từ chỉ tình cảm như: yêu, quý, thương, nhớ, biết ơn...\nCách nghĩ: đọc từng câu: câu này chỉ cho biết thông tin về cô, hay nói ra em cảm thấy thế nào về cô?\nTự kiểm tra: câu chỉ nói tên cô, lớp cô dạy, cách cô đi làm là câu giới thiệu – loại."
+     "hint": "Đề hỏi gì? Câu nào nói lên cảm xúc của em về cô giáo.\nDấu hiệu nhận biết: câu nói cảm xúc cho biết lòng em đối với cô, không chỉ kể thông tin về cô.\nCách nghĩ: đọc từng câu: câu này chỉ cho biết thông tin về cô, hay nói ra em cảm thấy thế nào về cô?\nTự kiểm tra: đọc câu con chọn rồi hỏi “Em thấy thế nào về cô?” – câu đã trả lời chưa?"
     },
     {
      "id": "t3-q19",
@@ -1155,7 +1155,7 @@
       "Lí do viết đơn"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Sau chữ “Kính gửi:” ta ghi gì.\nDấu hiệu nhận biết: chữ “gửi” – gửi cho ai?\nCách nghĩ: khi viết thư “Gửi bà nội yêu quý”, phần sau chữ “Gửi” là người sẽ đọc thư. Lá đơn cũng vậy: đơn này gửi tới đâu?\nTự kiểm tra: tên người viết ghi ở cuối đơn; ngày tháng ở góc phải phía trên; lí do ở thân đơn – loại các ý đó."
+     "hint": "Đề hỏi gì? Sau chữ “Kính gửi:” ta ghi gì.\nDấu hiệu nhận biết: chữ “gửi” – gửi cho ai?\nCách nghĩ: khi viết thư “Gửi bà nội yêu quý”, phần sau chữ “Gửi” là người sẽ đọc thư. Lá đơn cũng vậy: đơn này gửi tới đâu?\nTự kiểm tra: đọc liền “Kính gửi: ...” với ý con chọn – nghe có thành một lời gửi trọn nghĩa không?"
     },
     {
      "id": "t3-q20",
@@ -1167,7 +1167,7 @@
       "Lí do viết đơn"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Phần nằm trên cùng của một lá đơn.\nDấu hiệu nhận biết: lá đơn mở đầu bằng dòng chữ in hoa ở giữa trang “CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM” và một dòng ngay dưới.\nCách nghĩ: con nhớ lại lá đơn mẫu trong sách: hai dòng trên cùng đó được gọi là gì?\nTự kiểm tra: chữ kí nằm cuối đơn; lí do và lời hứa nằm ở phần giữa và cuối – loại."
+     "hint": "Đề hỏi gì? Phần nằm trên cùng của một lá đơn.\nDấu hiệu nhận biết: chữ “ĐẦU TIÊN” – phần nằm trên cùng trang giấy.\nCách nghĩ: con nhớ lại lá đơn mẫu trong sách: trên cùng, ở giữa trang có những dòng chữ in hoa nào? Còn chữ kí, lí do, lời hứa thì nằm ở trên hay ở dưới?\nTự kiểm tra: phần con chọn phải viết trước cả dòng “Kính gửi:” và tên đơn."
     },
     {
      "id": "t3-q21",
@@ -1179,7 +1179,7 @@
       "Độc lập – Tự do – Hạnh phúc"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Dòng tiêu ngữ đúng ghi trong lá đơn.\nDấu hiệu nhận biết: tiêu ngữ nằm ngay dưới dòng “CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM”, nói về những điều cả nước mong muốn.\nCách nghĩ: con nhớ lại lá đơn mẫu trong sách, hoặc dòng chữ in trên giấy khen của con. Dòng đó gồm mấy cụm từ, nối bằng dấu gạch ngang?\nTự kiểm tra: khẩu hiệu dành cho học sinh, cho lớp học (về học tập, vui chơi, chăm ngoan) không phải tiêu ngữ của nước – loại."
+     "hint": "Đề hỏi gì? Dòng tiêu ngữ đúng ghi trong lá đơn.\nDấu hiệu nhận biết: tiêu ngữ nằm ngay dưới dòng “CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM”, nói về những điều cả nước mong muốn.\nCách nghĩ: con nhớ lại lá đơn mẫu trong sách, hoặc dòng chữ in trên giấy khen của con ngay dưới tên nước.\nTự kiểm tra: tiêu ngữ dành cho cả nước, không phải khẩu hiệu riêng của một lớp học – con kiểm tra ý con chọn."
     },
     {
      "id": "t3-q22",
@@ -1191,7 +1191,7 @@
       "Đơn xin nghỉ học"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Nam bị ốm thì viết loại đơn nào.\nDấu hiệu nhận biết: tên đơn thường là “Đơn xin + việc mình muốn xin”.\nCách nghĩ: Nam ốm nên không đến lớp được. Nam cần xin cô giáo cho phép điều gì?\nTự kiểm tra: thư gửi bạn không phải đơn; đơn xin việc khác (vào Đội, làm thẻ) không hợp với chuyện bị ốm – loại."
+     "hint": "Đề hỏi gì? Nam bị ốm thì viết loại đơn nào.\nDấu hiệu nhận biết: tên đơn thường là “Đơn xin + việc mình muốn xin”.\nCách nghĩ: Nam ốm nên không đến lớp được. Nam cần xin cô giáo cho phép điều gì?\nTự kiểm tra: đọc tên đơn con chọn – nó có nói đúng điều Nam cần xin không?"
     },
     {
      "id": "t3-q23",
@@ -1203,7 +1203,7 @@
       "Em muốn đi chơi với bạn."
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Lí do nào hợp lý để xin nghỉ học.\nDấu hiệu nhận biết: lí do xin nghỉ phải chính đáng – có việc thật sự cần, như ốm đau.\nCách nghĩ: nếu con là cô giáo, đọc lí do nào con sẽ đồng ý cho bạn nghỉ?\nTự kiểm tra: lí do vì muốn chơi, muốn xem phim, không thích học thì không chính đáng – loại."
+     "hint": "Đề hỏi gì? Lí do nào hợp lý để xin nghỉ học.\nDấu hiệu nhận biết: lí do xin nghỉ phải chính đáng – có việc thật sự cần, không phải vì thích hay không thích.\nCách nghĩ: nếu con là cô giáo, đọc lí do nào con sẽ đồng ý cho bạn nghỉ?\nTự kiểm tra: tự hỏi “Nếu không nghỉ thì có ảnh hưởng tới sức khỏe hay việc quan trọng không?”."
     },
     {
      "id": "t3-q24",
@@ -1215,7 +1215,7 @@
       "Viết thấp hơn"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Chữ hoa Đ khác chữ hoa D ở đâu.\nDấu hiệu nhận biết: hai chữ giống nhau phần thân, chỉ khác một chi tiết nhỏ.\nCách nghĩ: con viết chữ thường d và đ ra nháp. Chữ đ có thêm gì cắt ngang qua thân chữ?\nTự kiểm tra: dấu mũ (^) và dấu móc là của chữ khác; hai chữ cao bằng nhau – loại các ý đó."
+     "hint": "Đề hỏi gì? Chữ hoa Đ khác chữ hoa D ở đâu.\nDấu hiệu nhận biết: hai chữ giống nhau phần thân, chỉ khác một chi tiết nhỏ.\nCách nghĩ: con viết chữ thường d và đ ra nháp, đặt cạnh nhau. Chữ đ có thêm nét gì? Nét đó nằm ở đâu, theo chiều nào?\nTự kiểm tra: viết chữ hoa Đ theo ý con chọn rồi so với chữ mẫu trong vở tập viết."
     },
     {
      "id": "t3-q25",
@@ -1239,7 +1239,7 @@
       "dòng xong"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm từ viết đúng (d hay gi, s hay x, vần ong hay ông).\nDấu hiệu nhận biết: mỗi từ có hai tiếng – con phải soi kĩ cả hai.\nCách nghĩ: tiếng thứ nhất giống trong “... nước chảy”, “... chữ” – viết d hay gi? Tiếng thứ hai là tên dòng nước lớn, như trong tên “Sông Hồng” – viết s hay x, vần ong hay ông?\nTự kiểm tra: loại từ sai tiếng đầu, rồi loại từ sai tiếng sau."
+     "hint": "Đề hỏi gì? Tìm từ viết đúng (d hay gi, s hay x, vần ong hay ông).\nDấu hiệu nhận biết: mỗi từ có hai tiếng – con phải soi kĩ cả hai.\nCách nghĩ: làm từng tiếng một. Con đọc to, viết thử tiếng đầu với d và gi, tiếng sau với s và x ra nháp, rồi nhớ lại cách viết con đã gặp trong sách (ví dụ tên các con sông trên bản đồ).\nTự kiểm tra: loại từ sai tiếng đầu, rồi loại từ sai tiếng sau."
     },
     {
      "id": "t3-q27",
@@ -1263,7 +1263,7 @@
       "men theo bờ sông"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Con đường đến trường của Hà đi theo đâu.\nDấu hiệu nhận biết: câu đầu tiên của đoạn văn nói về con đường.\nCách nghĩ: đọc lại câu “Con đường đến trường của Hà ...” – chữ “men theo” đi với nơi nào?\nTự kiểm tra: nơi nào không được nhắc tới trong đoạn văn (núi, chợ, cánh đồng...) thì loại."
+     "hint": "Đề hỏi gì? Con đường đến trường của Hà đi theo đâu.\nDấu hiệu nhận biết: câu đầu tiên của đoạn văn nói về con đường.\nCách nghĩ: đọc lại câu “Con đường đến trường của Hà ...” – con đường men theo nơi nào?\nTự kiểm tra: tìm lại trong đoạn văn đúng chữ con đã chọn – không tìm thấy thì chọn lại."
     },
     {
      "id": "t3-q29",
@@ -1275,7 +1275,7 @@
       "con đường"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm từ cho biết hàng cây trông thế nào.\nDấu hiệu nhận biết: từ chỉ đặc điểm trả lời câu hỏi “thế nào?”.\nCách nghĩ: đọc câu “Hai bên đường, hàng cây ... rủ bóng.” và hỏi: hàng cây thế nào?\nTự kiểm tra: từ chỉ việc làm của cây (làm gì?), từ chỉ vị trí và tên sự vật thì loại."
+     "hint": "Đề hỏi gì? Tìm từ cho biết hàng cây trông thế nào.\nDấu hiệu nhận biết: từ chỉ đặc điểm trả lời câu hỏi “thế nào?”.\nCách nghĩ: đọc câu “Hai bên đường, hàng cây ... rủ bóng.” và hỏi: hàng cây thế nào?\nTự kiểm tra: ghép “Hàng cây rất ...” với từ con chọn – nghe hợp lý thì đúng là đặc điểm."
     },
     {
      "id": "t3-q30",
@@ -1287,7 +1287,7 @@
       "sợ hãi"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Cảm xúc của Hà mỗi sáng đi học.\nDấu hiệu nhận biết: tìm câu cuối có chữ “thấy lòng ...”.\nCách nghĩ: được nghe chim hót, đi dưới hàng cây mát – Hà thấy buồn hay vui? Đoạn văn dùng từ nào để tả cảm xúc đó?\nTự kiểm tra: cảm xúc buồn, mệt, sợ không có trong đoạn văn – loại."
+     "hint": "Đề hỏi gì? Cảm xúc của Hà mỗi sáng đi học.\nDấu hiệu nhận biết: tìm câu cuối có chữ “thấy lòng ...”.\nCách nghĩ: được nghe chim hót, đi dưới hàng cây mát – Hà thấy buồn hay vui? Đoạn văn dùng từ nào để tả cảm xúc đó?\nTự kiểm tra: tìm lại trong đoạn văn đúng từ con đã chọn – không có trong bài thì chọn lại."
     },
     {
      "id": "t3-q31",
@@ -1299,7 +1299,7 @@
       "Cô giáo khen ai?"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Đặt câu hỏi cho phần viết in hoa (in đậm).\nDấu hiệu nhận biết: phần in đậm chỉ một người.\nCách nghĩ: Ví dụ: “MẸ nấu cơm.” – phần in đậm là người, ta thay bằng từ hỏi về người. Từ nào dùng để hỏi về người? Phần còn lại của câu giữ nguyên.\nTự kiểm tra: câu hỏi làm thay đổi phần không in đậm (hỏi việc làm, hỏi đặc điểm, hỏi người được khen) thì loại."
+     "hint": "Đề hỏi gì? Đặt câu hỏi cho phần viết in hoa (in đậm).\nDấu hiệu nhận biết: phần in đậm chỉ một người.\nCách nghĩ: Ví dụ: “MẸ nấu cơm.” – phần in đậm là người, ta thay bằng từ hỏi về người. Từ nào dùng để hỏi về người? Phần còn lại của câu giữ nguyên.\nTự kiểm tra: trả lời câu hỏi con chọn – câu trả lời phải đúng là phần in đậm."
     }
    ]
   },
@@ -1369,7 +1369,7 @@
       "Thư viện trường em có rất nhiều sách."
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm câu dùng để kể, tả hoặc giới thiệu một sự việc.\nDấu hiệu nhận biết: câu kể thường kết thúc bằng dấu chấm (.).\nCách nghĩ: đọc từng câu và hỏi: câu này đang hỏi ai đó? đang bảo ai làm gì? đang reo lên vì vui, ngạc nhiên? hay chỉ cho biết một thông tin?\nTự kiểm tra: nhìn dấu cuối câu: dấu (?) là câu hỏi; dấu (!) thường là câu bày tỏ cảm xúc hoặc câu yêu cầu – loại."
+     "hint": "Đề hỏi gì? Tìm câu dùng để kể, tả hoặc giới thiệu một sự việc.\nDấu hiệu nhận biết: câu kể chỉ cho người nghe biết một thông tin – không hỏi, không bảo ai làm gì, không reo lên.\nCách nghĩ: đọc từng câu và hỏi: câu này đang hỏi ai đó? đang bảo ai làm gì? đang reo lên vì vui, ngạc nhiên? hay chỉ cho biết một thông tin?\nTự kiểm tra: đọc câu con chọn với giọng bình thường – người nghe có cần trả lời hay làm theo gì không? Không cần thì đúng là câu kể."
     },
     {
      "id": "t4-q2",
@@ -1381,7 +1381,7 @@
       "Câu khiến"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Câu nói về bàn tay cô giáo thuộc kiểu câu nào.\nDấu hiệu nhận biết: nhìn dấu cuối câu và các từ đặc biệt như: ai, gì (hỏi); hãy, đừng (yêu cầu); ôi, quá (cảm xúc).\nCách nghĩ: câu này đang hỏi, đang nhờ ai làm gì, đang reo lên – hay chỉ đang tả, giới thiệu về cô giáo?\nTự kiểm tra: câu không có từ để hỏi, không có “hãy”, không có từ cảm thán – loại những kiểu câu cần các từ đó."
+     "hint": "Đề hỏi gì? Câu nói về bàn tay cô giáo thuộc kiểu câu nào.\nDấu hiệu nhận biết: nhìn dấu cuối câu và mục đích của câu: để hỏi, để bảo ai làm gì, để reo lên hay để kể, tả.\nCách nghĩ: câu này đang hỏi, đang nhờ ai làm gì, đang reo lên – hay chỉ đang tả, giới thiệu về cô giáo?\nTự kiểm tra: đọc lại câu với giọng bình thường – nó có đúng mục đích của kiểu câu con chọn không?"
     },
     {
      "id": "t4-q3",
@@ -1393,7 +1393,7 @@
       "Dấu hai chấm"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Loại câu dùng để kể, tả thì cuối câu đặt dấu gì.\nDấu hiệu nhận biết: mỗi loại câu có một dấu kết thúc riêng.\nCách nghĩ: con mở vở, xem những câu con viết để kể chuyện hằng ngày, như “Em học lớp 3.” – cuối câu con đặt dấu gì?\nTự kiểm tra: dấu (?) dành cho câu hỏi; dấu (!) cho câu bày tỏ cảm xúc hay câu yêu cầu; dấu (:) không dùng để kết thúc câu – loại."
+     "hint": "Đề hỏi gì? Loại câu dùng để kể, tả thì cuối câu đặt dấu gì.\nDấu hiệu nhận biết: mỗi loại câu có một dấu kết thúc riêng: câu hỏi, câu cảm, câu kể...\nCách nghĩ: con mở vở, xem những câu con viết để kể chuyện hằng ngày (ví dụ kể về gia đình, về lớp học) – cuối mỗi câu con thường đặt dấu gì?\nTự kiểm tra: dấu con chọn phải dùng để kết thúc câu, và không dành cho câu hỏi hay câu reo lên."
     },
     {
      "id": "t4-q4",
@@ -1417,7 +1417,7 @@
       "Ai làm gì?"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Câu về các bạn trong thư viện thuộc mẫu câu nào.\nDấu hiệu nhận biết: nhìn phần sau “Các bạn” – có từ chỉ việc làm không?\nCách nghĩ: Ví dụ: “Chim hót trên cành.” – phần “hót trên cành” cho biết chim đang làm việc gì. Phần sau “Các bạn” cho biết điều gì?\nTự kiểm tra: câu không có chữ “là” để giới thiệu, cũng không tả dáng vẻ; câu hỏi nơi chốn chỉ hỏi một phần nhỏ, không phải mẫu câu – loại."
+     "hint": "Đề hỏi gì? Câu về các bạn trong thư viện thuộc mẫu câu nào.\nDấu hiệu nhận biết: nhìn phần sau “Các bạn” – có từ chỉ việc làm không?\nCách nghĩ: Ví dụ: “Chim hót trên cành.” – phần “hót trên cành” cho biết chim đang làm việc gì. Phần sau “Các bạn” cho biết điều gì?\nTự kiểm tra: đặt câu hỏi theo mẫu con chọn về “các bạn” – phần sau “Các bạn” có trả lời đúng câu hỏi đó không?"
     },
     {
      "id": "t4-q6",
@@ -1429,7 +1429,7 @@
       "Thư viện mở cửa lúc 8 giờ."
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm câu bày tỏ cảm xúc (vui, ngạc nhiên, thích thú...).\nDấu hiệu nhận biết: câu cảm thường có từ như: chao, a, quá, thật, biết bao... và kết thúc bằng dấu (!).\nCách nghĩ: đọc to từng câu với giọng tự nhiên: câu nào con phải đọc với giọng reo lên, thích thú?\nTự kiểm tra: câu kết thúc bằng dấu chấm là câu kể; câu có dấu (?) là câu hỏi – loại."
+     "hint": "Đề hỏi gì? Tìm câu bày tỏ cảm xúc (vui, ngạc nhiên, thích thú...).\nDấu hiệu nhận biết: câu cảm dùng để bộc lộ cảm xúc của người nói, đọc lên bằng giọng reo, ngạc nhiên.\nCách nghĩ: đọc to từng câu với giọng tự nhiên: câu nào con phải đọc với giọng reo lên, thích thú? Ví dụ: “A, mẹ về rồi!”\nTự kiểm tra: câu con chọn có cho biết người nói đang cảm thấy thế nào ngay lúc đó không?"
     },
     {
      "id": "t4-q7",
@@ -1441,7 +1441,7 @@
       "Ra lệnh cho người khác"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Câu cảm dùng để làm gì.\nDấu hiệu nhận biết: tên gọi “câu cảm” gợi ý nó liên quan tới điều người nói cảm thấy.\nCách nghĩ: Ví dụ: “Bức tranh đẹp quá!” – người nói muốn hỏi, muốn kể, muốn ra lệnh, hay đang cho biết mình thấy thế nào?\nTự kiểm tra: hỏi là việc của câu hỏi; kể là việc của câu kể; ra lệnh là việc của câu khiến – loại."
+     "hint": "Đề hỏi gì? Câu cảm dùng để làm gì.\nDấu hiệu nhận biết: tên gọi “câu cảm” gợi ý nó liên quan tới điều người nói cảm thấy.\nCách nghĩ: Ví dụ: “Bức tranh đẹp quá!” – người nói muốn hỏi, muốn kể, muốn ra lệnh, hay đang cho biết mình thấy thế nào?\nTự kiểm tra: đọc lại ví dụ “Bức tranh đẹp quá!” – ý con chọn có đúng với điều người nói muốn làm không?"
     },
     {
      "id": "t4-q8",
@@ -1453,7 +1453,7 @@
       "bao giờ"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Từ nào hay xuất hiện trong câu bày tỏ cảm xúc.\nDấu hiệu nhận biết: từ cảm thán thường đứng đầu câu, bật ra khi ta ngạc nhiên, vui mừng.\nCách nghĩ: Ví dụ: “Chao, đẹp quá!”, “A, mẹ về!” – từ đứng đầu là tiếng reo. Trong các từ của đề, từ nào là một tiếng reo như vậy?\nTự kiểm tra: từ dùng khi nhờ, bảo người khác và từ dùng để hỏi (người, thời gian) thì loại."
+     "hint": "Đề hỏi gì? Từ nào hay xuất hiện trong câu bày tỏ cảm xúc.\nDấu hiệu nhận biết: từ cảm thán thường đứng đầu câu, bật ra khi ta ngạc nhiên, vui mừng.\nCách nghĩ: Ví dụ: “Chao, đẹp quá!”, “A, mẹ về!” – từ đứng đầu là tiếng reo. Trong các từ của đề, từ nào là một tiếng reo như vậy?\nTự kiểm tra: đặt từ con chọn vào đầu câu “..., hoa đẹp quá!” – nghe có tự nhiên không?"
     },
     {
      "id": "t4-q9",
@@ -1465,7 +1465,7 @@
       "Bông hoa này đẹp quá!"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Biến câu kể thành câu bày tỏ cảm xúc khen bông hoa.\nDấu hiệu nhận biết: câu cảm có từ như: quá, thật, lắm, biết bao... và dấu (!) cuối câu.\nCách nghĩ: Ví dụ: “Trời nóng.” chuyển thành câu cảm: “Trời nóng ghê!” Con làm tương tự với câu về bông hoa.\nTự kiểm tra: câu có “không?” là câu hỏi; câu có “hãy” là câu yêu cầu; câu có “đâu” làm đổi nghĩa – loại."
+     "hint": "Đề hỏi gì? Biến câu kể thành câu bày tỏ cảm xúc khen bông hoa.\nDấu hiệu nhận biết: câu cảm bộc lộ cảm xúc của người nói và kết thúc bằng dấu (!).\nCách nghĩ: Ví dụ: “Trời nóng.” chuyển thành câu cảm: “Trời nóng ghê!” Con làm tương tự với câu về bông hoa.\nTự kiểm tra: câu con chọn phải giữ nguyên ý khen hoa đẹp, chỉ thêm cảm xúc – không biến thành câu hỏi hay câu nhờ bảo."
     },
     {
      "id": "t4-q10",
@@ -1496,12 +1496,12 @@
      "q": "Câu nào đặt dấu câu SAI?",
      "options": [
       "Em thích đọc truyện tranh.",
-      "Thư viện ở tầng hai?",
+      "Thư viện ở tầng mấy.",
       "Ôi, sách mới thơm quá!",
       "Bạn có thẻ thư viện chưa?"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm câu đặt dấu kết thúc SAI.\nDấu hiệu nhận biết: câu hỏi có từ để hỏi (gì, chưa, không, đâu...); câu kể chỉ cho biết thông tin.\nCách nghĩ: với mỗi câu, con hỏi: câu này có từ để hỏi không? Đang hỏi hay đang kể? Dấu cuối câu có khớp với loại câu không?\nTự kiểm tra: câu kể dùng dấu chấm, câu cảm dùng dấu (!), câu hỏi có từ hỏi dùng dấu (?) là đúng – loại các câu đó."
+     "hint": "Đề hỏi gì? Tìm câu đặt dấu kết thúc SAI.\nDấu hiệu nhận biết: câu hỏi có từ để hỏi (gì, nào, mấy, đâu...) và cần câu trả lời; câu kể chỉ cho biết thông tin.\nCách nghĩ: với mỗi câu, con hỏi: câu này đang hỏi hay đang kể, đang reo lên? Dấu cuối câu có khớp với loại câu không?\nTự kiểm tra: đọc to câu con chọn – giọng đọc và dấu cuối câu có “đánh nhau” không?"
     },
     {
      "id": "t4-q13",
@@ -1513,7 +1513,7 @@
       "Viết sai từ “thư viện”"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Đoạn văn hai câu bị sai ở chỗ nào.\nDấu hiệu nhận biết: quy tắc: chữ đầu tiên của mỗi câu phải viết hoa.\nCách nghĩ: con đọc chậm: câu thứ nhất kết thúc ở đâu? Câu thứ hai bắt đầu bằng chữ nào? Chữ đó đã viết đúng quy tắc chưa?\nTự kiểm tra: cả hai câu đều là câu kể nên kết thúc bằng dấu chấm là đúng; từ “thư viện” không sai chính tả – loại các ý đó."
+     "hint": "Đề hỏi gì? Đoạn văn hai câu bị sai ở chỗ nào.\nDấu hiệu nhận biết: quy tắc: chữ đầu tiên của mỗi câu phải viết hoa.\nCách nghĩ: con đọc chậm: câu thứ nhất kết thúc ở đâu? Câu thứ hai bắt đầu bằng chữ nào? Chữ đó đã viết đúng quy tắc chưa?\nTự kiểm tra: sửa đoạn văn theo ý con chọn rồi đọc lại – đoạn văn đã đúng hết chưa?"
     },
     {
      "id": "t4-q14",
@@ -1525,7 +1525,7 @@
       "Giúp bạn Hoàng sửa lỗi đặt sai dấu câu"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Nội dung cuộc họp trong bài đọc “Cuộc họp của chữ viết”.\nDấu hiệu nhận biết: người họp là các chữ cái và dấu câu – việc bàn chắc chắn liên quan tới chữ viết, dấu câu.\nCách nghĩ: nhớ lại bài đọc: có một bạn học sinh viết câu văn đặt dấu chấm lung tung nên đọc lên rất buồn cười. Các chữ cái và dấu câu họp để làm gì cho bạn ấy?\nTự kiểm tra: sinh nhật, chọn lớp trưởng, đi tham quan không liên quan gì tới dấu câu – loại."
+     "hint": "Đề hỏi gì? Nội dung cuộc họp trong bài đọc “Cuộc họp của chữ viết”.\nDấu hiệu nhận biết: người họp là các chữ cái và dấu câu – việc bàn chắc chắn liên quan tới chữ viết, dấu câu.\nCách nghĩ: nhớ lại bài đọc: trong bài có bạn học sinh nào viết câu văn bị sai? Sai ở chỗ nào? Các chữ cái và dấu câu muốn làm gì cho bạn ấy?\nTự kiểm tra: ý con chọn có liên quan tới chữ viết, dấu câu không? Không liên quan thì chọn lại."
     },
     {
      "id": "t4-q15",
@@ -1549,7 +1549,7 @@
       "nồi, chảo, bếp"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Nhóm từ chỉ những thứ có trong thư viện.\nDấu hiệu nhận biết: thư viện là nơi cất giữ sách để mọi người đọc và mượn.\nCách nghĩ: khi bước vào thư viện, con nhìn thấy những gì xếp trên kệ, trên bàn đọc?\nTự kiểm tra: nhóm đồ thể thao, đồ dùng trên lớp, đồ nấu bếp thì loại."
+     "hint": "Đề hỏi gì? Nhóm từ chỉ những thứ có trong thư viện.\nDấu hiệu nhận biết: thư viện là nơi cất giữ sách để mọi người đọc và mượn.\nCách nghĩ: khi bước vào thư viện, con nhìn thấy những gì xếp trên kệ, trên bàn đọc?\nTự kiểm tra: cả ba thứ trong nhóm con chọn đều phải gặp được trong thư viện."
     },
     {
      "id": "t4-q17",
@@ -1561,7 +1561,7 @@
       "yên tĩnh"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm từ chỉ một việc làm ở thư viện.\nDấu hiệu nhận biết: từ chỉ hoạt động trả lời câu hỏi “làm gì?”.\nCách nghĩ: ghép từng từ vào câu “Ở thư viện, em ...”. Ví dụ: “Ở thư viện, em đọc truyện.” Từ nào ghép vào hợp lý?\nTự kiểm tra: tên đồ vật (cái gì?) và từ tả không khí (thế nào?) không phải việc làm – loại."
+     "hint": "Đề hỏi gì? Tìm từ chỉ một việc làm ở thư viện.\nDấu hiệu nhận biết: từ chỉ hoạt động trả lời câu hỏi “làm gì?”.\nCách nghĩ: ghép từng từ vào câu “Ở thư viện, em ...”. Ví dụ: “Ở thư viện, em đọc truyện.” Từ nào ghép vào hợp lý?\nTự kiểm tra: hỏi “Ở thư viện, em làm gì?” – từ con chọn phải trả lời được."
     },
     {
      "id": "t4-q18",
@@ -1573,7 +1573,7 @@
       "Nói chuyện ồn ào"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm việc KHÔNG nên làm ở thư viện.\nDấu hiệu nhận biết: chữ “KHÔNG nên” – ba việc là việc tốt, một việc là việc xấu.\nCách nghĩ: thư viện cần yên tĩnh để mọi người tập trung đọc sách. Việc nào làm phiền người khác?\nTự kiểm tra: việc nào giúp giữ gìn sách, giữ thư viện ngăn nắp, yên tĩnh thì nên làm – loại."
+     "hint": "Đề hỏi gì? Tìm việc KHÔNG nên làm ở thư viện.\nDấu hiệu nhận biết: chữ “KHÔNG nên” – ba việc là việc tốt, một việc là việc xấu.\nCách nghĩ: thư viện cần yên tĩnh, ngăn nắp để mọi người tập trung đọc sách. Việc nào làm phiền người khác?\nTự kiểm tra: tưởng tượng ai cũng làm việc con chọn – thư viện sẽ trở nên thế nào?"
     },
     {
      "id": "t4-q19",
@@ -1585,7 +1585,7 @@
       "cặp sách"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Muốn mượn sách mang về nhà thì cần có gì.\nDấu hiệu nhận biết: thư viện cần biết ai đang mượn sách để còn nhắc trả.\nCách nghĩ: khi mượn sách, cô thủ thư cần xem một thứ có ghi tên, lớp của con. Thứ đó là gì?\nTự kiểm tra: đồ dùng học tập, đồ đựng sách và kệ sách không giúp con mượn được sách – loại."
+     "hint": "Đề hỏi gì? Muốn mượn sách mang về nhà thì cần có gì.\nDấu hiệu nhận biết: thư viện cần biết ai đang mượn sách để còn nhắc trả.\nCách nghĩ: con nghĩ: cô thủ thư làm sao biết con là ai, học lớp nào khi con mượn sách? Con phải đưa cho cô xem thứ gì?\nTự kiểm tra: thứ con chọn có giúp cô thủ thư ghi lại ai đã mượn sách không?"
     },
     {
      "id": "t4-q20",
@@ -1597,7 +1597,7 @@
       "Giá tiền đồ chơi của bạn bè"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Điều gì KHÔNG cần có trong đoạn văn giới thiệu bản thân.\nDấu hiệu nhận biết: “giới thiệu bản thân” là nói về chính mình.\nCách nghĩ: với mỗi ý, con hỏi: ý này nói về em, hay nói về người khác, chuyện khác?\nTự kiểm tra: tên, lớp, sở thích, tính nết đều là về em – nên có trong bài – loại."
+     "hint": "Đề hỏi gì? Điều gì KHÔNG cần có trong đoạn văn giới thiệu bản thân.\nDấu hiệu nhận biết: “giới thiệu bản thân” là nói về chính mình.\nCách nghĩ: với mỗi ý, con hỏi: ý này nói về em, hay nói về người khác, chuyện khác?\nTự kiểm tra: ý con chọn có giúp người nghe hiểu thêm về em không? Nếu không thì đúng là không cần."
     },
     {
      "id": "t4-q21",
@@ -1609,7 +1609,7 @@
       "Tớ rất vui được làm quen với các bạn."
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Câu nào hợp để mở đầu đoạn giới thiệu bản thân.\nDấu hiệu nhận biết: câu mở đầu cho mọi người biết em là ai trước tiên.\nCách nghĩ: khi gặp bạn mới, câu đầu tiên con nói là gì? Ví dụ: “Chào các bạn, mình là ..., học lớp ...”.\nTự kiểm tra: sở thích, ước mơ thường nói ở giữa; lời vui được làm quen thường để cuối – loại."
+     "hint": "Đề hỏi gì? Câu nào hợp để mở đầu đoạn giới thiệu bản thân.\nDấu hiệu nhận biết: câu mở đầu cho mọi người biết em là ai trước tiên.\nCách nghĩ: khi gặp bạn mới, điều đầu tiên bạn ấy muốn biết về con là gì? Sở thích, ước mơ nên nói trước hay sau điều đó?\nTự kiểm tra: nếu chỉ nghe câu con chọn, bạn mới đã biết con là ai chưa?"
     },
     {
      "id": "t4-q22",
@@ -1621,7 +1621,7 @@
       "Lời chúc mừng sinh nhật"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Bản thông báo cần những thông tin gì.\nDấu hiệu nhận biết: thông báo viết ra để mọi người biết và đến tham gia cho đúng.\nCách nghĩ: nếu con đọc thông báo, con cần biết những gì để đến đúng việc, đúng lúc, đúng chỗ?\nTự kiểm tra: chỉ có tên người viết, chuyện kể dài, hay lời chúc thì người đọc không biết phải làm gì – loại."
+     "hint": "Đề hỏi gì? Bản thông báo cần những thông tin gì.\nDấu hiệu nhận biết: thông báo viết ra để mọi người biết và đến tham gia cho đúng.\nCách nghĩ: nếu con đọc thông báo, con cần biết những gì để đến đúng việc, đúng lúc, đúng chỗ?\nTự kiểm tra: đọc thông báo có đủ những gì con chọn, người đọc đã biết phải làm gì, lúc nào, ở đâu chưa?"
     },
     {
      "id": "t4-q23",
@@ -1633,7 +1633,7 @@
       "Nơi tổ chức (thư viện)"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Thông báo ngày hội đọc sách còn thiếu điều gì quan trọng.\nDấu hiệu nhận biết: thông báo đầy đủ trả lời được: việc gì? khi nào? ở đâu? ai tham gia?\nCách nghĩ: con đánh dấu trong thông báo: đã có tên sự kiện chưa? đã nói nơi tổ chức chưa? đã nói ai được mời chưa? Câu hỏi nào còn chưa có lời đáp?\nTự kiểm tra: những thông tin đã có trong thông báo thì không phải “còn thiếu” – loại."
+     "hint": "Đề hỏi gì? Thông báo ngày hội đọc sách còn thiếu điều gì quan trọng.\nDấu hiệu nhận biết: thông báo đầy đủ trả lời được: việc gì? khi nào? ở đâu? ai tham gia?\nCách nghĩ: con đặt lần lượt bốn câu hỏi trên, rồi tìm câu trả lời trong thông báo. Câu hỏi nào không tìm được câu trả lời?\nTự kiểm tra: những thông tin đã có trong thông báo thì không phải “còn thiếu” – loại."
     },
     {
      "id": "t4-q24",
@@ -1645,7 +1645,7 @@
       "Có thêm dấu móc"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Chữ hoa Ê khác chữ hoa E ở đâu.\nDấu hiệu nhận biết: hai chữ giống nhau phần thân, chỉ khác phần trên đầu.\nCách nghĩ: con viết chữ thường ê và e ra nháp. Chữ ê có thêm gì ở trên? Nó có hình giống cái nón úp (^) không?\nTự kiểm tra: dấu cong như trên chữ ă, cái râu như ở chữ ơ là của chữ khác – loại."
+     "hint": "Đề hỏi gì? Chữ hoa Ê khác chữ hoa E ở đâu.\nDấu hiệu nhận biết: hai chữ giống nhau phần thân, chỉ khác phần trên đầu.\nCách nghĩ: con viết chữ thường ê và e ra nháp, đặt cạnh nhau. Chữ ê có thêm gì ở trên? Dấu đó giống dấu trên chữ ô hay trên chữ ă?\nTự kiểm tra: viết chữ hoa Ê theo ý con chọn rồi so với chữ mẫu trong vở tập viết."
     },
     {
      "id": "t4-q25",
@@ -1657,7 +1657,7 @@
       "Đội"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Từ nào viết hoa vì là tên riêng của một tổ chức.\nDấu hiệu nhận biết: tên tổ chức được viết hoa dù đứng giữa câu.\nCách nghĩ: khi được thắt khăn quàng, con được kết nạp vào tổ chức của thiếu niên. Trong câu, từ nào là tên gọi ngắn của tổ chức đó?\nTự kiểm tra: chữ đầu câu viết hoa vì đứng đầu câu, không phải tên riêng; từ chỉ đồ vật, màu sắc không phải tên riêng – loại."
+     "hint": "Đề hỏi gì? Từ nào viết hoa vì là tên riêng của một tổ chức.\nDấu hiệu nhận biết: tên tổ chức được viết hoa dù đứng giữa câu.\nCách nghĩ: khi được thắt khăn quàng, con được kết nạp vào tổ chức của thiếu niên. Trong câu, từ nào là tên gọi ngắn của tổ chức đó?\nTự kiểm tra: chữ đầu câu viết hoa vì đứng đầu câu, không phải vì là tên riêng; từ con chọn phải viết hoa dù ở giữa câu."
     },
     {
      "id": "t4-q26",
@@ -1669,7 +1669,7 @@
       "trắng"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Màu của khăn quàng đội viên.\nDấu hiệu nhận biết: khăn quàng được ví là một phần của lá cờ Tổ quốc.\nCách nghĩ: con nhớ lại khăn quàng các anh chị lớp trên đeo khi chào cờ, hoặc nhìn lá cờ Tổ quốc: nền cờ màu gì?\nTự kiểm tra: màu của ngôi sao trên cờ là màu khác với nền cờ; màu không có trên lá cờ thì loại."
+     "hint": "Đề hỏi gì? Màu của khăn quàng đội viên.\nDấu hiệu nhận biết: khăn quàng được ví là một phần của lá cờ Tổ quốc.\nCách nghĩ: con nhớ lại khăn quàng các anh chị lớp trên đeo trong giờ chào cờ thứ hai, và nghĩ tới lá cờ đang tung bay lúc đó.\nTự kiểm tra: màu con chọn phải là màu chiếm gần hết lá cờ, không phải màu của ngôi sao."
     },
     {
      "id": "t4-q27",
@@ -1681,7 +1681,7 @@
       "giữ trật tự"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm cụm từ viết đúng chính tả.\nDấu hiệu nhận biết: mỗi cụm có ba tiếng – soi từng tiếng: gi hay d, tr hay ch, vần ư hay ưu.\nCách nghĩ: tiếng đầu giống tiếng trong “... gìn sách vở”. Hai tiếng sau là khẩu hiệu thường treo trong thư viện, lớp học – con nhớ lại cách viết; tiếng cuối đọc là “tự” thì vần là gì?\nTự kiểm tra: loại cụm sai tiếng đầu, rồi loại cụm sai tiếng thứ hai, rồi kiểm tra tiếng cuối."
+     "hint": "Đề hỏi gì? Tìm cụm từ viết đúng chính tả.\nDấu hiệu nhận biết: mỗi cụm có ba tiếng – soi từng tiếng: gi hay d, tr hay ch, vần ư hay ưu.\nCách nghĩ: làm từng tiếng một. Đây là khẩu hiệu thường treo trong thư viện, lớp học – con nhớ lại cách viết đã thấy. Tiếng cuối đọc là “tự” thì vần là gì?\nTự kiểm tra: loại cụm sai tiếng đầu, rồi loại cụm sai tiếng thứ hai, rồi kiểm tra tiếng cuối."
     },
     {
      "id": "t4-q28",
@@ -1693,7 +1693,7 @@
       "Ôi, em thích đến thư viện biết bao!"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm câu cảm trong đoạn văn.\nDấu hiệu nhận biết: câu cảm có từ cảm thán (chao, a, biết bao...) và kết thúc bằng dấu (!).\nCách nghĩ: con nhìn dấu cuối của từng câu trong đoạn. Câu nào bày tỏ cảm xúc yêu thích của em?\nTự kiểm tra: câu kết thúc bằng dấu chấm, chỉ kể hoặc tả, là câu kể – loại."
+     "hint": "Đề hỏi gì? Tìm câu cảm trong đoạn văn.\nDấu hiệu nhận biết: câu cảm bộc lộ cảm xúc của người viết (vui, thích, ngạc nhiên...).\nCách nghĩ: đọc to từng câu: câu nào chỉ kể, tả thư viện? Câu nào cho biết em cảm thấy thế nào?\nTự kiểm tra: đọc câu con chọn – có phải đọc bằng giọng reo lên, bày tỏ cảm xúc không?"
     },
     {
      "id": "t4-q29",
@@ -1705,7 +1705,7 @@
       "cũ kĩ, lạnh lẽo"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Phòng đọc của thư viện có đặc điểm gì.\nDấu hiệu nhận biết: tìm câu bắt đầu bằng “Phòng đọc”.\nCách nghĩ: đọc kĩ câu đó: phòng đọc được tả bằng những từ nào?\nTự kiểm tra: đặc điểm nào không có trong đoạn văn (chật, tối, ồn, cũ...) thì loại."
+     "hint": "Đề hỏi gì? Phòng đọc của thư viện có đặc điểm gì.\nDấu hiệu nhận biết: tìm câu bắt đầu bằng “Phòng đọc”.\nCách nghĩ: đọc kĩ câu đó: phòng đọc được tả bằng những từ nào?\nTự kiểm tra: tìm lại trong đoạn văn đúng các từ con đã chọn – thiếu từ nào thì chọn lại."
     },
     {
      "id": "t4-q30",
@@ -1717,7 +1717,7 @@
       "Ai làm gì?"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Câu về cô thủ thư thuộc mẫu câu nào.\nDấu hiệu nhận biết: nhìn phần sau “Cô thủ thư” – có từ chỉ việc làm không?\nCách nghĩ: con hỏi: Cô thủ thư đang làm việc gì cho chúng em? Phần trả lời là việc làm, đặc điểm hay lời giới thiệu?\nTự kiểm tra: câu không có chữ “là” giới thiệu; câu kết thúc bằng dấu chấm, không có từ cảm thán – loại các ý đó."
+     "hint": "Đề hỏi gì? Câu về cô thủ thư thuộc mẫu câu nào.\nDấu hiệu nhận biết: nhìn phần sau “Cô thủ thư” – có từ chỉ việc làm không?\nCách nghĩ: con hỏi: Cô thủ thư đang làm việc gì cho chúng em? Phần trả lời là việc làm, đặc điểm hay lời giới thiệu?\nTự kiểm tra: đặt câu hỏi theo mẫu con chọn về cô thủ thư – phần sau “Cô thủ thư” có trả lời đúng câu hỏi đó không?"
     },
     {
      "id": "t4-q31",
@@ -1729,7 +1729,7 @@
       "Cô giáo đang làm gì?"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm câu tả đặc điểm (mẫu Ai thế nào?).\nDấu hiệu nhận biết: phần sau chủ ngữ là từ chỉ đặc điểm, trả lời “thế nào?”.\nCách nghĩ: Ví dụ: “Bầu trời xanh ngắt.” – bầu trời thế nào? – xanh ngắt. Câu nào trong đề trả lời được câu hỏi “... thế nào?”\nTự kiểm tra: câu nói việc làm (làm gì?), câu có “là” giới thiệu, và câu hỏi thì loại."
+     "hint": "Đề hỏi gì? Tìm câu tả đặc điểm (mẫu Ai thế nào?).\nDấu hiệu nhận biết: phần sau chủ ngữ là từ chỉ đặc điểm, trả lời “thế nào?”.\nCách nghĩ: Ví dụ: “Bầu trời xanh ngắt.” – bầu trời thế nào? – xanh ngắt. Câu nào trong đề trả lời được câu hỏi “... thế nào?”\nTự kiểm tra: câu con chọn phải là câu kể, và phần sau chủ ngữ cho biết đặc điểm chứ không phải việc làm."
     }
    ]
   },
@@ -1799,7 +1799,7 @@
       "Ôi, món canh ngon quá!"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm câu dùng để yêu cầu, nhờ, khuyên ai đó làm việc gì.\nDấu hiệu nhận biết: câu khiến thường có từ như: hãy, đừng, nên, mời... và hay kết thúc bằng dấu (!).\nCách nghĩ: đọc từng câu và hỏi: câu này có đang bảo người nghe phải làm một việc không? Ví dụ: “Các con hãy xếp hàng!”\nTự kiểm tra: câu có từ để hỏi là câu hỏi; câu chỉ kể việc là câu kể; câu reo lên khen ngon là câu cảm – loại."
+     "hint": "Đề hỏi gì? Tìm câu dùng để yêu cầu, nhờ, khuyên ai đó làm việc gì.\nDấu hiệu nhận biết: câu khiến nói ra mong muốn người nghe làm (hoặc không làm) một việc.\nCách nghĩ: đọc từng câu và hỏi: câu này có đang bảo người nghe phải làm một việc không? Ví dụ: “Các con xếp hàng ngay ngắn nhé!”\nTự kiểm tra: nghe câu con chọn, người nghe có cần đứng dậy làm một việc gì không? Có thì đúng là câu khiến."
     },
     {
      "id": "t5-q2",
@@ -1811,7 +1811,7 @@
       "Yêu cầu, đề nghị, khuyên bảo"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Câu khiến dùng để làm gì.\nDấu hiệu nhận biết: câu khiến hay có từ: hãy, đừng, nên, mời...\nCách nghĩ: Ví dụ: “Con hãy đóng cửa lại!” – người nói đang muốn người nghe làm gì? Câu này dùng để hỏi, kể, bày tỏ cảm xúc hay để bảo ai làm việc?\nTự kiểm tra: bày tỏ cảm xúc là việc của câu cảm; hỏi là việc của câu hỏi; kể là việc của câu kể – loại."
+     "hint": "Đề hỏi gì? Câu khiến dùng để làm gì.\nDấu hiệu nhận biết: tên “câu khiến” – “khiến” nghĩa là sai bảo, làm cho người khác làm theo.\nCách nghĩ: Ví dụ: “Con đóng cửa lại nhé!” – người nói đang muốn người nghe làm gì? Câu này dùng để hỏi, kể, bày tỏ cảm xúc hay để bảo ai làm việc?\nTự kiểm tra: đọc lại ví dụ trên – ý con chọn có đúng với điều người nói muốn không?"
     },
     {
      "id": "t5-q3",
@@ -1823,7 +1823,7 @@
       "biết bao"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Từ nào hay dùng khi bảo, khuyên ai làm (hoặc không làm) việc gì.\nDấu hiệu nhận biết: câu khiến dùng để yêu cầu, khuyên bảo, ngăn cấm.\nCách nghĩ: Ví dụ: “Con hãy học bài!”, “Các em chớ chạy nhảy ngoài hành lang!” Trong các từ của đề, từ nào dùng được khi muốn ngăn ai làm một việc?\nTự kiểm tra: tiếng reo cảm xúc và từ để hỏi lí do thì không dùng để yêu cầu – loại."
+     "hint": "Đề hỏi gì? Từ nào hay dùng khi bảo, khuyên ai làm (hoặc không làm) việc gì.\nDấu hiệu nhận biết: câu khiến dùng để yêu cầu, khuyên bảo, ngăn cấm.\nCách nghĩ: Ví dụ: “Con hãy học bài!”, “Các em chớ chạy nhảy ngoài hành lang!” Trong các từ của đề, từ nào dùng được khi muốn ngăn ai làm một việc?\nTự kiểm tra: đặt từ con chọn vào câu “Em ... chạy ra đường!” – câu có thành lời ngăn bảo không?"
     },
     {
      "id": "t5-q4",
@@ -1835,7 +1835,7 @@
       "Em đã quét nhà giúp mẹ."
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Biến câu kể thành câu yêu cầu, đề nghị.\nDấu hiệu nhận biết: câu khiến thường thêm từ “hãy”, “nên”, “đi”... và có dấu (!) ở cuối.\nCách nghĩ: Ví dụ: “Em tưới cây.” chuyển thành câu khiến: “Em hãy tưới cây!” Con làm tương tự với câu về việc quét nhà.\nTự kiểm tra: câu có “à?” là câu hỏi; câu có tiếng reo “Ôi” là câu cảm; câu có “đã” vẫn là câu kể – loại."
+     "hint": "Đề hỏi gì? Biến câu kể thành câu yêu cầu, đề nghị.\nDấu hiệu nhận biết: câu khiến bảo người nghe làm một việc, cuối câu thường có dấu (!).\nCách nghĩ: Ví dụ: “Em tưới cây.” chuyển thành câu khiến: “Em tưới cây đi!” Con làm tương tự với câu về việc quét nhà: câu nào đang bảo em làm việc đó?\nTự kiểm tra: câu con chọn phải giữ nguyên việc quét nhà giúp mẹ, và đang bảo em làm – không hỏi, không khen, không kể."
     },
     {
      "id": "t5-q5",
@@ -1847,7 +1847,7 @@
       "Bé ngủ say quá!"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm câu khuyên bảo người khác.\nDấu hiệu nhận biết: lời khuyên thường có từ “nên”, “hãy”, “đừng”.\nCách nghĩ: Ví dụ: “Con nên ăn nhiều rau.” – đây là lời khuyên. Câu nào trong đề đang khuyên ai đó làm một việc tốt?\nTự kiểm tra: câu hỏi giờ giấc, câu kể việc đã xảy ra, câu reo cảm xúc thì loại."
+     "hint": "Đề hỏi gì? Tìm câu khuyên bảo người khác.\nDấu hiệu nhận biết: lời khuyên chỉ cho người nghe một việc tốt nên làm.\nCách nghĩ: Ví dụ: “Con ăn nhiều rau cho khỏe nhé.” – đây là lời khuyên. Câu nào trong đề đang khuyên ai đó làm một việc tốt?\nTự kiểm tra: nghe câu con chọn, người nghe có biết mình nên làm gì không?"
     },
     {
      "id": "t5-q6",
@@ -1859,7 +1859,7 @@
       "Câu khiến"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Câu “Mời bà xơi nước ạ!” là kiểu câu gì.\nDấu hiệu nhận biết: chữ “Mời” ở đầu câu và dấu (!) ở cuối câu.\nCách nghĩ: khi mời bà uống nước, con đang kể, đang hỏi, đang bày tỏ cảm xúc – hay đang đề nghị bà làm một việc?\nTự kiểm tra: câu không có từ để hỏi; không có tiếng reo cảm xúc; không phải chỉ kể sự việc – loại các kiểu đó."
+     "hint": "Đề hỏi gì? Câu “Mời bà xơi nước ạ!” là kiểu câu gì.\nDấu hiệu nhận biết: nghĩ xem người nói muốn bà làm gì sau khi nghe câu này.\nCách nghĩ: khi mời bà uống nước, con đang kể, đang hỏi, đang bày tỏ cảm xúc – hay đang đề nghị bà làm một việc?\nTự kiểm tra: nhắc lại công dụng của kiểu câu con chọn – có khớp với lời mời bà không?"
     },
     {
      "id": "t5-q7",
@@ -1871,7 +1871,7 @@
       "cậu"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Cách xưng hô với em trai của mẹ.\nDấu hiệu nhận biết: người thân bên mẹ là họ ngoại, bên bố là họ nội – mỗi bên có cách gọi riêng.\nCách nghĩ: em trai của bố con gọi là chú. Vậy em trai của mẹ – bên ngoại – con gọi khác đi thế nào? Con nhớ trong nhà mình, em trai của mẹ được gọi ra sao?\nTự kiểm tra: chú là em trai của bố; bác là anh/chị của bố mẹ; dượng là chồng của cô hoặc dì – loại."
+     "hint": "Đề hỏi gì? Cách xưng hô với em trai của mẹ.\nDấu hiệu nhận biết: người thân bên mẹ là họ ngoại, bên bố là họ nội – mỗi bên có cách gọi riêng.\nCách nghĩ: em trai của bố con gọi là chú. Vậy em trai của mẹ – bên ngoại – con gọi khác đi thế nào? Con nhớ trong nhà mình, em trai của mẹ được gọi ra sao?\nTự kiểm tra: từ con chọn phải là cách gọi người bên ngoại, là con trai, và nhỏ tuổi hơn mẹ."
     },
     {
      "id": "t5-q8",
@@ -1883,7 +1883,7 @@
       "thím"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Cách xưng hô với em gái của bố.\nDấu hiệu nhận biết: người thân bên bố là họ nội; bên mẹ là họ ngoại.\nCách nghĩ: em gái của mẹ (bên ngoại) gọi là dì. Còn em gái của bố (bên nội) thì gọi thế nào? Con nhớ trong nhà mình, em gái của bố được gọi ra sao?\nTự kiểm tra: mợ là vợ của cậu; dì là chị/em gái của mẹ; thím là vợ của chú – loại."
+     "hint": "Đề hỏi gì? Cách xưng hô với em gái của bố.\nDấu hiệu nhận biết: người thân bên bố là họ nội; bên mẹ là họ ngoại.\nCách nghĩ: em gái của mẹ (bên ngoại) gọi là dì. Còn em gái của bố (bên nội) thì gọi thế nào? Con nhớ trong nhà mình, em gái của bố được gọi ra sao?\nTự kiểm tra: từ con chọn phải là cách gọi người bên nội, ruột thịt với bố (không phải vợ của ai)."
     },
     {
      "id": "t5-q9",
@@ -1895,7 +1895,7 @@
       "bác, chú, cô"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tìm nhóm người thân thuộc bên mẹ (họ ngoại).\nDấu hiệu nhận biết: chữ “ngoại” – họ ngoại là gia đình bên mẹ.\nCách nghĩ: con nghĩ tới bố mẹ của mẹ và anh chị em của mẹ được gọi là gì. Nhóm nào toàn là người bên mẹ?\nTự kiểm tra: nhóm có “nội”, “chú”, “thím”, “cô” là người bên bố – loại."
+     "hint": "Đề hỏi gì? Tìm nhóm người thân thuộc bên mẹ (họ ngoại).\nDấu hiệu nhận biết: chữ “ngoại” – họ ngoại là gia đình bên mẹ.\nCách nghĩ: con nghĩ tới bố mẹ của mẹ và anh chị em của mẹ được gọi là gì. Nhóm nào toàn là người bên mẹ?\nTự kiểm tra: với nhóm con chọn, hỏi từng người: người này là họ hàng bên mẹ phải không? Cả ba đều phải đúng."
     },
     {
      "id": "t5-q10",
@@ -1907,7 +1907,7 @@
       "cha mẹ"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm từ KHÔNG chỉ người thân trong gia đình.\nDấu hiệu nhận biết: người thân là người có quan hệ họ hàng, sống cùng hoặc cùng dòng họ.\nCách nghĩ: với mỗi từ, con hỏi: người này có ở trong gia đình, họ hàng của con không, hay là người con gặp ở nơi khác?\nTự kiểm tra: ông bà, cha mẹ, anh chị đều là người trong nhà – loại."
+     "hint": "Đề hỏi gì? Tìm từ KHÔNG chỉ người thân trong gia đình.\nDấu hiệu nhận biết: người thân là người có quan hệ họ hàng, sống cùng hoặc cùng dòng họ.\nCách nghĩ: với mỗi từ, con hỏi: người này có ở trong gia đình, họ hàng của con không, hay là người con gặp ở nơi khác?\nTự kiểm tra: người con chọn có cùng họ hàng với con không? Nếu không thì đúng là không phải người thân."
     },
     {
      "id": "t5-q11",
@@ -1919,7 +1919,7 @@
       "thờ ơ"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tìm từ nói về tình cảm tốt đẹp giữa người trong nhà.\nDấu hiệu nhận biết: tình cảm gia đình là yêu thương, che chở, giúp đỡ nhau.\nCách nghĩ: ghép từng từ vào câu “Anh chị em trong nhà phải ... nhau.” Từ nào làm câu thành lời khuyên tốt?\nTự kiểm tra: từ chỉ việc xấu (cãi vã, ghen ghét) hoặc sự lạnh nhạt, không quan tâm thì loại."
+     "hint": "Đề hỏi gì? Tìm từ nói về tình cảm tốt đẹp giữa người trong nhà.\nDấu hiệu nhận biết: tình cảm gia đình là yêu thương, che chở, giúp đỡ nhau.\nCách nghĩ: ghép từng từ vào câu “Anh chị em trong nhà phải ... nhau.” Từ nào làm câu thành lời khuyên tốt?\nTự kiểm tra: nếu mọi người trong nhà đều làm như từ con chọn, gia đình sẽ vui vẻ hơn hay buồn hơn?"
     },
     {
      "id": "t5-q12",
@@ -1931,7 +1931,7 @@
       "xa cách"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tìm từ tả cả nhà cùng ngồi bên mâm cơm tối.\nDấu hiệu nhận biết: chữ “cả nhà” và “bên mâm cơm” – mọi người ngồi gần nhau, ấm cúng.\nCách nghĩ: con nhớ bữa cơm tối nhà mình: mọi người ngồi sát bên nhau thế nào? Từ nào tả mọi người tụ lại thành vòng tròn, đầm ấm?\nTự kiểm tra: đọc lại cả câu với từng từ: từ chỉ chạy chơi, lạnh nhạt, xa nhau đều không hợp với bữa cơm gia đình – loại."
+     "hint": "Đề hỏi gì? Tìm từ tả cả nhà cùng ngồi bên mâm cơm tối.\nDấu hiệu nhận biết: chữ “cả nhà” và “bên mâm cơm” – mọi người ngồi gần nhau, ấm cúng.\nCách nghĩ: con nhớ bữa cơm tối nhà mình: mọi người ngồi thế nào, không khí ra sao? Từ nào tả được cảnh đó?\nTự kiểm tra: đọc lại cả câu với từ con chọn – câu có gợi ra bữa cơm gia đình đầm ấm không?"
     },
     {
      "id": "t5-q13",
@@ -1943,7 +1943,7 @@
       "rất, nhưng"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm CÁC từ chỉ đặc điểm của ngưỡng cửa.\nDấu hiệu nhận biết: hỏi “Ngưỡng cửa thế nào?” – phần trả lời là từ chỉ đặc điểm.\nCách nghĩ: “ngưỡng cửa” là cái gì hay thế nào? Sau đó tìm những từ trả lời câu hỏi “thế nào?” trong câu.\nTự kiểm tra: lựa chọn có tên sự vật (cái gì?) hoặc chỉ có từ nối như “rất”, “nhưng” thì loại."
+     "hint": "Đề hỏi gì? Tìm CÁC từ chỉ đặc điểm của ngưỡng cửa.\nDấu hiệu nhận biết: hỏi “Ngưỡng cửa thế nào?” – phần trả lời là từ chỉ đặc điểm.\nCách nghĩ: “ngưỡng cửa” là cái gì hay thế nào? Sau đó tìm những từ trả lời câu hỏi “thế nào?” trong câu.\nTự kiểm tra: với lựa chọn của con, ghép từng từ vào “Ngưỡng cửa rất ...” – từ nào cũng phải nghe hợp lý."
     },
     {
      "id": "t5-q14",
@@ -1955,7 +1955,7 @@
       "nhẵn bóng"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm từ nói về đặc điểm (trông thế nào, sờ thấy thế nào) của một đồ vật.\nDấu hiệu nhận biết: từ chỉ đặc điểm trả lời câu hỏi “thế nào?”.\nCách nghĩ: ghép từng từ vào câu “Mặt bàn ...”. Ví dụ: “Mặt bàn sạch sẽ.” Từ nào tả được khi con sờ tay lên mặt bàn?\nTự kiểm tra: từ chỉ việc làm (làm gì?) và tên đồ vật (cái gì?) thì loại."
+     "hint": "Đề hỏi gì? Tìm từ nói về đặc điểm (trông thế nào, sờ thấy thế nào) của một đồ vật.\nDấu hiệu nhận biết: từ chỉ đặc điểm trả lời câu hỏi “thế nào?”.\nCách nghĩ: ghép từng từ vào câu “Mặt bàn ...”. Ví dụ: “Mặt bàn sạch sẽ.” – mặt bàn thế nào? – sạch sẽ. Từ nào trả lời được câu hỏi “Mặt bàn thế nào?”\nTự kiểm tra: từ con chọn không phải tên đồ vật và không phải việc làm với đồ vật."
     },
     {
      "id": "t5-q15",
@@ -1967,7 +1967,7 @@
       "lưng còng"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tìm từ nói về tính nết của bà.\nDấu hiệu nhận biết: tính nết là cách cư xử, tấm lòng – không nhìn thấy bằng mắt như tóc, da, dáng người.\nCách nghĩ: Ví dụ: “Ông em rất vui tính.” – vui tính là tính nết. Từ nào nói về tấm lòng, cách bà đối xử với con cháu?\nTự kiểm tra: từ tả tóc, da, lưng (vẻ bên ngoài) thì không phải tính nết – loại."
+     "hint": "Đề hỏi gì? Tìm từ nói về tính nết của bà.\nDấu hiệu nhận biết: tính nết là cách cư xử, tấm lòng – phải sống cùng mới biết, không chỉ nhìn qua là thấy.\nCách nghĩ: Ví dụ: “Ông em rất vui tính.” – vui tính là tính nết. Với mỗi từ, con hỏi: điều này nhìn bằng mắt là thấy, hay phải gần gũi bà mới biết?\nTự kiểm tra: ghép từ con chọn vào câu “Bà em có tính ...” – nghe hợp lý thì đúng."
     },
     {
      "id": "t5-q16",
@@ -1979,7 +1979,7 @@
       "Báo hiệu câu hỏi"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Dấu hai chấm trong câu này có nhiệm vụ gì.\nDấu hiệu nhận biết: nhìn phần đứng SAU dấu hai chấm.\nCách nghĩ: phần sau dấu hai chấm là lời nói của một người (trong ngoặc kép), hay là kể ra từng người cách nhau bằng dấu phẩy?\nTự kiểm tra: câu không có ngoặc kép, không có câu hỏi; dấu hai chấm không đứng cuối câu – loại các ý không khớp."
+     "hint": "Đề hỏi gì? Dấu hai chấm trong câu này có nhiệm vụ gì.\nDấu hiệu nhận biết: nhìn phần đứng SAU dấu hai chấm.\nCách nghĩ: phần sau dấu hai chấm là lời nói của một người (trong ngoặc kép), hay là kể ra từng người cách nhau bằng dấu phẩy?\nTự kiểm tra: đọc lại phần sau dấu hai chấm – ý con chọn có đúng với phần đó không?"
     },
     {
      "id": "t5-q17",
@@ -1991,7 +1991,7 @@
       "Em có ba đồ chơi: bóng, diều, ô tô."
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm câu có dấu hai chấm đứng trước lời nói của nhân vật.\nDấu hiệu nhận biết: lời nói của nhân vật thường đặt trong dấu ngoặc kép, đứng sau các từ như: nói, bảo, dặn, hỏi...\nCách nghĩ: con tìm câu có dấu ngoặc kép và có người nói ra lời của mình.\nTự kiểm tra: câu mà sau dấu hai chấm là danh sách đồ vật, quả, cây cách nhau bằng dấu phẩy là để liệt kê – loại."
+     "hint": "Đề hỏi gì? Tìm câu có dấu hai chấm đứng trước lời nói của nhân vật.\nDấu hiệu nhận biết: lời nói của nhân vật là câu một người nói ra, thường đặt trong dấu ngoặc kép.\nCách nghĩ: với mỗi câu, con nhìn phần sau dấu hai chấm: đó là câu ai đó nói ra, hay là kể tên nhiều thứ?\nTự kiểm tra: đọc phần sau dấu hai chấm trong câu con chọn bằng giọng của nhân vật – nghe có giống một lời nói không?"
     },
     {
      "id": "t5-q18",
@@ -2015,7 +2015,7 @@
       "Tả thời tiết"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Sau khi giới thiệu đồ vật, con tả gì tiếp.\nDấu hiệu nhận biết: bài tả đồ vật đi từ cái nhìn chung toàn bộ rồi mới tới từng bộ phận.\nCách nghĩ: khi mới cầm đồ vật lên, con thấy ngay điều gì trước: nó to hay nhỏ, hình gì, màu gì? Hay con kể chuyện khác?\nTự kiểm tra: truyện cổ tích, bạn thân, thời tiết không phải là đồ vật đang tả – loại."
+     "hint": "Đề hỏi gì? Sau khi giới thiệu đồ vật, con tả gì tiếp.\nDấu hiệu nhận biết: bài tả đồ vật đi từ cái nhìn chung toàn bộ rồi mới tới từng bộ phận.\nCách nghĩ: khi mới cầm đồ vật lên, con thấy ngay điều gì trước: nó to hay nhỏ, hình gì, màu gì? Hay con kể chuyện khác?\nTự kiểm tra: ý con chọn có đang nói về chính đồ vật đó không? Không thì chọn lại."
     },
     {
      "id": "t5-q20",
@@ -2027,7 +2027,7 @@
       "Đồng hồ do bố mua tặng em."
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Câu nào cho biết chiếc đồng hồ dùng để làm gì (công dụng).\nDấu hiệu nhận biết: “công dụng” là đồ vật giúp ích cho em việc gì.\nCách nghĩ: đọc từng câu và hỏi: câu này tả màu, tả hình, kể ai mua – hay nói đồng hồ giúp em làm được việc gì?\nTự kiểm tra: câu tả màu sắc, hình dáng là tả bề ngoài; câu nói ai tặng là kể nguồn gốc – loại."
+     "hint": "Đề hỏi gì? Câu nào cho biết chiếc đồng hồ dùng để làm gì (công dụng).\nDấu hiệu nhận biết: “công dụng” là đồ vật giúp ích cho em việc gì.\nCách nghĩ: đọc từng câu và hỏi: câu này tả màu, tả hình, kể ai mua – hay nói đồng hồ giúp em làm được việc gì?\nTự kiểm tra: đọc câu con chọn rồi hỏi “Đồng hồ giúp em việc gì?” – câu đã trả lời chưa?"
     },
     {
      "id": "t5-q21",
@@ -2039,7 +2039,7 @@
       "Kể tên các món ăn ở trường"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Điều gì KHÔNG cần khi tả ngôi nhà.\nDấu hiệu nhận biết: bài tả ngôi nhà chỉ nói những gì thuộc về ngôi nhà và tình cảm của em với nó.\nCách nghĩ: với mỗi ý, con hỏi: ý này có nói về ngôi nhà của em không, hay nói chuyện ở nơi khác?\nTự kiểm tra: mái, tường, cửa, các phòng, tình cảm với ngôi nhà đều cần có – loại."
+     "hint": "Đề hỏi gì? Điều gì KHÔNG cần khi tả ngôi nhà.\nDấu hiệu nhận biết: bài tả ngôi nhà chỉ nói những gì thuộc về ngôi nhà và tình cảm của em với nó.\nCách nghĩ: với mỗi ý, con hỏi: ý này có nói về ngôi nhà của em không, hay nói chuyện ở nơi khác?\nTự kiểm tra: ý con chọn có giúp người đọc hình dung ngôi nhà của em không? Nếu không thì đúng là không cần."
     },
     {
      "id": "t5-q22",
@@ -2051,7 +2051,7 @@
       "Em rất yêu ngôi nhà nhỏ, nơi cả nhà em sum họp mỗi ngày."
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Câu nào hợp để kết thúc đoạn văn tả ngôi nhà.\nDấu hiệu nhận biết: câu kết thường nói tình cảm, suy nghĩ của em về ngôi nhà.\nCách nghĩ: đọc từng câu: câu này đang tả một phần của ngôi nhà, hay đang nói em cảm thấy thế nào?\nTự kiểm tra: câu tả mái, phòng, sân là phần tả ở giữa đoạn – loại."
+     "hint": "Đề hỏi gì? Câu nào hợp để kết thúc đoạn văn tả ngôi nhà.\nDấu hiệu nhận biết: câu kết thường nói tình cảm, suy nghĩ của em về ngôi nhà.\nCách nghĩ: đọc từng câu: câu này đang tả một phần của ngôi nhà, hay đang nói em cảm thấy thế nào?\nTự kiểm tra: đặt câu con chọn ở cuối đoạn văn rồi đọc lại – đoạn văn có khép lại trọn vẹn không?"
     },
     {
      "id": "t5-q23",
@@ -2099,7 +2099,7 @@
       "giữ – vở"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Điền dấu hỏi hay dấu ngã cho hai tiếng “giư” và “vơ”.\nDấu hiệu nhận biết: mỗi lựa chọn ghi hai tiếng theo thứ tự trong câu.\nCách nghĩ: tiếng thứ nhất đi với “gìn” – con nhớ cách viết trong khẩu hiệu “... gìn trường lớp sạch đẹp”. Tiếng thứ hai đi với “sách”: “vở” là quyển vở để viết, còn “vỡ” là bị đập vỡ – trong câu là nghĩa nào?\nTự kiểm tra: điền xong đọc lại cả câu xem nghĩa có hợp không."
+     "hint": "Đề hỏi gì? Điền dấu hỏi hay dấu ngã cho hai tiếng “giư” và “vơ”.\nDấu hiệu nhận biết: mỗi lựa chọn ghi hai tiếng theo thứ tự trong câu.\nCách nghĩ: tiếng thứ nhất: con đọc to “giư gìn” với dấu hỏi rồi với dấu ngã – cách nào đúng giọng con vẫn nói? Tiếng thứ hai đi với “sách”: “vở” là quyển vở để viết, còn “vỡ” là bị đập vỡ – trong câu là nghĩa nào?\nTự kiểm tra: điền xong đọc lại cả câu xem nghĩa có hợp không."
     },
     {
      "id": "t5-q27",
@@ -2123,7 +2123,7 @@
       "Mỗi tối, mẹ thường ngồi bên giường trò chuyện với Mai."
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm câu khiến (lời khuyên, lời dặn) trong đoạn văn.\nDấu hiệu nhận biết: câu khiến có từ như: hãy, đừng, nên... và hay kết thúc bằng dấu (!).\nCách nghĩ: trong đoạn văn, ai dặn ai điều gì? Lời dặn đó nằm trong dấu ngoặc kép nào?\nTự kiểm tra: câu chỉ kể việc Mai làm, Mai cảm thấy, mẹ ngồi đâu là câu kể – loại."
+     "hint": "Đề hỏi gì? Tìm câu khiến (lời khuyên, lời dặn) trong đoạn văn.\nDấu hiệu nhận biết: câu khiến là lời bảo, khuyên, dặn người nghe làm một việc.\nCách nghĩ: trong đoạn văn, có ai khuyên hay dặn ai làm điều gì không? Lời đó là câu nào?\nTự kiểm tra: đọc câu con chọn – người nghe có được bảo phải làm một việc không? Có thì đúng là câu khiến."
     },
     {
      "id": "t5-q29",
@@ -2135,7 +2135,7 @@
       "Lạnh nhạt"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Nghĩa của từ “âu yếm”.\nDấu hiệu nhận biết: câu “Mẹ âu yếm xoa đầu Mai” – xoa đầu là cử chỉ nhẹ nhàng.\nCách nghĩ: Ví dụ: “Bà âu yếm ôm cháu vào lòng.” Bà đang giận, đang vội, hay đang rất thương cháu?\nTự kiểm tra: thay nghĩa con chọn vào câu, đọc lại cả đoạn: Mai thấy “hạnh phúc” – vậy nghĩa nào hợp? Nghĩa giận dữ, vội vàng, lạnh nhạt thì loại."
+     "hint": "Đề hỏi gì? Nghĩa của từ “âu yếm”.\nDấu hiệu nhận biết: câu “Mẹ âu yếm xoa đầu Mai” – xoa đầu là cử chỉ nhẹ nhàng.\nCách nghĩ: Ví dụ: “Bà âu yếm ôm cháu vào lòng.” Bà đang giận, đang vội, hay đang rất thương cháu?\nTự kiểm tra: thay nghĩa con chọn vào câu, đọc lại cả đoạn: Mai thấy “hạnh phúc” – nghĩa con chọn có hợp với cảm xúc đó không?"
     },
     {
      "id": "t5-q30",
@@ -2147,7 +2147,7 @@
       "Ngăn cách các từ cùng loại"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Dấu hai chấm sau chữ “dặn” có nhiệm vụ gì.\nDấu hiệu nhận biết: phần sau dấu hai chấm nằm trong ngoặc kép và có chữ “dặn” đứng trước.\nCách nghĩ: phần trong ngoặc kép là danh sách nhiều thứ, hay là câu ai đó nói ra? Ai đang nói?\nTự kiểm tra: phía sau không có danh sách cách nhau bằng dấu phẩy; dấu hai chấm không đứng cuối câu – loại."
+     "hint": "Đề hỏi gì? Dấu hai chấm sau chữ “dặn” có nhiệm vụ gì.\nDấu hiệu nhận biết: phần sau dấu hai chấm nằm trong ngoặc kép và có chữ “dặn” đứng trước.\nCách nghĩ: phần trong ngoặc kép là danh sách nhiều thứ, hay là câu ai đó nói ra? Ai đang nói?\nTự kiểm tra: đọc lại phần sau dấu hai chấm – ý con chọn có đúng với phần đó không?"
     },
     {
      "id": "t5-q31",
@@ -2159,7 +2159,7 @@
       "Ông ơi, ông đưa giúp cháu quyển sách với ạ!"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm lời nhờ ông lễ phép nhất.\nDấu hiệu nhận biết: lời lễ phép với người lớn có tiếng gọi “ông ơi”, từ “giúp”, “với ạ”...\nCách nghĩ: nếu ông nghe từng câu, câu nào làm ông vui vì cháu ngoan? Câu nào nghe như ra lệnh?\nTự kiểm tra: câu thiếu tiếng gọi, thiếu “ạ”, hoặc có “phải”, “đây!” nghe như ra lệnh thì không lễ phép – loại."
+     "hint": "Đề hỏi gì? Tìm lời nhờ ông lễ phép nhất.\nDấu hiệu nhận biết: nói với người lớn tuổi phải lễ phép: có lời gọi, lời nhờ nhẹ nhàng, có từ thưa gửi – không ra lệnh.\nCách nghĩ: nếu ông nghe từng câu, câu nào làm ông vui vì cháu ngoan? Câu nào nghe như ra lệnh?\nTự kiểm tra: đọc to câu con chọn bằng giọng nhẹ nhàng – nghe có giống cháu ngoan đang nhờ ông không?"
     }
    ]
   },
@@ -2228,7 +2228,7 @@
       "đuôi"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm từ chỉ việc chú chó đang làm.\nDấu hiệu nhận biết: từ chỉ hoạt động trả lời câu hỏi “làm gì?”.\nCách nghĩ: con hỏi “Chú chó làm gì?”. Ví dụ: “Con mèo liếm lông.” – mèo làm gì? – liếm lông. Con làm tương tự với câu của đề.\nTự kiểm tra: tên con vật, tên bộ phận (con gì? cái gì?) và từ tả cảm xúc (thế nào?) thì loại."
+     "hint": "Đề hỏi gì? Tìm từ chỉ việc chú chó đang làm.\nDấu hiệu nhận biết: từ chỉ hoạt động trả lời câu hỏi “làm gì?”.\nCách nghĩ: con hỏi “Chú chó làm gì?”. Ví dụ: “Con mèo liếm lông.” – mèo làm gì? – liếm lông. Con làm tương tự với câu của đề.\nTự kiểm tra: ghép từ con chọn vào “Chú chó đang ...” – nghe ra một việc chú chó làm thì đúng."
     },
     {
      "id": "t6-q2",
@@ -2252,7 +2252,7 @@
       "tinh nghịch, nhanh nhẹn, hiền"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm nhóm mà TẤT CẢ các từ đều chỉ việc làm của vật nuôi.\nDấu hiệu nhận biết: chữ “toàn” – chỉ cần một từ lạc loại là cả nhóm sai.\nCách nghĩ: con ghép từng từ vào câu “Con vật nuôi đang ...”. Ví dụ: “Con lợn đang ủn ỉn.” Nhóm nào cả ba từ ghép vào đều hợp lý?\nTự kiểm tra: nhóm có tên con vật, từ tả màu lông hoặc tính nết (thế nào?) thì loại."
+     "hint": "Đề hỏi gì? Tìm nhóm mà TẤT CẢ các từ đều chỉ việc làm của vật nuôi.\nDấu hiệu nhận biết: chữ “toàn” – chỉ cần một từ lạc loại là cả nhóm sai.\nCách nghĩ: con ghép từng từ vào câu “Con vật nuôi đang ...”. Ví dụ: “Con lợn đang ủn ỉn.” Nhóm nào cả ba từ ghép vào đều hợp lý?\nTự kiểm tra: với nhóm con chọn, hỏi “Con vật làm gì?” cho cả ba từ – từ nào cũng phải trả lời được."
     },
     {
      "id": "t6-q4",
@@ -2264,7 +2264,7 @@
       "chạy"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm từ nói về đặc điểm (tính nết) của chú chó.\nDấu hiệu nhận biết: từ chỉ đặc điểm trả lời câu hỏi “thế nào?”.\nCách nghĩ: ghép từng từ vào câu “Chú chó nhà em rất ...”. Ví dụ: “Chú chó rất khôn.” Từ nào nói về tấm lòng của chó với chủ?\nTự kiểm tra: từ chỉ việc chó làm (canh, gặm, chạy) trả lời “làm gì?” – loại."
+     "hint": "Đề hỏi gì? Tìm từ nói về đặc điểm (tính nết) của chú chó.\nDấu hiệu nhận biết: từ chỉ đặc điểm trả lời câu hỏi “thế nào?”.\nCách nghĩ: ghép từng từ vào câu “Chú chó nhà em rất ...”. Ví dụ: “Chú chó rất khôn.” Từ nào ghép vào nghe hợp lý?\nTự kiểm tra: hỏi “Chú chó thế nào?” – từ con chọn phải trả lời được, không phải việc chó làm."
     },
     {
      "id": "t6-q5",
@@ -2276,7 +2276,7 @@
       "voi rừng"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm con vật được nuôi trong nhà.\nDấu hiệu nhận biết: vật nuôi sống gần người, hiền, được người chăm sóc.\nCách nghĩ: con nghĩ: con vật nào có thể nằm trên ghế, chơi với con, bắt chuột trong bếp? Con vật nào chỉ thấy ở rừng hay vườn thú?\nTự kiểm tra: thú dữ, sống trong rừng thì không nuôi trong nhà – loại."
+     "hint": "Đề hỏi gì? Tìm con vật được nuôi trong nhà.\nDấu hiệu nhận biết: vật nuôi sống gần người, hiền, được người chăm sóc.\nCách nghĩ: với mỗi con vật, con hỏi: con vật này sống ở đâu – trong nhà người ta, hay trong rừng, vườn thú? Có hiền để chơi cùng không?\nTự kiểm tra: con vật con chọn có thể sống chung trong nhà mà mọi người vẫn an toàn không?"
     },
     {
      "id": "t6-q6",
@@ -2288,7 +2288,7 @@
       "Cho mèo ăn và dọn chỗ ngủ sạch sẽ"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm việc làm thể hiện mình chăm sóc vật nuôi.\nDấu hiệu nhận biết: chăm sóc là làm cho con vật no, sạch, khỏe, vui.\nCách nghĩ: với mỗi việc, con hỏi: nếu mình là con vật đó, mình thấy vui hay buồn, khỏe hay mệt?\nTự kiểm tra: việc làm con vật sợ hãi, đói hoặc bị đuổi đi thì không phải chăm sóc – loại."
+     "hint": "Đề hỏi gì? Tìm việc làm thể hiện mình chăm sóc vật nuôi.\nDấu hiệu nhận biết: chăm sóc là làm cho con vật no, sạch, khỏe, vui.\nCách nghĩ: với mỗi việc, con hỏi: nếu mình là con vật đó, mình thấy vui hay buồn, khỏe hay mệt?\nTự kiểm tra: sau việc con chọn, con vật có no hơn, sạch hơn, vui hơn không?"
     },
     {
      "id": "t6-q7",
@@ -2300,7 +2300,7 @@
       "rống"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm từ chỉ tiếng kêu của gà trống vào buổi sáng.\nDấu hiệu nhận biết: mỗi con vật có một từ riêng chỉ tiếng kêu.\nCách nghĩ: Ví dụ: chó thì sủa, mèo thì kêu meo meo, bò thì rống. Gà trống mỗi sáng “ò ó o” – việc đó gọi là gì?\nTự kiểm tra: tiếng kêu của con vật khác (chó, mèo, bò...) ghép vào câu về gà trống thì sai – loại."
+     "hint": "Đề hỏi gì? Tìm từ chỉ tiếng kêu của gà trống vào buổi sáng.\nDấu hiệu nhận biết: mỗi con vật có một từ riêng chỉ tiếng kêu.\nCách nghĩ: Ví dụ: con vịt thì kêu “cạp cạp”, chim thì hót. Mỗi sáng gà trống kêu “ò ó o” – việc đó gọi là gì?\nTự kiểm tra: đọc lại cả câu với từ con chọn – từ đó có đúng là tiếng kêu của gà trống không?"
     },
     {
      "id": "t6-q8",
@@ -2312,7 +2312,7 @@
       "Đối chiếu sự vật này với sự vật khác có nét giống nhau"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Thế nào là so sánh.\nDấu hiệu nhận biết: câu so sánh hay có từ: như, giống như, tựa, là...\nCách nghĩ: Ví dụ: “Mặt trời như quả bóng lửa.” – câu này đặt mặt trời bên cạnh quả bóng vì chúng có điểm gì giống nhau? Lựa chọn nào nói đúng việc đó?\nTự kiểm tra: gọi tên, đặt câu hỏi, kể lại hoạt động đều không cần đặt hai sự vật cạnh nhau – loại."
+     "hint": "Đề hỏi gì? Thế nào là so sánh.\nDấu hiệu nhận biết: câu so sánh hay có từ: như, giống như, tựa, là...\nCách nghĩ: Ví dụ: “Mặt trời như quả bóng lửa.” – câu này đặt mặt trời bên cạnh quả bóng vì chúng có điểm gì giống nhau? Lựa chọn nào nói đúng việc đó?\nTự kiểm tra: áp ý con chọn vào ví dụ “Mặt trời như quả bóng lửa.” – có đúng với điều câu đó đang làm không?"
     },
     {
      "id": "t6-q9",
@@ -2324,7 +2324,7 @@
       "Nhà em nuôi một con mèo."
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tìm câu có hình ảnh so sánh.\nDấu hiệu nhận biết: câu so sánh có hai sự vật và có từ so sánh như: như, giống như, tựa...\nCách nghĩ: đọc từng câu: câu nào nói một sự vật giống một sự vật khác? Ví dụ: “Lá cây xanh như ngọc.”\nTự kiểm tra: câu chỉ kể việc con mèo làm, hoặc chỉ giới thiệu, không có từ so sánh – loại."
+     "hint": "Đề hỏi gì? Tìm câu có hình ảnh so sánh.\nDấu hiệu nhận biết: câu so sánh có hai sự vật có nét giống nhau và có từ so sánh nối chúng.\nCách nghĩ: đọc từng câu: câu nào nói một sự vật giống một sự vật khác? Ví dụ: “Lá cây xanh như ngọc.”\nTự kiểm tra: trong câu con chọn, chỉ ra được hai sự vật và điểm giống nhau của chúng không?"
     },
     {
      "id": "t6-q10",
@@ -2336,7 +2336,7 @@
       "như"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Sự vật nào được so sánh với “búp trên cành”.\nDấu hiệu nhận biết: trong câu so sánh, sự vật được so sánh thường đứng TRƯỚC từ “như”.\nCách nghĩ: Ví dụ: “Mặt trăng như cái đĩa.” – sự vật được so sánh đứng trước “như”. Trong câu của đề, phần đứng trước “như” là gì?\nTự kiểm tra: từ “như” chỉ là từ so sánh; phần đứng sau “như” là hình ảnh dùng để so sánh – loại."
+     "hint": "Đề hỏi gì? Sự vật nào được so sánh với “búp trên cành”.\nDấu hiệu nhận biết: câu so sánh có hai sự vật: sự vật được so sánh và hình ảnh dùng để so sánh, nối với nhau bằng từ so sánh.\nCách nghĩ: Ví dụ: “Mặt trăng như cái đĩa.” – cái gì được ví như cái đĩa? – mặt trăng. Con hỏi tương tự: ai được ví như búp trên cành?\nTự kiểm tra: đọc lại “... như búp trên cành” với từ con chọn đặt vào chỗ trống – có đúng câu của đề không?"
     },
     {
      "id": "t6-q11",
@@ -2348,7 +2348,7 @@
       "vàng"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm từ nối hai sự vật được so sánh trong câu.\nDấu hiệu nhận biết: câu so sánh có sự vật 1 – từ so sánh – sự vật 2. Từ so sánh có thể không phải “như”.\nCách nghĩ: câu này có từ “như” không? Nếu không, con tìm từ đứng giữa “tia nắng” với “sợi chỉ vàng” – chính từ đó nối hai sự vật.\nTự kiểm tra: tên hai sự vật được so sánh và từ chỉ màu sắc không phải từ so sánh – loại."
+     "hint": "Đề hỏi gì? Tìm từ nối hai sự vật được so sánh trong câu.\nDấu hiệu nhận biết: câu so sánh có sự vật 1 – từ so sánh – sự vật 2. Từ so sánh có thể không phải “như”.\nCách nghĩ: trước hết con tìm hai sự vật được so sánh với nhau. Rồi xem từ nào đứng làm “cây cầu” nối hai sự vật đó.\nTự kiểm tra: thay từ con chọn bằng “như” – câu có còn nghĩa so sánh không?"
     },
     {
      "id": "t6-q12",
@@ -2372,7 +2372,7 @@
       "bông"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Đặc điểm nào được dùng để so sánh lông thỏ với bông.\nDấu hiệu nhận biết: đặc điểm được so sánh là từ chỉ đặc điểm (thế nào?), thường đứng ngay trước từ “như”.\nCách nghĩ: Ví dụ: “Mặt hồ phẳng như gương.” – mặt hồ giống gương ở điểm nào? – phẳng. Lông thỏ giống bông ở điểm nào?\nTự kiểm tra: tên sự vật (lông, bông) và từ so sánh (như) không phải đặc điểm – loại."
+     "hint": "Đề hỏi gì? Đặc điểm nào được dùng để so sánh lông thỏ với bông.\nDấu hiệu nhận biết: đặc điểm được so sánh là từ chỉ đặc điểm, trả lời câu hỏi “thế nào?”.\nCách nghĩ: Ví dụ: “Mặt hồ phẳng như gương.” – mặt hồ giống gương ở điểm nào? – phẳng. Lông thỏ giống bông ở điểm nào?\nTự kiểm tra: hỏi “Lông thỏ thế nào?” – từ con chọn phải trả lời được câu hỏi này."
     },
     {
      "id": "t6-q14",
@@ -2384,7 +2384,7 @@
       "như hai chiếc lá"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Thêm phần sau để thành câu SO SÁNH.\nDấu hiệu nhận biết: câu so sánh cần từ so sánh (như, giống như...) và một sự vật khác.\nCách nghĩ: Ví dụ: “Đôi mắt mèo tròn như hai hòn bi.” Trong các phần, phần nào có từ so sánh và hình ảnh của sự vật khác?\nTự kiểm tra: phần chỉ thêm từ chỉ mức độ (quá, lắm) hoặc thêm đặc điểm khác thì chưa thành câu so sánh – loại."
+     "hint": "Đề hỏi gì? Thêm phần sau để thành câu SO SÁNH.\nDấu hiệu nhận biết: câu so sánh cần từ so sánh (như, giống như...) và một sự vật khác.\nCách nghĩ: Ví dụ: “Đôi mắt mèo tròn như hai hòn bi.” Trong các phần, phần nào có từ so sánh và hình ảnh của sự vật khác?\nTự kiểm tra: đọc lại câu đã ghép – có chỉ ra được hai sự vật giống nhau không?"
     },
     {
      "id": "t6-q15",
@@ -2396,7 +2396,7 @@
       "Em rất yêu ông."
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm câu có dùng cách so sánh.\nDấu hiệu nhận biết: có từ so sánh (như, tựa, giống...) đứng giữa hai sự vật.\nCách nghĩ: con tìm câu có từ so sánh, rồi xem hai bên từ đó có phải hai sự vật có nét giống nhau không.\nTự kiểm tra: câu chỉ nói tuổi, việc làm, tình cảm mà không có từ so sánh – loại."
+     "hint": "Đề hỏi gì? Tìm câu có dùng cách so sánh.\nDấu hiệu nhận biết: câu so sánh đặt hai sự vật có nét giống nhau cạnh nhau, nối bằng từ so sánh.\nCách nghĩ: với mỗi câu, con hỏi: câu này có nói cái gì giống cái gì không?\nTự kiểm tra: trong câu con chọn, chỉ ra hai sự vật và nét giống nhau của chúng."
     },
     {
      "id": "t6-q16",
@@ -2408,7 +2408,7 @@
       "sợi dây"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tìm sự vật giống quả bóng ở điểm “tròn”.\nDấu hiệu nhận biết: chữ “tròn như” – sự vật cần điền phải có hình tròn.\nCách nghĩ: con nhìn quanh: vật hay quả nào có hình tròn giống quả bóng? Ví dụ: “Mặt trăng tròn như cái đĩa.”\nTự kiểm tra: vật dài, thẳng (thước, bút, dây) không tròn – loại."
+     "hint": "Đề hỏi gì? Tìm sự vật giống quả bóng ở điểm “tròn”.\nDấu hiệu nhận biết: chữ “tròn như” – sự vật cần điền phải có hình tròn.\nCách nghĩ: con nhìn quanh: vật hay quả nào có hình tròn giống quả bóng? Ví dụ: “Mặt trăng tròn như cái đĩa.”\nTự kiểm tra: tưởng tượng hình dáng vật con chọn – nó có tròn giống quả bóng không?"
     },
     {
      "id": "t6-q17",
@@ -2420,7 +2420,7 @@
       "Ai là gì?"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Câu về chú Cún thuộc mẫu câu nào.\nDấu hiệu nhận biết: nhìn từ nối giữa “Cún” và phần sau – câu này đang làm gì: kể việc làm, tả đặc điểm hay giới thiệu Cún?\nCách nghĩ: Ví dụ: “Mèo Mướp là bạn của em.” – câu này giới thiệu mèo. Câu trong đề có giống vậy không?\nTự kiểm tra: phần sau “Cún” không phải việc làm, không phải từ tả đặc điểm; câu kết thúc bằng dấu chấm, không có tiếng reo – loại các mẫu không khớp."
+     "hint": "Đề hỏi gì? Câu về chú Cún thuộc mẫu câu nào.\nDấu hiệu nhận biết: nhìn từ nối giữa “Cún” và phần sau – câu này đang làm gì: kể việc làm, tả đặc điểm hay giới thiệu Cún?\nCách nghĩ: Ví dụ: “Mèo Mướp là bạn của em.” – câu này giới thiệu mèo. Câu trong đề có giống vậy không?\nTự kiểm tra: đặt câu hỏi theo mẫu con chọn về Cún – phần sau “Cún” có trả lời đúng câu hỏi đó không?"
     },
     {
      "id": "t6-q18",
@@ -2432,7 +2432,7 @@
       "Ông ơi, ông đi đâu thế?"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm câu kể việc làm của một người (mẫu Ai làm gì?).\nDấu hiệu nhận biết: phần sau chủ ngữ có từ chỉ hoạt động.\nCách nghĩ: với mỗi câu, con hỏi “Ông làm gì?”. Câu nào có phần trả lời là một việc ông đang làm?\nTự kiểm tra: câu tả tính nết (thế nào?), câu có “là” giới thiệu, và câu hỏi thì loại."
+     "hint": "Đề hỏi gì? Tìm câu kể việc làm của một người (mẫu Ai làm gì?).\nDấu hiệu nhận biết: phần sau chủ ngữ có từ chỉ hoạt động.\nCách nghĩ: với mỗi câu, con hỏi “Ông làm gì?”. Câu nào có phần trả lời là một việc ông đang làm?\nTự kiểm tra: câu con chọn phải là câu kể (không phải câu hỏi), và phần sau “Ông” trả lời được “làm gì?”."
     },
     {
      "id": "t6-q19",
@@ -2444,7 +2444,7 @@
       "Cách làm một món ăn"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Phần giữa đoạn văn bày tỏ tình cảm với người thân nên kể gì.\nDấu hiệu nhận biết: phần giữa là chỗ giải thích VÌ SAO em yêu quý người đó.\nCách nghĩ: Ví dụ: em thương bà vì có lần em ốm, bà thức cả đêm chăm em. Điều như vậy gọi là gì?\nTự kiểm tra: vườn thú, thời khóa biểu, cách nấu ăn không liên quan tới người thân – loại."
+     "hint": "Đề hỏi gì? Phần giữa đoạn văn bày tỏ tình cảm với người thân nên kể gì.\nDấu hiệu nhận biết: phần giữa là chỗ giải thích VÌ SAO em yêu quý người đó.\nCách nghĩ: Ví dụ: em thương bà vì có lần em ốm, bà thức cả đêm chăm em. Điều như vậy gọi là gì?\nTự kiểm tra: ý con chọn có giúp người đọc hiểu vì sao em yêu quý người thân không?"
     },
     {
      "id": "t6-q20",
@@ -2456,7 +2456,7 @@
       "Em thương em bé lắm, lúc nào cũng muốn được bế em."
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Câu nào nói lên tình cảm của em với em bé.\nDấu hiệu nhận biết: câu có từ chỉ tình cảm như: thương, yêu, quý, mến...\nCách nghĩ: đọc từng câu: câu này chỉ cho biết tuổi, dáng vẻ, việc em bé đang làm – hay nói em cảm thấy thế nào về em bé?\nTự kiểm tra: câu chỉ tả hoặc kể về em bé mà không nói tình cảm của em thì loại."
+     "hint": "Đề hỏi gì? Câu nào nói lên tình cảm của em với em bé.\nDấu hiệu nhận biết: câu nói tình cảm cho biết lòng em đối với em bé, không chỉ kể hay tả em bé.\nCách nghĩ: đọc từng câu: câu này chỉ cho biết tuổi, dáng vẻ, việc em bé đang làm – hay nói em cảm thấy thế nào về em bé?\nTự kiểm tra: đọc câu con chọn rồi hỏi “Em thấy thế nào về em bé?” – câu đã trả lời chưa?"
     },
     {
      "id": "t6-q21",
@@ -2468,7 +2468,7 @@
       "Chiếc đèn bàn cong cong như cổ con cò."
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm câu tả đồ vật có dùng so sánh.\nDấu hiệu nhận biết: có từ so sánh (như, tựa...) và có hai sự vật được đặt cạnh nhau.\nCách nghĩ: con tìm câu có từ “như”. Hai bên từ đó có phải đồ vật và một hình ảnh giống nó không?\nTự kiểm tra: câu chỉ nói màu sắc, ai mua, em có gì mà không có từ so sánh – loại."
+     "hint": "Đề hỏi gì? Tìm câu tả đồ vật có dùng so sánh.\nDấu hiệu nhận biết: câu so sánh đặt đồ vật cạnh một hình ảnh khác có nét giống nó, nối bằng từ so sánh.\nCách nghĩ: với mỗi câu, con hỏi: câu này có nói đồ vật giống cái gì không? Giống ở điểm nào?\nTự kiểm tra: trong câu con chọn, chỉ ra đồ vật, hình ảnh được ví và nét giống nhau."
     },
     {
      "id": "t6-q22",
@@ -2480,7 +2480,7 @@
       "Ai tặng đồ vật"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Câu về gấu bông nói đến điều gì.\nDấu hiệu nhận biết: chú ý các từ “cất cẩn thận”, “giặt sạch”.\nCách nghĩ: câu này tả màu, tả hình dáng, kể ai tặng – hay kể em làm gì để gấu bông luôn sạch, bền?\nTự kiểm tra: câu không có từ chỉ màu, chỉ hình dáng, không nhắc người tặng – loại các ý đó."
+     "hint": "Đề hỏi gì? Câu về gấu bông nói đến điều gì.\nDấu hiệu nhận biết: chú ý các việc em làm với gấu bông trong câu.\nCách nghĩ: câu này tả màu, tả hình dáng, kể ai tặng – hay kể em làm gì để gấu bông luôn sạch, bền?\nTự kiểm tra: đọc lại câu và tìm chữ làm bằng chứng cho ý con chọn."
     },
     {
      "id": "t6-q23",
@@ -2528,7 +2528,7 @@
       "mượt mà"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tìm từ viết SAI chính tả.\nDấu hiệu nhận biết: dễ nhầm giữa tr và ch.\nCách nghĩ: con nhớ từ chỉ tính nết của chú chó luôn một lòng với chủ, đã học ở bài trước – viết tr hay ch? So với cách viết trong đề.\nTự kiểm tra: các từ tả sự nhanh, nghịch, mượt con đã viết nhiều – đọc lại xem có quen mắt không; từ quen mắt thì loại."
+     "hint": "Đề hỏi gì? Tìm từ viết SAI chính tả.\nDấu hiệu nhận biết: các từ đều là từ tả tính nết, dáng vẻ của con vật – có từ dễ nhầm giữa tr và ch.\nCách nghĩ: con đọc to từng từ và nhớ lại cách viết đã gặp trong sách. Từ nào nhìn “lạ mắt”?\nTự kiểm tra: thử đổi tr thành ch (hoặc ngược lại) ở từ con chọn – có thành cách viết quen thuộc không?"
     },
     {
      "id": "t6-q27",
@@ -2540,7 +2540,7 @@
       "chuột"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Bộ lông của Mướp được so sánh với gì.\nDấu hiệu nhận biết: tìm câu có “bộ lông” và từ so sánh “như”.\nCách nghĩ: đọc câu thứ hai của đoạn văn: phần đứng SAU chữ “như” là gì?\nTự kiểm tra: hình ảnh không nằm trong câu tả bộ lông (nắng, chuột...) hoặc nằm ở câu khác thì loại."
+     "hint": "Đề hỏi gì? Bộ lông của Mướp được so sánh với gì.\nDấu hiệu nhận biết: tìm câu tả bộ lông có từ so sánh.\nCách nghĩ: đọc câu tả bộ lông của Mướp: bộ lông được ví như cái gì?\nTự kiểm tra: hình ảnh con chọn phải nằm ngay trong câu tả bộ lông, không lấy ở câu khác."
     },
     {
      "id": "t6-q28",
@@ -2564,7 +2564,7 @@
       "tròn xoe, long lanh"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm các từ tả đôi mắt của Mướp.\nDấu hiệu nhận biết: tìm câu bắt đầu bằng “Đôi mắt”.\nCách nghĩ: đọc câu đó và hỏi “Đôi mắt thế nào?”. Những từ nào trả lời câu hỏi ấy?\nTự kiểm tra: từ tả bộ lông, từ chỉ việc làm, từ chỉ thời gian thì loại."
+     "hint": "Đề hỏi gì? Tìm các từ tả đôi mắt của Mướp.\nDấu hiệu nhận biết: tìm câu bắt đầu bằng “Đôi mắt”.\nCách nghĩ: đọc câu đó và hỏi “Đôi mắt thế nào?”. Những từ nào trả lời câu hỏi ấy?\nTự kiểm tra: cả hai từ con chọn phải nằm trong câu tả đôi mắt."
     },
     {
      "id": "t6-q30",
@@ -2576,7 +2576,7 @@
       "Cháu muốn đi chơi một mình"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Câu cháu nói với ông thể hiện điều gì.\nDấu hiệu nhận biết: chú ý chữ “để cháu” – cháu tự xin được làm một việc cho ông.\nCách nghĩ: khi ông đi lại khó khăn, cháu muốn nắm tay ông để làm gì? Việc đó cho thấy cháu đối với ông thế nào?\nTự kiểm tra: trong câu không có chuyện quà, chuyện giận dỗi hay đi một mình – loại."
+     "hint": "Đề hỏi gì? Câu cháu nói với ông thể hiện điều gì.\nDấu hiệu nhận biết: chú ý chữ “để cháu” – cháu tự xin được làm một việc cho ông.\nCách nghĩ: khi ông đi lại khó khăn, cháu muốn nắm tay ông để làm gì? Việc đó cho thấy cháu đối với ông thế nào?\nTự kiểm tra: ý con chọn phải có lí do trong chính câu nói của cháu."
     },
     {
      "id": "t6-q31",
@@ -2588,7 +2588,7 @@
       "Em ngắm mặt trăng."
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tìm câu so sánh một sự vật với một sự vật khác.\nDấu hiệu nhận biết: có từ so sánh (như, tựa...) và có HAI sự vật.\nCách nghĩ: con tìm câu có từ “như”, rồi kiểm tra: hai bên từ đó có phải hai sự vật không?\nTự kiểm tra: câu chỉ tả, chỉ kể, không có từ so sánh – loại."
+     "hint": "Đề hỏi gì? Tìm câu so sánh một sự vật với một sự vật khác.\nDấu hiệu nhận biết: có từ so sánh và có HAI sự vật giống nhau ở một điểm.\nCách nghĩ: với mỗi câu, con hỏi: mặt trăng có được ví với một sự vật khác không?\nTự kiểm tra: trong câu con chọn, chỉ ra hai sự vật và điểm giống nhau của chúng."
     }
    ]
   },
@@ -2658,7 +2658,7 @@
       "xa"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm từ có nghĩa ngược lại với “cao”.\nDấu hiệu nhận biết: từ trái nghĩa là hai từ nói về cùng một điều nhưng ngược nhau.\nCách nghĩ: “cao” nói về chiều đứng lên của sự vật. Ví dụ: “dài” ngược với “ngắn”. Cây cau đứng cạnh cây cỏ: cây cau cao, còn cây cỏ thì sao?\nTự kiểm tra: từ nói về độ to, độ rộng, khoảng cách không ngược với “cao” – loại."
+     "hint": "Đề hỏi gì? Tìm từ có nghĩa ngược lại với “cao”.\nDấu hiệu nhận biết: từ trái nghĩa là hai từ nói về cùng một điều nhưng ngược nhau.\nCách nghĩ: “cao” nói về chiều đứng lên của sự vật. Ví dụ: “dài” ngược với “ngắn”. Cây cau đứng cạnh cây cỏ: cây cau cao, còn cây cỏ thì sao?\nTự kiểm tra: đặt hai từ vào câu “Anh thì ..., em thì ...” – nghe ra hai ý ngược nhau về cùng một điều không?"
     },
     {
      "id": "t7-q2",
@@ -2682,7 +2682,7 @@
       "chịu khó"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm từ ngược nghĩa với “chăm chỉ”.\nDấu hiệu nhận biết: “chăm chỉ” là chịu khó làm việc, học bài.\nCách nghĩ: một bạn chăm chỉ luôn làm bài đầy đủ. Bạn ngược lại – không muốn làm gì, chỉ thích nằm chơi – được gọi là gì?\nTự kiểm tra: các từ có nghĩa giống “chăm chỉ” (chịu khó làm việc) là cùng nghĩa – loại."
+     "hint": "Đề hỏi gì? Tìm từ ngược nghĩa với “chăm chỉ”.\nDấu hiệu nhận biết: “chăm chỉ” là chịu khó làm việc, học bài.\nCách nghĩ: Ví dụ: “hiền” ngược với “dữ”. Với mỗi từ, con hỏi: từ này giống nghĩa “chăm chỉ” hay nói điều ngược lại?\nTự kiểm tra: đặt vào câu “Bạn Nam chăm chỉ, còn bạn Tí thì ...” – hai vế phải ngược nhau."
     },
     {
      "id": "t7-q4",
@@ -2694,7 +2694,7 @@
       "nắng"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Điền từ ngược nghĩa với “nóng” cho mùa đông.\nDấu hiệu nhận biết: câu có hai vế đối nhau: “mùa hè thì nóng” – “mùa đông thì ...”.\nCách nghĩ: mùa đông con phải mặc áo bông, đắp chăn dày – vì trời thế nào? Từ đó có ngược hẳn với “nóng” không?\nTự kiểm tra: từ chỉ mức hơi nóng hoặc dễ chịu chưa ngược hẳn với “nóng”; “nắng” không phải từ trái nghĩa – loại."
+     "hint": "Đề hỏi gì? Điền từ ngược nghĩa với “nóng” cho mùa đông.\nDấu hiệu nhận biết: câu có hai vế đối nhau: “mùa hè thì nóng” – “mùa đông thì ...”.\nCách nghĩ: con nghĩ: mùa đông trời thế nào? Từ đó có ngược HẲN với “nóng” không, hay chỉ hơi khác một chút?\nTự kiểm tra: đọc lại cả câu với từ con chọn – hai vế có đối nhau rõ ràng không?"
     },
     {
      "id": "t7-q5",
@@ -2706,7 +2706,7 @@
       "bản – thoải"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tìm cặp từ trái nghĩa có trong câu.\nDấu hiệu nhận biết: câu có hai vế: “Đường ... thì dốc” và “đường ... thì thoải” – hai vế đối nhau.\nCách nghĩ: trong hai vế, những từ nào đứng ở cùng vị trí và có nghĩa ngược nhau? Ví dụ: “Trong nhà thì ấm, ngoài trời thì rét.” – trong/ngoài, ấm/rét.\nTự kiểm tra: cặp có tên sự vật (đường, bản) hoặc hai từ không ngược nghĩa thì loại."
+     "hint": "Đề hỏi gì? Tìm cặp từ trái nghĩa có trong câu.\nDấu hiệu nhận biết: câu có hai vế đối nhau, nối bằng dấu phẩy.\nCách nghĩ: trong hai vế, những từ nào đứng ở cùng vị trí và có nghĩa ngược nhau? Ví dụ: “Trong nhà thì ấm, ngoài trời thì rét.” – trong/ngoài, ấm/rét.\nTự kiểm tra: đặt cặp từ con chọn vào câu “Một bên là ..., một bên là ...” – hai từ có ngược nhau không?"
     },
     {
      "id": "t7-q6",
@@ -2718,7 +2718,7 @@
       "bật"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tìm từ ngược nghĩa với “mở”.\nDấu hiệu nhận biết: “mở” cửa là làm cho cửa không còn che kín.\nCách nghĩ: Ví dụ: “bật” đèn ngược với “tắt” đèn. Mở cửa ra rồi, muốn làm cánh cửa đóng lại nhẹ nhàng thì dùng từ gì?\nTự kiểm tra: kéo, đẩy chỉ là cách làm cánh cửa di chuyển, không ngược với “mở”; “bật” đi với đèn, quạt – loại."
+     "hint": "Đề hỏi gì? Tìm từ ngược nghĩa với “mở”.\nDấu hiệu nhận biết: “mở” cửa là làm cho cửa không còn che kín.\nCách nghĩ: Ví dụ: “bật” đèn ngược với “tắt” đèn. Với mỗi từ, con thử ghép “... cửa”: việc nào làm cửa trở lại như lúc chưa mở?\nTự kiểm tra: đặt vào câu “Sáng mở cửa, tối ... cửa.” – hai việc có ngược nhau không?"
     },
     {
      "id": "t7-q7",
@@ -2742,7 +2742,7 @@
       "Ôi, nhiều áo ấm quá!"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm câu kêu gọi, yêu cầu mọi người làm một việc.\nDấu hiệu nhận biết: câu khiến có từ như: hãy, đừng, nên... và hay kết thúc bằng dấu (!).\nCách nghĩ: đọc từng câu: câu nào đang hỏi? câu nào kể? câu nào reo lên? câu nào bảo các bạn cùng làm?\nTự kiểm tra: câu có “chưa?” là câu hỏi; câu kể kết quả là câu kể; câu có tiếng reo là câu cảm – loại."
+     "hint": "Đề hỏi gì? Tìm câu kêu gọi, yêu cầu mọi người làm một việc.\nDấu hiệu nhận biết: câu khiến nói ra mong muốn người nghe làm một việc.\nCách nghĩ: đọc từng câu: câu nào đang hỏi? câu nào kể? câu nào reo lên? câu nào bảo các bạn cùng làm?\nTự kiểm tra: nghe câu con chọn, các bạn có biết mình cần làm việc gì không?"
     },
     {
      "id": "t7-q9",
@@ -2754,7 +2754,7 @@
       "đang"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Thêm từ để câu thành lời khuyên NGĂN không cho làm việc xấu.\nDấu hiệu nhận biết: “khuyên ngăn” – muốn người khác thôi, không làm việc đó.\nCách nghĩ: Ví dụ: “Con chớ nghịch lửa!” – từ “chớ” dùng để ngăn. Trong các từ của đề, từ nào có nghĩa giống “chớ”?\nTự kiểm tra: thay từng từ vào câu: từ nào lại thành bảo em CỨ vứt rác, hay chỉ kể việc đã/đang làm – loại."
+     "hint": "Đề hỏi gì? Thêm từ để câu thành lời khuyên NGĂN không cho làm việc xấu.\nDấu hiệu nhận biết: “khuyên ngăn” – muốn người khác thôi, không làm việc đó.\nCách nghĩ: Ví dụ: “Con chớ nghịch lửa!” – từ “chớ” dùng để ngăn. Trong các từ của đề, từ nào có nghĩa giống “chớ”?\nTự kiểm tra: đọc lại câu với từ con chọn – câu có đang ngăn em vứt rác không?"
     },
     {
      "id": "t7-q10",
@@ -2766,7 +2766,7 @@
       "Cây cao quá!"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Câu khiến nào là lời rủ, mời bạn cùng trồng cây.\nDấu hiệu nhận biết: lời rủ thường có từ: cùng, đi, nhé... và dấu (!).\nCách nghĩ: nếu con muốn rủ bạn trồng cây với mình, con nói thế nào cho thân mật? Ví dụ: “Chúng mình cùng đi đá bóng nhé!”\nTự kiểm tra: câu có “à?” là câu hỏi; câu có “đã” là câu kể; câu khen cây cao là câu cảm – loại."
+     "hint": "Đề hỏi gì? Câu khiến nào là lời rủ, mời bạn cùng trồng cây.\nDấu hiệu nhận biết: lời rủ là câu khiến – mong bạn cùng làm việc với mình.\nCách nghĩ: nếu con muốn rủ bạn trồng cây với mình, con nói thế nào cho thân mật? Câu nào nghe như một lời rủ?\nTự kiểm tra: nghe câu con chọn, bạn có hiểu là con đang rủ bạn cùng làm không?"
     },
     {
      "id": "t7-q11",
@@ -2778,7 +2778,7 @@
       "Cửa sổ đóng rồi!"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Biến câu kể thành lời nhờ Nam đóng cửa sổ.\nDấu hiệu nhận biết: câu khiến có lời gọi, lời nhờ (giúp, nhé, hãy...) và dấu (!).\nCách nghĩ: Ví dụ: câu kể “Bạn Mai lau bảng.” → câu khiến “Mai ơi, lau bảng giúp tớ nhé!” Con làm tương tự với câu về Nam.\nTự kiểm tra: câu có “chưa?” là câu hỏi; câu có “đã” vẫn là câu kể; câu chỉ báo cửa đã đóng không phải lời nhờ – loại."
+     "hint": "Đề hỏi gì? Biến câu kể thành lời nhờ Nam đóng cửa sổ.\nDấu hiệu nhận biết: câu khiến là lời nhờ, bảo người nghe làm một việc; cuối câu thường có dấu (!).\nCách nghĩ: Ví dụ: câu kể “Bạn Mai lau bảng.” → câu khiến “Mai lau bảng đi!” Với câu về Nam, câu nào đang nhờ Nam làm việc?\nTự kiểm tra: câu con chọn phải giữ nguyên việc đóng cửa sổ và đang nhờ Nam làm."
     },
     {
      "id": "t7-q12",
@@ -2790,7 +2790,7 @@
       "bác sĩ"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tên nghề của người khám, chữa bệnh.\nDấu hiệu nhận biết: khám, chữa bệnh thường làm ở bệnh viện, trạm y tế.\nCách nghĩ: khi con bị ốm, bố mẹ đưa con tới gặp ai để khám, kê thuốc? Người đó làm nghề gì?\nTự kiểm tra: người dạy học, may áo, thiết kế công trình không chữa bệnh – loại."
+     "hint": "Đề hỏi gì? Tên nghề của người khám, chữa bệnh.\nDấu hiệu nhận biết: khám, chữa bệnh thường làm ở bệnh viện, trạm y tế.\nCách nghĩ: khi con bị ốm, bố mẹ đưa con tới gặp ai để khám, kê thuốc? Người đó làm nghề gì?\nTự kiểm tra: người làm nghề con chọn có làm việc ở bệnh viện không?"
     },
     {
      "id": "t7-q13",
@@ -2802,7 +2802,7 @@
       "lái tàu"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tên nghề của người lái máy bay.\nDấu hiệu nhận biết: mỗi loại phương tiện có người điều khiển với tên nghề riêng.\nCách nghĩ: người lái tàu thủy, người lái ô tô, người lái tàu hỏa, người lái máy bay – con đoán tên nghề cho từng người.\nTự kiểm tra: nghề làm việc trên biển, trên đường bộ, trên đường ray không lái máy bay – loại."
+     "hint": "Đề hỏi gì? Tên nghề của người lái máy bay.\nDấu hiệu nhận biết: mỗi loại phương tiện có người điều khiển với tên nghề riêng.\nCách nghĩ: người lái tàu thủy, người lái ô tô, người lái tàu hỏa, người lái máy bay – con đoán tên nghề cho từng người.\nTự kiểm tra: người làm nghề con chọn có làm việc trên bầu trời không?"
     },
     {
      "id": "t7-q14",
@@ -2814,7 +2814,7 @@
       "trồng lúa, chăn nuôi"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Nông dân làm công việc gì.\nDấu hiệu nhận biết: chữ “nông” liên quan tới đồng ruộng (như trong “nông thôn”, “nông nghiệp”).\nCách nghĩ: con nhớ hình ảnh người nông dân: họ làm việc ở đâu? Ngoài ruộng họ làm gì, ở nhà họ nuôi gì?\nTự kiểm tra: dạy học là việc của thầy cô; bảo vệ Tổ quốc là việc của chú bộ đội; xây nhà là việc của thợ xây – loại."
+     "hint": "Đề hỏi gì? Nông dân làm công việc gì.\nDấu hiệu nhận biết: chữ “nông” liên quan tới đồng ruộng (như trong “nông thôn”, “nông nghiệp”).\nCách nghĩ: con nhớ hình ảnh người nông dân: họ làm việc ở đâu? Ngoài ruộng họ làm gì, ở nhà họ nuôi gì?\nTự kiểm tra: công việc con chọn có làm ở đồng ruộng không?"
     },
     {
      "id": "t7-q15",
@@ -2826,7 +2826,7 @@
       "công an"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tìm từ KHÔNG phải tên một nghề.\nDấu hiệu nhận biết: tên nghề trả lời câu hỏi “Người đó làm nghề gì?”.\nCách nghĩ: ghép từng từ vào câu “Bố bạn ấy làm ...”. Từ nào ghép vào nghe không ổn, mà lại hợp với câu “Bố bạn ấy rất ...”?\nTự kiểm tra: từ chỉ người làm một công việc (xây nhà, đánh cá, giữ trật tự) là tên nghề – loại."
+     "hint": "Đề hỏi gì? Tìm từ KHÔNG phải tên một nghề.\nDấu hiệu nhận biết: tên nghề trả lời câu hỏi “Người đó làm nghề gì?”.\nCách nghĩ: ghép từng từ vào câu “Bố bạn ấy làm ...”. Từ nào ghép vào nghe không ổn?\nTự kiểm tra: hỏi “... làm công việc gì?” với từ con chọn – nếu không trả lời được thì đó không phải tên nghề."
     },
     {
      "id": "t7-q16",
@@ -2838,7 +2838,7 @@
       "ồn ào"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm từ tả cách các cô chú lao công làm việc.\nDấu hiệu nhận biết: chữ “từ sáng sớm” – các cô chú dậy rất sớm để làm việc.\nCách nghĩ: người dậy sớm quét dọn đường phố mỗi ngày là người làm việc thế nào? Từ nào khen sự chăm chỉ, bền bỉ ấy?\nTự kiểm tra: từ chê (lười, bỏ dở) hoặc từ tả tiếng ồn không hợp với câu khen – loại."
+     "hint": "Đề hỏi gì? Tìm từ tả cách các cô chú lao công làm việc.\nDấu hiệu nhận biết: chữ “từ sáng sớm” – các cô chú dậy rất sớm để làm việc mỗi ngày.\nCách nghĩ: người ngày nào cũng dậy sớm quét dọn đường phố là người làm việc thế nào? Câu này đang khen hay chê?\nTự kiểm tra: đọc lại cả câu với từ con chọn – câu có thành lời khen các cô chú không?"
     },
     {
      "id": "t7-q17",
@@ -2850,7 +2850,7 @@
       "Vì sao mẹ bạn vui?"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Câu hỏi nào hỏi về nghề nghiệp.\nDấu hiệu nhận biết: câu hỏi về nghề có chữ “nghề” hoặc “làm việc gì”.\nCách nghĩ: con thử tự trả lời từng câu hỏi. Câu nào con phải trả lời bằng tên một nghề như “giáo viên”, “bác sĩ”?\nTự kiểm tra: “ở đâu” hỏi nơi chốn; “bao nhiêu tuổi” hỏi tuổi; “vì sao” hỏi nguyên nhân – loại."
+     "hint": "Đề hỏi gì? Câu hỏi nào hỏi về nghề nghiệp.\nDấu hiệu nhận biết: nghề nghiệp là công việc hằng ngày của một người, như giáo viên, bác sĩ.\nCách nghĩ: con thử tự trả lời từng câu hỏi. Câu nào con phải trả lời bằng tên một nghề như “giáo viên”, “bác sĩ”?\nTự kiểm tra: trả lời thử câu con chọn – câu trả lời có phải tên một nghề không?"
     },
     {
      "id": "t7-q18",
@@ -2862,7 +2862,7 @@
       "Số lượng"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Từ để hỏi trong câu dùng để hỏi về điều gì.\nDấu hiệu nhận biết: nhìn từ để hỏi ở đầu câu.\nCách nghĩ: Ví dụ: “Tại sao em đi học muộn?” – người ta trả lời bằng “Vì ...”. Câu trả lời đó cho biết điều gì: thời gian, nơi chốn, số lượng hay nguyên nhân?\nTự kiểm tra: hỏi thời gian dùng “khi nào”; hỏi nơi chốn dùng “ở đâu”; hỏi số lượng dùng “bao nhiêu” – loại."
+     "hint": "Đề hỏi gì? Từ để hỏi trong câu dùng để hỏi về điều gì.\nDấu hiệu nhận biết: nhìn từ để hỏi ở đầu câu.\nCách nghĩ: Ví dụ: “Tại sao em đi học muộn?” – người ta trả lời bằng “Vì ...”. Câu trả lời đó cho biết điều gì: thời gian, nơi chốn, số lượng hay nguyên nhân?\nTự kiểm tra: trả lời thử câu hỏi của đề – câu trả lời của con cho biết điều gì?"
     },
     {
      "id": "t7-q19",
@@ -2874,7 +2874,7 @@
       "Bố em thế nào?"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Đặt câu hỏi cho phần viết in hoa (in đậm).\nDấu hiệu nhận biết: phần in đậm đứng sau chữ “là” – đó là phần giới thiệu bố em.\nCách nghĩ: Ví dụ: “Mẹ em là BÁC SĨ.” – thay phần in đậm bằng từ để hỏi, giữ nguyên phần còn lại. Con làm tương tự với câu về bố.\nTự kiểm tra: câu hỏi làm mất phần “Bố em” hoặc hỏi nơi chốn, đặc điểm thì sai – loại."
+     "hint": "Đề hỏi gì? Đặt câu hỏi cho phần viết in hoa (in đậm).\nDấu hiệu nhận biết: phần in đậm đứng sau chữ “là” – đó là phần giới thiệu bố em.\nCách nghĩ: Ví dụ: “Mẹ em là BÁC SĨ.” – thay phần in đậm bằng từ để hỏi, giữ nguyên phần còn lại. Con làm tương tự với câu về bố.\nTự kiểm tra: trả lời câu hỏi con chọn – câu trả lời phải đúng là phần in đậm."
     },
     {
      "id": "t7-q20",
@@ -2882,23 +2882,23 @@
      "options": [
       "Khi nào lớp em đi thăm viện bảo tàng?",
       "Ai đi thăm viện bảo tàng?",
-      "Ngày mai, lớp em đi thăm ở đâu?",
+      "Ngày mai, lớp em đi thăm đâu?",
       "Ngày mai, lớp em làm gì?"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Đặt câu hỏi cho phần viết in hoa (in đậm).\nDấu hiệu nhận biết: phần in đậm là một nơi chốn.\nCách nghĩ: hỏi nơi chốn thì dùng từ để hỏi nào? Câu hỏi phải giữ nguyên “Ngày mai, lớp em đi thăm”, chỉ thay phần in đậm.\nTự kiểm tra: câu hỏi về thời gian, về người, về việc làm là hỏi phần khác, không phải phần in đậm – loại."
+     "hint": "Đề hỏi gì? Đặt câu hỏi cho phần viết in hoa (in đậm).\nDấu hiệu nhận biết: phần in đậm là một nơi chốn.\nCách nghĩ: hỏi nơi chốn thì dùng từ để hỏi nào? Câu hỏi phải giữ nguyên “Ngày mai, lớp em đi thăm”, chỉ thay phần in đậm.\nTự kiểm tra: trả lời câu hỏi con chọn – câu trả lời phải đúng là phần in đậm."
     },
     {
      "id": "t7-q21",
      "q": "Câu nào đặt đúng dấu chấm hỏi?",
      "options": [
       "Bạn có biết chú bộ đội làm gì không?",
-      "Chú ấy là bộ đội?",
+      "Chú bộ đội ơi, cháu cảm ơn chú?",
       "Chú bộ đội rất dũng cảm?",
-      "Em yêu chú bộ đội?"
+      "Em yêu chú bộ đội lắm?"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tìm câu dùng dấu (?) đúng chỗ.\nDấu hiệu nhận biết: dấu (?) chỉ dùng cho câu đang hỏi, thường có từ để hỏi: gì, không, ai, đâu...\nCách nghĩ: với từng câu, con bỏ dấu (?) đi rồi đọc: câu này đang hỏi hay đang kể, tả, bày tỏ tình cảm?\nTự kiểm tra: câu giới thiệu, câu khen, câu bày tỏ tình yêu mà đặt dấu (?) là sai – loại."
+     "hint": "Đề hỏi gì? Tìm câu dùng dấu (?) đúng chỗ.\nDấu hiệu nhận biết: dấu (?) chỉ dùng cho câu đang hỏi, cần người nghe trả lời.\nCách nghĩ: với từng câu, con bỏ dấu (?) đi rồi đọc: câu này đang hỏi hay đang kể, khen, bày tỏ tình cảm?\nTự kiểm tra: đọc câu con chọn cho bạn nghe – bạn có cần trả lời không?"
     },
     {
      "id": "t7-q22",
@@ -2910,7 +2910,7 @@
       "bao nhiêu"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Từ để hỏi nào hỏi về thời gian.\nDấu hiệu nhận biết: câu trả lời về thời gian là: hôm qua, sáng mai, lúc 7 giờ...\nCách nghĩ: con thử ghép từng từ vào câu “Con đi học về ...?” Câu trả lời của câu hỏi nào sẽ là “lúc 5 giờ chiều”?\nTự kiểm tra: từ hỏi nơi chốn, hỏi nguyên nhân, hỏi số lượng thì loại."
+     "hint": "Đề hỏi gì? Từ để hỏi nào hỏi về thời gian.\nDấu hiệu nhận biết: câu trả lời về thời gian là: hôm qua, sáng mai, lúc 7 giờ...\nCách nghĩ: con thử ghép từng từ vào câu hỏi về việc đi học về. Câu trả lời của câu hỏi nào sẽ là “lúc 5 giờ chiều”?\nTự kiểm tra: đặt một câu hỏi có từ con chọn rồi tự trả lời – câu trả lời có phải một mốc thời gian không?"
     },
     {
      "id": "t7-q23",
@@ -2922,7 +2922,7 @@
       "Em đọc truyện vào tối qua."
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Câu nào nói rõ vì sao em thích một nhân vật.\nDấu hiệu nhận biết: câu nêu lí do thường có chữ “vì”.\nCách nghĩ: đọc từng câu: câu nào có tên nhân vật VÀ giải thích nhân vật đó tốt ở điểm nào?\nTự kiểm tra: câu chỉ kể em đã đọc truyện, tả cây trong truyện, hay nói lúc đọc truyện thì chưa có lí do – loại."
+     "hint": "Đề hỏi gì? Câu nào nói rõ vì sao em thích một nhân vật.\nDấu hiệu nhận biết: câu nêu lí do phải trả lời được câu hỏi “Vì sao em thích nhân vật đó?”.\nCách nghĩ: đọc từng câu: câu nào có tên nhân vật VÀ giải thích nhân vật đó tốt ở điểm nào?\nTự kiểm tra: đọc lại câu con chọn: nó đã trả lời được câu hỏi “vì sao em thích” chưa?"
     },
     {
      "id": "t7-q24",
@@ -2934,7 +2934,7 @@
       "Vì nhân vật dũng cảm cứu người"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Lí do hợp lý để KHÔNG thích một nhân vật.\nDấu hiệu nhận biết: mình không thích nhân vật khi nhân vật có tính xấu.\nCách nghĩ: với mỗi lí do, con hỏi: đây là điều tốt hay điều xấu? Điều xấu nào khiến mình không muốn học theo?\nTự kiểm tra: giúp đỡ bạn, chăm học, dũng cảm là điều tốt – không phải lí do để ghét – loại."
+     "hint": "Đề hỏi gì? Lí do hợp lý để KHÔNG thích một nhân vật.\nDấu hiệu nhận biết: mình không thích nhân vật khi nhân vật có tính xấu.\nCách nghĩ: với mỗi lí do, con hỏi: đây là điều tốt hay điều xấu? Điều xấu nào khiến mình không muốn học theo?\nTự kiểm tra: đọc “Em không thích nhân vật này ...” với lí do con chọn – nghe có hợp lý không?"
     },
     {
      "id": "t7-q25",
@@ -2946,7 +2946,7 @@
       "Thời tiết hôm em đọc truyện"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Câu cuối đoạn nêu lí do thích câu chuyện nên nói gì.\nDấu hiệu nhận biết: câu kết thường nói điều em rút ra, nhớ mãi sau khi đọc truyện.\nCách nghĩ: Ví dụ: đọc truyện “Rùa và Thỏ”, em hiểu ra rằng không nên kiêu ngạo. Kết đoạn nên nói về điều như thế nào?\nTự kiểm tra: truyện khác, giá tiền, thời tiết không liên quan tới câu chuyện em thích – loại."
+     "hint": "Đề hỏi gì? Câu cuối đoạn nêu lí do thích câu chuyện nên nói gì.\nDấu hiệu nhận biết: câu kết thường nói điều em rút ra, nhớ mãi sau khi đọc truyện.\nCách nghĩ: Ví dụ: đọc truyện “Rùa và Thỏ”, em hiểu ra rằng không nên kiêu ngạo. Kết đoạn nên nói về điều như thế nào?\nTự kiểm tra: ý con chọn có gắn với chính câu chuyện em thích không?"
     },
     {
      "id": "t7-q26",
@@ -2982,7 +2982,7 @@
       "bậc đắ"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm từ viết đúng (vần âc hay ât, dấu thanh).\nDấu hiệu nhận biết: các từ chỉ khác nhau ở vần và dấu của tiếng thứ nhất, hoặc dấu của tiếng thứ hai.\nCách nghĩ: từ này chỉ những phiến đá xếp thành nấc để bước lên. Con nhớ “... thang” viết vần gì? Đá là “đá” mang dấu sắc thường.\nTự kiểm tra: loại từ sai vần, rồi loại từ đặt dấu thanh lạ (ặ, ắ)."
+     "hint": "Đề hỏi gì? Tìm từ viết đúng (vần âc hay ât, dấu thanh).\nDấu hiệu nhận biết: các từ chỉ khác nhau ở vần và dấu của tiếng thứ nhất, hoặc dấu của tiếng thứ hai.\nCách nghĩ: từ này chỉ những phiến đá xếp thành nấc để bước lên. Con phân biệt nghĩa: “bậc” là nấc để bước, còn “bật” là bật đèn, bật dậy – trong từ này là nghĩa nào?\nTự kiểm tra: loại từ sai vần, rồi loại từ đặt dấu thanh lạ (ặ, ắ)."
     },
     {
      "id": "t7-q29",
@@ -2994,7 +2994,7 @@
       "Để mặc đi học"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Lớp 3A góp áo ấm để làm gì.\nDấu hiệu nhận biết: tìm câu có chữ “quyên góp áo ấm gửi tặng”.\nCách nghĩ: đọc câu thứ hai: áo ấm được gửi tặng cho ai? Vì sao những bạn ấy cần áo ấm?\nTự kiểm tra: đoạn văn không nói chuyện bán, trang trí hay tự mặc – loại."
+     "hint": "Đề hỏi gì? Lớp 3A góp áo ấm để làm gì.\nDấu hiệu nhận biết: tìm câu có chữ “quyên góp áo ấm”.\nCách nghĩ: đọc câu thứ hai: áo ấm được gửi đi đâu, cho ai? Vì sao những bạn ấy cần áo ấm?\nTự kiểm tra: tìm câu văn làm bằng chứng cho ý con chọn – không tìm thấy thì chọn lại."
     },
     {
      "id": "t7-q30",
@@ -3006,7 +3006,7 @@
       "lạnh lẽo"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tìm từ trái nghĩa với “rét buốt”.\nDấu hiệu nhận biết: “rét buốt” là rất lạnh – từ trái nghĩa phải nói về cái ngược lại.\nCách nghĩ: Ví dụ: “sáng sủa” ngược với “tối tăm”. Rét buốt là lạnh thấu người; ngược lại là cảm giác của buổi trưa hè thế nào?\nTự kiểm tra: các từ có nghĩa giống “rét buốt” (cũng nói về cái lạnh) là cùng nghĩa – loại."
+     "hint": "Đề hỏi gì? Tìm từ trái nghĩa với “rét buốt”.\nDấu hiệu nhận biết: “rét buốt” là rất lạnh – từ trái nghĩa phải nói về cái ngược lại.\nCách nghĩ: Ví dụ: “sáng sủa” ngược với “tối tăm”. Với mỗi từ, con hỏi: từ này cũng nói về cái lạnh, hay nói điều ngược lại?\nTự kiểm tra: đặt vào câu “Mùa đông rét buốt, mùa hè ...” – hai vế có ngược nhau không?"
     },
     {
      "id": "t7-q31",
@@ -3018,7 +3018,7 @@
       "Câu kể Ai là gì?"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Câu cô giáo khen thuộc kiểu câu gì.\nDấu hiệu nhận biết: chữ “thật” và dấu (!) cuối câu.\nCách nghĩ: cô giáo đang hỏi, đang bảo các em làm gì, hay đang bày tỏ niềm vui, sự khen ngợi?\nTự kiểm tra: câu không có từ để hỏi; không có “hãy, đừng”; không có chữ “là” để giới thiệu – loại."
+     "hint": "Đề hỏi gì? Câu cô giáo khen thuộc kiểu câu gì.\nDấu hiệu nhận biết: nghĩ xem cô nói câu này với giọng thế nào và để làm gì.\nCách nghĩ: cô giáo đang hỏi, đang bảo các em làm gì, hay đang bày tỏ niềm vui, sự khen ngợi?\nTự kiểm tra: nhắc lại công dụng của kiểu câu con chọn – có khớp với lời khen của cô không?"
     }
    ]
   },
@@ -3091,7 +3091,7 @@
       "bột màu"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm từ chỉ việc bác Nhân làm.\nDấu hiệu nhận biết: từ chỉ hoạt động trả lời câu hỏi “làm gì?”.\nCách nghĩ: con hỏi “Bác Nhân làm gì với bột màu?”. Ví dụ: “Bà đan áo len.” – bà làm gì? – đan.\nTự kiểm tra: tên người, tên đồ chơi, tên vật liệu trả lời “Ai? Cái gì?” – loại."
+     "hint": "Đề hỏi gì? Tìm từ chỉ việc bác Nhân làm.\nDấu hiệu nhận biết: từ chỉ hoạt động trả lời câu hỏi “làm gì?”.\nCách nghĩ: con hỏi “Bác Nhân làm gì?”. Ví dụ: “Bà đan áo len.” – bà làm gì? – đan.\nTự kiểm tra: ghép từ con chọn vào “Bác Nhân đang ...” – nghe ra một việc bác làm thì đúng."
     },
     {
      "id": "t8-q2",
@@ -3103,7 +3103,7 @@
       "sáng"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm từ gọi tên một sự vật trong câu.\nDấu hiệu nhận biết: từ chỉ sự vật trả lời câu hỏi “Cái gì?”.\nCách nghĩ: con hỏi “Cái gì chiếu sáng cho tàu thuyền?”. Ví dụ: “Chiếc đèn bàn chiếu sáng góc học tập.” – cái gì chiếu sáng? – chiếc đèn bàn.\nTự kiểm tra: từ chỉ việc làm (làm gì?), từ tả (thế nào?) và từ nối như “cho” không phải sự vật – loại."
+     "hint": "Đề hỏi gì? Tìm từ gọi tên một sự vật trong câu.\nDấu hiệu nhận biết: từ chỉ sự vật trả lời câu hỏi “Cái gì?”.\nCách nghĩ: Ví dụ: “Chiếc đèn bàn chiếu sáng góc học tập.” – cái gì chiếu sáng? – chiếc đèn bàn. Con hỏi “Cái gì?” với từng lựa chọn trong đề.\nTự kiểm tra: ghép từ con chọn vào câu “Đây là ...” – nghe hợp lý thì đúng là tên sự vật."
     },
     {
      "id": "t8-q3",
@@ -3115,7 +3115,7 @@
       "nặn, vẽ, tô màu"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm nhóm mà TẤT CẢ các từ đều chỉ việc làm.\nDấu hiệu nhận biết: chữ “toàn” – chỉ cần một từ lạc loại là cả nhóm sai.\nCách nghĩ: các nhóm giống nhau nhiều từ; con nhìn từ khác biệt của mỗi nhóm và ghép vào câu “Bạn nhỏ đang ...”. Từ đó có chỉ việc làm không?\nTự kiểm tra: nhóm có tên đồ dùng (cái gì?) hoặc từ tả đặc điểm (thế nào?) thì loại."
+     "hint": "Đề hỏi gì? Tìm nhóm mà TẤT CẢ các từ đều chỉ việc làm.\nDấu hiệu nhận biết: chữ “toàn” – chỉ cần một từ lạc loại là cả nhóm sai.\nCách nghĩ: các nhóm giống nhau nhiều từ; con nhìn từ khác biệt của mỗi nhóm và ghép vào câu “Bạn nhỏ đang ...”. Từ đó có chỉ việc làm không?\nTự kiểm tra: với nhóm con chọn, ghép lần lượt cả ba từ vào “Bạn nhỏ đang ...” – từ nào cũng phải hợp lý."
     },
     {
      "id": "t8-q4",
@@ -3139,7 +3139,7 @@
       "thang máy, tàu điện, cầu vượt"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Nhóm từ chỉ những thứ hay thấy ở làng quê.\nDấu hiệu nhận biết: nông thôn có đồng ruộng, cây cối, không có nhiều nhà cao, xe cộ.\nCách nghĩ: khi về quê, con thấy những gì quanh làng: lúa trồng ở đâu? Cây gì mọc quanh làng? Đường đắp cao chạy dọc sông gọi là gì?\nTự kiểm tra: nhóm có rạp phim, siêu thị, thang máy, tàu điện là cảnh thành phố – loại."
+     "hint": "Đề hỏi gì? Nhóm từ chỉ những thứ hay thấy ở làng quê.\nDấu hiệu nhận biết: nông thôn có đồng ruộng, cây cối, không có nhiều nhà cao, xe cộ.\nCách nghĩ: với mỗi nhóm, con hỏi: những thứ này con hay thấy khi về quê, hay khi đi chơi ở thành phố?\nTự kiểm tra: cả ba thứ trong nhóm con chọn đều phải có ở làng quê."
     },
     {
      "id": "t8-q6",
@@ -3151,7 +3151,7 @@
       "vắng vẻ"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tìm từ tả đặc điểm của thành phố.\nDấu hiệu nhận biết: thành phố đông người, nhiều xe cộ đi lại.\nCách nghĩ: con hình dung đường phố giờ tan tầm: người và xe đi lại thế nào? Từ nào tả cảnh đông vui, nhộn nhịp đó?\nTự kiểm tra: các từ tả sự yên lặng, ít người thường dùng cho làng quê – loại."
+     "hint": "Đề hỏi gì? Tìm từ tả đặc điểm của thành phố.\nDấu hiệu nhận biết: thành phố đông người, nhiều xe cộ đi lại.\nCách nghĩ: con hình dung đường phố giờ tan tầm: người và xe đi lại thế nào? Với mỗi từ, con hỏi: từ này tả cảnh đông hay cảnh vắng?\nTự kiểm tra: đọc câu “Phố phường ... người xe qua lại.” với từ con chọn – có hợp cảnh thành phố không?"
     },
     {
      "id": "t8-q7",
@@ -3163,7 +3163,7 @@
       "chật chội"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm từ tả làng quê bên dòng sông.\nDấu hiệu nhận biết: làng quê thường yên lặng, êm đềm, không ồn ã.\nCách nghĩ: ghép từng từ vào câu “Làng quê em ... bên dòng sông nhỏ.” Từ nào tả được không khí êm ả, dễ chịu của làng quê?\nTự kiểm tra: từ tả sự ồn ào, đông người, chật chội hợp với thành phố hơn – loại."
+     "hint": "Đề hỏi gì? Tìm từ tả làng quê bên dòng sông.\nDấu hiệu nhận biết: làng quê có cánh đồng, dòng sông, ít nhà cửa và xe cộ hơn thành phố.\nCách nghĩ: ghép từng từ vào câu “Làng quê em ... bên dòng sông nhỏ.” Từ nào tả đúng không khí của làng quê?\nTự kiểm tra: đọc lại cả câu với từ con chọn – có gợi ra cảnh làng quê dễ chịu không?"
     },
     {
      "id": "t8-q8",
@@ -3175,7 +3175,7 @@
       "đèn giao thông"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm thứ hay thấy ở thành phố.\nDấu hiệu nhận biết: thành thị có đường lớn, nhiều xe cộ, cần điều khiển giao thông.\nCách nghĩ: ở ngã tư đường phố, thứ gì nhấp nháy xanh – vàng – đỏ để xe biết lúc nào đi, lúc nào dừng?\nTự kiểm tra: giếng, đình làng, đàn trâu là hình ảnh làng quê – loại."
+     "hint": "Đề hỏi gì? Tìm thứ hay thấy ở thành phố.\nDấu hiệu nhận biết: thành thị có đường lớn, nhiều xe cộ đi lại.\nCách nghĩ: với mỗi thứ, con hỏi: con thấy thứ này ở làng quê hay ở phố phường đông xe?\nTự kiểm tra: tưởng tượng một ngã tư đông xe ở thành phố – thứ con chọn có ở đó không?"
     },
     {
      "id": "t8-q9",
@@ -3187,7 +3187,7 @@
       "Ngọn hải đăng sáng như một ngôi sao."
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm câu có hình ảnh so sánh.\nDấu hiệu nhận biết: câu so sánh có từ so sánh (như, tựa, giống...) và hai sự vật.\nCách nghĩ: con tìm câu có từ “như”. Hai bên từ đó có phải hai sự vật có nét giống nhau không?\nTự kiểm tra: câu chỉ nói vị trí, độ cao, hoặc việc làm mà không có từ so sánh – loại."
+     "hint": "Đề hỏi gì? Tìm câu có hình ảnh so sánh.\nDấu hiệu nhận biết: câu so sánh có hai sự vật có nét giống nhau, nối bằng từ so sánh.\nCách nghĩ: với mỗi câu, con hỏi: ngọn hải đăng có được ví với một sự vật khác không? Giống ở điểm nào?\nTự kiểm tra: trong câu con chọn, chỉ ra hai sự vật và điểm giống nhau của chúng."
     },
     {
      "id": "t8-q10",
@@ -3211,7 +3211,7 @@
       "và cao"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Thêm phần sau để thành câu SO SÁNH.\nDấu hiệu nhận biết: câu so sánh cần từ so sánh (như, tựa...) và hình ảnh một sự vật khác.\nCách nghĩ: Ví dụ: “Hàng cau đứng thẳng như những người lính gác.” Phần nào trong đề có từ so sánh và một hình ảnh khác?\nTự kiểm tra: phần chỉ thêm nơi chốn hoặc thêm đặc điểm thì chưa thành câu so sánh – loại."
+     "hint": "Đề hỏi gì? Thêm phần sau để thành câu SO SÁNH.\nDấu hiệu nhận biết: câu so sánh cần từ so sánh (như, tựa...) và hình ảnh một sự vật khác.\nCách nghĩ: Ví dụ: “Hàng cau đứng thẳng như những người lính gác.” Phần nào trong đề có từ so sánh và một hình ảnh khác?\nTự kiểm tra: đọc lại câu đã ghép – chỉ ra được hai sự vật giống nhau không?"
     },
     {
      "id": "t8-q12",
@@ -3223,7 +3223,7 @@
       "mâm vàng"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm từ dùng để so sánh trong câu.\nDấu hiệu nhận biết: câu so sánh có: sự vật 1 – đặc điểm – từ so sánh – sự vật 2. Câu này không có chữ “như”.\nCách nghĩ: con tìm từ đứng giữa đặc điểm “tròn” và hình ảnh “cái mâm vàng”. Thử thay chữ “như” vào chỗ đó – câu có giữ nguyên nghĩa không?\nTự kiểm tra: tên hai sự vật được so sánh và từ chỉ đặc điểm “tròn” không phải từ so sánh – loại."
+     "hint": "Đề hỏi gì? Tìm từ dùng để so sánh trong câu.\nDấu hiệu nhận biết: câu so sánh có: sự vật 1 – đặc điểm – từ so sánh – sự vật 2. Câu này không có chữ “như”.\nCách nghĩ: trước hết con tìm hai sự vật được so sánh và đặc điểm giống nhau. Còn lại từ nào làm nhiệm vụ nối, giống như chữ “như”?\nTự kiểm tra: thay chữ “như” vào chỗ từ con chọn – câu có giữ nguyên nghĩa không?"
     },
     {
      "id": "t8-q13",
@@ -3235,7 +3235,7 @@
       "Câu khiến"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Câu khen Mã Lương vẽ đẹp là kiểu câu gì.\nDấu hiệu nhận biết: nhìn dấu cuối câu và xem có từ để hỏi, từ “hãy”, hay tiếng reo không.\nCách nghĩ: câu này đang hỏi, đang bảo ai làm gì, đang reo lên – hay chỉ cho biết thông tin về Mã Lương? Câu kết thúc bằng dấu gì?\nTự kiểm tra: câu không có từ để hỏi, không có “hãy”, không có tiếng reo và dấu (!) – loại các kiểu câu cần những thứ đó."
+     "hint": "Đề hỏi gì? Câu khen Mã Lương vẽ đẹp là kiểu câu gì.\nDấu hiệu nhận biết: nhìn dấu cuối câu và mục đích của câu: hỏi, bảo ai làm gì, reo lên hay kể.\nCách nghĩ: câu này đang hỏi, đang bảo ai làm gì, đang reo lên – hay chỉ cho biết thông tin về Mã Lương? Câu kết thúc bằng dấu gì?\nTự kiểm tra: nhắc lại công dụng và dấu cuối của kiểu câu con chọn – có khớp với câu của đề không?"
     },
     {
      "id": "t8-q14",
@@ -3247,7 +3247,7 @@
       "Câu khiến"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Câu khen cây bút thuộc kiểu câu gì.\nDấu hiệu nhận biết: câu mở đầu bằng một tiếng reo, có từ “quá” và dấu (!).\nCách nghĩ: người nói đang hỏi, đang kể, đang bảo ai làm gì – hay đang bày tỏ sự ngạc nhiên, thích thú?\nTự kiểm tra: câu không có từ để hỏi; không có “hãy, đừng”; không chỉ kể thông tin – loại."
+     "hint": "Đề hỏi gì? Câu khen cây bút thuộc kiểu câu gì.\nDấu hiệu nhận biết: đọc to câu và nghe giọng của mình: giọng bình thường, giọng hỏi hay giọng reo lên?\nCách nghĩ: người nói đang hỏi, đang kể, đang bảo ai làm gì – hay đang bày tỏ sự ngạc nhiên, thích thú?\nTự kiểm tra: nhắc lại công dụng của kiểu câu con chọn – có khớp với câu của đề không?"
     },
     {
      "id": "t8-q15",
@@ -3259,7 +3259,7 @@
       "Câu kể"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Câu tên vua ra lệnh thuộc kiểu câu gì.\nDấu hiệu nhận biết: có từ “hãy” và dấu (!).\nCách nghĩ: nhân vật đang hỏi, đang kể, đang reo lên – hay đang bắt người khác làm một việc cho mình?\nTự kiểm tra: câu không có từ để hỏi, không có tiếng reo cảm xúc, không chỉ kể sự việc – loại."
+     "hint": "Đề hỏi gì? Câu tên vua ra lệnh thuộc kiểu câu gì.\nDấu hiệu nhận biết: nghĩ xem người nói muốn người nghe làm gì sau câu này.\nCách nghĩ: nhân vật đang hỏi, đang kể, đang reo lên – hay đang bắt người khác làm một việc cho mình?\nTự kiểm tra: nhắc lại công dụng của kiểu câu con chọn – có khớp với lời tên vua không?"
     },
     {
      "id": "t8-q16",
@@ -3271,7 +3271,7 @@
       "Đừng đưa bút cho kẻ xấu!"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm câu đang hỏi.\nDấu hiệu nhận biết: câu hỏi có từ để hỏi (gì, ai, đâu, nào...) và kết thúc bằng dấu (?).\nCách nghĩ: đọc từng câu: câu nào người nói chờ người khác trả lời? Câu đó có từ để hỏi nào?\nTự kiểm tra: câu kể, câu khen có dấu (!), câu ngăn cấm có “đừng” thì loại."
+     "hint": "Đề hỏi gì? Tìm câu đang hỏi.\nDấu hiệu nhận biết: câu hỏi dùng để hỏi điều chưa biết, người nghe phải trả lời.\nCách nghĩ: đọc từng câu: câu nào người nói chờ người khác trả lời? Câu đó có từ để hỏi nào?\nTự kiểm tra: thử trả lời câu con chọn – trả lời được thì đúng là câu hỏi."
     },
     {
      "id": "t8-q17",
@@ -3283,7 +3283,7 @@
       "Câu hỏi – dấu chấm than"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tìm cặp nối đúng: kiểu câu – dấu kết thúc.\nDấu hiệu nhận biết: mỗi kiểu câu có dấu riêng: kể – (.), hỏi – (?), cảm – (!).\nCách nghĩ: với mỗi cặp, con tự đặt một câu ví dụ theo kiểu câu đó rồi xem cuối câu con đặt dấu gì. Có khớp với cặp không?\nTự kiểm tra: cặp nào ghép kiểu câu với dấu của kiểu câu khác thì loại."
+     "hint": "Đề hỏi gì? Tìm cặp nối đúng: kiểu câu – dấu kết thúc.\nDấu hiệu nhận biết: mỗi kiểu câu có một dấu kết thúc riêng.\nCách nghĩ: với mỗi cặp, con tự đặt một câu ví dụ theo kiểu câu đó rồi xem cuối câu con đặt dấu gì. Có khớp với cặp không?\nTự kiểm tra: cặp nào ghép kiểu câu với dấu của kiểu câu khác thì loại."
     },
     {
      "id": "t8-q18",
@@ -3295,7 +3295,7 @@
       "dấu phẩy"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Câu “Các em hãy giữ gìn đồ chơi cẩn thận” kết thúc bằng dấu gì.\nDấu hiệu nhận biết: có từ “hãy” – đây là lời yêu cầu, khuyên bảo.\nCách nghĩ: câu khiến (yêu cầu, khuyên bảo) thường kết thúc bằng dấu nào? Ví dụ: “Con hãy ngồi ngay ngắn!”\nTự kiểm tra: câu không có từ để hỏi; dấu hai chấm và dấu phẩy không dùng để kết thúc câu – loại."
+     "hint": "Đề hỏi gì? Câu “Các em hãy giữ gìn đồ chơi cẩn thận” kết thúc bằng dấu gì.\nDấu hiệu nhận biết: có từ “hãy” – đây là lời yêu cầu, khuyên bảo (câu khiến).\nCách nghĩ: con nhớ lại các câu khiến đã học trong bài, như lời mẹ dặn, lời cô nhắc – cuối những câu đó đặt dấu gì?\nTự kiểm tra: dấu con chọn phải dùng để kết thúc câu, và hợp với giọng đọc nhắc nhở."
     },
     {
      "id": "t8-q19",
@@ -3319,7 +3319,7 @@
       "Mẹ hỏi: “Con đã ăn cơm chưa?”"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm câu có dấu hai chấm đứng trước phần liệt kê.\nDấu hiệu nhận biết: phần liệt kê là kể ra nhiều thứ, cách nhau bằng dấu phẩy.\nCách nghĩ: con nhìn phần sau dấu hai chấm ở mỗi câu: là lời ai đó nói (trong ngoặc kép) hay là một danh sách nhiều thứ?\nTự kiểm tra: câu có ngoặc kép sau các chữ “dặn”, “nói”, “hỏi” là báo hiệu lời nói – loại."
+     "hint": "Đề hỏi gì? Tìm câu có dấu hai chấm đứng trước phần liệt kê.\nDấu hiệu nhận biết: phần liệt kê là kể ra nhiều thứ, cách nhau bằng dấu phẩy.\nCách nghĩ: con nhìn phần sau dấu hai chấm ở mỗi câu: là lời ai đó nói (trong ngoặc kép) hay là một danh sách nhiều thứ?\nTự kiểm tra: trong câu con chọn, đếm xem sau dấu hai chấm có mấy thứ được kể ra."
     },
     {
      "id": "t8-q21",
@@ -3331,7 +3331,7 @@
       "Chao ôi, bạn vẽ bức tranh này đẹp quá!"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Biến câu kể thành câu bày tỏ cảm xúc.\nDấu hiệu nhận biết: câu cảm có tiếng reo (chao, a...), từ như “quá”, “thật” và dấu (!).\nCách nghĩ: Ví dụ: “Bạn hát bài này.” → câu cảm: “A, bạn hát bài này hay thật!” Con làm tương tự với câu về bức tranh.\nTự kiểm tra: câu có “à?” là câu hỏi; câu có “hãy” là câu khiến; câu có “đã” vẫn là câu kể – loại."
+     "hint": "Đề hỏi gì? Biến câu kể thành câu bày tỏ cảm xúc.\nDấu hiệu nhận biết: câu cảm bộc lộ cảm xúc (khen, ngạc nhiên, vui...) và kết thúc bằng dấu (!).\nCách nghĩ: Ví dụ: “Trời mưa.” → câu cảm: “Trời mưa to ghê!” Con tìm câu về bức tranh đọc lên bằng giọng khen ngợi, thích thú.\nTự kiểm tra: câu con chọn phải nói về bức tranh và cho biết người nói cảm thấy thế nào."
     },
     {
      "id": "t8-q22",
@@ -3343,7 +3343,7 @@
       "Tên trường của bạn"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Phần đầu bức thư gửi bạn cần có gì.\nDấu hiệu nhận biết: bức thư có ba phần: đầu thư – phần chính – cuối thư.\nCách nghĩ: con nhớ lá thư mẫu trong sách: dòng trên cùng bên phải ghi gì? Dòng tiếp theo gọi tên người nhận thế nào?\nTự kiểm tra: lời chúc và chữ kí nằm ở cuối thư; kể chuyện ở lớp là phần chính; tên trường bạn không phải phần bắt buộc – loại."
+     "hint": "Đề hỏi gì? Phần đầu bức thư gửi bạn cần có gì.\nDấu hiệu nhận biết: bức thư có ba phần: đầu thư – phần chính – cuối thư.\nCách nghĩ: con nhớ lá thư mẫu trong sách: dòng trên cùng bên phải ghi gì? Dòng tiếp theo gọi tên người nhận thế nào?\nTự kiểm tra: tưởng tượng bạn mở thư ra – những gì con chọn có phải thứ bạn đọc thấy đầu tiên không?"
     },
     {
      "id": "t8-q23",
@@ -3355,7 +3355,7 @@
       "Lan thân mến!"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Câu nào dùng để gọi bạn ở đầu thư.\nDấu hiệu nhận biết: lời xưng hô với bạn thân thường có tên bạn và từ thân mật như “thân mến”, “yêu quý”.\nCách nghĩ: Ví dụ: “Bạn Hùng thân mến!” Câu nào trong đề giống cách gọi bạn thân thiết như vậy?\nTự kiểm tra: “Kính gửi” dùng cho đơn; lời chúc ở cuối thư; “Thông báo!” không phải gọi bạn – loại."
+     "hint": "Đề hỏi gì? Câu nào dùng để gọi bạn ở đầu thư.\nDấu hiệu nhận biết: lời xưng hô ở đầu thư gửi bạn là lời gọi tên bạn một cách thân thiết.\nCách nghĩ: viết thư cho bạn thân, con gọi bạn thế nào cho gần gũi? Câu nào trong đề là lời gọi một người bạn?\nTự kiểm tra: đọc câu con chọn – có phải đang gọi một người bạn không, hay là lời chúc, lời thông báo, lời gửi trang trọng?"
     },
     {
      "id": "t8-q24",
@@ -3367,7 +3367,7 @@
       "Mai thân mến!"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Câu nào hợp với phần cuối thư.\nDấu hiệu nhận biết: cuối thư thường có lời chúc, lời hứa, lời hẹn gặp lại.\nCách nghĩ: khi sắp chào tạm biệt bạn trong thư, con sẽ viết gì để bạn vui?\nTự kiểm tra: dòng ghi nơi viết, ngày tháng và lời gọi bạn ở đầu thư; câu hỏi thăm sức khỏe thường mở đầu phần chính – loại."
+     "hint": "Đề hỏi gì? Câu nào hợp với phần cuối thư.\nDấu hiệu nhận biết: cuối thư thường có lời chúc, lời hứa, lời hẹn gặp lại.\nCách nghĩ: khi sắp chào tạm biệt bạn trong thư, con sẽ viết gì để bạn vui?\nTự kiểm tra: đặt câu con chọn ở cuối lá thư rồi đọc lại – lá thư có khép lại tự nhiên không?"
     },
     {
      "id": "t8-q25",
@@ -3403,7 +3403,7 @@
       "hả đăng"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm từ viết đúng tên ngọn đèn biển chỉ đường cho tàu.\nDấu hiệu nhận biết: các từ khác nhau ở dấu thanh và vần của từng tiếng.\nCách nghĩ: tiếng thứ nhất giống tiếng trong “... sản”, “hàng ... quân” – dấu hỏi hay dấu ngã? Tiếng thứ hai có vần “ăng” như trong “măng”, “thăng” – đủ chữ g chưa?\nTự kiểm tra: loại từ thiếu chữ trong vần, rồi loại từ sai dấu thanh."
+     "hint": "Đề hỏi gì? Tìm từ viết đúng tên ngọn đèn biển chỉ đường cho tàu.\nDấu hiệu nhận biết: các từ khác nhau ở dấu thanh và vần của từng tiếng.\nCách nghĩ: tiếng thứ nhất có nghĩa là biển, giống tiếng trong “... sản”, “... quân” – dấu hỏi hay dấu ngã? Tiếng thứ hai có vần “ăng” như trong “măng”, “thăng” – đủ chữ g chưa?\nTự kiểm tra: loại từ thiếu chữ trong vần, rồi loại từ sai dấu thanh."
     },
     {
      "id": "t8-q28",
@@ -3415,7 +3415,7 @@
       "Báo giờ đi ngủ"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Đèn hải đăng dùng để làm gì.\nDấu hiệu nhận biết: tìm câu có chữ “chiếu sáng” trong đoạn văn.\nCách nghĩ: đọc câu thứ hai: đèn chiếu sáng vào ban đêm để giúp ai, giúp việc gì?\nTự kiểm tra: đoạn văn không nói chuyện trang trí, sưởi ấm hay báo giờ – loại."
+     "hint": "Đề hỏi gì? Đèn hải đăng dùng để làm gì.\nDấu hiệu nhận biết: tìm câu có chữ “chiếu sáng” trong đoạn văn.\nCách nghĩ: đọc câu thứ hai: đèn chiếu sáng vào ban đêm để giúp ai, giúp việc gì?\nTự kiểm tra: tìm câu văn làm bằng chứng cho ý con chọn – không tìm thấy thì chọn lại."
     },
     {
      "id": "t8-q29",
@@ -3427,7 +3427,7 @@
       "một ngôi sao"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Đèn hải đăng được so sánh với gì.\nDấu hiệu nhận biết: tìm từ so sánh “như” trong đoạn văn.\nCách nghĩ: đọc câu có chữ “chiếu sáng như” – phần đứng ngay SAU chữ “như” là gì?\nTự kiểm tra: hình ảnh không có trong đoạn văn, hoặc con tàu (là thứ được đèn dẫn đường) thì loại."
+     "hint": "Đề hỏi gì? Đèn hải đăng được so sánh với gì.\nDấu hiệu nhận biết: tìm câu có từ so sánh trong đoạn văn.\nCách nghĩ: đọc câu có chữ “chiếu sáng như” – đèn được ví với hình ảnh nào?\nTự kiểm tra: hình ảnh con chọn phải đứng ngay sau từ so sánh trong đoạn văn."
     },
     {
      "id": "t8-q30",
@@ -3439,7 +3439,7 @@
       "Câu cảm"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Câu khen các chú bộ đội là kiểu câu gì.\nDấu hiệu nhận biết: câu mở đầu bằng tiếng reo, có từ “thật” và dấu (!).\nCách nghĩ: người viết đang kể, đang hỏi, đang bảo ai làm gì – hay đang bày tỏ lòng khâm phục?\nTự kiểm tra: câu không có từ để hỏi, không có “hãy, đừng”, không chỉ kể thông tin – loại."
+     "hint": "Đề hỏi gì? Câu khen các chú bộ đội là kiểu câu gì.\nDấu hiệu nhận biết: đọc to câu và nghe giọng của mình: giọng kể, giọng hỏi, giọng nhờ bảo hay giọng reo lên?\nCách nghĩ: người viết đang kể, đang hỏi, đang bảo ai làm gì – hay đang bày tỏ lòng khâm phục?\nTự kiểm tra: nhắc lại công dụng của kiểu câu con chọn – có khớp với câu của đề không?"
     },
     {
      "id": "t8-q31",
@@ -3451,7 +3451,7 @@
       "Di chuyển nhanh"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Từ “sừng sững” gợi tả điều gì.\nDấu hiệu nhận biết: ngọn hải đăng đứng “giữa sóng gió” mà vẫn dẫn đường cho tàu mỗi đêm.\nCách nghĩ: Ví dụ: “Ngọn núi đứng sừng sững trước mặt.” – ngọn núi trông nhỏ hay to? Có lung lay không?\nTự kiểm tra: thay từng nghĩa vào câu – ngọn đèn nghiêng ngả, nhỏ yếu hay đi lại thì làm sao dẫn đường được? Loại."
+     "hint": "Đề hỏi gì? Từ “sừng sững” gợi tả điều gì.\nDấu hiệu nhận biết: ngọn hải đăng đứng “giữa sóng gió” mà vẫn dẫn đường cho tàu mỗi đêm.\nCách nghĩ: Ví dụ: “Ngọn núi đứng sừng sững trước mặt.” – ngọn núi trông nhỏ hay to? Có lung lay không?\nTự kiểm tra: thay nghĩa con chọn vào câu của đề – ngọn hải đăng như thế có dẫn đường cho tàu được không?"
     },
     {
      "id": "t8-q32",
@@ -3463,7 +3463,7 @@
       "Chao ôi, con trâu nặn khéo quá!"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm câu khiến (rủ, mời, yêu cầu).\nDấu hiệu nhận biết: câu khiến có lời gọi, các từ như: hãy, đi, nhé... và dấu (!).\nCách nghĩ: đọc từng câu: câu nào đang rủ, mời người nghe làm một việc?\nTự kiểm tra: câu kể nhận xét, câu có “ở đâu?”, câu có tiếng reo khen thì loại."
+     "hint": "Đề hỏi gì? Tìm câu khiến (rủ, mời, yêu cầu).\nDấu hiệu nhận biết: câu khiến nói ra mong muốn người nghe làm một việc.\nCách nghĩ: đọc từng câu: câu nào đang rủ, mời người nghe làm một việc?\nTự kiểm tra: nghe câu con chọn, người nghe có biết mình được rủ làm việc gì không?"
     }
    ]
   }
