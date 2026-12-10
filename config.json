@@ -1,7 +1,7 @@
 {
   "mail": {
-    "provider": "none",
-    "endpoint": "",
-    "key": ""
+    "provider": "apps-script",
+    "endpoint": "https://script.google.com/macros/s/AKfycbz4IAan8ImtZGLHefb_b5PBD9V6LDBNMwBhV2Tvb5fhI-hKpywmJtd-b73MPsgp4mt-qQ/exec",
+    "key": "behocgioi-7Kq2mX9p"
   }
 }
