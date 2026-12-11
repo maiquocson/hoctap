@@ -132,3 +132,10 @@ test('toHash round-trips and skips empty values', () => {
   assert.equal(toHash(state), '#g=lop6&s=anh&k=hk1&m=thi');
   assert.deepEqual(parseState(toHash(state)), { g: 'lop6', s: 'anh', k: 'hk1', m: 'thi' });
 });
+
+test('prepareQuestion hides the hint of a recall (học thuộc) question', () => {
+  const recall = prepareQuestion({ ...makeQuestion('r'), recall: true }, rngFrom('r'));
+  const normal = prepareQuestion(makeQuestion('n'), rngFrom('n'));
+  assert.equal(recall.hint, null);
+  assert.equal(normal.hint, 'gợi ý');
+});

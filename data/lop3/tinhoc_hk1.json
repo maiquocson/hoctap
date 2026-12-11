@@ -117,6 +117,7 @@
       "Chỉ giúp người lớn, không giúp trẻ em"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Thông tin có ích gì cho mọi người.\nDấu hiệu nhận biết: nhớ lại các ví dụ: đèn đỏ, mây đen, tiếng trống trường.\nCách nghĩ: khi biết đèn đỏ, con làm gì? Khi biết trời sắp mưa, con chuẩn bị gì? Thông tin đã giúp con điều gì?\nTự kiểm tra: con đặt câu đã chọn cạnh ví dụ đèn đỏ xem có khớp không."
     },
     {
@@ -165,6 +166,7 @@
       "Cái mũi"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Bộ phận suy nghĩ, phân tích thông tin rồi ra quyết định.\nDấu hiệu nhận biết: “xử lí” khác với “tiếp nhận”. Giác quan chỉ làm nhiệm vụ nhận thông tin vào.\nCách nghĩ: khi con làm một bài toán khó, con phải “nghĩ”. Con nghĩ bằng bộ phận nào nằm trong đầu?\nTự kiểm tra: bộ phận con chọn có phải chỉ để nhìn, nghe hay ngửi không? Nếu có thì đó là bộ phận tiếp nhận."
     },
     {
@@ -189,6 +191,7 @@
       "Tiếp nhận → kết quả → xử lí"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Sắp xếp đúng thứ tự ba bước xử lí thông tin.\nDấu hiệu nhận biết: ba bước là: nhận thông tin vào, suy nghĩ về nó, rồi hành động.\nCách nghĩ: lấy ví dụ bắt bóng: mắt phải thấy bóng trước, hay tay bắt bóng trước? Não có thể suy nghĩ về quả bóng khi mắt chưa thấy nó không?\nTự kiểm tra: đọc thứ tự con chọn với ví dụ bắt bóng, xem có hợp lí từ đầu đến cuối không."
     },
     {
@@ -249,6 +252,7 @@
       "Nhiều máy móc cũng tiếp nhận và xử lí được thông tin"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Máy móc có biết xử lí thông tin không.\nDấu hiệu nhận biết: nhớ các ví dụ trong bài: đèn đường, cửa ở siêu thị, nồi cơm điện.\nCách nghĩ: đèn đường có cần ai bấm công tắc mỗi tối không? Nó nhận biết điều gì rồi tự làm gì? Đèn đường có phải là máy tính hay điện thoại không?\nTự kiểm tra: lấy câu con chọn, thử đặt cạnh ví dụ đèn đường xem câu đó có còn đúng không."
     },
     {
@@ -345,6 +349,7 @@
       "Bàn phím và chuột"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Em dùng bộ phận nào để đưa thông tin “vào” máy tính.\nDấu hiệu nhận biết: “tiếp nhận” là nhận vào, giống như mắt, tai của con người.\nCách nghĩ: khi con muốn gõ chữ hay chọn một hình trên máy, con dùng tay thao tác lên bộ phận nào?\nTự kiểm tra: với mỗi bộ phận trong lựa chọn con chọn, hỏi: thông tin đi từ con vào máy, hay từ máy ra cho con?"
     },
     {
@@ -357,6 +362,7 @@
       "Ổ cắm điện"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Bộ phận giúp con “xem” được kết quả máy tính làm ra.\nDấu hiệu nhận biết: chữ “xem” → con dùng mắt nhìn.\nCách nghĩ: khi con gõ chữ, chữ hiện lên ở đâu để con nhìn thấy?\nTự kiểm tra: hỏi lại: ở bộ phận con chọn, thông tin đi từ máy ra cho con, hay từ con vào máy?"
     },
     {
@@ -381,6 +387,7 @@
       "Thông tin chỉ có ở dạng chữ"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Chọn câu nói đúng về thông tin.\nDấu hiệu nhận biết: nhớ lại các ví dụ: tiếng trống trường, đèn giao thông, mây đen trên trời.\nCách nghĩ: tiếng trống, đèn giao thông có nằm trong máy tính không? Các bạn nhỏ có dùng những thông tin đó hằng ngày không? Thông tin có mấy dạng?\nTự kiểm tra: với câu con chọn, con thử tìm một ví dụ ngược lại. Nếu không tìm được thì câu đó đúng."
     },
     {
@@ -479,6 +486,7 @@
       "6"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Đếm số bộ phận cơ bản của máy tính để bàn.\nDấu hiệu nhận biết: “bộ phận cơ bản” là những bộ phận máy tính để bàn nào cũng có; loa, máy in chỉ là thiết bị kèm theo.\nCách nghĩ: nhớ lại máy tính ở phòng máy của trường. Con cần bộ phận nào để xem? để gõ chữ? để điều khiển con trỏ? Còn bộ phận chứa “bộ não” của máy là gì? Kể tên rồi đếm.\nTự kiểm tra: con nhớ đừng đếm loa và máy in vào."
     },
     {
@@ -491,6 +499,7 @@
       "Bàn phím"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Tìm bộ phận không nằm trong nhóm bộ phận cơ bản (chú ý chữ KHÔNG).\nDấu hiệu nhận biết: bộ phận cơ bản là thứ thiếu thì máy tính để bàn khó dùng được; thiết bị kèm theo thì có cũng được, không có cũng được.\nCách nghĩ: con thử hình dung máy tính để bàn thiếu từng bộ phận. Thiếu thứ nào máy vẫn dùng bình thường?\nTự kiểm tra: đọc lại đề: con đang tìm bộ phận KHÔNG cơ bản, không phải bộ phận cơ bản."
     },
     {
@@ -503,6 +512,7 @@
       "Thân máy"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Bộ phận giúp em nhìn thấy kết quả.\nDấu hiệu nhận biết: “hiển thị… cho em xem” → bộ phận đưa thông tin ra để mắt nhìn.\nCách nghĩ: khi con xem phim hoạt hình trên máy tính, mắt con nhìn vào đâu?\nTự kiểm tra: bộ phận con chọn là để nhìn, hay để bấm, gõ?"
     },
     {
@@ -515,6 +525,7 @@
       "Bàn phím"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Bộ phận giúp em nhập chữ cái, chữ số vào máy.\nDấu hiệu nhận biết: chữ “gõ” → đưa thông tin vào máy bằng các ngón tay.\nCách nghĩ: nhớ lại bài học: mỗi bộ phận của máy tính làm một việc riêng. Bộ phận nào làm việc nhập chữ, nhập số?\nTự kiểm tra: thử tưởng tượng con muốn gõ tên mình – chỉ dùng bộ phận con chọn thì có gõ được từng chữ cái không?"
     },
     {
@@ -527,6 +538,7 @@
       "Loa"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Bộ phận chứa nơi xử lí thông tin của máy tính để bàn.\nDấu hiệu nhận biết: “bộ não” là nơi xử lí thông tin, khác với nơi đưa thông tin vào hay đưa thông tin ra.\nCách nghĩ: ở con người, bộ não được giữ an toàn bên trong đầu. Ở máy tính để bàn, bộ phận nào chứa các linh kiện quan trọng bên trong nó?\nTự kiểm tra: bộ phận con chọn có chỉ làm việc đưa vào hoặc đưa ra (nhìn, nghe, bấm) không? Nếu có thì đó không phải nơi xử lí."
     },
     {
@@ -539,6 +551,7 @@
       "Màn hình"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Bộ phận giúp em di chuyển mũi tên (con trỏ) trên màn hình và chọn.\nDấu hiệu nhận biết: “điều khiển con trỏ”, “chọn đối tượng” → đây là việc đưa thông tin vào máy.\nCách nghĩ: khi muốn mở một trò chơi trên màn hình, con dùng bộ phận nào để đưa mũi tên tới hình trò chơi rồi nháy chọn?\nTự kiểm tra: bộ phận con chọn là để đưa thông tin vào, hay chỉ để con xem, con nghe?"
     },
     {
@@ -551,6 +564,7 @@
       "Hiển thị hình ảnh"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Nhiệm vụ của chiếc loa.\nDấu hiệu nhận biết: loa là thiết bị đưa thông tin ra cho em nhận bằng tai.\nCách nghĩ: khi xem phim trên máy tính, con nghe tiếng nói, tiếng nhạc từ đâu ra?\nTự kiểm tra: việc gõ chữ, điều khiển con trỏ là việc đưa thông tin vào – loa có làm được không?"
     },
     {
@@ -563,6 +577,7 @@
       "Máy tính xách tay"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Tên loại máy tính có thể gập lại và mang theo.\nDấu hiệu nhận biết: “gập lại được”, “bàn phím gắn liền”, “dễ mang đi”.\nCách nghĩ: nhớ lại bốn loại máy tính đã học. Loại nào mở ra như một quyển sách, nửa trên là màn hình, nửa dưới là bàn phím?\nTự kiểm tra: loại máy con chọn có đúng cả ba điều: gập được, bàn phím gắn liền, mang đi dễ?"
     },
     {
@@ -575,6 +590,7 @@
       "Loa"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Em đưa thông tin vào máy tính bảng bằng cách nào.\nDấu hiệu nhận biết: máy tính bảng mỏng, phẳng, điều khiển bằng cách chạm ngón tay.\nCách nghĩ: khi dùng máy tính bảng, con lấy ngón tay làm gì để chọn trò chơi? Ngón tay con chạm lên bộ phận nào?\nTự kiểm tra: bộ phận con chọn là để nhận thông tin từ em, hay để đưa thông tin ra cho em?"
     },
     {
@@ -587,6 +603,7 @@
       "Máy in"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Loại máy nhỏ nhất, dùng để gọi điện.\nDấu hiệu nhận biết: “bỏ túi được”, “gọi điện”.\nCách nghĩ: bố mẹ con thường cầm thiết bị gì để gọi điện, nhắn tin, chụp ảnh, xem bản đồ?\nTự kiểm tra: thiết bị con chọn có bỏ vừa túi áo, túi quần không?"
     },
     {
@@ -599,6 +616,7 @@
       "Nút bật nguồn"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Bộ phận làm nhiệm vụ giống chuột ở máy tính xách tay.\nDấu hiệu nhận biết: chuột dùng để điều khiển con trỏ và chọn đối tượng.\nCách nghĩ: máy tính xách tay không có chuột rời nhưng vẫn di chuyển được con trỏ. Con nhớ lại: ở máy xách tay, bộ phận nào làm được việc đó?\nTự kiểm tra: bộ phận con chọn có giúp điều khiển con trỏ không?"
     },
     {
@@ -611,6 +629,7 @@
       "Thân máy"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Thông tin từ bàn phím, chuột được gửi tới đâu để xử lí.\nDấu hiệu nhận biết: “để máy xử lí thông tin” → gửi tới nơi có bộ xử lí.\nCách nghĩ: con nhớ lại: bộ xử lí – “bộ não” của máy tính để bàn – nằm ở bộ phận nào?\nTự kiểm tra: bộ phận con chọn có thật sự là một bộ phận làm việc xử lí không, hay chỉ đưa thông tin ra?"
     },
     {
@@ -647,6 +666,7 @@
       "Loa"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Muốn bật máy tính để bàn, con nhấn nút trên bộ phận nào.\nDấu hiệu nhận biết: nút nguồn thường to, có kí hiệu hình tròn với một vạch đứng ở trên.\nCách nghĩ: bộ phận chứa “bộ não” của máy là bộ phận cần được cấp điện để chạy. Nút bật nguồn nằm ở bộ phận đó.\nTự kiểm tra: nhớ lại phòng máy của trường: thầy cô bấm nút bật máy ở đâu?"
     },
     {
@@ -779,6 +799,7 @@
       "Chọn đối tượng trên màn hình"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Nhiệm vụ của máy in.\nDấu hiệu nhận biết: máy in là thiết bị kèm theo, đưa thông tin từ máy tính ra ngoài.\nCách nghĩ: thầy cô làm bài kiểm tra trên máy tính, muốn phát cho cả lớp những tờ đề bằng giấy thì cần thiết bị nào? Thiết bị đó làm gì?\nTự kiểm tra: gõ chữ, chọn đối tượng là việc của thiết bị đưa vào – máy in không làm được."
     },
     {
@@ -896,6 +917,7 @@
       "Càng sát càng tốt"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Khoảng cách phù hợp từ mắt đến màn hình.\nDấu hiệu nhận biết: ngồi quá gần thì hại mắt; ngồi quá xa thì không với tới bàn phím, chuột và không nhìn rõ.\nCách nghĩ: khoảng cách đúng gần bằng chiều dài một cánh tay người lớn. Con ước lượng xem cánh tay người lớn dài khoảng bao nhiêu xăng-ti-mét.\nTự kiểm tra: ngồi ở khoảng cách con chọn, tay con có còn với tới bàn phím không?"
     },
     {
@@ -980,6 +1002,7 @@
       "Nhấn nút nguồn trên thân máy (bật màn hình nếu cần)"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Thao tác bật máy tính để bàn khi máy đang tắt.\nDấu hiệu nhận biết: khi máy đang tắt, máy chưa “nghe” được lệnh từ bàn phím và chuột.\nCách nghĩ: nhớ lại bài trước: nút bật nguồn của máy tính để bàn nằm ở bộ phận nào? Con nhớ lại các bước thầy cô làm đầu giờ học.\nTự kiểm tra: sau thao tác con chọn, máy có bắt đầu chạy và hiện màn hình nền không?"
     },
     {
@@ -992,6 +1015,7 @@
       "Đập nhẹ vào thân máy"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Cách tắt máy không làm hỏng máy.\nDấu hiệu nhận biết: tắt máy đúng cách là để máy kịp cất bài đang làm rồi mới tắt hẳn.\nCách nghĩ: con nhớ lại các bước thầy cô làm cuối giờ học. Cách nào là “ra lệnh” để máy tự tắt, cách nào là cắt điện đột ngột hoặc chỉ tắt một bộ phận?\nTự kiểm tra: sau cách con chọn, thân máy có tắt hẳn một cách an toàn không?"
     },
     {
@@ -1016,6 +1040,7 @@
       "Dưới đáy chuột"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Vị trí của ngón trỏ trên chuột.\nDấu hiệu nhận biết: tay phải úp lên chuột, các ngón nằm tự nhiên theo thứ tự.\nCách nghĩ: con úp bàn tay phải lên mặt bàn: ngón cái ở bên trái, tiếp theo là ngón trỏ, rồi ngón giữa. Chuột có hai nút ở phía trên, ngón trỏ sẽ nằm trên nút ở bên nào?\nTự kiểm tra: úp tay phải lên chuột thật (hoặc lên nắm tay) để thử xem ngón trỏ chạm vào đâu."
     },
     {
@@ -1028,6 +1053,7 @@
       "Nút phải chuột"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Vị trí của ngón giữa trên chuột.\nDấu hiệu nhận biết: ngón trỏ và ngón giữa nằm cạnh nhau trên hai nút của chuột.\nCách nghĩ: ngón trỏ đã ở một nút rồi. Ngón giữa nằm ngay bên cạnh ngón trỏ, về phía ngón út, vậy nó ở nút nào?\nTự kiểm tra: úp tay phải lên chuột thật (hoặc lên nắm tay) để thử."
     },
     {
@@ -1040,6 +1066,7 @@
       "Nháy nút phải chuột"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Tên của thao tác được mô tả.\nDấu hiệu nhận biết: để ý 3 điều: nhấn nút nào (trái hay phải), nhấn mấy lần, có di chuyển chuột trong lúc giữ nút không.\nCách nghĩ: con nhớ lại cách làm của từng thao tác chuột đã học, rồi so với 3 điều trên trong đề.\nTự kiểm tra: đọc lại đề, đếm số lần nhấn và xem nút được nhấn là nút nào."
     },
     {
@@ -1052,6 +1079,7 @@
       "Di chuyển chuột"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Tên của thao tác được mô tả.\nDấu hiệu nhận biết: để ý số lần nhấn và tốc độ nhấn: “hai lần liên tiếp”, “nhanh”.\nCách nghĩ: con nhớ lại: thao tác nào thường dùng để mở một phần mềm? Cách làm của thao tác đó là gì? So với mô tả trong đề.\nTự kiểm tra: đọc lại cách làm của thao tác con chọn, so từng chi tiết (nút nào, mấy lần) với đề."
     },
     {
@@ -1064,6 +1092,7 @@
       "Nháy nút phải chuột"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Tên của thao tác vừa giữ nút vừa di chuyển.\nDấu hiệu nhận biết: “giữ” nút, “di chuyển” đến chỗ mới, cuối cùng “thả tay”.\nCách nghĩ: thao tác này giống như con nhấc một món đồ, mang sang chỗ khác rồi đặt xuống. Con nhớ lại thao tác nào dùng để dời biểu tượng sang chỗ khác.\nTự kiểm tra: đọc lại cách làm của thao tác con chọn, so với từng bước trong đề xem có khớp hết không."
     },
     {
@@ -1076,6 +1105,7 @@
       "Nháy nút phải chuột"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Tên của thao tác dùng nút bên phải.\nDấu hiệu nhận biết: nút được nhấn nằm ở bên phải, do ngón giữa phụ trách; nhấn một lần.\nCách nghĩ: con nhớ lại từng thao tác chuột dùng nút nào. Thao tác nào thường làm hiện ra một bảng chọn?\nTự kiểm tra: thử làm thao tác con chọn trên chuột thật (hoặc tưởng tượng): ngón giữa có phải là ngón nhấn không?"
     },
     {
@@ -1100,6 +1130,7 @@
       "Di chuyển chuột ra xa biểu tượng"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Thao tác dùng để mở phần mềm.\nDấu hiệu nhận biết: “mở” phần mềm từ biểu tượng trên màn hình nền.\nCách nghĩ: con nhớ lại bảng các thao tác chuột: thao tác nào dùng để chọn, thao tác nào để mở, thao tác nào để hiện bảng chọn, thao tác nào để dời chỗ?\nTự kiểm tra: kéo thả chỉ làm biểu tượng đổi chỗ, không mở được phần mềm."
     },
     {
@@ -1124,6 +1155,7 @@
       "Xuất hiện một bảng chọn gồm nhiều lệnh"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Kết quả thường gặp khi nháy nút phải chuột.\nDấu hiệu nhận biết: nút phải chuột thường dùng để xem “có thể làm gì” với đối tượng.\nCách nghĩ: nhớ lại lúc thầy cô nháy nút phải chuột ở màn hình nền. Trên màn hình đã hiện ra thứ gì?\nTự kiểm tra: mở phần mềm là việc của thao tác nháy đúp, không phải nháy nút phải."
     },
     {
@@ -1312,6 +1344,7 @@
       "6"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Đếm số hàng phím của khu vực chính.\nDấu hiệu nhận biết: mỗi hàng phím có một tên riêng.\nCách nghĩ: con nhìn bàn phím thật hoặc hình vẽ, tự kể tên từng hàng lần lượt từ trên xuống, nhớ tính cả hàng có phím dài nhất.\nTự kiểm tra: đếm lại bằng ngón tay, mỗi tên hàng gập một ngón."
     },
     {
@@ -1324,6 +1357,7 @@
       "G và H"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Hai phím có gờ nổi để sờ là nhận ra.\nDấu hiệu nhận biết: gai giúp hai ngón trỏ tìm đúng chỗ đặt tay mà không cần nhìn.\nCách nghĩ: hai ngón trỏ đặt ở phím nào trên hàng phím cơ sở? Đó chính là hai phím cần có gai.\nTự kiểm tra: nếu có bàn phím thật, con sờ thử các phím trên hàng cơ sở để tìm gờ nổi."
     },
     {
@@ -1336,6 +1370,7 @@
       "Hàng phím dưới"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Tìm tên hàng có hai phím F và J.\nDấu hiệu nhận biết: F và J là hai phím có gai, nơi đặt hai ngón trỏ.\nCách nghĩ: khi bắt đầu gõ, các ngón tay đặt sẵn ở hàng nào? Hai ngón trỏ cũng nằm trên hàng đó.\nTự kiểm tra: đọc lại các chữ của hàng con chọn, xem có F và J không."
     },
     {
@@ -1348,6 +1383,7 @@
       "Hàng phím cơ sở"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Hàng “nhà” của các ngón tay.\nDấu hiệu nhận biết: có một hàng các ngón tay xuất phát từ đó khi bắt đầu gõ.\nCách nghĩ: ngón tay xuất phát ở đâu thì gõ xong sẽ quay về đó, để lần sau gõ tiếp cho đúng. Hai ngón trỏ đặt ở hai phím có gai – hai phím đó thuộc hàng nào?\nTự kiểm tra: ở hàng con chọn, ngón trỏ trái có chạm được phím F không?"
     },
     {
@@ -1360,6 +1396,7 @@
       "A"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Vị trí của ngón trỏ tay trái.\nDấu hiệu nhận biết: hai ngón trỏ đặt lên hai phím có gai; tay trái nằm ở nửa bên trái bàn phím.\nCách nghĩ: trong hai phím có gai, phím nào nằm ở nửa bên trái? Ngón út trái đặt ở phím đầu hàng, ngón trỏ ở xa nhất về phía giữa.\nTự kiểm tra: đếm từ trái sang: út, áp út, giữa, trỏ – ứng với 4 phím đầu hàng cơ sở."
     },
     {
@@ -1372,6 +1409,7 @@
       "H"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Vị trí của ngón trỏ tay phải.\nDấu hiệu nhận biết: hai ngón trỏ đặt lên hai phím có gai.\nCách nghĩ: trong hai phím có gai, phím nào nằm ở nửa bên phải bàn phím?\nTự kiểm tra: phím con chọn có gai không? Nó nằm bên trái hay bên phải của bàn phím?"
     },
     {
@@ -1384,6 +1422,7 @@
       "Phím A và ;"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Vị trí của hai ngón cái.\nDấu hiệu nhận biết: 8 ngón còn lại đã đặt kín 8 phím trên hàng cơ sở; ngón cái ngắn hơn và nằm thấp hơn.\nCách nghĩ: con úp hai bàn tay lên bàn: hai ngón cái thả xuống chạm vào hàng nào? Ở hàng đó, phím nào nằm ngay dưới cả hai bàn tay?\nTự kiểm tra: phím F, J, A, ; đã có ngón khác đặt rồi – ngón cái có còn chỗ ở đó không?"
     },
     {
@@ -1396,6 +1435,7 @@
       "Hàng dưới cùng của khu vực chính"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Vị trí của phím dài nhất.\nDấu hiệu nhận biết: phím cách được gõ bằng ngón cái.\nCách nghĩ: khi tay đặt ở hàng cơ sở, ngón cái nằm ở chỗ thấp nhất của bàn tay. Vậy phím cách nằm cao hay thấp so với các hàng chữ cái?\nTự kiểm tra: nhìn bàn phím thật hoặc hình vẽ: phím dài nhất có nằm cùng hàng với các phím chữ không?"
     },
     {
@@ -1408,6 +1448,7 @@
       "Hàng phím số"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Tên hàng có các phím Q, W, E, R, T, Y.\nDấu hiệu nhận biết: hàng cơ sở là hàng đặt tay, bắt đầu bằng phím A.\nCách nghĩ: hàng bắt đầu bằng Q nằm ngay phía trên hay phía dưới hàng cơ sở? Tên các hàng gợi ý cho con vị trí của chúng.\nTự kiểm tra: nhìn bàn phím thật hoặc hình vẽ, tìm phím Q rồi đọc tên hàng đó một lần nữa."
     },
     {
@@ -1420,6 +1461,7 @@
       "Hàng phím số"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Tên hàng có các phím Z, X, C, V, B, N, M.\nDấu hiệu nhận biết: hàng cơ sở bắt đầu bằng A; hàng bắt đầu bằng Z nằm sát hàng cơ sở.\nCách nghĩ: hàng bắt đầu bằng Z nằm phía trên hay phía dưới hàng cơ sở? Tên của nó là gì?\nTự kiểm tra: nhớ thứ tự 5 hàng từ trên xuống rồi xác định lại vị trí hàng có Z."
     },
     {
@@ -1432,6 +1474,7 @@
       "Hàng phím dưới"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Tên hàng chứa các phím chữ số.\nDấu hiệu nhận biết: các phím trong đề đều là chữ số, không phải chữ cái.\nCách nghĩ: trong 5 hàng của khu vực chính, có hàng nào được đặt tên theo loại phím nó chứa không?\nTự kiểm tra: nhìn bàn phím thật hoặc hình vẽ: hàng có các phím 1, 2, 3 nằm ở vị trí nào, có đúng với tên hàng con chọn không?"
     },
     {
@@ -1456,6 +1499,7 @@
       ";"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Vị trí của ngón út tay trái.\nDấu hiệu nhận biết: ngón trỏ trái ở phím F (có gai). Các ngón còn lại xếp lần lượt về bên trái.\nCách nghĩ: từ phím F đi sang trái từng phím, lần lượt là chỗ của ngón giữa, ngón áp út, ngón út. Con đếm xem ngón út dừng ở phím nào.\nTự kiểm tra: phím con chọn có nằm ở nửa bên trái bàn phím không?"
     },
     {
@@ -1468,6 +1512,7 @@
       "D"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Vị trí của ngón giữa tay phải.\nDấu hiệu nhận biết: ngón trỏ phải đặt ở phím có gai bên phải; ngón giữa nằm ngay cạnh ngón trỏ.\nCách nghĩ: từ phím của ngón trỏ phải, dịch sang phải một phím là phím nào?\nTự kiểm tra: phím con chọn phải nằm ở nửa bên phải và không phải phím có gai."
     },
     {
@@ -1480,6 +1525,7 @@
       "L"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Vị trí của ngón áp út tay trái (ngón đeo nhẫn).\nDấu hiệu nhận biết: 4 ngón tay trái (út, áp út, giữa, trỏ) đặt lên 4 phím đầu hàng cơ sở theo thứ tự từ trái sang.\nCách nghĩ: viết 4 phím đầu hàng cơ sở từ trái sang, rồi ghép lần lượt với út, áp út, giữa, trỏ. Ngón áp út ứng với phím thứ mấy?\nTự kiểm tra: phím con chọn phải nằm ở nửa bên trái bàn phím."
     },
     {
@@ -1492,6 +1538,7 @@
       ";"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Vị trí của ngón út tay phải.\nDấu hiệu nhận biết: tay phải đặt 4 ngón trên 4 phím: trỏ, giữa, áp út, út – đi từ phím có gai sang phải.\nCách nghĩ: bắt đầu từ phím có gai bên phải (ngón trỏ), đếm sang phải lần lượt: ngón giữa, ngón áp út, ngón út. Ngón út dừng ở phím nào?\nTự kiểm tra: ngón út là ngón ở ngoài cùng của bàn tay – phím con chọn có ở ngoài cùng trong 4 phím không?"
     },
     {
@@ -1504,6 +1551,7 @@
       "Ngón cái trái"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Ngón tay phụ trách phím G.\nDấu hiệu nhận biết: G nằm ngay bên phải phím F; G và H là hai phím ở giữa, không có ngón nào đặt sẵn.\nCách nghĩ: phím G gần ngón nào nhất? Ngón đặt ở F chỉ cần duỗi sang một chút là tới G. Ngón đó thuộc tay nào?\nTự kiểm tra: ngón cái chỉ dùng cho phím cách – loại ngón cái."
     },
     {
@@ -1516,6 +1564,7 @@
       "Ngón út phải"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Ngón tay phụ trách phím H.\nDấu hiệu nhận biết: H nằm ngay bên trái phím J (phím có gai bên phải).\nCách nghĩ: ngón nào đặt ở J? Ngón đó chỉ cần duỗi sang trái một chút là tới H.\nTự kiểm tra: phím H nằm ở nửa bên phải bàn phím (bắt đầu từ H trở đi), vậy ngón gõ thuộc tay nào?"
     },
     {
@@ -1528,6 +1577,7 @@
       "Ngón cái trái"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Ngón tay phụ trách phím E.\nDấu hiệu nhận biết: mỗi ngón gõ các phím “cùng cột” với phím nó đặt ở hàng cơ sở.\nCách nghĩ: E nằm ngay phía trên D. Ngón nào đặt ở phím D? Ngón đó chỉ cần vươn lên trên là gõ được E.\nTự kiểm tra: đặt tay lên bàn phím thật (hoặc hình vẽ), duỗi ngón con chọn lên trên xem có chạm E không."
     },
     {
@@ -1552,6 +1602,7 @@
       "Hàng nằm trên cùng của bàn phím"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Đặc điểm của hàng phím cơ sở.\nDấu hiệu nhận biết: “cơ sở” có nghĩa là nền tảng, chỗ bắt đầu.\nCách nghĩ: hàng phím cơ sở gồm A S D F G H J K L ;. Các ngón tay làm gì ở hàng này?\nTự kiểm tra: con đặt tay lên bàn phím (hoặc tưởng tượng): hai ngón trỏ chạm phím có gai – hàng đó có đúng với mô tả con chọn không?"
     },
     {
@@ -1564,6 +1615,7 @@
       "Tắt máy tính"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Tác dụng của phím Enter khi gõ chữ.\nDấu hiệu nhận biết: Enter là phím to ở bên phải hàng phím cơ sở.\nCách nghĩ: con nhớ lại lúc gõ một bài thơ có nhiều dòng. Gõ xong dòng thứ nhất, con nhấn Enter thì con trỏ soạn thảo đi đâu?\nTự kiểm tra: khoảng trống giữa hai từ do phím dài nhất tạo ra, không phải Enter."
     },
     {
@@ -1576,6 +1628,7 @@
       "J"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Phím tạo ra khoảng trống giữa hai từ.\nDấu hiệu nhận biết: khoảng trống không phải là một chữ cái.\nCách nghĩ: nhớ lại bài học: hai ngón cái đặt ở phím nào, và phím đó dùng để làm gì khi gõ chữ?\nTự kiểm tra: nếu nhấn Enter, chữ “học” sẽ nằm cùng dòng hay xuống dòng dưới?"
     },
     {
@@ -1600,6 +1653,7 @@
       "Hàng phím số"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Tên hàng có phím M.\nDấu hiệu nhận biết: nhớ thứ tự chữ của từng hàng chữ cái: Q W E R T Y U I O P; A S D F G H J K L; Z X C V B N M.\nCách nghĩ: con tìm chữ M nằm trong dãy nào ở trên, rồi nhớ tên của dãy đó.\nTự kiểm tra: M là chữ cái, vậy chắc chắn không ở hàng chứa chữ số."
     },
     {
@@ -1612,6 +1666,7 @@
       "Hàng phím số và hàng chứa phím cách"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Hai hàng nằm ngay trên và ngay dưới hàng phím trên.\nDấu hiệu nhận biết: nhớ thứ tự 5 hàng của khu vực chính, kể từ trên xuống.\nCách nghĩ: con viết 5 tên hàng theo thứ tự từ trên xuống, tìm vị trí của hàng phím trên, rồi xem hàng ngay phía trên và ngay phía dưới nó.\nTự kiểm tra: hai hàng con chọn phải nằm sát hàng phím trên, không cách hàng nào."
     },
     {
@@ -1624,6 +1679,7 @@
       "H và J"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Ngón trỏ trái gõ những phím nào trên hàng cơ sở.\nDấu hiệu nhận biết: ngón trỏ là ngón làm nhiều việc nhất: ngoài phím đặt sẵn, nó còn gõ thêm một phím ở giữa bàn phím.\nCách nghĩ: ngón trỏ trái đặt sẵn ở phím nào? Phím ở giữa nằm sát bên phải phím đó là phím nào?\nTự kiểm tra: đặt tay đúng lên hàng cơ sở, rồi thử duỗi ngón trỏ trái – nó chạm được những phím nào mà không ngón nào khác đang đặt?"
     },
     {
@@ -1648,6 +1704,7 @@
       "Hàng phím cơ sở – hàng phím trên – hàng phím số – hàng phím dưới – hàng chứa phím cách"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Sắp xếp 5 hàng phím từ trên xuống.\nDấu hiệu nhận biết: tên hàng gợi vị trí: hàng “trên” nằm trên hàng cơ sở, hàng “dưới” nằm dưới hàng cơ sở.\nCách nghĩ: hàng có chữ số nằm ở trên cùng hay ở giữa? Hàng cơ sở nằm ở giữa, vậy hàng nào nằm ngay trên nó?\nTự kiểm tra: so lựa chọn của con với bàn phím thật hoặc hình vẽ bàn phím, từ trên xuống từng hàng."
     },
     {
@@ -1660,6 +1717,7 @@
       "Ngón giữa trái"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Ngón tay đặt ở phím K.\nDấu hiệu nhận biết: K nằm ngay bên phải phím J (phím có gai bên phải).\nCách nghĩ: ngón trỏ phải đặt ở J. Các ngón tay phải tiếp theo về phía bên phải là ngón nào?\nTự kiểm tra: K nằm ở nửa bên phải bàn phím, vậy ngón gõ phải thuộc tay phải."
     }
    ]
@@ -1720,6 +1778,7 @@
       "Một trò chơi điện tử"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Hiểu đúng Internet là gì.\nDấu hiệu nhận biết: nhờ Internet, con có thể gọi video cho người ở rất xa, xem thông tin từ khắp nơi.\nCách nghĩ: muốn máy tính ở nhà con “nói chuyện” được với máy tính ở nước khác thì các máy phải được làm gì với nhau?\nTự kiểm tra: đặt câu con chọn vào ví dụ gọi video cho người ở nước khác – câu đó có giải thích được vì sao làm được việc ấy không?"
     },
     {
@@ -1756,6 +1815,7 @@
       "Trình duyệt web"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Tên loại phần mềm giúp xem trang web.\nDấu hiệu nhận biết: các ví dụ: Google Chrome, Cốc Cốc, Microsoft Edge.\nCách nghĩ: khi bố mẹ mở Google Chrome hay Cốc Cốc để đọc báo, xem trang web, đó là loại phần mềm gì? Con nhớ lại tên gọi chung đã học.\nTự kiểm tra: phần mềm vẽ để vẽ, phần mềm luyện gõ để tập gõ phím – chúng có dùng để mở trang web không?"
     },
     {
@@ -1768,6 +1828,7 @@
       "Loa máy tính"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Chỗ gõ địa chỉ trang web.\nDấu hiệu nhận biết: trang web được mở bằng phần mềm trình duyệt web.\nCách nghĩ: địa chỉ trang web giống như địa chỉ nhà bạn: phải ghi vào đúng chỗ thì mới tìm đến được. Khi mở trình duyệt, con gõ địa chỉ vào chỗ nào trên cửa sổ?\nTự kiểm tra: nơi con chọn có gõ chữ vào được không, và có giúp mở trang web không?"
     },
     {
@@ -1900,6 +1961,7 @@
       "Được kết nối Internet"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Điều kiện để máy tính vào được Internet.\nDấu hiệu nhận biết: Internet là mạng nối các máy tính với nhau.\nCách nghĩ: một máy tính không được nối vào mạng thì có lấy được thông tin từ máy tính ở nơi khác không?\nTự kiểm tra: tưởng tượng chiếc máy tính có đủ điều con chọn nhưng thiếu hết các điều khác – nó có mở được trang web không?"
     },
     {
@@ -1936,6 +1998,7 @@
       "Một phím trên bàn phím"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Hiểu đúng “trang web”.\nDấu hiệu nhận biết: “trang web” là thứ con xem được khi lên mạng.\nCách nghĩ: khi bố mẹ mở máy, gõ một địa chỉ để đọc báo hay xem truyện, cái gì hiện ra trên màn hình? Nó chứa những gì?\nTự kiểm tra: thứ con chọn có xem được trên màn hình máy tính khi lên mạng không?"
     },
     {
@@ -1984,6 +2047,7 @@
       "Trong một ngôi nhà"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Nghĩa của từ “toàn cầu”.\nDấu hiệu nhận biết: “cầu” ở đây là quả cầu – Trái Đất của chúng ta có hình gần giống quả cầu; “toàn” là tất cả.\nCách nghĩ: ghép lại: “tất cả quả cầu Trái Đất” là vùng rộng bao nhiêu?\nTự kiểm tra: nhớ lại: nhờ Internet, em có gọi được cho người ở nước khác không? Vậy mạng này chỉ nhỏ trong một nơi hay rộng hơn?"
     },
     {
@@ -2032,6 +2096,7 @@
       "Giúp bàn phím gõ nhanh hơn"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Chọn câu nói đúng những việc Internet giúp được.\nDấu hiệu nhận biết: Internet là mạng máy tính toàn cầu, kho thông tin khổng lồ.\nCách nghĩ: nhớ lại những việc em và gia đình thường làm khi có Internet: xem gì, nghe gì, gọi cho ai, tìm hiểu gì?\nTự kiểm tra: lợi ích con chọn có đúng với những gì em thấy gia đình mình làm hằng ngày khi dùng Internet không?"
     },
     {
@@ -2068,6 +2133,7 @@
       "Nồi cơm điện"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Thiết bị dùng được để mở trang web.\nDấu hiệu nhận biết: muốn xem trang web cần màn hình để hiện thông tin, trình duyệt web và mạng.\nCách nghĩ: nhớ lại bài “Khám phá máy tính”: thiết bị nào là các loại máy tính, có màn hình để hiện chữ, hình ảnh?\nTự kiểm tra: thiết bị con chọn có hiện được chữ, hình ảnh lên màn hình không?"
     }
    ]
@@ -2539,6 +2605,7 @@
       "Luyện gõ phím nhanh"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Công dụng của sơ đồ hình cây.\nDấu hiệu nhận biết: “sơ đồ” là hình vẽ giúp con nhìn rõ thông tin, không phải bức tranh.\nCách nghĩ: nhớ ví dụ sơ đồ “Giá sách” có các nhánh “Truyện”, “Sách giáo khoa”. Sơ đồ đó cho con biết điều gì về giá sách?\nTự kiểm tra: “hình cây” chỉ là cách vẽ giống cái cây – con đừng nhầm với việc vẽ cây thật."
     },
     {
@@ -2551,6 +2618,7 @@
       "Bông hoa"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Điểm xuất phát của sơ đồ hình cây.\nDấu hiệu nhận biết: sơ đồ hình cây giống một cái cây thật.\nCách nghĩ: một cái cây mọc lên từ phần nào? Từ phần đó mới tách ra cành, rồi đến lá.\nTự kiểm tra: phần con chọn có phải là nơi tất cả các nhánh cùng xuất phát không?"
     },
     {
@@ -2563,6 +2631,7 @@
       "Những tờ giấy"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Tên gọi đơn vị lưu thông tin trong máy tính.\nDấu hiệu nhận biết: bức ảnh, bài hát, bài văn trong máy tính đều có tên và biểu tượng riêng.\nCách nghĩ: con nhớ lại các loại đã học: văn bản, hình ảnh, âm thanh, video. Chúng được gọi chung là gì?\nTự kiểm tra: nhớ lại phần “Tệp” trong bài – từ con chọn có đúng là tên gọi của những thứ được lưu trong máy không?"
     },
     {
@@ -2575,6 +2644,7 @@
       "Chứa và sắp xếp các tệp, thư mục con"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Công dụng của thư mục.\nDấu hiệu nhận biết: thư mục giống như ngăn tủ hoặc chiếc cặp hồ sơ.\nCách nghĩ: ngăn tủ dùng để làm gì với sách vở, giấy tờ? Trong máy tính, thư mục làm việc giống vậy với cái gì?\nTự kiểm tra: thay câu con chọn vào ví dụ thư mục “Truyen tranh” – câu đó có mô tả đúng việc thư mục ấy đang làm không?"
     },
     {
@@ -2587,6 +2657,7 @@
       "Bàn phím và chuột"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Những thứ có thể nằm bên trong một thư mục.\nDấu hiệu nhận biết: nhớ thứ tự của cây thư mục: ổ đĩa → thư mục → … → …\nCách nghĩ: trong ví dụ thư mục “Truyen tranh”, bên trong nó có gì? Một thư mục có thể chứa một thư mục khác không?\nTự kiểm tra: bàn phím, chuột là thiết bị thật – có nằm “trong” thư mục được không?"
     },
     {
@@ -2599,6 +2670,7 @@
       "Bàn phím"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Tên gọi của cấu trúc các thư mục lồng nhau.\nDấu hiệu nhận biết: cấu trúc này giống sơ đồ hình cây: có gốc, có nhánh, nhánh lại có nhánh con.\nCách nghĩ: nếu vẽ các thư mục lồng nhau ra giấy, hình vẽ trông giống sơ đồ gì đã học? Con nhớ lại tên gọi của cấu trúc này trong bài.\nTự kiểm tra: đọc lại tên con chọn: nó có nói đúng cả hai ý – hình dáng giống sơ đồ đã học và được tạo thành từ những gì không?"
     },
     {
@@ -2635,6 +2707,7 @@
       "Màn hình riêng"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Dấu hiệu giúp phân biệt các tệp với nhau.\nDấu hiệu nhận biết: trong một thư mục có thể có rất nhiều tệp nằm cạnh nhau.\nCách nghĩ: các bạn trong lớp phân biệt nhau nhờ tên gọi và khuôn mặt. Khi mở một thư mục, mỗi tệp hiện ra trên màn hình như thế nào để con phân biệt?\nTự kiểm tra: mở một thư mục bất kì ở phòng máy, nhìn các tệp bên trong để kiểm tra lại lựa chọn của con."
     },
     {
@@ -2671,6 +2744,7 @@
       "C:, D:"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Cách đặt tên của ổ đĩa.\nDấu hiệu nhận biết: ổ đĩa đứng ngoài cùng của cây thư mục; tên của nó rất ngắn, khác hẳn tên thư mục hay tên tệp.\nCách nghĩ: con nhớ lại ví dụ trong bài: bài vẽ của An được lưu ở ổ đĩa có tên gì?\nTự kiểm tra: “Nhạc”, “Phim” giống tên thư mục hơn hay tên ổ đĩa hơn?"
     },
     {
@@ -2683,6 +2757,7 @@
       "Được, nếu tên thật ngắn"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Quy tắc đặt tên thư mục con trong cùng một thư mục.\nDấu hiệu nhận biết: máy tính phải phân biệt được từng thư mục để mở đúng cái em cần.\nCách nghĩ: nếu trong lớp có hai bạn cùng tên, cùng họ, ngồi cạnh nhau, cô gọi tên thì có biết bạn nào đứng lên không? Máy tính cũng gặp khó khăn như vậy.\nTự kiểm tra: tưởng tượng con đúng là có hai thư mục tên giống hệt nhau – lúc cần mở, con có biết chắc mình mở đúng cái nào không?"
     },
     {
@@ -2779,6 +2854,7 @@
       "Mỗi tệp có tên riêng"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Tìm câu nói SAI về tệp và thư mục.\nDấu hiệu nhận biết: nhớ lại: cái gì dùng để chứa? Cái gì là thứ được chứa?\nCách nghĩ: thư mục giống ngăn tủ, tệp giống tờ giấy trong ngăn tủ. Con dùng hình ảnh đó để đọc lại từng câu: câu nào nghe vô lí?\nTự kiểm tra: đọc lại đề: con đang tìm câu SAI, không phải câu đúng."
     },
     {
@@ -2791,6 +2867,7 @@
       "Quả địa cầu"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Hình dáng biểu tượng thư mục.\nDấu hiệu nhận biết: biểu tượng thường vẽ giống vật có cùng công dụng ngoài đời.\nCách nghĩ: thư mục dùng để đựng các tệp, giống vật gì ngoài đời dùng để đựng giấy tờ? Biểu tượng sẽ trông giống vật đó.\nTự kiểm tra: mở máy tính ở phòng máy, nhìn vào biểu tượng của một thư mục bất kì để kiểm tra."
     },
     {
@@ -2815,6 +2892,7 @@
       "Ổ đĩa"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Nơi cất giữ tệp, thư mục bên trong máy tính.\nDấu hiệu nhận biết: “lưu trữ” là cất giữ lâu dài, khác với việc đưa thông tin vào hay hiện thông tin ra.\nCách nghĩ: nhớ lại cây thư mục: đứng đầu (ngoài cùng) là gì? Các thư mục, tệp đều nằm trong đó.\nTự kiểm tra: nhớ lại ví dụ bài vẽ của An: đường đi bắt đầu từ đâu? Nơi đó có khớp với lựa chọn của con không?"
     },
     {

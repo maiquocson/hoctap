@@ -65,6 +65,13 @@
    `node tools/merge-parts.mjs data/_parts/<lop>_<mon> data/<lop>/<mon>_hk1.json "<Tên môn> lớp N – Học kỳ 1"`
 4. Sửa đến khi lệnh báo `✓`. Không sửa các file ngoài phạm vi của mình.
 
+## Câu học thuộc (`"recall": true`) — không hiện gợi ý
+
+Câu mà đáp án chỉ có thể nhớ, không suy ra được (định nghĩa, tên gọi, mốc năm, con số cần thuộc, danh sách)
+thì thêm `"recall": true` ngay sau `"answer"`. App ẩn ô gợi ý của câu đó; `hint` có thể giữ lại hoặc bỏ.
+Câu phải suy nghĩ (tính toán, đổi đơn vị, tình huống, áp dụng quy tắc, phân loại ví dụ, "vì sao") thì KHÔNG đánh dấu.
+Toán, Tiếng Việt / Ngữ văn, Tiếng Anh: giữ gợi ý cho mọi câu.
+
 ## Cách viết gợi ý (`hint`) — dẫn dắt để bé TỰ suy nghĩ ra đáp án
 
 Gợi ý là "cô giáo ngồi cạnh": hỏi gợi mở, chỉ từng bước, **không bao giờ nói ra đáp án**.

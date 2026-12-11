@@ -59,6 +59,7 @@
       "Chỉ những tin tức trên tivi"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Định nghĩa thông tin theo sách.\nDấu hiệu nhận biết: thông tin gắn với điều con người \"biết thêm\" sau khi nhìn, nghe, đọc.\nCách nghĩ: khi nghe dự báo thời tiết, con nhận được gì trong đầu? Thông tin chỉ có ở một nơi, một dạng hay có ở khắp nơi quanh ta?\nTự kiểm tra: một đáp án chỉ nói về thiết bị (đồ vật) – thiết bị là công cụ, không phải hiểu biết, nên loại."
     },
     {
@@ -83,6 +84,7 @@
       "Chữ, số, hình ảnh, âm thanh"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Các dạng mà dữ liệu có thể có.\nDấu hiệu nhận biết: dữ liệu là mọi thứ được ghi lại để sau này con có thể đọc, nghe hoặc xem lại.\nCách nghĩ: một bài hát lưu trong điện thoại là dữ liệu dạng gì? Một bức ảnh là dạng gì? Một bảng điểm là dạng gì? Vậy dữ liệu có một dạng hay nhiều dạng?\nTự kiểm tra: nghĩ thêm một ví dụ dữ liệu khác con gặp hằng ngày, rồi xem lựa chọn của con có \"chứa\" được cả ví dụ đó không."
     },
     {
@@ -107,6 +109,7 @@
       "Chỉ bằng máy tính"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Con người nhận thông tin qua những bộ phận nào.\nDấu hiệu nhận biết: nhớ lại những bộ phận trên cơ thể giúp con biết được màu sắc, âm thanh, mùi, vị, nóng lạnh.\nCách nghĩ: ngửi mùi khét, con biết điều gì? Nếm canh mặn, con biết điều gì? Chạm vào cục nước đá, con thấy gì? Mỗi lần như vậy con dùng bộ phận nào?\nTự kiểm tra: đếm xem lựa chọn của con đã kể được hết những cách con vừa nghĩ ra ở trên chưa."
     },
     {
@@ -131,6 +134,7 @@
       "Chỉ máy tính mới có dữ liệu"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Mối liên hệ giữa dữ liệu và thông tin.\nDấu hiệu nhận biết: nhớ ví dụ con số trên nhiệt kế và điều mẹ hiểu ra.\nCách nghĩ: con số được ghi lại trước, rồi mẹ đọc, suy nghĩ về nó; sau bước suy nghĩ đó mẹ có thêm gì?\nTự kiểm tra: quyển vở ghi chép của con có phải là dữ liệu không? Nếu có thì câu \"chỉ máy tính mới có dữ liệu\" đúng hay sai?"
     },
     {
@@ -371,6 +375,7 @@
       "Đường cao tốc bắt đầu"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Người lái xe hiểu ra điều gì khi nhìn biển báo.\nDấu hiệu nhận biết: hình vẽ trên biển là dữ liệu dạng hình ảnh; điều người lái xe hiểu ra là thông tin.\nCách nghĩ: hình vẽ là học sinh đi qua đường, biển lại đặt gần cổng trường. Vậy người lái xe cần chú ý điều gì?\nTự kiểm tra: lựa chọn của con có liên quan tới hình vẽ trên biển và vị trí cổng trường không?"
     },
     {
@@ -468,6 +473,7 @@
       "Gõ phím, nhấp chuột, tắt máy"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Các bước con người (và máy tính) làm với thông tin.\nDấu hiệu nhận biết: có 4 hoạt động, đi theo trình tự từ lúc nhận thông tin đến lúc chia sẻ đi.\nCách nghĩ: nhớ ví dụ giờ chính tả: nghe cô đọc -> hiểu -> viết vào vở -> đọc cho bạn nghe. Mỗi bước tương ứng với hoạt động gì?\nTự kiểm tra: lựa chọn của con có đủ 4 bước và nói về thông tin (không phải về máy móc) không?"
     },
     {
@@ -480,6 +486,7 @@
       "Quần áo"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Bộ phận giúp con người nhận thông tin từ bên ngoài.\nDấu hiệu nhận biết: nhớ bài 1 – mắt, tai, mũi, lưỡi, da.\nCách nghĩ: mắt, tai, mũi, lưỡi, da được gọi chung là gì?\nTự kiểm tra: bộ phận con chọn có giúp con biết được màu sắc, âm thanh, mùi vị không?"
     },
     {
@@ -492,6 +499,7 @@
       "Cái miệng"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Bộ phận suy nghĩ, tính toán trong cơ thể.\nDấu hiệu nhận biết: xử lí là suy nghĩ, so sánh, phân tích.\nCách nghĩ: khi con làm bài toán nhẩm, dù không nhìn, không nói gì, vẫn có một bộ phận đang làm việc – đó là bộ phận nào?\nTự kiểm tra: mắt dùng để nhìn – đó là thu nhận, không phải suy nghĩ, tính toán."
     },
     {
@@ -528,6 +536,7 @@
       "Con chuột"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Bộ phận trong máy tính làm công việc giống bộ não của con người.\nDấu hiệu nhận biết: bộ não con người làm việc gì: nhìn, nghe hay suy nghĩ, tính toán?\nCách nghĩ: với mỗi bộ phận, tự hỏi: nó giúp đưa thông tin vào máy, đưa kết quả ra cho người xem, hay tự tính toán ra kết quả?\nTự kiểm tra: màn hình chỉ hiện kết quả cho con xem – nó không tự tính ra kết quả."
     },
     {
@@ -672,6 +681,7 @@
       "Bộ nhớ"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Bộ phận máy tính tương ứng với việc \"thu nhận\".\nDấu hiệu nhận biết: ở con người, thu nhận là việc của các giác quan.\nCách nghĩ: nhớ ví dụ: con gõ phép tính bằng bàn phím, nói vào micro. Ở máy tính, những thiết bị làm việc giống mắt, tai như vậy được xếp vào nhóm nào?\nTự kiểm tra: bộ xử lí làm việc tính toán – đó là một hoạt động khác, không phải thu nhận."
     },
     {
@@ -684,6 +694,7 @@
       "Màn hình"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Bộ phận giữ lại dữ liệu trong máy tính.\nDấu hiệu nhận biết: lưu trữ là cất giữ để dùng sau.\nCách nghĩ: khi con lưu một bài vẽ, bài vẽ đó nằm ở đâu để lần sau mở lại được?\nTự kiểm tra: màn hình chỉ hiển thị trong lúc máy bật, tắt đi là mất hình – màn hình có giữ lại được tệp không?"
     },
     {
@@ -720,6 +731,7 @@
       "Vì máy tính tự quyết định mọi việc thay con người"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Lí do máy tính giúp xử lí thông tin tốt.\nDấu hiệu nhận biết: nhớ phần ưu điểm của máy tính trong bài.\nCách nghĩ: so sánh tính tổng điểm 1000 bạn bằng tay và bằng máy: máy hơn người ở những điểm nào?\nTự kiểm tra: máy tính có tự quyết định mọi việc thay con người không? Đọc lại phần \"Tuy vậy\" ở cuối bài."
     },
     {
@@ -881,6 +893,7 @@
       "Các chữ số từ 0 đến 9"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Những kí hiệu tạo nên một dãy bit.\nDấu hiệu nhận biết: mỗi bit chỉ có hai trạng thái, giống bóng đèn tắt và bật.\nCách nghĩ: trong ví dụ bóng đèn, trạng thái \"tắt\" và \"bật\" được kí hiệu bằng hai chữ số nào?\nTự kiểm tra: một bit chỉ có đúng hai giá trị – lựa chọn có mười giá trị chắc chắn không phải."
     },
     {
@@ -893,6 +906,7 @@
       "MB"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Đơn vị bé nhất trong các đơn vị đo thông tin.\nDấu hiệu nhận biết: nhớ thứ tự từ nhỏ đến lớn của các đơn vị.\nCách nghĩ: một byte được tạo bởi mấy phần nhỏ hơn? Phần nhỏ đó có tên là gì?\nTự kiểm tra: đơn vị con chọn có thể chia nhỏ hơn nữa không? Nếu còn chia được thì chưa phải nhỏ nhất."
     },
     {
@@ -905,6 +919,7 @@
       "1024 bit"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Số bit trong một byte.\nDấu hiệu nhận biết: nhớ ví dụ chữ A được mã hoá thành 01000001.\nCách nghĩ: con đếm xem dãy 01000001 có bao nhiêu chữ số 0 và 1 – đó chính là một byte.\nTự kiểm tra: 1024 là số dùng khi đổi giữa các đơn vị lớn (KB, MB...), không phải giữa byte và bit."
     },
     {
@@ -917,6 +932,7 @@
       "1024 B"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Số byte trong một KB theo cách tính của sách.\nDấu hiệu nhận biết: các đơn vị B, KB, MB, GB, TB, mỗi đơn vị gấp đơn vị liền trước bằng một số là lũy thừa của 2 (2 nhân với chính nó nhiều lần).\nCách nghĩ: nhân 2 liên tiếp: 2, 4, 8, 16, 32, 64, 128, 256, 512, ... số tiếp theo là bao nhiêu? Số đó gần một nghìn.\nTự kiểm tra: số gần đúng \"khoảng một nghìn\" chỉ là cách nói nhanh, không phải con số chính xác trong sách."
     },
     {
@@ -929,6 +945,7 @@
       "KB, GB, MB, TB"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Thứ tự tăng dần của các đơn vị.\nDấu hiệu nhận biết: chữ cái đầu K (ki-lô), M (mê-ga), G (gi-ga), T (tê-ra) chỉ độ lớn tăng dần.\nCách nghĩ: nhớ \"1 MB = 1024 KB\" -> đơn vị nào lớn hơn? \"1 GB = 1024 MB\" -> đơn vị nào lớn hơn?\nTự kiểm tra: đọc dãy con chọn, mỗi đơn vị đứng sau phải lớn hơn đơn vị đứng trước."
     },
     {
@@ -941,6 +958,7 @@
       "100 MB"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Đổi một GB ra MB.\nDấu hiệu nhận biết: GB và MB là hai đơn vị liền kề nhau.\nCách nghĩ: giữa hai đơn vị liền kề (từ KB trở lên), sách dùng hệ số nào? Hệ số đó giống như khi đổi KB ra B.\nTự kiểm tra: con số \"khoảng một nghìn\" chỉ là gần đúng; sách giáo khoa dùng con số chính xác."
     },
     {
@@ -1013,6 +1031,7 @@
       "Tìm kiếm thông tin"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Tên gọi của việc đổi thông tin thành dãy 0 và 1.\nDấu hiệu nhận biết: đổi chữ, hình, âm thanh thành một dãy kí hiệu mà máy hiểu được – giống trò chơi viết thư bằng kí hiệu bí mật.\nCách nghĩ: trong trò chơi đó, việc đổi chữ thường sang kí hiệu bí mật được gọi là gì? Máy tính cũng làm việc tương tự, chỉ khác là dùng 0 và 1.\nTự kiểm tra: việc này không làm mất thông tin – loại lựa chọn làm mất thông tin."
     },
     {
@@ -1049,6 +1068,7 @@
       "8 GB"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? TB bằng bao nhiêu đơn vị nhỏ hơn liền kề.\nDấu hiệu nhận biết: thứ tự: KB, MB, GB, TB.\nCách nghĩ: đơn vị đứng ngay trước TB là đơn vị nào? Giữa hai đơn vị liền kề, hệ số là bao nhiêu?\nTự kiểm tra: kiểm tra cả con số và tên đơn vị trong lựa chọn: đơn vị có đúng là đơn vị liền trước TB không?"
     },
     {
@@ -1109,6 +1129,7 @@
       "Bit chỉ dùng để biểu diễn chữ cái"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Tìm câu đúng về bit.\nDấu hiệu nhận biết: bit là đơn vị nhỏ nhất, gắn với ví dụ bóng đèn tắt/bật.\nCách nghĩ: đọc từng câu và đối chiếu với phần ghi nhớ về bit. Câu nào nói khác với bài học thì loại.\nTự kiểm tra: nhớ ví dụ bóng đèn: mỗi bóng có mấy trạng thái? Câu con chọn có khớp với ví dụ đó không?"
     },
     {
@@ -1121,6 +1142,7 @@
       "Vì dãy bit không chiếm chỗ lưu trữ"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Lí do phải mã hoá thông tin thành 0 và 1.\nDấu hiệu nhận biết: máy tính là máy điện tử, hoạt động với hai trạng thái có điện/không có điện.\nCách nghĩ: máy tính có \"hiểu\" trực tiếp chữ viết, hình vẽ như con người không? Muốn máy làm việc được, thông tin phải ở dạng nào?\nTự kiểm tra: con người có dễ đọc dãy 01000001 không? Loại lựa chọn nói ngược điều đó."
     },
     {
@@ -1181,6 +1203,7 @@
       "Một trăm byte"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Ước lượng 1 MB ra byte.\nDấu hiệu nhận biết: mỗi bậc đơn vị gấp khoảng một nghìn lần.\nCách nghĩ: 1 KB khoảng một nghìn byte. 1 MB = 1024 KB, tức là khoảng một nghìn lần một nghìn byte. Một nghìn nhân một nghìn là bao nhiêu?\nTự kiểm tra: KB khoảng một nghìn byte, GB khoảng một tỉ byte – MB phải nằm ở giữa hai mức đó."
     },
     {
@@ -1289,6 +1312,7 @@
       "Một loại dây điện"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Định nghĩa mạng máy tính.\nDấu hiệu nhận biết: chữ \"mạng\" gợi đến nhiều thứ nối với nhau, giống mạng nhện.\nCách nghĩ: một chiếc máy đứng riêng lẻ có thể gọi là \"mạng\" không? Mạng cần ít nhất mấy máy và chúng làm gì với nhau?\nTự kiểm tra: nếu chỉ có một chiếc máy đứng riêng, không nối với gì, thì có khớp với điều con chọn không? Nếu vẫn khớp thì con chọn chưa đúng."
     },
     {
@@ -1313,6 +1337,7 @@
       "Ổ cứng, USB, thẻ nhớ"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Ba thành phần tạo nên một mạng máy tính.\nDấu hiệu nhận biết: đề hỏi thành phần của cả một MẠNG, không phải các bộ phận của một chiếc máy.\nCách nghĩ: ở mạng wifi nhà con: điện thoại là gì? Bộ phát wifi là gì? Ngoài phần cứng còn cần gì để chúng \"nói chuyện\" được với nhau?\nTự kiểm tra: bàn phím, chuột, màn hình là bộ phận của một chiếc máy, không phải thành phần của mạng."
     },
     {
@@ -1349,6 +1374,7 @@
       "Giấy viết thư"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Mạng \"không dây\" dùng gì thay cho dây.\nDấu hiệu nhận biết: \"không dây\" -> không cần nối bằng sợi cáp nào.\nCách nghĩ: điện thoại nhà con vào mạng mà không cắm dây – vậy tín hiệu phải đi qua không khí bằng cách nào?\nTự kiểm tra: lựa chọn có \"dây\" thì mâu thuẫn với tên gọi \"không dây\"."
     },
     {
@@ -1397,6 +1423,7 @@
       "Sạc pin cho thiết bị"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Nhiệm vụ của phần mềm trong mạng.\nDấu hiệu nhận biết: phần mềm là chương trình, không phải đồ vật cầm nắm được.\nCách nghĩ: có máy, có dây nối rồi – nhưng dữ liệu đi từ máy nào tới máy nào, đi theo cách nào thì cần \"ai\" lo liệu? \"Ai\" đó là chương trình hay đồ vật?\nTự kiểm tra: phần mềm không phải là một vật – nó không thể thay cho sợi dây cáp."
     },
     {
@@ -1613,6 +1640,7 @@
       "Chỉ trong phòng máy của trường"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Phạm vi hay dùng của Bluetooth.\nDấu hiệu nhận biết: Bluetooth là một kiểu kết nối không dây.\nCách nghĩ: khi con đeo tai nghe Bluetooth đi ra quá xa điện thoại, nhạc còn phát được không? Vậy Bluetooth hợp với thiết bị ở gần hay ở xa?\nTự kiểm tra: Bluetooth có cần dây không? Loại lựa chọn mâu thuẫn với điều đó."
     },
     {
@@ -1697,6 +1725,7 @@
       "Mạng máy tính trong một phòng học"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Định nghĩa Internet.\nDấu hiệu nhận biết: so sánh với mạng máy tính ở bài trước: Internet lớn hơn nhiều.\nCách nghĩ: mạng trong một phòng là mạng nhỏ. Nếu nối rất nhiều mạng nhỏ như vậy ở mọi quốc gia lại với nhau thì được gì?\nTự kiểm tra: Internet có phải là một đồ vật hay một chương trình đơn lẻ không?"
     },
     {
@@ -1709,6 +1738,7 @@
       "Thư viện của trường"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Gia đình cần đăng kí ở đâu để có Internet.\nDấu hiệu nhận biết: nhớ các tên VNPT, Viettel, FPT trong bài.\nCách nghĩ: những công ty đó cung cấp cho gia đình con dịch vụ gì mỗi tháng?\nTự kiểm tra: nơi con chọn có liên quan gì tới đường truyền Internet của nhà con không?"
     },
     {
@@ -1721,6 +1751,7 @@
       "Chỉ dùng được vào ban ngày"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Một đặc điểm chính của Internet.\nDấu hiệu nhận biết: nhớ bốn đặc điểm chính đã học.\nCách nghĩ: nhớ lại bốn đặc điểm chính trong bài, rồi so từng lựa chọn: lựa chọn nào trùng với một trong bốn đặc điểm đó?\nTự kiểm tra: con có gọi video được cho người thân ở nước ngoài không? Vậy câu \"chỉ dùng được ở Việt Nam\" có đúng không?"
     },
     {
@@ -1733,6 +1764,7 @@
       "Tính không chủ sở hữu"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Gọi tên đặc điểm được mô tả.\nDấu hiệu nhận biết: câu nói về chuyện \"ai làm chủ\" Internet.\nCách nghĩ: nhớ lại bốn đặc điểm và ý nghĩa của từng cái. Đặc điểm nào trả lời câu hỏi \"Internet là của ai?\"\nTự kiểm tra: tính toàn cầu nói về phạm vi rộng khắp – có liên quan đến chuyện ai làm chủ không?"
     },
     {
@@ -1817,6 +1849,7 @@
       "Windows"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Tên một công ty cung cấp Internet ở Việt Nam.\nDấu hiệu nhận biết: nhà cung cấp dịch vụ Internet là công ty đưa đường truyền mạng (cáp, 4G) tới nhà con, và nhà con trả phí hằng tháng.\nCách nghĩ: trên hoá đơn tiền mạng hay sim điện thoại nhà con có in tên công ty nào?\nTự kiểm tra: với cái tên con chọn, tự hỏi: nhà mình có thể trả tiền cho nơi này để có đường truyền Internet không?"
     },
     {
@@ -1877,6 +1910,7 @@
       "In tài liệu"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Tác dụng của 4G, 5G.\nDấu hiệu nhận biết: khi không có wifi, điện thoại vẫn lướt web được nhờ đâu?\nCách nghĩ: nhớ lại trong bài: gia đình dùng Internet qua đường cáp hoặc qua mạng gì?\nTự kiểm tra: 4G có liên quan gì đến việc sạc pin không? Loại lựa chọn đó."
     },
     {
@@ -2009,6 +2043,7 @@
       "Người dùng có thể trao đổi, phản hồi qua lại với nhau"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Nghĩa của \"tính tương tác\".\nDấu hiệu nhận biết: tiếng \"tương\" giống trong \"tương trợ\", \"tương thân tương ái\" – con thử nhớ nghĩa của tiếng này.\nCách nghĩ: khi con bình luận dưới một bài viết và được người khác trả lời, giữa hai người đang diễn ra điều gì? Đặc điểm nào mô tả điều đó?\nTự kiểm tra: mỗi lựa chọn khác ứng với một đặc điểm khác – con hãy gọi tên từng cái để chắc không nhầm."
     },
     {
@@ -2021,6 +2056,7 @@
       "Chỉ cần bật đèn trong phòng"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Điều kiện để vào được Internet.\nDấu hiệu nhận biết: cần cả thiết bị và đường kết nối.\nCách nghĩ: nhớ phần \"Internet là gì\": người dùng kết nối thông qua ai? Ngoài ra họ cần có gì trong tay?\nTự kiểm tra: một chiếc bàn phím đơn lẻ có tự vào mạng được không?"
     },
     {
@@ -2105,6 +2141,7 @@
       "Một thiết bị kết nối mạng"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Định nghĩa trang web.\nDấu hiệu nhận biết: trang web nằm trên Internet và có thể mở ra bằng địa chỉ.\nCách nghĩ: con có cầm được trang web trên tay như tờ giấy không? Để mở được trang web, con cần gõ cái gì vào trình duyệt?\nTự kiểm tra: một tờ giấy in ra có nháy vào liên kết được không, có mở được bằng trình duyệt không? Vậy nó có còn là trang web không?"
     },
     {
@@ -2117,6 +2154,7 @@
       "Chỉ con số"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Thành phần của siêu văn bản.\nDấu hiệu nhận biết: chữ \"siêu\" cho biết nó hơn văn bản thường.\nCách nghĩ: trên một trang báo điện tử, ngoài chữ con còn thấy những gì? Có video không? Có chỗ nháy vào để chuyển trang không?\nTự kiểm tra: nghĩ về một trang web thật con từng xem – trên đó có những dạng thông tin nào? Lựa chọn của con có kể đủ không?"
     },
     {
@@ -2129,6 +2167,7 @@
       "Chữ I"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Dấu hiệu nhận ra siêu liên kết bằng con trỏ chuột.\nDấu hiệu nhận biết: con trỏ đổi hình để báo \"chỗ này nháy vào được\".\nCách nghĩ: con nhớ lại lúc di chuột lên tiêu đề một bài báo trên mạng: con trỏ có còn là mũi tên bình thường không, nó biến thành hình gì?\nTự kiểm tra: đồng hồ cát (vòng xoay) thường xuất hiện khi máy đang bận – đó không phải dấu hiệu liên kết."
     },
     {
@@ -2141,6 +2180,7 @@
       "Bàn phím bị khoá"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Tác dụng của siêu liên kết.\nDấu hiệu nhận biết: \"liên kết\" là nối cái này với cái khác.\nCách nghĩ: siêu liên kết nối trang đang xem với đâu? Khi nháy vào thì con đi theo đường nối đó tới chỗ nào?\nTự kiểm tra: nháy vào liên kết có làm máy tính tắt không? Loại lựa chọn đó."
     },
     {
@@ -2153,6 +2193,7 @@
       "Một máy tìm kiếm"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Định nghĩa website.\nDấu hiệu nhận biết: so sánh \"trang web\" (một trang) với \"website\" (cả một khu).\nCách nghĩ: website của trường con có mấy trang: Giới thiệu, Tin tức, Thời khoá biểu...? Chúng có cùng thuộc về một trường không?\nTự kiểm tra: trình duyệt là phần mềm dùng để xem – đừng nhầm phần mềm xem với thứ được xem."
     },
     {
@@ -2165,6 +2206,7 @@
       "Trang không có liên kết nào"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Trang chủ là trang nào.\nDấu hiệu nhận biết: trang chủ giống như \"cửa chính\" của một ngôi nhà.\nCách nghĩ: khi con gõ địa chỉ website của trường, trang nào hiện ra trước tiên? Từ trang đó con đi tới các trang khác bằng gì?\nTự kiểm tra: chữ \"chủ\" ở đây là \"chính\", không có nghĩa là chỉ người chủ mới được xem."
     },
     {
@@ -2177,6 +2219,7 @@
       "Máy tính bỏ túi (Calculator)"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Tìm phần mềm dùng để xem trang web.\nDấu hiệu nhận biết: trình duyệt có thanh địa chỉ để gõ địa chỉ trang web.\nCách nghĩ: khi muốn vào mạng xem tin tức, con mở phần mềm nào trên máy?\nTự kiểm tra: phần mềm vẽ có thanh để gõ địa chỉ trang web không? Loại lựa chọn đó."
     },
     {
@@ -2189,6 +2232,7 @@
       "Wide Window Web"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Tên tiếng Anh đầy đủ của WWW.\nDấu hiệu nhận biết: tiếng Việt gọi WWW là \"mạng thông tin toàn cầu\" – tức là mạng lưới trải rộng khắp thế giới.\nCách nghĩ: con nhớ lại các từ tiếng Anh: \"thế giới\" là gì? \"rộng\" là gì? Chữ \"web\" trong \"website\" nghĩa là mạng lưới. Ghép lại theo thứ tự nào cho đúng nghĩa?\nTự kiểm tra: đọc kĩ từng từ trong lựa chọn của con: nghĩa ghép lại có thành \"mạng lưới rộng khắp thế giới\" không?"
     },
     {
@@ -2201,6 +2245,7 @@
       "Màn hình khoá điện thoại"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Chỗ gõ địa chỉ trang web.\nDấu hiệu nhận biết: muốn xem trang web phải dùng phần mềm trình duyệt.\nCách nghĩ: trong cửa sổ trình duyệt, ở phía trên cùng có một ô dài để gõ. Ô đó tên là gì?\nTự kiểm tra: Paint là phần mềm vẽ – gõ địa chỉ vào đó có mở được trang web không?"
     },
     {
@@ -2213,6 +2258,7 @@
       "WWW không cần Internet"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Quan hệ giữa Internet và WWW.\nDấu hiệu nhận biết: nhớ ví dụ \"đường giao thông\" và \"các cửa hàng mở dọc đường\".\nCách nghĩ: cái nào giống con đường (hạ tầng kết nối), cái nào giống cửa hàng (thông tin đặt trên đó)? Cửa hàng cần đường hay đường cần cửa hàng?\nTự kiểm tra: ngoài web, Internet còn có thư điện tử, trò chuyện trực tuyến – vậy Internet và WWW có thể là một không?"
     },
     {
@@ -2237,6 +2283,7 @@
       "Diệt virus"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Công dụng của trình duyệt web.\nDấu hiệu nhận biết: \"duyệt\" nghĩa là xem qua, đi qua từng trang.\nCách nghĩ: Chrome, Cốc Cốc là trình duyệt – con thường dùng chúng để làm gì?\nTự kiểm tra: vẽ tranh là việc của Paint – đó là một phần mềm khác."
     },
     {
@@ -2249,6 +2296,7 @@
       "Cốc Cốc"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Trình duyệt \"made in Việt Nam\".\nDấu hiệu nhận biết: tên trình duyệt nghe thuần Việt.\nCách nghĩ: đọc to từng cái tên – tên nào là tiếng Việt, tên nào là tiếng Anh?\nTự kiểm tra: trình duyệt con chọn có biểu tượng và tên gọi quen thuộc với người Việt không?"
     },
     {
@@ -2297,6 +2345,7 @@
       "Một trình duyệt web"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Khái niệm WWW.\nDấu hiệu nhận biết: \"mạng thông tin\" -> rất nhiều nguồn thông tin nối với nhau.\nCách nghĩ: nhớ ví dụ \"đường giao thông\" (Internet) và \"các cửa hàng mở dọc đường\". WWW ứng với phần nào trong ví dụ? Các \"cửa hàng\" ấy được nối với nhau bằng gì?\nTự kiểm tra: một chiếc máy hay một sợi cáp có thể chứa hết thông tin toàn cầu không?"
     },
     {
@@ -2309,6 +2358,7 @@
       "Thanh tác vụ"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Tên của các ô chứa từng trang web trong trình duyệt.\nDấu hiệu nhận biết: nằm ở phía trên cùng cửa sổ trình duyệt, giống những tờ phân trang trong sổ.\nCách nghĩ: khi mở trang mới bằng dấu \"+\" trên trình duyệt, một ô nhỏ mới xuất hiện phía trên. Ô đó gọi là gì?\nTự kiểm tra: thư mục dùng để chứa tệp trên máy, không phải để chứa trang web đang xem."
     },
     {
@@ -2357,6 +2407,7 @@
       "In trang web"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Công dụng của nút có mũi tên quay vòng.\nDấu hiệu nhận biết: mũi tên vòng tròn gợi ý làm lại một lần nữa.\nCách nghĩ: khi trang web hiển thị bị lỗi hoặc chưa cập nhật, con bấm nút này để trình duyệt làm gì với trang đang xem?\nTự kiểm tra: nút quay về trang trước có hình mũi tên chỉ sang trái, không phải hình vòng tròn."
     },
     {
@@ -2369,6 +2420,7 @@
       "Đọc trang web bách khoa"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Tìm dịch vụ chạy trên Internet nhưng không phải là xem trang web.\nDấu hiệu nhận biết: nhớ câu trong bài: \"Ngoài WWW, Internet còn có các dịch vụ khác...\".\nCách nghĩ: WWW là hệ thống các website. Với mỗi lựa chọn, tự hỏi: việc này có phải là mở và xem một trang web không?\nTự kiểm tra: dịch vụ con chọn có còn hoạt động theo cách riêng của nó, không cần đọc trang web của ai không?"
     },
     {
@@ -2417,6 +2469,7 @@
       "Biểu tượng loa"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Chỗ hiển thị địa chỉ trang đang xem.\nDấu hiệu nhận biết: chỗ con gõ địa chỉ cũng là chỗ hiện địa chỉ.\nCách nghĩ: phía trên cửa sổ trình duyệt có một ô dài chứa dòng chữ bắt đầu bằng https://... Ô đó tên gì?\nTự kiểm tra: thanh cuộn dùng để kéo trang lên xuống, không chứa địa chỉ."
     },
     {
@@ -2513,6 +2566,7 @@
       "Một phần mềm vẽ tranh"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Định nghĩa máy tìm kiếm.\nDấu hiệu nhận biết: dù gọi là \"máy\" nhưng con mở nó bằng trình duyệt, gõ địa chỉ như google.com.\nCách nghĩ: con truy cập google.com giống như truy cập một trang web hay giống như bật một chiếc máy thật? Con dùng nó để làm gì?\nTự kiểm tra: máy tìm kiếm có phải là một thiết bị phần cứng con cầm được, cắm dây được không?"
     },
     {
@@ -2525,6 +2579,7 @@
       "Windows"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Tên một máy tìm kiếm.\nDấu hiệu nhận biết: máy tìm kiếm có một ô để gõ từ khoá và trả về danh sách trang web.\nCách nghĩ: khi muốn tra cứu \"thủ đô của Nhật Bản\" trên mạng, con thường vào trang nào?\nTự kiểm tra: phần mềm soạn thảo và phần mềm vẽ có tìm được trang web trên Internet không?"
     },
     {
@@ -2537,6 +2592,7 @@
       "Tên của trình duyệt"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Nghĩa của \"từ khoá\" trong tìm kiếm.\nDấu hiệu nhận biết: \"khoá\" ở đây là then chốt, quan trọng nhất – không phải ổ khoá.\nCách nghĩ: khi con gõ vào ô tìm kiếm, con gõ những từ nói về điều gì?\nTự kiểm tra: mật khẩu là để bảo vệ, không phải để tìm thông tin – đừng nhầm."
     },
     {
@@ -2561,6 +2617,7 @@
       "Gõ cụm từ hai lần"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Mẹo tìm chính xác một cụm từ.\nDấu hiệu nhận biết: nhớ mẹo trong phần \"Từ khoá tìm kiếm\".\nCách nghĩ: nhớ ví dụ \"Hồ Hoàn Kiếm\" trong bài: cụm từ đó được viết như thế nào để kết quả chứa đúng nguyên cụm?\nTự kiểm tra: máy tìm kiếm thường không phân biệt chữ hoa, chữ thường – vậy viết hoa có giúp giữ nguyên cụm từ không?"
     },
     {
@@ -2573,6 +2630,7 @@
       "Phím Caps Lock"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Phím dùng để \"ra lệnh\" tìm kiếm.\nDấu hiệu nhận biết: phím này cũng dùng khi gõ xong địa chỉ trang web.\nCách nghĩ: khi gõ xong địa chỉ trang web, con nhấn phím nào để trình duyệt đi tới trang? Ô tìm kiếm cũng dùng phím đó.\nTự kiểm tra: Delete dùng để xoá – xoá thì không ra lệnh tìm kiếm được."
     },
     {
@@ -2585,6 +2643,7 @@
       "Một bức ảnh duy nhất"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Hình thức trang kết quả tìm kiếm.\nDấu hiệu nhận biết: kết quả có thể có rất nhiều trang web liên quan.\nCách nghĩ: nhớ lại lần con tìm \"cách trồng cà chua\": màn hình hiện ra một trang hay nhiều dòng kết quả xếp dưới nhau? Mỗi dòng gồm những gì?\nTự kiểm tra: kết quả có tự động trở thành một tệp Word trong máy con không?"
     },
     {
@@ -2669,6 +2728,7 @@
       "moet.gov.vn"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Địa chỉ trang của máy tìm kiếm Cốc Cốc.\nDấu hiệu nhận biết: địa chỉ của một máy tìm kiếm thường giống tên của nó.\nCách nghĩ: với mỗi địa chỉ, tự hỏi: đây là trang của ai? Trang nào mang tên của Cốc Cốc?\nTự kiểm tra: moet.gov.vn là trang của một cơ quan nhà nước, không phải máy tìm kiếm."
     },
     {
@@ -2729,6 +2789,7 @@
       "Chiếc chìa khoá bị mất"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Những loại thông tin khác máy tìm kiếm tìm được.\nDấu hiệu nhận biết: máy tìm kiếm chỉ tìm được những gì có trên Internet.\nCách nghĩ: phía trên trang kết quả có những mục nào ngoài \"Tất cả\"? Những thứ đó có nằm trên mạng không?\nTự kiểm tra: ở trang kết quả, các mục phía trên (Tất cả, ...) cho biết máy tìm kiếm tìm được những loại nào – lựa chọn của con có khớp với các mục đó không?"
     },
     {
@@ -2789,6 +2850,7 @@
       "Chỉ có hình ảnh"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Tác dụng của dấu ngoặc kép trong từ khoá.\nDấu hiệu nhận biết: nhớ mẹo tìm kiếm chính xác đã học.\nCách nghĩ: dấu ngoặc kép báo cho máy tìm kiếm phải giữ cụm từ như thế nào – tách rời từng chữ hay giữ nguyên cả cụm?\nTự kiểm tra: dấu ngoặc kép không làm máy bỏ đi các chữ con đã gõ."
     },
     {
@@ -2813,6 +2875,7 @@
       "Hiển thị giờ"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Công dụng của ô tìm kiếm.\nDấu hiệu nhận biết: ô dài ở giữa trang google.com.\nCách nghĩ: ở bước 2 của các bước tìm kiếm, con gõ cái gì vào ô đó?\nTự kiểm tra: không bao giờ nên gõ mật khẩu vào nơi không phải ô đăng nhập."
     },
     {
@@ -2926,6 +2989,7 @@
       "Một trình duyệt web"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Khái niệm thư điện tử.\nDấu hiệu nhận biết: chữ \"điện tử\" cho biết thư không đi bằng giấy.\nCách nghĩ: thư điện tử đi từ máy người gửi tới máy người nhận qua con đường nào?\nTự kiểm tra: trình duyệt là phần mềm để xem trang web – đừng nhầm với dịch vụ gửi thư."
     },
     {
@@ -2950,6 +3014,7 @@
       "Chủ đề thư"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Gọi tên phần đứng sau @.\nDấu hiệu nhận biết: địa chỉ thư gồm hai phần ngăn cách bởi @.\nCách nghĩ: phần đứng trước @ là của riêng người dùng. Phần đứng sau @ là tên của nhà cung cấp dịch vụ – gọi là gì?\nTự kiểm tra: mật khẩu không bao giờ được viết công khai trong địa chỉ thư."
     },
     {
@@ -2962,6 +3027,7 @@
       "thăng"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Cách đọc kí hiệu @ trong tiếng Việt.\nDấu hiệu nhận biết: tên gọi tiếng Việt của @ dựa vào hình dáng của nó: bên trong là một chữ cái, bên ngoài là một nét bao quanh.\nCách nghĩ: con nhìn kĩ hình @: chữ cái bên trong là chữ gì? Nét bao bên ngoài thẳng hay cong? Ghép lại thành tên gọi.\nTự kiểm tra: \"chấm\" là cách đọc dấu \".\" trong địa chỉ – không phải kí hiệu @."
     },
     {
@@ -2974,6 +3040,7 @@
       "Không cần tài khoản"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Điểm mạnh của thư điện tử.\nDấu hiệu nhận biết: nhớ danh sách ưu điểm và nhược điểm trong bài.\nCách nghĩ: so với thư gửi bưu điện, thư điện tử tới nơi nhanh hay chậm? Muốn gửi cho cả lớp có phải viết 40 lá thư không?\nTự kiểm tra: nhớ phần nhược điểm: thư điện tử có cần Internet không? Loại lựa chọn nói ngược điều đó."
     },
     {
@@ -2986,6 +3053,7 @@
       "Chỉ gửi được cho một người"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Điểm yếu, rủi ro của thư điện tử.\nDấu hiệu nhận biết: nhược điểm là điều có thể gây phiền hoặc gây hại.\nCách nghĩ: nhược điểm là điều có thể gây phiền hoặc gây hại khi dùng thư. Với mỗi lựa chọn, tự hỏi: điều này có thật sự xảy ra khi dùng thư điện tử không?\nTự kiểm tra: thư điện tử gửi đi mất bao lâu? Loại lựa chọn nói sai về tốc độ."
     },
     {
@@ -2998,6 +3066,7 @@
       "Tên tệp đính kèm"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Ô \"Đến\" chứa thông tin gì.\nDấu hiệu nhận biết: \"Đến\" -> thư sẽ đi tới ai?\nCách nghĩ: giống như ghi ngoài phong bì thư giấy: chỗ nào ghi nơi thư cần tới? Trong thư điện tử, nơi thư tới được ghi bằng gì?\nTự kiểm tra: mật khẩu tuyệt đối không bao giờ điền vào ô soạn thư."
     },
     {
@@ -3034,6 +3103,7 @@
       "Mũi tên quay lại"
      ],
      "answer": 1,
+     "recall": true,
      "hint": "Đề hỏi gì? Biểu tượng dùng để đính kèm tệp.\nDấu hiệu nhận biết: \"đính kèm\" giống như kẹp thêm giấy vào thư.\nCách nghĩ: ngoài đời, muốn kẹp một tấm ảnh vào lá thư giấy, con dùng vật gì? Biểu tượng trên máy được vẽ giống vật đó.\nTự kiểm tra: thùng rác là để xoá – xoá thì không gửi kèm được."
     },
     {
@@ -3046,6 +3116,7 @@
       "Thùng rác"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Nơi chứa thư nhận được.\nDấu hiệu nhận biết: thư từ người khác \"đi đến\" hộp thư của con.\nCách nghĩ: tên của mỗi mục cho biết thư trong đó từ đâu tới hoặc đang ở trạng thái nào. Thư người khác gửi cho con thì \"đi\" theo hướng nào?\nTự kiểm tra: Thùng rác chỉ chứa thư đã bị xoá."
     },
     {
@@ -3094,6 +3165,7 @@
       "Mỗi địa chỉ thư điện tử là duy nhất"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Đặc điểm đúng của địa chỉ thư.\nDấu hiệu nhận biết: nhớ phần \"Địa chỉ thư điện tử\" trong bài.\nCách nghĩ: nếu hai người cùng một địa chỉ, khi có thư gửi tới, máy biết đưa thư cho ai? Giống như hai nhà cùng một số nhà trên một con phố.\nTự kiểm tra: nhìn lại các địa chỉ hợp lệ trong bài: có địa chỉ nào có dấu cách không?"
     },
     {
@@ -3106,6 +3178,7 @@
       "Một con tem"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Điều kiện đầu tiên để dùng thư điện tử.\nDấu hiệu nhận biết: muốn đăng nhập phải có tên đăng nhập và mật khẩu.\nCách nghĩ: tên đăng nhập và mật khẩu thuộc về cái gì mà con phải đăng kí ở Gmail, Outlook?\nTự kiểm tra: thư điện tử có cần dán tem như thư giấy không?"
     },
     {
@@ -3166,6 +3239,7 @@
       "Thư đã gửi"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Nơi lưu thư đang viết dở.\nDấu hiệu nhận biết: \"viết dở\" – giống như bản viết thử trên giấy trước khi chép sạch.\nCách nghĩ: trong giờ Văn, bài viết thử trước khi chép vào vở gọi là bản gì? Mục trong hộp thư có tên tương tự.\nTự kiểm tra: thư chưa gửi thì không thể nằm ở mục \"đã gửi\"."
     },
     {
@@ -3202,6 +3276,7 @@
       "Cho người nhận biết ngắn gọn thư nói về việc gì"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Tác dụng của ô Chủ đề.\nDấu hiệu nhận biết: chủ đề hiện ra trong danh sách thư ở Hộp thư đến của người nhận.\nCách nghĩ: khi cô nhận 50 thư, cô nhìn vào đâu để biết nhanh mỗi thư về việc gì mà chưa cần mở?\nTự kiểm tra: địa chỉ người nhận được ghi ở ô \"Đến\" – một ô khác."
     },
     {
@@ -3214,6 +3289,7 @@
       "Hộp thư đến chính"
      ],
      "answer": 0,
+     "recall": true,
      "hint": "Đề hỏi gì? Nơi chứa thư không mong muốn.\nDấu hiệu nhận biết: thư quảng cáo, thư lạ thường vô ích, có khi nguy hiểm.\nCách nghĩ: thứ không có ích, không mong muốn thường được ví như gì? Hộp thư có một mục mang tên đó.\nTự kiểm tra: thư nháp là thư của chính con viết dở – không phải thư từ người khác."
     },
     {
@@ -3226,6 +3302,7 @@
       "Thiết bị có kết nối Internet và tài khoản thư"
      ],
      "answer": 3,
+     "recall": true,
      "hint": "Đề hỏi gì? Những gì cần có để gửi thư điện tử.\nDấu hiệu nhận biết: thư điện tử là dịch vụ chạy trên Internet và cần đăng nhập.\nCách nghĩ: nếu mất mạng thì thư có đi được không? Nếu không có tài khoản thì con đăng nhập vào đâu để soạn thư?\nTự kiểm tra: thư điện tử gửi tới địa chỉ thư, không phải tới số nhà của người nhận."
     },
     {
@@ -3262,6 +3339,7 @@
       "Không đính kèm được tệp nào"
      ],
      "answer": 2,
+     "recall": true,
      "hint": "Đề hỏi gì? Loại tệp đính kèm được.\nDấu hiệu nhận biết: nhớ phần ưu điểm: thư điện tử đính kèm được tệp.\nCách nghĩ: cô có thể gửi bài tập dạng văn bản; bạn có thể gửi ảnh dã ngoại, gửi đoạn ghi âm không? Vậy đính kèm được một loại hay nhiều loại?\nTự kiểm tra: tìm hai ví dụ tệp khác loại từng được gửi qua thư – lựa chọn của con có bao gồm cả hai không?"
     },
     {

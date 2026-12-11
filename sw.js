@@ -1,12 +1,12 @@
 // Service worker: network-first cho mọi thứ (luôn lấy bản mới khi có mạng, không cần đổi version
 // mỗi lần cập nhật), tự dùng bản đã lưu khi mất mạng hoặc mạng quá chậm.
-const CACHE = 'hoctap-v8';
+const CACHE = 'hoctap-v9';
 const NETWORK_TIMEOUT_MS = 4000;
 const SCOPE = new URL(self.registration.scope);
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'config.json', 'css/app.css',
   'js/main.js', 'js/router.js', 'js/dom.js', 'js/data.js', 'js/rng.js', 'js/quiz-engine.js',
-  'js/storage.js', 'js/mailer.js', 'js/views/lesson.js', 'js/views/quiz.js', 'js/views/figure.js', 'js/views/writing.js',
+  'js/storage.js', 'js/mailer.js', 'js/views/lesson.js', 'js/views/quiz.js', 'js/views/figure.js', 'js/views/writing.js', 'js/views/video.js',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'data/catalog.json',
 ];
 

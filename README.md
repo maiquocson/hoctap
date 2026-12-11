@@ -6,8 +6,8 @@ Tài liệu này hướng dẫn đưa ứng dụng lên mạng, cài đặt gử
 
 **Bé Học Giỏi** là ứng dụng web chạy trên trình duyệt (điện thoại hoặc máy tính) để ôn bài và làm bài tập:
 
-- **Lớp 3** (bé Tuấn Minh): Tiếng Việt, Toán, Tiếng Anh, Tin học.
-- **Lớp 6** (bé Nhật Minh): Ngữ văn, Toán, Tiếng Anh, Tin học.
+- **Lớp 3** (bé Tuấn Minh): Tiếng Việt, Toán, Tiếng Anh, Tin học, Công nghệ.
+- **Lớp 6** (bé Nhật Minh): Ngữ văn, Toán, Tiếng Anh, Tin học, Khoa học tự nhiên, Lịch sử và Địa lí.
 - **Tập làm văn** (Ngữ văn 6, trong trang Ôn tập): các dạng đề hay ra thi, dàn ý 3 phần và bài văn mẫu.
   Dữ liệu ở `data/lop6/tiengviet_hk1_tlv.json`, khai báo bằng khoá `"writing"` của học kỳ trong `data/catalog.json`.
 - **Học kỳ 1** đã có nội dung. **Học kỳ 2** đã có sẵn chỗ, đang chờ thêm bài.
@@ -284,6 +284,21 @@ Câu hỏi (hoặc mục lý thuyết) có thể có thêm trường `"figure"` 
 ```
 
 Các loại khác: chia nhóm (`groups`), sơ đồ đoạn thẳng (`bar`), hình học (`shape`), đồng hồ (`clock`), phân số (`fraction`), tia số (`numberline`). Chi tiết và ví dụ trong `docs/FIGURES.md`. Đại lượng cần tìm luôn ghi `"?"` để hình không lộ đáp án.
+
+### Video YouTube cho bài học
+
+Trong file bài học, thêm khoá `videos` (không bắt buộc) vào bài:
+
+```json
+"videos": [
+  { "id": "jCmC90pZ1Rw", "title": "Tên video", "channel": "Tên kênh", "note": "Ghi chú (tuỳ chọn)" }
+]
+```
+
+- `id` là 11 ký tự sau `watch?v=` trong link YouTube.
+- Video hiện trong tab Lý thuyết, chỉ tải khi bé bấm **▶ Xem** (phát bằng youtube-nocookie).
+- Nên mở thử trước: phim dựng bằng AI có thể sai chi tiết, hãy ghi rõ trong `note`.
+- Gắn hàng loạt từ file ứng viên: `node tools/attach-videos.mjs data/_parts/<môn> data/_videos/candidates.json <khoá môn> "t1=0,t2=1+2"` rồi chạy lại `merge-parts`.
 
 ## 6. Đổi tên học sinh
 

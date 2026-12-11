@@ -13,6 +13,7 @@ import { getBest, getLastGrade, setLastGrade, getRound, saveRound } from './stor
 import { theoryBlock } from './views/lesson.js';
 import { quizView } from './views/quiz.js';
 import { writingView } from './views/writing.js';
+import { videoBlock } from './views/video.js';
 
 const app = document.getElementById('app');
 const titleEl = document.getElementById('page-title');
@@ -151,11 +152,13 @@ function lessonPage(catalog, ctx, state) {
   ];
   if (mode === 'lt') {
     body.push(theoryBlock(lesson.theory));
+    body.push(videoBlock(lesson.videos));
     body.push(el('a', { class: 'btn btn-wide', href: toHash({ ...base, m: 'bt' }) }, ['✏️ Làm bài tập bài này']));
   } else {
     body.push(freshQuiz(catalog, ctx, { isExam: false, lesson }));
   }
-  return { title: `Bài ${index + 1}. ${lesson.title}`, back: toHash({ g: grade.id, s: subject.id, k: semester.id }), body };
+  const numbered = /^(Bài\s+\d|Sử\s+–|Địa\s+–)/u.test(lesson.title); // tiêu đề đã có số bài thì không thêm nữa
+  return { title: numbered ? lesson.title : `Bài ${index + 1}. ${lesson.title}`, back: toHash({ g: grade.id, s: subject.id, k: semester.id }), body };
 }
 
 function examTabs(ctx, mode) {
@@ -232,14 +235,13 @@ async function render(state) {
   }
 }
 
+// Có bản mới (sw.js đổi) thì tải lại trang ở lần chuyển trang kế tiếp — không cắt ngang khi bé đang làm bài.
+// Quay lại app (mở lại từ màn hình chính) thì kiểm tra bản mới.
+let updateReady = false;
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-  // Có bản mới (sw.js đổi) thì tự tải lại trang 1 lần; quay lại app (mở lại từ màn hình chính) thì kiểm tra bản mới.
   const hadController = Boolean(navigator.serviceWorker.controller);
-  let reloaded = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
-    if (!hadController || reloaded) return;
-    reloaded = true;
-    location.reload();
+    if (hadController) updateReady = true;
   });
   window.addEventListener('load', () => {
     navigator.serviceWorker.register('sw.js')
@@ -253,6 +255,11 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
 }
 
 startRouter((state) => {
+  if (updateReady) {
+    updateReady = false;
+    location.reload(); // hash mới đã nằm trên URL nên tải lại đúng trang bé vừa chọn
+    return;
+  }
   render(state);
   window.scrollTo({ top: 0 });
 });

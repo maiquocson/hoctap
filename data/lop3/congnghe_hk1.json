@@ -1,0 +1,2606 @@
+{
+ "title": "Công nghệ lớp 3 – Học kỳ 1",
+ "lessons": [
+  {
+   "id": "t1",
+   "title": "Bài 1. Tự nhiên và công nghệ",
+   "theory": {
+    "intro": "Bài 1 giúp con phân biệt những thứ có sẵn trong tự nhiên với những sản phẩm do con người làm ra (sản phẩm công nghệ), biết sản phẩm công nghệ giúp ích gì cho cuộc sống và cách giữ gìn chúng trong gia đình.",
+    "sections": [
+     {
+      "heading": "1. Đối tượng tự nhiên",
+      "content": "Đối tượng tự nhiên là những thứ có sẵn trong thiên nhiên, không do con người làm ra.\nVí dụ: mặt trời, mặt trăng, bầu trời, núi, sông, biển, đất, đá, gió, mưa, cây cối, con vật.\nCon tự hỏi: “Thứ này có cần ai chế tạo, lắp ráp không?” Nếu không cần thì đó là đối tượng tự nhiên.",
+      "examples": [
+       "Cây bàng trong sân trường tự mọc lên, lớn lên → đối tượng tự nhiên.",
+       "Con sông chảy qua làng có từ rất lâu, không ai làm ra → đối tượng tự nhiên."
+      ]
+     },
+     {
+      "heading": "2. Sản phẩm công nghệ",
+      "content": "Sản phẩm công nghệ là những đồ vật do con người làm ra để phục vụ cuộc sống.\nVí dụ: quạt điện, đèn học, ti vi, tủ lạnh, nồi cơm điện, máy giặt, xe đạp, xe máy, điện thoại, máy tính.\nCó sản phẩm công nghệ dùng điện (quạt, ti vi), cũng có sản phẩm không dùng điện (xe đạp, cái kéo) nhưng vẫn do con người làm ra.\nCon người thường dùng những thứ có trong tự nhiên làm nguyên liệu: gỗ của cây làm bàn ghế, cát làm thuỷ tinh, quặng sắt làm dao, nồi.",
+      "examples": [
+       "Chiếc xe đạp do nhà máy làm ra → sản phẩm công nghệ (dù không dùng điện).",
+       "Con mèo nhà em nuôi vẫn là đối tượng tự nhiên, vì không ai chế tạo ra nó."
+      ]
+     },
+     {
+      "heading": "3. Sản phẩm công nghệ giúp ích gì cho em?",
+      "content": "Mỗi sản phẩm công nghệ có một công việc riêng:\n- Quạt điện: làm mát.\n- Đèn học: chiếu sáng khi học bài.\n- Tủ lạnh: giữ thức ăn tươi lâu.\n- Nồi cơm điện, bếp: nấu chín thức ăn.\n- Máy giặt: giặt sạch quần áo.\n- Ti vi, máy thu thanh, điện thoại: giúp nhận tin tức, học tập, giải trí.\n- Xe đạp, xe máy, ô tô: giúp đi lại nhanh.\nNhờ đó cuộc sống thuận tiện, thoải mái hơn. Nhưng nếu dùng sai cách, sản phẩm công nghệ có thể gây nguy hiểm (điện giật, bỏng, đứt tay).",
+      "examples": [
+       "Trời nóng → bật quạt điện cho mát.",
+       "Mẹ đi chợ về → cất thịt cá vào tủ lạnh để không bị ôi thiu."
+      ]
+     },
+     {
+      "heading": "4. Giữ gìn sản phẩm công nghệ trong gia đình",
+      "content": "Để đồ dùng bền, dùng được lâu và an toàn, con cần:\n- Dùng đúng cách, đúng hướng dẫn của bố mẹ.\n- Lau chùi sạch sẽ (đồ dùng điện phải tắt và rút điện trước khi lau).\n- Cất gọn đúng chỗ, không ném, không làm rơi vỡ.\n- Tắt đồ dùng điện khi không dùng để tiết kiệm điện.\n- Khi đồ dùng bị hỏng: không tự sửa, báo người lớn.",
+      "examples": [
+       "Xem xong ti vi → tắt ti vi, cất điều khiển vào đúng chỗ.",
+       "Thấy dây điện bị hở → không chạm vào, báo ngay bố mẹ."
+      ]
+     }
+    ],
+    "memorize": [
+     "Đối tượng tự nhiên: có sẵn trong thiên nhiên, không do con người làm ra.",
+     "Sản phẩm công nghệ: do con người làm ra để phục vụ cuộc sống.",
+     "Xe đạp không dùng điện nhưng vẫn là sản phẩm công nghệ; con mèo được nuôi trong nhà vẫn là đối tượng tự nhiên.",
+     "Sản phẩm công nghệ giúp cuộc sống thuận tiện hơn, nhưng dùng sai có thể gây nguy hiểm.",
+     "Giữ gìn đồ dùng: dùng đúng cách, lau sạch, cất gọn, tắt khi không dùng, hỏng thì báo người lớn."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t1-q1",
+     "q": "Vật nào sau đây là đối tượng tự nhiên?",
+     "options": [
+      "Chiếc quạt điện",
+      "Chiếc xe đạp",
+      "Cây bàng trong sân trường",
+      "Chiếc đèn học"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm thứ có sẵn trong thiên nhiên.\nDấu hiệu nhận biết: “đối tượng tự nhiên” là thứ không do con người làm ra.\nCách nghĩ: Với mỗi vật, con hỏi: “Thứ này có phải do nhà máy, người thợ làm ra không?” Ví dụ: con sông có từ trước khi có con người.\nTự kiểm tra: Thứ con chọn vẫn có thể có ngay cả khi không ai chế tạo."
+    },
+    {
+     "id": "t1-q2",
+     "q": "Vật nào sau đây là sản phẩm công nghệ?",
+     "options": [
+      "Chiếc nồi cơm điện",
+      "Con mèo",
+      "Dòng sông",
+      "Ngọn núi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm vật do con người làm ra.\nDấu hiệu nhận biết: Sản phẩm công nghệ được con người chế tạo để phục vụ cuộc sống.\nCách nghĩ: Với mỗi vật, hỏi: “Vật này có phải do người thợ, nhà máy làm ra không, hay nó tự sinh ra, tự có?”\nTự kiểm tra: Con vật tự sinh ra, lớn lên, không ai lắp ráp ra nó."
+    },
+    {
+     "id": "t1-q3",
+     "q": "Nhóm nào dưới đây gồm toàn đối tượng tự nhiên?",
+     "options": [
+      "Mặt trời, ti vi, con cá",
+      "Mặt trời, biển, con cá",
+      "Biển, xe máy, cây lúa",
+      "Tủ lạnh, núi, con gà"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm nhóm mà mọi thứ trong nhóm đều có sẵn trong thiên nhiên.\nDấu hiệu nhận biết: Chữ “toàn” → chỉ cần một thứ do người làm ra là cả nhóm sai.\nCách nghĩ: Xét từng thứ trong mỗi nhóm, đánh dấu thứ nào phải do người chế tạo.\nTự kiểm tra: Đọc lại nhóm con chọn, hỏi từng thứ một: “Có cần nhà máy làm ra không?”"
+    },
+    {
+     "id": "t1-q4",
+     "q": "Nhóm nào dưới đây gồm toàn sản phẩm công nghệ?",
+     "options": [
+      "Xe đạp, con trâu, điện thoại",
+      "Xe đạp, máy giặt, điện thoại",
+      "Máy giặt, cây cau, ti vi",
+      "Quạt điện, cầu vồng, bàn là"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm nhóm mà mọi thứ đều do con người làm ra.\nDấu hiệu nhận biết: Chữ “toàn” → nhóm đúng không được lẫn thứ nào có sẵn trong thiên nhiên.\nCách nghĩ: Với mỗi nhóm, tìm xem có thứ nào tự sinh ra, tự mọc hoặc tự xuất hiện không.\nTự kiểm tra: Đọc lại từng thứ trong nhóm con chọn: thứ nào cũng phải có người làm ra."
+    },
+    {
+     "id": "t1-q5",
+     "q": "Chiếc quạt điện được gọi là sản phẩm công nghệ vì:",
+     "options": [
+      "Nó có sẵn trong tự nhiên",
+      "Nó do con người làm ra để phục vụ cuộc sống",
+      "Nó tự mọc lên như cây cối",
+      "Nó có từ trước khi có con người"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tìm lí do quạt điện thuộc nhóm sản phẩm công nghệ.\nDấu hiệu nhận biết: Nhớ lại điều khác nhau giữa đồ dùng trong nhà với cây cối, sông núi.\nCách nghĩ: Chiếc quạt nhà con từ đâu mà có? Có ai thiết kế, lắp ráp nó không?\nTự kiểm tra: Lí do con chọn phải đúng cho cả những đồ dùng khác như ti vi, tủ lạnh."
+    },
+    {
+     "id": "t1-q6",
+     "q": "Sản phẩm công nghệ nào giúp giữ thức ăn tươi lâu?",
+     "options": [
+      "Quạt điện",
+      "Đèn học",
+      "Tủ lạnh",
+      "Máy thu thanh"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đồ dùng nào giữ cho thức ăn không bị ôi thiu.\nDấu hiệu nhận biết: Thức ăn để ngoài lâu, nhất là trời nóng, rất dễ bị hỏng.\nCách nghĩ: Mỗi đồ dùng trong nhà có một việc riêng: làm mát người, chiếu sáng, nghe tin tức, cất giữ đồ ăn... Việc giữ thức ăn là của đồ dùng nào?\nTự kiểm tra: Nhớ lại xem sau khi đi chợ về, mẹ thường cất thịt, cá vào đâu."
+    },
+    {
+     "id": "t1-q7",
+     "q": "Sản phẩm công nghệ nào giúp gia đình em giặt quần áo nhanh, đỡ vất vả?",
+     "options": [
+      "Máy thu hình",
+      "Nồi cơm điện",
+      "Máy giặt",
+      "Bàn là"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đồ dùng nào làm thay việc giặt giũ.\nDấu hiệu nhận biết: Mỗi đồ dùng trong nhà có một việc riêng: nấu cơm, xem tin tức, làm phẳng quần áo, làm sạch quần áo...\nCách nghĩ: Quần áo bẩn ở nhà con được làm sạch bằng gì, ngoài cách giặt bằng tay?\nTự kiểm tra: Phân biệt việc làm sạch quần áo với việc làm phẳng quần áo sau khi phơi khô."
+    },
+    {
+     "id": "t1-q8",
+     "q": "Trời nóng bức, em muốn phòng học mát hơn. Em có thể dùng sản phẩm công nghệ nào?",
+     "options": [
+      "Đèn học",
+      "Máy thu thanh",
+      "Nồi cơm điện",
+      "Quạt điện"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đồ dùng nào giúp em bớt nóng.\nDấu hiệu nhận biết: Khi nóng, cơ thể dễ chịu hơn nếu có gió thổi qua.\nCách nghĩ: Trong mùa hè, đồ dùng nào trong nhà được bật nhiều nhất để cả nhà bớt nóng?\nTự kiểm tra: Tưởng tượng bật đồ dùng đó lên giữa trưa hè – con có thấy dễ chịu hơn không?"
+    },
+    {
+     "id": "t1-q9",
+     "q": "Điều nào sau đây là lợi ích của sản phẩm công nghệ?",
+     "options": [
+      "Làm cho cây cối tự mọc nhanh hơn",
+      "Làm cho trời không bao giờ mưa",
+      "Giúp con người không cần học tập nữa",
+      "Giúp cuộc sống con người thuận tiện, thoải mái hơn"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Sản phẩm công nghệ mang lại điều tốt gì.\nDấu hiệu nhận biết: Nhớ lại các đồ dùng trong nhà: đèn, quạt, ti vi... giúp gia đình con những gì mỗi ngày.\nCách nghĩ: Nếu nhà con không có đèn, quạt, tủ lạnh thì gia đình con sẽ gặp những khó khăn gì?\nTự kiểm tra: Lợi ích con chọn phải là điều có thật, xảy ra hằng ngày trong nhà con."
+    },
+    {
+     "id": "t1-q10",
+     "q": "Sản phẩm công nghệ nếu dùng sai cách có thể:",
+     "options": [
+      "Biến thành đối tượng tự nhiên",
+      "Gây nguy hiểm cho con người",
+      "Tự sửa chữa được",
+      "Bền hơn và đẹp hơn"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Chuyện gì có thể xảy ra khi dùng đồ dùng không đúng cách.\nDấu hiệu nhận biết: Đồ dùng điện, đồ dùng nóng cần được dùng theo hướng dẫn.\nCách nghĩ: Nếu cầm vào bàn là đang nóng hay chạm vào dây điện hở thì sao?\nTự kiểm tra: Đồ dùng không thể tự thay đổi thành cây cối hay núi sông."
+    },
+    {
+     "id": "t1-q11",
+     "q": "Việc làm nào giúp giữ gìn sản phẩm công nghệ trong gia đình?",
+     "options": [
+      "Lau ti vi bằng khăn khô sau khi đã tắt máy",
+      "Dùng khăn ướt lau ti vi khi đang bật",
+      "Đóng sầm cửa tủ lạnh thật mạnh",
+      "Để quạt điện chạy cả ngày dù không có ai"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Việc nào giúp đồ dùng sạch, bền.\nDấu hiệu nhận biết: Đồ dùng điện cần được lau sạch, nhưng nước và điện không được gặp nhau.\nCách nghĩ: Với mỗi việc, hỏi: “Làm như vậy đồ dùng có bị hỏng, bị nhanh cũ không?”\nTự kiểm tra: Việc đúng vừa giữ đồ dùng tốt, vừa không làm con gặp nguy hiểm."
+    },
+    {
+     "id": "t1-q12",
+     "q": "Em thấy chiếc quạt bàn bám nhiều bụi. Em nên làm gì?",
+     "options": [
+      "Dội nước vào quạt khi đang chạy",
+      "Nhờ người lớn rút điện rồi cùng lau sạch",
+      "Để kệ, không cần làm gì",
+      "Cho tay vào lồng quạt đang quay để lau"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách xử lí khi quạt bị bẩn.\nDấu hiệu nhận biết: Quạt là đồ dùng điện và có cánh quay rất nhanh.\nCách nghĩ: Với mỗi cách, hỏi: “Làm vậy quạt có sạch lên không? Tay con có tránh xa được điện và cánh quạt không?”\nTự kiểm tra: Tưởng tượng con làm đúng như cách đã chọn: quạt sạch hơn chưa, và con có an toàn từ đầu đến cuối không?"
+    },
+    {
+     "id": "t1-q13",
+     "q": "Bạn Nam mở tủ lạnh rồi để cửa mở rất lâu để chọn đồ. Việc đó:",
+     "options": [
+      "Giúp tủ lạnh lạnh hơn",
+      "Giúp tiết kiệm điện",
+      "Không ảnh hưởng gì đến tủ lạnh",
+      "Làm tốn điện và tủ lạnh nhanh hỏng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Để cửa tủ lạnh mở lâu thì có hại gì.\nDấu hiệu nhận biết: Tủ lạnh phải làm việc liên tục để giữ bên trong luôn mát.\nCách nghĩ: Khi cửa mở, hơi nóng bên ngoài tràn vào. Tủ phải làm việc nhiều hơn hay ít hơn để mát trở lại?\nTự kiểm tra: Nghĩ thử: đang bật điều hoà mà mở toang cửa sổ thì phòng mát nhanh hay chậm?"
+    },
+    {
+     "id": "t1-q14",
+     "q": "Khi không sử dụng đèn, quạt, ti vi, em nên:",
+     "options": [
+      "Tắt đi để tiết kiệm điện",
+      "Để bật suốt cho tiện",
+      "Che lại bằng chăn khi đang bật",
+      "Bật thêm các đồ dùng khác"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách làm đúng khi đồ dùng điện không có ai dùng.\nDấu hiệu nhận biết: Đồ dùng điện chạy thì tốn điện, gia đình phải trả tiền điện.\nCách nghĩ: Không ai xem, không ai ngồi học mà đồ dùng vẫn chạy thì có ích gì không?\nTự kiểm tra: Che đồ dùng đang chạy bằng vải dễ làm nó nóng lên, không an toàn."
+    },
+    {
+     "id": "t1-q15",
+     "q": "Đối tượng tự nhiên nào chiếu sáng cho Trái Đất vào ban ngày?",
+     "options": [
+      "Mặt trăng",
+      "Các vì sao",
+      "Mặt trời",
+      "Bóng đèn điện"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Thứ có sẵn trong tự nhiên chiếu sáng vào ban ngày.\nDấu hiệu nhận biết: Chú ý chữ “ban ngày”.\nCách nghĩ: Lúc con đi học buổi sáng, ngẩng lên trời con thấy gì sáng nhất?\nTự kiểm tra: Thứ con chọn phải không do con người làm ra."
+    },
+    {
+     "id": "t1-q16",
+     "q": "Gió, mưa, sông, núi là:",
+     "options": [
+      "Các sản phẩm công nghệ",
+      "Các đồ dùng điện",
+      "Các đồ chơi do người làm",
+      "Các đối tượng tự nhiên"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Xếp gió, mưa, sông, núi vào nhóm nào.\nDấu hiệu nhận biết: Hãy hỏi: những thứ này có cần người chế tạo không?\nCách nghĩ: Có nhà máy nào làm ra con sông hay ngọn núi không?\nTự kiểm tra: Đồ dùng điện phải cắm điện mới chạy – gió và mưa có cần điện không?"
+    },
+    {
+     "id": "t1-q17",
+     "q": "Con người dựa vào tự nhiên để làm ra sản phẩm công nghệ. Ví dụ nào đúng?",
+     "options": [
+      "Dùng ti vi để trồng cây",
+      "Dùng xe máy để làm ra con sông",
+      "Dùng gỗ của cây để làm bàn ghế",
+      "Dùng điện thoại để tạo ra mưa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ví dụ con người lấy thứ có trong tự nhiên để làm đồ dùng.\nDấu hiệu nhận biết: Thứ ở tự nhiên là nguyên liệu, đồ dùng là kết quả làm ra.\nCách nghĩ: Cái tủ quần áo nhà con làm bằng gì? Thứ đó lấy từ đâu?\nTự kiểm tra: Trong ví dụ đúng, thứ đi trước phải là thứ có sẵn trong tự nhiên, thứ làm ra phải là đồ dùng."
+    },
+    {
+     "id": "t1-q18",
+     "q": "Việc làm nào dưới đây KHÔNG giữ gìn sản phẩm công nghệ?",
+     "options": [
+      "Phủ khăn che bụi cho máy khâu khi không dùng",
+      "Cất điều khiển ti vi vào đúng chỗ",
+      "Lau bụi đèn học sau khi đã tắt đèn",
+      "Dùng bút vẽ lên màn hình ti vi"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm việc làm hại đồ dùng.\nDấu hiệu nhận biết: Chữ “KHÔNG” → con tìm việc sai, ngược với giữ gìn.\nCách nghĩ: Với mỗi việc, hỏi: “Làm vậy đồ dùng sạch, bền hơn hay bị bẩn, bị hỏng?”\nTự kiểm tra: Nếu bố mẹ thấy con làm việc con chọn, bố mẹ sẽ khen hay sẽ nhắc nhở?"
+    },
+    {
+     "id": "t1-q19",
+     "q": "Chiếc xe đạp của em bị tuột xích. Em nên:",
+     "options": [
+      "Vứt xe đi và mua xe mới",
+      "Nhờ bố mẹ hoặc thợ sửa lại",
+      "Cố đạp tiếp thật nhanh",
+      "Lấy búa đập vào xích"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Làm gì khi đồ dùng bị hỏng nhẹ.\nDấu hiệu nhận biết: Xe chỉ bị một lỗi nhỏ, vẫn có thể sửa được.\nCách nghĩ: Khi đồ dùng trục trặc mà con chưa biết sửa, cách nào vừa an toàn vừa giúp xe chạy lại được?\nTự kiểm tra: Cách xử lí đúng không làm xe hỏng thêm."
+    },
+    {
+     "id": "t1-q20",
+     "q": "Thứ nào sau đây KHÔNG phải sản phẩm công nghệ?",
+     "options": [
+      "Cầu vồng",
+      "Máy tính",
+      "Ô tô",
+      "Máy bơm nước"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm thứ không do con người làm ra.\nDấu hiệu nhận biết: Chữ “KHÔNG” → tìm thứ thuộc về tự nhiên.\nCách nghĩ: Với mỗi thứ, hỏi: “Có nhà máy, người thợ nào làm ra thứ này không?”\nTự kiểm tra: Thứ con chọn có thể xuất hiện mà không cần ai lắp ráp."
+    },
+    {
+     "id": "t1-q21",
+     "q": "Bếp ga, bếp điện giúp con người:",
+     "options": [
+      "Giặt sạch quần áo",
+      "Xem tin tức",
+      "Chiếu sáng khi học bài",
+      "Nấu chín thức ăn"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Công dụng của cái bếp.\nDấu hiệu nhận biết: Bếp tạo ra sức nóng.\nCách nghĩ: Bữa cơm nhà con được chuẩn bị ở đâu? Sức nóng của bếp làm gì với gạo, rau, thịt còn sống?\nTự kiểm tra: Mỗi đồ dùng có việc riêng: xem tin tức là việc của ti vi, không phải của bếp."
+    },
+    {
+     "id": "t1-q22",
+     "q": "Ở công viên, em thấy bầu trời, cây cối, đàn chim và cột đèn đường. Thứ nào là sản phẩm công nghệ?",
+     "options": [
+      "Bầu trời",
+      "Cây cối",
+      "Cột đèn đường",
+      "Đàn chim"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Trong công viên, thứ nào do con người làm ra.\nDấu hiệu nhận biết: Sản phẩm công nghệ được người thợ, nhà máy chế tạo rồi lắp đặt.\nCách nghĩ: Thứ nào phải có người dựng lên thì mới có ở công viên?\nTự kiểm tra: Thứ con chọn khi bị hỏng sẽ cần người đến sửa chữa."
+    },
+    {
+     "id": "t1-q23",
+     "q": "Vì sao chúng ta cần giữ gìn sản phẩm công nghệ trong gia đình?",
+     "options": [
+      "Để đồ dùng bền, dùng được lâu và an toàn",
+      "Để đồ dùng biến thành đồ chơi",
+      "Để không ai được dùng chúng",
+      "Để đồ dùng tự tắt bật được"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lí do phải giữ gìn đồ dùng.\nDấu hiệu nhận biết: Đồ dùng trong nhà được bố mẹ mua bằng tiền công lao động.\nCách nghĩ: Một chiếc quạt được lau chùi, dùng đúng cách và một chiếc bị bỏ mặc – chiếc nào ở với gia đình con nhiều năm hơn?\nTự kiểm tra: Giữ gìn không có nghĩa là cất đi, không cho ai dùng."
+    },
+    {
+     "id": "t1-q24",
+     "q": "Em giúp mẹ cất điều khiển ti vi. Cách làm đúng là:",
+     "options": [
+      "Ném lên giường cho nhanh",
+      "Để vào đúng chỗ quen thuộc, tránh xa nước",
+      "Để cạnh cốc nước trên bàn ăn",
+      "Cho em bé cầm chơi, gặm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cất điều khiển ti vi thế nào cho đúng.\nDấu hiệu nhận biết: Điều khiển là đồ dùng nhỏ, bên trong có pin và mạch điện.\nCách nghĩ: Đồ nhỏ nếu cất lung tung thì lần sau tìm có dễ không? Đồ có mạch điện bị ướt thì sao?\nTự kiểm tra: Ném mạnh đồ dùng có thể làm nó rơi, vỡ."
+    },
+    {
+     "id": "t1-q25",
+     "q": "Bạn Lan nói: “Con mèo là sản phẩm công nghệ vì nhà em nuôi nó.” Theo em, bạn Lan nói:",
+     "options": [
+      "Đúng, vì con mèo sống trong nhà",
+      "Sai, vì con mèo không chạy bằng điện",
+      "Sai, vì con mèo là đối tượng tự nhiên, không do con người chế tạo",
+      "Đúng, vì con người chăm sóc con mèo"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lời bạn Lan đúng hay sai, và vì sao.\nDấu hiệu nhận biết: Con cần xét cả hai phần: đúng hay sai, và lí do có hợp lí không.\nCách nghĩ: Con mèo con sinh ra từ đâu? Có ai lắp ráp nó không?\nTự kiểm tra: Nhớ rằng xe đạp không chạy bằng điện mà vẫn là sản phẩm công nghệ – vậy có dùng điện hay không không phải là lí do."
+    },
+    {
+     "id": "t1-q26",
+     "q": "Máy thu hình, máy thu thanh, điện thoại giúp con người:",
+     "options": [
+      "Nhận được tin tức, thông tin",
+      "Nấu chín thức ăn",
+      "Làm mát căn phòng",
+      "Giữ thức ăn tươi lâu"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Ba đồ dùng này giúp ích gì.\nDấu hiệu nhận biết: Tìm việc mà cả ba đồ dùng cùng làm được.\nCách nghĩ: Buổi tối bố mẹ bật ti vi để làm gì? Ông bà nghe đài để biết điều gì?\nTự kiểm tra: Việc giữ thức ăn tươi là của tủ lạnh, không phải của ba đồ dùng này."
+    },
+    {
+     "id": "t1-q27",
+     "q": "Sản phẩm công nghệ nào giúp con người đi lại nhanh hơn?",
+     "options": [
+      "Máy giặt",
+      "Xe máy",
+      "Ti vi",
+      "Tủ lạnh"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đồ dùng phục vụ việc đi lại.\nDấu hiệu nhận biết: Nghĩ tới cách con đến trường hằng ngày.\nCách nghĩ: Đi bộ thì chậm; bố mẹ thường đưa con đi học bằng gì cho nhanh?\nTự kiểm tra: Tưởng tượng mình dùng đồ dùng đó để đến nhà bà – có làm được không?"
+    },
+    {
+     "id": "t1-q28",
+     "q": "Khi dùng sản phẩm công nghệ, điều quan trọng nhất là:",
+     "options": [
+      "Dùng đúng cách, đúng hướng dẫn để an toàn",
+      "Dùng càng nhiều càng tốt",
+      "Tự tháo ra xem bên trong",
+      "Bật hết các nút cùng lúc"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Khi dùng đồ dùng cần chú ý điều gì nhất.\nDấu hiệu nhận biết: Đồ dùng có thể giúp ích nhưng cũng có thể gây nguy hiểm.\nCách nghĩ: Trước khi con bật quạt, bật ti vi lần đầu, bố mẹ thường dặn con điều gì?\nTự kiểm tra: Tháo đồ dùng điện ra là việc của thợ, không phải của trẻ em."
+    },
+    {
+     "id": "t1-q29",
+     "q": "Cây lúa ngoài đồng là đối tượng tự nhiên. Sản phẩm nào con người làm ra để giúp thu hoạch lúa nhanh hơn?",
+     "options": [
+      "Con trâu",
+      "Cơn mưa",
+      "Đất ruộng",
+      "Máy gặt lúa"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm thứ do người chế tạo, giúp làm ruộng.\nDấu hiệu nhận biết: Đề hỏi sản phẩm công nghệ, tức là do con người làm ra.\nCách nghĩ: Với mỗi thứ, hỏi: “Thứ này có sẵn trong tự nhiên hay do nhà máy làm ra?”\nTự kiểm tra: Mưa rơi xuống ruộng là chuyện tự nhiên, không ai chế tạo."
+    },
+    {
+     "id": "t1-q30",
+     "q": "Em nhìn thấy dây điện của nồi cơm điện bị hở, lộ lõi đồng. Em nên:",
+     "options": [
+      "Không chạm vào và báo ngay cho người lớn",
+      "Tự lấy băng dính quấn lại khi đang cắm điện",
+      "Lấy tay kéo dây ra xem",
+      "Tiếp tục dùng như bình thường"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Làm gì khi thấy dây điện bị hở.\nDấu hiệu nhận biết: Dây điện hở rất dễ gây điện giật.\nCách nghĩ: Trẻ em có nên tự sửa đồ dùng điện không? Việc an toàn nhất cho tay con là gì?\nTự kiểm tra: Hỏi lại mình: nếu làm như vậy, con có thể bị điện giật không?"
+    }
+   ],
+   "videos": [
+    {
+     "id": "wYvkXzJebiY",
+     "title": "Bài 1. Tự nhiên và công nghệ - Công nghệ 3",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "J7VbE3xn2bs",
+     "title": "MỘT SỐ SẢN PHẨM CÔNG NGHỆ TRONG GIA ĐÌNH -  CÔNG NGHỆ LỚP 3",
+     "channel": "KẾT NỐI TRI THỨC VỚI CUỘC SỐNG 2018"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Bài 2. Sử dụng đèn học",
+   "theory": {
+    "intro": "Bài 2 giúp con biết đèn học dùng để làm gì, gọi tên các bộ phận của đèn học, biết bật – tắt – điều chỉnh đèn đúng cách và tránh những tình huống mất an toàn khi dùng đèn.",
+    "sections": [
+     {
+      "heading": "1. Tác dụng của đèn học",
+      "content": "Đèn học cung cấp ánh sáng giúp con học bài, đọc sách, viết bài khi trời tối hoặc nơi học thiếu sáng.\nHọc ở nơi đủ ánh sáng giúp mắt không bị mỏi, phòng tránh cận thị.\nCó nhiều loại đèn học: đèn để bàn, đèn kẹp bàn, đèn có pin sạc...",
+      "examples": [
+       "Buổi tối ngồi làm bài tập → bật đèn học để nhìn rõ chữ.",
+       "Học dưới ánh sáng yếu lâu ngày → mắt mỏi, dễ bị cận thị."
+      ]
+     },
+     {
+      "heading": "2. Các bộ phận chính của đèn học",
+      "content": "- Chân đế: giữ cho đèn đứng vững trên bàn.\n- Thân đèn: nâng đỡ đầu đèn, giúp điều chỉnh độ cao và hướng chiếu sáng.\n- Đầu đèn (có chụp đèn): che bóng đèn và hướng ánh sáng về chỗ cần chiếu.\n- Bóng đèn: phát ra ánh sáng.\n- Công tắc: dùng để bật, tắt đèn.\n- Dây nguồn có phích cắm: nối đèn với ổ điện để lấy điện.",
+      "examples": [
+       "Muốn đèn sáng → bấm công tắc.",
+       "Muốn ánh sáng chiếu xuống trang vở → điều chỉnh thân đèn và đầu đèn."
+      ]
+     },
+     {
+      "heading": "3. Cách sử dụng đèn học",
+      "content": "Bước 1: Đặt đèn ở nơi bằng phẳng, chắc chắn, khô ráo. Nếu con viết tay phải thì đặt đèn phía trước, lệch về bên tay trái để bóng tay không che chữ.\nBước 2: Cắm phích điện vào ổ (tay phải khô).\nBước 3: Bật công tắc.\nBước 4: Điều chỉnh độ cao, hướng chiếu để ánh sáng chiếu đều lên trang sách, vở, không chiếu thẳng vào mắt.\nBước 5: Học xong thì tắt công tắc, rút phích cắm (cầm vào thân phích, không giật dây) và cất gọn dây.",
+      "examples": [
+       "Bạn viết tay phải → đặt đèn lệch về bên trái.",
+       "Ánh sáng chói vào mắt → xoay đầu đèn cho ánh sáng chiếu xuống mặt bàn."
+      ]
+     },
+     {
+      "heading": "4. Tình huống mất an toàn và cách xử lí",
+      "content": "- Không chạm tay vào bóng đèn đang sáng hoặc vừa tắt: bóng rất nóng, dễ bị bỏng.\n- Không cắm, rút phích khi tay ướt.\n- Không để đèn sát chăn, màn, giấy, rèm vì đèn nóng có thể gây cháy.\n- Đèn nhấp nháy, có mùi khét, dây nguồn bị hở: tắt đèn, không chạm vào chỗ hỏng, báo người lớn.\n- Bóng đèn rơi vỡ: không nhặt mảnh vỡ bằng tay, báo người lớn dọn.\n- Không để đèn bật khi không dùng: lãng phí điện, đèn nhanh hỏng.",
+      "examples": [
+       "Đèn học có mùi khét → tắt đèn, gọi bố mẹ ngay.",
+       "Muốn lau bụi đèn → tắt đèn, rút phích, chờ bóng nguội rồi lau bằng khăn khô."
+      ]
+     }
+    ],
+    "memorize": [
+     "Đèn học cung cấp ánh sáng giúp em học tập, bảo vệ mắt.",
+     "Bộ phận chính: chân đế, thân đèn, đầu đèn (chụp đèn), bóng đèn, công tắc, dây nguồn có phích cắm.",
+     "Viết tay phải thì đặt đèn phía trước, lệch về bên trái.",
+     "Ánh sáng chiếu xuống trang vở, không chiếu thẳng vào mắt.",
+     "Không chạm vào bóng đèn đang sáng; không cắm điện khi tay ướt.",
+     "Đèn nhấp nháy, có mùi khét, dây hở → tắt đèn, báo người lớn.",
+     "Học xong: tắt công tắc, rút phích cắm, cất gọn dây."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t2-q1",
+     "q": "Đèn học có tác dụng chính là:",
+     "options": [
+      "Làm mát căn phòng",
+      "Cung cấp ánh sáng cho em học bài, đọc sách",
+      "Phát ra âm thanh, bài hát",
+      "Sưởi ấm cả căn phòng"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đèn học dùng để làm gì là chính.\nDấu hiệu nhận biết: Chữ “chính” → tìm việc quan trọng nhất mà đèn học được làm ra để làm.\nCách nghĩ: Buổi tối ngồi vào bàn học, con bật đèn để làm gì? Không có đèn thì con gặp khó khăn gì?\nTự kiểm tra: Việc làm mát là của cái quạt, không phải của đèn."
+    },
+    {
+     "id": "t2-q2",
+     "q": "Bộ phận nào của đèn học giúp đèn đứng vững trên bàn?",
+     "options": [
+      "Bóng đèn",
+      "Công tắc",
+      "Chụp đèn",
+      "Chân đế"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tìm bộ phận giữ cho đèn không bị đổ.\nDấu hiệu nhận biết: Mỗi bộ phận của đèn có một việc riêng: có bộ phận để sáng, để bật tắt, để che ánh sáng, để giữ cho đèn đứng.\nCách nghĩ: Cái bàn đứng vững nhờ bốn chân, ngôi nhà đứng vững nhờ móng nhà. Đèn học đứng được trên bàn là nhờ phần nào?\nTự kiểm tra: Thử nghĩ: nếu bỏ bộ phận con chọn đi thì đèn có còn đứng được trên bàn không?"
+    },
+    {
+     "id": "t2-q3",
+     "q": "Bộ phận nào của đèn học phát ra ánh sáng?",
+     "options": [
+      "Bóng đèn",
+      "Chân đế",
+      "Thân đèn",
+      "Dây nguồn"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tìm bộ phận làm đèn sáng lên.\nDấu hiệu nhận biết: Khi đèn bật, chỗ nào sáng nhất và nóng lên?\nCách nghĩ: Nhìn vào bên trong đầu đèn khi đèn đang tắt (không sờ vào), con thấy bộ phận nào?\nTự kiểm tra: Dây nguồn chỉ dẫn điện tới, nó không tự sáng."
+    },
+    {
+     "id": "t2-q4",
+     "q": "Muốn bật hoặc tắt đèn học, em dùng bộ phận nào?",
+     "options": [
+      "Chân đế",
+      "Chụp đèn",
+      "Công tắc",
+      "Thân đèn"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tìm bộ phận dùng để mở và tắt đèn.\nDấu hiệu nhận biết: Đây là bộ phận con chạm vào mỗi lần muốn đèn đổi từ tối sang sáng và ngược lại.\nCách nghĩ: Trên tường nhà con có nút nào để bật đèn trần? Đèn học cũng có một bộ phận giống như vậy.\nTự kiểm tra: Chân đế chỉ để giữ đèn đứng vững, không làm đèn sáng hay tắt."
+    },
+    {
+     "id": "t2-q5",
+     "q": "Bộ phận nào nối đèn học với ổ điện?",
+     "options": [
+      "Thân đèn",
+      "Chụp đèn",
+      "Bóng đèn",
+      "Dây nguồn có phích cắm"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tìm bộ phận đưa điện từ ổ cắm vào đèn.\nDấu hiệu nhận biết: Ổ điện thường ở trên tường, còn đèn ở trên bàn – phải có thứ gì đó nối giữa hai chỗ.\nCách nghĩ: Khi con cắm điện cho đèn, con cầm vào cái gì và cắm vào đâu?\nTự kiểm tra: Tưởng tượng bỏ bộ phận con chọn đi – đèn còn lấy được điện từ ổ cắm không?"
+    },
+    {
+     "id": "t2-q6",
+     "q": "Thân đèn học có tác dụng gì?",
+     "options": [
+      "Phát ra ánh sáng",
+      "Nối đèn với nguồn điện",
+      "Nâng đỡ đầu đèn, giúp điều chỉnh độ cao và hướng chiếu sáng",
+      "Bật và tắt đèn"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Thân đèn làm nhiệm vụ gì.\nDấu hiệu nhận biết: Thân đèn là phần nối ở giữa, phía dưới nó là chân đế.\nCách nghĩ: Thân đèn nằm giữa chân đế và đầu đèn. Tưởng tượng đèn không có thân: đầu đèn sẽ nằm ở đâu, con có đổi được chỗ chiếu sáng không?\nTự kiểm tra: Nhớ lại: phát sáng là việc của bóng đèn, không phải của thân đèn."
+    },
+    {
+     "id": "t2-q7",
+     "q": "Em viết bằng tay phải. Em nên đặt đèn học ở đâu?",
+     "options": [
+      "Phía trước, lệch về bên tay phải",
+      "Ngay sau lưng em",
+      "Phía trước, lệch về bên tay trái",
+      "Dưới gầm bàn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn chỗ đặt đèn cho bạn viết tay phải.\nDấu hiệu nhận biết: Nếu đèn chiếu từ cùng phía với tay cầm bút, bóng của bàn tay sẽ đổ lên trang vở.\nCách nghĩ: Thử giơ tay trước một chiếc đèn pin: bóng tay rơi về phía nào so với đèn? Muốn bóng tay không che chữ thì đèn nên ở phía nào?\nTự kiểm tra: Ngồi vào bàn và viết thử vài chữ – nếu chỗ đang viết bị bóng tay che tối, con cần đổi chỗ đèn."
+    },
+    {
+     "id": "t2-q8",
+     "q": "Trước khi bật đèn học, em cần đặt đèn ở nơi:",
+     "options": [
+      "Mép bàn, sát cạnh, dễ rơi",
+      "Bằng phẳng, chắc chắn, khô ráo",
+      "Cạnh chậu nước rửa tay",
+      "Trên chồng sách cao, chênh vênh"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chỗ đặt đèn thế nào là an toàn.\nDấu hiệu nhận biết: Đèn là đồ dùng điện, có bóng đèn dễ vỡ.\nCách nghĩ: Đèn có thể bị đổ khi đặt ở đâu? Điện gặp nước thì có an toàn không?\nTự kiểm tra: Tưởng tượng con lỡ tay chạm vào bàn – đèn đặt ở chỗ con chọn có bị đổ không?"
+    },
+    {
+     "id": "t2-q9",
+     "q": "Thứ tự đúng khi bắt đầu dùng đèn học là:",
+     "options": [
+      "Bật công tắc → đặt đèn → cắm phích điện",
+      "Cắm phích điện → bật công tắc → đặt đèn lên bàn",
+      "Bật công tắc → cắm phích điện → đặt đèn",
+      "Đặt đèn chắc chắn → cắm phích điện → bật công tắc"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Sắp xếp các bước bắt đầu dùng đèn.\nDấu hiệu nhận biết: Đèn chỉ sáng khi có điện, và nên được đặt yên chỗ trước khi sáng.\nCách nghĩ: Nếu đèn đang sáng mà con mới bê đi đặt lên bàn thì có dễ chạm vào bóng nóng, làm rơi không? Bật công tắc khi chưa có điện thì đèn có sáng không?\nTự kiểm tra: Đọc lại thứ tự con chọn, làm thử từng bước trong đầu xem bước nào cũng làm được và an toàn."
+    },
+    {
+     "id": "t2-q10",
+     "q": "Khi học xong, em nên làm gì với đèn học?",
+     "options": [
+      "Tắt công tắc, rút phích cắm và cất gọn dây",
+      "Để đèn sáng suốt đêm",
+      "Lấy chăn trùm lên đèn đang sáng",
+      "Rút phích cắm bằng cách giật mạnh dây"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Việc cần làm với đèn khi đã học xong.\nDấu hiệu nhận biết: Đèn để sáng khi không dùng thì tốn điện, còn dây để bừa thì dễ vấp.\nCách nghĩ: Khi rời khỏi bàn học, con muốn đèn ở trạng thái nào để an toàn và tiết kiệm?\nTự kiểm tra: Giật mạnh dây điện có thể làm đứt, hở dây bên trong."
+    },
+    {
+     "id": "t2-q11",
+     "q": "Ánh sáng đèn học chiếu thẳng vào mắt em, rất chói. Em nên:",
+     "options": [
+      "Nhìn thẳng vào bóng đèn cho quen",
+      "Nheo mắt cố học tiếp",
+      "Lấy tay sờ vào bóng đèn để xoay",
+      "Điều chỉnh đầu đèn cho ánh sáng chiếu xuống mặt bàn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Làm gì khi đèn làm chói mắt.\nDấu hiệu nhận biết: Ánh sáng đèn học cần rơi vào chỗ con đọc, viết, không phải vào mắt.\nCách nghĩ: Bộ phận nào của đèn giúp đổi hướng ánh sáng? Con chỉnh nó về phía nào?\nTự kiểm tra: Bóng đèn đang sáng rất nóng, tay không được chạm vào."
+    },
+    {
+     "id": "t2-q12",
+     "q": "Đèn học đang sáng, em muốn chỉnh hướng đèn. Em nên cầm vào đâu?",
+     "options": [
+      "Phần thân đèn hoặc vành chụp đèn, tránh chạm vào bóng",
+      "Cầm trực tiếp vào bóng đèn",
+      "Cầm vào chân kim loại của phích cắm",
+      "Giật dây nguồn để kéo đèn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cầm vào chỗ nào để chỉnh đèn cho an toàn.\nDấu hiệu nhận biết: Khi đèn sáng, có chỗ rất nóng và có chỗ có điện.\nCách nghĩ: Chỗ nào trên đèn được làm ra để tay người cầm vào khi điều chỉnh?\nTự kiểm tra: Hỏi mình: cầm vào chỗ đó con có thể bị bỏng hay bị điện giật không?"
+    },
+    {
+     "id": "t2-q13",
+     "q": "Vì sao không được chạm tay vào bóng đèn đang sáng?",
+     "options": [
+      "Vì bóng đèn sẽ sáng hơn",
+      "Vì bóng đèn có thể rất nóng, gây bỏng",
+      "Vì bóng đèn sẽ đổi màu",
+      "Vì bóng đèn sẽ phát ra tiếng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lí do không được sờ vào bóng đèn đang sáng.\nDấu hiệu nhận biết: Chữ “đang sáng” → nghĩ xem đèn sáng một lúc lâu thì bóng đèn thay đổi thế nào.\nCách nghĩ: Nghĩ tới chiếc nồi đang đun trên bếp – vì sao mẹ dặn con không được sờ vào?\nTự kiểm tra: Đưa tay lại gần (không chạm) bóng đèn đã sáng lâu – con cảm thấy gì? Điều đó có khớp với lí do con chọn không?"
+    },
+    {
+     "id": "t2-q14",
+     "q": "Đèn học bỗng nhấp nháy liên tục. Em nên:",
+     "options": [
+      "Lấy tay vỗ mạnh vào đèn",
+      "Tự tháo bóng đèn ra xem",
+      "Kệ, học tiếp dưới ánh đèn nhấp nháy",
+      "Tắt đèn và báo cho người lớn kiểm tra"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Xử lí thế nào khi đèn chập chờn.\nDấu hiệu nhận biết: Đèn nhấp nháy là dấu hiệu đèn đang có trục trặc.\nCách nghĩ: Khi đồ dùng điện có trục trặc, trẻ em có nên tự sửa không? Học dưới ánh sáng chập chờn thì mắt ra sao?\nTự kiểm tra: Vỗ mạnh vào đồ dùng điện có thể làm nó hỏng thêm."
+    },
+    {
+     "id": "t2-q15",
+     "q": "Em ngửi thấy mùi khét bốc ra từ đèn học. Việc làm đúng là:",
+     "options": [
+      "Lấy nước dội vào đèn",
+      "Ghé sát mũi vào ngửi cho rõ",
+      "Học tiếp đến khi xong bài",
+      "Tắt công tắc và gọi người lớn ngay"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Làm gì khi đèn có mùi khét.\nDấu hiệu nhận biết: Mùi khét cho biết có thứ gì đó đang bị nóng quá, có thể gây cháy.\nCách nghĩ: Điều gì giúp đèn ngừng nóng ngay? Ai có thể kiểm tra đồ điện an toàn hơn con?\nTự kiểm tra: Nước gặp đồ dùng đang có điện là rất nguy hiểm."
+    },
+    {
+     "id": "t2-q16",
+     "q": "Tay em còn ướt sau khi rửa. Em muốn cắm điện cho đèn học. Em nên:",
+     "options": [
+      "Cắm ngay khi tay còn ướt",
+      "Lau khô tay rồi mới cắm phích điện",
+      "Vẩy tay cho bớt nước rồi cắm luôn",
+      "Nhúng phích vào nước cho sạch rồi cắm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cắm điện khi tay ướt có được không.\nDấu hiệu nhận biết: Nước dẫn điện, nên tay ướt chạm vào điện dễ bị điện giật.\nCách nghĩ: Với mỗi cách, hỏi: “Lúc tay con chạm vào phích cắm, trên tay con có còn nước không?”\nTự kiểm tra: Nhúng phích vào nước là làm phích ướt thêm, càng nguy hiểm."
+    },
+    {
+     "id": "t2-q17",
+     "q": "Khi rút phích cắm của đèn học ra khỏi ổ điện, em nên:",
+     "options": [
+      "Cầm dây điện giật mạnh",
+      "Cầm vào thân phích cắm và rút ra nhẹ nhàng",
+      "Dùng chân kéo dây",
+      "Cầm vào chân kim loại của phích"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Rút phích điện thế nào cho đúng.\nDấu hiệu nhận biết: Phích cắm gồm phần vỏ nhựa và các chân kim loại cắm vào ổ; phía sau phích là dây điện.\nCách nghĩ: Chỗ nào điện đi qua thì tay không được chạm. Chỗ nối giữa dây và phích nếu bị kéo mạnh nhiều lần thì có thể ra sao?\nTự kiểm tra: Hỏi lại mình: cách con chọn có làm hỏng dây, hay làm tay con chạm vào chỗ có điện không?"
+    },
+    {
+     "id": "t2-q18",
+     "q": "Dây nguồn của đèn học bị nứt vỏ, hở lõi. Em nên:",
+     "options": [
+      "Dùng tay giữ chỗ hở khi bật đèn",
+      "Vẫn dùng bình thường",
+      "Không dùng đèn và báo người lớn thay dây",
+      "Tự lấy kéo cắt bỏ chỗ hở"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Xử lí khi dây điện của đèn bị hở.\nDấu hiệu nhận biết: Chỗ dây hở có thể làm người bị điện giật.\nCách nghĩ: Dây hở là hỏng về điện – việc sửa chữa này là việc của ai?\nTự kiểm tra: Hỏi lại mình: cách làm này có làm tay con chạm vào điện không?"
+    },
+    {
+     "id": "t2-q19",
+     "q": "Ngồi học ở nơi thiếu ánh sáng trong thời gian dài có thể làm:",
+     "options": [
+      "Mắt tinh hơn",
+      "Tóc mọc nhanh hơn",
+      "Mắt mỏi và dễ bị cận thị",
+      "Chân khoẻ hơn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Học nơi tối lâu ngày ảnh hưởng gì.\nDấu hiệu nhận biết: Khi thiếu sáng, mắt phải cố gắng nhiều hơn để nhìn chữ.\nCách nghĩ: Con thử nhớ lại: đọc sách ở chỗ tối một lúc thì mắt con cảm thấy thế nào?\nTự kiểm tra: Câu con chọn có giống cảm giác thật của mắt con sau khi đọc sách ở chỗ tối một lúc lâu không?"
+    },
+    {
+     "id": "t2-q20",
+     "q": "Em nên chỉnh độ cao và hướng của đèn học sao cho:",
+     "options": [
+      "Ánh sáng chiếu đều lên toàn bộ trang sách, vở",
+      "Bóng đèn sát vào mặt em",
+      "Đèn chiếu lên trần nhà",
+      "Ánh sáng chiếu ra sau lưng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chỉnh đèn như thế nào là đúng.\nDấu hiệu nhận biết: Đèn học sinh ra để chiếu sáng chỗ con đang học.\nCách nghĩ: Khi con viết bài, con cần chỗ nào sáng rõ nhất?\nTự kiểm tra: Bóng đèn ở quá gần mặt thì vừa chói vừa nóng."
+    },
+    {
+     "id": "t2-q21",
+     "q": "Em lỡ làm đổ đèn học xuống sàn, bóng đèn bị vỡ. Em nên:",
+     "options": [
+      "Lấy tay nhặt ngay các mảnh vỡ",
+      "Đi chân đất ra chỗ có mảnh vỡ",
+      "Không nhặt mảnh vỡ bằng tay, báo người lớn dọn",
+      "Cắm lại điện để thử đèn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Xử lí thế nào khi bóng đèn vỡ.\nDấu hiệu nhận biết: Mảnh thuỷ tinh vỡ rất sắc, dễ làm đứt tay, chân.\nCách nghĩ: Làm sao để tay, chân con không chạm vào mảnh vỡ? Ai nên dọn dẹp chỗ này?\nTự kiểm tra: Đèn đã vỡ bóng mà cắm điện lại thì càng nguy hiểm."
+    },
+    {
+     "id": "t2-q22",
+     "q": "Vì sao không nên để đèn học sát chăn, màn, giấy?",
+     "options": [
+      "Vì đèn nóng có thể gây cháy",
+      "Vì đèn sẽ bị lạnh",
+      "Vì đèn sẽ bị bẩn",
+      "Vì đèn sẽ phát ra tiếng ồn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lí do không để đèn gần đồ bằng vải, giấy.\nDấu hiệu nhận biết: Chăn, màn, giấy đều làm từ vải và giấy.\nCách nghĩ: Đèn sáng lâu thì bóng đèn thế nào? Vì sao mẹ không để khăn, giấy sát bếp đang đun?\nTự kiểm tra: Lí do con chọn phải giải thích được vì sao người lớn dặn kĩ điều này."
+    },
+    {
+     "id": "t2-q23",
+     "q": "Muốn lau bụi cho đèn học, em cần làm gì trước?",
+     "options": [
+      "Bật đèn sáng hơn cho dễ nhìn bụi",
+      "Tắt đèn, rút phích cắm và chờ bóng đèn nguội",
+      "Nhúng đèn vào chậu nước",
+      "Lau bằng khăn ướt khi đèn đang sáng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chuẩn bị gì trước khi lau đèn học.\nDấu hiệu nhận biết: Đèn đang sáng thì vừa có điện vừa có chỗ rất nóng.\nCách nghĩ: Để lau an toàn, đèn cần ở trạng thái nào: còn điện hay hết điện? Bóng nóng hay nguội?\nTự kiểm tra: Nước và đồ dùng điện không được gặp nhau."
+    },
+    {
+     "id": "t2-q24",
+     "q": "Em trai 4 tuổi nghịch xoay đèn học đang sáng. Em nên:",
+     "options": [
+      "Nhắc em không nghịch, tắt đèn và báo người lớn",
+      "Cùng em chạm vào bóng đèn",
+      "Đứng xem em nghịch",
+      "Cho em mang đèn ra sân chơi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Làm gì khi em nhỏ nghịch đèn đang sáng.\nDấu hiệu nhận biết: Em nhỏ chưa biết bóng đèn nóng và điện nguy hiểm.\nCách nghĩ: Là anh/chị, con giúp em tránh nguy hiểm bằng cách nào?\nTự kiểm tra: Đứng nhìn em nghịch là chưa giúp gì cho em."
+    },
+    {
+     "id": "t2-q25",
+     "q": "Bạn Hà để đèn học bật cả đêm dù đã đi ngủ. Việc đó:",
+     "options": [
+      "Giúp tiết kiệm điện",
+      "Gây lãng phí điện và làm đèn nhanh hỏng",
+      "Giúp đèn bền hơn",
+      "Giúp bóng đèn sáng hơn vào hôm sau"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Để đèn bật cả đêm thì có tốt không.\nDấu hiệu nhận biết: Đèn bật thì luôn tốn điện, dù có ai dùng hay không.\nCách nghĩ: Lúc bạn Hà ngủ, chiếc đèn có giúp gì cho bạn không? Đồ dùng chạy liên tục thì có mau cũ không?\nTự kiểm tra: Tiết kiệm điện là dùng ít điện đi, không phải dùng nhiều hơn."
+    },
+    {
+     "id": "t2-q26",
+     "q": "Đầu đèn (có chụp đèn) của đèn học có tác dụng:",
+     "options": [
+      "Che bóng đèn và hướng ánh sáng về chỗ cần chiếu",
+      "Giữ cho đèn đứng vững",
+      "Nối đèn với ổ điện",
+      "Bật và tắt đèn"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tác dụng của phần đầu đèn.\nDấu hiệu nhận biết: Đầu đèn là phần ở trên cùng của đèn học.\nCách nghĩ: Tưởng tượng đèn không có đầu đèn: khi đèn sáng, mắt con có bị chói không, mặt bàn có sáng rõ như trước không?\nTự kiểm tra: Giữ đèn đứng vững là việc của bộ phận ở dưới cùng."
+    },
+    {
+     "id": "t2-q27",
+     "q": "Buổi tối em ngồi học, đèn trong phòng hơi tối. Em nên:",
+     "options": [
+      "Cúi sát mặt xuống vở để nhìn cho rõ",
+      "Ra sân ngồi học dưới ánh trăng",
+      "Bật ti vi để lấy ánh sáng",
+      "Bật đèn học và chỉnh cho ánh sáng chiếu vào chỗ viết"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Làm gì khi chỗ học thiếu sáng.\nDấu hiệu nhận biết: Học ở nơi thiếu sáng làm mắt mỏi.\nCách nghĩ: Trên bàn học của con có đồ dùng nào được làm ra để giải quyết đúng việc này?\nTự kiểm tra: Cúi sát mặt vào vở là tư thế sai, dễ làm cận thị."
+    },
+    {
+     "id": "t2-q28",
+     "q": "Đèn học không sáng dù đã bật công tắc. Cùng với người lớn, em có thể kiểm tra điều gì trước tiên?",
+     "options": [
+      "Xem phích cắm đã được cắm vào ổ điện chưa",
+      "Thò ngón tay vào ổ điện",
+      "Tháo bóng đèn khi đang cắm điện",
+      "Đập mạnh đèn xuống bàn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Kiểm tra gì đầu tiên khi đèn không sáng.\nDấu hiệu nhận biết: Đèn muốn sáng thì phải có điện đi vào.\nCách nghĩ: Điện đi từ ổ cắm, qua dây nguồn, vào đèn. Có khi nào con quên một bước trên đường đi đó không?\nTự kiểm tra: Cách kiểm tra đúng không được làm con chạm vào điện."
+    },
+    {
+     "id": "t2-q29",
+     "q": "Ổ cắm điện ở xa bàn học, dây đèn không đủ dài. Em nên:",
+     "options": [
+      "Kéo căng dây ngang lối đi",
+      "Tự nối dây bằng cách xoắn hai đầu dây điện",
+      "Nhờ người lớn kê lại bàn hoặc dùng ổ cắm kéo dài an toàn",
+      "Đặt đèn xuống sàn giữa phòng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Xử lí khi dây đèn không với tới ổ cắm.\nDấu hiệu nhận biết: Dây căng ngang lối đi dễ làm người vấp ngã, kéo đổ đèn.\nCách nghĩ: Việc nối dây điện hay đổi chỗ bàn học có nên tự làm không? Ai có thể giúp con?\nTự kiểm tra: Hỏi lại mình: cách con chọn có làm ai vấp ngã hay chạm vào điện không?"
+    },
+    {
+     "id": "t2-q30",
+     "q": "Việc nào sau đây sử dụng đèn học an toàn và tiết kiệm?",
+     "options": [
+      "Bật đèn rồi ra ngoài chơi",
+      "Bật đèn khi cần học, học xong thì tắt",
+      "Treo quần áo ướt lên đèn cho khô",
+      "Che đầu đèn bằng giấy màu cho đẹp"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm việc vừa an toàn vừa tiết kiệm điện.\nDấu hiệu nhận biết: Phải đạt cả hai điều: không nguy hiểm và không lãng phí điện.\nCách nghĩ: Với mỗi việc, hỏi: “Có tốn điện vô ích không? Có thể gây cháy hay điện giật không?”\nTự kiểm tra: Việc con chọn phải đạt cả hai điều; chỉ đạt một điều thì chưa đúng."
+    }
+   ],
+   "videos": [
+    {
+     "id": "fPq1QFLr20c",
+     "title": "Bài 2: Sử dụng đèn học - Công nghệ 3",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "yRZVXf2I-fg",
+     "title": "Giảng bài 2: Sử dụng đèn học | Bài giảng công nghệ 3 kết nối tri thức",
+     "channel": "Tech12h - Kênh học tập tốt nhất"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Bài 3. Sử dụng quạt điện",
+   "theory": {
+    "intro": "Bài 3 giúp con biết quạt điện dùng để làm gì, kể tên một số loại quạt và các bộ phận chính của quạt, biết bật – tắt – chọn tốc độ gió đúng cách và giữ an toàn khi dùng quạt.",
+    "sections": [
+     {
+      "heading": "1. Tác dụng và các loại quạt điện",
+      "content": "Quạt điện tạo ra gió, giúp con người mát mẻ, dễ chịu khi trời nóng.\nQuạt điện chạy bằng điện, phải cắm điện (hoặc nạp điện sẵn) mới hoạt động.\nMột số loại quạt: quạt cây (quạt đứng), quạt bàn, quạt treo tường, quạt trần, quạt hộp, quạt tích điện (chạy được một thời gian khi mất điện).",
+      "examples": [
+       "Quạt gắn trên trần nhà → quạt trần.",
+       "Quạt nhỏ đặt trên bàn học → quạt bàn."
+      ]
+     },
+     {
+      "heading": "2. Các bộ phận chính của quạt điện",
+      "content": "- Cánh quạt: quay để tạo ra gió.\n- Lồng quạt: bao quanh cánh quạt, bảo vệ, ngăn tay và đồ vật chạm vào cánh.\n- Động cơ điện (nằm trong thân, sau cánh quạt): làm cho cánh quạt quay.\n- Thân quạt: nâng đỡ phần đầu quạt, có thể chỉnh cao thấp.\n- Đế quạt: giữ cho quạt đứng vững.\n- Bộ phận điều khiển: các nút bật/tắt, chọn tốc độ gió (số 1, 2, 3), hẹn giờ, nút cho đầu quạt quay qua lại.\n- Dây nguồn có phích cắm: nối quạt với ổ điện.",
+      "examples": [
+       "Muốn gió mạnh hơn → bấm nút số lớn hơn.",
+       "Muốn quạt tự tắt sau 1 giờ → dùng nút hẹn giờ."
+      ]
+     },
+     {
+      "heading": "3. Cách sử dụng quạt điện",
+      "content": "Bước 1: Đặt quạt ở nơi bằng phẳng, chắc chắn, khô ráo, xa rèm cửa.\nBước 2: Cắm phích điện (tay khô).\nBước 3: Bấm nút chọn tốc độ, nên bật số nhỏ trước rồi tăng dần.\nBước 4: Điều chỉnh hướng gió, độ cao; có thể cho đầu quạt quay qua lại để gió thổi khắp phòng.\nBước 5: Dùng xong thì tắt quạt, rút phích cắm khi không dùng lâu.\nKhi ngủ: để gió nhẹ, không thổi thẳng vào người, nên hẹn giờ tắt.",
+      "examples": [
+       "Vừa đi nắng về, mồ hôi ướt → lau khô mồ hôi, nghỉ một lát rồi bật quạt số nhỏ.",
+       "Ra khỏi phòng → tắt quạt để tiết kiệm điện."
+      ]
+     },
+     {
+      "heading": "4. An toàn khi dùng quạt điện",
+      "content": "- Không thò tay, que, bút vào lồng quạt; không tự tháo lồng quạt.\n- Để tóc dài, rèm cửa, khăn xa quạt vì có thể bị cuốn vào cánh quạt.\n- Không ngồi quá gần và để gió mạnh thổi thẳng vào người quá lâu (dễ bị cảm, khô mắt).\n- Quạt có tiếng kêu lạ, quay chậm, rung mạnh, có mùi khét: tắt quạt, rút điện, báo người lớn.\n- Di chuyển, lau chùi quạt: tắt quạt, rút điện, chờ cánh dừng hẳn.\n- Cất quạt: lau sạch, bọc lại, để nơi khô ráo.",
+      "examples": [
+       "Em nhỏ định thò tay vào lồng quạt → ngăn em lại, giải thích cánh quạt có thể làm đứt tay.",
+       "Quạt có mùi khét → tắt quạt ngay, gọi người lớn."
+      ]
+     }
+    ],
+    "memorize": [
+     "Quạt điện tạo ra gió làm mát.",
+     "Bộ phận chính: cánh quạt, lồng quạt, động cơ, thân quạt, đế quạt, bộ phận điều khiển, dây nguồn.",
+     "Cánh quạt quay tạo gió; động cơ làm cánh quay; lồng quạt bảo vệ; đế giữ quạt đứng vững.",
+     "Bật số nhỏ trước rồi tăng dần; hẹn giờ để quạt tự tắt.",
+     "Không thò tay, đồ vật vào lồng quạt; để tóc, rèm xa quạt.",
+     "Tiếng kêu lạ, mùi khét → tắt quạt, rút điện, báo người lớn.",
+     "Lau, di chuyển quạt: tắt và rút điện trước."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t3-q1",
+     "q": "Tác dụng chính của quạt điện là:",
+     "options": [
+      "Chiếu sáng căn phòng",
+      "Nấu chín thức ăn",
+      "Phát ra bản tin thời sự",
+      "Tạo ra gió làm mát"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Quạt điện dùng để làm gì là chính.\nDấu hiệu nhận biết: Nghĩ tới mùa hè, lúc nào cả nhà hay bật quạt.\nCách nghĩ: Khi đứng trước quạt đang chạy, con cảm thấy gì trên mặt, trên tóc?\nTự kiểm tra: Chiếu sáng là việc của đèn, không phải của quạt."
+    },
+    {
+     "id": "t3-q2",
+     "q": "Bộ phận nào của quạt điện quay để tạo ra gió?",
+     "options": [
+      "Đế quạt",
+      "Lồng quạt",
+      "Dây nguồn",
+      "Cánh quạt"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tìm bộ phận chuyển động và đẩy không khí đi.\nDấu hiệu nhận biết: Khi quạt chạy, bộ phận này quay rất nhanh, nhìn chỉ thấy mờ mờ.\nCách nghĩ: Giống như chong chóng giấy quay khi có gió – trong quạt, bộ phận nào quay để làm ra gió?\nTự kiểm tra: Đế quạt nằm yên dưới sàn, nó không chuyển động."
+    },
+    {
+     "id": "t3-q3",
+     "q": "Lồng quạt có tác dụng gì?",
+     "options": [
+      "Bảo vệ, ngăn tay và đồ vật chạm vào cánh quạt",
+      "Làm cho cánh quạt quay",
+      "Giữ cho quạt đứng vững",
+      "Nối quạt với ổ điện"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Lồng quạt làm nhiệm vụ gì.\nDấu hiệu nhận biết: Lồng quạt là tấm lưới bao bọc quanh phần quay của quạt.\nCách nghĩ: Giống như cái lồng giữ con chim ở bên trong – nếu không có lồng quạt, chuyện gì có thể xảy ra khi có người đứng gần?\nTự kiểm tra: Giữ quạt đứng vững là việc của bộ phận ở dưới cùng."
+    },
+    {
+     "id": "t3-q4",
+     "q": "Bộ phận nào làm cho cánh quạt quay?",
+     "options": [
+      "Lồng quạt",
+      "Động cơ điện",
+      "Đế quạt",
+      "Nút hẹn giờ"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tìm bộ phận tạo ra chuyển động cho cánh quạt.\nDấu hiệu nhận biết: Muốn một vật quay được thì phải có thứ gì đó làm cho nó chuyển động.\nCách nghĩ: Xe máy chạy được nhờ có máy bên trong; quạt cũng cần một bộ phận như thế để cánh quay. Đó là bộ phận nào?\nTự kiểm tra: Nút hẹn giờ chỉ dùng để đặt thời gian tắt quạt."
+    },
+    {
+     "id": "t3-q5",
+     "q": "Muốn quạt thổi gió mạnh hơn, em dùng bộ phận nào?",
+     "options": [
+      "Lồng quạt",
+      "Đế quạt",
+      "Dây nguồn",
+      "Nút chọn tốc độ trên bộ phận điều khiển"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Muốn đổi gió nhẹ thành gió mạnh thì chạm vào đâu.\nDấu hiệu nhận biết: Gió mạnh hay nhẹ phụ thuộc vào cánh quạt quay nhanh hay chậm.\nCách nghĩ: Ở nhà, khi muốn quạt quay nhanh hơn, con làm gì trên chiếc quạt?\nTự kiểm tra: Dây nguồn chỉ đưa điện tới quạt, không đổi được gió mạnh hay nhẹ."
+    },
+    {
+     "id": "t3-q6",
+     "q": "Đế quạt có tác dụng gì?",
+     "options": [
+      "Tạo ra gió",
+      "Giữ cho quạt đứng vững",
+      "Bảo vệ cánh quạt",
+      "Chọn tốc độ gió"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đế quạt làm nhiệm vụ gì.\nDấu hiệu nhận biết: Đế quạt là phần ở dưới cùng, chạm sàn nhà.\nCách nghĩ: Nếu không có phần này, quạt cây cao như vậy có tự đặt được trên sàn không?\nTự kiểm tra: Tạo ra gió là việc của bộ phận biết quay."
+    },
+    {
+     "id": "t3-q7",
+     "q": "Loại quạt được gắn cố định trên trần nhà gọi là:",
+     "options": [
+      "Quạt bàn",
+      "Quạt trần",
+      "Quạt cây",
+      "Quạt treo tường"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên của loại quạt gắn ở trên cao giữa phòng.\nDấu hiệu nhận biết: Nhiều loại quạt được gọi tên theo chỗ người ta đặt hoặc gắn nó.\nCách nghĩ: Quạt đặt trên bàn thì gọi là quạt bàn; vậy quạt gắn ở chỗ con ngẩng đầu lên mới thấy thì gọi là gì?\nTự kiểm tra: Đọc tên quạt con chọn xem tên đó có nói đúng chỗ gắn quạt không."
+    },
+    {
+     "id": "t3-q8",
+     "q": "Trước khi bật quạt, em nên đặt quạt ở đâu?",
+     "options": [
+      "Sát cạnh rèm cửa sổ",
+      "Nơi bằng phẳng, chắc chắn, cách xa rèm cửa",
+      "Trên ghế cao chênh vênh",
+      "Cạnh xô nước lau nhà"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chỗ đặt quạt thế nào là an toàn.\nDấu hiệu nhận biết: Quạt có cánh quay mạnh và dùng điện.\nCách nghĩ: Quạt có thể bị đổ khi đặt ở đâu? Vải mềm ở gần cánh quạt thì sao? Điện gặp nước thì sao?\nTự kiểm tra: Tưởng tượng quạt chạy số lớn ở chỗ con chọn – nó có bị rung đổ hay cuốn thứ gì vào không?"
+    },
+    {
+     "id": "t3-q9",
+     "q": "Khi bật quạt, em nên chọn tốc độ gió thế nào?",
+     "options": [
+      "Bật ngay số lớn nhất rồi đứng sát quạt",
+      "Bấm lung tung các nút liên tục",
+      "Bật số nhỏ trước, sau đó tăng dần nếu cần",
+      "Bật rồi lấy tay giữ cánh quạt"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách chọn tốc độ gió hợp lí.\nDấu hiệu nhận biết: Gió quá mạnh thổi thẳng vào người dễ làm con bị cảm.\nCách nghĩ: Nếu chưa biết gió vừa hay chưa, con nên thử từ gió nhẹ hay gió mạnh?\nTự kiểm tra: Đọc lại cách con chọn: tay con có ở xa cánh quạt không, gió có vừa đủ mát mà không làm con lạnh không?"
+    },
+    {
+     "id": "t3-q10",
+     "q": "Em trai muốn thò ngón tay vào lồng quạt đang quay. Em nên:",
+     "options": [
+      "Cho em thử một chút",
+      "Cùng em thò bút chì vào",
+      "Ngăn em lại và giải thích cánh quạt có thể làm đứt tay",
+      "Bật quạt mạnh hơn cho em xem"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Làm gì khi em nhỏ định nghịch quạt.\nDấu hiệu nhận biết: Bên trong lồng quạt có bộ phận quay rất nhanh và cứng.\nCách nghĩ: Nếu ngón tay nhỏ chạm vào bộ phận đang quay thì sao? Là anh/chị, con giúp em bằng cách nào?\nTự kiểm tra: Bút chì thò vào lồng quạt cũng dễ bị đánh văng ra, làm gãy quạt."
+    },
+    {
+     "id": "t3-q11",
+     "q": "Quạt đang chạy bỗng có tiếng kêu lạ và quay chậm lại. Em nên:",
+     "options": [
+      "Lấy tay đẩy cho cánh quay nhanh",
+      "Tắt quạt, rút phích cắm và báo người lớn",
+      "Tiếp tục để quạt chạy",
+      "Tự tháo lồng quạt ra sửa"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Xử lí khi quạt có dấu hiệu hỏng.\nDấu hiệu nhận biết: Tiếng kêu lạ và quay chậm là dấu hiệu quạt đang trục trặc.\nCách nghĩ: Đồ dùng điện đang trục trặc mà vẫn chạy thì có thể nóng lên, cháy không? Ai nên sửa?\nTự kiểm tra: Sửa chữa đồ dùng điện là việc của thợ hoặc bố mẹ, không phải của trẻ em."
+    },
+    {
+     "id": "t3-q12",
+     "q": "Em ngửi thấy mùi khét từ chiếc quạt đang chạy. Em nên:",
+     "options": [
+      "Ghé sát mũi vào ngửi cho rõ",
+      "Tắt quạt ngay và gọi người lớn",
+      "Bật số lớn hơn cho mùi bay đi",
+      "Dội nước vào quạt"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Làm gì khi quạt có mùi khét.\nDấu hiệu nhận biết: Mùi khét cho biết có bộ phận đang nóng quá, có thể gây cháy.\nCách nghĩ: Điều gì giúp quạt ngừng nóng thêm? Ai có thể kiểm tra quạt an toàn?\nTự kiểm tra: Nước gặp đồ dùng đang có điện là rất nguy hiểm."
+    },
+    {
+     "id": "t3-q13",
+     "q": "Em vừa đi nắng về, mồ hôi ướt đẫm. Em nên:",
+     "options": [
+      "Bật quạt số lớn nhất thổi thẳng vào người",
+      "Ngồi sát lồng quạt cho mát nhanh",
+      "Lau khô mồ hôi, ngồi nghỉ rồi bật quạt số nhỏ",
+      "Dội nước lên người rồi đứng trước quạt"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Dùng quạt thế nào khi người đang ra nhiều mồ hôi.\nDấu hiệu nhận biết: Người đang nóng, ướt mồ hôi mà gặp gió mạnh ngay thì dễ bị cảm lạnh.\nCách nghĩ: Với mỗi cách, tưởng tượng con làm như vậy: một lúc sau con thấy dễ chịu, hay bị lạnh, sổ mũi?\nTự kiểm tra: Cách đúng phải vừa làm con mát, vừa không làm con bị cảm."
+    },
+    {
+     "id": "t3-q14",
+     "q": "Khi đi ngủ, em nên dùng quạt thế nào?",
+     "options": [
+      "Bật số lớn nhất thổi thẳng vào mặt cả đêm",
+      "Đặt quạt sát giường, ngay cạnh mặt",
+      "Trùm chăn lên quạt cho đỡ ồn",
+      "Để gió nhẹ, cho quạt quay qua lại và hẹn giờ tắt"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách dùng quạt an toàn lúc ngủ.\nDấu hiệu nhận biết: Khi ngủ, cơ thể nghỉ ngơi và dễ bị lạnh hơn lúc thức.\nCách nghĩ: Gió mạnh thổi vào một chỗ suốt đêm thì sáng dậy con có bị mệt, sổ mũi không? Quạt đặt sát mặt thì sao?\nTự kiểm tra: Che kín quạt đang chạy làm quạt nóng lên, có thể gây cháy."
+    },
+    {
+     "id": "t3-q15",
+     "q": "Nút “hẹn giờ” trên quạt dùng để:",
+     "options": [
+      "Làm cánh quạt to hơn",
+      "Đặt thời gian để quạt tự tắt",
+      "Đổi màu quạt",
+      "Làm quạt đứng vững hơn"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nút hẹn giờ làm gì.\nDấu hiệu nhận biết: Chú ý chữ “giờ” trong tên nút.\nCách nghĩ: “Hẹn giờ” là hẹn trước một lúc nào đó. Khi con đã ngủ say, con muốn quạt làm gì vào lúc đó?\nTự kiểm tra: Nhớ lại nút hẹn giờ trên nồi cơm điện hay máy giặt ở nhà – mẹ dùng nó để làm gì? Câu con chọn có giống vậy không?"
+    },
+    {
+     "id": "t3-q16",
+     "q": "Muốn gió thổi đi nhiều hướng trong phòng, em dùng:",
+     "options": [
+      "Nút hẹn giờ",
+      "Tháo lồng quạt ra",
+      "Rút dây nguồn",
+      "Chế độ cho đầu quạt quay qua lại"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Làm sao cho gió không chỉ thổi vào một chỗ.\nDấu hiệu nhận biết: Gió thổi theo hướng mặt quạt đang nhìn tới.\nCách nghĩ: Muốn gió đi tới nhiều chỗ khác nhau, mặt quạt phải đứng yên hay phải đổi hướng liên tục?\nTự kiểm tra: Rút dây nguồn thì quạt tắt hẳn, không còn gió."
+    },
+    {
+     "id": "t3-q17",
+     "q": "Muốn lau quạt điện, em cần:",
+     "options": [
+      "Lau khi quạt đang chạy",
+      "Dội nước rửa cả quạt khi đang cắm điện",
+      "Rút phích cắm, chờ quạt dừng hẳn rồi lau bằng khăn ẩm vắt khô",
+      "Cho tay vào lồng khi cánh còn quay để lau"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách lau quạt an toàn.\nDấu hiệu nhận biết: Quạt đang chạy vừa có điện vừa có cánh quay.\nCách nghĩ: Để lau an toàn, quạt cần ở trạng thái nào: còn điện hay hết điện, cánh quay hay đứng yên?\nTự kiểm tra: Nước và đồ dùng đang có điện không được gặp nhau."
+    },
+    {
+     "id": "t3-q18",
+     "q": "Không có ai trong phòng mà quạt vẫn chạy. Em nên:",
+     "options": [
+      "Bật số lớn hơn",
+      "Để quạt chạy cả ngày cho phòng mát sẵn",
+      "Đặt hẹn giờ thật dài rồi đi chơi",
+      "Tắt quạt để tiết kiệm điện"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Làm gì khi quạt chạy mà không ai dùng.\nDấu hiệu nhận biết: Quạt chạy thì tốn điện, dù có người hay không.\nCách nghĩ: Gió của quạt làm mát người – phòng không có người thì gió đó giúp được ai?\nTự kiểm tra: Bật số lớn hơn chỉ làm tốn điện thêm."
+    },
+    {
+     "id": "t3-q19",
+     "q": "Vì sao tóc dài, khăn, rèm cửa không được để gần quạt đang chạy?",
+     "options": [
+      "Vì làm quạt quay nhanh hơn",
+      "Vì làm gió mát hơn",
+      "Vì có thể bị cuốn vào cánh quạt",
+      "Vì làm quạt nhẹ hơn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lí do giữ tóc, khăn, rèm xa quạt.\nDấu hiệu nhận biết: Tóc, khăn, rèm đều mềm, dài và dễ bay theo gió.\nCách nghĩ: Điều gì xảy ra khi một vật mềm, dài bị gió hút lại gần bộ phận đang quay?\nTự kiểm tra: Nghĩ tới sợi dây diều vướng vào chong chóng đang quay – chuyện đó có giống lí do con chọn không?"
+    },
+    {
+     "id": "t3-q20",
+     "q": "Muốn chuyển quạt cây sang chỗ khác, em nên:",
+     "options": [
+      "Tắt quạt, rút điện rồi nhấc quạt bằng thân và đế",
+      "Kéo dây điện để lôi quạt đi khi quạt đang chạy",
+      "Cầm vào lồng quạt khi cánh còn quay",
+      "Đẩy ngã quạt rồi kéo lê trên sàn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách di chuyển quạt an toàn.\nDấu hiệu nhận biết: Quạt đang chạy thì có điện và cánh đang quay.\nCách nghĩ: Trước khi bê bất kì đồ dùng điện nào, con cần làm gì? Cầm vào phần nào thì chắc chắn và không chạm cánh?\nTự kiểm tra: Kéo lê quạt có thể làm quạt vỡ, xước sàn."
+    },
+    {
+     "id": "t3-q21",
+     "q": "Chiếc quạt bị đổ xuống sàn khi đang chạy. Em nên:",
+     "options": [
+      "Lấy tay dựng quạt lên ngay khi cánh còn quay",
+      "Tránh xa cánh quạt, báo người lớn tắt điện rồi dựng quạt lên",
+      "Lấy chân đá quạt cho đứng dậy",
+      "Để nguyên quạt nằm chạy trên sàn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Xử lí khi quạt đổ lúc đang chạy.\nDấu hiệu nhận biết: Khi quạt đổ, lồng quạt có thể bị bung, cánh vẫn quay.\nCách nghĩ: Việc đầu tiên cần làm là làm cho quạt ngừng quay hay vội dựng quạt lên?\nTự kiểm tra: Để quạt nằm chạy mãi trên sàn thì quạt có thể bị nóng, hỏng thêm."
+    },
+    {
+     "id": "t3-q22",
+     "q": "Vì sao không nên ngồi quá gần quạt trong thời gian dài?",
+     "options": [
+      "Vì gió mạnh thổi thẳng lâu dễ bị cảm, khô mắt",
+      "Vì quạt sẽ hết gió",
+      "Vì quạt sẽ đổi màu",
+      "Vì quạt sẽ tự tắt"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Ngồi sát quạt lâu thì có hại gì.\nDấu hiệu nhận biết: “Quá gần”, “thời gian dài” → gió thổi mạnh vào người con rất lâu.\nCách nghĩ: Khi gió thổi mạnh vào mặt một lúc lâu, mắt và mũi con cảm thấy thế nào?\nTự kiểm tra: Quạt không thể đổi màu chỉ vì con ngồi gần nó."
+    },
+    {
+     "id": "t3-q23",
+     "q": "Nhà em bị mất điện. Loại quạt nào vẫn có thể chạy được một thời gian?",
+     "options": [
+      "Quạt tích điện",
+      "Quạt trần",
+      "Quạt treo tường",
+      "Quạt cây"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Quạt nào chạy được khi ổ cắm không có điện.\nDấu hiệu nhận biết: Giống như điện thoại vẫn dùng được khi rút sạc ra, vì đã được nạp điện từ trước.\nCách nghĩ: Hỏi mình: lúc mất điện, mỗi loại quạt lấy điện từ đâu để chạy?\nTự kiểm tra: Nhớ lại một lần mất điện ở nhà: chiếc quạt nào ở nhà con dừng lại ngay?"
+    },
+    {
+     "id": "t3-q24",
+     "q": "Em muốn xoay hướng quạt bàn. Em nên:",
+     "options": [
+      "Cầm vào thân hoặc phía sau đầu quạt để xoay nhẹ",
+      "Thò tay qua lồng để kéo cánh quạt",
+      "Đẩy mạnh lồng quạt khi đang quay nhanh",
+      "Kéo dây điện để xoay quạt"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Xoay quạt thế nào cho đúng.\nDấu hiệu nhận biết: Quạt bàn có nhiều phần: lồng và cánh ở phía trước, thân và đế ở dưới, dây điện ở phía sau.\nCách nghĩ: Trên quạt có phần nào tay có thể nắm mà không chạm tới cánh?\nTự kiểm tra: Hỏi lại mình: cách này có làm tay con chạm tới cánh quạt, làm hỏng dây hay làm quạt bị đổ không?"
+    },
+    {
+     "id": "t3-q25",
+     "q": "Bộ phận điều khiển của quạt điện thường có:",
+     "options": [
+      "Các nút bật, tắt, chọn tốc độ và hẹn giờ",
+      "Cánh quạt và lồng quạt",
+      "Bóng đèn và chụp đèn",
+      "Ăng-ten và loa"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Bộ phận điều khiển gồm những gì.\nDấu hiệu nhận biết: Điều khiển là ra lệnh cho quạt: chạy, dừng, nhanh, chậm.\nCách nghĩ: Khi muốn quạt làm theo ý mình, con bấm vào đâu?\nTự kiểm tra: Bóng đèn và chụp đèn là bộ phận của đèn học, không phải của quạt."
+    },
+    {
+     "id": "t3-q26",
+     "q": "Vì sao trẻ em không được tự tháo lồng quạt?",
+     "options": [
+      "Vì có thể bị cánh quạt cắt vào tay hoặc bị điện giật",
+      "Vì lồng quạt rất đẹp",
+      "Vì quạt sẽ chạy nhanh hơn",
+      "Vì lồng quạt sẽ tự lắp lại"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lí do trẻ em không được tháo lồng quạt.\nDấu hiệu nhận biết: Lồng quạt được lắp để bảo vệ người dùng.\nCách nghĩ: Bỏ lồng ra thì phần nào của quạt lộ ra ngoài? Bên trong quạt có điện không?\nTự kiểm tra: Nhớ lại lồng quạt được lắp vào để làm gì – bỏ nó đi thì mất điều gì?"
+    },
+    {
+     "id": "t3-q27",
+     "q": "Quạt trần đang quay, em muốn tung bóng chơi trong phòng. Em nên:",
+     "options": [
+      "Tung bóng trúng cánh quạt cho vui",
+      "Đứng lên bàn để chạm vào cánh quạt",
+      "Treo đồ chơi lên cánh quạt",
+      "Chờ tắt quạt trần hoặc ra chỗ khác để chơi"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chơi bóng ở gần quạt trần có được không.\nDấu hiệu nhận biết: Quạt trần quay ở trên cao, đúng chỗ quả bóng bay lên.\nCách nghĩ: Nếu quả bóng hay tay con chạm vào cánh quạt trần đang quay thì sao?\nTự kiểm tra: Trèo lên bàn cao vừa dễ ngã vừa ở gần cánh quạt."
+    },
+    {
+     "id": "t3-q28",
+     "q": "Quạt điện cần thứ gì để hoạt động?",
+     "options": [
+      "Điện",
+      "Sức gió ngoài trời",
+      "Nước",
+      "Than củi"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Quạt cần gì để cánh quay được.\nDấu hiệu nhận biết: Quạt có một sợi dây với phích cắm để cắm vào ổ trên tường.\nCách nghĩ: Khi rút phích cắm ra khỏi ổ thì quạt còn quay không? Vậy quạt nhận thứ gì từ ổ cắm?\nTự kiểm tra: Thứ con chọn phải có cả khi quạt đặt trong phòng kín, vào ban đêm."
+    },
+    {
+     "id": "t3-q29",
+     "q": "Bạn Minh đặt quạt sát cạnh giường em bé, thổi thẳng vào em bé. Em khuyên bạn:",
+     "options": [
+      "Bật số lớn hơn cho em bé mát nhanh",
+      "Đặt quạt sát hơn nữa",
+      "Đặt quạt xa hơn, để gió nhẹ và không thổi thẳng vào em bé",
+      "Bỏ lồng quạt ra cho gió mạnh hơn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Dùng quạt cho em bé thế nào cho đúng.\nDấu hiệu nhận biết: Em bé còn nhỏ, rất dễ bị cảm lạnh và hay thò tay nghịch.\nCách nghĩ: Gió mạnh thổi thẳng và quạt ở trong tầm tay em bé – điều nào có thể gây hại?\nTự kiểm tra: Bỏ lồng quạt là việc rất nguy hiểm."
+    },
+    {
+     "id": "t3-q30",
+     "q": "Hết mùa hè, nhà em cất quạt đi. Cách làm đúng là:",
+     "options": [
+      "Để quạt ngoài sân chịu mưa nắng",
+      "Cất quạt vào chỗ ẩm ướt cạnh bồn nước",
+      "Lau sạch, bọc lại và cất ở nơi khô ráo",
+      "Tháo rời từng ốc vít rồi để lung tung"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cất quạt thế nào để năm sau dùng tiếp.\nDấu hiệu nhận biết: Đồ dùng điện sợ bụi bẩn và hơi ẩm.\nCách nghĩ: Muốn sang năm quạt vẫn sạch và chạy tốt, con giữ nó ở chỗ thế nào?\nTự kiểm tra: Tháo rời từng ốc vít thì dễ mất, khó lắp lại."
+    }
+   ],
+   "videos": [
+    {
+     "id": "B3jBwRqyvSM",
+     "title": "Bài 3: Sử dụng quạt điện - Công nghệ 3",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "TslPM4RCHdY",
+     "title": "VIDEO: CÁC BỘ PHẬN CỦA QUẠT - CÓ THUYẾT MINH ( Dùng cho bài dạy Công nghệ 3 - Sử dụng quạt điện )",
+     "channel": "DuyThịnh (Giải  trí & Giáo dục)",
+     "note": "Các bộ phận của quạt điện"
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Bài 4. Sử dụng máy thu thanh",
+   "theory": {
+    "intro": "Bài 4 giúp con biết máy thu thanh (ra-đi-ô, đài) dùng để làm gì, mối liên hệ giữa đài phát thanh và máy thu thanh, các bộ phận chính của máy thu thanh và cách dùng máy đúng cách, an toàn.",
+    "sections": [
+     {
+      "heading": "1. Máy thu thanh dùng để làm gì?",
+      "content": "Máy thu thanh còn gọi là ra-đi-ô hay cái đài. Máy dùng để nghe các chương trình phát thanh như: tin tức thời sự, dự báo thời tiết, ca nhạc, kể chuyện, chương trình dạy học, tình hình giao thông...\nMáy thu thanh chỉ phát ra âm thanh, không có hình ảnh (khác với ti vi).\nNgày nay còn có thể nghe đài bằng điện thoại thông minh, máy thu thanh trên ô tô.",
+      "examples": [
+       "Buổi sáng ông bật đài nghe bản tin thời sự.",
+       "Bố lái ô tô bật kênh giao thông để biết đường nào đang tắc."
+      ]
+     },
+     {
+      "heading": "2. Đài phát thanh và máy thu thanh",
+      "content": "- Đài phát thanh: làm ra các chương trình và phát tín hiệu đi xa. Ở nước ta có Đài Tiếng nói Việt Nam (đài phát thanh quốc gia) và các đài phát thanh địa phương.\n- Máy thu thanh: nhận tín hiệu từ đài phát thanh rồi phát ra âm thanh qua loa.\nĐường đi: Đài phát thanh → tín hiệu → máy thu thanh → âm thanh phát ra ở loa.\nMỗi đài phát trên một kênh riêng; muốn nghe đài nào thì chọn đúng kênh của đài đó.",
+      "examples": [
+       "Ở nhà em nghe được bản tin do Đài Tiếng nói Việt Nam phát ở Hà Nội vì máy thu thanh nhận được tín hiệu của đài."
+      ]
+     },
+     {
+      "heading": "3. Các bộ phận chính của máy thu thanh",
+      "content": "- Ăng-ten: thu (bắt) tín hiệu từ đài phát thanh.\n- Loa: phát ra âm thanh.\n- Nút (núm) bật/tắt nguồn.\n- Nút (núm) chọn kênh, còn gọi là dò đài.\n- Nút (núm) điều chỉnh âm lượng: làm tiếng to hơn hoặc nhỏ hơn.\n- Màn hình hoặc bảng hiển thị: cho biết kênh (tần số) đang chọn.\n- Nguồn điện: pin hoặc dây cắm điện.",
+      "examples": [
+       "Tiếng rè, không rõ → kéo dài ăng-ten, xoay hướng và dò lại kênh từ từ.",
+       "Tiếng quá to → vặn núm âm lượng nhỏ lại."
+      ]
+     },
+     {
+      "heading": "4. Cách sử dụng và giữ gìn máy thu thanh",
+      "content": "Bước 1: Bật nguồn.\nBước 2: Kéo ăng-ten ra, chọn kênh muốn nghe (xoay chậm, từ từ đến khi nghe rõ).\nBước 3: Chỉnh âm lượng vừa đủ nghe, không làm phiền người khác.\nBước 4: Nghe xong thì tắt máy, thu ăng-ten lại.\nGiữ gìn: đặt máy nơi khô ráo, chắc chắn, tránh nước, không làm rơi; máy dùng pin mà lâu không dùng thì tháo pin ra; pin cũ không vứt bừa, nhờ người lớn mang đến nơi thu gom.\nDùng tai nghe: để âm lượng nhỏ vừa phải, không nghe quá lâu.",
+      "examples": [
+       "Cả nhà đang ngủ trưa → vặn nhỏ hoặc tắt đài.",
+       "Máy bị ướt → tắt máy, tháo pin hoặc rút điện, báo người lớn."
+      ]
+     }
+    ],
+    "memorize": [
+     "Máy thu thanh (ra-đi-ô, đài) dùng để nghe các chương trình phát thanh.",
+     "Đài phát thanh → tín hiệu → máy thu thanh → âm thanh ở loa.",
+     "Ăng-ten thu tín hiệu; loa phát âm thanh; núm chọn kênh để dò đài; núm âm lượng chỉnh to nhỏ.",
+     "Máy thu thanh chỉ có âm thanh, không có hình ảnh.",
+     "Nghe với âm lượng vừa đủ, không làm phiền người khác.",
+     "Giữ máy khô ráo; lâu không dùng thì tháo pin; pin cũ đưa đến nơi thu gom."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t4-q1",
+     "q": "Máy thu thanh dùng để:",
+     "options": [
+      "Xem phim hoạt hình có hình ảnh",
+      "Làm mát căn phòng",
+      "Nghe các chương trình phát thanh",
+      "Chiếu sáng bàn học"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Máy thu thanh làm được việc gì.\nDấu hiệu nhận biết: Chú ý chữ “thanh” trong tên máy – nó liên quan tới âm thanh, tiếng.\nCách nghĩ: Ông bà bật máy này lên thì dùng mắt hay dùng tai?\nTự kiểm tra: Làm mát là việc của quạt, không phải của máy thu thanh."
+    },
+    {
+     "id": "t4-q2",
+     "q": "Máy thu thanh còn được gọi là:",
+     "options": [
+      "Ra-đi-ô (cái đài)",
+      "Ti vi",
+      "Máy giặt",
+      "Đèn pin"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tìm một cách gọi khác của máy thu thanh.\nDấu hiệu nhận biết: Một đồ vật có thể có nhiều tên gọi (ví dụ: máy thu hình còn gọi là ti vi).\nCách nghĩ: Nhớ lại lúc ông bà nghe tin tức buổi sáng, ông bà thường nói “bật ... lên nghe” – chỗ trống là gì?\nTự kiểm tra: Ghép thử: “Máy thu thanh còn gọi là ...” rồi đọc lên – tên đó có đúng là cái máy ông bà vẫn bật để nghe không?"
+    },
+    {
+     "id": "t4-q3",
+     "q": "Bộ phận nào của máy thu thanh phát ra âm thanh?",
+     "options": [
+      "Ăng-ten",
+      "Núm chọn kênh",
+      "Nút nguồn",
+      "Loa"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tìm bộ phận tiếng phát ra từ đó.\nDấu hiệu nhận biết: Các bộ phận của máy làm những việc khác nhau: có bộ phận nhận tín hiệu, có bộ phận để bấm, có bộ phận làm ra tiếng.\nCách nghĩ: Nhớ lại bảng các bộ phận trong bài: bộ phận nào có việc là đưa tiếng tới tai người nghe?\nTự kiểm tra: Nút nguồn chỉ để bật, tắt máy."
+    },
+    {
+     "id": "t4-q4",
+     "q": "Ăng-ten của máy thu thanh có tác dụng:",
+     "options": [
+      "Thu tín hiệu từ đài phát thanh",
+      "Phát ra âm thanh",
+      "Điều chỉnh âm lượng",
+      "Bật tắt máy"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Ăng-ten làm nhiệm vụ gì.\nDấu hiệu nhận biết: Ăng-ten là chiếc que dài có thể kéo ra, rút vào.\nCách nghĩ: Khi kéo ăng-ten ra, tiếng đài thường rõ hơn – vì sao? Ăng-ten giúp máy “bắt” được cái gì từ xa?\nTự kiểm tra: Phát ra âm thanh là việc của loa."
+    },
+    {
+     "id": "t4-q5",
+     "q": "Muốn nghe to hơn hoặc nhỏ hơn, em dùng bộ phận nào?",
+     "options": [
+      "Núm chọn kênh",
+      "Ăng-ten",
+      "Nắp đậy pin",
+      "Núm điều chỉnh âm lượng"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Muốn đổi độ to nhỏ của tiếng thì chạm vào đâu.\nDấu hiệu nhận biết: Trên đài có nhiều núm, nút; mỗi cái làm một việc riêng.\nCách nghĩ: Khi xem ti vi, bấm nút “cộng, trừ” trên điều khiển thì tiếng thay đổi thế nào? Trên đài cũng có một núm làm việc giống vậy – tên núm đó là gì?\nTự kiểm tra: Núm chọn kênh dùng để đổi sang đài khác – nó có làm tiếng to lên, nhỏ đi không?"
+    },
+    {
+     "id": "t4-q6",
+     "q": "Đang nghe tin tức, em muốn chuyển sang chương trình ca nhạc của đài khác. Em dùng bộ phận nào?",
+     "options": [
+      "Núm điều chỉnh âm lượng",
+      "Núm chọn kênh",
+      "Ăng-ten",
+      "Nắp đậy pin"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Muốn đổi sang nghe đài khác thì chạm vào đâu.\nDấu hiệu nhận biết: Mỗi đài phát trên một chỗ riêng; muốn nghe đài khác phải “dò” tới chỗ của đài đó.\nCách nghĩ: Mỗi đài giống như một ngôi nhà có số nhà riêng; muốn sang nhà khác phải đổi số nhà. Trên đài, bộ phận nào giúp con đổi “số nhà” đó?\nTự kiểm tra: Nắp đậy pin không thay đổi được chương trình."
+    },
+    {
+     "id": "t4-q7",
+     "q": "Đài phát thanh có nhiệm vụ:",
+     "options": [
+      "Nhận tín hiệu và phát ra tiếng ở nhà em",
+      "Sửa chữa máy thu thanh",
+      "Bán pin cho máy thu thanh",
+      "Làm ra chương trình và phát tín hiệu đi xa"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Việc của đài phát thanh là gì.\nDấu hiệu nhận biết: Phân biệt hai bên: bên phát đi và bên nhận về.\nCách nghĩ: Chiếc đài nhà con là bên nhận. Vậy những người đọc tin, hát ở đài phát thanh là bên nào?\nTự kiểm tra: Sửa máy là việc của thợ sửa chữa."
+    },
+    {
+     "id": "t4-q8",
+     "q": "Thứ tự nào đúng với đường đi của chương trình phát thanh?",
+     "options": [
+      "Máy thu thanh → tín hiệu → đài phát thanh → loa",
+      "Loa → máy thu thanh → tín hiệu → đài phát thanh",
+      "Tín hiệu → loa → đài phát thanh → máy thu thanh",
+      "Đài phát thanh → tín hiệu → máy thu thanh → loa"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Sắp xếp đường đi của tiếng từ nơi làm chương trình tới tai em.\nDấu hiệu nhận biết: Điểm bắt đầu là nơi làm ra chương trình, điểm cuối là chỗ tiếng phát ra cho em nghe.\nCách nghĩ: Người đọc tin ở xa. Tiếng của họ đi qua những gì để tới chiếc máy nhà con, rồi đi ra chỗ nào?\nTự kiểm tra: Đọc lại thứ tự con chọn, kiểm tra xem bước cuối có phải là chỗ con nghe thấy tiếng không."
+    },
+    {
+     "id": "t4-q9",
+     "q": "Đài Tiếng nói Việt Nam là:",
+     "options": [
+      "Một nhà máy sản xuất quạt",
+      "Đài phát thanh quốc gia của Việt Nam",
+      "Một loại máy thu hình",
+      "Một cửa hàng bán đài"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đài Tiếng nói Việt Nam là gì.\nDấu hiệu nhận biết: Chú ý chữ “Tiếng nói” – liên quan tới việc phát đi lời nói, âm thanh.\nCách nghĩ: Các bản tin mà ông bà nghe hằng ngày do đâu làm ra và phát đi khắp cả nước?\nTự kiểm tra: Máy thu hình có màn hình, là đồ dùng trong nhà chứ không phải một đài."
+    },
+    {
+     "id": "t4-q10",
+     "q": "Máy thu thanh phát ra tiếng rè rè, nghe không rõ. Em nên:",
+     "options": [
+      "Đập mạnh máy xuống bàn",
+      "Vặn âm lượng to hết cỡ",
+      "Kéo dài ăng-ten và dò lại kênh cho rõ",
+      "Tháo loa ra xem"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Làm gì khi nghe đài bị rè.\nDấu hiệu nhận biết: Tiếng rè giống như khi gọi điện thoại mà sóng yếu: máy chưa nhận rõ tín hiệu từ đài.\nCách nghĩ: Nhớ lại các bộ phận của đài: bộ phận nào lo việc nhận tín hiệu từ xa? Con dùng nó thế nào để tiếng rõ hơn?\nTự kiểm tra: Vặn to tiếng rè thì tiếng rè cũng to theo."
+    },
+    {
+     "id": "t4-q11",
+     "q": "Khi nghe đài, em nên để âm lượng thế nào?",
+     "options": [
+      "To hết cỡ cho cả xóm cùng nghe",
+      "Vừa đủ nghe, không làm phiền mọi người",
+      "Thật to khi em bé đang ngủ",
+      "Thật to vào giờ nghỉ trưa"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Âm lượng thế nào là hợp lí.\nDấu hiệu nhận biết: Nghe đài là việc của mình, nhưng tiếng có thể bay sang người khác.\nCách nghĩ: Nếu nhà bên cạnh bật đài thật to khi con đang học bài, con thấy thế nào?\nTự kiểm tra: Hỏi lại mình: nếu nhà nào cũng làm như cách con chọn thì xóm con sẽ ồn ào hay dễ chịu?"
+    },
+    {
+     "id": "t4-q12",
+     "q": "Em muốn nghe dự báo thời tiết trên đài. Em làm thế nào?",
+     "options": [
+      "Bật máy rồi vặn âm lượng về nhỏ nhất",
+      "Tắt máy và rút ăng-ten vào",
+      "Mở nắp và tháo pin ra",
+      "Bật máy, chọn kênh có chương trình thời sự, thời tiết"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Các bước để nghe được một chương trình mình muốn.\nDấu hiệu nhận biết: Máy phải chạy và phải đúng đài có bản tin đó.\nCách nghĩ: Nhớ lại các bước dùng máy thu thanh: bước đầu là gì, bước tiếp theo là gì?\nTự kiểm tra: Âm lượng nhỏ nhất thì con có nghe thấy gì không?"
+    },
+    {
+     "id": "t4-q13",
+     "q": "Máy thu thanh chạy bằng pin mà lâu không dùng tới. Em nên:",
+     "options": [
+      "Để pin trong máy nhiều tháng",
+      "Nhờ người lớn tháo pin ra cất riêng",
+      "Ngâm pin vào nước",
+      "Bỏ pin vào bếp lửa"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Xử lí pin khi máy lâu không dùng.\nDấu hiệu nhận biết: Pin để lâu trong máy có thể bị chảy nước, làm hỏng máy.\nCách nghĩ: Muốn máy không bị hỏng vì pin, con cần làm gì? Việc mở nắp, lấy pin ra nên có ai giúp?\nTự kiểm tra: Hỏi lại mình: cách con chọn có giữ cho cả máy và pin an toàn không?"
+    },
+    {
+     "id": "t4-q14",
+     "q": "Pin cũ của máy thu thanh đã hết. Em nên:",
+     "options": [
+      "Để riêng, nhờ người lớn mang đến nơi thu gom pin cũ",
+      "Vứt xuống ao hồ",
+      "Đốt cùng với rác",
+      "Cho em bé cầm chơi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Pin cũ phải xử lí thế nào.\nDấu hiệu nhận biết: Trong pin có chất độc hại cho đất, nước và con người.\nCách nghĩ: Nếu pin bị vứt xuống nước, cá tôm và người dùng nước đó sẽ ra sao? Pin cũ có nên vứt chung với rác thường không?\nTự kiểm tra: Em bé hay cho đồ vào miệng nên không được cầm pin."
+    },
+    {
+     "id": "t4-q15",
+     "q": "Máy thu thanh khác máy thu hình ở điểm nào?",
+     "options": [
+      "Máy thu thanh có màn hình lớn để xem phim",
+      "Máy thu thanh dùng để nấu ăn",
+      "Máy thu thanh chỉ phát âm thanh, không có hình ảnh",
+      "Máy thu thanh không cần tín hiệu từ đài"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Điều khác nhau giữa máy thu thanh và ti vi.\nDấu hiệu nhận biết: “thu thanh” và “thu hình” – chữ cuối cho biết máy nhận về thứ gì.\nCách nghĩ: Ti vi cho con xem và nghe. Còn máy thu thanh thì sao?\nTự kiểm tra: Nhớ lại đường đi: máy nào cũng phải nhận tín hiệu từ đài mới có chương trình."
+    },
+    {
+     "id": "t4-q16",
+     "q": "Ông đang nghe đài, em cần yên tĩnh để học bài. Em nên:",
+     "options": [
+      "Lễ phép xin ông vặn nhỏ tiếng một chút",
+      "Tự ý tắt đài của ông",
+      "Bật ti vi to hơn để át tiếng đài",
+      "Giấu đài của ông đi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách cư xử đúng khi cần yên tĩnh mà ông đang nghe đài.\nDấu hiệu nhận biết: Con cần yên tĩnh, ông cũng đang thích nghe – phải nghĩ cho cả hai người.\nCách nghĩ: Cách nào vừa giúp con học được, vừa để ông vẫn nghe tiếp và không buồn?\nTự kiểm tra: Bật thêm ti vi thì phòng càng ồn hơn."
+    },
+    {
+     "id": "t4-q17",
+     "q": "Máy thu thanh bị nước đổ vào. Em nên:",
+     "options": [
+      "Bật ngay xem máy còn chạy không",
+      "Tắt máy, tháo pin hoặc rút điện và báo người lớn",
+      "Để máy ngoài mưa cho trôi hết nước",
+      "Tiếp tục cắm điện và nghe bình thường"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Xử lí khi máy bị ướt.\nDấu hiệu nhận biết: Nước vào đồ dùng điện có thể gây chập điện, hỏng máy.\nCách nghĩ: Việc đầu tiên là cho điện ngừng chạy trong máy hay là thử máy ngay?\nTự kiểm tra: Để máy ngoài mưa chỉ làm máy ướt thêm."
+    },
+    {
+     "id": "t4-q18",
+     "q": "Nghe đài giúp em điều gì?",
+     "options": [
+      "Làm bài tập thay em",
+      "Giúp em nhìn rõ chữ trong sách",
+      "Biết thêm tin tức, nghe nhạc, nghe kể chuyện",
+      "Làm mát người khi trời nóng"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Lợi ích của việc nghe đài.\nDấu hiệu nhận biết: Nhớ lại: máy thu thanh phát ra những chương trình gì?\nCách nghĩ: Khi nghe đài, con nhận được điều gì qua đôi tai?\nTự kiểm tra: Nhìn rõ chữ là nhờ ánh sáng của đèn, không phải nhờ đài."
+    },
+    {
+     "id": "t4-q19",
+     "q": "Khi dùng tai nghe để nghe đài, em nên:",
+     "options": [
+      "Để âm lượng to hết cỡ",
+      "Đeo tai nghe khi đi qua đường",
+      "Để âm lượng nhỏ vừa phải, không nghe quá lâu",
+      "Nghe liên tục cả ngày"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Dùng tai nghe thế nào để an toàn.\nDấu hiệu nhận biết: Tai nghe đặt sát tai, tiếng đi thẳng vào tai.\nCách nghĩ: Tiếng to sát tai trong thời gian dài thì tai con có bị đau, bị kém đi không?\nTự kiểm tra: Khi qua đường cần nghe được tiếng còi xe."
+    },
+    {
+     "id": "t4-q20",
+     "q": "Nghe đài xong, em nên:",
+     "options": [
+      "Tắt máy và thu ăng-ten lại",
+      "Để máy chạy khi không ai nghe",
+      "Vặn âm lượng thật to rồi đi chơi",
+      "Bẻ cong ăng-ten cho gọn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Việc cần làm khi đã nghe xong.\nDấu hiệu nhận biết: Nghe xong nghĩa là không còn ai dùng máy nữa.\nCách nghĩ: Con muốn chiếc đài ở trạng thái nào khi cất đi để lần sau còn dùng tốt?\nTự kiểm tra: Bẻ cong ăng-ten có thể làm gãy nó."
+    },
+    {
+     "id": "t4-q21",
+     "q": "Em nên dùng ăng-ten của máy thu thanh thế nào?",
+     "options": [
+      "Bẻ gập mạnh",
+      "Kéo ra nhẹ nhàng, xoay hướng để thu tín hiệu tốt",
+      "Dùng làm que đánh kiếm khi chơi",
+      "Kéo mạnh cho dài thêm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách dùng ăng-ten đúng.\nDấu hiệu nhận biết: Ăng-ten là một bộ phận mảnh, dễ gãy.\nCách nghĩ: Ăng-ten được làm ra để giúp máy làm việc gì? Dùng nó vào việc đó thế nào cho khỏi hỏng?\nTự kiểm tra: Dùng ăng-ten để chơi đùa vừa dễ gãy vừa dễ làm bạn bị thương."
+    },
+    {
+     "id": "t4-q22",
+     "q": "Màn hình nhỏ (hoặc vạch chỉ) trên máy thu thanh cho biết:",
+     "options": [
+      "Hình ảnh của người đọc tin",
+      "Nhiệt độ của căn phòng",
+      "Bộ phim đang chiếu",
+      "Kênh đang được chọn"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phần hiển thị trên đài cho con biết điều gì.\nDấu hiệu nhận biết: Màn hình nhỏ này thường nằm ngay cạnh núm dò đài.\nCách nghĩ: Khi con xoay núm dò đài, con số trên màn hình nhỏ thay đổi theo. Vậy con số đó nói lên điều gì?\nTự kiểm tra: Nhiệt độ phòng thì xem ở nhiệt kế, không xem ở đài."
+    },
+    {
+     "id": "t4-q23",
+     "q": "Ngoài máy thu thanh, em có thể nghe đài phát thanh bằng thiết bị nào?",
+     "options": [
+      "Bàn là",
+      "Nồi cơm điện",
+      "Quạt trần",
+      "Điện thoại thông minh có ứng dụng nghe đài"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Thiết bị nào khác cũng nghe được đài.\nDấu hiệu nhận biết: Thiết bị đó phải nhận được tín hiệu và có loa phát ra tiếng.\nCách nghĩ: Với mỗi đồ dùng, hỏi: nó có loa không? Nó có nhận được tín hiệu từ xa không?\nTự kiểm tra: Bàn là chỉ dùng để là phẳng quần áo."
+    },
+    {
+     "id": "t4-q24",
+     "q": "Em nên đặt máy thu thanh ở đâu?",
+     "options": [
+      "Nơi khô ráo, chắc chắn, tránh xa nước",
+      "Cạnh chậu nước rửa bát",
+      "Mép bàn dễ rơi",
+      "Trên nóc bếp đang nấu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chỗ đặt máy thu thanh thế nào là tốt.\nDấu hiệu nhận biết: Máy thu thanh là đồ dùng điện, bên trong có nhiều linh kiện nhỏ.\nCách nghĩ: Với mỗi chỗ, hỏi: “Máy có thể bị ướt, bị nóng hay bị rơi không?”\nTự kiểm tra: Chỗ gần bếp đang nấu rất nóng."
+    },
+    {
+     "id": "t4-q25",
+     "q": "Bấm nút nguồn nhưng máy thu thanh không có tiếng, đèn báo không sáng. Có thể vì:",
+     "options": [
+      "Ăng-ten được kéo quá dài",
+      "Máy hết pin hoặc chưa cắm điện",
+      "Kênh đang phát ca nhạc",
+      "Âm lượng đang vừa phải"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm lí do máy hoàn toàn không chạy.\nDấu hiệu nhận biết: Đã bấm nút nguồn mà đèn báo vẫn không sáng → máy không chạy được chút nào.\nCách nghĩ: Máy muốn chạy thì cần gì đầu tiên? Nếu thiếu thứ đó thì có bộ phận nào hoạt động được không?\nTự kiểm tra: Âm lượng vừa phải thì vẫn có tiếng."
+    },
+    {
+     "id": "t4-q26",
+     "q": "Chương trình nào sau đây em có thể nghe trên máy thu thanh?",
+     "options": [
+      "Phim hoạt hình có hình ảnh màu",
+      "Ảnh chụp gia đình",
+      "Bản tin thời sự buổi sáng",
+      "Trang sách giáo khoa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Máy thu thanh phát được loại chương trình nào.\nDấu hiệu nhận biết: Nhớ lại máy thu thanh có những bộ phận nào và không có bộ phận nào.\nCách nghĩ: Với mỗi lựa chọn, hỏi: “Thứ này nghe bằng tai được hay phải nhìn bằng mắt?”\nTự kiểm tra: Thử nhắm mắt lại tưởng tượng: với thứ con chọn, con có còn hiểu được nội dung không?"
+    },
+    {
+     "id": "t4-q27",
+     "q": "Xoay núm chọn kênh quá nhanh, máy chỉ phát tiếng rè. Em nên:",
+     "options": [
+      "Xoay chậm, từ từ đến khi nghe rõ tiếng",
+      "Xoay thật mạnh cho gãy núm",
+      "Vặn âm lượng to hết cỡ",
+      "Lắc mạnh máy"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Dò kênh thế nào cho đúng.\nDấu hiệu nhận biết: Mỗi kênh chỉ nằm ở một chỗ rất hẹp trên vòng dò.\nCách nghĩ: Giống như tìm một trang trong quyển sách dày – lật vội thì có dễ bỏ qua trang cần tìm không?\nTự kiểm tra: Lắc máy không giúp tìm được kênh."
+    },
+    {
+     "id": "t4-q28",
+     "q": "Em mang máy thu thanh ra sân nghe thì trời bắt đầu mưa. Em nên:",
+     "options": [
+      "Mang ngay máy vào nhà, để nơi khô ráo",
+      "Để máy ngoài sân hứng mưa",
+      "Bật to để nghe tiếng mưa",
+      "Kéo ăng-ten lên hứng nước"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bảo vệ máy khi trời mưa.\nDấu hiệu nhận biết: Máy thu thanh là đồ dùng điện, rất sợ nước.\nCách nghĩ: Để máy không bị ướt, con phải làm gì thật nhanh?\nTự kiểm tra: Bật to tiếng không giúp máy khỏi bị ướt."
+    },
+    {
+     "id": "t4-q29",
+     "q": "Bố đang lái ô tô và muốn biết đường nào đang tắc. Bố có thể:",
+     "options": [
+      "Bật quạt gió trên xe",
+      "Mở cửa kính xe",
+      "Bật máy thu thanh trên xe, chọn kênh giao thông",
+      "Bật đèn trong xe"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách biết tin tình hình đường phố khi đang lái xe.\nDấu hiệu nhận biết: Có những chương trình phát thanh chuyên báo tin về đường xá.\nCách nghĩ: Trên ô tô, thiết bị nào giúp bố nghe được tin tức mà mắt vẫn nhìn đường?\nTự kiểm tra: Bật đèn trong xe chỉ làm sáng xe, không cho biết tin gì."
+    },
+    {
+     "id": "t4-q30",
+     "q": "Vì sao không nên vặn âm lượng quá to trong thời gian dài?",
+     "options": [
+      "Vì máy sẽ biến thành ti vi",
+      "Vì có thể làm hại tai và làm phiền người khác",
+      "Vì pin sẽ đầy hơn",
+      "Vì ăng-ten sẽ dài ra"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tác hại của việc nghe quá to, quá lâu.\nDấu hiệu nhận biết: “Quá to” và “thời gian dài” → tiếng to kéo dài rất lâu.\nCách nghĩ: Khi đứng gần cái loa rất to một lúc lâu, tai con cảm thấy thế nào? Người bên cạnh đang ngủ thì sao?\nTự kiểm tra: Máy không thể tự biến thành đồ dùng khác."
+    }
+   ],
+   "videos": [
+    {
+     "id": "gKhPzhBVZNo",
+     "title": "Bài 4: Sử dụng máy thu thanh - Công nghệ 3",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "Fe6g7isr4Gs",
+     "title": "Công nghệ lớp 3 | Bài 4: Sử dụng máy thu thanh (Tiết 1) | Chỉ 5 Phút Nắm Trọn Kiến Thức",
+     "channel": "Tin Học Và Công Nghệ"
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Bài 5. Sử dụng máy thu hình",
+   "theory": {
+    "intro": "Bài 5 giúp con biết máy thu hình (ti vi) dùng để làm gì, mối liên hệ giữa đài truyền hình và máy thu hình, các bộ phận chính và các nút trên bộ điều khiển, cách xem ti vi đúng cách để bảo vệ mắt và an toàn.",
+    "sections": [
+     {
+      "heading": "1. Máy thu hình dùng để làm gì?",
+      "content": "Máy thu hình còn gọi là ti vi. Ti vi nhận tín hiệu từ đài truyền hình và phát ra cả hình ảnh lẫn âm thanh.\nNhờ ti vi, con có thể xem tin tức, dự báo thời tiết, phim hoạt hình, ca nhạc, chương trình khoa học, chương trình học tập...\nKhác với máy thu thanh (chỉ có tiếng), máy thu hình có màn hình để xem hình ảnh.",
+      "examples": [
+       "Buổi tối cả nhà xem bản tin thời sự trên ti vi.",
+       "Con xem chương trình dạy học trên ti vi để học thêm kiến thức."
+      ]
+     },
+     {
+      "heading": "2. Đài truyền hình và máy thu hình",
+      "content": "- Đài truyền hình: làm ra các chương trình và phát tín hiệu truyền hình. Ví dụ: Đài Truyền hình Việt Nam (các kênh VTV1, VTV2, VTV3...), các đài truyền hình địa phương.\n- Máy thu hình: nhận tín hiệu (qua ăng-ten, dây cáp hoặc mạng internet) rồi hiện hình ảnh trên màn hình và phát âm thanh ra loa.\nĐường đi: Đài truyền hình → tín hiệu → máy thu hình → hình ảnh và âm thanh.",
+      "examples": [
+       "Trận bóng đá diễn ra ở xa nhưng em vẫn xem được trên ti vi vì đài truyền hình phát tín hiệu tới máy thu hình nhà em."
+      ]
+     },
+     {
+      "heading": "3. Các bộ phận chính và bộ điều khiển",
+      "content": "- Màn hình: hiện hình ảnh.\n- Loa: phát âm thanh.\n- Nút nguồn, đèn báo trên thân ti vi.\n- Bộ điều khiển từ xa: giúp bật/tắt, chọn kênh, chỉnh âm lượng mà không cần lại gần ti vi. Các nút thường có:\n  + Nút nguồn: bật, tắt ti vi.\n  + Các nút số và nút chọn kênh (lên, xuống): chuyển kênh.\n  + Nút tăng, giảm âm lượng: chỉnh tiếng to, nhỏ.\n  + Nút tắt tiếng: tạm tắt âm thanh, hình vẫn hiện.",
+      "examples": [
+       "Muốn xem kênh số 3 → bấm nút số 3 trên điều khiển.",
+       "Có điện thoại gọi tới → bấm nút tắt tiếng hoặc giảm âm lượng."
+      ]
+     },
+     {
+      "heading": "4. Xem ti vi đúng cách và an toàn",
+      "content": "- Ngồi ngay ngắn, cách xa màn hình; phòng đủ ánh sáng.\n- Không xem quá lâu; xem một lúc thì nghỉ cho mắt, vận động.\n- Chọn chương trình phù hợp lứa tuổi; làm xong bài tập rồi mới xem, xem trong thời gian bố mẹ cho phép.\n- Để âm lượng vừa phải.\n- Xem xong thì tắt ti vi; không xem thì tắt để tiết kiệm điện.\n- Không chạm phích điện khi tay ướt, không để nước gần ti vi, không leo trèo lên kệ ti vi.\n- Lau ti vi: tắt và rút điện, lau nhẹ bằng khăn khô, mềm.\n- Ti vi mất hình, có mùi khét, tia lửa: tránh xa, báo người lớn. Khi có giông sét: nhờ người lớn tắt ti vi, rút phích cắm.",
+      "examples": [
+       "Bạn ngồi sát màn hình → khuyên bạn lùi ra xa, ngồi ngay ngắn.",
+       "Em bé trèo lên kệ ti vi → bế em xuống, báo người lớn vì ti vi có thể đổ."
+      ]
+     }
+    ],
+    "memorize": [
+     "Máy thu hình (ti vi) phát ra cả hình ảnh và âm thanh.",
+     "Đài truyền hình → tín hiệu → máy thu hình → hình ảnh, âm thanh.",
+     "Màn hình hiện hình ảnh; loa phát âm thanh; bộ điều khiển giúp bật tắt, chọn kênh, chỉnh âm lượng.",
+     "Ngồi ngay ngắn, cách xa màn hình; không xem quá lâu.",
+     "Chọn chương trình phù hợp lứa tuổi; học xong mới xem.",
+     "Lau ti vi khi đã tắt và rút điện; không để nước gần ti vi.",
+     "Xem xong thì tắt ti vi để tiết kiệm điện."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t5-q1",
+     "q": "Máy thu hình còn được gọi là:",
+     "options": [
+      "Ra-đi-ô",
+      "Ti vi",
+      "Máy giặt",
+      "Quạt trần"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tìm một cách gọi khác của máy thu hình.\nDấu hiệu nhận biết: “thu hình” là nhận về hình ảnh – máy này có màn hình.\nCách nghĩ: Ở bài 1, con đã biết một số đồ dùng giúp gia đình nhận tin tức. Đồ dùng nào trong số đó cho con nhìn thấy hình?\nTự kiểm tra: Ra-đi-ô chỉ phát ra tiếng, không có màn hình."
+    },
+    {
+     "id": "t5-q2",
+     "q": "Máy thu hình dùng để:",
+     "options": [
+      "Chỉ nghe tiếng, không có hình",
+      "Giữ thức ăn tươi lâu",
+      "Xem các chương trình có cả hình ảnh và âm thanh",
+      "Làm mát căn phòng"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Máy thu hình làm được việc gì.\nDấu hiệu nhận biết: Nhớ lại: khi xem phim hoạt hình, con dùng những giác quan nào?\nCách nghĩ: Khi ti vi đang bật, con nhìn thấy gì và nghe thấy gì?\nTự kiểm tra: Giữ thức ăn tươi là việc của tủ lạnh."
+    },
+    {
+     "id": "t5-q3",
+     "q": "Hình ảnh của chương trình truyền hình hiện ra ở đâu?",
+     "options": [
+      "Loa",
+      "Dây nguồn",
+      "Màn hình",
+      "Chân đế"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Bộ phận nào cho con nhìn thấy hình.\nDấu hiệu nhận biết: Hình ảnh là thứ con xem bằng mắt.\nCách nghĩ: Khi xem ti vi, mắt con nhìn vào phần nào của nó?\nTự kiểm tra: Dây nguồn chỉ dẫn điện vào ti vi."
+    },
+    {
+     "id": "t5-q4",
+     "q": "Âm thanh của ti vi phát ra từ bộ phận nào?",
+     "options": [
+      "Màn hình",
+      "Nút nguồn",
+      "Dây nguồn",
+      "Loa"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Bộ phận nào làm ra tiếng của ti vi.\nDấu hiệu nhận biết: Mỗi bộ phận làm một việc: có bộ phận cho con xem, có bộ phận cho con nghe.\nCách nghĩ: Nhớ lại máy thu thanh ở bài trước: tiếng phát ra từ bộ phận nào? Ti vi cũng có bộ phận giống như vậy.\nTự kiểm tra: Nút nguồn chỉ dùng để bật, tắt."
+    },
+    {
+     "id": "t5-q5",
+     "q": "Đài truyền hình có nhiệm vụ:",
+     "options": [
+      "Làm ra chương trình và phát tín hiệu truyền hình",
+      "Nhận tín hiệu và hiện hình ở nhà em",
+      "Bán ti vi",
+      "Sửa bộ điều khiển"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Việc của đài truyền hình là gì.\nDấu hiệu nhận biết: Phân biệt hai bên: bên phát đi và bên nhận về.\nCách nghĩ: Chiếc ti vi nhà con là bên nhận. Vậy nơi có các cô chú đọc tin, quay phim là bên nào?\nTự kiểm tra: Bán ti vi là việc của cửa hàng."
+    },
+    {
+     "id": "t5-q6",
+     "q": "Thứ tự nào đúng với đường đi của chương trình truyền hình?",
+     "options": [
+      "Đài truyền hình → tín hiệu → máy thu hình → hình ảnh, âm thanh",
+      "Máy thu hình → tín hiệu → đài truyền hình → hình ảnh, âm thanh",
+      "Hình ảnh, âm thanh → đài truyền hình → máy thu hình → tín hiệu",
+      "Tín hiệu → hình ảnh, âm thanh → máy thu hình → đài truyền hình"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Sắp xếp đường đi của chương trình từ nơi làm ra tới mắt, tai em.\nDấu hiệu nhận biết: Điểm bắt đầu là nơi làm chương trình, điểm cuối là thứ con xem và nghe được.\nCách nghĩ: Chương trình được làm ở rất xa. Nó đi qua những gì để tới phòng khách nhà con?\nTự kiểm tra: Đọc lại thứ tự con chọn, xem bước đầu có phải là nơi làm ra chương trình không."
+    },
+    {
+     "id": "t5-q7",
+     "q": "Em muốn chuyển sang kênh có phim hoạt hình. Em dùng nút nào trên bộ điều khiển?",
+     "options": [
+      "Nút chọn kênh hoặc các nút số",
+      "Nút tăng, giảm âm lượng",
+      "Nút tắt tiếng",
+      "Nút nguồn"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nút nào giúp đổi sang chương trình khác.\nDấu hiệu nhận biết: Mỗi nút trên điều khiển làm một việc riêng.\nCách nghĩ: Bấm nút làm to, nhỏ tiếng thì hình trên màn hình có đổi sang chương trình khác không?\nTự kiểm tra: Nút nguồn chỉ dùng để bật hoặc tắt ti vi."
+    },
+    {
+     "id": "t5-q8",
+     "q": "Ti vi phát tiếng quá to. Em nên:",
+     "options": [
+      "Nhấn nút chọn kênh",
+      "Bấm nút số 1",
+      "Nhấn nút giảm âm lượng",
+      "Lấy tay che màn hình"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Làm gì để tiếng ti vi nhỏ lại.\nDấu hiệu nhận biết: Mỗi nút trên điều khiển làm một việc riêng.\nCách nghĩ: Nhớ lại máy thu thanh: núm nào dùng để vặn tiếng to, nhỏ? Trên điều khiển ti vi cũng có nút làm việc giống vậy.\nTự kiểm tra: Che màn hình thì chỉ không thấy hình, tiếng vẫn vậy."
+    },
+    {
+     "id": "t5-q9",
+     "q": "Khi xem ti vi, em nên ngồi thế nào?",
+     "options": [
+      "Ngồi sát màn hình",
+      "Ngồi ngay ngắn, cách xa màn hình",
+      "Nằm bò ra sàn, ngước mắt nhìn",
+      "Ngồi sát và nghiêng người"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tư thế xem ti vi đúng.\nDấu hiệu nhận biết: Mắt cần được bảo vệ, lưng cần thẳng.\nCách nghĩ: Ánh sáng màn hình ở quá gần thì mắt ra sao? Nằm bò, nghiêng người lâu thì lưng, cổ ra sao?\nTự kiểm tra: Hỏi lại mình: ngồi như vậy một lúc lâu, mắt và lưng con có bị mỏi không?"
+    },
+    {
+     "id": "t5-q10",
+     "q": "Xem ti vi quá lâu có thể gây ra điều gì?",
+     "options": [
+      "Mắt tinh hơn",
+      "Học giỏi hơn",
+      "Khoẻ mạnh hơn",
+      "Mỏi mắt, ảnh hưởng sức khoẻ và thời gian học"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tác hại của việc xem ti vi quá nhiều.\nDấu hiệu nhận biết: Mắt phải nhìn vào màn hình sáng liên tục, người ngồi một chỗ lâu.\nCách nghĩ: Khi con xem ti vi cả buổi, mắt con cảm thấy thế nào? Con còn đủ lúc để học bài, chơi thể thao không?\nTự kiểm tra: Ngồi một chỗ lâu không làm cơ thể khoẻ hơn."
+    },
+    {
+     "id": "t5-q11",
+     "q": "Em xem hoạt hình đã lâu, mẹ nhắc nghỉ. Em nên:",
+     "options": [
+      "Xem tiếp thêm vài tập",
+      "Vặn to hơn để không nghe mẹ nói",
+      "Xin chuyển sang kênh khác để xem tiếp",
+      "Tắt ti vi, cho mắt nghỉ và làm việc khác"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Làm gì khi đã xem đủ lâu.\nDấu hiệu nhận biết: Mẹ nhắc vì lo cho đôi mắt và sức khoẻ của con.\nCách nghĩ: Mắt đã mỏi thì cần được làm gì? Đổi chương trình khác thì mắt có được nghỉ không?\nTự kiểm tra: Con ngoan là con biết nghe lời nhắc đúng của mẹ."
+    },
+    {
+     "id": "t5-q12",
+     "q": "Chương trình nào phù hợp với lứa tuổi của em?",
+     "options": [
+      "Phim có nhiều cảnh bạo lực, đánh nhau",
+      "Chương trình thiếu nhi, khoa học, học tập",
+      "Phim kinh dị đáng sợ",
+      "Chương trình dành riêng cho người lớn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm chương trình hợp với bạn nhỏ lớp 3.\nDấu hiệu nhận biết: Chương trình phù hợp giúp con vui, học thêm điều hay và không làm con sợ hãi.\nCách nghĩ: Sau khi xem, chương trình nào làm con biết thêm điều bổ ích, chương trình nào có thể làm con gặp ác mộng?\nTự kiểm tra: Hỏi lại mình: bố mẹ có yên tâm khi con xem chương trình đó không?"
+    },
+    {
+     "id": "t5-q13",
+     "q": "Ti vi đang xem bỗng mất hình, chỉ còn tiếng. Em nên:",
+     "options": [
+      "Đập mạnh vào màn hình",
+      "Tắt ti vi và báo người lớn kiểm tra",
+      "Tự tháo vỏ ti vi ra xem",
+      "Dùng que chọc vào khe sau ti vi"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Xử lí khi ti vi bị trục trặc.\nDấu hiệu nhận biết: Mất hình là dấu hiệu ti vi có thể bị hỏng.\nCách nghĩ: Bên trong ti vi có điện – trẻ em có nên tự sửa không? Ai có thể xem xét giúp con một cách an toàn?\nTự kiểm tra: Đập vào màn hình có thể làm vỡ màn hình."
+    },
+    {
+     "id": "t5-q14",
+     "q": "Muốn lau màn hình ti vi, em nên:",
+     "options": [
+      "Tắt ti vi, rút phích rồi lau nhẹ bằng khăn khô mềm",
+      "Xịt nước trực tiếp lên màn hình đang bật",
+      "Dùng giẻ cứng chà thật mạnh",
+      "Dùng dao cạo vết bẩn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách lau màn hình đúng.\nDấu hiệu nhận biết: Màn hình mỏng, dễ xước, và ti vi là đồ dùng điện.\nCách nghĩ: Trước khi lau đồ dùng điện cần làm gì? Màn hình dễ xước thì nên lau bằng thứ cứng hay mềm, lau mạnh hay nhẹ?\nTự kiểm tra: Nước và đồ dùng đang có điện không được gặp nhau."
+    },
+    {
+     "id": "t5-q15",
+     "q": "Em bé đang trèo lên kệ ti vi. Em nên:",
+     "options": [
+      "Bế em xuống, báo người lớn vì ti vi có thể đổ",
+      "Để em trèo tiếp cho vui",
+      "Cùng trèo lên với em",
+      "Kéo ti vi về phía mình"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Làm gì khi em bé trèo lên kệ ti vi.\nDấu hiệu nhận biết: Ti vi nặng, nếu đổ có thể đè lên người.\nCách nghĩ: Điều gì cần làm ngay để em bé an toàn? Ai cần biết chuyện này để sắp xếp lại kệ?\nTự kiểm tra: Kéo ti vi về phía mình có thể làm ti vi đổ lên chính con."
+    },
+    {
+     "id": "t5-q16",
+     "q": "Trời tối, em xem ti vi trong phòng. Em nên:",
+     "options": [
+      "Tắt hết đèn, xem trong bóng tối",
+      "Ngồi sát màn hình hơn",
+      "Tăng âm lượng thật to",
+      "Bật thêm đèn để phòng đủ sáng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Xem ti vi lúc trời tối thế nào cho đỡ hại mắt.\nDấu hiệu nhận biết: Trong phòng tối, màn hình rất chói so với xung quanh.\nCách nghĩ: Mắt phải nhìn chỗ quá sáng giữa chỗ quá tối thì có nhanh mỏi không? Ban ngày xem ti vi trong phòng sáng, mắt con có dễ chịu hơn không?\nTự kiểm tra: Tăng tiếng không giúp gì cho mắt."
+    },
+    {
+     "id": "t5-q17",
+     "q": "Bộ điều khiển từ xa của ti vi dùng để:",
+     "options": [
+      "Làm mát ti vi",
+      "Thu tín hiệu từ đài truyền hình",
+      "Phát ra hình ảnh",
+      "Bật tắt, chọn kênh, chỉnh âm lượng từ xa"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Bộ điều khiển giúp làm gì.\nDấu hiệu nhận biết: Bộ điều khiển là vật nhỏ con cầm trong tay khi ngồi cách xa ti vi.\nCách nghĩ: Khi ngồi trên ghế, con muốn ti vi làm theo ý mình thì con bấm vào đâu? Con bấm để làm những việc gì?\nTự kiểm tra: Phát ra hình ảnh là việc của màn hình."
+    },
+    {
+     "id": "t5-q18",
+     "q": "Bộ điều khiển ti vi bấm không ăn, có thể do hết pin. Em nên:",
+     "options": [
+      "Đập mạnh điều khiển xuống bàn",
+      "Nhờ người lớn thay pin mới",
+      "Ngâm điều khiển vào nước",
+      "Bấm thật mạnh liên tục các nút"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Xử lí khi điều khiển hết pin.\nDấu hiệu nhận biết: Đồ dùng chạy bằng pin sẽ ngừng hoạt động khi pin hết.\nCách nghĩ: Pin hết thì cần làm gì để điều khiển chạy lại? Việc mở nắp pin nên có ai giúp?\nTự kiểm tra: Bấm thật mạnh không làm pin đầy lại, chỉ làm hỏng nút."
+    },
+    {
+     "id": "t5-q19",
+     "q": "Nút “tắt tiếng” trên bộ điều khiển dùng để:",
+     "options": [
+      "Tắt hẳn ti vi",
+      "Đổi sang kênh khác",
+      "Tạm thời tắt âm thanh, hình vẫn hiện",
+      "Tăng độ sáng màn hình"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nút tắt tiếng làm gì.\nDấu hiệu nhận biết: Đọc kĩ tên nút xem nút này tắt cái gì.\nCách nghĩ: Khi bấm nút này, con còn nghe thấy gì không? Còn nhìn thấy gì không?\nTự kiểm tra: Đổi sang kênh khác là việc của nút chọn kênh."
+    },
+    {
+     "id": "t5-q20",
+     "q": "Cả nhà đang xem ti vi thì bố có điện thoại gọi tới. Em nên:",
+     "options": [
+      "Giảm âm lượng hoặc tắt tiếng để bố nghe điện thoại",
+      "Vặn ti vi to hơn",
+      "Chuyển kênh liên tục",
+      "Rút phích cắm ra rồi cắm lại"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Con làm gì để giúp bố trong lúc này.\nDấu hiệu nhận biết: Tiếng ti vi có thể át tiếng nói trong điện thoại.\nCách nghĩ: Điều gì cần thay đổi để phòng yên tĩnh hơn? Nút nào trên điều khiển làm được việc đó?\nTự kiểm tra: Rút phích rồi cắm lại có thể làm ti vi nhanh hỏng."
+    },
+    {
+     "id": "t5-q21",
+     "q": "Em nên đặt ti vi ở đâu?",
+     "options": [
+      "Ở mép bàn dễ đổ",
+      "Cạnh vòi nước",
+      "Dưới cửa sổ hứng mưa",
+      "Trên kệ chắc chắn, tránh nơi ẩm ướt"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chỗ đặt ti vi an toàn.\nDấu hiệu nhận biết: Ti vi nặng, dễ vỡ và là đồ dùng điện.\nCách nghĩ: Với mỗi chỗ, hỏi: “Ti vi có thể bị đổ hay bị ướt không?”\nTự kiểm tra: Ở mép bàn, chỉ một cú va nhẹ ti vi có thể rơi xuống."
+    },
+    {
+     "id": "t5-q22",
+     "q": "Em thấy có khói và mùi khét bốc ra từ phía sau ti vi. Em nên:",
+     "options": [
+      "Lại gần ngó vào xem",
+      "Tránh xa và gọi ngay người lớn ngắt điện",
+      "Dội nước lên ti vi đang cắm điện",
+      "Tiếp tục xem chương trình"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Xử lí khi ti vi có khói, mùi khét.\nDấu hiệu nhận biết: Khói và mùi khét là dấu hiệu có thể sắp cháy.\nCách nghĩ: Điều quan trọng nhất là giữ cho con an toàn hay xem cho rõ chuyện gì đang xảy ra? Ai cần được báo ngay?\nTự kiểm tra: Nước gặp đồ dùng đang có điện là rất nguy hiểm."
+    },
+    {
+     "id": "t5-q23",
+     "q": "Máy thu hình có thể nhận tín hiệu qua:",
+     "options": [
+      "Bóng đèn",
+      "Cánh quạt",
+      "Ăng-ten, dây cáp hoặc mạng internet",
+      "Nồi cơm điện"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Ti vi nhận tín hiệu bằng đường nào.\nDấu hiệu nhận biết: Tín hiệu đi từ đài truyền hình tới ti vi cần có đường để đi vào máy.\nCách nghĩ: Nhớ lại máy thu thanh nhận tín hiệu nhờ bộ phận nào? Phía sau ti vi nhà con có những sợi dây hay que nào cắm vào?\nTự kiểm tra: Cánh quạt là bộ phận của quạt điện, không dùng để nhận tín hiệu."
+    },
+    {
+     "id": "t5-q24",
+     "q": "Xem chương trình dạy học trên ti vi giúp em:",
+     "options": [
+      "Học thêm kiến thức mới",
+      "Không cần đến trường nữa",
+      "Không cần làm bài tập",
+      "Ngủ ngon hơn khi xem đến khuya"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lợi ích của chương trình dạy học trên ti vi.\nDấu hiệu nhận biết: Chương trình dạy học là chương trình giảng bài, giới thiệu điều hay trên ti vi.\nCách nghĩ: Sau khi xem một chương trình khoa học, con biết thêm được điều gì?\nTự kiểm tra: Xem ti vi khuya làm con thiếu ngủ chứ không ngủ ngon hơn."
+    },
+    {
+     "id": "t5-q25",
+     "q": "Em muốn xem phim hoạt hình lúc 7 giờ tối nhưng chưa làm bài tập. Em nên:",
+     "options": [
+      "Bỏ bài tập để xem",
+      "Làm xong bài tập rồi xem trong thời gian bố mẹ cho phép",
+      "Vừa xem vừa làm bài",
+      "Xem đến khuya rồi mới làm bài"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Sắp xếp việc học và xem ti vi.\nDấu hiệu nhận biết: Việc nào quan trọng hơn thì làm trước.\nCách nghĩ: Vừa xem vừa làm bài thì bài có đúng, có đẹp không? Xem tới khuya thì sáng mai con có mệt không?\nTự kiểm tra: Hỏi lại mình: cách này người lớn trong nhà có đồng ý không?"
+    },
+    {
+     "id": "t5-q26",
+     "q": "Thứ tự đúng khi bật ti vi xem chương trình là:",
+     "options": [
+      "Chọn kênh → cắm điện → chỉnh âm lượng → bật nút nguồn",
+      "Chỉnh âm lượng → chọn kênh → bật nút nguồn → cắm điện",
+      "Cắm điện → bật nút nguồn → chọn kênh → chỉnh âm lượng",
+      "Bật nút nguồn → chỉnh âm lượng → cắm điện → chọn kênh"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Sắp xếp các bước bật ti vi.\nDấu hiệu nhận biết: Ti vi phải có điện và được bật lên thì các nút khác mới có tác dụng.\nCách nghĩ: Nếu ti vi chưa có điện mà con bấm chọn kênh thì có thấy gì không? Bước nào phải làm đầu tiên?\nTự kiểm tra: Làm thử từng bước theo thứ tự con chọn, xem bước nào cũng làm được không."
+    },
+    {
+     "id": "t5-q27",
+     "q": "Xem ti vi xong, em nên:",
+     "options": [
+      "Để ti vi chạy dù không ai xem",
+      "Tắt ti vi bằng nút nguồn",
+      "Lấy khăn trùm lên ti vi đang bật",
+      "Giật dây điện để tắt"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc cần làm khi đã xem xong.\nDấu hiệu nhận biết: Ti vi bật thì luôn tốn điện.\nCách nghĩ: Không ai xem mà ti vi vẫn chạy thì có ích gì không? Tắt ti vi bằng cách nào thì không làm hỏng dây, không nguy hiểm?\nTự kiểm tra: Giật dây điện có thể làm đứt, hở dây."
+    },
+    {
+     "id": "t5-q28",
+     "q": "Máy thu hình khác máy thu thanh ở điểm nào?",
+     "options": [
+      "Máy thu hình có màn hình hiện hình ảnh",
+      "Máy thu hình không có loa",
+      "Máy thu hình không cần tín hiệu",
+      "Máy thu hình không dùng điện"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Điều khác nhau giữa ti vi và đài.\nDấu hiệu nhận biết: So sánh xem với mỗi máy, con dùng những giác quan nào.\nCách nghĩ: Khi dùng đài, con chỉ nghe. Khi dùng ti vi, con còn làm được gì thêm?\nTự kiểm tra: Nhớ lại: ti vi vẫn phát ra tiếng nói, tiếng nhạc."
+    },
+    {
+     "id": "t5-q29",
+     "q": "Việc nào giúp dùng ti vi tiết kiệm điện?",
+     "options": [
+      "Bật ti vi suốt ngày cho vui nhà",
+      "Bật nhiều ti vi cùng lúc",
+      "Để độ sáng màn hình cao nhất",
+      "Tắt ti vi khi không có ai xem"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm cách dùng ti vi đỡ tốn điện.\nDấu hiệu nhận biết: “Tiết kiệm điện” là dùng điện ít đi, không để phí.\nCách nghĩ: Với mỗi việc, hỏi: “Việc này làm ti vi chạy nhiều hơn hay ít hơn?”\nTự kiểm tra: Bật nhiều ti vi cùng lúc thì tốn gấp nhiều lần."
+    },
+    {
+     "id": "t5-q30",
+     "q": "Đang xem ti vi thì trời có giông, sấm sét lớn. Em nên:",
+     "options": [
+      "Vặn to hơn để át tiếng sấm",
+      "Ngồi sát ti vi hơn",
+      "Nhờ người lớn tắt ti vi và rút phích cắm",
+      "Chạy ra ngoài trời mưa chỉnh ăng-ten"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Làm gì với ti vi khi có sấm sét.\nDấu hiệu nhận biết: Sét có thể đi theo dây điện, dây ăng-ten làm hỏng đồ dùng điện.\nCách nghĩ: Để ti vi an toàn khi có sét, ti vi nên còn nối với điện hay không?\nTự kiểm tra: Ra ngoài trời khi có sấm sét là rất nguy hiểm."
+    }
+   ],
+   "videos": [
+    {
+     "id": "QG9OZs8SLf0",
+     "title": "Bài 5: Sử dụng máy thu hình - Công nghệ 3",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "dJ8inGSu1Ro",
+     "title": "Công nghệ lớp 3 | Bài 5: Sử dụng máy thu hình (Tiết 1) | Chỉ 5 Phút Nắm Trọn Kiến Thức",
+     "channel": "Tin Học Và Công Nghệ"
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Bài 6. An toàn với môi trường công nghệ trong gia đình",
+   "theory": {
+    "intro": "Bài 6 giúp con nhận biết những tình huống mất an toàn với đồ dùng công nghệ trong gia đình (điện, vật nóng, vật sắc nhọn), biết cách phòng tránh và biết làm gì khi gặp tình huống nguy hiểm như điện giật, bỏng, cháy.",
+    "sections": [
+     {
+      "heading": "1. Môi trường công nghệ trong gia đình",
+      "content": "Trong nhà con có rất nhiều sản phẩm công nghệ:\n- Đồ dùng điện: ổ cắm, dây điện, đèn, quạt, ti vi, tủ lạnh, nồi cơm điện, ấm siêu tốc, bàn là, lò vi sóng, máy sấy tóc...\n- Đồ dùng tạo nhiệt (nóng): bếp ga, bếp điện, bàn là, nồi cơm điện, ấm đun nước.\n- Đồ dùng sắc nhọn: dao, kéo, máy xay sinh tố.\nChúng giúp cuộc sống tiện lợi, nhưng dùng sai có thể gây điện giật, bỏng, đứt tay, cháy nổ.",
+      "examples": [
+       "Bàn là vừa dùng xong vẫn rất nóng → có thể gây bỏng.",
+       "Dây điện bị hở → có thể gây điện giật."
+      ]
+     },
+     {
+      "heading": "2. Những tình huống mất an toàn",
+      "content": "- Thò tay, đinh, que kim loại vào lỗ ổ cắm.\n- Chạm vào dây điện hở, ổ cắm bị cháy đen; cắm, rút điện khi tay ướt.\n- Cắm quá nhiều phích vào một ổ cắm (ổ bị quá nóng, dễ chập cháy).\n- Chạm vào vật đang nóng: bàn là, nồi cơm đang nấu (hơi nước ở van), ấm nước vừa sôi, bếp đang đun.\n- Chơi đùa gần bếp, nghịch núm vặn bếp ga.\n- Cầm dao, kéo chạy nhảy; đưa mũi dao, mũi kéo về phía người khác.\n- Cho tay vào quạt đang quay, máy xay đang chạy; cho đồ kim loại vào lò vi sóng.",
+      "examples": [
+       "Bạn dùng đinh chọc vào ổ cắm → rất nguy hiểm, phải ngăn lại và báo người lớn."
+      ]
+     },
+     {
+      "heading": "3. Cách phòng tránh",
+      "content": "- Không chạm vào ổ cắm, dây điện; lau khô tay trước khi dùng đồ điện.\n- Tránh xa đồ dùng đang nóng; để người lớn rót nước sôi, bưng nồi nóng.\n- Cất dao, kéo đúng chỗ; khi đưa kéo cho người khác thì khép lưỡi kéo, đưa phần tay cầm về phía người nhận.\n- Ổ cắm nên ở trên cao hoặc có nắp che khi nhà có em nhỏ.\n- Sắp xếp dây điện gọn gàng để không vấp ngã.\n- Ra khỏi nhà: tắt đồ dùng điện không cần thiết, khoá van ga.\n- Thấy đồ dùng có mùi khét, khói, tia lửa, tiếng lách tách: tránh xa, báo người lớn.",
+      "examples": [
+       "Em muốn giúp mẹ nấu ăn → làm việc nhẹ như nhặt rau, bày bát đũa."
+      ]
+     },
+     {
+      "heading": "4. Xử lí khi gặp tình huống nguy hiểm",
+      "content": "Khi thấy người bị điện giật:\n- Không chạm trực tiếp vào người bị điện giật.\n- Nhanh chóng ngắt nguồn điện (rút phích cắm, ngắt cầu dao) nếu với tới được, hoặc dùng vật khô không dẫn điện (gậy gỗ khô, gậy tre khô, thước nhựa) để tách người khỏi dây điện.\n- Gọi người lớn giúp đỡ, gọi cấp cứu 115.\nKhi bị bỏng nhẹ: xả nước mát, sạch lên chỗ bỏng, báo người lớn; không bôi kem đánh răng, không chọc vỡ chỗ phồng.\nKhi thấy cháy: chạy ra xa, gọi người lớn; số cứu hoả là 114. Không dội nước vào chỗ cháy có điện.\nNgửi thấy mùi ga: không bật lửa, không bật công tắc điện, mở cửa cho thoáng, báo người lớn.\nCác số khẩn cấp: 113 (công an), 114 (cứu hoả), 115 (cấp cứu y tế), 111 (bảo vệ trẻ em).",
+      "examples": [
+       "Thấy bạn bị điện giật → không kéo tay bạn, hô to gọi người lớn, ngắt điện hoặc dùng gậy gỗ khô gạt dây điện ra."
+      ]
+     }
+    ],
+    "memorize": [
+     "Ba loại nguy hiểm thường gặp trong nhà: điện, vật nóng, vật sắc nhọn.",
+     "Không thò tay, đồ vật vào ổ cắm; không chạm dây điện hở; không dùng đồ điện khi tay ướt.",
+     "Không cắm quá nhiều phích vào một ổ cắm.",
+     "Tránh xa bàn là, nồi, ấm, bếp đang nóng; không chơi gần bếp.",
+     "Người bị điện giật: không chạm trực tiếp, ngắt điện hoặc dùng vật khô không dẫn điện, gọi người lớn.",
+     "Bỏng nhẹ: xả nước mát sạch, báo người lớn.",
+     "Số khẩn cấp: 113 công an, 114 cứu hoả, 115 cấp cứu."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t6-q1",
+     "q": "Việc làm nào sau đây là nguy hiểm?",
+     "options": [
+      "Ngồi đọc sách bên đèn học",
+      "Thò ngón tay vào lỗ ổ cắm điện",
+      "Tắt quạt khi ra khỏi phòng",
+      "Cất kéo vào hộp bút"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm việc có thể làm con bị thương.\nDấu hiệu nhận biết: Nghĩ tới ba loại nguy hiểm trong nhà: điện, vật nóng, vật sắc nhọn.\nCách nghĩ: Với mỗi việc, hỏi: “Làm việc này, con có thể bị điện giật, bị bỏng hay bị đứt tay không?”\nTự kiểm tra: Tắt quạt khi ra khỏi phòng là việc tốt, giúp tiết kiệm điện."
+    },
+    {
+     "id": "t6-q2",
+     "q": "Cắm quá nhiều phích điện vào cùng một ổ cắm có thể:",
+     "options": [
+      "Giúp tiết kiệm điện",
+      "Làm ổ cắm quá nóng, gây chập cháy",
+      "Làm đồ dùng chạy khoẻ hơn",
+      "Giúp ổ cắm bền hơn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điều gì xảy ra khi một ổ cắm phải “gánh” quá nhiều đồ dùng.\nDấu hiệu nhận biết: Giống như một người phải mang quá nhiều đồ nặng cùng lúc.\nCách nghĩ: Ổ cắm phải cho dòng điện đi qua nhiều hơn sức của nó thì ổ cắm sẽ thế nào?\nTự kiểm tra: Cắm nhiều đồ hơn thì dùng nhiều điện hơn, không phải ít đi."
+    },
+    {
+     "id": "t6-q3",
+     "q": "Mẹ vừa là quần áo xong, bàn là đang để trên bàn. Em nên:",
+     "options": [
+      "Sờ thử mặt đế xem còn nóng không",
+      "Tránh xa, không chạm vào mặt đế bàn là",
+      "Lấy bàn là chơi là đồ chơi",
+      "Đặt bàn là lên chăn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Làm gì với bàn là vừa dùng xong.\nDấu hiệu nhận biết: Bàn là vừa dùng xong vẫn còn rất nóng một lúc lâu.\nCách nghĩ: Nếu tay con đụng phải chỗ rất nóng thì sao? Cách nào giữ cho tay con an toàn?\nTự kiểm tra: Vải, chăn đặt dưới vật rất nóng có thể bị cháy xém."
+    },
+    {
+     "id": "t6-q4",
+     "q": "Nồi cơm điện đang nấu, hơi nước phụt ra từ nắp nồi. Em nên:",
+     "options": [
+      "Không đưa tay, mặt lại gần chỗ hơi nước",
+      "Mở nắp nồi ra xem cơm chín chưa",
+      "Lấy tay bịt chỗ hơi nước phụt ra",
+      "Ghé mặt sát vào ngửi mùi cơm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Làm gì khi nồi cơm đang bốc hơi.\nDấu hiệu nhận biết: Hơi nước từ nồi đang nấu rất nóng, có thể gây bỏng.\nCách nghĩ: Với mỗi cách, hỏi: “Tay hay mặt con có ở sát hơi nóng không?”\nTự kiểm tra: Mở nắp nồi đang nấu làm hơi nóng phụt ra nhiều hơn."
+    },
+    {
+     "id": "t6-q5",
+     "q": "Ấm siêu tốc vừa đun sôi nước. Em khát nước. Em nên:",
+     "options": [
+      "Tự bê ấm chạy đi rót",
+      "Mở nắp ấm ngó vào",
+      "Nhờ người lớn rót nước, em đứng xa",
+      "Chạm tay vào thân ấm xem nóng không"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Làm gì khi muốn uống nước từ ấm vừa sôi.\nDấu hiệu nhận biết: Nước vừa sôi rất nóng, đổ ra là bỏng nặng.\nCách nghĩ: Trẻ em lớp 3 bê ấm nước sôi có chắc tay không? Ai làm việc này an toàn hơn?\nTự kiểm tra: Hỏi lại mình: cách này có để da con gần nước sôi hay hơi nóng không?"
+    },
+    {
+     "id": "t6-q6",
+     "q": "Em phát hiện bạn bị điện giật. Việc làm đúng là:",
+     "options": [
+      "Lao vào kéo tay bạn ra ngay",
+      "Dùng que sắt gạt bạn ra",
+      "Không chạm vào bạn, nhanh chóng ngắt điện và gọi người lớn",
+      "Hắt nước vào bạn cho tỉnh"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cứu bạn bị điện giật thế nào cho an toàn.\nDấu hiệu nhận biết: Điện có thể truyền từ người bạn sang người con nếu con đụng vào bạn.\nCách nghĩ: Với mỗi cách, hỏi: “Điện có thể đi qua thứ này sang người con không?” (Nhớ: kim loại và nước đều dẫn điện.)\nTự kiểm tra: Đọc lại cách con chọn: con có giúp được bạn mà bản thân con vẫn an toàn không?"
+    },
+    {
+     "id": "t6-q7",
+     "q": "Vật nào có thể dùng để gạt dây điện ra khỏi người bị điện giật?",
+     "options": [
+      "Thanh sắt",
+      "Cành cây ướt",
+      "Cái muôi inox",
+      "Gậy gỗ khô"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tìm vật an toàn để tách người khỏi dây điện.\nDấu hiệu nhận biết: Vật dùng để gạt phải là vật không cho điện đi qua.\nCách nghĩ: Nhớ lại phần “Xử lí khi gặp tình huống nguy hiểm”: vật dùng để gạt cần làm bằng chất gì, và cần khô hay ướt?\nTự kiểm tra: Inox cũng là một loại kim loại."
+    },
+    {
+     "id": "t6-q8",
+     "q": "Sau cơn mưa, em thấy một sợi dây điện bị đứt rơi xuống sân. Em nên:",
+     "options": [
+      "Lại gần nhặt lên cất đi",
+      "Tránh xa và báo ngay cho người lớn",
+      "Lấy chân gạt dây sang bên",
+      "Lấy que sắt khều dây lên"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Làm gì khi thấy dây điện đứt rơi xuống đất.\nDấu hiệu nhận biết: Dây điện đứt có thể vẫn còn điện, nhất là khi đất đang ướt.\nCách nghĩ: Việc an toàn nhất cho cơ thể con là gì? Ai cần biết để gọi thợ điện tới?\nTự kiểm tra: Hỏi lại mình: cách này có làm con chạm vào dây, dù là gián tiếp không?"
+    },
+    {
+     "id": "t6-q9",
+     "q": "Dao, kéo trong nhà nên được cất thế nào?",
+     "options": [
+      "Để trên giường ngủ",
+      "Đưa cho em bé cầm chơi",
+      "Cất vào đúng chỗ, xa tầm với của em nhỏ",
+      "Để lẫn trong hộp đồ chơi"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách cất dao kéo an toàn.\nDấu hiệu nhận biết: Dao, kéo là vật sắc nhọn, dễ gây đứt tay.\nCách nghĩ: Nếu một bạn nhỏ tuổi vô tình cầm được dao kéo thì sao? Chỗ cất thế nào để em không lấy được?\nTự kiểm tra: Giường ngủ là chỗ nằm, dao kéo để đó có thể đâm vào người."
+    },
+    {
+     "id": "t6-q10",
+     "q": "Em cần đưa chiếc kéo cho bạn. Cách đưa an toàn là:",
+     "options": [
+      "Ném kéo sang cho bạn",
+      "Đưa mũi kéo hướng về phía bạn",
+      "Mở to lưỡi kéo rồi đưa",
+      "Khép lưỡi kéo, đưa phần tay cầm về phía bạn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đưa kéo thế nào để bạn không bị thương.\nDấu hiệu nhận biết: Chiếc kéo có hai phần: phần tay cầm và phần lưỡi.\nCách nghĩ: Khi bạn đưa tay ra nhận, tay bạn nên chạm vào phần nào của kéo? Phần sắc nên ở đâu?\nTự kiểm tra: Ném kéo có thể làm kéo rơi trúng người."
+    },
+    {
+     "id": "t6-q11",
+     "q": "Mẹ đang nấu ăn bằng bếp ga. Em nên:",
+     "options": [
+      "Đứng sát bếp nghịch núm vặn",
+      "Đặt đồ chơi bằng nhựa cạnh bếp",
+      "Thổi vào ngọn lửa cho vui",
+      "Không chơi đùa, chạy nhảy gần bếp"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cư xử thế nào khi bếp đang đun.\nDấu hiệu nhận biết: Bếp đang đun có lửa, nồi chảo rất nóng.\nCách nghĩ: Nô đùa hay nghịch ngợm gần lửa có thể gây ra chuyện gì cho con và cho mẹ?\nTự kiểm tra: Đồ nhựa để gần lửa có thể chảy, cháy."
+    },
+    {
+     "id": "t6-q12",
+     "q": "Em ngửi thấy mùi ga trong bếp. Em nên:",
+     "options": [
+      "Bật đèn để tìm chỗ rò ga",
+      "Dùng bật lửa để kiểm tra",
+      "Không bật lửa hay công tắc điện, mở cửa và báo người lớn",
+      "Đóng kín cửa rồi đi ngủ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Làm gì khi nghi bị rò ga.\nDấu hiệu nhận biết: Ga bị rò rất dễ bắt lửa, gặp tia lửa nhỏ cũng có thể gây nổ.\nCách nghĩ: Trong nhà, những việc nào có thể sinh ra tia lửa nhỏ mà mắt khó thấy? Muốn ga bay bớt đi thì không khí nên được lưu thông hay bị giữ lại?\nTự kiểm tra: Làm thử từng bước trong đầu: bước nào cũng phải an toàn khi trong nhà đang có ga."
+    },
+    {
+     "id": "t6-q13",
+     "q": "Ổ cắm điện bị cháy đen và có tiếng lách tách. Em nên:",
+     "options": [
+      "Cố cắm phích vào cho được",
+      "Lấy tay sờ thử",
+      "Không cắm điện vào ổ đó và báo người lớn sửa",
+      "Đổ nước vào ổ cho nguội"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Xử lí khi ổ cắm có dấu hiệu hỏng.\nDấu hiệu nhận biết: Vết cháy đen và tiếng lách tách là dấu hiệu ổ cắm đang bị chập.\nCách nghĩ: Ổ cắm đang hỏng mà vẫn dùng thì có thể gây ra chuyện gì? Ai có thể sửa ổ cắm?\nTự kiểm tra: Nước gặp chỗ có điện là rất nguy hiểm."
+    },
+    {
+     "id": "t6-q14",
+     "q": "Em bé bò lại gần ổ cắm điện ở sát sàn nhà. Em nên:",
+     "options": [
+      "Để em tự khám phá",
+      "Bế em ra xa và nhờ người lớn che ổ cắm lại",
+      "Đưa cho em chiếc thìa để chơi",
+      "Chỉ cho em cách cắm phích"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Làm gì khi em bé lại gần ổ cắm.\nDấu hiệu nhận biết: Em bé hay tò mò, thích thò ngón tay hay đồ vật vào lỗ nhỏ.\nCách nghĩ: Điều gì cần làm ngay để em an toàn? Làm sao để lần sau em không chạm được vào ổ cắm nữa?\nTự kiểm tra: Chiếc thìa bằng kim loại thò vào ổ cắm có thể gây điện giật."
+    },
+    {
+     "id": "t6-q15",
+     "q": "Em vừa tắm xong, tay chân còn ướt, muốn dùng máy sấy tóc. Em nên:",
+     "options": [
+      "Cắm máy sấy ngay trong nhà tắm ướt",
+      "Cầm máy sấy khi tay đang ướt",
+      "Đứng trên sàn ướt để sấy cho nhanh",
+      "Lau khô người, khô tay rồi nhờ người lớn giúp"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Dùng máy sấy tóc khi người còn ướt có được không.\nDấu hiệu nhận biết: Nước dẫn điện, người ướt chạm đồ điện dễ bị điện giật.\nCách nghĩ: Trước khi dùng đồ điện, tay và chân con cần ở trạng thái thế nào? Chỗ đứng cần ra sao?\nTự kiểm tra: Đọc lại cách con chọn: nó có làm đúng các điều an toàn khi dùng đồ điện mà con đã học không?"
+    },
+    {
+     "id": "t6-q16",
+     "q": "Em lỡ chạm tay vào nồi nóng, ngón tay bị bỏng nhẹ, đỏ rát. Em nên:",
+     "options": [
+      "Bôi kem đánh răng lên chỗ bỏng",
+      "Chọc vỡ chỗ bị phồng",
+      "Xả nước mát, sạch lên chỗ bỏng và báo người lớn",
+      "Giấu đi không cho ai biết"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Xử lí ban đầu khi bị bỏng nhẹ.\nDấu hiệu nhận biết: Da bị bỏng đang nóng rát và rất dễ bị nhiễm trùng.\nCách nghĩ: Chỗ bỏng cần được làm dịu bớt nóng mà không bị bẩn thêm. Trong nhà có thứ gì làm được việc đó? Ai cần biết để chăm sóc tiếp cho con?\nTự kiểm tra: Chọc vỡ chỗ phồng dễ làm vết bỏng bị nhiễm trùng."
+    },
+    {
+     "id": "t6-q17",
+     "q": "Vì sao không được cho bát, thìa bằng kim loại vào lò vi sóng?",
+     "options": [
+      "Vì đồ ăn sẽ ngon hơn",
+      "Vì có thể gây tia lửa, làm cháy hỏng lò",
+      "Vì lò sẽ chạy nhanh hơn",
+      "Vì kim loại sẽ biến thành nhựa"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Lí do không cho đồ kim loại vào lò vi sóng.\nDấu hiệu nhận biết: Lò vi sóng chỉ dùng với hộp, bát được ghi là dùng được cho lò.\nCách nghĩ: Nhớ lại phần “Những tình huống mất an toàn”: cho đồ kim loại vào lò vi sóng thuộc nhóm việc nào? Nó có thể gây ra chuyện gì cho chiếc lò?\nTự kiểm tra: Kim loại không thể tự biến thành chất khác."
+    },
+    {
+     "id": "t6-q18",
+     "q": "Cần gọi xe cấp cứu y tế, em bấm số nào?",
+     "options": [
+      "115",
+      "113",
+      "114",
+      "111"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Số điện thoại gọi xe cứu thương.\nDấu hiệu nhận biết: Các số khẩn cấp ở Việt Nam đều bắt đầu bằng 11, mỗi số dành cho một việc.\nCách nghĩ: Nhớ bảng số khẩn cấp trong bài: công an, cứu hoả, cấp cứu – số của cấp cứu là số nào?\nTự kiểm tra: 111 là tổng đài bảo vệ trẻ em."
+    },
+    {
+     "id": "t6-q19",
+     "q": "Em thấy khói và lửa bốc lên từ ổ điện trong nhà. Em nên:",
+     "options": [
+      "Dùng nước dội vào ổ điện đang cháy",
+      "Chạy ra xa, gọi người lớn và nếu cần thì gọi 114",
+      "Lại gần thổi cho tắt",
+      "Trốn vào gầm giường"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Làm gì khi thấy cháy ở ổ điện.\nDấu hiệu nhận biết: Lửa cháy từ chỗ có điện rất nguy hiểm.\nCách nghĩ: Việc đầu tiên là giữ cho con an toàn hay tự dập lửa? Ai có thể giúp dập lửa đúng cách?\nTự kiểm tra: Trốn trong nhà khi có cháy thì người khác khó tìm thấy con."
+    },
+    {
+     "id": "t6-q20",
+     "q": "Đồ dùng nào trong nhà có thể gây bỏng nếu dùng không cẩn thận?",
+     "options": [
+      "Quyển sách",
+      "Bàn là đang nóng",
+      "Cái gối",
+      "Hộp bút"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm đồ dùng có thể làm con bị bỏng.\nDấu hiệu nhận biết: Bỏng xảy ra khi da chạm vào thứ rất nóng.\nCách nghĩ: Với mỗi đồ dùng, hỏi: “Thứ này có lúc nào trở nên rất nóng không?”\nTự kiểm tra: Chạm vào thứ con chọn khi nó đang được dùng – con có thấy nóng không?"
+    },
+    {
+     "id": "t6-q21",
+     "q": "Đồ dùng nào trong nhà có thể gây đứt tay nếu dùng không cẩn thận?",
+     "options": [
+      "Dao, kéo",
+      "Gối, chăn",
+      "Sách, vở",
+      "Khăn mặt, khăn tắm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm đồ dùng có thể làm đứt tay.\nDấu hiệu nhận biết: Đứt tay xảy ra khi da chạm vào thứ sắc, nhọn.\nCách nghĩ: Với mỗi cặp đồ dùng, hỏi: “Nếu lỡ tay chạm mạnh vào, da con có thể bị rách không?”\nTự kiểm tra: Đọc lại cặp đồ dùng con chọn – khi con dùng chúng, người lớn có hay dặn con phải cẩn thận không?"
+    },
+    {
+     "id": "t6-q22",
+     "q": "Ném bóng, chạy nhảy trong phòng có nhiều đồ dùng điện có thể:",
+     "options": [
+      "Làm đổ vỡ đồ dùng, gây nguy hiểm",
+      "Làm đồ dùng chạy tốt hơn",
+      "Giúp tiết kiệm điện",
+      "Làm đồ dùng sạch hơn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chơi đùa mạnh gần đồ điện có hại gì.\nDấu hiệu nhận biết: Nghĩ tới ti vi, quạt, đèn đang đặt quanh phòng.\nCách nghĩ: Quả bóng bay trúng ti vi hay chân vướng dây điện thì chuyện gì có thể xảy ra?\nTự kiểm tra: Chơi đùa không làm thay đổi lượng điện nhà con dùng."
+    },
+    {
+     "id": "t6-q23",
+     "q": "Nhà có em nhỏ, ổ cắm điện nên được lắp thế nào?",
+     "options": [
+      "Sát sàn nhà, chỗ trẻ hay chơi",
+      "Trong nhà tắm, cạnh vòi nước",
+      "Ngay trên giường ngủ của em bé",
+      "Ở trên cao, xa tầm với của trẻ hoặc có nắp che"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ổ cắm ở đâu thì an toàn cho em nhỏ.\nDấu hiệu nhận biết: Em nhỏ rất tò mò và chưa biết điện nguy hiểm.\nCách nghĩ: Làm sao để tay em bé không với tới được ổ cắm?\nTự kiểm tra: Gần nước là chỗ rất nguy hiểm cho đồ điện."
+    },
+    {
+     "id": "t6-q24",
+     "q": "Em thấy bạn dùng chiếc đinh chọc vào lỗ ổ cắm. Em nên:",
+     "options": [
+      "Ngăn bạn lại ngay và báo người lớn",
+      "Đứng cổ vũ bạn",
+      "Đưa thêm đinh cho bạn",
+      "Lấy kéo chọc cùng bạn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Làm gì khi thấy bạn làm việc nguy hiểm với ổ cắm.\nDấu hiệu nhận biết: Đinh bằng kim loại, chọc vào ổ cắm có thể gây điện giật.\nCách nghĩ: Là bạn tốt, con giúp bạn tránh nguy hiểm bằng cách nào?\nTự kiểm tra: Kéo cũng bằng kim loại, nguy hiểm giống như đinh."
+    },
+    {
+     "id": "t6-q25",
+     "q": "Dấu hiệu nào cho thấy một đồ dùng điện đang không an toàn?",
+     "options": [
+      "Đèn sáng đều",
+      "Quạt chạy êm",
+      "Ti vi có hình ảnh rõ nét",
+      "Có mùi khét, khói hoặc tia lửa"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm dấu hiệu đồ dùng điện có vấn đề.\nDấu hiệu nhận biết: Nhớ lại các bài trước: khi nào con cần tắt đồ dùng và gọi người lớn?\nCách nghĩ: Dùng mũi và mắt: điều gì khác lạ có thể báo cho con biết đồ dùng đang bị nóng quá?\nTự kiểm tra: Hỏi lại mình: điều con chọn có xảy ra khi đồ dùng đang tốt không?"
+    },
+    {
+     "id": "t6-q26",
+     "q": "Mẹ đang nấu ăn, em muốn giúp mẹ. Việc nào phù hợp và an toàn với em?",
+     "options": [
+      "Nhặt rau, bày bát đũa",
+      "Tự bật bếp ga để nấu",
+      "Bưng nồi canh đang sôi",
+      "Cầm dao to để chặt xương"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm việc trong bếp vừa sức và an toàn với bạn nhỏ.\nDấu hiệu nhận biết: Trong bếp có lửa, đồ nóng và dao sắc.\nCách nghĩ: Với mỗi việc, hỏi: “Việc này có phải dùng lửa, đồ nóng hay vật sắc không?”\nTự kiểm tra: Nồi canh đang sôi rất nóng và nặng."
+    },
+    {
+     "id": "t6-q27",
+     "q": "Khi cả nhà đi vắng cả ngày, gia đình nên:",
+     "options": [
+      "Tắt các thiết bị điện không cần thiết, khoá van ga",
+      "Bật hết đèn, quạt cho giống có người ở nhà",
+      "Để bàn là cắm điện",
+      "Để nồi trên bếp đang đun"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chuẩn bị gì trước khi cả nhà đi vắng.\nDấu hiệu nhận biết: Không có ai ở nhà thì không ai trông chừng các đồ dùng.\nCách nghĩ: Đồ dùng điện, bếp còn chạy khi không ai trông thì có thể gây ra chuyện gì?\nTự kiểm tra: Nồi đang đun mà không ai trông có thể bị cạn, cháy."
+    },
+    {
+     "id": "t6-q28",
+     "q": "Em tò mò muốn xem máy xay sinh tố đang chạy. Em nên:",
+     "options": [
+      "Đứng xem từ xa, không cho tay vào cối xay",
+      "Thò tay vào cối để nếm thử",
+      "Mở nắp cối khi máy đang chạy",
+      "Dùng thìa khuấy trong lúc lưỡi dao đang quay"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Xem máy xay thế nào cho an toàn.\nDấu hiệu nhận biết: Bên trong máy xay có lưỡi dao quay rất nhanh.\nCách nghĩ: Giống như quạt điện đang quay – tay và đồ vật có được đưa lại gần lưỡi quay không?\nTự kiểm tra: Mở nắp khi máy đang chạy, đồ ăn có thể văng ra ngoài."
+    },
+    {
+     "id": "t6-q29",
+     "q": "Đèn ngủ cạnh giường bị chập chờn, lúc sáng lúc tắt. Em nên:",
+     "options": [
+      "Tự tháo đèn ra sửa",
+      "Dùng băng dính quấn quanh bóng đèn",
+      "Tắt đèn, báo người lớn sửa hoặc thay",
+      "Để đèn chập chờn cả đêm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Xử lí khi đèn ngủ bị hỏng.\nDấu hiệu nhận biết: Đèn chập chờn là dấu hiệu có chỗ bị hỏng về điện.\nCách nghĩ: Sửa đồ dùng điện là việc của ai? Đồ đang hỏng mà vẫn chạy cả đêm thì có an toàn không?\nTự kiểm tra: Băng dính quấn quanh bóng đèn nóng có thể bị chảy, cháy."
+    },
+    {
+     "id": "t6-q30",
+     "q": "Vì sao cần sắp xếp dây điện trong nhà gọn gàng?",
+     "options": [
+      "Để dây điện dài ra",
+      "Để tiết kiệm tiền mua quạt",
+      "Để ti vi có hình nét hơn",
+      "Để tránh vấp ngã và tránh làm hỏng dây"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lợi ích của việc để dây điện gọn gàng.\nDấu hiệu nhận biết: Dây điện để bừa trên sàn nằm ngay chỗ mọi người đi lại.\nCách nghĩ: Chân vướng vào dây thì chuyện gì xảy ra với người và với dây?\nTự kiểm tra: Xếp gọn dây không làm dây dài ra hay ngắn đi."
+    }
+   ],
+   "videos": [
+    {
+     "id": "jCmC90pZ1Rw",
+     "title": "Bài 6: An toàn với môi trường công nghệ trong gia đình - Công nghệ 3",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "3J42V77DTj0",
+     "title": "Dạy Bé Sử Dụng Điện An Toàn | Kỹ năng an toàn cho trẻ em",
+     "channel": "VTV7 KIDS",
+     "note": "Hoạt hình kỹ năng an toàn điện"
+    },
+    {
+     "id": "Fxjz4hP2Wls",
+     "title": "Phòng Ngừa Bị Điện Giật",
+     "channel": "Vina Cartoon",
+     "note": "Hoạt hình phòng tránh điện giật"
+    }
+   ]
+  }
+ ]
+}

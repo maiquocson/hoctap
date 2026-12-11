@@ -10,7 +10,7 @@ export function prepareQuestion(question, rng, lessonTitle = '') {
   return {
     id: question.id,
     q: question.q,
-    hint: question.hint,
+    hint: question.recall === true ? null : question.hint, // câu học thuộc: không hiện gợi ý
     figure: question.figure || null,
     lessonTitle,
     options: order.map((i) => question.options[i]),

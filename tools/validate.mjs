@@ -18,6 +18,29 @@ const ID_PATTERN = /^[a-z0-9_-]+$/;
 
 const isNonEmptyString = (v) => typeof v === 'string' && v.trim().length > 0;
 
+const YOUTUBE_ID = /^[A-Za-z0-9_-]{11}$/;
+
+/** lesson.videos (không bắt buộc): [{ id: YouTube id 11 ký tự, title, channel?, note? }] */
+function validateVideos(videos, where, errors) {
+  if (videos === undefined) return;
+  if (!Array.isArray(videos)) {
+    errors.push(`${where}: "videos" phải là mảng`);
+    return;
+  }
+  const seen = new Set();
+  videos.forEach((v, i) => {
+    const w = `${where} > videos[${i}]`;
+    if (!v || typeof v !== 'object') return errors.push(`${w}: phải là object`);
+    if (typeof v.id !== 'string' || !YOUTUBE_ID.test(v.id)) errors.push(`${w}: id YouTube sai (cần 11 ký tự)`);
+    else if (seen.has(v.id)) errors.push(`${w}: trùng video`);
+    seen.add(v.id);
+    if (!isNonEmptyString(v.title)) errors.push(`${w}: thiếu title`);
+    for (const k of ['channel', 'note']) {
+      if (v[k] !== undefined && !isNonEmptyString(v[k])) errors.push(`${w}: ${k} phải là chuỗi`);
+    }
+  });
+}
+
 function validateTheory(theory, where, errors) {
   if (!theory || typeof theory !== 'object') {
     errors.push(`${where}: thiếu "theory"`);
@@ -126,7 +149,9 @@ function validateQuestion(q, where, seenIds, errors, warnings) {
     if (POSITIONAL_OPTION.test(o.trim())) errors.push(`${where}: options[${i}] nhắc vị trí đáp án (sẽ sai khi xáo trộn): "${o}"`);
   });
   if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= OPTION_COUNT) errors.push(`${where}: answer phải là số 0-3`);
-  if (!isNonEmptyString(q.hint) || q.hint.trim().length < MIN_HINT_LENGTH) errors.push(`${where}: hint quá ngắn (< ${MIN_HINT_LENGTH} ký tự)`);
+  if (q.recall !== undefined && typeof q.recall !== 'boolean') errors.push(`${where}: recall phải là true/false`);
+  // recall: true = câu học thuộc, không hiện gợi ý nên không bắt buộc có hint.
+  if (q.recall !== true && (!isNonEmptyString(q.hint) || q.hint.trim().length < MIN_HINT_LENGTH)) errors.push(`${where}: hint quá ngắn (< ${MIN_HINT_LENGTH} ký tự)`);
 }
 
 export function validateFile(path) {
@@ -153,6 +178,7 @@ export function validateFile(path) {
     else lessonIds.add(lesson.id);
     if (!isNonEmptyString(lesson.title)) errors.push(`${where}: thiếu title`);
     validateTheory(lesson.theory, where, errors);
+    validateVideos(lesson.videos, where, errors);
     if (!Array.isArray(lesson.questions)) {
       errors.push(`${where}: thiếu questions`);
       return;

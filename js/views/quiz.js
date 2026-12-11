@@ -48,7 +48,7 @@ function questionCard(question, index, total, onPick) {
     ...paragraphs(question.q, 'q-text'),
     figure(question.figure),
     el('div', { class: 'options' }, options),
-    hintBox(question.hint),
+    question.hint ? hintBox(question.hint) : null,
   ]);
 }
 
@@ -70,7 +70,7 @@ function reviewCard(item, index) {
     ...paragraphs(question.q, 'q-text'),
     figure(question.figure),
     el('div', { class: 'options' }, options),
-    hintBox(question.hint, !ok),
+    question.hint ? hintBox(question.hint, !ok) : null,
   ]);
 }
 
