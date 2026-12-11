@@ -109,7 +109,7 @@
       "4/1,2"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tìm cách viết đúng là phân số theo định nghĩa.\nDấu hiệu nhận biết: phân số a/b cần a và b đều là số nguyên, và mẫu b phải khác 0.\nCách nghĩ: xét từng cách viết – tử có phải số nguyên không? Mẫu có phải số nguyên khác 0 không?\nTự kiểm tra: số có dấu phẩy (như 1,5) không phải số nguyên nên không được làm tử hay mẫu của phân số."
+     "hint": "Đề hỏi gì? Tìm cách viết đúng là phân số theo định nghĩa.\nDấu hiệu nhận biết: phân số a/b cần a và b đều là số nguyên, và mẫu b phải khác 0.\nCách nghĩ: xét từng cách viết – tử có phải số nguyên không? Mẫu có phải số nguyên khác 0 không?\nTự kiểm tra: với cách viết con chọn, đọc lại: tử là số nguyên nào, mẫu là số nguyên nào, mẫu có khác 0 không?"
     },
     {
      "id": "t1-q2",
@@ -181,7 +181,7 @@
       "–4/3"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Đổi phân số có mẫu âm về mẫu dương.\nDấu hiệu nhận biết: mẫu đang âm -> nhân cả tử và mẫu với –1.\nCách nghĩ: nhân tử 3 với –1 được mấy? Nhân mẫu –4 với –1 được mấy? Mẫu và tử giữ nguyên vị trí, không đảo.\nTự kiểm tra: phân số ban đầu có tử dương, mẫu âm nên là phân số âm; phân số mới cũng phải âm."
+     "hint": "Đề hỏi gì? Đổi phân số có mẫu âm về mẫu dương.\nDấu hiệu nhận biết: mẫu đang âm -> nhân cả tử và mẫu với –1.\nCách nghĩ: nhân tử 3 với –1 được mấy? Nhân mẫu –4 với –1 được mấy? Mẫu và tử giữ nguyên vị trí, không đảo.\nTự kiểm tra: dùng quy tắc nhân chéo để kiểm tra phân số con chọn có bằng 3/(–4) không."
     },
     {
      "id": "t1-q8",
@@ -193,7 +193,7 @@
       "2/3"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Rút gọn 18/24 đến khi không rút gọn được nữa.\nDấu hiệu nhận biết: \"tối giản\" -> chia cả tử và mẫu cho ƯCLN của chúng.\nCách nghĩ: tìm ƯCLN(18, 24), rồi chia cả 18 và 24 cho số đó.\nTự kiểm tra: phân số tối giản thì tử và mẫu không còn ước chung nào khác 1; nếu còn chia được cho 2 hay 3 thì chưa tối giản."
+     "hint": "Đề hỏi gì? Rút gọn 18/24 đến khi không rút gọn được nữa.\nDấu hiệu nhận biết: \"tối giản\" -> chia cả tử và mẫu cho ƯCLN của chúng.\nCách nghĩ: tìm ƯCLN(18, 24), rồi chia cả 18 và 24 cho số đó.\nTự kiểm tra: nhân tử và mẫu của phân số con chọn với cùng một số phải ra lại 18/24, và tử, mẫu không còn ước chung nào khác 1."
     },
     {
      "id": "t1-q9",
@@ -241,7 +241,7 @@
       "12"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Mẫu chung nhỏ nhất của 3/8 và 5/12.\nDấu hiệu nhận biết: mẫu chung nhỏ nhất chính là BCNN của các mẫu.\nCách nghĩ: tìm BCNN(8, 12): liệt kê các bội của 12 rồi tìm bội đầu tiên chia hết cho 8.\nTự kiểm tra: số đó phải chia hết cho cả 8 và 12; tích 8 × 12 cũng là mẫu chung nhưng chưa chắc là nhỏ nhất."
+     "hint": "Đề hỏi gì? Mẫu chung nhỏ nhất của 3/8 và 5/12.\nDấu hiệu nhận biết: mẫu chung nhỏ nhất chính là BCNN của các mẫu.\nCách nghĩ: tìm BCNN(8, 12): liệt kê các bội của 12 rồi tìm bội đầu tiên chia hết cho 8.\nTự kiểm tra: số con chọn phải chia hết cho cả 8 và 12, và không có số dương nào nhỏ hơn nó cũng làm được như vậy."
     },
     {
      "id": "t1-q13",
@@ -404,7 +404,7 @@
       "x = –20"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Số nguyên x để hai phân số bằng nhau.\nDấu hiệu nhận biết: dùng tích chéo: (–4) × (–10) = x × 8.\nCách nghĩ: tính vế trái (âm nhân âm ra dấu gì?), rồi chia kết quả cho 8.\nTự kiểm tra: phân số 8/(–10) là phân số âm; thay x vào –4/x cũng phải được phân số âm."
+     "hint": "Đề hỏi gì? Số nguyên x để hai phân số bằng nhau.\nDấu hiệu nhận biết: dùng tích chéo: (–4) × (–10) = x × 8.\nCách nghĩ: tính vế trái (âm nhân âm ra dấu gì?), rồi chia kết quả cho 8.\nTự kiểm tra: thay x vào –4/x rồi nhân chéo với 8/(–10), hai tích phải bằng nhau."
     },
     {
      "id": "t1-q24",
@@ -488,7 +488,7 @@
       "–2/3 < 1/5"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm phép so sánh đúng.\nDấu hiệu nhận biết: phân số âm < 0 < phân số dương; hai phân số dương thì quy đồng để so sánh.\nCách nghĩ: với mỗi khẳng định, xác định dấu của từng phân số trước, rồi mới so sánh.\nTự kiểm tra: phân số có tử và mẫu khác dấu là phân số âm, luôn nhỏ hơn 0."
+     "hint": "Đề hỏi gì? Tìm phép so sánh đúng.\nDấu hiệu nhận biết: phân số âm < 0 < phân số dương; hai phân số dương thì quy đồng để so sánh.\nCách nghĩ: với mỗi khẳng định, xác định dấu của từng phân số trước, rồi mới so sánh.\nTự kiểm tra: với khẳng định con chọn, đưa hai phân số về cùng mẫu dương rồi so sánh tử để chắc chắn dấu so sánh là đúng."
     },
     {
      "id": "t1-q29",
@@ -500,33 +500,40 @@
       "2 1/5"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Hỗn số lớn nhất.\nDấu hiệu nhận biết: so sánh phần nguyên trước; nếu phần nguyên bằng nhau thì so sánh phần phân số.\nCách nghĩ: loại các hỗn số có phần nguyên nhỏ hơn. Với hai hỗn số cùng phần nguyên, so sánh hai phần phân số (quy đồng mẫu 10).\nTự kiểm tra: hỗn số có phần nguyên lớn hơn thì luôn lớn hơn, dù phần phân số nhỏ."
+     "hint": "Đề hỏi gì? Hỗn số lớn nhất.\nDấu hiệu nhận biết: so sánh phần nguyên trước; nếu phần nguyên bằng nhau thì so sánh phần phân số.\nCách nghĩ: loại các hỗn số có phần nguyên nhỏ hơn. Với hai hỗn số cùng phần nguyên, so sánh hai phần phân số (quy đồng mẫu 10).\nTự kiểm tra: đổi hỗn số con chọn và hỗn số có cùng phần nguyên với nó ra phân số cùng mẫu, so sánh lại cho chắc."
     },
     {
      "id": "t1-q30",
      "q": "Mẹ có 3 quả dưa hấu bằng nhau, chia đều cho 4 người. Mỗi người được bao nhiêu quả dưa?",
      "figure": {
-      "type": "story",
-      "scenes": [
+      "type": "bar",
+      "rows": [
        {
-        "who": "👩",
-        "items": [
+        "label": "3 quả dưa",
+        "segments": [
          {
-          "icon": "🍉",
-          "count": 3
+          "size": 3
+         },
+         {
+          "size": 3
+         },
+         {
+          "size": 3
+         },
+         {
+          "size": 3
          }
         ],
-        "caption": "Mẹ có 3 quả dưa"
+        "total": "chia đều 4 người"
        },
        {
-        "who": "👨‍👩‍👧‍👦",
-        "items": [
+        "label": "1 người",
+        "segments": [
          {
-          "icon": "🍉",
-          "count": "?"
+          "size": 3,
+          "text": "? quả"
          }
-        ],
-        "caption": "Chia đều cho 4 người, mỗi người ? quả"
+        ]
        }
       ]
      },
@@ -537,7 +544,7 @@
       "1 1/4 quả"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Mỗi người được mấy phần quả dưa.\nDấu hiệu nhận biết: \"chia đều\" -> phép chia; phân số a/b chính là a : b.\nCách nghĩ: số dưa chia cho số người, viết thương dưới dạng phân số (số bị chia là tử, số chia là mẫu).\nTự kiểm tra: số dưa ít hơn số người nên mỗi người được chưa tới 1 quả."
+     "hint": "Đề hỏi gì? Mỗi người được mấy phần quả dưa.\nDấu hiệu nhận biết: \"chia đều\" -> phép chia; phân số a/b chính là a : b.\nCách nghĩ: số dưa chia cho số người, viết thương dưới dạng phân số (số bị chia là tử, số chia là mẫu).\nTự kiểm tra: nhân phần dưa của mỗi người với 4 (số người), phải được đúng 3 quả."
     }
    ]
   },
@@ -634,7 +641,7 @@
       "–3/18"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Cộng hai phân số cùng mẫu có tử là số nguyên âm, dương.\nDấu hiệu nhận biết: cùng mẫu 9 -> cộng hai tử –5 và 2 theo quy tắc cộng số nguyên khác dấu.\nCách nghĩ: –5 + 2 = ? Viết kết quả trên mẫu 9 rồi rút gọn.\nTự kiểm tra: số âm có giá trị tuyệt đối lớn hơn nên kết quả mang dấu âm; mẫu không đổi khi cộng."
+     "hint": "Đề hỏi gì? Cộng hai phân số cùng mẫu có tử là số nguyên âm, dương.\nDấu hiệu nhận biết: cùng mẫu 9 -> cộng hai tử –5 và 2 theo quy tắc cộng số nguyên khác dấu.\nCách nghĩ: –5 + 2 = ? Viết kết quả trên mẫu 9 rồi rút gọn.\nTự kiểm tra: lấy kết quả trừ đi 2/9 phải ra lại –5/9."
     },
     {
      "id": "t2-q3",
@@ -646,7 +653,7 @@
       "2/6"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Cộng hai phân số khác mẫu.\nDấu hiệu nhận biết: mẫu 2 và 3 khác nhau -> quy đồng, mẫu chung là BCNN(2, 3).\nCách nghĩ: đổi 1/2 và 1/3 ra phần sáu, rồi cộng hai tử.\nTự kiểm tra: kết quả phải lớn hơn mỗi số hạng (lớn hơn 1/2); cộng tử với tử, mẫu với mẫu là SAI."
+     "hint": "Đề hỏi gì? Cộng hai phân số khác mẫu.\nDấu hiệu nhận biết: mẫu 2 và 3 khác nhau -> quy đồng, mẫu chung là BCNN(2, 3).\nCách nghĩ: đổi 1/2 và 1/3 ra phần sáu, rồi cộng hai tử.\nTự kiểm tra: lấy kết quả trừ đi 1/3 phải ra đúng 1/2."
     },
     {
      "id": "t2-q4",
@@ -670,7 +677,7 @@
       "–3/5"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Số đối của một phân số.\nDấu hiệu nhận biết: hai số đối nhau có tổng bằng 0.\nCách nghĩ: số nào cộng với –3/5 thì được 0? Số đối chỉ đổi dấu, không đảo tử và mẫu.\nTự kiểm tra: đảo tử và mẫu là tìm NGHỊCH ĐẢO, không phải số đối."
+     "hint": "Đề hỏi gì? Số đối của một phân số.\nDấu hiệu nhận biết: hai số đối nhau có tổng bằng 0.\nCách nghĩ: số nào cộng với –3/5 thì được 0? Số đối chỉ đổi dấu, không đảo tử và mẫu.\nTự kiểm tra: cộng số con chọn với –3/5, tổng phải bằng 0."
     },
     {
      "id": "t2-q6",
@@ -682,7 +689,7 @@
       "9/10"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Trừ cho một phân số âm.\nDấu hiệu nhận biết: trừ đi một số âm = cộng với số đối của nó.\nCách nghĩ: viết lại thành 2/5 + 1/2, quy đồng về mẫu 10 rồi cộng hai tử.\nTự kiểm tra: trừ đi một số âm thì kết quả phải LỚN HƠN 2/5."
+     "hint": "Đề hỏi gì? Trừ cho một phân số âm.\nDấu hiệu nhận biết: trừ đi một số âm = cộng với số đối của nó.\nCách nghĩ: viết lại thành 2/5 + 1/2, quy đồng về mẫu 10 rồi cộng hai tử.\nTự kiểm tra: lấy kết quả cộng với (–1/2) phải ra lại 2/5."
     },
     {
      "id": "t2-q7",
@@ -706,7 +713,7 @@
       "10/9"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Nhân hai phân số.\nDấu hiệu nhận biết: phép nhân phân số -> tử nhân tử, mẫu nhân mẫu.\nCách nghĩ: có thể rút gọn chéo: số 3 ở tử phân số thứ hai và số 3 ở mẫu phân số thứ nhất cùng chia cho 3. Sau đó nhân tử với tử, mẫu với mẫu.\nTự kiểm tra: KHÔNG cộng mẫu với mẫu như khi cộng; tích hai phân số nhỏ hơn 1 thì phải nhỏ hơn từng thừa số."
+     "hint": "Đề hỏi gì? Nhân hai phân số.\nDấu hiệu nhận biết: phép nhân phân số -> tử nhân tử, mẫu nhân mẫu.\nCách nghĩ: có thể rút gọn chéo: số 3 ở tử phân số thứ hai và số 3 ở mẫu phân số thứ nhất cùng chia cho 3. Sau đó nhân tử với tử, mẫu với mẫu.\nTự kiểm tra: tính lại bằng cách nhân trước rồi mới rút gọn, hai cách phải ra cùng một phân số tối giản."
     },
     {
      "id": "t2-q9",
@@ -718,7 +725,7 @@
       "–11/13"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Nhân phân số âm với phân số dương.\nDấu hiệu nhận biết: âm nhân dương ra âm; tử nhân tử, mẫu nhân mẫu.\nCách nghĩ: rút gọn chéo: 3 với 9 (chia cho 3), 8 với 4 (chia cho 4), rồi nhân các số còn lại.\nTự kiểm tra: kết quả phải là số âm; cộng tử với tử là cách làm sai."
+     "hint": "Đề hỏi gì? Nhân phân số âm với phân số dương.\nDấu hiệu nhận biết: âm nhân dương ra âm; tử nhân tử, mẫu nhân mẫu.\nCách nghĩ: rút gọn chéo: 3 với 9 (chia cho 3), 8 với 4 (chia cho 4), rồi nhân các số còn lại.\nTự kiểm tra: âm nhân dương thì kết quả mang dấu âm; nhân ngược lại để kiểm tra phần giá trị."
     },
     {
      "id": "t2-q10",
@@ -742,7 +749,7 @@
       "3/2"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Chia hai phân số.\nDấu hiệu nhận biết: chia phân số -> nhân số bị chia với nghịch đảo của số chia.\nCách nghĩ: nghịch đảo của 1/2 là gì? Lấy 3/4 nhân với số đó rồi rút gọn.\nTự kiểm tra: chia cho một số nhỏ hơn 1 thì kết quả lớn hơn số bị chia."
+     "hint": "Đề hỏi gì? Chia hai phân số.\nDấu hiệu nhận biết: chia phân số -> nhân số bị chia với nghịch đảo của số chia.\nCách nghĩ: nghịch đảo của 1/2 là gì? Lấy 3/4 nhân với số đó rồi rút gọn.\nTự kiểm tra: nhân kết quả với 1/2 phải ra lại 3/4."
     },
     {
      "id": "t2-q12",
@@ -858,7 +865,7 @@
           "text": "Vòi 2: 2/5 bể"
          },
          {
-          "size": 5,
+          "size": 4,
           "dashed": true
          }
         ],
@@ -873,7 +880,7 @@
       "3/15 bể"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tổng phần bể hai vòi chảy được.\nDấu hiệu nhận biết: \"cả hai\" -> phép cộng hai phân số khác mẫu.\nCách nghĩ: quy đồng 1/3 và 2/5 về mẫu 15, rồi cộng hai tử.\nTự kiểm tra: kết quả phải lớn hơn mỗi phần (lớn hơn 2/5) nhưng nhỏ hơn 1 bể; cộng tử với tử, mẫu với mẫu là sai."
+     "hint": "Đề hỏi gì? Tổng phần bể hai vòi chảy được.\nDấu hiệu nhận biết: \"cả hai\" -> phép cộng hai phân số khác mẫu.\nCách nghĩ: quy đồng 1/3 và 2/5 về mẫu 15, rồi cộng hai tử.\nTự kiểm tra: lấy kết quả trừ đi phần của vòi thứ nhất, phải ra đúng phần của vòi thứ hai."
     },
     {
      "id": "t2-q21",
@@ -889,7 +896,7 @@
           "text": "cắt 1/3 m"
          },
          {
-          "size": 6,
+          "size": 5,
           "text": "còn ? m"
          }
         ],
@@ -952,7 +959,7 @@
       "6 lít"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Lượng nước trong 8 chai.\nDấu hiệu nhận biết: \"mỗi chai ... hỏi 8 chai\" -> phép nhân số nguyên với phân số.\nCách nghĩ: tính 8 × 3/4: nhân 8 với tử, giữ mẫu, rồi rút gọn.\nTự kiểm tra: mỗi chai chưa tới 1 lít nên 8 chai phải chứa ít hơn 8 lít; kết quả nên rút gọn tối giản."
+     "hint": "Đề hỏi gì? Lượng nước trong 8 chai.\nDấu hiệu nhận biết: \"mỗi chai ... hỏi 8 chai\" -> phép nhân số nguyên với phân số.\nCách nghĩ: tính 8 × 3/4: nhân 8 với tử, giữ mẫu, rồi rút gọn.\nTự kiểm tra: mỗi chai chưa tới 1 lít nên 8 chai phải chứa ít hơn 8 lít."
     },
     {
      "id": "t2-q23",
@@ -994,7 +1001,7 @@
       "3/2 m"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Chu vi hình chữ nhật.\nDấu hiệu nhận biết: chu vi = (dài + rộng) × 2.\nCách nghĩ: cộng 3/4 và 1/2 (quy đồng mẫu 4), rồi nhân kết quả với 2.\nTự kiểm tra: quên nhân 2 chỉ ra nửa chu vi; nhân dài với rộng là diện tích."
+     "hint": "Đề hỏi gì? Chu vi hình chữ nhật.\nDấu hiệu nhận biết: chu vi = (dài + rộng) × 2.\nCách nghĩ: cộng 3/4 và 1/2 (quy đồng mẫu 4), rồi nhân kết quả với 2.\nTự kiểm tra: chu vi là tổng bốn cạnh: dài + rộng + dài + rộng – cộng theo cách này phải ra cùng kết quả."
     },
     {
      "id": "t2-q25",
@@ -1050,7 +1057,7 @@
       "11/8"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Lấy 1 trừ đi một phân số.\nDấu hiệu nhận biết: viết 1 thành phân số có cùng mẫu 8.\nCách nghĩ: 1 = 8/8. Lấy 8/8 trừ 3/8: trừ hai tử, giữ mẫu.\nTự kiểm tra: 3/8 nhỏ hơn 1 nên hiệu phải là số dương và nhỏ hơn 1."
+     "hint": "Đề hỏi gì? Lấy 1 trừ đi một phân số.\nDấu hiệu nhận biết: viết 1 thành phân số có cùng mẫu 8.\nCách nghĩ: 1 = 8/8. Lấy 8/8 trừ 3/8: trừ hai tử, giữ mẫu.\nTự kiểm tra: cộng kết quả với 3/8 phải được 1."
     },
     {
      "id": "t2-q27",
@@ -1086,7 +1093,7 @@
       "2/5 – 3/4"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Phép tính có kết quả âm.\nDấu hiệu nhận biết: nhân/chia hai số cùng dấu ra dương; hiệu a – b âm khi a < b.\nCách nghĩ: xét dấu của từng phép nhân, chia trước; với phép trừ, so sánh số bị trừ và số trừ (quy đồng nếu cần).\nTự kiểm tra: âm nhân âm hay âm chia âm đều ra số dương."
+     "hint": "Đề hỏi gì? Phép tính có kết quả âm.\nDấu hiệu nhận biết: nhân/chia hai số cùng dấu ra dương; hiệu a – b âm khi a < b.\nCách nghĩ: xét dấu của từng phép nhân, chia trước; với phép trừ, so sánh số bị trừ và số trừ (quy đồng nếu cần).\nTự kiểm tra: với phép tính con chọn, tính hẳn ra kết quả để chắc chắn đó là số âm."
     },
     {
      "id": "t2-q30",
@@ -1106,7 +1113,7 @@
           "text": "Giờ 2: 2/5"
          },
          {
-          "size": 5,
+          "size": 4,
           "text": "Giờ 3: ?"
          }
         ]
@@ -1251,7 +1258,7 @@
       "m/n : b"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Quy tắc tìm giá trị phân số của một số.\nDấu hiệu nhận biết: biết cả số b, cần tìm một phần của nó.\nCách nghĩ: thử với ví dụ \"1/2 của 10\" – một nửa của 10 là 5. Phép tính nào giữa 10 và 1/2 cho ra 5?\nTự kiểm tra: phép tính đúng phải cho kết quả nhỏ hơn b khi m/n nhỏ hơn 1."
+     "hint": "Đề hỏi gì? Quy tắc tìm giá trị phân số của một số.\nDấu hiệu nhận biết: biết cả số b, cần tìm một phần của nó.\nCách nghĩ: thử với ví dụ \"1/2 của 10\" – một nửa của 10 là 5. Phép tính nào giữa 10 và 1/2 cho ra 5?\nTự kiểm tra: thay ví dụ \"1/2 của 10\" vào công thức con chọn (b = 10, m/n = 1/2), phải ra 5."
     },
     {
      "id": "t3-q2",
@@ -1263,7 +1270,7 @@
       "m/n : a"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Quy tắc tìm cả số khi biết giá trị một phần của nó.\nDấu hiệu nhận biết: biết giá trị của phần, cần tìm cả số -> làm ngược lại với bài toán \"tìm phần\".\nCách nghĩ: thử với ví dụ \"một nửa của số đó là 5\" – số đó là 10. Phép tính nào giữa 5 và 1/2 cho ra 10?\nTự kiểm tra: cả số phải lớn hơn a khi m/n nhỏ hơn 1."
+     "hint": "Đề hỏi gì? Quy tắc tìm cả số khi biết giá trị một phần của nó.\nDấu hiệu nhận biết: biết giá trị của phần, cần tìm cả số -> làm ngược lại với bài toán \"tìm phần\".\nCách nghĩ: thử với ví dụ \"một nửa của số đó là 5\" – số đó là 10. Phép tính nào giữa 5 và 1/2 cho ra 10?\nTự kiểm tra: thay ví dụ a = 5, m/n = 1/2 vào công thức con chọn, phải ra 10."
     },
     {
      "id": "t3-q3",
@@ -1287,7 +1294,7 @@
       "15"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Giá trị 3/4 của 20.\nDấu hiệu nhận biết: \"3/4 của 20\" -> nhân 20 với 3/4.\nCách nghĩ: 20 chia 4 phần bằng nhau, mỗi phần mấy? Lấy 3 phần.\nTự kiểm tra: kết quả nhỏ hơn 20; nếu con ra số lớn hơn 20 là đã chia thay vì nhân."
+     "hint": "Đề hỏi gì? Giá trị 3/4 của 20.\nDấu hiệu nhận biết: \"3/4 của 20\" -> nhân 20 với 3/4.\nCách nghĩ: 20 chia 4 phần bằng nhau, mỗi phần mấy? Lấy 3 phần.\nTự kiểm tra: lấy kết quả chia 3 rồi nhân 4, phải ra lại 20."
     },
     {
      "id": "t3-q5",
@@ -1323,7 +1330,7 @@
       "–5"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Giá trị phân số âm của một số.\nDấu hiệu nhận biết: \"của\" -> nhân 15 với –2/3; dương nhân âm ra âm.\nCách nghĩ: 15 chia 3 được mấy? Nhân với 2 rồi gắn dấu âm.\nTự kiểm tra: kết quả phải là số âm; nếu con lấy 15 chia cho –2/3 là làm sai dạng."
+     "hint": "Đề hỏi gì? Giá trị phân số âm của một số.\nDấu hiệu nhận biết: \"của\" -> nhân 15 với –2/3; dương nhân âm ra âm.\nCách nghĩ: 15 chia 3 được mấy? Nhân với 2 rồi gắn dấu âm.\nTự kiểm tra: dương nhân âm thì kết quả mang dấu âm."
     },
     {
      "id": "t3-q8",
@@ -1335,7 +1342,7 @@
       "10/9"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Giá trị 3/5 của phân số 2/3.\nDấu hiệu nhận biết: \"của\" -> phép nhân hai phân số.\nCách nghĩ: tính 2/3 × 3/5, rút gọn chéo số 3 rồi nhân tử với tử, mẫu với mẫu.\nTự kiểm tra: kết quả phải nhỏ hơn 2/3 vì lấy một phần (3/5 nhỏ hơn 1) của nó."
+     "hint": "Đề hỏi gì? Giá trị 3/5 của phân số 2/3.\nDấu hiệu nhận biết: \"của\" -> phép nhân hai phân số.\nCách nghĩ: tính 2/3 × 3/5, rút gọn chéo số 3 rồi nhân tử với tử, mẫu với mẫu.\nTự kiểm tra: tính lại bằng cách nhân trước rồi rút gọn sau, phải ra cùng kết quả."
     },
     {
      "id": "t3-q9",
@@ -1359,7 +1366,7 @@
       "4"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Giá trị hỗn số 1 1/2 của 8.\nDấu hiệu nhận biết: đổi hỗn số ra phân số rồi nhân với 8.\nCách nghĩ: 1 1/2 = 3/2. Tính 8 × 3/2.\nTự kiểm tra: 1 1/2 lớn hơn 1 nên kết quả phải lớn hơn 8."
+     "hint": "Đề hỏi gì? Giá trị hỗn số 1 1/2 của 8.\nDấu hiệu nhận biết: đổi hỗn số ra phân số rồi nhân với 8.\nCách nghĩ: 1 1/2 = 3/2. Tính 8 × 3/2.\nTự kiểm tra: 1 1/2 của 8 = 8 + (1/2 của 8) – tính theo cách này phải ra cùng kết quả."
     },
     {
      "id": "t3-q11",
@@ -1427,7 +1434,7 @@
       "16"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Số học sinh nữ.\nDấu hiệu nhận biết: biết cả lớp (36), số nữ bằng 4/9 cả lớp -> tìm 4/9 của 36 -> nhân.\nCách nghĩ: chia 36 bạn thành 9 phần bằng nhau, mỗi phần mấy bạn? Số nữ chiếm 4 phần.\nTự kiểm tra: số bạn nữ phải ít hơn nửa lớp vì 4/9 nhỏ hơn 1/2."
+     "hint": "Đề hỏi gì? Số học sinh nữ.\nDấu hiệu nhận biết: biết cả lớp (36), số nữ bằng 4/9 cả lớp -> tìm 4/9 của 36 -> nhân.\nCách nghĩ: chia 36 bạn thành 9 phần bằng nhau, mỗi phần mấy bạn? Số nữ chiếm 4 phần.\nTự kiểm tra: số bạn nữ chia 4 và số bạn cả lớp chia 9 phải ra cùng một số."
     },
     {
      "id": "t3-q12",
@@ -1470,7 +1477,7 @@
       "6 nghìn đồng"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Số tiền Lan mua vở.\nDấu hiệu nhận biết: biết tổng số tiền, mua vở hết 2/5 số đó -> tìm 2/5 của 30.\nCách nghĩ: 30 nghìn chia 5 phần bằng nhau, mỗi phần mấy nghìn? Mua vở hết 2 phần.\nTự kiểm tra: tiền mua vở phải ít hơn 30 nghìn; số tiền CÒN LẠI là 3 phần, đừng nhầm."
+     "hint": "Đề hỏi gì? Số tiền Lan mua vở.\nDấu hiệu nhận biết: biết tổng số tiền, mua vở hết 2/5 số đó -> tìm 2/5 của 30.\nCách nghĩ: 30 nghìn chia 5 phần bằng nhau, mỗi phần mấy nghìn? Mua vở hết 2 phần.\nTự kiểm tra: số tiền CÒN LẠI là 3 phần, đừng nhầm với tiền mua vở là 2 phần."
     },
     {
      "id": "t3-q13",
@@ -1560,7 +1567,7 @@
       "40 trang"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Số trang cả quyển truyện.\nDấu hiệu nhận biết: biết 60 trang ứng với 3/5 quyển, tìm cả quyển -> chia: 60 : 3/5.\nCách nghĩ: 60 trang là 3 phần, 1 phần là mấy trang? Cả quyển có 5 phần.\nTự kiểm tra: cả quyển phải nhiều hơn 60 trang; tính 3/5 của kết quả phải ra 60."
+     "hint": "Đề hỏi gì? Số trang cả quyển truyện.\nDấu hiệu nhận biết: biết 60 trang ứng với 3/5 quyển, tìm cả quyển -> chia: 60 : 3/5.\nCách nghĩ: 60 trang là 3 phần, 1 phần là mấy trang? Cả quyển có 5 phần.\nTự kiểm tra: tính 3/5 của kết quả phải ra đúng 60 trang."
     },
     {
      "id": "t3-q15",
@@ -1652,7 +1659,7 @@
       "24 bạn"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Số học sinh khá nhiều hơn số học sinh giỏi bao nhiêu.\nDấu hiệu nhận biết: \"nhiều hơn bao nhiêu\" -> tìm hai số rồi trừ.\nCách nghĩ: số học sinh giỏi = 40 × 1/4; số học sinh khá = 40 × 3/5. Lấy số lớn trừ số bé.\nTự kiểm tra: đề hỏi phần chênh lệch, không hỏi số học sinh khá hay tổng hai loại."
+     "hint": "Đề hỏi gì? Số học sinh khá nhiều hơn số học sinh giỏi bao nhiêu.\nDấu hiệu nhận biết: \"nhiều hơn bao nhiêu\" -> tìm hai số rồi trừ.\nCách nghĩ: số học sinh giỏi = 40 × 1/4; số học sinh khá = 40 × 3/5. Lấy số lớn trừ số bé.\nTự kiểm tra: lấy số học sinh giỏi cộng với kết quả con tìm được phải bằng số học sinh khá."
     },
     {
      "id": "t3-q18",
@@ -1741,11 +1748,11 @@
         "label": "Lớp 6",
         "segments": [
          {
-          "size": 2,
+          "size": 0.4,
           "text": "nữ: ?"
          },
          {
-          "size": 3,
+          "size": 0.6,
           "dashed": true
          }
         ]
@@ -1778,7 +1785,7 @@
       "80 phút"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Đổi 3/4 giờ ra phút.\nDấu hiệu nhận biết: 1 giờ = 60 phút -> tìm 3/4 của 60 phút.\nCách nghĩ: 60 phút chia 4 phần bằng nhau, mỗi phần mấy phút (một khắc)? Lấy 3 phần.\nTự kiểm tra: 3/4 giờ chưa tới 1 giờ nên phải ít hơn 60 phút."
+     "hint": "Đề hỏi gì? Đổi 3/4 giờ ra phút.\nDấu hiệu nhận biết: 1 giờ = 60 phút -> tìm 3/4 của 60 phút.\nCách nghĩ: 60 phút chia 4 phần bằng nhau, mỗi phần mấy phút (một khắc)? Lấy 3 phần.\nTự kiểm tra: lấy số phút con tìm được cộng thêm 1/4 giờ (một khắc) phải đủ 60 phút."
     },
     {
      "id": "t3-q22",
@@ -1848,7 +1855,7 @@
       "28 bạn"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Số học sinh nữ.\nDấu hiệu nhận biết: \"18 bạn nam bằng 9/10 số nữ\" -> biết giá trị phân số của số nữ, tìm số nữ -> chia.\nCách nghĩ: tính 18 : 9/10 = 18 × 10/9.\nTự kiểm tra: nam bằng 9/10 nữ nên nữ nhiều hơn nam một chút; đề hỏi số nữ, không hỏi cả lớp."
+     "hint": "Đề hỏi gì? Số học sinh nữ.\nDấu hiệu nhận biết: \"18 bạn nam bằng 9/10 số nữ\" -> biết giá trị phân số của số nữ, tìm số nữ -> chia.\nCách nghĩ: tính 18 : 9/10 = 18 × 10/9.\nTự kiểm tra: tính 9/10 của số học sinh nữ con tìm được, phải ra đúng 18 bạn nam."
     },
     {
      "id": "t3-q24",
@@ -1880,7 +1887,7 @@
       "300 nghìn đồng"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Giá áo sau khi giảm.\nDấu hiệu nhận biết: giảm 1/5 giá -> giá mới bằng 1 – 1/5 giá cũ.\nCách nghĩ: tìm số tiền được giảm (250 × 1/5), rồi lấy 250 trừ đi. Hoặc tính trực tiếp 250 × 4/5.\nTự kiểm tra: giá sau giảm phải thấp hơn 250 nghìn; số tiền được giảm không phải giá mới."
+     "hint": "Đề hỏi gì? Giá áo sau khi giảm.\nDấu hiệu nhận biết: giảm 1/5 giá -> giá mới bằng 1 – 1/5 giá cũ.\nCách nghĩ: tìm số tiền được giảm (250 × 1/5), rồi lấy 250 trừ đi. Hoặc tính trực tiếp 250 × 4/5.\nTự kiểm tra: giá sau giảm cộng với số tiền được giảm phải bằng 250 nghìn đồng."
     },
     {
      "id": "t3-q25",
@@ -1945,7 +1952,7 @@
       "30 km"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Quãng đường đi trong giờ đầu.\nDấu hiệu nhận biết: biết cả quãng đường, tìm 2/5 của nó -> nhân.\nCách nghĩ: 150 km chia 5 phần bằng nhau, mỗi phần mấy km? Giờ đầu đi 2 phần.\nTự kiểm tra: kết quả nhỏ hơn nửa quãng đường vì 2/5 nhỏ hơn 1/2."
+     "hint": "Đề hỏi gì? Quãng đường đi trong giờ đầu.\nDấu hiệu nhận biết: biết cả quãng đường, tìm 2/5 của nó -> nhân.\nCách nghĩ: 150 km chia 5 phần bằng nhau, mỗi phần mấy km? Giờ đầu đi 2 phần.\nTự kiểm tra: lấy kết quả chia 2 rồi nhân 5, phải ra lại 150 km."
     },
     {
      "id": "t3-q27",
@@ -1969,7 +1976,7 @@
       "8 và 18"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Phân biệt hai dạng toán và tính kết quả mỗi bài.\nDấu hiệu nhận biết: (1) biết cả, tìm phần -> nhân; (2) biết phần, tìm cả -> chia.\nCách nghĩ: tính 12 × 2/3 cho bài (1) và 12 : 2/3 cho bài (2). Chú ý thứ tự \"lần lượt\".\nTự kiểm tra: ở bài (1) kết quả nhỏ hơn 12, ở bài (2) kết quả lớn hơn 12."
+     "hint": "Đề hỏi gì? Phân biệt hai dạng toán và tính kết quả mỗi bài.\nDấu hiệu nhận biết: (1) biết cả, tìm phần -> nhân; (2) biết phần, tìm cả -> chia.\nCách nghĩ: tính 12 × 2/3 cho bài (1) và 12 : 2/3 cho bài (2). Chú ý thứ tự \"lần lượt\".\nTự kiểm tra: với kết quả bài (2), tính 2/3 của nó phải ra đúng 12; nhớ ghi theo đúng thứ tự \"lần lượt\"."
     },
     {
      "id": "t3-q29",
@@ -1990,43 +1997,32 @@
       "64 m"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Chu vi mảnh đất.\nDấu hiệu nhận biết: \"12 m bằng 3/5 chiều dài\" -> tìm chiều dài bằng phép chia 12 : 3/5.\nCách nghĩ: bước 1: tìm chiều dài. Bước 2: chu vi = (dài + rộng) × 2.\nTự kiểm tra: chiều dài phải lớn hơn chiều rộng; quên nhân 2 thì chỉ được nửa chu vi; nhân dài với rộng là diện tích."
+     "hint": "Đề hỏi gì? Chu vi mảnh đất.\nDấu hiệu nhận biết: \"12 m bằng 3/5 chiều dài\" -> tìm chiều dài bằng phép chia 12 : 3/5.\nCách nghĩ: bước 1: tìm chiều dài. Bước 2: chu vi = (dài + rộng) × 2.\nTự kiểm tra: chiều dài phải lớn hơn chiều rộng; thử lại: 3/5 của chiều dài con tìm phải bằng 12 m."
     },
     {
      "id": "t3-q30",
      "q": "Mai có 24 cái kẹo. Mai cho em 1/3 số kẹo và cho bạn 1/4 số kẹo. Mai còn lại bao nhiêu cái kẹo?",
      "figure": {
-      "type": "story",
-      "scenes": [
+      "type": "bar",
+      "rows": [
        {
-        "who": "👧",
-        "items": [
+        "label": "Kẹo của Mai",
+        "segments": [
          {
-          "icon": "🍬",
-          "count": 24
+          "size": 4,
+          "text": "cho em 1/3"
+         },
+         {
+          "size": 3,
+          "text": "cho bạn 1/4"
+         },
+         {
+          "size": 5,
+          "text": "còn ?",
+          "dashed": true
          }
         ],
-        "caption": "Mai có 24 cái kẹo"
-       },
-       {
-        "who": "👧",
-        "to": "👦",
-        "caption": "Cho em 1/3 số kẹo"
-       },
-       {
-        "who": "👧",
-        "to": "🧒",
-        "caption": "Cho bạn 1/4 số kẹo"
-       },
-       {
-        "who": "👧",
-        "items": [
-         {
-          "icon": "🍬",
-          "count": "?"
-         }
-        ],
-        "caption": "Mai còn ? cái"
+        "total": "24 cái"
        }
       ]
      },
@@ -2132,7 +2128,7 @@
      "id": "t4-q1",
      "q": "Phân số thập phân là phân số có tử là số nguyên và mẫu là:",
      "options": [
-      "luỹ thừa của 10 (10; 100; 1000...)",
+      "một luỹ thừa của 10 (10; 100; 1000...)",
       "một số chẵn",
       "một số chia hết cho 5",
       "một số lớn hơn 10"
@@ -2150,7 +2146,7 @@
       "–0,037"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Đổi phân số thập phân âm ra số thập phân.\nDấu hiệu nhận biết: mẫu 100 có hai chữ số 0 -> phần thập phân có hai chữ số.\nCách nghĩ: viết 37 rồi đặt dấu phẩy sao cho sau dấu phẩy có đúng hai chữ số, thêm 0 ở phần nguyên nếu cần, giữ dấu âm.\nTự kiểm tra: kết quả phải là số âm; đếm số chữ số sau dấu phẩy phải bằng số chữ số 0 ở mẫu."
+     "hint": "Đề hỏi gì? Đổi phân số thập phân âm ra số thập phân.\nDấu hiệu nhận biết: mẫu 100 có hai chữ số 0 -> phần thập phân có hai chữ số.\nCách nghĩ: viết 37 rồi đặt dấu phẩy sao cho sau dấu phẩy có đúng hai chữ số, thêm 0 ở phần nguyên nếu cần, giữ dấu âm.\nTự kiểm tra: đổi số con chọn ngược lại thành phân số, phải ra đúng –37/100."
     },
     {
      "id": "t4-q3",
@@ -2174,7 +2170,7 @@
       "4,25"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Số đối của một số thập phân âm.\nDấu hiệu nhận biết: hai số đối nhau có tổng bằng 0, chỉ khác nhau về dấu.\nCách nghĩ: số nào cộng với –4,25 thì được 0? Giữ nguyên các chữ số và vị trí dấu phẩy.\nTự kiểm tra: số đối của một số âm là số dương."
+     "hint": "Đề hỏi gì? Số đối của một số thập phân âm.\nDấu hiệu nhận biết: hai số đối nhau có tổng bằng 0, chỉ khác nhau về dấu.\nCách nghĩ: số nào cộng với –4,25 thì được 0? Giữ nguyên các chữ số và vị trí dấu phẩy.\nTự kiểm tra: cộng số con chọn với –4,25 phải được đúng 0."
     },
     {
      "id": "t4-q5",
@@ -2260,7 +2256,7 @@
       "7,9"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Cộng hai số thập phân khác dấu.\nDấu hiệu nhận biết: khác dấu -> lấy số lớn trừ số nhỏ (phần số), dấu theo số có phần số lớn hơn.\nCách nghĩ: 5,6 – 2,3 = ? Số nào có phần số lớn hơn: –5,6 hay 2,3? Kết quả mang dấu của số đó.\nTự kiểm tra: cộng hai phần số (ra 7,9) là cách làm khi CÙNG dấu, không dùng ở đây."
+     "hint": "Đề hỏi gì? Cộng hai số thập phân khác dấu.\nDấu hiệu nhận biết: khác dấu -> lấy số lớn trừ số nhỏ (phần số), dấu theo số có phần số lớn hơn.\nCách nghĩ: 5,6 – 2,3 = ? Số nào có phần số lớn hơn: –5,6 hay 2,3? Kết quả mang dấu của số đó.\nTự kiểm tra: cộng kết quả với (–2,3) phải ra lại –5,6."
     },
     {
      "id": "t4-q10",
@@ -2272,7 +2268,7 @@
       "2,7"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Trừ số nhỏ cho số lớn.\nDấu hiệu nhận biết: số bị trừ nhỏ hơn số trừ -> hiệu là số âm.\nCách nghĩ: tính 3,5 – 1,2 rồi đặt dấu âm phía trước.\nTự kiểm tra: cộng kết quả với 3,5 phải ra 1,2."
+     "hint": "Đề hỏi gì? Trừ số nhỏ cho số lớn.\nDấu hiệu nhận biết: số bị trừ nhỏ hơn số trừ -> viết thành 1,2 + (–3,5) rồi cộng hai số khác dấu.\nCách nghĩ: tính 3,5 – 1,2 rồi đặt dấu âm phía trước.\nTự kiểm tra: cộng kết quả với 3,5 phải ra 1,2."
     },
     {
      "id": "t4-q11",
@@ -2284,7 +2280,7 @@
       "1"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Nhân hai số thập phân.\nDấu hiệu nhận biết: nhân như số tự nhiên rồi đặt dấu phẩy: đếm tổng số chữ số phần thập phân của hai thừa số.\nCách nghĩ: 125 × 8 = ? Hai thừa số có tổng cộng mấy chữ số sau dấu phẩy? Đếm từ phải sang trái để đặt dấu phẩy, bỏ các chữ số 0 vô nghĩa ở cuối phần thập phân.\nTự kiểm tra: 0,8 nhỏ hơn 1 nên tích phải nhỏ hơn 1,25."
+     "hint": "Đề hỏi gì? Nhân hai số thập phân.\nDấu hiệu nhận biết: nhân như số tự nhiên rồi đặt dấu phẩy: đếm tổng số chữ số phần thập phân của hai thừa số.\nCách nghĩ: 125 × 8 = ? Hai thừa số có tổng cộng mấy chữ số sau dấu phẩy? Đếm từ phải sang trái để đặt dấu phẩy, bỏ các chữ số 0 vô nghĩa ở cuối phần thập phân.\nTự kiểm tra: đếm lại tổng số chữ số sau dấu phẩy của hai thừa số trước khi đặt dấu phẩy ở tích."
     },
     {
      "id": "t4-q12",
@@ -2296,7 +2292,7 @@
       "–0,18"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Nhân số thập phân âm với số thập phân dương.\nDấu hiệu nhận biết: khác dấu -> tích âm.\nCách nghĩ: 15 × 12 = 180; hai thừa số có tổng hai chữ số sau dấu phẩy -> đặt dấu phẩy rồi thêm dấu âm.\nTự kiểm tra: ước lượng 1,5 × 1 = 1,5, nên phần số của tích chỉ hơn 1,5 một chút."
+     "hint": "Đề hỏi gì? Nhân số thập phân âm với số thập phân dương.\nDấu hiệu nhận biết: khác dấu -> tích âm.\nCách nghĩ: 15 × 12 = 180; hai thừa số có tổng hai chữ số sau dấu phẩy -> đặt dấu phẩy rồi thêm dấu âm.\nTự kiểm tra: đếm lại tổng số chữ số sau dấu phẩy của hai thừa số trước khi đặt dấu phẩy."
     },
     {
      "id": "t4-q13",
@@ -2308,7 +2304,7 @@
       "8"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Chia cho số thập phân.\nDấu hiệu nhận biết: số chia 0,9 có một chữ số sau dấu phẩy -> dời dấu phẩy của cả hai số sang phải một chữ số.\nCách nghĩ: phép chia trở thành 72 : 9.\nTự kiểm tra: chia cho số nhỏ hơn 1 thì thương lớn hơn số bị chia; nhân ngược thương với 0,9 phải ra 7,2."
+     "hint": "Đề hỏi gì? Chia cho số thập phân.\nDấu hiệu nhận biết: số chia 0,9 có một chữ số sau dấu phẩy -> dời dấu phẩy của cả hai số sang phải một chữ số.\nCách nghĩ: phép chia trở thành 72 : 9.\nTự kiểm tra: nhân thương với 0,9 phải ra 7,2."
     },
     {
      "id": "t4-q14",
@@ -2320,7 +2316,7 @@
       "–0,3"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Chia hai số thập phân âm.\nDấu hiệu nhận biết: cùng dấu -> thương dương.\nCách nghĩ: dời dấu phẩy: 36 : 12 = ?\nTự kiểm tra: nhân thương với –1,2 phải được –3,6."
+     "hint": "Đề hỏi gì? Chia hai số thập phân âm.\nDấu hiệu nhận biết: chia hai số thập phân -> dời dấu phẩy cho số chia thành số tự nhiên, rồi xét dấu theo quy tắc như với số nguyên.\nCách nghĩ: dời dấu phẩy: 36 : 12 = ?\nTự kiểm tra: nhân thương với –1,2 phải được –3,6."
     },
     {
      "id": "t4-q15",
@@ -2356,7 +2352,7 @@
       "0,43"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Đổi 3/4 ra số thập phân.\nDấu hiệu nhận biết: đổi phân số thành phân số thập phân (mẫu 100) hoặc lấy tử chia mẫu.\nCách nghĩ: 4 nhân mấy thì được 100? Nhân cả tử và mẫu với số đó, rồi viết thành số thập phân.\nTự kiểm tra: 3/4 nhỏ hơn 1 nhưng lớn hơn 1/2 (= 0,5); ghép tử và mẫu thành \"0,34\" là sai."
+     "hint": "Đề hỏi gì? Đổi 3/4 ra số thập phân.\nDấu hiệu nhận biết: đổi phân số thành phân số thập phân (mẫu 100) hoặc lấy tử chia mẫu.\nCách nghĩ: 4 nhân mấy thì được 100? Nhân cả tử và mẫu với số đó, rồi viết thành số thập phân.\nTự kiểm tra: đổi số con chọn ngược lại thành phân số rồi rút gọn, phải ra 3/4."
     },
     {
      "id": "t4-q18",
@@ -2381,7 +2377,7 @@
       "–4,7 °C"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Nhiệt độ buổi trưa.\nDấu hiệu nhận biết: \"tăng thêm\" -> phép cộng: (–1,5) + 6,2.\nCách nghĩ: cộng hai số khác dấu: lấy 6,2 – 1,5, dấu theo số có phần số lớn hơn.\nTự kiểm tra: tăng nhiệt độ thì phải ấm hơn buổi sáng; tăng thêm hơn 1,5 độ thì đã lên trên 0 °C."
+     "hint": "Đề hỏi gì? Nhiệt độ buổi trưa.\nDấu hiệu nhận biết: \"tăng thêm\" -> phép cộng: (–1,5) + 6,2.\nCách nghĩ: cộng hai số khác dấu: lấy 6,2 – 1,5, dấu theo số có phần số lớn hơn.\nTự kiểm tra: lấy nhiệt độ buổi trưa trừ đi 6,2 phải ra lại –1,5 °C."
     },
     {
      "id": "t4-q19",
@@ -2416,7 +2412,7 @@
       "300 nghìn đồng"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Số tiền mua 2,5 kg thịt.\nDấu hiệu nhận biết: biết giá 1 kg, mua nhiều kg -> phép nhân.\nCách nghĩ: tính 120 × 2,5 (có thể tách: 120 × 2 cộng với 120 × 0,5).\nTự kiểm tra: mua hơn 2 kg nên phải trả nhiều hơn tiền 2 kg; cộng 120 với 2,5 là sai phép tính."
+     "hint": "Đề hỏi gì? Số tiền mua 2,5 kg thịt.\nDấu hiệu nhận biết: biết giá 1 kg, mua nhiều kg -> phép nhân.\nCách nghĩ: tính 120 × 2,5 (có thể tách: 120 × 2 cộng với 120 × 0,5).\nTự kiểm tra: tính lại bằng cách khác: 2,5 kg gồm 5 lần 0,5 kg, mà giá 0,5 kg bằng nửa của 120 nghìn."
     },
     {
      "id": "t4-q20",
@@ -2474,7 +2470,7 @@
       "–12,7 triệu đồng"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Số dư sau khi chi tiêu.\nDấu hiệu nhận biết: \"chi tiêu\" -> trừ: 5,2 – 7,5; số chi nhiều hơn số có -> số dư âm (đang nợ).\nCách nghĩ: tính 7,5 – 5,2 rồi đặt dấu phù hợp.\nTự kiểm tra: chi nhiều hơn số tiền có thì không thể còn số dư dương."
+     "hint": "Đề hỏi gì? Số dư sau khi chi tiêu.\nDấu hiệu nhận biết: \"chi tiêu\" -> phép trừ: 5,2 – 7,5.\nCách nghĩ: tính 7,5 – 5,2 rồi đặt dấu phù hợp.\nTự kiểm tra: lấy số dư con tìm được cộng với 7,5 phải ra lại 5,2."
     },
     {
      "id": "t4-q22",
@@ -2495,7 +2491,7 @@
       "14,6 cm"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Chu vi hình chữ nhật.\nDấu hiệu nhận biết: chu vi = (dài + rộng) × 2.\nCách nghĩ: cộng 4,5 và 2,8 (đặt thẳng dấu phẩy), rồi nhân kết quả với 2.\nTự kiểm tra: chỉ cộng dài và rộng là mới có nửa chu vi; nhân dài với rộng là tính diện tích."
+     "hint": "Đề hỏi gì? Chu vi hình chữ nhật.\nDấu hiệu nhận biết: chu vi = (dài + rộng) × 2.\nCách nghĩ: cộng 4,5 và 2,8 (đặt thẳng dấu phẩy), rồi nhân kết quả với 2.\nTự kiểm tra: chu vi là tổng bốn cạnh: dài + rộng + dài + rộng – cộng theo cách này phải ra cùng kết quả."
     },
     {
      "id": "t4-q23",
@@ -2515,7 +2511,7 @@
       "22,5 m²"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Diện tích hình vuông.\nDấu hiệu nhận biết: diện tích hình vuông = cạnh × cạnh.\nCách nghĩ: tính 1,5 × 1,5: nhân 15 × 15 rồi đặt dấu phẩy (tổng hai chữ số sau dấu phẩy).\nTự kiểm tra: cạnh × 4 là chu vi; cạnh × 2 không phải diện tích."
+     "hint": "Đề hỏi gì? Diện tích hình vuông.\nDấu hiệu nhận biết: diện tích hình vuông = cạnh × cạnh.\nCách nghĩ: tính 1,5 × 1,5: nhân 15 × 15 rồi đặt dấu phẩy (tổng hai chữ số sau dấu phẩy).\nTự kiểm tra: đếm lại tổng số chữ số sau dấu phẩy của hai thừa số để đặt dấu phẩy đúng chỗ."
     },
     {
      "id": "t4-q24",
@@ -2539,7 +2535,7 @@
       "3,5"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tính biểu thức có nhân và cộng với số âm.\nDấu hiệu nhận biết: nhân trước, cộng sau; 0,25 × 4 = 1 là cặp số tính nhanh.\nCách nghĩ: 0,25 × (–8) = –(0,25 × 8). Sau đó cộng kết quả âm với 1,5 (khác dấu: lấy lớn trừ nhỏ).\nTự kiểm tra: phần số của tích lớn hơn 1,5, nên tổng mang dấu của tích."
+     "hint": "Đề hỏi gì? Tính biểu thức có nhân và cộng với số âm.\nDấu hiệu nhận biết: nhân trước, cộng sau; 0,25 × 4 = 1 là cặp số tính nhanh.\nCách nghĩ: 0,25 × (–8) = –(0,25 × 8). Sau đó cộng kết quả âm với 1,5 (khác dấu: lấy lớn trừ nhỏ).\nTự kiểm tra: lấy kết quả trừ đi 1,5 phải ra đúng tích 0,25 × (–8)."
     },
     {
      "id": "t4-q26",
@@ -2555,7 +2551,7 @@
     },
     {
      "id": "t4-q27",
-     "q": "Bạn Nam chạy 100 m hết 15,4 giây, bạn Hùng chạy hết 14,9 giây. Bạn chạy nhanh hơn ít thời gian hơn bao nhiêu giây?",
+     "q": "Bạn Nam chạy 100 m hết 15,4 giây, bạn Hùng chạy hết 14,9 giây. Hùng chạy ít thời gian hơn Nam bao nhiêu giây?",
      "figure": {
       "type": "bar",
       "rows": [
@@ -2614,7 +2610,7 @@
       "–7"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm thừa số chưa biết.\nDấu hiệu nhận biết: a × x = b -> x = b : a.\nCách nghĩ: tính (–3,5) : 0,5 – dời dấu phẩy một chữ số ở cả hai số rồi chia, chú ý dấu.\nTự kiểm tra: nhân x với 0,5 phải được –3,5; chia cho 0,5 thì phần số tăng lên (gấp đôi), không giảm."
+     "hint": "Đề hỏi gì? Tìm thừa số chưa biết.\nDấu hiệu nhận biết: a × x = b -> x = b : a.\nCách nghĩ: tính (–3,5) : 0,5 – dời dấu phẩy một chữ số ở cả hai số rồi chia, chú ý dấu.\nTự kiểm tra: nhân x với 0,5 phải được –3,5."
     },
     {
      "id": "t4-q30",
@@ -2649,7 +2645,7 @@
       "11,83 km"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Quãng đường đi trong 3 giờ.\nDấu hiệu nhận biết: \"mỗi giờ ... trong 3 giờ\" -> phép nhân.\nCách nghĩ: tính 35,5 × 3: nhân như số tự nhiên rồi đặt dấu phẩy (một chữ số thập phân).\nTự kiểm tra: ước lượng 35 × 3 = 105, kết quả phải gần số đó; cộng 35,5 với 3 là sai."
+     "hint": "Đề hỏi gì? Quãng đường đi trong 3 giờ.\nDấu hiệu nhận biết: \"mỗi giờ ... trong 3 giờ\" -> phép nhân.\nCách nghĩ: tính 35,5 × 3: nhân như số tự nhiên rồi đặt dấu phẩy (một chữ số thập phân).\nTự kiểm tra: cộng 35,5 ba lần phải ra cùng kết quả."
     }
    ]
   },
@@ -2762,7 +2758,7 @@
       "3,2"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Làm tròn 3,276 đến hàng phần trăm (giữ hai chữ số sau dấu phẩy).\nDấu hiệu nhận biết: nhìn chữ số ngay bên phải hàng phần trăm (chữ số hàng phần nghìn).\nCách nghĩ: chữ số đó lớn hơn hay nhỏ hơn 5? Nếu ≥ 5 thì cộng 1 vào hàng phần trăm; nếu < 5 thì giữ nguyên.\nTự kiểm tra: kết quả phải có đúng hai chữ số sau dấu phẩy."
+     "hint": "Đề hỏi gì? Làm tròn 3,276 đến hàng phần trăm (giữ hai chữ số sau dấu phẩy).\nDấu hiệu nhận biết: nhìn chữ số ngay bên phải hàng phần trăm (chữ số hàng phần nghìn).\nCách nghĩ: chữ số đó lớn hơn hay nhỏ hơn 5? Nếu ≥ 5 thì cộng 1 vào hàng phần trăm; nếu < 5 thì giữ nguyên.\nTự kiểm tra: con đã nhìn đúng chữ số ngay sau hàng phần trăm chưa? Đếm lại vị trí các chữ số từ dấu phẩy sang phải."
     },
     {
      "id": "t5-q2",
@@ -2786,7 +2782,7 @@
       "5,7"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Làm tròn số thập phân âm đến hàng phần mười.\nDấu hiệu nhận biết: với số âm, làm tròn số đối (5,67) rồi đặt dấu \"–\" trước kết quả.\nCách nghĩ: trong 5,67, chữ số ngay sau hàng phần mười là mấy? Có ≥ 5 không?\nTự kiểm tra: kết quả vẫn phải là số âm và có một chữ số sau dấu phẩy."
+     "hint": "Đề hỏi gì? Làm tròn số thập phân âm đến hàng phần mười.\nDấu hiệu nhận biết: với số âm, làm tròn số đối (5,67) rồi đặt dấu \"–\" trước kết quả.\nCách nghĩ: trong 5,67, chữ số ngay sau hàng phần mười là mấy? Có ≥ 5 không?\nTự kiểm tra: con đã đặt lại dấu \"–\" và giữ đúng đến hàng phần mười chưa?"
     },
     {
      "id": "t5-q4",
@@ -2822,7 +2818,7 @@
       "3 : 5"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Cách viết tỉ số của 3 và 5.\nDấu hiệu nhận biết: tỉ số của a và b là thương a : b – số nói trước đứng trước.\nCách nghĩ: \"của 3 và 5\" -> số nào là số bị chia, số nào là số chia?\nTự kiểm tra: đổi thứ tự hai số là tỉ số của 5 và 3 – khác đề."
+     "hint": "Đề hỏi gì? Cách viết tỉ số của 3 và 5.\nDấu hiệu nhận biết: tỉ số của a và b là thương a : b – số nói trước đứng trước.\nCách nghĩ: \"của 3 và 5\" -> số nào là số bị chia, số nào là số chia?\nTự kiểm tra: đọc cách viết con chọn thành lời \"... chia cho ...\" xem có khớp với \"tỉ số của 3 và 5\" không."
     },
     {
      "id": "t5-q7",
@@ -2834,7 +2830,7 @@
       "20/3"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tỉ số của hai độ dài khác đơn vị.\nDấu hiệu nhận biết: cm và m khác đơn vị -> phải đổi về cùng đơn vị trước.\nCách nghĩ: đổi 2 m ra cm, rồi viết tỉ số 30 : (số cm vừa đổi) và rút gọn.\nTự kiểm tra: 30 cm ngắn hơn 2 m nhiều, nên tỉ số phải nhỏ hơn 1."
+     "hint": "Đề hỏi gì? Tỉ số của hai độ dài khác đơn vị.\nDấu hiệu nhận biết: cm và m khác đơn vị -> phải đổi về cùng đơn vị trước.\nCách nghĩ: đổi 2 m ra cm, rồi viết tỉ số 30 : (số cm vừa đổi) và rút gọn.\nTự kiểm tra: nhân cả tử và mẫu của phân số con chọn với cùng một số, phải ra lại tỉ số 30/(số xăng-ti-mét của 2 m)."
     },
     {
      "id": "t5-q8",
@@ -2950,7 +2946,7 @@
       "170 nghìn đồng"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Giá áo sau khi giảm.\nDấu hiệu nhận biết: \"giảm 15%\" -> số tiền giảm = 15% của 200 nghìn; giá mới = giá cũ – tiền giảm.\nCách nghĩ: tính 200 × 15 : 100 để được số tiền giảm, rồi lấy 200 trừ đi.\nTự kiểm tra: số tiền được giảm không phải giá mới; trừ thẳng 15 nghìn (nhầm % thành nghìn đồng) là sai."
+     "hint": "Đề hỏi gì? Giá áo sau khi giảm.\nDấu hiệu nhận biết: \"giảm 15%\" -> số tiền giảm = 15% của 200 nghìn; giá mới = giá cũ – tiền giảm.\nCách nghĩ: tính 200 × 15 : 100 để được số tiền giảm, rồi lấy 200 trừ đi.\nTự kiểm tra: giá sau giảm cộng với số tiền được giảm phải bằng 200 nghìn đồng."
     },
     {
      "id": "t5-q14",
@@ -2971,7 +2967,7 @@
         "label": "Tiền lãi",
         "segments": [
          {
-          "size": 6,
+          "size": 3,
           "text": "6% của tiền gửi"
          }
         ],
@@ -2986,7 +2982,7 @@
       "30 triệu đồng"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tiền LÃI sau 1 năm (không phải tổng tiền).\nDấu hiệu nhận biết: tiền lãi = tiền gửi × lãi suất = 6% của 50 triệu.\nCách nghĩ: tính 50 × 6 : 100.\nTự kiểm tra: tiền lãi phải nhỏ hơn nhiều so với tiền gửi; đề hỏi tiền lãi, không hỏi cả gốc lẫn lãi."
+     "hint": "Đề hỏi gì? Tiền LÃI sau 1 năm (không phải tổng tiền).\nDấu hiệu nhận biết: tiền lãi = tiền gửi × lãi suất = 6% của 50 triệu.\nCách nghĩ: tính 50 × 6 : 100.\nTự kiểm tra: tìm 1% của 50 triệu trước; tiền lãi phải gấp 6 lần số đó."
     },
     {
      "id": "t5-q15",
@@ -3017,7 +3013,7 @@
       "548"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Số học sinh nữ.\nDấu hiệu nhận biết: tìm 52% của 600 -> 600 × 52 : 100.\nCách nghĩ: tìm 1% của 600 (chia cho 100), rồi nhân với 52.\nTự kiểm tra: 52% hơn một nửa, nên số nữ phải nhiều hơn 300 một chút; 48% là số nam."
+     "hint": "Đề hỏi gì? Số học sinh nữ.\nDấu hiệu nhận biết: tìm 52% của 600 -> 600 × 52 : 100.\nCách nghĩ: tìm 1% của 600 (chia cho 100), rồi nhân với 52.\nTự kiểm tra: số học sinh nữ cộng với số học sinh nam (48%) phải bằng 600."
     },
     {
      "id": "t5-q16",
@@ -3036,7 +3032,7 @@
       "53%"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Đổi phân số 3/5 ra tỉ số phần trăm.\nDấu hiệu nhận biết: đổi phân số thành phân số có mẫu 100, tử chính là số phần trăm.\nCách nghĩ: 5 nhân mấy thì được 100? Nhân cả tử và mẫu với số đó.\nTự kiểm tra: 3/5 hơn một nửa nên phải lớn hơn 50%; ghép \"3\" và \"5\" thành 35% là sai."
+     "hint": "Đề hỏi gì? Đổi phân số 3/5 ra tỉ số phần trăm.\nDấu hiệu nhận biết: đổi phân số thành phân số có mẫu 100, tử chính là số phần trăm.\nCách nghĩ: 5 nhân mấy thì được 100? Nhân cả tử và mẫu với số đó.\nTự kiểm tra: đổi tỉ số phần trăm con chọn về phân số rồi rút gọn, phải ra 3/5."
     },
     {
      "id": "t5-q17",
@@ -3048,7 +3044,7 @@
       "0,49"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Làm tròn đến hàng phần nghìn (giữ ba chữ số sau dấu phẩy).\nDấu hiệu nhận biết: nhìn chữ số thứ tư sau dấu phẩy (hàng phần chục nghìn).\nCách nghĩ: chữ số đó là mấy? Nếu ≥ 5 thì cộng thêm 1 vào chữ số hàng phần nghìn.\nTự kiểm tra: kết quả phải có đúng ba chữ số sau dấu phẩy."
+     "hint": "Đề hỏi gì? Làm tròn đến hàng phần nghìn (giữ ba chữ số sau dấu phẩy).\nDấu hiệu nhận biết: nhìn chữ số thứ tư sau dấu phẩy (hàng phần chục nghìn).\nCách nghĩ: chữ số đó là mấy? Nếu ≥ 5 thì cộng thêm 1 vào chữ số hàng phần nghìn.\nTự kiểm tra: con đã nhìn đúng chữ số thứ tư sau dấu phẩy chưa? Đếm lại từ dấu phẩy sang phải."
     },
     {
      "id": "t5-q18",
@@ -3138,7 +3134,7 @@
       "3/7"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tỉ số số nam và số nữ.\nDấu hiệu nhận biết: \"tỉ số giữa nam và nữ\" -> số nam : số nữ (nam đứng trước).\nCách nghĩ: viết 18/24 rồi rút gọn (chia cả hai cho ƯCLN).\nTự kiểm tra: số nam ít hơn số nữ nên tỉ số nhỏ hơn 1; nam so với CẢ LỚP là một tỉ số khác."
+     "hint": "Đề hỏi gì? Tỉ số số nam và số nữ.\nDấu hiệu nhận biết: \"tỉ số giữa nam và nữ\" -> số nam : số nữ (nam đứng trước).\nCách nghĩ: viết 18/24 rồi rút gọn (chia cả hai cho ƯCLN).\nTự kiểm tra: nhân cả tử và mẫu của phân số con chọn với cùng một số, phải ra lại 18/24."
     },
     {
      "id": "t5-q22",
@@ -3150,7 +3146,7 @@
       "250%"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tỉ số phần trăm của hai khối lượng khác đơn vị.\nDấu hiệu nhận biết: kg và g khác đơn vị -> đổi 1,5 kg ra gam trước.\nCách nghĩ: 1,5 kg = ? g. Rồi tính (số gam đó) × 100 : 600.\nTự kiểm tra: 1,5 kg nặng hơn 600 g, nên tỉ số phần trăm phải lớn hơn 100%."
+     "hint": "Đề hỏi gì? Tỉ số phần trăm của hai khối lượng khác đơn vị.\nDấu hiệu nhận biết: kg và g khác đơn vị -> đổi 1,5 kg ra gam trước.\nCách nghĩ: 1,5 kg = ? g. Rồi tính (số gam đó) × 100 : 600.\nTự kiểm tra: lấy 600 g nhân với tỉ số phần trăm con tìm được rồi chia 100, phải ra lại số gam của 1,5 kg."
     },
     {
      "id": "t5-q23",
@@ -3189,7 +3185,7 @@
       "135 nghìn đồng"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Giá bán khi lãi 10% so với giá vốn.\nDấu hiệu nhận biết: \"lãi\" -> giá bán = giá vốn + tiền lãi; tiền lãi = 10% của giá vốn.\nCách nghĩ: tính 10% của 150 (chia cho 10), rồi cộng vào 150.\nTự kiểm tra: lãi thì giá bán phải cao hơn giá vốn; tiền lãi chưa phải giá bán; cộng thẳng 10 nghìn là nhầm % với nghìn đồng."
+     "hint": "Đề hỏi gì? Giá bán khi lãi 10% so với giá vốn.\nDấu hiệu nhận biết: \"lãi\" -> giá bán = giá vốn + tiền lãi; tiền lãi = 10% của giá vốn.\nCách nghĩ: tính 10% của 150 (chia cho 10), rồi cộng vào 150.\nTự kiểm tra: giá bán trừ giá vốn phải đúng bằng 10% của 150 nghìn."
     },
     {
      "id": "t5-q24",
@@ -3201,7 +3197,7 @@
       "2,03 kg"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Khối lượng nước trong quả dưa.\nDấu hiệu nhận biết: tìm 92% của 2,5 kg -> 2,5 × 92 : 100.\nCách nghĩ: tính 2,5 × 92 trước (có thể tách 92 = 100 – 8), rồi chia cho 100 (dời dấu phẩy sang trái hai chữ số).\nTự kiểm tra: lượng nước phải ít hơn 2,5 kg nhưng gần bằng (vì 92% gần 100%)."
+     "hint": "Đề hỏi gì? Khối lượng nước trong quả dưa.\nDấu hiệu nhận biết: tìm 92% của 2,5 kg -> 2,5 × 92 : 100.\nCách nghĩ: tính 2,5 × 92 trước (có thể tách 92 = 100 – 8), rồi chia cho 100 (dời dấu phẩy sang trái hai chữ số).\nTự kiểm tra: lấy lượng nước con tìm được chia cho 2,5 rồi nhân 100, phải ra lại 92."
     },
     {
      "id": "t5-q25",
@@ -3225,7 +3221,7 @@
       "2 370 000"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Làm tròn đến hàng triệu.\nDấu hiệu nhận biết: nhìn chữ số hàng trăm nghìn (ngay bên phải hàng triệu).\nCách nghĩ: chữ số hàng trăm nghìn là mấy? So với 5 để quyết định giữ nguyên hay tăng hàng triệu, các hàng sau thay bằng 0.\nTự kiểm tra: kết quả phải có sáu chữ số 0 ở cuối."
+     "hint": "Đề hỏi gì? Làm tròn đến hàng triệu.\nDấu hiệu nhận biết: nhìn chữ số hàng trăm nghìn (ngay bên phải hàng triệu).\nCách nghĩ: chữ số hàng trăm nghìn là mấy? So với 5 để quyết định giữ nguyên hay tăng hàng triệu, các hàng sau thay bằng 0.\nTự kiểm tra: con đã nhìn đúng chữ số ngay bên phải hàng triệu chưa? Đếm lại các hàng từ phải sang trái."
     },
     {
      "id": "t5-q27",
@@ -3299,7 +3295,7 @@
       "25%"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Phần trăm tăng giá so với GIÁ CŨ.\nDấu hiệu nhận biết: số tiền tăng = giá mới – giá cũ; phần trăm tăng = tiền tăng × 100 : giá cũ.\nCách nghĩ: tính số tiền tăng trước, rồi so với 40 nghìn (không phải 50 nghìn).\nTự kiểm tra: chia cho giá mới là so sánh sai mốc; tiền tăng tính bằng nghìn đồng không phải là phần trăm."
+     "hint": "Đề hỏi gì? Phần trăm tăng giá so với GIÁ CŨ.\nDấu hiệu nhận biết: số tiền tăng = giá mới – giá cũ; phần trăm tăng = tiền tăng × 100 : giá cũ.\nCách nghĩ: tính số tiền tăng trước, rồi so với 40 nghìn (không phải 50 nghìn).\nTự kiểm tra: lấy 40 nghìn nhân với tỉ số phần trăm con tìm được rồi chia 100, phải ra đúng số tiền tăng."
     },
     {
      "id": "t5-q29",
@@ -3343,7 +3339,7 @@
       "3,142"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Làm tròn 3,14159 đến hàng phần trăm.\nDấu hiệu nhận biết: giữ hai chữ số sau dấu phẩy, nhìn chữ số thứ ba sau dấu phẩy.\nCách nghĩ: chữ số thứ ba sau dấu phẩy là mấy? Nhỏ hơn 5 thì giữ nguyên, ≥ 5 thì cộng 1.\nTự kiểm tra: kết quả có đúng hai chữ số sau dấu phẩy; ba chữ số là làm tròn đến hàng phần nghìn."
+     "hint": "Đề hỏi gì? Làm tròn 3,14159 đến hàng phần trăm.\nDấu hiệu nhận biết: giữ hai chữ số sau dấu phẩy, nhìn chữ số thứ ba sau dấu phẩy.\nCách nghĩ: chữ số thứ ba sau dấu phẩy là mấy? Nhỏ hơn 5 thì giữ nguyên, ≥ 5 thì cộng 1.\nTự kiểm tra: con đã nhìn đúng chữ số thứ ba sau dấu phẩy chưa? Chữ số đó quyết định giữ nguyên hay tăng chữ số hàng phần trăm."
     }
    ]
   },
@@ -3459,7 +3455,7 @@
       "Hai chữ cái in thường"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Cách đặt tên một điểm.\nDấu hiệu nhận biết: nhớ lại các hình trong sách: \"điểm A\", \"điểm M\" – các chữ được viết thế nào?\nCách nghĩ: điểm và đường thẳng được đặt tên bằng hai kiểu chữ khác nhau để khỏi nhầm. Đường thẳng thường dùng a, d, xy.\nTự kiểm tra: kiểu chữ của đường thẳng không phải kiểu chữ của điểm."
+     "hint": "Đề hỏi gì? Cách đặt tên một điểm.\nDấu hiệu nhận biết: điểm và đường thẳng được đặt tên bằng hai kiểu chữ khác nhau để không nhầm lẫn.\nCách nghĩ: nhớ lại cách con viết tên các đỉnh khi vẽ một tam giác hay một hình chữ nhật: chữ cái ấy viết thế nào?\nTự kiểm tra: chữ số dùng để đếm và đo, không dùng làm tên của hình."
     },
     {
      "id": "t6-q2",
@@ -3558,7 +3554,7 @@
      "id": "t6-q8",
      "q": "Hai đường thẳng song song là hai đường thẳng:",
      "options": [
-      "có đúng một điểm chung",
+      "cắt nhau tại đúng một điểm",
       "có vô số điểm chung",
       "không có điểm chung nào",
       "có đúng hai điểm chung"
@@ -3593,7 +3589,7 @@
       "đường thẳng đi qua O"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Định nghĩa tia.\nDấu hiệu nhận biết: tia có một đầu là gốc O, đầu kia kéo dài mãi (không có điểm cuối).\nCách nghĩ: một điểm O chia đường thẳng thành hai phần. Tia gồm điểm O và mấy phần đó?\nTự kiểm tra: đoạn thẳng bị giới hạn ở cả hai đầu – tia thì không; đường thẳng không bị giới hạn ở cả hai phía."
+     "hint": "Đề hỏi gì? Định nghĩa tia.\nDấu hiệu nhận biết: tia có một đầu là gốc O, đầu kia kéo dài mãi (không có điểm cuối).\nCách nghĩ: một điểm O chia đường thẳng thành hai phần. Tia gồm điểm O và mấy phần đó?\nTự kiểm tra: hình con chọn phải có đúng một điểm đầu là O và kéo dài mãi về một phía."
     },
     {
      "id": "t6-q11",
@@ -3638,7 +3634,7 @@
       "Tia AC"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tia đối của tia BA.\nDấu hiệu nhận biết: tia đối phải CHUNG GỐC B và chĩa theo hướng ngược lại.\nCách nghĩ: tia BA bắt đầu ở B, đi về phía A. Từ B, hướng ngược lại đi về phía điểm nào? Tên tia viết gốc trước.\nTự kiểm tra: tia có gốc khác B thì không thể là tia đối của tia BA."
+     "hint": "Đề hỏi gì? Tia đối của tia BA.\nDấu hiệu nhận biết: hai tia đối nhau thì chung gốc và tạo thành một đường thẳng.\nCách nghĩ: tia BA bắt đầu ở B, đi về phía A. Từ B, hướng ngược lại đi về phía điểm nào? Tên tia viết gốc trước.\nTự kiểm tra: ghép tia BA với tia con chọn, phải được cả đường thẳng đi qua A và C."
     },
     {
      "id": "t6-q13",
@@ -3671,7 +3667,7 @@
       "Tia AC"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tia trùng với tia AB.\nDấu hiệu nhận biết: hai tia trùng nhau phải chung gốc (gốc A) và cùng hướng.\nCách nghĩ: tia AB xuất phát từ A, đi qua B rồi kéo dài mãi – nó có đi qua C không? Vậy tia gốc A đi qua C cũng là tia đó.\nTự kiểm tra: tia BA có gốc B, khác gốc với tia AB."
+     "hint": "Đề hỏi gì? Tia trùng với tia AB.\nDấu hiệu nhận biết: hai tia trùng nhau thì chung gốc và tia này nằm trên tia kia.\nCách nghĩ: tia AB xuất phát từ A, đi qua B rồi kéo dài mãi – nó có đi qua C không? Vậy tia gốc A đi qua C cũng là tia đó.\nTự kiểm tra: tô tia con chọn lên hình, nó phải phủ đúng lên tia AB."
     },
     {
      "id": "t6-q14",
@@ -3807,7 +3803,7 @@
       "điểm B và điểm C"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Cặp điểm mà C nằm giữa.\nDấu hiệu nhận biết: C nằm giữa hai điểm khi hai điểm đó ở HAI PHÍA khác nhau của C.\nCách nghĩ: điểm nào ở bên trái C, điểm nào ở bên phải C? Chọn cặp có một điểm mỗi bên.\nTự kiểm tra: một cặp có chứa chính điểm C thì không thể nói C nằm giữa."
+     "hint": "Đề hỏi gì? Cặp điểm mà C nằm giữa.\nDấu hiệu nhận biết: C nằm giữa hai điểm khi hai điểm đó ở HAI PHÍA khác nhau của C.\nCách nghĩ: điểm nào ở bên trái C, điểm nào ở bên phải C? Chọn cặp có một điểm mỗi bên.\nTự kiểm tra: nhìn hình, hai điểm con chọn phải nằm ở hai bên của C."
     },
     {
      "id": "t6-q21",
@@ -3844,7 +3840,7 @@
       "Tia DB"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tia trùng với tia BC.\nDấu hiệu nhận biết: tia trùng nhau phải cùng gốc B và cùng hướng.\nCách nghĩ: từ B đi về phía C rồi kéo dài mãi, tia còn đi qua những điểm nào nữa? Tia gốc B đi qua điểm đó chính là tia BC.\nTự kiểm tra: tia có gốc khác B bị loại ngay; tia gốc B đi về phía A là tia đối chứ không trùng."
+     "hint": "Đề hỏi gì? Tia trùng với tia BC.\nDấu hiệu nhận biết: hai tia trùng nhau thì chung gốc và tia này nằm trên tia kia.\nCách nghĩ: từ B đi về phía C rồi kéo dài mãi, tia còn đi qua những điểm nào nữa? Tia gốc B đi qua điểm đó chính là tia BC.\nTự kiểm tra: tô tia con chọn lên hình, nó phải phủ đúng lên tia BC."
     },
     {
      "id": "t6-q22",
@@ -3934,7 +3930,7 @@
       "Đường thẳng Mn"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Cách đặt tên đường thẳng đúng quy ước.\nDấu hiệu nhận biết: đường thẳng được gọi bằng một chữ in thường, hai chữ in thường, hoặc tên hai điểm (chữ in hoa) thuộc nó.\nCách nghĩ: xét từng cách gọi: có đúng một trong ba kiểu trên không?\nTự kiểm tra: một chữ in hoa là tên của MỘT ĐIỂM; chữ số không dùng để đặt tên đường thẳng."
+     "hint": "Đề hỏi gì? Cách đặt tên đường thẳng đúng quy ước.\nDấu hiệu nhận biết: đường thẳng được gọi bằng một chữ in thường, hai chữ in thường, hoặc tên hai điểm (chữ in hoa) thuộc nó.\nCách nghĩ: xét từng cách gọi: có đúng một trong ba kiểu trên không?\nTự kiểm tra: một chữ cái in hoa là tên của MỘT ĐIỂM, không phải tên đường thẳng."
     },
     {
      "id": "t6-q27",
@@ -3946,7 +3942,7 @@
       "Hai sợi dây buộc chéo nhau thành chữ X"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Hình ảnh của hai đường thẳng song song.\nDấu hiệu nhận biết: song song = không có điểm chung, kéo dài mãi cũng không gặp nhau.\nCách nghĩ: với mỗi hình ảnh, tự hỏi: hai đường đó có gặp nhau ở điểm nào không?\nTự kiểm tra: hình ảnh có một chỗ giao nhau là hai đường thẳng cắt nhau."
+     "hint": "Đề hỏi gì? Hình ảnh của hai đường thẳng song song.\nDấu hiệu nhận biết: song song = không có điểm chung, kéo dài mãi cũng không gặp nhau.\nCách nghĩ: với mỗi hình ảnh, tự hỏi: hai đường đó có gặp nhau ở điểm nào không?\nTự kiểm tra: tưởng tượng kéo dài mãi hai đường trong hình ảnh con chọn – chúng phải không bao giờ gặp nhau."
     },
     {
      "id": "t6-q28",
@@ -4191,7 +4187,7 @@
       "8 cm"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Độ dài AB khi biết M nằm giữa A và B.\nDấu hiệu nhận biết: \"M nằm giữa A và B\" -> AM + MB = AB.\nCách nghĩ: cộng hai đoạn nhỏ AM và MB lại.\nTự kiểm tra: AB phải dài hơn cả AM và MB; nhân hai độ dài hay trừ chúng là sai."
+     "hint": "Đề hỏi gì? Độ dài AB khi biết M nằm giữa A và B.\nDấu hiệu nhận biết: \"M nằm giữa A và B\" -> AM + MB = AB.\nCách nghĩ: cộng hai đoạn nhỏ AM và MB lại.\nTự kiểm tra: lấy kết quả trừ đi AM phải ra đúng MB."
     },
     {
      "id": "t7-q5",
@@ -4215,7 +4211,7 @@
       "nằm giữa A, B và cách đều A, B"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Định nghĩa trung điểm.\nDấu hiệu nhận biết: trung điểm phải thoả mãn ĐỦ hai điều kiện.\nCách nghĩ: một điểm nằm giữa A, B nhưng gần A hơn có phải trung điểm không? Một điểm cách đều A, B nhưng nằm ngoài đường thẳng AB (như đỉnh tam giác cân) có phải trung điểm không?\nTự kiểm tra: lựa chọn chỉ có một điều kiện là chưa đủ."
+     "hint": "Đề hỏi gì? Định nghĩa trung điểm.\nDấu hiệu nhận biết: trung điểm phải nằm ở chính giữa đoạn thẳng.\nCách nghĩ: một điểm nằm giữa A, B nhưng gần A hơn có phải trung điểm không? Một điểm cách đều A, B nhưng nằm ngoài đường thẳng AB (như đỉnh tam giác cân) có phải trung điểm không?\nTự kiểm tra: điều kiện con chọn phải loại được mọi điểm không ở chính giữa đoạn AB, kể cả những điểm nằm ngoài đường thẳng AB."
     },
     {
      "id": "t7-q7",
@@ -4228,7 +4224,7 @@
       "labels": false,
       "marks": [
        {
-        "at": 1,
+        "at": 0,
         "text": "A"
        },
        {
@@ -4236,7 +4232,7 @@
         "text": "M"
        },
        {
-        "at": 9,
+        "at": 10,
         "text": "B"
        }
       ],
@@ -4261,7 +4257,7 @@
       "10,5 cm"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Độ dài cả đoạn thẳng khi biết nửa đoạn.\nDấu hiệu nhận biết: M là trung điểm -> AB = 2 × MA.\nCách nghĩ: nhân 3,5 với 2.\nTự kiểm tra: AB phải dài hơn MA; chia đôi MA là làm ngược."
+     "hint": "Đề hỏi gì? Độ dài cả đoạn thẳng khi biết nửa đoạn.\nDấu hiệu nhận biết: M là trung điểm -> AB = 2 × MA.\nCách nghĩ: nhân 3,5 với 2.\nTự kiểm tra: lấy kết quả chia đôi phải ra lại MA."
     },
     {
      "id": "t7-q9",
@@ -4333,7 +4329,7 @@
       "8 cm"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Độ dài đoạn CB.\nDấu hiệu nhận biết: C nằm giữa A và B -> AC + CB = AB.\nCách nghĩ: CB = AB – AC.\nTự kiểm tra: CB phải ngắn hơn AB; cộng lại AC + CB phải bằng 8 cm."
+     "hint": "Đề hỏi gì? Độ dài đoạn CB.\nDấu hiệu nhận biết: C nằm giữa A và B -> AC + CB = AB.\nCách nghĩ: CB = AB – AC.\nTự kiểm tra: cộng AC với kết quả phải bằng 8 cm."
     },
     {
      "id": "t7-q11",
@@ -4370,7 +4366,7 @@
       "6"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Đếm số đoạn thẳng tạo bởi bốn điểm.\nDấu hiệu nhận biết: mỗi cặp điểm cho đúng một đoạn thẳng (kể cả khi các điểm thẳng hàng).\nCách nghĩ: liệt kê có thứ tự: các đoạn có đầu mút A (AB, AC, AD), rồi các đoạn có đầu mút B mà chưa kể, rồi C...\nTự kiểm tra: AB và BA là một đoạn – không đếm hai lần; đừng chỉ đếm các đoạn \"liền kề\" (AB, BC, CD)."
+     "hint": "Đề hỏi gì? Đếm số đoạn thẳng tạo bởi bốn điểm.\nDấu hiệu nhận biết: mỗi cặp điểm cho đúng một đoạn thẳng (kể cả khi các điểm thẳng hàng).\nCách nghĩ: liệt kê có thứ tự: các đoạn có đầu mút A (AB, AC, AD), rồi các đoạn có đầu mút B mà chưa kể, rồi C...\nTự kiểm tra: kiểm tra lại bằng công thức n × (n – 1) : 2 với n là số điểm."
     },
     {
      "id": "t7-q12",
@@ -4444,7 +4440,7 @@
       "CB = 6 cm"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Nhận xét về vị trí điểm C.\nDấu hiệu nhận biết: C nằm giữa A và B -> CB = AB – AC.\nCách nghĩ: tính CB rồi so sánh với AC. Nếu C nằm giữa và cách đều A, B thì C là điểm gì?\nTự kiểm tra: C nằm giữa A và B nên C thuộc đoạn thẳng AB, không trùng với đầu mút."
+     "hint": "Đề hỏi gì? Nhận xét về vị trí điểm C.\nDấu hiệu nhận biết: C nằm giữa A và B -> CB = AB – AC.\nCách nghĩ: tính CB rồi so sánh với AC. Nếu C nằm giữa và cách đều A, B thì C là điểm gì?\nTự kiểm tra: tính CB rồi thử lại khẳng định con chọn với các số đo đã có."
     },
     {
      "id": "t7-q16",
@@ -4468,7 +4464,7 @@
       "Không có điểm nào"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Điểm nằm giữa trong ba điểm thẳng hàng.\nDấu hiệu nhận biết: M nằm giữa X và Y khi XM + MY = XY.\nCách nghĩ: tìm xem tổng của hai đoạn nào bằng đoạn thứ ba. Điểm chung của hai đoạn nhỏ đó chính là điểm nằm giữa.\nTự kiểm tra: đoạn dài nhất là đoạn nối hai điểm ở hai đầu, điểm nằm giữa không phải đầu mút của đoạn dài nhất."
+     "hint": "Đề hỏi gì? Điểm nằm giữa trong ba điểm thẳng hàng.\nDấu hiệu nhận biết: M nằm giữa X và Y khi XM + MY = XY.\nCách nghĩ: tìm xem tổng của hai đoạn nào bằng đoạn thứ ba. Điểm chung của hai đoạn nhỏ đó chính là điểm nằm giữa.\nTự kiểm tra: với điểm con chọn, cộng hai đoạn có chung điểm đó phải ra đúng đoạn còn lại."
     },
     {
      "id": "t7-q18",
@@ -4506,7 +4502,7 @@
       "2 cm"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Khoảng cách từ O đến trung điểm M của AB.\nDấu hiệu nhận biết: nhiều bước: tìm AB, rồi AM, rồi OM.\nCách nghĩ: AB = OB – OA. AM = AB : 2. M nằm giữa A và B, A nằm giữa O và M nên OM = OA + AM.\nTự kiểm tra: M nằm giữa A và B nên OM phải lớn hơn OA và nhỏ hơn OB."
+     "hint": "Đề hỏi gì? Khoảng cách từ O đến trung điểm M của AB.\nDấu hiệu nhận biết: nhiều bước: tìm AB, rồi AM, rồi OM.\nCách nghĩ: AB = OB – OA. AM = AB : 2. M nằm giữa A và B, A nằm giữa O và M nên OM = OA + AM.\nTự kiểm tra: tính MB rồi kiểm tra OM + MB có bằng OB không."
     },
     {
      "id": "t7-q19",
@@ -4570,7 +4566,7 @@
       "750 m"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Độ dài AB.\nDấu hiệu nhận biết: C nằm giữa A và B -> AC + CB = AB.\nCách nghĩ: cộng 450 m và 750 m.\nTự kiểm tra: AB phải dài hơn cả AC và CB; lấy hiệu hai đoạn là sai."
+     "hint": "Đề hỏi gì? Độ dài AB.\nDấu hiệu nhận biết: C nằm giữa A và B -> AC + CB = AB.\nCách nghĩ: cộng 450 m và 750 m.\nTự kiểm tra: lấy kết quả trừ đi AC phải ra đúng CB."
     },
     {
      "id": "t7-q21",
@@ -4604,7 +4600,7 @@
       "15 cm"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Độ dài AC khi B là trung điểm của AC.\nDấu hiệu nhận biết: đọc kĩ: B là trung điểm của AC (không phải C là trung điểm của AB) -> AC = 2 × AB.\nCách nghĩ: B ở chính giữa A và C nên BA = BC. Tính AC = AB + BC.\nTự kiểm tra: AC phải dài hơn AB; chia đôi AB là hiểu nhầm vai trò của trung điểm."
+     "hint": "Đề hỏi gì? Độ dài AC khi B là trung điểm của AC.\nDấu hiệu nhận biết: đọc kĩ: B là trung điểm của AC (không phải C là trung điểm của AB) -> AC = 2 × AB.\nCách nghĩ: B ở chính giữa A và C nên BA = BC. Tính AC = AB + BC.\nTự kiểm tra: với AC con tìm được, kiểm tra BA và BC có bằng nhau không (C nằm ở phía bên kia của B so với A)."
     },
     {
      "id": "t7-q22",
@@ -4936,7 +4932,7 @@
       "đoạn thẳng mn"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Hai cạnh của góc mOn.\nDấu hiệu nhận biết: cạnh của góc là hai TIA xuất phát từ đỉnh.\nCách nghĩ: đỉnh của góc mOn là điểm nào? Hai tia có gốc là đỉnh đó, đi qua m và n, tên là gì?\nTự kiểm tra: cạnh của góc là tia, không phải điểm hay đoạn thẳng."
+     "hint": "Đề hỏi gì? Hai cạnh của góc mOn.\nDấu hiệu nhận biết: nhớ lại định nghĩa: góc là hình gồm những gì? Các thành phần ấy chính là hai cạnh của góc.\nCách nghĩ: đỉnh của góc mOn là điểm nào? Hai tia có gốc là đỉnh đó, đi qua m và n, tên là gì?\nTự kiểm tra: cạnh của góc phải xuất phát từ đỉnh của góc và kéo dài mãi về một phía."
     },
     {
      "id": "t8-q4",
@@ -4972,7 +4968,7 @@
       "góc vuông"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tên gọi góc có số đo 90°.\nDấu hiệu nhận biết: đây là góc ở các góc của trang vở, mặt bàn, hình chữ nhật.\nCách nghĩ: dụng cụ ê-ke dùng để kiểm tra loại góc nào?\nTự kiểm tra: góc nhọn nhỏ hơn 90°, góc tù lớn hơn 90° – không bằng đúng 90°."
+     "hint": "Đề hỏi gì? Tên gọi góc có số đo 90°.\nDấu hiệu nhận biết: đây là góc ở các góc của trang vở, mặt bàn, hình chữ nhật.\nCách nghĩ: dụng cụ ê-ke dùng để kiểm tra loại góc nào?\nTự kiểm tra: góc bẹt có hai cạnh là hai tia đối nhau, không phải góc này."
     },
     {
      "id": "t8-q7",
@@ -5047,7 +5043,7 @@
       "60°"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Số đo góc giữa hai kim lúc 2 giờ.\nDấu hiệu nhận biết: mặt đồng hồ chia 12 khoảng, mỗi khoảng 360° : 12.\nCách nghĩ: từ số 12 đến số 2 có mấy khoảng? Nhân số khoảng với số độ của mỗi khoảng.\nTự kiểm tra: hai kim mở chưa tới góc vuông (chưa tới số 3), nên số đo nhỏ hơn 90°."
+     "hint": "Đề hỏi gì? Số đo góc giữa hai kim lúc 2 giờ.\nDấu hiệu nhận biết: mặt đồng hồ chia 12 khoảng, mỗi khoảng 360° : 12.\nCách nghĩ: từ số 12 đến số 2 có mấy khoảng? Nhân số khoảng với số độ của mỗi khoảng.\nTự kiểm tra: chia số đo con tìm được cho 30° phải ra đúng số khoảng con đã đếm."
     },
     {
      "id": "t8-q12",
@@ -5064,7 +5060,7 @@
       "90°"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Số đo góc giữa hai kim lúc 4 giờ.\nDấu hiệu nhận biết: mỗi khoảng giữa hai số liền nhau trên đồng hồ là 30°.\nCách nghĩ: đếm số khoảng từ số 12 đến số 4, rồi nhân với 30°.\nTự kiểm tra: kim giờ đã vượt qua số 3 nên góc phải lớn hơn góc vuông."
+     "hint": "Đề hỏi gì? Số đo góc giữa hai kim lúc 4 giờ.\nDấu hiệu nhận biết: mỗi khoảng giữa hai số liền nhau trên đồng hồ là 30°.\nCách nghĩ: đếm số khoảng từ số 12 đến số 4, rồi nhân với 30°.\nTự kiểm tra: chia số đo con tìm được cho 30° phải ra đúng số khoảng con đã đếm."
     },
     {
      "id": "t8-q13",
@@ -5117,7 +5113,7 @@
       "góc bẹt"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Phân loại góc 60°.\nDấu hiệu nhận biết: so sánh 60° với 90°.\nCách nghĩ: góc có số đo nhỏ hơn góc vuông gọi là gì?\nTự kiểm tra: góc tù phải lớn hơn 90°; góc vuông bằng đúng 90°."
+     "hint": "Đề hỏi gì? Phân loại góc 60°.\nDấu hiệu nhận biết: so sánh 60° với 90°.\nCách nghĩ: góc có số đo nhỏ hơn góc vuông gọi là gì?\nTự kiểm tra: góc bẹt có số đo 180°, lớn hơn rất nhiều so với 60°."
     },
     {
      "id": "t8-q17",
@@ -5216,7 +5212,7 @@
       "Ba góc bằng nhau"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Góc lớn nhất trong ba góc.\nDấu hiệu nhận biết: đổi các góc về số đo độ (góc bẹt = 180°) rồi so sánh.\nCách nghĩ: tính 1/2 của 180° và 2/3 của 180° (tìm phân số của một số -> nhân). So với 100°.\nTự kiểm tra: phân số 2/3 lớn hơn 1/2, nên góc ứng với 2/3 góc bẹt lớn hơn góc ứng với 1/2 góc bẹt."
+     "hint": "Đề hỏi gì? Góc lớn nhất trong ba góc.\nDấu hiệu nhận biết: đổi các góc về số đo độ (góc bẹt = 180°) rồi so sánh.\nCách nghĩ: tính 1/2 của 180° và 2/3 của 180° (tìm phân số của một số -> nhân). So với 100°.\nTự kiểm tra: viết cả ba số đo bằng độ ra giấy rồi so lại, góc con chọn phải có số đo lớn nhất."
     },
     {
      "id": "t8-q24",
@@ -5240,7 +5236,7 @@
       "∠yxO"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Kí hiệu đúng của góc đỉnh O.\nDấu hiệu nhận biết: trong tên góc, chữ cái chỉ đỉnh đứng ở GIỮA, hai bên là tên hai cạnh.\nCách nghĩ: tìm cách viết có chữ O ở chính giữa.\nTự kiểm tra: chữ O đứng đầu hoặc đứng cuối là sai quy ước."
+     "hint": "Đề hỏi gì? Kí hiệu đúng của góc đỉnh O.\nDấu hiệu nhận biết: trong tên góc, chữ cái chỉ đỉnh đứng ở GIỮA, hai bên là tên hai cạnh.\nCách nghĩ: đỉnh O phải đặt ở vị trí nào trong tên góc? Hai chữ cái còn lại là tên của những gì?\nTự kiểm tra: đọc lại tên con chọn: hai chữ cái ở hai bên chữ chỉ đỉnh phải là x và y."
     },
     {
      "id": "t8-q26",
@@ -5326,7 +5322,7 @@
       "∠BCA"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tên góc có đỉnh A.\nDấu hiệu nhận biết: chữ cái chỉ đỉnh phải đứng ở GIỮA tên góc.\nCách nghĩ: đặt A ở giữa, hai bên là hai điểm nằm trên hai cạnh.\nTự kiểm tra: tên góc có chữ khác ở giữa là góc có đỉnh khác."
+     "hint": "Đề hỏi gì? Tên góc có đỉnh A.\nDấu hiệu nhận biết: chữ cái chỉ đỉnh phải đứng ở GIỮA tên góc.\nCách nghĩ: đặt A ở giữa, hai bên là hai điểm nằm trên hai cạnh.\nTự kiểm tra: đọc lại tên con chọn: chữ cái ở giữa có đúng là đỉnh của góc, hai chữ hai bên có nằm trên tia AB và tia AC không?"
     }
    ]
   },
@@ -5455,7 +5451,7 @@
       "Nơi sinh của các bạn"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tìm dữ liệu là số.\nDấu hiệu nhận biết: số liệu là dữ liệu được ghi bằng con số (đo, đếm được).\nCách nghĩ: với mỗi loại dữ liệu, tưởng tượng một câu trả lời cụ thể – câu trả lời đó là một con số hay một từ ngữ?\nTự kiểm tra: tên, màu sắc, địa danh là chữ, không phải số."
+     "hint": "Đề hỏi gì? Tìm dữ liệu là số.\nDấu hiệu nhận biết: số liệu là dữ liệu được ghi bằng con số (đo, đếm được).\nCách nghĩ: với mỗi loại dữ liệu, tưởng tượng một câu trả lời cụ thể – câu trả lời đó là một con số hay một từ ngữ?\nTự kiểm tra: đọc lại lựa chọn con chọn – câu trả lời cho nó có phải là một con số đo hoặc đếm được không?"
     },
     {
      "id": "t9-q2",
@@ -5467,7 +5463,7 @@
       "Điểm kiểm tra môn Toán của mỗi bạn"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm dữ liệu không phải là số.\nDấu hiệu nhận biết: số liệu trả lời bằng con số; dữ liệu không phải số trả lời bằng từ ngữ.\nCách nghĩ: thử trả lời từng loại cho bản thân con: \"cân nặng của con?\", \"môn thể thao con thích?\"... Câu nào trả lời bằng chữ?\nTự kiểm tra: điểm số, số người, cân nặng đều là con số."
+     "hint": "Đề hỏi gì? Tìm dữ liệu không phải là số.\nDấu hiệu nhận biết: số liệu trả lời bằng con số; dữ liệu không phải số trả lời bằng từ ngữ.\nCách nghĩ: thử trả lời từng loại cho bản thân con: \"cân nặng của con?\", \"môn thể thao con thích?\"... Câu nào trả lời bằng chữ?\nTự kiểm tra: với lựa chọn con chọn, câu trả lời của một bạn phải là một từ ngữ chứ không phải con số."
     },
     {
      "id": "t9-q3",
@@ -5479,7 +5475,7 @@
       "Làm thí nghiệm"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Cách thu thập dữ liệu về sở thích của các bạn.\nDấu hiệu nhận biết: \"sở thích\" là ý kiến riêng của từng người – chỉ chính người đó trả lời được.\nCách nghĩ: muốn biết ý kiến của từng bạn, con phải làm gì với các bạn?\nTự kiểm tra: sách vở không ghi sở thích của bạn trong lớp con; đo đạc chỉ cho ra số đo."
+     "hint": "Đề hỏi gì? Cách thu thập dữ liệu về sở thích của các bạn.\nDấu hiệu nhận biết: \"sở thích\" là ý kiến riêng của từng người – chỉ chính người đó trả lời được.\nCách nghĩ: muốn biết ý kiến của từng bạn, con phải làm gì với các bạn?\nTự kiểm tra: cách con chọn phải cho biết ý kiến của chính các bạn trong lớp."
     },
     {
      "id": "t9-q4",
@@ -5491,7 +5487,7 @@
       "30"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Tìm giá trị không hợp lí.\nDấu hiệu nhận biết: dữ liệu không hợp lí là giá trị không thể xảy ra trong thực tế.\nCách nghĩ: một ngày có tất cả bao nhiêu giờ? Số giờ ngủ có thể vượt quá số đó không?\nTự kiểm tra: các giá trị quanh 7 – 9 giờ là bình thường với học sinh."
+     "hint": "Đề hỏi gì? Tìm giá trị không hợp lí.\nDấu hiệu nhận biết: dữ liệu không hợp lí là giá trị không thể xảy ra trong thực tế.\nCách nghĩ: một ngày có tất cả bao nhiêu giờ? Số giờ ngủ có thể vượt quá số đó không?\nTự kiểm tra: giá trị con chọn phải là giá trị KHÔNG THỂ xảy ra trong thực tế, chứ không chỉ là hơi nhiều hay hơi ít."
     },
     {
      "id": "t9-q5",
@@ -5503,7 +5499,7 @@
       "38"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm giá trị cân nặng không hợp lí.\nDấu hiệu nhận biết: cân nặng là đại lượng đo được của vật thật – xem nó có thể là số âm không.\nCách nghĩ: xét dấu và độ lớn của từng giá trị: có giá trị nào không thể là cân nặng của một người?\nTự kiểm tra: các giá trị dương từ 35 đến 40 kg là cân nặng bình thường của học sinh lớp 6."
+     "hint": "Đề hỏi gì? Tìm giá trị cân nặng không hợp lí.\nDấu hiệu nhận biết: cân nặng là đại lượng đo được của vật thật – xem nó có thể là số âm không.\nCách nghĩ: xét dấu và độ lớn của từng giá trị: có giá trị nào không thể là cân nặng của một người?\nTự kiểm tra: giá trị con chọn phải là giá trị KHÔNG THỂ xảy ra trong thực tế, chứ không chỉ là hơi nặng hay hơi nhẹ."
     },
     {
      "id": "t9-q6",
@@ -5771,7 +5767,7 @@
       "14 bạn"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Số bạn ứng với 3 biểu tượng rưỡi.\nDấu hiệu nhận biết: nửa biểu tượng ứng với một nửa giá trị của một biểu tượng.\nCách nghĩ: 3 biểu tượng ứng với 3 × 4 bạn; nửa biểu tượng ứng với 4 : 2 bạn. Cộng lại.\nTự kiểm tra: kết quả nằm giữa giá trị của 3 biểu tượng và 4 biểu tượng."
+     "hint": "Đề hỏi gì? Số bạn ứng với 3 biểu tượng rưỡi.\nDấu hiệu nhận biết: nửa biểu tượng ứng với một nửa giá trị của một biểu tượng.\nCách nghĩ: 3 biểu tượng ứng với 3 × 4 bạn; nửa biểu tượng ứng với 4 : 2 bạn. Cộng lại.\nTự kiểm tra: 3 biểu tượng rưỡi gồm 7 nửa biểu tượng – nhân 7 với giá trị của nửa biểu tượng phải ra cùng kết quả."
     },
     {
      "id": "t9-q12",
@@ -6027,7 +6023,7 @@
       "62 °C"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Chênh lệch nhiệt độ giữa ngày nóng nhất và ngày mát nhất.\nDấu hiệu nhận biết: \"hơn bao nhiêu\" -> lấy số lớn nhất trừ số nhỏ nhất.\nCách nghĩ: tìm nhiệt độ lớn nhất và nhỏ nhất trong biểu đồ, rồi trừ.\nTự kiểm tra: đừng lấy hai ngày liền nhau; cộng hai nhiệt độ là sai phép tính."
+     "hint": "Đề hỏi gì? Chênh lệch nhiệt độ giữa ngày nóng nhất và ngày mát nhất.\nDấu hiệu nhận biết: \"hơn bao nhiêu\" -> lấy số lớn nhất trừ số nhỏ nhất.\nCách nghĩ: tìm nhiệt độ lớn nhất và nhỏ nhất trong biểu đồ, rồi trừ.\nTự kiểm tra: cộng kết quả với nhiệt độ của ngày mát nhất phải ra nhiệt độ của ngày nóng nhất."
     },
     {
      "id": "t9-q18",
@@ -6081,7 +6077,7 @@
       "28"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tổng số bạn được khảo sát.\nDấu hiệu nhận biết: mỗi bạn chọn đúng một món -> tổng số bạn = tổng số liệu các cột.\nCách nghĩ: cộng số bạn chọn từng món.\nTự kiểm tra: tổng phải lớn hơn số bạn chọn món nhiều nhất."
+     "hint": "Đề hỏi gì? Tổng số bạn được khảo sát.\nDấu hiệu nhận biết: mỗi bạn chọn đúng một món -> tổng số bạn = tổng số liệu các cột.\nCách nghĩ: cộng số bạn chọn từng món.\nTự kiểm tra: cộng lại theo thứ tự khác (ghép các số cho tròn chục), kết quả phải giống nhau."
     },
     {
      "id": "t9-q19",
@@ -6147,7 +6143,7 @@
       "Phát phiếu hỏi cho bố mẹ"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Nguồn dữ liệu đáng tin cậy về nhiệt độ đã qua.\nDấu hiệu nhận biết: nhiệt độ là số đo do cơ quan chuyên môn đo và công bố, không phải ý kiến cá nhân.\nCách nghĩ: ai đo và ghi lại nhiệt độ mỗi ngày? Con có thể tìm thông tin đó ở đâu?\nTự kiểm tra: hỏi ý kiến người khác chỉ cho cảm nhận \"nóng, lạnh\", không cho số đo chính xác."
+     "hint": "Đề hỏi gì? Nguồn dữ liệu đáng tin cậy về nhiệt độ đã qua.\nDấu hiệu nhận biết: nhiệt độ là số đo do cơ quan chuyên môn đo và công bố, không phải ý kiến cá nhân.\nCách nghĩ: ai đo và ghi lại nhiệt độ mỗi ngày? Con có thể tìm thông tin đó ở đâu?\nTự kiểm tra: nguồn con chọn phải cho được số đo nhiệt độ cụ thể của từng ngày đã qua."
     },
     {
      "id": "t9-q21",
@@ -6159,7 +6155,7 @@
       "Không phải là dữ liệu"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Phân loại dữ liệu xếp loại học lực.\nDấu hiệu nhận biết: các giá trị được ghi bằng chữ hay bằng số?\nCách nghĩ: các mức Tốt, Khá, Đạt, Chưa đạt có phải con số không? Có thể sắp xếp từ cao đến thấp không?\nTự kiểm tra: số liệu và số đo phải là con số."
+     "hint": "Đề hỏi gì? Phân loại dữ liệu xếp loại học lực.\nDấu hiệu nhận biết: các giá trị được ghi bằng chữ hay bằng số?\nCách nghĩ: các mức Tốt, Khá, Đạt, Chưa đạt có phải con số không? Có thể sắp xếp từ cao đến thấp không?\nTự kiểm tra: thông tin ghi bằng chữ vẫn là dữ liệu."
     },
     {
      "id": "t9-q22",
@@ -6208,7 +6204,7 @@
       "không cần ghi đơn vị"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Biểu đồ cột giúp ta điều gì tốt hơn bảng?\nDấu hiệu nhận biết: biểu đồ là \"hình ảnh\" của số liệu.\nCách nghĩ: nhìn một bảng toàn số với nhìn các cột cao thấp khác nhau, cách nào giúp con biết nhanh hơn đâu là nhiều nhất?\nTự kiểm tra: biểu đồ nào cũng cần tiêu đề và đơn vị."
+     "hint": "Đề hỏi gì? Biểu đồ cột giúp ta điều gì tốt hơn bảng?\nDấu hiệu nhận biết: biểu đồ là \"hình ảnh\" của số liệu.\nCách nghĩ: nhìn một bảng toàn số với nhìn các cột cao thấp khác nhau, cách nào giúp con biết nhanh hơn đâu là nhiều nhất?\nTự kiểm tra: biểu đồ nào cũng cần có tiêu đề."
     },
     {
      "id": "t9-q24",
@@ -6334,7 +6330,7 @@
       "Màu sắc của các cột"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Vai trò của tiêu đề biểu đồ.\nDấu hiệu nhận biết: tiêu đề giống như tên bài, viết ở trên cùng.\nCách nghĩ: khi đọc \"Số học sinh giỏi các lớp khối 6\", con biết ngay điều gì về biểu đồ?\nTự kiểm tra: giá trị lớn nhất hay số cột phải nhìn vào các cột mới biết, không đọc được từ tiêu đề."
+     "hint": "Đề hỏi gì? Vai trò của tiêu đề biểu đồ.\nDấu hiệu nhận biết: tiêu đề giống như tên bài, viết ở trên cùng.\nCách nghĩ: khi đọc \"Số học sinh giỏi các lớp khối 6\", con biết ngay điều gì về biểu đồ?\nTự kiểm tra: muốn biết biểu đồ có mấy cột thì phải đếm các cột, không đọc từ tiêu đề."
     }
    ]
   },
@@ -6614,7 +6610,7 @@
       "6"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tổng số học sinh lớp 6C.\nDấu hiệu nhận biết: số học sinh cả lớp = số nam + số nữ của lớp đó.\nCách nghĩ: đọc hai cột của lớp 6C rồi cộng.\nTự kiểm tra: tổng phải lớn hơn mỗi cột; lấy hiệu hai cột là tìm chênh lệch nam – nữ."
+     "hint": "Đề hỏi gì? Tổng số học sinh lớp 6C.\nDấu hiệu nhận biết: số học sinh cả lớp = số nam + số nữ của lớp đó.\nCách nghĩ: đọc hai cột của lớp 6C rồi cộng.\nTự kiểm tra: lấy kết quả trừ đi số nam của lớp 6C phải ra đúng số nữ của lớp 6C."
     },
     {
      "id": "t10-q4",
@@ -6863,7 +6859,7 @@
       "12"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Số kết quả có thể khi gieo xúc xắc.\nDấu hiệu nhận biết: mỗi mặt của xúc xắc có số chấm khác nhau.\nCách nghĩ: liệt kê số chấm có thể xuất hiện ở mặt trên, rồi đếm.\nTự kiểm tra: số kết quả có thể bằng số mặt của xúc xắc."
+     "hint": "Đề hỏi gì? Số kết quả có thể khi gieo xúc xắc.\nDấu hiệu nhận biết: mỗi mặt của xúc xắc có số chấm khác nhau.\nCách nghĩ: liệt kê số chấm có thể xuất hiện ở mặt trên, rồi đếm.\nTự kiểm tra: đếm lại danh sách con vừa liệt kê: không bỏ sót và không lặp lại kết quả nào."
     },
     {
      "id": "t10-q9",
@@ -6875,7 +6871,7 @@
       "6"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Các kết quả làm cho sự kiện \"số chấm chẵn\" xảy ra.\nDấu hiệu nhận biết: số chẵn là số chia hết cho 2.\nCách nghĩ: viết ra 1, 2, 3, 4, 5, 6 rồi khoanh tất cả các số chia hết cho 2.\nTự kiểm tra: đừng bỏ sót số lớn nhất của xúc xắc; số lẻ là các số không chia hết cho 2."
+     "hint": "Đề hỏi gì? Các kết quả làm cho sự kiện \"số chấm chẵn\" xảy ra.\nDấu hiệu nhận biết: số chẵn là số chia hết cho 2.\nCách nghĩ: viết ra 1, 2, 3, 4, 5, 6 rồi khoanh tất cả các số chia hết cho 2.\nTự kiểm tra: thử chia từng số trong lựa chọn con chọn cho 2, và xem còn số nào từ 1 đến 6 chia hết cho 2 mà bị thiếu không."
     },
     {
      "id": "t10-q10",
@@ -7027,7 +7023,7 @@
       "50/9"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Xác suất thực nghiệm xuất hiện mặt 6 chấm.\nDấu hiệu nhận biết: số lần sự kiện xảy ra là số lần ra mặt 6 chấm, không phải số chấm.\nCách nghĩ: viết phân số (số lần ra mặt 6 chấm)/(tổng số lần gieo).\nTự kiểm tra: mẫu số là TỔNG số lần gieo, không phải số lần không ra 6 chấm."
+     "hint": "Đề hỏi gì? Xác suất thực nghiệm xuất hiện mặt 6 chấm.\nDấu hiệu nhận biết: số lần sự kiện xảy ra là số lần ra mặt 6 chấm, không phải số chấm.\nCách nghĩ: viết phân số (số lần ra mặt 6 chấm)/(tổng số lần gieo).\nTự kiểm tra: tử số là số lần sự kiện xảy ra, mẫu số là tổng số lần gieo – đọc lại đề để lấy đúng hai số này."
     },
     {
      "id": "t10-q18",
@@ -7062,7 +7058,7 @@
       "7/20"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Xác suất thực nghiệm ném vào rổ.\nDấu hiệu nhận biết: xác suất thực nghiệm = số lần vào rổ : tổng số lần ném.\nCách nghĩ: viết phân số 26/40 rồi rút gọn (chia cả tử và mẫu cho ƯCLN).\nTự kiểm tra: kết quả phải nhỏ hơn 1; số lần ném trượt là sự kiện khác."
+     "hint": "Đề hỏi gì? Xác suất thực nghiệm ném vào rổ.\nDấu hiệu nhận biết: xác suất thực nghiệm = số lần vào rổ : tổng số lần ném.\nCách nghĩ: viết phân số 26/40 rồi rút gọn (chia cả tử và mẫu cho ƯCLN).\nTự kiểm tra: nhân cả tử và mẫu của phân số con chọn với cùng một số, phải ra lại 26/40."
     },
     {
      "id": "t10-q19",
@@ -7105,7 +7101,7 @@
       "35/15"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Xác suất thực nghiệm lấy được bi ĐỎ.\nDấu hiệu nhận biết: đề cho số lần lấy được bi xanh; số lần bi đỏ = 50 – số lần bi xanh.\nCách nghĩ: tìm số lần lấy được bi đỏ, chia cho 50 rồi rút gọn.\nTự kiểm tra: mẫu số là tổng số lần lấy (50); tỉ số giữa số lần đỏ và số lần xanh không phải xác suất."
+     "hint": "Đề hỏi gì? Xác suất thực nghiệm lấy được bi ĐỎ.\nDấu hiệu nhận biết: đề cho số lần lấy được bi xanh; số lần bi đỏ = 50 – số lần bi xanh.\nCách nghĩ: tìm số lần lấy được bi đỏ, chia cho 50 rồi rút gọn.\nTự kiểm tra: xác suất thực nghiệm lấy được bi xanh cộng với lấy được bi đỏ phải bằng 1."
     },
     {
      "id": "t10-q21",
@@ -7117,7 +7113,7 @@
       "1/18"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Xác suất thực nghiệm của sự kiện trời mưa.\nDấu hiệu nhận biết: \"hoạt động\" là theo dõi từng ngày (30 lần), sự kiện xảy ra 18 lần.\nCách nghĩ: viết phân số 18/30 rồi rút gọn.\nTự kiểm tra: kết quả nhỏ hơn 1; số ngày mưa nhiều hơn nửa tháng nên xác suất lớn hơn 1/2."
+     "hint": "Đề hỏi gì? Xác suất thực nghiệm của sự kiện trời mưa.\nDấu hiệu nhận biết: \"hoạt động\" là theo dõi từng ngày (30 lần), sự kiện xảy ra 18 lần.\nCách nghĩ: viết phân số 18/30 rồi rút gọn.\nTự kiểm tra: nhân cả tử và mẫu của phân số con chọn với cùng một số, phải ra lại 18/30."
     },
     {
      "id": "t10-q22",
@@ -7129,7 +7125,7 @@
       "3/100"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Xác suất thực nghiệm sản phẩm bị lỗi.\nDấu hiệu nhận biết: số lần sự kiện xảy ra là số sản phẩm lỗi; tổng số lần là số sản phẩm được kiểm tra.\nCách nghĩ: viết phân số (số sản phẩm lỗi)/(số sản phẩm kiểm tra) rồi rút gọn.\nTự kiểm tra: sản phẩm lỗi rất ít so với tổng nên xác suất phải rất nhỏ; mẫu số là tổng số sản phẩm, không phải số sản phẩm tốt."
+     "hint": "Đề hỏi gì? Xác suất thực nghiệm sản phẩm bị lỗi.\nDấu hiệu nhận biết: số lần sự kiện xảy ra là số sản phẩm lỗi; tổng số lần là số sản phẩm được kiểm tra.\nCách nghĩ: viết phân số (số sản phẩm lỗi)/(số sản phẩm kiểm tra) rồi rút gọn.\nTự kiểm tra: nhân cả tử và mẫu của phân số con chọn với cùng một số, phải ra lại (số sản phẩm lỗi)/(số sản phẩm kiểm tra)."
     },
     {
      "id": "t10-q23",
@@ -7141,7 +7137,7 @@
       "bằng 1/2"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Khoảng giá trị của xác suất thực nghiệm.\nDấu hiệu nhận biết: xác suất thực nghiệm = số lần xảy ra : tổng số lần.\nCách nghĩ: số lần sự kiện xảy ra ít nhất là mấy? Nhiều nhất là mấy (so với tổng số lần)? Từ đó suy ra phân số nhỏ nhất và lớn nhất.\nTự kiểm tra: số lần xảy ra không thể âm và không thể vượt quá tổng số lần."
+     "hint": "Đề hỏi gì? Khoảng giá trị của xác suất thực nghiệm.\nDấu hiệu nhận biết: xác suất thực nghiệm = số lần xảy ra : tổng số lần.\nCách nghĩ: số lần sự kiện xảy ra ít nhất là mấy? Nhiều nhất là mấy (so với tổng số lần)? Từ đó suy ra phân số nhỏ nhất và lớn nhất.\nTự kiểm tra: thử với ví dụ tung đồng xu 10 lần, ngửa 4 lần – phân số nhận được có nằm trong khoảng con chọn không?"
     },
     {
      "id": "t10-q24",
@@ -7165,7 +7161,7 @@
       "3, 6, 9"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Các kết quả có số chấm chia hết cho 3.\nDấu hiệu nhận biết: các kết quả có thể chỉ từ 1 đến 6 chấm.\nCách nghĩ: thử chia từng số 1, 2, 3, 4, 5, 6 cho 3, chọn các số chia hết.\nTự kiểm tra: số lớn hơn 6 không thể xuất hiện trên xúc xắc; đừng bỏ sót số chia hết cho 3."
+     "hint": "Đề hỏi gì? Các kết quả có số chấm chia hết cho 3.\nDấu hiệu nhận biết: các kết quả có thể chỉ từ 1 đến 6 chấm.\nCách nghĩ: thử chia từng số 1, 2, 3, 4, 5, 6 cho 3, chọn các số chia hết.\nTự kiểm tra: thử chia từng số trong lựa chọn con chọn cho 3, và xem còn số nào từ 1 đến 6 chia hết cho 3 mà bị thiếu không."
     },
     {
      "id": "t10-q26",
@@ -7189,7 +7185,7 @@
       "0,3"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Số lần sự kiện A xảy ra.\nDấu hiệu nhận biết: xác suất thực nghiệm = số lần xảy ra : tổng số lần -> số lần xảy ra = xác suất × tổng số lần.\nCách nghĩ: nhân 0,3 với 100 (dời dấu phẩy sang phải hai chữ số).\nTự kiểm tra: số lần xảy ra phải là số tự nhiên và không vượt quá 100; số lần KHÔNG xảy ra là phần còn lại."
+     "hint": "Đề hỏi gì? Số lần sự kiện A xảy ra.\nDấu hiệu nhận biết: xác suất thực nghiệm = số lần xảy ra : tổng số lần -> số lần xảy ra = xác suất × tổng số lần.\nCách nghĩ: nhân 0,3 với 100 (dời dấu phẩy sang phải hai chữ số).\nTự kiểm tra: chia số lần con tìm được cho 100 phải ra lại 0,3."
     },
     {
      "id": "t10-q28",
@@ -7301,7 +7297,7 @@
       "3"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Hiệu giữa tổng số bạn thích đọc truyện và tổng số bạn thích chơi điện tử.\nDấu hiệu nhận biết: hai bước: tính hai tổng (theo kiểu nét), rồi trừ.\nCách nghĩ: tổng thích đọc truyện = cộng hai cột nét liền; tổng thích điện tử = cộng hai cột nét đứt. Lấy tổng lớn trừ tổng bé.\nTự kiểm tra: đề hỏi phần chênh lệch, không hỏi từng tổng."
+     "hint": "Đề hỏi gì? Hiệu giữa tổng số bạn thích đọc truyện và tổng số bạn thích chơi điện tử.\nDấu hiệu nhận biết: hai bước: tính hai tổng (theo kiểu nét), rồi trừ.\nCách nghĩ: tổng thích đọc truyện = cộng hai cột nét liền; tổng thích điện tử = cộng hai cột nét đứt. Lấy tổng lớn trừ tổng bé.\nTự kiểm tra: cộng kết quả với tổng số bạn thích chơi điện tử phải bằng tổng số bạn thích đọc truyện."
     },
     {
      "id": "t10-q30",

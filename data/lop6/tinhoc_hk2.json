@@ -1,0 +1,3341 @@
+{
+ "title": "Tin học lớp 6 – Học kỳ 2",
+ "lessons": [
+  {
+   "id": "t1",
+   "title": "Bài 9. An toàn thông tin trên Internet",
+   "theory": {
+    "intro": "Bài này con học những nguy cơ (tác hại) có thể gặp khi dùng Internet, cách bảo vệ thông tin cá nhân và tài khoản, và những quy tắc để dùng Internet an toàn, lịch sự.",
+    "sections": [
+     {
+      "heading": "1. Một số tác hại và nguy cơ khi dùng Internet",
+      "content": "Internet mang lại rất nhiều lợi ích (học tập, giải trí, liên lạc), nhưng cũng có những nguy cơ:\n- Bị lộ thông tin cá nhân (họ tên, địa chỉ nhà, số điện thoại, trường học, ảnh...) -> kẻ xấu có thể lợi dụng.\n- Bị lừa đảo: tin nhắn trúng thưởng, nhờ chuyển tiền, đường link giả mạo để lấy mật khẩu.\n- Bị bắt nạt trên mạng: bị chế giễu, đe doạ, bôi nhọ, đăng ảnh xấu.\n- Tiếp xúc với thông tin xấu, không phù hợp lứa tuổi (bạo lực, tin giả...).\n- Máy tính bị nhiễm virus, phần mềm độc hại khi mở tệp hoặc đường link lạ.\n- Nghiện Internet, nghiện trò chơi trực tuyến: ảnh hưởng sức khoẻ, học tập.",
+      "examples": [
+       "Một tin nhắn báo \"Bạn đã trúng thưởng điện thoại, hãy bấm vào link và nhập mật khẩu để nhận quà\" -> đây là dấu hiệu lừa đảo.",
+       "Bạn A chơi game trực tuyến đến khuya, sáng hôm sau mệt mỏi, ngủ gật trong lớp -> tác hại của nghiện Internet."
+      ]
+     },
+     {
+      "heading": "2. Bảo vệ thông tin cá nhân và tài khoản",
+      "content": "Thông tin cá nhân là thông tin gắn với một người cụ thể: họ tên, ngày sinh, địa chỉ, số điện thoại, ảnh, tên trường, mật khẩu...\nĐể bảo vệ:\n- Không chia sẻ thông tin cá nhân với người lạ trên mạng.\n- Đặt mật khẩu mạnh: dài (ít nhất 8 kí tự), có chữ hoa, chữ thường, chữ số và kí tự đặc biệt; không dùng ngày sinh, tên mình.\n- Không cho người khác biết mật khẩu (trừ bố mẹ), thỉnh thoảng đổi mật khẩu.\n- Đăng xuất tài khoản khi dùng máy tính chung (ở phòng máy, quán Internet).\n- Không nhấn vào đường link lạ, không mở tệp đính kèm từ người lạ.",
+      "examples": [
+       "Mật khẩu \"12345678\" là mật khẩu yếu; mật khẩu \"Hoa@Mai2013!\" mạnh hơn vì có chữ hoa, chữ thường, số và kí tự đặc biệt.",
+       "Dùng máy ở phòng tin học xong, con bấm \"Đăng xuất\" để bạn sau không vào được tài khoản của con."
+      ]
+     },
+     {
+      "heading": "3. Quy tắc sử dụng Internet an toàn",
+      "content": "- Giữ an toàn: không cung cấp thông tin cá nhân cho người lạ.\n- Không gặp gỡ: không hẹn gặp người chỉ quen qua mạng (nếu cần, phải có bố mẹ, thầy cô đi cùng).\n- Không chấp nhận: không nhận lời kết bạn, thư, tin nhắn, tệp từ người lạ.\n- Kiểm tra độ tin cậy: thông tin trên mạng có thể sai, cần đối chiếu nhiều nguồn.\n- Kể cho người lớn: khi gặp điều khiến con lo lắng, sợ hãi (bị đe doạ, bắt nạt), hãy báo ngay cho bố mẹ, thầy cô.",
+      "examples": [
+       "Một người lạ làm quen qua mạng, rủ con đi chơi riêng và dặn \"đừng nói với bố mẹ\" -> con không đi và kể ngay cho bố mẹ."
+      ]
+     },
+     {
+      "heading": "4. Ứng xử văn minh và dùng Internet hợp lí",
+      "content": "- Lịch sự, tôn trọng người khác khi bình luận, nhắn tin; không chế giễu, không nói xấu ai.\n- Không chia sẻ tin chưa được kiểm chứng, không đăng ảnh của người khác khi chưa được đồng ý.\n- Khi bị bắt nạt trên mạng: không trả đũa, lưu lại bằng chứng (chụp màn hình), chặn người đó và báo cho người lớn.\n- Dùng Internet có giới hạn thời gian, xen kẽ nghỉ ngơi, vận động.\n- Cài phần mềm diệt virus và cập nhật thường xuyên để bảo vệ máy tính.",
+      "examples": [
+       "Thấy bạn bị chế giễu trong nhóm chat lớp, con không thả \"haha\" theo mà nhắn riêng động viên bạn và báo cô chủ nhiệm."
+      ]
+     }
+    ],
+    "memorize": [
+     "Nguy cơ khi dùng Internet: lộ thông tin cá nhân, lừa đảo, bắt nạt trên mạng, thông tin xấu, virus, nghiện Internet.",
+     "Không chia sẻ thông tin cá nhân với người lạ trên mạng.",
+     "Mật khẩu mạnh: dài, có chữ hoa, chữ thường, chữ số, kí tự đặc biệt; giữ bí mật mật khẩu.",
+     "Đăng xuất tài khoản khi dùng máy tính chung.",
+     "Không mở thư, tệp, đường link từ người lạ; không hẹn gặp người chỉ quen qua mạng.",
+     "Gặp điều lo lắng, bị bắt nạt trên mạng: báo ngay cho bố mẹ, thầy cô."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t1-q1",
+     "q": "Thông tin nào sau đây là thông tin cá nhân cần giữ bí mật khi lên mạng?",
+     "options": [
+      "Tên một bộ phim hoạt hình con thích",
+      "Thời tiết hôm nay ở Hà Nội",
+      "Địa chỉ nhà và số điện thoại của con",
+      "Tên thủ đô của nước Pháp"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm thông tin gắn với riêng con mà kẻ xấu có thể lợi dụng.\nDấu hiệu nhận biết: thông tin cá nhân giúp người khác biết con là ai, ở đâu, liên lạc với con bằng cách nào.\nCách nghĩ: nếu người lạ biết thông tin đó, họ có thể tìm đến con hoặc gọi cho con không?\nTự kiểm tra: thông tin mà ai cũng tra được trên sách báo thì không phải bí mật riêng của con."
+    },
+    {
+     "id": "t1-q2",
+     "q": "Mật khẩu nào sau đây là mạnh nhất?",
+     "options": [
+      "12345678",
+      "Minh2013",
+      "minhminh",
+      "M!nh#Hoc_2013"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Mật khẩu nào khó đoán nhất.\nDấu hiệu nhận biết: mật khẩu mạnh thì dài và trộn nhiều loại kí tự: chữ hoa, chữ thường, chữ số, kí tự đặc biệt.\nCách nghĩ: với mỗi mật khẩu, con đếm xem nó có mấy loại kí tự trong bốn loại trên và dài bao nhiêu.\nTự kiểm tra: mật khẩu chỉ toàn chữ số liên tiếp là loại kẻ xấu thử đầu tiên."
+    },
+    {
+     "id": "t1-q3",
+     "q": "Con nhận được tin nhắn: \"Chúc mừng bạn trúng thưởng 10 triệu đồng! Bấm vào link và nhập mật khẩu tài khoản để nhận\". Con nên làm gì?",
+     "options": [
+      "Bấm vào link ngay để nhận thưởng",
+      "Không bấm link, không nhập mật khẩu và báo cho bố mẹ",
+      "Nhập mật khẩu của bố mẹ thay cho mật khẩu của mình",
+      "Chuyển tiếp tin nhắn cho các bạn cùng lớp để cùng nhận"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách xử lí một tin nhắn trúng thưởng lạ.\nDấu hiệu nhận biết: tin \"trúng thưởng\" mà đòi mật khẩu là dấu hiệu thường gặp của lừa đảo.\nCách nghĩ: một chương trình thật có bao giờ cần mật khẩu của con để trao quà không? Nếu đưa mật khẩu, ai sẽ vào được tài khoản?\nTự kiểm tra: việc con làm có khiến thêm người khác bị lừa không? Nếu có thì đó không phải cách an toàn."
+    },
+    {
+     "id": "t1-q4",
+     "q": "Bắt nạt trên mạng (bắt nạt trực tuyến) là:",
+     "options": [
+      "Dùng mạng để chế giễu, đe doạ, bôi nhọ hoặc làm tổn thương người khác",
+      "Chơi trò chơi trực tuyến cùng bạn bè",
+      "Gửi thư điện tử chúc mừng sinh nhật bạn",
+      "Tìm kiếm thông tin trên Internet để làm bài tập"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Khái niệm bắt nạt trên mạng.\nDấu hiệu nhận biết: \"bắt nạt\" là hành vi làm người khác buồn, sợ, xấu hổ.\nCách nghĩ: hành động nào dùng Internet để gây tổn thương cho người khác?\nTự kiểm tra: tìm kiếm thông tin làm bài tập là việc có ích, không làm hại ai."
+    },
+    {
+     "id": "t1-q5",
+     "q": "Dùng máy tính ở phòng tin học của trường xong, việc nên làm với tài khoản thư điện tử của con là:",
+     "options": [
+      "Để nguyên cho bạn sau dùng tiếp",
+      "Ghi mật khẩu lên giấy dán cạnh màn hình",
+      "Tắt màn hình là đủ",
+      "Đăng xuất tài khoản trước khi rời máy"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách giữ an toàn tài khoản khi dùng máy tính chung.\nDấu hiệu nhận biết: \"máy tính chung\" là máy nhiều người dùng sau con.\nCách nghĩ: nếu tài khoản vẫn đang mở, bạn ngồi sau có đọc được thư của con không? Việc gì làm tài khoản đóng lại hẳn?\nTự kiểm tra: tắt màn hình chỉ làm tối màn hình, máy và tài khoản vẫn đang chạy."
+    },
+    {
+     "id": "t1-q6",
+     "q": "Một người chỉ quen qua mạng rủ con đi gặp mặt riêng và dặn \"đừng nói với ai\". Con nên:",
+     "options": [
+      "Đi gặp ngay vì người đó nói chuyện rất vui",
+      "Rủ thêm một bạn cùng lớp đi gặp cho đỡ sợ",
+      "Không đi và kể cho bố mẹ, thầy cô biết",
+      "Gửi địa chỉ nhà để người đó đến đón"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ứng xử khi người lạ trên mạng rủ gặp mặt.\nDấu hiệu nhận biết: lời dặn \"đừng nói với ai\" là dấu hiệu đáng ngờ.\nCách nghĩ: con có thật sự biết người đó là ai không? Theo quy tắc an toàn, ai cần biết chuyện này?\nTự kiểm tra: hai trẻ em đi gặp người lạ vẫn chưa an toàn vì không có người lớn bảo vệ."
+    },
+    {
+     "id": "t1-q7",
+     "q": "Việc nào có thể làm máy tính bị nhiễm virus?",
+     "options": [
+      "Tắt máy tính đúng cách",
+      "Mở tệp đính kèm trong thư của người lạ",
+      "Cài phần mềm diệt virus",
+      "Cập nhật hệ điều hành thường xuyên"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm hành động có nguy cơ đưa virus vào máy.\nDấu hiệu nhận biết: virus thường lây qua tệp, đường link không rõ nguồn gốc.\nCách nghĩ: trong các việc trên, việc nào đưa một thứ lạ, chưa kiểm tra vào máy tính?\nTự kiểm tra: phần mềm diệt virus là để bảo vệ máy, không phải để làm máy nhiễm virus."
+    },
+    {
+     "id": "t1-q8",
+     "q": "Biểu hiện nào cho thấy một bạn có thể đang nghiện Internet?",
+     "options": [
+      "Thức khuya chơi game, bỏ bữa, học sa sút",
+      "Dùng Internet 30 phút để tra từ điển",
+      "Xem bản tin thời sự cùng bố mẹ",
+      "Gọi video cho ông bà vào cuối tuần"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Dấu hiệu của việc dùng Internet quá mức.\nDấu hiệu nhận biết: nghiện là không tự dừng được, ảnh hưởng tới sức khoẻ và việc học.\nCách nghĩ: việc nào làm bạn đó bị hại về giấc ngủ, ăn uống, học tập?\nTự kiểm tra: dùng Internet có mục đích rõ ràng, trong thời gian ngắn thì là dùng hợp lí."
+    },
+    {
+     "id": "t1-q9",
+     "q": "Khi bị một tài khoản lạ nhắn tin đe doạ, chửi bới, con KHÔNG nên làm gì?",
+     "options": [
+      "Chụp màn hình lưu lại bằng chứng",
+      "Chặn tài khoản đó",
+      "Báo cho bố mẹ hoặc thầy cô",
+      "Nhắn tin chửi lại cho hả giận"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm cách xử lí SAI khi bị bắt nạt trên mạng.\nDấu hiệu nhận biết: chữ \"KHÔNG nên\" – con tìm việc làm tình hình xấu hơn.\nCách nghĩ: việc nào giúp con được bảo vệ, việc nào làm cuộc cãi vã to hơn?\nTự kiểm tra: chọn xong, con đọc lại: việc đó có phải lời khuyên của thầy cô khi bị bắt nạt không? Nếu là lời khuyên đúng thì chưa phải đáp án."
+    },
+    {
+     "id": "t1-q10",
+     "q": "Theo quy tắc an toàn, con nên nói mật khẩu tài khoản của mình cho ai?",
+     "options": [
+      "Bạn thân nhất trong lớp",
+      "Bố mẹ",
+      "Người tự xưng là nhân viên chăm sóc khách hàng qua tin nhắn",
+      "Bất kì ai hỏi một cách lịch sự"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Người duy nhất có thể biết mật khẩu của con.\nDấu hiệu nhận biết: mật khẩu là bí mật, chỉ người có trách nhiệm bảo vệ con mới nên biết.\nCách nghĩ: ai là người lớn luôn bảo vệ con, giúp con khi tài khoản gặp sự cố?\nTự kiểm tra: nhân viên thật của các dịch vụ không bao giờ hỏi mật khẩu qua tin nhắn."
+    },
+    {
+     "id": "t1-q11",
+     "q": "Vì sao không nên dùng ngày sinh của mình làm mật khẩu?",
+     "options": [
+      "Vì ngày sinh có quá nhiều chữ cái",
+      "Vì máy tính không nhận chữ số",
+      "Vì người khác dễ biết hoặc đoán được ngày sinh của con",
+      "Vì ngày sinh quá dài, khó gõ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lí do ngày sinh là mật khẩu kém an toàn.\nDấu hiệu nhận biết: mật khẩu tốt phải khó đoán.\nCách nghĩ: ngày sinh của con có thể xuất hiện ở đâu (trang cá nhân, lời chúc sinh nhật...)? Ai có thể biết nó?\nTự kiểm tra: ngày sinh chỉ có chữ số – nên lí do không thể là \"có nhiều chữ cái\"."
+    },
+    {
+     "id": "t1-q12",
+     "q": "Trên mạng con đọc được tin \"Ngày mai cả nước được nghỉ học\" từ một trang lạ. Con nên làm gì?",
+     "options": [
+      "Kiểm tra lại với thầy cô hoặc trang tin chính thức",
+      "Chia sẻ ngay vào nhóm lớp",
+      "Tin ngay và không chuẩn bị bài",
+      "Bình luận chê bai người viết"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách xử lí thông tin chưa rõ nguồn trên mạng.\nDấu hiệu nhận biết: \"trang lạ\" -> độ tin cậy chưa được kiểm chứng.\nCách nghĩ: quy tắc an toàn nói gì về việc kiểm tra độ tin cậy của thông tin? Ai biết chắc lịch nghỉ học?\nTự kiểm tra: nếu tin đó sai mà con đã lan truyền, nhiều bạn sẽ bị ảnh hưởng."
+    },
+    {
+     "id": "t1-q13",
+     "q": "Phần mềm nào giúp bảo vệ máy tính khỏi virus?",
+     "options": [
+      "Phần mềm soạn thảo văn bản",
+      "Phần mềm vẽ sơ đồ tư duy",
+      "Phần mềm trình chiếu",
+      "Phần mềm diệt virus (phần mềm chống virus)"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Loại phần mềm có nhiệm vụ phát hiện, ngăn chặn virus.\nDấu hiệu nhận biết: tên phần mềm thường nói lên công việc của nó.\nCách nghĩ: mỗi phần mềm trên dùng để làm gì? Phần mềm nào sinh ra để chống lại virus?\nTự kiểm tra: phần mềm soạn thảo dùng để viết văn bản, không quét virus."
+    },
+    {
+     "id": "t1-q14",
+     "q": "Bạn Lan muốn đăng ảnh chụp chung cả nhóm lên mạng. Việc làm đúng là:",
+     "options": [
+      "Đăng ngay, không cần hỏi ai",
+      "Hỏi ý kiến các bạn trong ảnh, ai đồng ý mới đăng",
+      "Đăng kèm địa chỉ nhà của từng bạn",
+      "Đăng rồi chế thêm hình hài hước lên mặt các bạn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách tôn trọng người khác khi đăng ảnh.\nDấu hiệu nhận biết: ảnh có mặt người khác là thông tin cá nhân của họ.\nCách nghĩ: nếu ai đó đăng ảnh con mà không hỏi, con có thấy dễ chịu không? Vậy Lan cần làm gì trước?\nTự kiểm tra: đăng kèm địa chỉ nhà là làm lộ thông tin cá nhân."
+    },
+    {
+     "id": "t1-q15",
+     "q": "Quy tắc \"Không chấp nhận\" trong dùng Internet an toàn có nghĩa là:",
+     "options": [
+      "Không chấp nhận lời mời học nhóm của bạn cùng lớp",
+      "Không chấp nhận lời khuyên của bố mẹ",
+      "Không chấp nhận lời kết bạn, thư, tệp từ người lạ",
+      "Không chấp nhận dùng máy tính"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nội dung của quy tắc \"Không chấp nhận\".\nDấu hiệu nhận biết: các quy tắc an toàn nhằm tránh xa nguy cơ từ người lạ.\nCách nghĩ: điều gì đến từ người lạ có thể chứa lừa đảo hoặc virus?\nTự kiểm tra: lời khuyên của bố mẹ là để bảo vệ con, quy tắc không bảo con từ chối nó."
+    },
+    {
+     "id": "t1-q16",
+     "q": "Khi gặp một nội dung trên mạng khiến con sợ hãi, lo lắng, việc nên làm trước tiên là:",
+     "options": [
+      "Giữ im lặng, không nói với ai",
+      "Kể cho bố mẹ hoặc thầy cô",
+      "Xem tiếp cho hết",
+      "Gửi cho bạn bè cùng xem"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc cần làm khi gặp nội dung xấu trên mạng.\nDấu hiệu nhận biết: \"sợ hãi, lo lắng\" -> con cần người giúp đỡ.\nCách nghĩ: quy tắc an toàn cuối cùng nói con nên chia sẻ với ai khi gặp chuyện không hay?\nTự kiểm tra: gửi cho bạn bè sẽ khiến nội dung xấu lan rộng hơn."
+    },
+    {
+     "id": "t1-q17",
+     "q": "Trường hợp nào là lừa đảo qua mạng?",
+     "options": [
+      "Cô giáo gửi bài tập qua nhóm lớp",
+      "Ứng dụng thời tiết báo ngày mai mưa",
+      "Một tài khoản giả làm bạn của con nhắn mượn tiền, nhờ chuyển khoản gấp",
+      "Bố mẹ nhắn hỏi con đã về nhà chưa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhận ra một tình huống lừa đảo.\nDấu hiệu nhận biết: lừa đảo thường giả danh người quen và đòi tiền, mật khẩu một cách gấp gáp.\nCách nghĩ: tình huống nào có người giả danh và muốn lấy tiền?\nTự kiểm tra: khi bạn thật nhắn mượn tiền, con nên gọi điện hỏi lại trực tiếp để chắc chắn."
+    },
+    {
+     "id": "t1-q18",
+     "q": "Cách dùng Internet hợp lí đối với học sinh lớp 6 là:",
+     "options": [
+      "Dùng liên tục cả ngày cuối tuần",
+      "Vừa ăn cơm vừa xem video trên điện thoại",
+      "Dùng đến nửa đêm rồi mới ngủ",
+      "Đặt giới hạn thời gian, xen kẽ nghỉ ngơi và vận động"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thói quen dùng Internet tốt cho sức khoẻ.\nDấu hiệu nhận biết: dùng hợp lí là không để Internet chiếm hết thời gian của các việc khác.\nCách nghĩ: thói quen nào giữ cho mắt, giấc ngủ và việc học của con được bảo vệ?\nTự kiểm tra: thức đến nửa đêm làm con thiếu ngủ – đó không phải thói quen tốt."
+    },
+    {
+     "id": "t1-q19",
+     "q": "Khi bình luận trên mạng, việc làm thể hiện ứng xử văn minh là:",
+     "options": [
+      "Dùng lời lẽ lịch sự, tôn trọng người khác",
+      "Viết toàn chữ in hoa để mọi người chú ý",
+      "Chế giễu bạn có ý kiến khác mình",
+      "Dùng tài khoản giả để nói xấu người khác"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách cư xử đúng khi bình luận trên mạng.\nDấu hiệu nhận biết: \"văn minh\" là lịch sự, tôn trọng, như khi nói chuyện trực tiếp.\nCách nghĩ: con muốn người khác bình luận với mình thế nào? Hãy cư xử với họ như vậy.\nTự kiểm tra: viết toàn chữ in hoa trên mạng thường được hiểu là đang quát tháo."
+    },
+    {
+     "id": "t1-q20",
+     "q": "Một trang web lạ yêu cầu nhập họ tên, địa chỉ nhà, số điện thoại để \"nhận quà miễn phí\". Con nên:",
+     "options": [
+      "Nhập đầy đủ để nhận quà",
+      "Nhập thông tin của bạn thân",
+      "Không nhập và hỏi ý kiến bố mẹ",
+      "Nhập thông tin rồi chia sẻ trang đó cho cả lớp"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách xử lí khi trang lạ đòi thông tin cá nhân.\nDấu hiệu nhận biết: \"trang web lạ\" + \"quà miễn phí\" + đòi thông tin cá nhân -> nguy cơ lừa đảo.\nCách nghĩ: thông tin cá nhân có nên đưa cho nơi con chưa biết rõ không? Ai có thể giúp con kiểm tra?\nTự kiểm tra: đưa thông tin của bạn thân cũng là làm lộ thông tin cá nhân – của người khác."
+    },
+    {
+     "id": "t1-q21",
+     "q": "Mật khẩu mạnh nên có độ dài ít nhất khoảng bao nhiêu kí tự?",
+     "options": [
+      "2 kí tự",
+      "8 kí tự",
+      "4 kí tự",
+      "1 kí tự"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Độ dài tối thiểu nên có của mật khẩu mạnh.\nDấu hiệu nhận biết: mật khẩu càng dài càng khó đoán.\nCách nghĩ: nhớ lại lời khuyên trong bài về độ dài mật khẩu.\nTự kiểm tra: mật khẩu 1 kí tự thì chỉ cần thử vài chục lần là đoán ra."
+    },
+    {
+     "id": "t1-q22",
+     "q": "Việc nào giúp bảo vệ tài khoản trên mạng?",
+     "options": [
+      "Dùng một mật khẩu dễ nhớ như \"123456\" cho mọi tài khoản",
+      "Cho bạn mượn tài khoản để chơi game",
+      "Lưu mật khẩu trong máy tính ở quán Internet",
+      "Thỉnh thoảng đổi mật khẩu và giữ bí mật mật khẩu"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thói quen giúp tài khoản an toàn.\nDấu hiệu nhận biết: tài khoản an toàn khi chỉ chủ tài khoản biết mật khẩu và mật khẩu khó đoán.\nCách nghĩ: với từng việc, con tự hỏi: việc này làm mật khẩu khó bị lộ hơn hay dễ bị lộ hơn?\nTự kiểm tra: máy ở quán Internet là máy chung, nhiều người lạ dùng."
+    },
+    {
+     "id": "t1-q23",
+     "q": "Con nhận được thư điện tử từ địa chỉ lạ, có tệp đính kèm tên \"anh_dep.exe\". Con nên:",
+     "options": [
+      "Không mở tệp, xoá thư hoặc báo người lớn",
+      "Mở tệp ngay để xem ảnh",
+      "Tải tệp về rồi gửi cho bạn bè",
+      "Trả lời thư và gửi kèm mật khẩu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Xử lí thư lạ có tệp đính kèm.\nDấu hiệu nhận biết: thư từ người lạ + tệp đính kèm là nguồn lây virus thường gặp.\nCách nghĩ: quy tắc an toàn nói gì về tệp từ người lạ? Nếu tệp chứa virus thì mở ra sẽ thế nào?\nTự kiểm tra: gửi tệp đó cho bạn bè có thể làm máy của bạn cũng bị nhiễm."
+    },
+    {
+     "id": "t1-q24",
+     "q": "Thông tin nào sau đây có thể chia sẻ công khai mà không gây nguy hiểm cho con?",
+     "options": [
+      "Mật khẩu thư điện tử",
+      "Số điện thoại của bố mẹ",
+      "Một bức tranh phong cảnh con tự vẽ",
+      "Lịch đi học và giờ về nhà hằng ngày"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thông tin không làm lộ bí mật hay vị trí của con.\nDấu hiệu nhận biết: thông tin nguy hiểm là thông tin giúp người lạ liên lạc, tìm đến con hoặc vào tài khoản của con.\nCách nghĩ: với mỗi thông tin, con tự hỏi: kẻ xấu biết điều này thì có lợi dụng được không?\nTự kiểm tra: lịch đi về hằng ngày cho người lạ biết lúc nào con ở đâu – rất nguy hiểm."
+    },
+    {
+     "id": "t1-q25",
+     "q": "Quy tắc \"Không gặp gỡ\" khi dùng Internet nghĩa là:",
+     "options": [
+      "Không gặp bạn bè ở trường",
+      "Không hẹn gặp người chỉ quen qua mạng khi không có bố mẹ, thầy cô đi cùng",
+      "Không gọi video với ông bà",
+      "Không tham gia lớp học trực tuyến"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nội dung của quy tắc \"Không gặp gỡ\".\nDấu hiệu nhận biết: quy tắc nhằm tránh nguy hiểm từ người con chưa biết rõ ngoài đời.\nCách nghĩ: người nào con chỉ biết qua màn hình, không biết thật sự là ai?\nTự kiểm tra: bạn ở trường là người con biết rõ ngoài đời, quy tắc không cấm gặp bạn."
+    },
+    {
+     "id": "t1-q26",
+     "q": "Bạn Nam thấy một bạn trong lớp bị chế giễu trong nhóm chat. Việc làm phù hợp của Nam là:",
+     "options": [
+      "Thả biểu tượng cười để hùa theo",
+      "Chụp ảnh rồi đăng lên mạng xã hội cho nhiều người xem",
+      "Rời nhóm và coi như không biết",
+      "Không hùa theo, động viên bạn và báo cho thầy cô"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách giúp một bạn đang bị bắt nạt trên mạng.\nDấu hiệu nhận biết: người chứng kiến bắt nạt có thể giúp bằng cách không tiếp tay và báo người lớn.\nCách nghĩ: việc nào làm bạn bị chế giễu bớt buồn và giúp chấm dứt việc bắt nạt?\nTự kiểm tra: thả biểu tượng cười là đang hùa theo kẻ bắt nạt."
+    },
+    {
+     "id": "t1-q27",
+     "q": "Vì sao cần cập nhật phần mềm diệt virus thường xuyên?",
+     "options": [
+      "Để phần mềm nhận ra được các loại virus mới",
+      "Để máy tính chạy được trò chơi",
+      "Để màn hình sáng hơn",
+      "Để Internet nhanh gấp đôi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lí do phải cập nhật phần mềm diệt virus.\nDấu hiệu nhận biết: kẻ xấu luôn tạo ra những virus mới.\nCách nghĩ: một phần mềm cũ chỉ biết các virus cũ. Khi có virus mới, phần mềm cần gì để nhận ra nó?\nTự kiểm tra: phần mềm diệt virus không có nhiệm vụ làm sáng màn hình."
+    },
+    {
+     "id": "t1-q28",
+     "q": "Bạn Hùng đặt mật khẩu là \"hung123\" cho mọi tài khoản (thư, game, học trực tuyến). Điều này nguy hiểm vì:",
+     "options": [
+      "Mật khẩu quá dài, dễ quên",
+      "Máy tính không chấp nhận chữ thường",
+      "Mật khẩu dễ đoán, và lộ một tài khoản là lộ tất cả",
+      "Mỗi tài khoản bắt buộc phải có cùng mật khẩu"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Vì sao cách đặt mật khẩu của Hùng không an toàn.\nDấu hiệu nhận biết: có hai vấn đề: mật khẩu như thế nào, và được dùng cho bao nhiêu tài khoản.\nCách nghĩ: \"hung123\" gồm tên Hùng và dãy số đơn giản – người khác có dễ đoán không? Nếu kẻ xấu biết mật khẩu một tài khoản, chúng thử vào các tài khoản kia được không?\nTự kiểm tra: \"hung123\" chỉ có 7 kí tự – không thể nói là quá dài."
+    },
+    {
+     "id": "t1-q29",
+     "q": "Khi lập tài khoản trò chơi trực tuyến, tên hiển thị nào an toàn nhất cho con?",
+     "options": [
+      "Nguyễn Văn An – lớp 6A – THCS Đống Đa",
+      "An_0912345678",
+      "An – số 5 ngõ 10 Láng Hạ",
+      "Rong_Xanh_Bay"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tên hiển thị không làm lộ thông tin cá nhân.\nDấu hiệu nhận biết: tên hiển thị ai cũng nhìn thấy, kể cả người lạ.\nCách nghĩ: với mỗi tên, người lạ có biết được con học ở đâu, sống ở đâu, số điện thoại là gì không?\nTự kiểm tra: một dãy số bắt đầu bằng 09... rất giống số điện thoại."
+    },
+    {
+     "id": "t1-q30",
+     "q": "Lợi ích nào sau đây là của Internet (không phải tác hại)?",
+     "options": [
+      "Bị lộ thông tin cá nhân",
+      "Học trực tuyến, tra cứu tài liệu, liên lạc với người thân ở xa",
+      "Bị lừa đảo qua tin nhắn",
+      "Nghiện trò chơi trực tuyến"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm điều có ích mà Internet mang lại.\nDấu hiệu nhận biết: lợi ích là điều giúp ích cho học tập, cuộc sống; tác hại là điều gây hại.\nCách nghĩ: với mỗi ý, con tự hỏi: điều này giúp con hay làm hại con?\nTự kiểm tra: đọc lại ý đã chọn: nếu nó làm hại sức khoẻ, tiền bạc hay thông tin của con thì đó là tác hại, chưa đúng."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Bài 10. Sơ đồ tư duy",
+   "theory": {
+    "intro": "Bài này con học sơ đồ tư duy là gì, gồm những thành phần nào, cách vẽ sơ đồ tư duy trên giấy và bằng phần mềm, và vì sao sơ đồ tư duy giúp con học tập, ghi nhớ tốt hơn.",
+    "sections": [
+     {
+      "heading": "1. Sơ đồ tư duy là gì?",
+      "content": "Sơ đồ tư duy là phương pháp trình bày thông tin trực quan bằng cách dùng từ ngữ ngắn gọn, hình ảnh, đường nối để thể hiện các khái niệm và mối liên hệ giữa chúng.\nSơ đồ tư duy giúp tổ chức thông tin một cách logic, dễ nhìn thấy tổng thể một chủ đề.\nCó thể dùng sơ đồ tư duy để: tóm tắt bài học, ôn tập, ghi chép, lập kế hoạch, trình bày ý tưởng khi thảo luận nhóm.",
+      "examples": [
+       "Ôn tập môn Khoa học tự nhiên, con vẽ chủ đề \"Các thể của chất\" ở giữa, rồi vẽ ba nhánh: thể rắn, thể lỏng, thể khí; mỗi nhánh có ví dụ."
+      ]
+     },
+     {
+      "heading": "2. Các thành phần của sơ đồ tư duy",
+      "content": "- Chủ đề chính (chủ đề trung tâm): đặt ở giữa sơ đồ, là nội dung bao quát nhất.\n- Chủ đề nhánh: các ý lớn tỏa ra từ chủ đề chính; mỗi chủ đề nhánh lại có thể có các nhánh con chi tiết hơn.\n- Đường nối: nối chủ đề chính với chủ đề nhánh, nối nhánh với nhánh con, cho thấy mối liên hệ.\n- Từ khoá ngắn gọn, hình ảnh, màu sắc: giúp sơ đồ dễ nhớ, sinh động.\nCàng ra xa trung tâm, nội dung càng chi tiết.",
+      "examples": [
+       "Sơ đồ \"Kế hoạch nghỉ hè\": chủ đề chính là \"Nghỉ hè\"; chủ đề nhánh: \"Học tập\", \"Thể thao\", \"Du lịch\"; nhánh con của \"Thể thao\": \"Bơi\", \"Đá bóng\"."
+      ]
+     },
+     {
+      "heading": "3. Cách vẽ sơ đồ tư duy trên giấy",
+      "content": "Bước 1: Viết chủ đề chính ở giữa trang giấy (có thể khoanh tròn hoặc vẽ hình).\nBước 2: Từ chủ đề chính, vẽ các nhánh tỏa ra, mỗi nhánh ghi một chủ đề nhánh (dùng từ khoá ngắn).\nBước 3: Từ mỗi chủ đề nhánh, vẽ tiếp các nhánh con ghi ý chi tiết.\nBước 4: Thêm màu sắc, hình ảnh minh hoạ cho dễ nhớ.\nNên đặt giấy nằm ngang để có nhiều chỗ vẽ nhánh.",
+      "examples": [
+       "Tóm tắt bài \"Thư điện tử\": giữa trang ghi \"Thư điện tử\"; các nhánh: \"Khái niệm\", \"Địa chỉ thư\", \"Ưu điểm\", \"Nhược điểm\", \"An toàn\"."
+      ]
+     },
+     {
+      "heading": "4. Vẽ sơ đồ tư duy bằng phần mềm",
+      "content": "Có thể vẽ sơ đồ tư duy bằng phần mềm máy tính, ví dụ MindMaple Lite (sách giáo khoa giới thiệu).\nCách làm chung: tạo chủ đề chính -> thêm chủ đề nhánh -> thêm nhánh con -> định dạng màu, phông chữ, chèn hình ảnh -> lưu tệp.\nƯu điểm khi dùng phần mềm:\n- Dễ sửa, thêm, xoá, di chuyển các nhánh mà không phải vẽ lại.\n- Sơ đồ đẹp, rõ ràng; dễ thay đổi màu sắc, kiểu dáng.\n- Dễ lưu trữ, sao chép, chia sẻ cho người khác qua mạng, có thể in ra.\nVẽ trên giấy thì đơn giản, không cần máy tính, thể hiện được nét sáng tạo riêng nhưng khó sửa, khó chia sẻ.",
+      "examples": [
+       "Nhóm của con vẽ sơ đồ bằng phần mềm, sau đó muốn đổi nhánh \"Du lịch\" lên trên cùng: chỉ cần kéo thả nhánh, không phải vẽ lại cả sơ đồ."
+      ]
+     }
+    ],
+    "memorize": [
+     "Sơ đồ tư duy trình bày thông tin trực quan bằng từ ngữ ngắn gọn, hình ảnh, đường nối.",
+     "Thành phần: chủ đề chính (ở giữa), chủ đề nhánh, đường nối; thêm từ khoá, hình ảnh, màu sắc.",
+     "Càng ra xa chủ đề chính, ý càng chi tiết.",
+     "Vẽ trên giấy: bắt đầu từ chủ đề chính ở giữa trang, vẽ nhánh tỏa ra.",
+     "Phần mềm (vd MindMaple Lite): dễ sửa, đẹp, dễ lưu trữ và chia sẻ.",
+     "Sơ đồ tư duy dùng để tóm tắt, ghi nhớ, ôn tập, lập kế hoạch, trình bày ý tưởng."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t2-q1",
+     "q": "Sơ đồ tư duy là:",
+     "options": [
+      "Một bảng gồm các hàng và các cột",
+      "Phương pháp trình bày thông tin trực quan bằng từ ngữ ngắn gọn, hình ảnh, đường nối",
+      "Một đoạn văn dài kể lại nội dung bài học",
+      "Một phần mềm diệt virus"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Định nghĩa sơ đồ tư duy.\nDấu hiệu nhận biết: chữ \"sơ đồ\" cho biết đây là cách trình bày bằng hình vẽ, không phải văn bản dài.\nCách nghĩ: nhớ lại sơ đồ tư duy được tạo nên từ những thứ gì.\nTự kiểm tra: bảng gồm hàng và cột là cách trình bày khác, con sẽ học ở bài sau."
+    },
+    {
+     "id": "t2-q2",
+     "q": "Trong sơ đồ tư duy, chủ đề chính thường được đặt ở đâu?",
+     "options": [
+      "Ở góc trên bên trái",
+      "Ở cuối trang",
+      "Ở chính giữa sơ đồ",
+      "Ở mép phải trang giấy"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Vị trí của chủ đề chính.\nDấu hiệu nhận biết: chủ đề chính còn gọi là chủ đề trung tâm.\nCách nghĩ: các nhánh tỏa ra từ chủ đề chính về mọi phía, vậy chủ đề chính phải nằm ở đâu để tỏa được đều?\nTự kiểm tra: nếu đặt ở góc, các nhánh chỉ tỏa được về một phía."
+    },
+    {
+     "id": "t2-q3",
+     "q": "Thành phần nào KHÔNG phải là thành phần chính của sơ đồ tư duy?",
+     "options": [
+      "Chủ đề chính",
+      "Chủ đề nhánh",
+      "Đường nối",
+      "Mục lục và số trang"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tìm thứ không thuộc cấu tạo của sơ đồ tư duy.\nDấu hiệu nhận biết: chữ \"KHÔNG\" – ba lựa chọn là thành phần của sơ đồ, một lựa chọn thì không.\nCách nghĩ: nhớ lại ba thành phần đã học. Thứ nào thường gặp trong một quyển sách hơn là trong sơ đồ?\nTự kiểm tra: đường nối giúp thể hiện quan hệ giữa các ý – nó có trong mọi sơ đồ tư duy."
+    },
+    {
+     "id": "t2-q4",
+     "q": "Trong sơ đồ tư duy, càng đi xa chủ đề chính thì nội dung:",
+     "options": [
+      "Càng chi tiết",
+      "Càng bao quát",
+      "Càng không liên quan",
+      "Càng dài như một đoạn văn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nội dung thay đổi thế nào khi đi từ trung tâm ra ngoài.\nDấu hiệu nhận biết: chủ đề chính bao quát nhất, sau đó chia thành nhánh, rồi nhánh con.\nCách nghĩ: ví dụ \"Nghỉ hè\" -> \"Thể thao\" -> \"Bơi\". Ý \"Bơi\" rộng hơn hay cụ thể hơn \"Nghỉ hè\"?\nTự kiểm tra: sơ đồ tư duy dùng từ khoá ngắn gọn, không viết thành đoạn văn dài."
+    },
+    {
+     "id": "t2-q5",
+     "q": "Khi vẽ sơ đồ tư duy, nên ghi nội dung ở các nhánh như thế nào?",
+     "options": [
+      "Chép nguyên cả đoạn văn trong sách",
+      "Dùng từ khoá, cụm từ ngắn gọn",
+      "Viết thật nhiều câu dài cho đủ ý",
+      "Để trống, không ghi gì"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách ghi chữ trên các nhánh.\nDấu hiệu nhận biết: sơ đồ tư duy muốn người xem nhìn là nắm được ý ngay.\nCách nghĩ: một nhánh chỉ là một đường ngắn – viết gì lên đó thì vừa, dễ đọc, dễ nhớ?\nTự kiểm tra: nhánh để trống thì người xem không biết nhánh đó nói về gì."
+    },
+    {
+     "id": "t2-q6",
+     "q": "Bước đầu tiên khi vẽ sơ đồ tư duy trên giấy là:",
+     "options": [
+      "Tô màu cho các nhánh",
+      "Vẽ các nhánh con chi tiết",
+      "Viết chủ đề chính ở giữa trang giấy",
+      "Chèn hình ảnh minh hoạ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Việc làm đầu tiên khi vẽ sơ đồ.\nDấu hiệu nhận biết: các nhánh đều tỏa ra từ một chỗ.\nCách nghĩ: muốn vẽ nhánh thì phải có điểm xuất phát trước. Điểm xuất phát đó là gì?\nTự kiểm tra: tô màu, thêm hình là bước trang trí, thường làm sau cùng."
+    },
+    {
+     "id": "t2-q7",
+     "q": "Sơ đồ tư duy có chủ đề chính \"Động vật\". Cụm từ nào phù hợp làm chủ đề nhánh trực tiếp?",
+     "options": [
+      "Con mèo nhà bà ngoại tên là Mướp",
+      "Lông",
+      "Máy tính",
+      "Động vật sống dưới nước"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chọn một ý lớn chia nhỏ từ \"Động vật\".\nDấu hiệu nhận biết: chủ đề nhánh trực tiếp là một nhóm lớn nằm trong chủ đề chính, chưa quá chi tiết.\nCách nghĩ: con thử nghĩ cách chia động vật thành vài nhóm lớn. Lựa chọn nào giống một nhóm như thế?\nTự kiểm tra: \"Máy tính\" không thuộc chủ đề động vật."
+    },
+    {
+     "id": "t2-q8",
+     "q": "Ưu điểm của vẽ sơ đồ tư duy bằng phần mềm so với vẽ trên giấy là:",
+     "options": [
+      "Dễ sửa, thêm, xoá nhánh và dễ chia sẻ cho người khác",
+      "Không cần dùng máy tính",
+      "Luôn đẹp hơn mà không cần học cách dùng",
+      "Không bao giờ phải lưu tệp"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điểm mạnh của việc dùng phần mềm.\nDấu hiệu nhận biết: phần mềm chạy trên máy tính, sản phẩm là một tệp.\nCách nghĩ: khi muốn sửa một nhánh trên giấy, con phải làm gì? Trên máy thì sao? Một tệp có gửi được qua mạng không?\nTự kiểm tra: phần mềm thì chắc chắn cần máy tính để chạy."
+    },
+    {
+     "id": "t2-q9",
+     "q": "Phần mềm nào được sách giáo khoa giới thiệu để vẽ sơ đồ tư duy?",
+     "options": [
+      "Microsoft Word",
+      "MindMaple Lite",
+      "Scratch",
+      "Paint"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên phần mềm vẽ sơ đồ tư duy trong bài.\nDấu hiệu nhận biết: \"Mind\" trong tiếng Anh nghĩa là trí óc, tư duy; \"map\" là bản đồ.\nCách nghĩ: tên phần mềm nào gợi đến \"bản đồ tư duy\"?\nTự kiểm tra: Scratch là phần mềm lập trình con sẽ học ở cuối học kì."
+    },
+    {
+     "id": "t2-q10",
+     "q": "Vai trò của đường nối trong sơ đồ tư duy là:",
+     "options": [
+      "Trang trí cho sơ đồ thêm đẹp, không có ý nghĩa",
+      "Đánh số trang",
+      "Thể hiện mối liên hệ giữa các chủ đề",
+      "Đóng khung chủ đề chính"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đường nối dùng để làm gì.\nDấu hiệu nhận biết: đường nối đi từ chủ đề chính tới chủ đề nhánh, từ nhánh tới nhánh con.\nCách nghĩ: khi hai ý được nối với nhau, người xem hiểu điều gì về hai ý đó?\nTự kiểm tra: sơ đồ tư duy không có số trang."
+    },
+    {
+     "id": "t2-q11",
+     "q": "Việc nào sau đây KHÔNG nên dùng sơ đồ tư duy?",
+     "options": [
+      "Tóm tắt một bài học để ôn thi",
+      "Lập kế hoạch cho buổi dã ngoại của lớp",
+      "Trình bày ý tưởng khi thảo luận nhóm",
+      "Viết một bức thư dài gửi tặng ông bà"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Việc không phù hợp để trình bày bằng sơ đồ tư duy.\nDấu hiệu nhận biết: sơ đồ tư duy dùng từ khoá ngắn, chia ý thành nhánh.\nCách nghĩ: việc nào cần câu văn liền mạch, tình cảm, chứ không cần chia ý thành nhánh?\nTự kiểm tra: tóm tắt bài học là việc sơ đồ tư duy làm rất tốt."
+    },
+    {
+     "id": "t2-q12",
+     "q": "Vì sao nên dùng hình ảnh và màu sắc trong sơ đồ tư duy?",
+     "options": [
+      "Để sơ đồ sinh động, dễ ghi nhớ hơn",
+      "Để sơ đồ dài hơn",
+      "Vì không có hình ảnh thì không gọi là sơ đồ tư duy",
+      "Để thay thế hoàn toàn cho chữ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tác dụng của hình ảnh, màu sắc.\nDấu hiệu nhận biết: bộ não con người nhớ hình và màu nhanh hơn nhớ chữ.\nCách nghĩ: khi nhìn lại một sơ đồ có nhiều màu, mỗi nhánh một màu, con có dễ tìm và nhớ ý hơn không?\nTự kiểm tra: hình ảnh chỉ hỗ trợ, sơ đồ vẫn cần từ khoá bằng chữ."
+    },
+    {
+     "id": "t2-q13",
+     "q": "Sơ đồ tư duy \"Thư điện tử\" có các nhánh: Khái niệm, Địa chỉ thư, Ưu điểm, Nhược điểm. Ý \"Gửi được cho nhiều người cùng lúc\" nên đặt ở nhánh nào?",
+     "options": [
+      "Khái niệm",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Địa chỉ thư"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Xếp một ý chi tiết vào đúng nhánh.\nDấu hiệu nhận biết: mỗi nhánh con phải thuộc đúng nhánh cha có cùng nội dung.\nCách nghĩ: \"gửi cho nhiều người cùng lúc\" là điều tốt hay điều bất lợi của thư điện tử?\nTự kiểm tra: nhánh \"Địa chỉ thư\" nói về cách viết tên@máy chủ, không nói về lợi ích."
+    },
+    {
+     "id": "t2-q14",
+     "q": "Khi vẽ sơ đồ tư duy trên giấy, nên đặt trang giấy như thế nào?",
+     "options": [
+      "Gấp đôi trang giấy lại",
+      "Đặt dọc và chỉ vẽ ở nửa trên",
+      "Đặt nằm ngang để có nhiều chỗ cho các nhánh",
+      "Đặt chéo trang giấy"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách đặt giấy thuận tiện khi vẽ sơ đồ.\nDấu hiệu nhận biết: các nhánh tỏa sang hai bên trái và phải của chủ đề chính.\nCách nghĩ: các nhánh thường kéo dài theo chiều nào? Đặt giấy thế nào thì chiều đó rộng nhất?\nTự kiểm tra: chỉ vẽ ở nửa trên là bỏ phí một nửa chỗ vẽ."
+    },
+    {
+     "id": "t2-q15",
+     "q": "Ưu điểm của vẽ sơ đồ tư duy trên giấy là:",
+     "options": [
+      "Rất dễ sửa và di chuyển các nhánh",
+      "Gửi được ngay cho bạn ở xa qua mạng",
+      "Có thể sao chép thành nhiều bản trong một giây",
+      "Đơn giản, không cần máy tính, thể hiện được nét sáng tạo riêng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Điểm mạnh của cách vẽ bằng tay.\nDấu hiệu nhận biết: vẽ trên giấy chỉ cần giấy, bút, màu.\nCách nghĩ: nghĩ xem khi không có máy tính, con vẫn làm được gì? Nét vẽ tay của mỗi người có giống nhau không?\nTự kiểm tra: gửi qua mạng, sao chép nhanh là điểm mạnh của tệp trên máy tính."
+    },
+    {
+     "id": "t2-q16",
+     "q": "Trong sơ đồ tư duy \"Kế hoạch nghỉ hè\", \"Bơi\" là nhánh con của \"Thể thao\". Vậy \"Thể thao\" là:",
+     "options": [
+      "Chủ đề chính",
+      "Đường nối",
+      "Chủ đề nhánh",
+      "Hình ảnh minh hoạ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Gọi tên vị trí của \"Thể thao\" trong sơ đồ.\nDấu hiệu nhận biết: \"Thể thao\" nằm giữa \"Kế hoạch nghỉ hè\" và \"Bơi\".\nCách nghĩ: chủ đề nằm ở trung tâm là \"Kế hoạch nghỉ hè\". Những ý lớn tỏa ra từ trung tâm được gọi là gì?\nTự kiểm tra: đường nối là nét vẽ, không chứa chữ như \"Thể thao\"."
+    },
+    {
+     "id": "t2-q17",
+     "q": "Bạn Mai vẽ sơ đồ tư duy bằng phần mềm xong, muốn gửi cho cả nhóm xem. Mai cần làm gì trước?",
+     "options": [
+      "Lưu sơ đồ thành tệp",
+      "Tắt máy tính",
+      "Xoá chủ đề chính",
+      "Vẽ lại sơ đồ trên giấy"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bước cần làm trước khi chia sẻ sơ đồ trên máy.\nDấu hiệu nhận biết: để gửi qua mạng (thư điện tử, nhóm chat) cần có một thứ để đính kèm.\nCách nghĩ: thư điện tử đính kèm được thứ gì? Sơ đồ phải ở dạng nào mới đính kèm được?\nTự kiểm tra: tắt máy khi chưa lưu thì có thể mất cả sơ đồ."
+    },
+    {
+     "id": "t2-q18",
+     "q": "Cách trình bày nào giúp nhìn thấy tổng thể một chủ đề và mối liên hệ giữa các ý nhanh nhất?",
+     "options": [
+      "Một đoạn văn dài",
+      "Sơ đồ tư duy",
+      "Danh sách các câu không theo thứ tự",
+      "Một bài thơ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách trình bày cho thấy \"toàn cảnh\" và quan hệ giữa các ý.\nDấu hiệu nhận biết: muốn thấy mối liên hệ thì cần có các đường nối giữa các ý.\nCách nghĩ: cách nào cho con nhìn một lần là thấy ý lớn, ý nhỏ và ý nào thuộc ý nào?\nTự kiểm tra: đoạn văn dài phải đọc từ đầu đến cuối mới hiểu, khó thấy ngay quan hệ giữa các ý."
+    },
+    {
+     "id": "t2-q19",
+     "q": "Sơ đồ có chủ đề chính \"Máy tính\" và các nhánh: \"Thiết bị vào\", \"Thiết bị ra\". Thiết bị nào nên đặt ở nhánh \"Thiết bị vào\"?",
+     "options": [
+      "Màn hình",
+      "Loa",
+      "Máy in",
+      "Bàn phím"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chọn thiết bị thuộc nhóm đưa dữ liệu vào máy tính.\nDấu hiệu nhận biết: thiết bị vào dùng để con đưa thông tin vào máy; thiết bị ra để máy đưa kết quả cho con.\nCách nghĩ: với mỗi thiết bị, con tự hỏi: con dùng nó để nhập vào hay để nhìn/nghe kết quả?\nTự kiểm tra: loa phát ra âm thanh – thông tin đi từ máy ra ngoài."
+    },
+    {
+     "id": "t2-q20",
+     "q": "Trong sơ đồ tư duy, mỗi chủ đề nhánh:",
+     "options": [
+      "Có thể có thêm các nhánh con chi tiết hơn",
+      "Không được có nhánh con",
+      "Phải dài hơn chủ đề chính",
+      "Phải là một hình ảnh, không được có chữ"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đặc điểm của chủ đề nhánh.\nDấu hiệu nhận biết: sơ đồ tư duy được chia nhỏ dần từ trung tâm ra ngoài.\nCách nghĩ: nhớ ví dụ \"Thể thao\" -> \"Bơi\", \"Đá bóng\". \"Thể thao\" có nhánh con không?\nTự kiểm tra: nội dung các nhánh là từ khoá ngắn – không có quy định phải dài hơn chủ đề chính."
+    },
+    {
+     "id": "t2-q21",
+     "q": "Nhóm của Tú dùng phần mềm vẽ sơ đồ, giờ muốn đổi chỗ hai nhánh. Cách làm thuận tiện là:",
+     "options": [
+      "Xoá toàn bộ sơ đồ và vẽ lại",
+      "In ra giấy rồi cắt dán",
+      "Kéo thả nhánh sang vị trí mới",
+      "Tạo một tệp mới hoàn toàn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách đổi chỗ nhánh nhanh trên phần mềm.\nDấu hiệu nhận biết: phần mềm cho phép thao tác trực tiếp trên từng nhánh bằng chuột.\nCách nghĩ: trên máy tính, muốn chuyển một đối tượng sang chỗ khác, con thường dùng thao tác chuột nào?\nTự kiểm tra: vẽ lại từ đầu thì mất thời gian – không tận dụng được ưu điểm của phần mềm."
+    },
+    {
+     "id": "t2-q22",
+     "q": "Từ khoá nào phù hợp nhất để ghi trên một nhánh của sơ đồ tư duy về \"Bảo vệ môi trường\"?",
+     "options": [
+      "Chúng ta cần phải cùng nhau trồng thật nhiều cây xanh ở khắp mọi nơi",
+      "Bởi vì",
+      "Trồng cây xanh",
+      "Và những thứ khác nữa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn cách ghi ngắn gọn mà vẫn đủ ý.\nDấu hiệu nhận biết: từ khoá phải ngắn và đọc lên là hiểu ngay nội dung.\nCách nghĩ: ý nào vừa ngắn vừa nói rõ một việc làm cụ thể?\nTự kiểm tra: \"Bởi vì\" quá ngắn nhưng không cho biết nội dung gì."
+    },
+    {
+     "id": "t2-q23",
+     "q": "Nhược điểm của vẽ sơ đồ tư duy trên giấy là:",
+     "options": [
+      "Cần có máy tính mới vẽ được",
+      "Khó sửa chữa, khó chia sẻ cho nhiều người ở xa",
+      "Không thể vẽ màu",
+      "Không thể có chủ đề chính"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điểm hạn chế của cách vẽ tay.\nDấu hiệu nhận biết: sản phẩm là một tờ giấy duy nhất.\nCách nghĩ: nếu vẽ nhầm một nhánh bằng bút mực thì sao? Muốn bạn ở tỉnh khác xem thì gửi bằng cách nào?\nTự kiểm tra: vẽ trên giấy thì không cần máy tính."
+    },
+    {
+     "id": "t2-q24",
+     "q": "Sơ đồ tư duy \"Các thể của chất\" có ba nhánh: Thể rắn, Thể lỏng, Thể khí. Ví dụ \"nước đá\" nên đặt vào nhánh nào?",
+     "options": [
+      "Thể lỏng",
+      "Thể khí",
+      "Không đặt vào nhánh nào",
+      "Thể rắn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Xếp ví dụ vào đúng nhánh.\nDấu hiệu nhận biết: mỗi ví dụ là nhánh con của nhánh có cùng tính chất.\nCách nghĩ: nước đá có hình dạng cố định không? Cầm lên được không? Nó ở thể nào?\nTự kiểm tra: nước đá chưa tan thì không chảy được như nước."
+    },
+    {
+     "id": "t2-q25",
+     "q": "Theo em, vì sao sơ đồ tư duy giúp ghi nhớ bài học tốt hơn?",
+     "options": [
+      "Vì kết hợp từ khoá, hình ảnh, màu sắc và cho thấy mối liên hệ giữa các ý",
+      "Vì sơ đồ tư duy chép lại toàn bộ sách",
+      "Vì sơ đồ tư duy chỉ có một ý duy nhất",
+      "Vì sơ đồ tư duy không cần đọc"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lí do sơ đồ tư duy giúp nhớ lâu.\nDấu hiệu nhận biết: nghĩ tới các thành phần đặc trưng của sơ đồ tư duy.\nCách nghĩ: não ghi nhớ tốt khi thông tin ngắn gọn, có hình, có màu và được sắp xếp có hệ thống. Sơ đồ tư duy có những điều đó không?\nTự kiểm tra: sơ đồ tư duy dùng từ khoá, không chép toàn bộ sách."
+    },
+    {
+     "id": "t2-q26",
+     "q": "Trong phần mềm vẽ sơ đồ tư duy, sau khi tạo chủ đề chính, bước tiếp theo thường là:",
+     "options": [
+      "In sơ đồ ra giấy",
+      "Thêm các chủ đề nhánh",
+      "Gửi sơ đồ qua thư điện tử",
+      "Đóng phần mềm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thứ tự các bước tạo sơ đồ bằng phần mềm.\nDấu hiệu nhận biết: thứ tự: chủ đề chính -> nhánh -> nhánh con -> định dạng -> lưu.\nCách nghĩ: lúc này sơ đồ mới có một ô ở giữa. Cần thêm gì để sơ đồ có nội dung?\nTự kiểm tra: in hay gửi là việc làm khi sơ đồ đã hoàn chỉnh."
+    },
+    {
+     "id": "t2-q27",
+     "q": "Lan muốn lập kế hoạch cho chuyến tham quan của lớp gồm: thời gian, địa điểm, chuẩn bị đồ dùng, phân công. Lan dùng sơ đồ tư duy. Chủ đề chính nên là:",
+     "options": [
+      "Đồ dùng",
+      "Thứ Bảy",
+      "Chuyến tham quan của lớp",
+      "Phân công"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn chủ đề bao quát nhất làm trung tâm.\nDấu hiệu nhận biết: chủ đề chính phải chứa được tất cả các ý còn lại.\nCách nghĩ: \"thời gian, địa điểm, đồ dùng, phân công\" đều là các phần của điều gì?\nTự kiểm tra: \"Thứ Bảy\" chỉ là một chi tiết của nhánh thời gian."
+    },
+    {
+     "id": "t2-q28",
+     "q": "Trong sơ đồ tư duy ở câu trên, \"Địa điểm\" sẽ là:",
+     "options": [
+      "Chủ đề chính",
+      "Nhánh con của nhánh \"Đồ dùng\"",
+      "Đường nối",
+      "Một chủ đề nhánh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Vị trí của \"Địa điểm\" trong sơ đồ kế hoạch tham quan.\nDấu hiệu nhận biết: \"Địa điểm\" là một trong các ý lớn của chuyến tham quan.\nCách nghĩ: ý lớn tỏa ra trực tiếp từ chủ đề chính được gọi là gì?\nTự kiểm tra: \"Địa điểm\" không phải một món đồ dùng nên không nằm dưới nhánh \"Đồ dùng\"."
+    },
+    {
+     "id": "t2-q29",
+     "q": "Phát biểu nào về sơ đồ tư duy là SAI?",
+     "options": [
+      "Sơ đồ tư duy có thể vẽ trên giấy hoặc bằng phần mềm",
+      "Sơ đồ tư duy giúp tóm tắt và ghi nhớ thông tin",
+      "Sơ đồ tư duy chỉ dùng được trong môn Tin học",
+      "Sơ đồ tư duy có chủ đề chính và các chủ đề nhánh"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm câu nói không đúng.\nDấu hiệu nhận biết: chữ \"SAI\" – ba câu đúng với bài học, một câu không đúng.\nCách nghĩ: nhớ lại các ví dụ trong bài: sơ đồ về khoa học, kế hoạch nghỉ hè, tham quan... Sơ đồ tư duy dùng ở những môn, những việc nào?\nTự kiểm tra: đọc lại câu con chọn và tìm một ví dụ chứng minh nó sai."
+    },
+    {
+     "id": "t2-q30",
+     "q": "Sắp xếp đúng thứ tự các bước vẽ sơ đồ tư duy trên giấy: (1) Vẽ nhánh con ghi ý chi tiết; (2) Viết chủ đề chính ở giữa; (3) Thêm màu sắc, hình ảnh; (4) Vẽ các chủ đề nhánh tỏa ra.",
+     "options": [
+      "(2) – (4) – (1) – (3)",
+      "(4) – (2) – (1) – (3)",
+      "(2) – (1) – (4) – (3)",
+      "(3) – (2) – (4) – (1)"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thứ tự các bước vẽ sơ đồ.\nDấu hiệu nhận biết: trong bốn bước có bước viết nội dung và bước trang trí; mỗi phần của sơ đồ phải mọc ra từ một phần đã có.\nCách nghĩ: bước nào phải có trước để các bước sau dựa vào? Nhánh con mọc ra từ đâu – có thể vẽ trước nhánh lớn không?\nTự kiểm tra: thứ tự nào bắt đầu bằng việc trang trí là chưa hợp lí."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Bài 11. Định dạng văn bản",
+   "theory": {
+    "intro": "Bài này con học cách dùng phần mềm soạn thảo văn bản (Microsoft Word) để định dạng kí tự, định dạng đoạn văn, định dạng trang và in văn bản, giúp văn bản rõ ràng, đẹp mắt, dễ đọc.",
+    "sections": [
+     {
+      "heading": "1. Phần mềm soạn thảo và các thành phần của văn bản",
+      "content": "Phần mềm soạn thảo văn bản (ví dụ Microsoft Word) giúp gõ, sửa, trình bày, lưu và in văn bản.\nVăn bản gồm các thành phần: kí tự, từ, câu, đoạn văn, trang.\n- Kí tự: chữ cái, chữ số, dấu câu, kí hiệu...\n- Đoạn văn: gồm một hoặc nhiều câu, kết thúc khi nhấn phím Enter.\n- Trang: phần văn bản trên một trang giấy khi in.\nĐịnh dạng văn bản là thay đổi kiểu dáng, cách bố trí của kí tự, đoạn văn, trang để văn bản rõ ràng, đẹp, nhấn mạnh được ý quan trọng.\nNguyên tắc: muốn định dạng phần nào thì chọn (bôi đen) phần đó trước, rồi mới dùng lệnh.",
+      "examples": [
+       "Muốn tô đậm tiêu đề \"KẾ HOẠCH DÃ NGOẠI\", con kéo chuột bôi đen tiêu đề, rồi nháy nút B."
+      ]
+     },
+     {
+      "heading": "2. Định dạng kí tự",
+      "content": "Các lệnh nằm ở nhóm Font trên dải lệnh Home:\n- Phông chữ (Font): kiểu chữ như Times New Roman, Arial...\n- Cỡ chữ (Font Size): số càng lớn, chữ càng to (vd 12, 14, 20).\n- Kiểu chữ: B – đậm (Ctrl+B), I – nghiêng (Ctrl+I), U – gạch chân (Ctrl+U).\n- Màu chữ (Font Color): nút chữ A có vạch màu bên dưới.\nCó thể kết hợp nhiều kiểu: vừa đậm vừa nghiêng.",
+      "examples": [
+       "Tiêu đề bài báo tường: phông Arial, cỡ 20, đậm, màu đỏ. Nội dung: Times New Roman, cỡ 14, màu đen."
+      ]
+     },
+     {
+      "heading": "3. Định dạng đoạn văn",
+      "content": "Các lệnh ở nhóm Paragraph trên dải lệnh Home:\n- Căn lề: căn trái (Ctrl+L), căn giữa (Ctrl+E), căn phải (Ctrl+R), căn đều hai bên (Ctrl+J).\n- Thụt lề đoạn văn: tăng/giảm khoảng cách từ đoạn văn tới lề trang; thụt lề dòng đầu tiên.\n- Khoảng cách giữa các dòng trong đoạn (Line Spacing) và khoảng cách giữa các đoạn.\nĐể định dạng một đoạn văn, chỉ cần đặt con trỏ soạn thảo vào trong đoạn đó (không cần bôi đen cả đoạn).",
+      "examples": [
+       "Tiêu đề thường căn giữa; phần chữ kí \"Người viết\" ở cuối thư thường căn phải; nội dung chính thường căn đều hai bên cho thẳng hai mép."
+      ]
+     },
+     {
+      "heading": "4. Định dạng trang và in văn bản",
+      "content": "Các lệnh ở dải lệnh Layout (ở một số phiên bản Word cũ gọi là Page Layout), nhóm Page Setup:\n- Hướng trang (Orientation): Portrait – trang đứng (dọc); Landscape – trang nằm ngang.\n- Lề trang (Margins): khoảng cách từ mép giấy tới phần chữ (lề trên, dưới, trái, phải).\n- Khổ giấy (Size): thường dùng khổ A4.\nIn văn bản: chọn File -> Print (hoặc nhấn Ctrl+P), chọn máy in, số bản in, trang cần in rồi nháy Print.\nNên xem trước văn bản khi in (phần xem trước bên phải cửa sổ Print) để kiểm tra bố cục.",
+      "examples": [
+       "Làm bảng thời khoá biểu có nhiều cột, con chọn hướng trang Landscape để trang nằm ngang, đủ chỗ cho các cột."
+      ]
+     }
+    ],
+    "memorize": [
+     "Văn bản gồm: kí tự, từ, câu, đoạn văn, trang; đoạn văn kết thúc khi nhấn Enter.",
+     "Muốn định dạng phần nào thì chọn phần đó trước.",
+     "Định dạng kí tự (Home – Font): phông, cỡ, kiểu chữ, màu chữ. Ctrl+B đậm, Ctrl+I nghiêng, Ctrl+U gạch chân.",
+     "Định dạng đoạn (Home – Paragraph): căn lề, thụt lề, khoảng cách dòng.",
+     "Căn lề: Ctrl+L trái, Ctrl+E giữa, Ctrl+R phải, Ctrl+J đều hai bên.",
+     "Định dạng trang (Layout): hướng trang (Portrait đứng, Landscape ngang), lề trang, khổ giấy.",
+     "In văn bản: File -> Print hoặc Ctrl+P."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t3-q1",
+     "q": "Trong phần mềm soạn thảo, một đoạn văn kết thúc khi con:",
+     "options": [
+      "Gõ dấu chấm",
+      "Nhấn phím Enter",
+      "Nhấn phím cách (Space)",
+      "Chữ chạy hết một dòng"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Dấu hiệu để máy tính biết đoạn văn đã hết.\nDấu hiệu nhận biết: khi gõ hết dòng, chữ tự xuống dòng nhưng vẫn thuộc cùng đoạn.\nCách nghĩ: muốn bắt đầu một đoạn mới, con phải chủ động nhấn phím nào?\nTự kiểm tra: một đoạn văn có thể có nhiều dấu chấm (nhiều câu) mà vẫn là một đoạn."
+    },
+    {
+     "id": "t3-q2",
+     "q": "Nút lệnh B trong nhóm Font dùng để:",
+     "options": [
+      "Làm chữ nghiêng",
+      "Gạch chân chữ",
+      "Làm chữ đậm",
+      "Đổi màu chữ"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tác dụng của nút B.\nDấu hiệu nhận biết: B là chữ đầu của từ tiếng Anh \"Bold\".\nCách nghĩ: ba nút B, I, U đứng cạnh nhau: I là Italic (nghiêng), U là Underline (gạch chân). Vậy B làm gì?\nTự kiểm tra: đổi màu chữ dùng nút chữ A có vạch màu bên dưới."
+    },
+    {
+     "id": "t3-q3",
+     "q": "Tổ hợp phím Ctrl+I dùng để:",
+     "options": [
+      "Làm chữ nghiêng",
+      "Làm chữ đậm",
+      "In văn bản",
+      "Căn giữa đoạn văn"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tác dụng của phím tắt Ctrl+I.\nDấu hiệu nhận biết: phím tắt định dạng chữ thường lấy chữ cái đầu của tên tiếng Anh.\nCách nghĩ: I là chữ đầu của từ nào trong ba từ Bold, Italic, Underline?\nTự kiểm tra: lệnh in văn bản là Ctrl+P (Print)."
+    },
+    {
+     "id": "t3-q4",
+     "q": "Muốn định dạng một cụm từ trong văn bản (ví dụ tô màu đỏ), việc đầu tiên con cần làm là:",
+     "options": [
+      "Nhấn Enter",
+      "Lưu văn bản",
+      "Mở dải lệnh Layout",
+      "Chọn (bôi đen) cụm từ đó"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Bước đầu tiên khi định dạng kí tự.\nDấu hiệu nhận biết: máy tính cần biết con muốn đổi phần chữ nào.\nCách nghĩ: nếu con nháy nút màu đỏ ngay, máy làm sao biết phải tô màu chữ nào? Con chỉ cho máy bằng cách nào?\nTự kiểm tra: nhấn Enter sẽ tạo đoạn mới, không giúp chỉ ra phần chữ cần định dạng."
+    },
+    {
+     "id": "t3-q5",
+     "q": "Các lệnh định dạng kí tự (phông chữ, cỡ chữ, màu chữ) nằm ở nhóm nào trên dải lệnh Home?",
+     "options": [
+      "Paragraph",
+      "Font",
+      "Styles",
+      "Editing"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên nhóm lệnh chứa các lệnh định dạng chữ.\nDấu hiệu nhận biết: \"phông chữ\" trong tiếng Việt được mượn từ một từ tiếng Anh.\nCách nghĩ: \"phông\" đọc gần giống từ tiếng Anh nào trong các lựa chọn?\nTự kiểm tra: Paragraph nghĩa là đoạn văn – nhóm đó dành cho định dạng đoạn."
+    },
+    {
+     "id": "t3-q6",
+     "q": "Lệnh căn giữa đoạn văn có phím tắt là:",
+     "options": [
+      "Ctrl+L",
+      "Ctrl+R",
+      "Ctrl+E",
+      "Ctrl+J"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím tắt căn giữa.\nDấu hiệu nhận biết: bốn phím tắt căn lề đều là Ctrl + một chữ cái.\nCách nghĩ: L là Left (trái), R là Right (phải), J là Justify (đều hai bên). Căn giữa (Center) thì dùng chữ cái nào còn lại?\nTự kiểm tra: Ctrl+L đưa chữ sát lề trái, không phải ra giữa."
+    },
+    {
+     "id": "t3-q7",
+     "q": "Tiêu đề \"ĐƠN XIN NGHỈ HỌC\" ở đầu lá đơn thường được căn lề như thế nào?",
+     "options": [
+      "Căn trái",
+      "Căn phải",
+      "Căn đều hai bên",
+      "Căn giữa"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách căn lề phù hợp cho tiêu đề.\nDấu hiệu nhận biết: tiêu đề cần nổi bật, cân đối trên trang.\nCách nghĩ: nhớ lại các tờ đơn, bài báo con từng thấy: tiêu đề thường nằm ở vị trí nào của dòng?\nTự kiểm tra: căn đều hai bên dùng cho đoạn văn nhiều dòng, tiêu đề ngắn một dòng không cần."
+    },
+    {
+     "id": "t3-q8",
+     "q": "Muốn định dạng (căn lề) cho một đoạn văn, con chỉ cần:",
+     "options": [
+      "Đặt con trỏ soạn thảo vào trong đoạn văn đó rồi chọn lệnh",
+      "Bôi đen cả văn bản",
+      "Xoá đoạn văn rồi gõ lại",
+      "Chọn dải lệnh Insert"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách chọn đoạn văn khi định dạng đoạn.\nDấu hiệu nhận biết: lệnh căn lề luôn tác động lên cả một đoạn văn, không tác động lên từng chữ riêng lẻ.\nCách nghĩ: định dạng kí tự cần bôi đen đúng phần chữ. Còn với đoạn văn, máy cần biết điều gì để định dạng đúng đoạn con muốn?\nTự kiểm tra: bôi đen cả văn bản sẽ làm thay đổi mọi đoạn, không riêng đoạn con muốn."
+    },
+    {
+     "id": "t3-q9",
+     "q": "Hướng trang Landscape là:",
+     "options": [
+      "Trang đứng (dọc)",
+      "Trang nằm ngang",
+      "Trang có lề rộng",
+      "Trang khổ A5"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Ý nghĩa của Landscape.\nDấu hiệu nhận biết: \"landscape\" trong tiếng Anh là tranh phong cảnh – thường là bức tranh rộng chiều ngang.\nCách nghĩ: Portrait (chân dung) là ảnh người, thường đứng dọc. Landscape thì ngược lại thế nào?\nTự kiểm tra: khổ giấy (A4, A5) chọn ở lệnh Size, không phải Orientation."
+    },
+    {
+     "id": "t3-q10",
+     "q": "Các lệnh hướng trang, lề trang, khổ giấy nằm ở dải lệnh nào?",
+     "options": [
+      "Home",
+      "Insert",
+      "Layout",
+      "View"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Dải lệnh chứa các lệnh định dạng trang.\nDấu hiệu nhận biết: các lệnh này quyết định bố cục (cách bày) của cả trang giấy.\nCách nghĩ: trong các dải lệnh, dải nào có tên tiếng Anh mang nghĩa \"bố cục, cách bày trang\"?\nTự kiểm tra: Insert dùng để chèn thêm (ảnh, bảng...), không dùng chỉnh hướng trang."
+    },
+    {
+     "id": "t3-q11",
+     "q": "Lề trang (Margins) là:",
+     "options": [
+      "Khoảng cách từ mép giấy tới phần chữ",
+      "Khoảng cách giữa hai chữ",
+      "Độ to của chữ",
+      "Màu nền của trang"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Khái niệm lề trang.\nDấu hiệu nhận biết: khi viết vở, con vẫn chừa một khoảng trống ở mép giấy.\nCách nghĩ: khoảng trống mà con chừa ra trong vở nằm ở đâu, giữa cái gì và cái gì?\nTự kiểm tra: độ to của chữ là cỡ chữ, thuộc định dạng kí tự."
+    },
+    {
+     "id": "t3-q12",
+     "q": "Để in văn bản, con có thể nhấn tổ hợp phím:",
+     "options": [
+      "Ctrl+S",
+      "Ctrl+B",
+      "Ctrl+O",
+      "Ctrl+P"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím tắt mở lệnh in.\nDấu hiệu nhận biết: \"in\" trong tiếng Anh là \"Print\".\nCách nghĩ: phím tắt thường dùng chữ cái đầu của tên lệnh tiếng Anh. Chữ đầu của Print là gì?\nTự kiểm tra: Ctrl+S là lưu (Save), không phải in."
+    },
+    {
+     "id": "t3-q13",
+     "q": "Bạn Nam muốn chữ trong tiêu đề to hơn. Nam cần thay đổi:",
+     "options": [
+      "Phông chữ",
+      "Cỡ chữ",
+      "Hướng trang",
+      "Lề trang"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thuộc tính quyết định độ to nhỏ của chữ.\nDấu hiệu nhận biết: muốn chữ \"to hơn\" là thay đổi kích thước.\nCách nghĩ: trong nhóm Font, ô nào có các con số như 12, 14, 20? Số càng lớn thì chữ thế nào?\nTự kiểm tra: phông chữ đổi kiểu dáng nét chữ chứ không làm chữ to lên."
+    },
+    {
+     "id": "t3-q14",
+     "q": "Đoạn văn được căn đều hai bên (Justify) có đặc điểm:",
+     "options": [
+      "Chỉ thẳng hàng ở mép trái",
+      "Chỉ thẳng hàng ở mép phải",
+      "Thẳng hàng ở cả mép trái và mép phải",
+      "Các dòng nằm ở giữa trang, hai bên lệch nhau"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hình dạng của đoạn văn căn đều hai bên.\nDấu hiệu nhận biết: \"đều hai bên\" – để ý chữ \"hai bên\".\nCách nghĩ: con hình dung trang sách giáo khoa: mép chữ bên trái và bên phải trông như thế nào?\nTự kiểm tra: đoạn chỉ thẳng ở mép trái là kiểu căn trái."
+    },
+    {
+     "id": "t3-q15",
+     "q": "Bạn Hoa muốn in thời khoá biểu có rất nhiều cột cho vừa một trang. Hoa nên chọn hướng trang:",
+     "options": [
+      "Landscape (nằm ngang)",
+      "Portrait (đứng)",
+      "Lề trang thật rộng",
+      "Cỡ chữ 72"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hướng trang phù hợp cho bảng có nhiều cột.\nDấu hiệu nhận biết: nhiều cột -> bảng rất rộng theo chiều ngang.\nCách nghĩ: trang giấy đặt theo hướng nào thì chiều ngang dài hơn?\nTự kiểm tra: lề trang rộng làm phần chữ hẹp lại – càng khó vừa."
+    },
+    {
+     "id": "t3-q16",
+     "q": "Định dạng văn bản nhằm mục đích:",
+     "options": [
+      "Làm văn bản có nhiều lỗi chính tả hơn",
+      "Làm văn bản rõ ràng, đẹp, dễ đọc và nhấn mạnh ý quan trọng",
+      "Xoá bớt nội dung văn bản",
+      "Làm tệp văn bản không mở được"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lợi ích của việc định dạng.\nDấu hiệu nhận biết: định dạng thay đổi kiểu dáng, cách bố trí, không thay đổi nội dung.\nCách nghĩ: so sánh một trang toàn chữ giống nhau với một trang có tiêu đề đậm, căn giữa – trang nào dễ đọc hơn?\nTự kiểm tra: định dạng không xoá nội dung."
+    },
+    {
+     "id": "t3-q17",
+     "q": "Để chữ vừa đậm vừa nghiêng, sau khi chọn phần chữ, con làm thế nào?",
+     "options": [
+      "Chỉ nháy nút U",
+      "Nháy nút B, sau đó nháy nút B một lần nữa",
+      "Đổi phông chữ sang Arial",
+      "Nháy nút B rồi nháy nút I"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách kết hợp hai kiểu chữ.\nDấu hiệu nhận biết: các kiểu chữ có thể dùng cùng lúc.\nCách nghĩ: nút nào làm đậm, nút nào làm nghiêng? Con cần bật những nút nào?\nTự kiểm tra: nháy một nút hai lần thì kiểu chữ đó bật lên rồi lại tắt đi."
+    },
+    {
+     "id": "t3-q18",
+     "q": "Phần chữ kí \"Người viết đơn\" ở cuối lá đơn thường được căn:",
+     "options": [
+      "Trái",
+      "Giữa trang",
+      "Phải",
+      "Đều hai bên"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách căn lề cho phần chữ kí cuối đơn, thư.\nDấu hiệu nhận biết: phần chữ kí thường nằm ở cuối, lệch về một phía của trang.\nCách nghĩ: nhớ lại hình một lá đơn: dòng \"Em xin chân thành cảm ơn\" rồi chữ kí nằm ở góc nào?\nTự kiểm tra: căn đều hai bên dùng cho đoạn nhiều dòng, không dùng cho một dòng chữ kí."
+    },
+    {
+     "id": "t3-q19",
+     "q": "Lệnh thụt lề dòng đầu tiên của đoạn văn thuộc loại định dạng nào?",
+     "options": [
+      "Định dạng đoạn văn",
+      "Định dạng kí tự",
+      "Định dạng trang",
+      "In văn bản"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Xếp lệnh thụt lề dòng đầu vào đúng nhóm định dạng.\nDấu hiệu nhận biết: lệnh tác động lên \"dòng đầu tiên của đoạn văn\".\nCách nghĩ: lệnh này làm thay đổi nét chữ, hay thay đổi cách bố trí cả đoạn, hay thay đổi cả trang giấy?\nTự kiểm tra: định dạng kí tự chỉ đổi phông, cỡ, kiểu, màu của chữ."
+    },
+    {
+     "id": "t3-q20",
+     "q": "Khổ giấy thường dùng khi in văn bản ở trường học và văn phòng là:",
+     "options": [
+      "A1",
+      "A4",
+      "A0",
+      "A10"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên khổ giấy phổ biến nhất.\nDấu hiệu nhận biết: đó là cỡ giấy in bài kiểm tra, giấy photo con thường gặp.\nCách nghĩ: số càng nhỏ thì tờ giấy càng to (A0 rất to như tấm bản đồ). Tờ giấy photo cỡ vừa cầm tay là khổ nào?\nTự kiểm tra: A0, A1 to bằng tấm áp phích – không phải giấy in bài thông thường."
+    },
+    {
+     "id": "t3-q21",
+     "q": "Lệnh Line Spacing trong nhóm Paragraph dùng để:",
+     "options": [
+      "Đổi màu chữ",
+      "Đổi hướng trang",
+      "Thay đổi khoảng cách giữa các dòng",
+      "Chèn hình ảnh"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tác dụng của Line Spacing.\nDấu hiệu nhận biết: \"line\" là dòng, \"spacing\" là khoảng cách.\nCách nghĩ: ghép nghĩa hai từ lại, lệnh này điều chỉnh khoảng cách giữa cái gì?\nTự kiểm tra: lệnh nằm trong nhóm Paragraph nên tác động tới đoạn văn, không phải đổi màu chữ."
+    },
+    {
+     "id": "t3-q22",
+     "q": "Bạn Minh bôi đen một từ rồi nhấn Ctrl+U. Từ đó sẽ:",
+     "options": [
+      "Được tô đậm",
+      "Bị xoá",
+      "Được in ra máy in",
+      "Được gạch chân"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Kết quả của phím tắt Ctrl+U.\nDấu hiệu nhận biết: U là chữ đầu của một từ tiếng Anh chỉ kiểu chữ.\nCách nghĩ: Underline – \"under\" là bên dưới, \"line\" là đường kẻ. Vậy chữ sẽ có thêm gì?\nTự kiểm tra: tô đậm là Ctrl+B."
+    },
+    {
+     "id": "t3-q23",
+     "q": "Trước khi in, vì sao nên xem trước văn bản (Print Preview)?",
+     "options": [
+      "Để kiểm tra bố cục, tránh in sai, lãng phí giấy",
+      "Để văn bản tự sửa lỗi chính tả",
+      "Để máy in chạy nhanh hơn",
+      "Để đổi phông chữ tự động"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lợi ích của việc xem trước khi in.\nDấu hiệu nhận biết: \"preview\" là xem trước – nhìn thấy trang sẽ in ra như thế nào.\nCách nghĩ: nếu in xong mới phát hiện bảng bị tràn sang trang khác thì sao? Xem trước giúp gì?\nTự kiểm tra: xem trước không làm máy in nhanh hơn."
+    },
+    {
+     "id": "t3-q24",
+     "q": "Thao tác nào là định dạng kí tự?",
+     "options": [
+      "Căn giữa đoạn văn",
+      "Đổi phông chữ sang Arial",
+      "Đặt lề trái 2 cm",
+      "Chọn hướng trang nằm ngang"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Phân loại thao tác thuộc định dạng kí tự.\nDấu hiệu nhận biết: định dạng kí tự làm thay đổi chính nét chữ: phông, cỡ, kiểu, màu.\nCách nghĩ: với mỗi thao tác, con tự hỏi: nó đổi hình dạng chữ, hay đổi vị trí đoạn văn, hay đổi trang giấy?\nTự kiểm tra: hướng trang là thuộc tính của cả trang giấy."
+    },
+    {
+     "id": "t3-q25",
+     "q": "Thao tác nào là định dạng trang?",
+     "options": [
+      "Tô màu xanh cho tiêu đề",
+      "Gạch chân một từ",
+      "Thay đổi lề trang",
+      "Căn phải đoạn văn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phân loại thao tác thuộc định dạng trang.\nDấu hiệu nhận biết: định dạng trang áp dụng cho cả trang giấy: hướng trang, lề trang, khổ giấy.\nCách nghĩ: thao tác nào không đổi chữ, không đổi riêng một đoạn, mà đổi khung của cả trang?\nTự kiểm tra: căn phải tác động lên một đoạn văn – đó là định dạng đoạn."
+    },
+    {
+     "id": "t3-q26",
+     "q": "Bạn Lan gõ xong bài văn, chữ rất nhỏ khó đọc. Lan bôi đen toàn bộ văn bản bằng tổ hợp phím nào để đổi cỡ chữ cho tất cả?",
+     "options": [
+      "Ctrl+P",
+      "Ctrl+E",
+      "Ctrl+I",
+      "Ctrl+A"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím tắt chọn toàn bộ văn bản.\nDấu hiệu nhận biết: \"toàn bộ\" trong tiếng Anh là \"All\".\nCách nghĩ: phím tắt thường lấy chữ cái đầu của từ tiếng Anh. Chữ đầu của All là gì?\nTự kiểm tra: Ctrl+E là căn giữa, không chọn được văn bản."
+    },
+    {
+     "id": "t3-q27",
+     "q": "Trong hộp thoại Print, ô Copies dùng để:",
+     "options": [
+      "Chọn số bản in",
+      "Chọn màu chữ",
+      "Chọn hướng trang",
+      "Đặt tên tệp"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Ý nghĩa của ô Copies khi in.\nDấu hiệu nhận biết: \"copy\" nghĩa là bản sao.\nCách nghĩ: khi in cho cả nhóm 5 bạn mỗi bạn một tờ, con cần nhập con số 5 vào đâu?\nTự kiểm tra: đặt tên tệp là việc của lệnh lưu, không nằm trong hộp thoại in."
+    },
+    {
+     "id": "t3-q28",
+     "q": "Bạn Tùng muốn tên bài thơ nổi bật: chữ to, đậm, màu xanh, nằm giữa dòng. Tùng cần dùng những loại định dạng nào?",
+     "options": [
+      "Chỉ định dạng trang",
+      "Định dạng kí tự và định dạng đoạn văn",
+      "Chỉ định dạng đoạn văn",
+      "Định dạng trang và in văn bản"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Phân loại các yêu cầu của Tùng vào các loại định dạng.\nDấu hiệu nhận biết: có bốn yêu cầu: chữ to, đậm, màu xanh, nằm giữa dòng.\nCách nghĩ: lần lượt xét từng yêu cầu: đổi nét chữ (kí tự) hay đổi vị trí đoạn (đoạn văn) hay đổi cả trang? Gom lại có mấy loại?\nTự kiểm tra: đếm lại xem cả bốn yêu cầu đã được xếp vào một loại chưa, có yêu cầu nào bị bỏ sót không."
+    },
+    {
+     "id": "t3-q29",
+     "q": "Lệnh tăng thụt lề (Increase Indent) làm cho đoạn văn:",
+     "options": [
+      "Chữ to hơn",
+      "Chuyển sang trang mới",
+      "Lùi vào xa lề trái hơn",
+      "Có màu khác"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tác dụng của tăng thụt lề.\nDấu hiệu nhận biết: \"thụt\" nghĩa là lùi vào.\nCách nghĩ: khi viết vở, đầu đoạn văn con viết lùi vào một chút so với lề. Tăng thụt lề thì đoạn văn lùi thêm hay bớt?\nTự kiểm tra: lệnh nằm ở nhóm Paragraph nên không làm thay đổi cỡ chữ."
+    },
+    {
+     "id": "t3-q30",
+     "q": "Sau khi định dạng xong, Mai nhấn Ctrl+S. Việc này giúp:",
+     "options": [
+      "In văn bản ra giấy",
+      "Xoá định dạng vừa làm",
+      "Căn giữa toàn bộ văn bản",
+      "Lưu lại văn bản cùng các định dạng đã làm"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tác dụng của Ctrl+S.\nDấu hiệu nhận biết: S là chữ đầu của từ tiếng Anh \"Save\".\nCách nghĩ: \"Save\" nghĩa là gì? Sau khi làm xong, vì sao con cần thao tác này trước khi tắt máy?\nTự kiểm tra: in văn bản dùng Ctrl+P."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Bài 12. Trình bày thông tin ở dạng bảng",
+   "theory": {
+    "intro": "Bài này con học vì sao nên trình bày thông tin ở dạng bảng, cách tạo bảng trong phần mềm soạn thảo, cách nhập dữ liệu, chèn – xoá hàng và cột, gộp – tách ô và điều chỉnh kích thước bảng.",
+    "sections": [
+     {
+      "heading": "1. Ưu điểm của trình bày thông tin dạng bảng",
+      "content": "Bảng gồm các hàng (dòng) nằm ngang và các cột nằm dọc. Chỗ giao nhau của một hàng và một cột gọi là ô.\nTrình bày thông tin dạng bảng giúp:\n- Thông tin ngắn gọn, rõ ràng, dễ đọc.\n- Dễ so sánh, đối chiếu, tìm kiếm thông tin.\n- Dễ theo dõi, tổng hợp số liệu.\nVí dụ dùng bảng: thời khoá biểu, bảng điểm, danh sách lớp, bảng chi tiêu.\nSố ô của bảng = số hàng × số cột.",
+      "examples": [
+       "Thời khoá biểu: mỗi cột là một ngày trong tuần, mỗi hàng là một tiết -> nhìn vào ô giao nhau là biết tiết đó học môn gì.",
+       "Bảng có 4 hàng và 5 cột thì có 4 × 5 = 20 ô."
+      ]
+     },
+     {
+      "heading": "2. Tạo bảng",
+      "content": "Cách 1: Chọn dải lệnh Insert -> nháy Table -> kéo thả chuột trên lưới ô vuông để chọn số cột và số hàng -> nháy chuột để tạo bảng.\nCách 2: Insert -> Table -> Insert Table... -> nhập số cột (Number of columns) và số hàng (Number of rows) -> OK.\nLưu ý: trên lưới ô, kích thước hiển thị dạng \"số cột x số hàng\", ví dụ 3x4 Table là 3 cột, 4 hàng.\nNhập dữ liệu: nháy chuột vào ô rồi gõ. Di chuyển sang ô kế tiếp bằng phím Tab, quay lại ô trước bằng Shift+Tab, hoặc dùng các phím mũi tên.",
+      "examples": [
+       "Tạo bảng danh sách tổ 1 gồm 3 cột (STT, Họ tên, Ngày sinh) và 6 hàng (1 hàng tiêu đề + 5 bạn): chọn Insert -> Table, kéo chọn 3x6."
+      ]
+     },
+     {
+      "heading": "3. Chèn, xoá hàng và cột",
+      "content": "Khi con trỏ ở trong bảng, xuất hiện dải lệnh Layout của bảng (Table Tools).\nChèn:\n- Insert Above: chèn hàng phía trên hàng đang chọn.\n- Insert Below: chèn hàng phía dưới.\n- Insert Left: chèn cột bên trái.\n- Insert Right: chèn cột bên phải.\nXoá: nháy Delete rồi chọn:\n- Delete Cells (xoá ô), Delete Columns (xoá cột), Delete Rows (xoá hàng), Delete Table (xoá cả bảng).\nMẹo: đặt con trỏ ở ô cuối cùng của bảng rồi nhấn Tab sẽ tự thêm một hàng mới ở cuối.",
+      "examples": [
+       "Lớp có thêm bạn mới, con đặt con trỏ ở hàng cuối danh sách rồi chọn Insert Below để có thêm một hàng trống."
+      ]
+     },
+     {
+      "heading": "4. Gộp ô, tách ô và điều chỉnh kích thước",
+      "content": "- Gộp ô (Merge Cells): chọn nhiều ô liền nhau -> Layout -> Merge Cells -> các ô thành một ô. Hay dùng cho dòng tiêu đề trải dài nhiều cột.\n- Tách ô (Split Cells): chọn một ô -> Layout -> Split Cells -> nhập số cột, số hàng muốn tách -> OK.\n- Thay đổi độ rộng cột, độ cao hàng: đưa con trỏ chuột vào đường biên của cột (hàng) cho đến khi con trỏ có dạng mũi tên hai chiều rồi kéo thả.\n- Có thể định dạng chữ trong bảng như văn bản bình thường (đậm, căn giữa...).",
+      "examples": [
+       "Bảng điểm có tiêu đề \"Điểm học kì 2\" nằm trên ba cột Toán, Văn, Anh: chọn ba ô ở hàng trên cùng rồi Merge Cells."
+      ]
+     }
+    ],
+    "memorize": [
+     "Bảng gồm hàng (ngang), cột (dọc); giao của hàng và cột là ô. Số ô = số hàng × số cột.",
+     "Bảng giúp thông tin ngắn gọn, dễ so sánh, dễ theo dõi.",
+     "Tạo bảng: Insert -> Table, kéo chọn số cột × số hàng (hoặc Insert Table...).",
+     "Di chuyển giữa các ô: Tab (ô sau), Shift+Tab (ô trước), phím mũi tên.",
+     "Chèn hàng: Insert Above/Below; chèn cột: Insert Left/Right; xoá: Delete (Rows, Columns, Table).",
+     "Gộp ô: Merge Cells; tách ô: Split Cells.",
+     "Đổi độ rộng cột: kéo thả đường biên của cột."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t4-q1",
+     "q": "Trong một bảng, phần giao nhau giữa một hàng và một cột được gọi là:",
+     "options": [
+      "Ô",
+      "Trang",
+      "Đoạn văn",
+      "Đường biên"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên gọi chỗ hàng và cột gặp nhau.\nDấu hiệu nhận biết: trong thời khoá biểu, mỗi môn học được ghi vào một chỗ nhỏ.\nCách nghĩ: con ghi tên môn học vào đâu trong thời khoá biểu? Chỗ đó gọi là gì?\nTự kiểm tra: đường biên là các nét kẻ bao quanh, không phải chỗ để ghi chữ."
+    },
+    {
+     "id": "t4-q2",
+     "q": "Một bảng có 5 hàng và 4 cột thì có bao nhiêu ô?",
+     "options": [
+      "9 ô",
+      "54 ô",
+      "20 ô",
+      "16 ô"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tổng số ô trong bảng.\nDấu hiệu nhận biết: mỗi hàng có số ô bằng số cột.\nCách nghĩ: mỗi hàng có mấy ô? Có mấy hàng như thế? Vậy con dùng phép cộng hay phép nhân?\nTự kiểm tra: cộng số hàng với số cột là nhầm phép tính."
+    },
+    {
+     "id": "t4-q3",
+     "q": "Lệnh tạo bảng nằm ở dải lệnh nào?",
+     "options": [
+      "Home",
+      "Insert",
+      "View",
+      "File"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Dải lệnh chứa lệnh Table.\nDấu hiệu nhận biết: tạo bảng là chèn thêm một đối tượng mới vào văn bản.\nCách nghĩ: \"chèn\" trong tiếng Anh là từ nào? Dải lệnh nào mang tên đó?\nTự kiểm tra: dải File dùng để mở, lưu, in tệp."
+    },
+    {
+     "id": "t4-q4",
+     "q": "Ưu điểm của việc trình bày thông tin ở dạng bảng là:",
+     "options": [
+      "Thông tin dài dòng hơn",
+      "Không thể sửa được",
+      "Chỉ dùng được cho số, không dùng được cho chữ",
+      "Ngắn gọn, dễ so sánh, dễ theo dõi"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lợi ích của bảng.\nDấu hiệu nhận biết: nghĩ tới thời khoá biểu, bảng điểm – vì sao người ta làm dạng bảng?\nCách nghĩ: so sánh việc đọc một đoạn văn kể điểm của 40 bạn với việc nhìn vào bảng điểm. Cách nào nhanh hơn?\nTự kiểm tra: bảng danh sách lớp có cột họ tên – bảng vẫn chứa chữ bình thường."
+    },
+    {
+     "id": "t4-q5",
+     "q": "Khi tạo bảng bằng cách kéo chuột trên lưới, dòng chữ \"4x3 Table\" nghĩa là bảng có:",
+     "options": [
+      "4 cột và 3 hàng",
+      "4 hàng và 3 cột",
+      "4 ô và 3 trang",
+      "43 ô"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Cách đọc kích thước bảng trên lưới.\nDấu hiệu nhận biết: Word ghi kích thước theo thứ tự \"số cột x số hàng\".\nCách nghĩ: số đứng trước chỉ cái gì? Số đứng sau chỉ cái gì?\nTự kiểm tra: kí hiệu \"x\" ở đây là \"nhân\", không ghép hai số thành 43."
+    },
+    {
+     "id": "t4-q6",
+     "q": "Đang nhập dữ liệu ở một ô, muốn chuyển sang ô kế tiếp bên phải, con nhấn phím:",
+     "options": [
+      "Enter",
+      "Delete",
+      "Tab",
+      "Esc"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím di chuyển sang ô sau trong bảng.\nDấu hiệu nhận biết: trong ô bảng, nhấn Enter sẽ xuống dòng ngay trong ô đó.\nCách nghĩ: phím nào nằm ở bên trái bàn phím, trên phím Caps Lock, thường dùng để \"nhảy\" sang ô tiếp theo?\nTự kiểm tra: Delete là phím xoá."
+    },
+    {
+     "id": "t4-q7",
+     "q": "Muốn quay lại ô đứng trước trong bảng, con nhấn:",
+     "options": [
+      "Ctrl+Tab",
+      "Shift+Tab",
+      "Alt+Enter",
+      "Ctrl+P"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím tắt lùi về ô trước.\nDấu hiệu nhận biết: Tab đi tới ô sau; giữ thêm một phím khác thì đi ngược lại.\nCách nghĩ: phím nào thường đi kèm để \"đổi chiều\" (như gõ chữ hoa)?\nTự kiểm tra: Ctrl+P là lệnh in."
+    },
+    {
+     "id": "t4-q8",
+     "q": "Lệnh Insert Below (trong dải Layout của bảng) dùng để:",
+     "options": [
+      "Chèn cột bên trái",
+      "Xoá hàng",
+      "Gộp ô",
+      "Chèn một hàng phía dưới hàng đang chọn"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tác dụng của Insert Below.\nDấu hiệu nhận biết: \"Insert\" là chèn, \"Below\" là bên dưới.\nCách nghĩ: thứ gì có thể được chèn vào \"bên dưới\" trong bảng: hàng hay cột?\nTự kiểm tra: lệnh gộp ô có tên là Merge Cells."
+    },
+    {
+     "id": "t4-q9",
+     "q": "Muốn chèn thêm một cột vào bên phải cột đang chọn, con dùng lệnh:",
+     "options": [
+      "Insert Right",
+      "Insert Above",
+      "Insert Left",
+      "Delete Columns"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Lệnh chèn cột bên phải.\nDấu hiệu nhận biết: Above/Below là trên/dưới, Left/Right là trái/phải.\nCách nghĩ: cột được chèn sang hai bên trái – phải. \"Phải\" trong tiếng Anh là từ nào?\nTự kiểm tra: Delete là xoá, không phải chèn."
+    },
+    {
+     "id": "t4-q10",
+     "q": "Lệnh Merge Cells dùng để:",
+     "options": [
+      "Tách một ô thành nhiều ô",
+      "Gộp nhiều ô liền nhau thành một ô",
+      "Xoá cả bảng",
+      "Thêm một hàng mới"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tác dụng của Merge Cells.\nDấu hiệu nhận biết: \"merge\" nghĩa là hợp nhất, nhập lại.\nCách nghĩ: nếu các ô được \"nhập lại\" thì số ô nhiều lên hay ít đi?\nTự kiểm tra: tách ô có tên là Split Cells."
+    },
+    {
+     "id": "t4-q11",
+     "q": "Bảng điểm có dòng tiêu đề \"Điểm học kì 2\" cần trải dài phía trên ba cột Toán, Văn, Anh. Con làm thế nào?",
+     "options": [
+      "Chọn ba ô ở hàng trên rồi dùng Split Cells",
+      "Xoá ba cột Toán, Văn, Anh",
+      "Chọn ba ô ở hàng trên rồi dùng Merge Cells",
+      "Đổi hướng trang sang nằm ngang"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách làm một ô tiêu đề rộng bằng ba cột.\nDấu hiệu nhận biết: \"trải dài phía trên ba cột\" -> cần một ô to thay cho ba ô nhỏ.\nCách nghĩ: con cần biến ba ô thành một ô. Lệnh nào nhập các ô lại? Lệnh nào chia ô ra?\nTự kiểm tra: xoá cột thì mất luôn dữ liệu Toán, Văn, Anh."
+    },
+    {
+     "id": "t4-q12",
+     "q": "Muốn xoá một hàng trong bảng, sau khi đặt con trỏ vào hàng đó, con chọn Delete rồi chọn:",
+     "options": [
+      "Delete Columns",
+      "Delete Table",
+      "Delete Cells",
+      "Delete Rows"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Lệnh xoá hàng.\nDấu hiệu nhận biết: \"hàng\" trong tiếng Anh là \"row\", \"cột\" là \"column\".\nCách nghĩ: con cần xoá hàng – chọn lệnh có từ chỉ hàng.\nTự kiểm tra: Delete Table xoá cả bảng – mất hết mọi hàng."
+    },
+    {
+     "id": "t4-q13",
+     "q": "Muốn làm cột \"Họ và tên\" rộng hơn, con làm thế nào?",
+     "options": [
+      "Đưa chuột vào đường biên của cột, khi con trỏ thành mũi tên hai chiều thì kéo thả",
+      "Nhấn Enter nhiều lần trong ô",
+      "Đổi cỡ chữ thành 72",
+      "Dùng lệnh Merge Cells"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách thay đổi độ rộng một cột.\nDấu hiệu nhận biết: độ rộng cột được quyết định bởi vị trí các đường kẻ dọc.\nCách nghĩ: muốn cột to hơn, con cần dời đường kẻ dọc ra xa. Dùng chuột thế nào để dời một đường kẻ?\nTự kiểm tra: nhấn Enter làm hàng cao lên, không làm cột rộng ra."
+    },
+    {
+     "id": "t4-q14",
+     "q": "Trường hợp nào nên trình bày thông tin ở dạng bảng?",
+     "options": [
+      "Một bài thơ bốn câu",
+      "Lời chúc mừng sinh nhật bạn",
+      "Danh sách học sinh với họ tên, ngày sinh, địa chỉ",
+      "Một đoạn văn tả cảnh mùa xuân"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Loại thông tin hợp với dạng bảng.\nDấu hiệu nhận biết: bảng phù hợp khi có nhiều đối tượng, mỗi đối tượng có cùng các loại thông tin.\nCách nghĩ: thông tin nào có thể chia thành các cột giống nhau cho nhiều người?\nTự kiểm tra: đoạn văn tả cảnh cần câu văn liền mạch, không chia được thành cột."
+    },
+    {
+     "id": "t4-q15",
+     "q": "Con trỏ đang ở ô cuối cùng (góc dưới bên phải) của bảng. Nhấn phím Tab sẽ:",
+     "options": [
+      "Xoá bảng",
+      "Thêm một hàng mới ở cuối bảng",
+      "Thêm một cột mới bên phải",
+      "Đóng phần mềm"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Kết quả khi nhấn Tab ở ô cuối bảng.\nDấu hiệu nhận biết: Tab là phím chuyển tới ô tiếp theo, nhưng ở ô cuối thì không còn ô nào phía sau.\nCách nghĩ: khi nhập danh sách dài, phần mềm giúp con tiếp tục gõ bằng cách tự tạo thêm gì?\nTự kiểm tra: Tab không bao giờ xoá dữ liệu."
+    },
+    {
+     "id": "t4-q16",
+     "q": "Lớp có thêm bạn mới cần chèn vào giữa danh sách (sau bạn số 10). Con đặt con trỏ ở hàng của bạn số 10 rồi chọn:",
+     "options": [
+      "Insert Above",
+      "Insert Left",
+      "Insert Right",
+      "Insert Below"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chọn lệnh chèn hàng ở đúng vị trí.\nDấu hiệu nhận biết: mỗi bạn là một hàng; cần thêm hàng chứ không thêm cột.\nCách nghĩ: hàng mới phải nằm sau (bên dưới) hay trước (bên trên) hàng của bạn số 10?\nTự kiểm tra: Insert Left/Right thêm cột – không dùng để thêm một bạn."
+    },
+    {
+     "id": "t4-q17",
+     "q": "Lệnh Split Cells dùng để:",
+     "options": [
+      "Tách một ô thành nhiều ô",
+      "Gộp nhiều ô thành một ô",
+      "Xoá nội dung trong ô",
+      "Đổi màu ô"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tác dụng của Split Cells.\nDấu hiệu nhận biết: \"split\" nghĩa là chia ra, tách ra.\nCách nghĩ: một ô được \"chia ra\" thì kết quả là gì?\nTự kiểm tra: gộp ô là Merge Cells – ngược nghĩa với split."
+    },
+    {
+     "id": "t4-q18",
+     "q": "Khi dùng lệnh Insert Table..., con nhập 6 vào ô Number of columns và 8 vào ô Number of rows. Bảng tạo ra có:",
+     "options": [
+      "8 cột, 6 hàng",
+      "14 ô",
+      "6 cột, 8 hàng",
+      "68 ô"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Kích thước bảng được tạo.\nDấu hiệu nhận biết: columns là cột, rows là hàng.\nCách nghĩ: số 6 nhập vào ô nào? Ô đó chỉ cột hay hàng? Làm tương tự với số 8.\nTự kiểm tra: số ô của bảng không phải là tổng 6 + 8."
+    },
+    {
+     "id": "t4-q19",
+     "q": "Dải lệnh Layout dành cho bảng (Table Tools) xuất hiện khi nào?",
+     "options": [
+      "Khi mở phần mềm soạn thảo",
+      "Khi con trỏ soạn thảo nằm trong bảng",
+      "Khi nhấn Ctrl+P",
+      "Khi lưu văn bản"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Thời điểm các công cụ bảng hiện ra.\nDấu hiệu nhận biết: Word chỉ hiện công cụ khi con đang làm việc với đối tượng tương ứng.\nCách nghĩ: khi nào thì con cần các lệnh chèn hàng, gộp ô? Lúc đang làm việc ở đâu?\nTự kiểm tra: Ctrl+P mở lệnh in, không liên quan tới bảng."
+    },
+    {
+     "id": "t4-q20",
+     "q": "Bạn Hà muốn xoá toàn bộ bảng (cả khung lẫn dữ liệu). Hà dùng lệnh:",
+     "options": [
+      "Delete Rows",
+      "Delete Columns",
+      "Merge Cells",
+      "Delete Table"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Lệnh xoá cả bảng.\nDấu hiệu nhận biết: \"toàn bộ bảng\" – \"bảng\" trong tiếng Anh là \"table\".\nCách nghĩ: trong danh sách Delete, mục nào áp dụng cho cả bảng chứ không chỉ một hàng, một cột?\nTự kiểm tra: Merge Cells là gộp ô, không xoá gì."
+    },
+    {
+     "id": "t4-q21",
+     "q": "Thời khoá biểu có 6 cột (Thứ 2 đến Thứ 7) và 5 tiết học, thêm 1 hàng tiêu đề và 1 cột ghi số tiết. Bảng cần có:",
+     "options": [
+      "7 cột và 6 hàng",
+      "6 cột và 5 hàng",
+      "6 cột và 6 hàng",
+      "7 cột và 5 hàng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Kích thước bảng khi có thêm hàng tiêu đề và cột số tiết.\nDấu hiệu nhận biết: đề cho số ngày, số tiết và nói thêm 1 hàng, 1 cột.\nCách nghĩ: số cột = số ngày + cột ghi số tiết. Số hàng = số tiết + hàng tiêu đề. Con tự cộng từng phần.\nTự kiểm tra: vẽ nhanh một bảng nhỏ ra giấy rồi đếm lại số cột, số hàng."
+    },
+    {
+     "id": "t4-q22",
+     "q": "Có thể định dạng chữ trong ô của bảng (in đậm, căn giữa) không?",
+     "options": [
+      "Không, chữ trong bảng không định dạng được",
+      "Chỉ in đậm được, không căn lề được",
+      "Được, định dạng như văn bản bình thường",
+      "Chỉ định dạng được hàng đầu tiên"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chữ trong bảng có định dạng được không.\nDấu hiệu nhận biết: mỗi ô của bảng chứa văn bản giống như một đoạn văn nhỏ.\nCách nghĩ: các lệnh định dạng kí tự và định dạng đoạn văn con đã học ở Bài 11 tác động lên văn bản. Chữ trong ô có phải là văn bản không?\nTự kiểm tra: không có quy định chỉ được định dạng hàng đầu tiên."
+    },
+    {
+     "id": "t4-q23",
+     "q": "Bảng chi tiêu của gia đình có cột \"Tiền điện\" đã không dùng nữa. Cách làm đúng là:",
+     "options": [
+      "Xoá cả bảng rồi tạo lại",
+      "Đặt con trỏ trong cột đó, chọn Delete -> Delete Columns",
+      "Gộp cột đó với cột bên cạnh",
+      "Chọn Insert Left"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách bỏ một cột không cần thiết.\nDấu hiệu nhận biết: chỉ bỏ một cột, các cột khác giữ nguyên.\nCách nghĩ: lệnh xoá nào tác động đúng lên cột đang chứa con trỏ?\nTự kiểm tra: Insert Left là thêm cột, ngược với yêu cầu."
+    },
+    {
+     "id": "t4-q24",
+     "q": "Dạng con trỏ chuột khi đặt đúng lên đường biên cột để kéo thay đổi độ rộng là:",
+     "options": [
+      "Hình bàn tay",
+      "Hình đồng hồ cát",
+      "Hình chữ I",
+      "Mũi tên hai chiều"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hình dạng con trỏ khi sẵn sàng kéo đường biên.\nDấu hiệu nhận biết: con trỏ đổi hình để báo con có thể kéo theo hai hướng.\nCách nghĩ: đường biên cột có thể kéo sang trái hoặc sang phải – hình nào cho thấy hai hướng?\nTự kiểm tra: hình đồng hồ cát nghĩa là máy đang bận."
+    },
+    {
+     "id": "t4-q25",
+     "q": "Bảng có 3 hàng, 3 cột. Con gộp 3 ô ở hàng đầu tiên thành 1 ô. Bảng còn bao nhiêu ô?",
+     "options": [
+      "7 ô",
+      "9 ô",
+      "6 ô",
+      "3 ô"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số ô sau khi gộp.\nDấu hiệu nhận biết: lúc đầu có số hàng × số cột ô; gộp ô làm số ô giảm.\nCách nghĩ: hàng đầu từ 3 ô thành mấy ô? Hai hàng còn lại vẫn có bao nhiêu ô? Cộng lại.\nTự kiểm tra: số ô sau khi gộp phải ít hơn số ô ban đầu."
+    },
+    {
+     "id": "t4-q26",
+     "q": "Trong bảng, \"hàng\" là:",
+     "options": [
+      "Dãy các ô xếp theo chiều dọc",
+      "Đường kẻ bao quanh bảng",
+      "Dãy các ô xếp theo chiều ngang",
+      "Tên của bảng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Khái niệm hàng trong bảng.\nDấu hiệu nhận biết: trong lớp học, các bạn ngồi \"cùng hàng\" là ngồi cạnh nhau theo chiều nào?\nCách nghĩ: hàng và cột khác nhau ở hướng. Cột như cái cột nhà – đứng dọc. Vậy hàng thì sao?\nTự kiểm tra: đường kẻ bao quanh bảng là đường viền, không phải hàng."
+    },
+    {
+     "id": "t4-q27",
+     "q": "Con đã có bảng 2 cột \"Môn học – Điểm\". Muốn thêm cột \"STT\" vào đầu bảng (bên trái cột Môn học), con đặt con trỏ ở cột Môn học rồi chọn:",
+     "options": [
+      "Insert Right",
+      "Insert Left",
+      "Insert Above",
+      "Insert Below"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lệnh chèn cột ở đúng phía.\nDấu hiệu nhận biết: cột mới cần đứng trước cột Môn học, tức là ở phía ngoài cùng bên trái.\nCách nghĩ: thêm cột thì dùng Left hoặc Right. Phía cần thêm là trái hay phải của cột Môn học?\nTự kiểm tra: Above/Below dùng để thêm hàng, không thêm cột."
+    },
+    {
+     "id": "t4-q28",
+     "q": "Để chọn (bôi đen) cả một cột trong bảng, con làm thế nào?",
+     "options": [
+      "Đưa chuột lên phía trên cột, khi con trỏ thành mũi tên nhỏ chỉ xuống thì nháy chuột",
+      "Nhấn phím Tab",
+      "Nháy đúp vào một chữ bất kì",
+      "Nhấn Ctrl+P"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Thao tác chọn cả cột.\nDấu hiệu nhận biết: muốn chọn cả cột, con trỏ chuột phải chỉ theo hướng của cột.\nCách nghĩ: cột chạy từ trên xuống. Con đặt chuột ở đâu để \"chỉ\" vào cả cột?\nTự kiểm tra: nháy đúp vào một chữ chỉ chọn được một từ."
+    },
+    {
+     "id": "t4-q29",
+     "q": "Bạn Long trình bày điểm 3 môn của 30 bạn bằng một đoạn văn dài. Cô giáo khuyên Long chuyển sang dạng bảng vì:",
+     "options": [
+      "Bảng làm tệp nặng hơn",
+      "Bảng không cần nhập dữ liệu",
+      "Bảng giúp dễ tìm điểm của từng bạn và so sánh giữa các bạn",
+      "Đoạn văn không thể có chữ số"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lí do bảng hợp với dữ liệu điểm của nhiều bạn.\nDấu hiệu nhận biết: 30 bạn × 3 môn = rất nhiều con số cùng loại.\nCách nghĩ: khi cần tìm điểm Toán của một bạn, đọc đoạn văn dài và nhìn vào bảng – cách nào nhanh hơn? Vì sao?\nTự kiểm tra: dù dùng đoạn văn hay bảng, con đều phải nhập dữ liệu vào."
+    },
+    {
+     "id": "t4-q30",
+     "q": "Bảng có 4 hàng, 3 cột. Con chèn thêm 1 hàng và 2 cột. Bảng mới có bao nhiêu ô?",
+     "options": [
+      "12 ô",
+      "15 ô",
+      "20 ô",
+      "25 ô"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tổng số ô sau khi chèn thêm hàng và cột.\nDấu hiệu nhận biết: số ô = số hàng × số cột, cần tính số hàng, số cột mới trước.\nCách nghĩ: số hàng mới = 4 + số hàng thêm; số cột mới = 3 + số cột thêm. Sau đó nhân hai số đó.\nTự kiểm tra: số ô ban đầu là 4 × 3; bảng mới chắc chắn phải nhiều ô hơn thế."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Bài 13. Thực hành: Tìm kiếm và thay thế – Bài 14. Thực hành tổng hợp: Hoàn thiện sổ lưu niệm",
+   "theory": {
+    "intro": "Bài này con học cách dùng lệnh Tìm kiếm (Find) và Thay thế (Replace) để tìm và sửa nhanh từ ngữ trong văn bản dài. Sau đó con vận dụng mọi kĩ năng đã học (định dạng, bảng, chèn ảnh, tìm – thay thế, sơ đồ tư duy) để hoàn thiện một cuốn sổ lưu niệm.",
+    "sections": [
+     {
+      "heading": "1. Tìm kiếm (Find)",
+      "content": "Tìm kiếm giúp tìm nhanh vị trí một từ, cụm từ trong văn bản, nhất là văn bản dài.\nCách làm:\n- Chọn dải lệnh Home -> nhóm Editing -> Find (hoặc nhấn Ctrl+F).\n- Khung Navigation (dẫn đường) hiện ra bên trái. Gõ từ cần tìm vào ô tìm kiếm.\n- Các vị trí tìm thấy được tô màu vàng trong văn bản; khung Navigation cho biết có bao nhiêu kết quả. Nháy vào từng kết quả (hoặc nút mũi tên lên/xuống) để di chuyển tới vị trí đó.",
+      "examples": [
+       "Bài văn dài 3 trang, con muốn xem từ \"quê hương\" xuất hiện ở đâu: nhấn Ctrl+F, gõ \"quê hương\", các chỗ có từ này được tô vàng."
+      ]
+     },
+     {
+      "heading": "2. Thay thế (Replace)",
+      "content": "Thay thế giúp sửa nhanh một từ (cụm từ) thành từ khác ở nhiều chỗ trong văn bản.\nCách làm:\n- Home -> Editing -> Replace (hoặc nhấn Ctrl+H). Hộp thoại Find and Replace hiện ra, ở trang Replace.\n- Ô Find what: gõ từ cần tìm (từ cũ).\n- Ô Replace with: gõ từ thay thế (từ mới).\n- Nút Find Next: tìm vị trí tiếp theo.\n- Nút Replace: thay thế từ ở vị trí đang chọn (từng chỗ một).\n- Nút Replace All: thay thế tất cả các vị trí tìm thấy cùng lúc.\nLưu ý: dùng Replace All cần cẩn thận vì có thể thay nhầm những chỗ không muốn thay. Nếu thay nhầm, nhấn Ctrl+Z để hoàn tác.",
+      "examples": [
+       "Bài viết gõ nhầm \"Hà Lội\" ở 10 chỗ: Ctrl+H, Find what: Hà Lội, Replace with: Hà Nội, nháy Replace All -> sửa xong 10 chỗ trong một lần."
+      ]
+     },
+     {
+      "heading": "3. Dự án: Sổ lưu niệm",
+      "content": "Sổ lưu niệm là văn bản lưu giữ kỉ niệm, thông tin về các bạn trong lớp, trong nhóm (ảnh, sở thích, lời nhắn, kỉ niệm...).\nCác bước thực hiện:\n- Lập kế hoạch: có thể dùng sơ đồ tư duy để lên ý tưởng nội dung, phân công công việc.\n- Thu thập thông tin, ảnh của các thành viên.\n- Soạn thảo: trang bìa, mỗi bạn một trang.\n- Định dạng kí tự, đoạn văn, trang cho đẹp; trình bày thông tin của mỗi bạn bằng bảng.\n- Chèn ảnh: Insert -> Pictures -> chọn tệp ảnh -> Insert.\n- Dùng Tìm kiếm – Thay thế để rà soát, sửa lỗi.\n- Lưu tệp, in và chia sẻ.",
+      "examples": [
+       "Trang của bạn An trong sổ lưu niệm: ảnh của An, bảng 2 cột ghi Họ tên, Ngày sinh, Sở thích, Ước mơ; dòng lời nhắn ở cuối in nghiêng, căn giữa."
+      ]
+     }
+    ],
+    "memorize": [
+     "Tìm kiếm: Home -> Editing -> Find (Ctrl+F); kết quả hiện ở khung Navigation và được tô vàng.",
+     "Thay thế: Home -> Editing -> Replace (Ctrl+H).",
+     "Find what: từ cần tìm; Replace with: từ thay thế.",
+     "Replace: thay từng chỗ; Replace All: thay tất cả; Find Next: tìm chỗ tiếp theo.",
+     "Thay nhầm thì nhấn Ctrl+Z để hoàn tác.",
+     "Chèn ảnh: Insert -> Pictures.",
+     "Sổ lưu niệm vận dụng: sơ đồ tư duy (lên ý tưởng), định dạng, bảng, chèn ảnh, tìm – thay thế."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t5-q1",
+     "q": "Tổ hợp phím mở chức năng Tìm kiếm (Find) trong Word là:",
+     "options": [
+      "Ctrl+H",
+      "Ctrl+F",
+      "Ctrl+P",
+      "Ctrl+B"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím tắt của lệnh Find.\nDấu hiệu nhận biết: phím tắt thường dùng chữ cái đầu của tên lệnh tiếng Anh.\nCách nghĩ: lệnh tìm kiếm tên là Find – chữ cái đầu là gì?\nTự kiểm tra: Ctrl+P là lệnh in."
+    },
+    {
+     "id": "t5-q2",
+     "q": "Tổ hợp phím mở chức năng Thay thế (Replace) là:",
+     "options": [
+      "Ctrl+R",
+      "Ctrl+F",
+      "Ctrl+H",
+      "Ctrl+S"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím tắt của lệnh Replace.\nDấu hiệu nhận biết: phím tắt này không theo chữ cái đầu, cần học thuộc.\nCách nghĩ: Ctrl+R đã được dùng cho căn phải, Ctrl+F đã dùng cho tìm kiếm. Nhớ lại phím tắt trong bài.\nTự kiểm tra: Ctrl+S là lưu văn bản."
+    },
+    {
+     "id": "t5-q3",
+     "q": "Các lệnh Find và Replace nằm ở nhóm lệnh nào trên dải lệnh Home?",
+     "options": [
+      "Editing",
+      "Font",
+      "Paragraph",
+      "Clipboard"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên nhóm chứa lệnh tìm kiếm và thay thế.\nDấu hiệu nhận biết: tìm và thay thế là công việc chỉnh sửa văn bản.\nCách nghĩ: \"chỉnh sửa\" trong tiếng Anh là \"edit\". Nhóm nào mang tên gần với từ đó?\nTự kiểm tra: nhóm Font chứa lệnh định dạng chữ."
+    },
+    {
+     "id": "t5-q4",
+     "q": "Trong hộp thoại Find and Replace, ô Find what dùng để nhập:",
+     "options": [
+      "Từ mới muốn thay vào",
+      "Tên tệp văn bản",
+      "Số trang cần in",
+      "Từ cần tìm"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Ý nghĩa của ô Find what.\nDấu hiệu nhận biết: \"Find what?\" nghĩa là \"Tìm cái gì?\".\nCách nghĩ: hộp thoại có hai ô: một ô cho từ cũ, một ô cho từ mới. Ô hỏi \"tìm cái gì\" là ô nào?\nTự kiểm tra: số trang cần in nhập ở hộp thoại Print."
+    },
+    {
+     "id": "t5-q5",
+     "q": "Trong hộp thoại Find and Replace, ô Replace with dùng để nhập:",
+     "options": [
+      "Từ cần tìm",
+      "Từ thay thế (từ mới)",
+      "Tên người viết",
+      "Phông chữ"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Ý nghĩa của ô Replace with.\nDấu hiệu nhận biết: \"Replace with\" nghĩa là \"Thay bằng\".\nCách nghĩ: khi thay \"Hà Lội\" bằng \"Hà Nội\", từ nào điền vào ô \"thay bằng\"?\nTự kiểm tra: phông chữ chọn ở nhóm Font, không ở đây."
+    },
+    {
+     "id": "t5-q6",
+     "q": "Nút Replace All trong hộp thoại Find and Replace có tác dụng:",
+     "options": [
+      "Thay thế một vị trí đang được chọn",
+      "Đóng hộp thoại",
+      "Thay thế tất cả các vị trí tìm thấy cùng lúc",
+      "Tìm vị trí tiếp theo"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tác dụng của Replace All.\nDấu hiệu nhận biết: \"All\" nghĩa là tất cả.\nCách nghĩ: Replace là thay thế. Thêm chữ \"All\" thì thay bao nhiêu chỗ?\nTự kiểm tra: tìm vị trí tiếp theo là việc của nút Find Next."
+    },
+    {
+     "id": "t5-q7",
+     "q": "Trong bài văn, con gõ nhầm \"xinh đẹp\" thành \"sinh đẹp\" ở 15 chỗ. Cách sửa nhanh nhất là:",
+     "options": [
+      "Đọc lại từng dòng và sửa bằng tay",
+      "Dùng Replace: Find what là \"sinh đẹp\", Replace with là \"xinh đẹp\", rồi Replace All",
+      "Xoá bài văn và gõ lại",
+      "Dùng Find: gõ \"xinh đẹp\""
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách sửa cùng một lỗi ở nhiều chỗ nhanh nhất.\nDấu hiệu nhận biết: cùng một lỗi lặp lại ở rất nhiều chỗ -> cần sửa hàng loạt.\nCách nghĩ: lệnh nào vừa tìm vừa sửa? Ô \"tìm\" phải gõ từ đang sai hay từ đúng?\nTự kiểm tra: Find chỉ tìm, không tự sửa được."
+    },
+    {
+     "id": "t5-q8",
+     "q": "Khi dùng lệnh Find (Ctrl+F), kết quả tìm kiếm hiển thị ở khung nào?",
+     "options": [
+      "Khung Navigation (dẫn đường) bên trái màn hình",
+      "Hộp thoại Print",
+      "Thanh trạng thái phía dưới",
+      "Dải lệnh Layout"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nơi hiện kết quả tìm kiếm.\nDấu hiệu nhận biết: khung này giúp con \"dẫn đường\" tới các vị trí tìm thấy.\nCách nghĩ: \"dẫn đường\" trong tiếng Anh là \"navigation\" (như ứng dụng chỉ đường trên điện thoại).\nTự kiểm tra: hộp thoại Print chỉ hiện ra khi con in."
+    },
+    {
+     "id": "t5-q9",
+     "q": "Trong văn bản, các vị trí tìm thấy khi dùng Find được đánh dấu bằng cách:",
+     "options": [
+      "Bị xoá đi",
+      "Chuyển thành chữ in hoa",
+      "In ra máy in",
+      "Tô màu nền (thường là màu vàng)"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Cách Word cho con thấy chỗ tìm thấy.\nDấu hiệu nhận biết: lệnh tìm kiếm không làm thay đổi nội dung văn bản.\nCách nghĩ: giống như con dùng bút dạ quang đánh dấu chữ trong sách – Word làm điều tương tự thế nào?\nTự kiểm tra: tìm kiếm không xoá chữ."
+    },
+    {
+     "id": "t5-q10",
+     "q": "Nút Find Next trong hộp thoại Find and Replace dùng để:",
+     "options": [
+      "Thay thế tất cả",
+      "Tìm đến vị trí tiếp theo của từ cần tìm",
+      "Lưu văn bản",
+      "Tạo văn bản mới"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tác dụng của Find Next.\nDấu hiệu nhận biết: \"Find\" là tìm, \"Next\" là tiếp theo.\nCách nghĩ: ghép nghĩa hai từ lại.\nTự kiểm tra: thay thế tất cả là nút Replace All."
+    },
+    {
+     "id": "t5-q11",
+     "q": "Vì sao cần cẩn thận khi dùng Replace All?",
+     "options": [
+      "Vì Replace All làm máy tính chạy chậm",
+      "Vì Replace All xoá cả văn bản",
+      "Vì có thể thay nhầm cả những chỗ không muốn thay",
+      "Vì Replace All chỉ thay được một chỗ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nguy cơ khi thay thế tất cả cùng lúc.\nDấu hiệu nhận biết: Replace All không hỏi lại từng chỗ trước khi thay.\nCách nghĩ: ví dụ thay \"An\" thành \"Bình\" cho tên một bạn – những từ như \"An toàn\", \"Bình An\" thì sao?\nTự kiểm tra: Replace All thay nhiều chỗ, không phải chỉ một chỗ."
+    },
+    {
+     "id": "t5-q12",
+     "q": "Bạn Mai thay thế nhầm, muốn trở lại như cũ. Mai nhấn tổ hợp phím:",
+     "options": [
+      "Ctrl+Z",
+      "Ctrl+H",
+      "Ctrl+A",
+      "Ctrl+P"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím tắt hoàn tác (Undo).\nDấu hiệu nhận biết: lệnh hoàn tác dùng rất thường xuyên, phím nằm ở góc dưới bên trái bàn phím.\nCách nghĩ: nhớ lại phím tắt con dùng khi lỡ xoá nhầm chữ.\nTự kiểm tra: Ctrl+A là chọn toàn bộ văn bản."
+    },
+    {
+     "id": "t5-q13",
+     "q": "Lợi ích chính của lệnh Tìm kiếm trong văn bản dài là:",
+     "options": [
+      "Làm chữ đẹp hơn",
+      "Tự động viết thêm nội dung",
+      "Đổi hướng trang",
+      "Tìm nhanh vị trí từ hoặc cụm từ cần xem"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ích lợi của lệnh Find.\nDấu hiệu nhận biết: văn bản dài nhiều trang, đọc từng dòng rất mất thời gian.\nCách nghĩ: lệnh Find giúp con tiết kiệm thời gian trong việc gì?\nTự kiểm tra: làm chữ đẹp hơn là việc của định dạng."
+    },
+    {
+     "id": "t5-q14",
+     "q": "Con muốn đổi tên nhân vật \"Tí\" thành \"Tèo\" trong truyện, nhưng chỉ đổi ở một vài chỗ, không phải tất cả. Con nên dùng:",
+     "options": [
+      "Replace All",
+      "Find Next để đến từng chỗ, chỗ nào cần đổi thì nháy Replace",
+      "Ctrl+A rồi xoá",
+      "Đổi phông chữ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách thay thế có chọn lọc.\nDấu hiệu nhận biết: \"chỉ đổi ở một vài chỗ\" -> cần xem xét từng chỗ trước khi thay.\nCách nghĩ: nút nào thay tất cả mà không hỏi? Nút nào cho con dừng lại ở từng chỗ để quyết định?\nTự kiểm tra: Ctrl+A rồi xoá sẽ mất toàn bộ truyện."
+    },
+    {
+     "id": "t5-q15",
+     "q": "Để chèn ảnh từ máy tính vào sổ lưu niệm, con chọn:",
+     "options": [
+      "Home -> Font",
+      "Layout -> Margins",
+      "Insert -> Pictures",
+      "File -> Print"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Lệnh chèn ảnh.\nDấu hiệu nhận biết: chèn ảnh là đưa thêm một đối tượng vào văn bản; \"ảnh\" tiếng Anh là \"picture\".\nCách nghĩ: dải lệnh nào dùng để chèn (bảng, ảnh...)? Trong đó nút nào có tên là ảnh?\nTự kiểm tra: Margins là lề trang."
+    },
+    {
+     "id": "t5-q16",
+     "q": "Khi làm dự án sổ lưu niệm, công cụ nào giúp nhóm lên ý tưởng và phân công công việc rõ ràng?",
+     "options": [
+      "Sơ đồ tư duy",
+      "Lệnh Replace All",
+      "Phím Ctrl+P",
+      "Lệnh Merge Cells"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Công cụ dùng ở bước lập kế hoạch.\nDấu hiệu nhận biết: lên ý tưởng là sắp xếp các ý lớn, ý nhỏ và mối liên hệ giữa chúng.\nCách nghĩ: trong các bài đã học, công cụ nào chuyên dùng để tổ chức ý tưởng, lập kế hoạch?\nTự kiểm tra: Ctrl+P dùng để in – việc của bước cuối."
+    },
+    {
+     "id": "t5-q17",
+     "q": "Trong sổ lưu niệm, thông tin của mỗi bạn (họ tên, ngày sinh, sở thích, ước mơ) nên trình bày dạng nào cho gọn, dễ nhìn?",
+     "options": [
+      "Một đoạn văn dài không xuống dòng",
+      "Viết toàn chữ in hoa",
+      "Bảng hai cột: tên mục – nội dung",
+      "Chèn thành nhiều ảnh nhỏ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách trình bày thông tin có nhiều mục giống nhau cho mỗi bạn.\nDấu hiệu nhận biết: mỗi bạn đều có các mục giống nhau: họ tên, ngày sinh, sở thích...\nCách nghĩ: ở Bài 12, cách trình bày nào giúp thông tin ngắn gọn, dễ đọc, dễ so sánh?\nTự kiểm tra: viết toàn chữ in hoa khó đọc hơn, không làm thông tin gọn hơn."
+    },
+    {
+     "id": "t5-q18",
+     "q": "Trong sổ lưu niệm, lớp viết nhầm tên trường \"THCS Kim Liên\" thành \"THCS Kim Lien\" ở mọi trang. Cách sửa phù hợp là:",
+     "options": [
+      "Xoá sổ lưu niệm và làm lại",
+      "In ra rồi sửa bằng bút",
+      "Dùng lệnh Find để tô vàng các chỗ sai",
+      "Dùng Replace thay \"Kim Lien\" bằng \"Kim Liên\" rồi Replace All"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách sửa một lỗi lặp lại ở nhiều trang.\nDấu hiệu nhận biết: lỗi giống hệt nhau ở mọi trang và mọi chỗ đều cần sửa.\nCách nghĩ: lệnh nào vừa tìm vừa sửa được? Khi chắc chắn mọi chỗ đều sai thì nên thay từng chỗ hay thay hết?\nTự kiểm tra: lệnh Find chỉ đánh dấu, chưa sửa được chữ."
+    },
+    {
+     "id": "t5-q19",
+     "q": "Khi dùng Find tìm từ \"học\" trong văn bản, khung Navigation báo \"25 results\". Điều đó có nghĩa là:",
+     "options": [
+      "Từ \"học\" xuất hiện 25 lần trong văn bản",
+      "Văn bản có 25 trang",
+      "Văn bản có 25 đoạn",
+      "Đã thay thế 25 chỗ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Ý nghĩa của con số trong khung Navigation.\nDấu hiệu nhận biết: \"results\" nghĩa là kết quả – kết quả của việc tìm kiếm.\nCách nghĩ: con vừa tìm cái gì? Mỗi kết quả tìm thấy tương ứng với một lần xuất hiện của cái đó.\nTự kiểm tra: lệnh Find không thay thế gì cả."
+    },
+    {
+     "id": "t5-q20",
+     "q": "Bạn Hùng dùng Replace All thay \"cô\" bằng \"thầy\". Kết quả, cả \"cô giáo\" và \"cô bé\" đều thành \"thầy giáo\", \"thầy bé\". Điều này cho thấy:",
+     "options": [
+      "Lệnh Replace bị hỏng",
+      "Replace All thay mọi chỗ khớp, kể cả chỗ không muốn thay",
+      "Replace All chỉ thay chữ in hoa",
+      "Phải lưu tệp trước khi thay"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Rút ra bài học từ kết quả thay nhầm.\nDấu hiệu nhận biết: \"cô bé\" cũng bị đổi – dù Hùng không muốn đổi chỗ đó.\nCách nghĩ: Replace All có biết chỗ nào Hùng muốn đổi, chỗ nào không không? Nó dựa vào điều gì để thay?\nTự kiểm tra: lệnh vẫn chạy và thay được – nên không thể nói là bị hỏng."
+    },
+    {
+     "id": "t5-q21",
+     "q": "Trong câu trên, để tránh thay nhầm \"cô bé\", Hùng nên làm gì?",
+     "options": [
+      "Dùng Find Next và Replace để kiểm tra, thay từng chỗ",
+      "Nhấn Replace All hai lần",
+      "Đổi phông chữ trước khi thay",
+      "Tắt máy rồi mở lại"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách thay thế an toàn khi từ có thể xuất hiện ở chỗ không cần thay.\nDấu hiệu nhận biết: có chỗ cần đổi, có chỗ không cần đổi.\nCách nghĩ: con cần được nhìn từng chỗ trước khi quyết định thay. Nút nào cho phép đi đến từng chỗ? Nút nào thay đúng một chỗ?\nTự kiểm tra: đổi phông chữ không ảnh hưởng tới việc tìm từ."
+    },
+    {
+     "id": "t5-q22",
+     "q": "Trang bìa sổ lưu niệm có tiêu đề \"LỚP 6A – MÃI NHỚ\". Định dạng nào phù hợp cho tiêu đề này?",
+     "options": [
+      "Cỡ chữ 8, căn phải, màu trắng",
+      "Cỡ chữ to, đậm, căn giữa",
+      "Cỡ chữ 10, gạch chân, căn trái",
+      "Không cần định dạng gì"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Định dạng phù hợp cho tiêu đề trang bìa.\nDấu hiệu nhận biết: tiêu đề trang bìa cần nổi bật, cân đối.\nCách nghĩ: nhớ lại cách trình bày tiêu đề ở Bài 11: chữ nên to hay nhỏ? Đặt ở vị trí nào trên dòng?\nTự kiểm tra: chữ màu trắng trên nền giấy trắng sẽ không nhìn thấy được."
+    },
+    {
+     "id": "t5-q23",
+     "q": "Sau khi hoàn thiện sổ lưu niệm trên máy tính, để mỗi bạn có một bản giấy, nhóm cần:",
+     "options": [
+      "Dùng lệnh Find",
+      "Gộp ô",
+      "Dùng lệnh Print, nhập số bản in bằng số thành viên",
+      "Đổi hướng trang"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách tạo bản giấy cho mỗi bạn.\nDấu hiệu nhận biết: \"bản giấy\" -> cần in ra; \"mỗi bạn một bản\" -> cần nhiều bản.\nCách nghĩ: lệnh nào in văn bản? Trong hộp thoại đó, con chỉnh số lượng bản ở đâu?\nTự kiểm tra: lệnh Find không tạo ra giấy."
+    },
+    {
+     "id": "t5-q24",
+     "q": "Trong các việc sau khi làm sổ lưu niệm, việc nào cần làm trước tiên?",
+     "options": [
+      "In sổ lưu niệm",
+      "Chèn ảnh của các bạn",
+      "Định dạng màu chữ cho tiêu đề",
+      "Lập kế hoạch nội dung và phân công công việc"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Bước đầu tiên của một dự án.\nDấu hiệu nhận biết: mọi dự án đều cần biết làm gì, ai làm, trước khi bắt tay vào làm.\nCách nghĩ: nếu chưa biết sổ gồm những trang nào, ai phụ trách phần nào, con có chèn ảnh hay định dạng được không?\nTự kiểm tra: in là việc làm khi sổ đã xong – bước cuối cùng."
+    },
+    {
+     "id": "t5-q25",
+     "q": "Lệnh Find có làm thay đổi nội dung văn bản không?",
+     "options": [
+      "Có, nó xoá từ tìm thấy",
+      "Không, nó chỉ tìm và đánh dấu vị trí",
+      "Có, nó đổi từ tìm thấy thành chữ hoa",
+      "Có, nó thay từ tìm thấy bằng từ khác"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lệnh Find có sửa văn bản hay không.\nDấu hiệu nhận biết: Find và Replace là hai lệnh khác nhau với hai nhiệm vụ khác nhau.\nCách nghĩ: lệnh nào trong hai lệnh có ô \"Replace with\" để gõ từ mới? Lệnh kia chỉ làm gì?\nTự kiểm tra: thay bằng từ khác là việc của Replace."
+    },
+    {
+     "id": "t5-q26",
+     "q": "Trong bài viết có 8 chỗ ghi \"Tp. HCM\". Cô giáo muốn ghi đầy đủ \"Thành phố Hồ Chí Minh\". Trong hộp thoại Replace, con điền:",
+     "options": [
+      "Find what: Thành phố Hồ Chí Minh; Replace with: Tp. HCM",
+      "Find what: Hồ Chí Minh; Replace with: HCM",
+      "Find what: Tp. HCM; Replace with: Thành phố Hồ Chí Minh",
+      "Find what: Tp. HCM; Replace with: Tp. HCM"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điền đúng hai ô của hộp thoại Replace.\nDấu hiệu nhận biết: ô Find what là từ đang có trong bài (cần tìm), ô Replace with là từ muốn có sau khi sửa.\nCách nghĩ: trong bài hiện đang có chữ gì? Sau khi sửa muốn có chữ gì? Đặt mỗi chữ vào đúng ô.\nTự kiểm tra: nếu hai ô giống hệt nhau thì văn bản không thay đổi gì."
+    },
+    {
+     "id": "t5-q27",
+     "q": "Vì sao nên dùng Tìm kiếm – Thay thế để rà soát sổ lưu niệm trước khi in?",
+     "options": [
+      "Để phát hiện và sửa nhanh các lỗi lặp lại, tránh in ra bản có lỗi",
+      "Để sổ lưu niệm có thêm ảnh",
+      "Để đổi hướng trang",
+      "Để máy in in nhanh hơn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lợi ích của việc rà soát bằng Tìm kiếm – Thay thế.\nDấu hiệu nhận biết: in ra giấy rồi mới thấy lỗi thì phải in lại.\nCách nghĩ: Find và Replace giúp làm gì với các lỗi sai trong văn bản dài nhiều trang?\nTự kiểm tra: Tìm kiếm – Thay thế không thêm ảnh vào văn bản."
+    },
+    {
+     "id": "t5-q28",
+     "q": "Trong sổ lưu niệm, bạn Linh muốn ảnh của mình nằm cạnh bảng thông tin. Kĩ năng nào được vận dụng?",
+     "options": [
+      "Chỉ dùng lệnh Find",
+      "Chỉ dùng lệnh Replace",
+      "Chỉ in văn bản",
+      "Chèn ảnh và trình bày bảng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Kĩ năng cần dùng khi kết hợp ảnh và bảng.\nDấu hiệu nhận biết: trang của Linh có hai đối tượng: một bức ảnh và một bảng thông tin.\nCách nghĩ: muốn có ảnh trong văn bản thì dùng lệnh gì? Muốn có bảng thì dùng lệnh gì?\nTự kiểm tra: Find và Replace dùng để tìm, sửa chữ – không tạo ra ảnh hay bảng."
+    },
+    {
+     "id": "t5-q29",
+     "q": "Khi dùng Find tìm \"Minh\", Word tìm thấy cả \"Minh\" trong \"Nhật Minh\" và trong \"Minh Anh\". Điều này đúng vì:",
+     "options": [
+      "Word bị lỗi",
+      "Word tìm mọi chỗ có cụm chữ khớp với từ cần tìm",
+      "Word chỉ tìm ở trang đầu tiên",
+      "Word tự đổi tên các bạn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Vì sao Word tìm thấy cả hai chỗ.\nDấu hiệu nhận biết: cả \"Nhật Minh\" và \"Minh Anh\" đều chứa chữ \"Minh\".\nCách nghĩ: Word có hiểu \"Minh\" là bạn nào không, hay nó chỉ so từng chữ cái giống nhau?\nTự kiểm tra: lệnh Find không đổi tên ai cả."
+    },
+    {
+     "id": "t5-q30",
+     "q": "Kĩ năng nào KHÔNG thuộc phần soạn thảo văn bản đã học ở các bài 11 – 14?",
+     "options": [
+      "Định dạng kí tự, đoạn văn, trang",
+      "Trình bày thông tin dạng bảng",
+      "Tìm kiếm và thay thế",
+      "Viết chương trình điều khiển nhân vật bằng Scratch"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm kĩ năng không thuộc phần soạn thảo văn bản.\nDấu hiệu nhận biết: chữ \"KHÔNG\" – ba kĩ năng là của phần mềm soạn thảo, một kĩ năng thuộc phần mềm khác.\nCách nghĩ: với mỗi kĩ năng, con hỏi: việc này làm trong Word hay trong một phần mềm khác?\nTự kiểm tra: tìm kiếm và thay thế chính là Bài 13 – thuộc chủ đề này."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Bài 15. Thuật toán",
+   "theory": {
+    "intro": "Bài này con học thuật toán là gì, đầu vào và đầu ra của thuật toán, và hai cách mô tả thuật toán: liệt kê các bước bằng ngôn ngữ tự nhiên và vẽ sơ đồ khối.",
+    "sections": [
+     {
+      "heading": "1. Thuật toán là gì?",
+      "content": "Thuật toán là một dãy các chỉ dẫn rõ ràng, có trình tự sao cho khi thực hiện những chỉ dẫn này người ta giải quyết được vấn đề hoặc nhiệm vụ đã cho.\nĐặc điểm: các bước phải rõ ràng (ai làm cũng hiểu như nhau), sắp xếp theo đúng thứ tự và phải kết thúc sau một số bước.\nTrong cuộc sống có rất nhiều thuật toán: công thức nấu ăn, cách pha nước chanh, cách giải một bài toán, chỉ đường đến trường...",
+      "examples": [
+       "Thuật toán pha nước chanh: Bước 1: cho đường vào cốc. Bước 2: rót nước vào cốc. Bước 3: vắt chanh vào cốc. Bước 4: khuấy đều cho đường tan. Bước 5: cho thêm đá (nếu thích)."
+      ]
+     },
+     {
+      "heading": "2. Đầu vào và đầu ra của thuật toán",
+      "content": "- Đầu vào (Input): những gì có sẵn, được cho trước khi thực hiện thuật toán (thông tin, dữ liệu, nguyên liệu).\n- Đầu ra (Output): kết quả nhận được sau khi thực hiện thuật toán.\nThuật toán biến đổi đầu vào thành đầu ra mong muốn.",
+      "examples": [
+       "Pha nước chanh: đầu vào là chanh, đường, nước, đá, cốc, thìa; đầu ra là cốc nước chanh.",
+       "Tính tổng hai số: đầu vào là hai số a, b; đầu ra là tổng a + b."
+      ]
+     },
+     {
+      "heading": "3. Mô tả thuật toán bằng cách liệt kê các bước",
+      "content": "Dùng ngôn ngữ tự nhiên (lời nói, chữ viết hằng ngày) để viết lần lượt các bước: Bước 1, Bước 2,...\nƯu điểm: dễ viết, dễ hiểu với mọi người.\nNhược điểm: với thuật toán phức tạp có thể dài dòng, khó thấy rõ trình tự và các trường hợp rẽ nhánh.",
+      "examples": [
+       "Thuật toán tìm số lớn hơn trong hai số a, b: Bước 1: nhập a, b. Bước 2: nếu a > b thì số lớn hơn là a, nếu không thì số lớn hơn là b. Bước 3: thông báo số lớn hơn."
+      ]
+     },
+     {
+      "heading": "4. Mô tả thuật toán bằng sơ đồ khối",
+      "content": "Sơ đồ khối dùng các hình khối và mũi tên để mô tả thuật toán, giúp nhìn rõ trình tự thực hiện:\n- Hình elip (hình ô van, có sách vẽ là hình chữ nhật bo tròn góc): bắt đầu hoặc kết thúc thuật toán.\n- Hình chữ nhật: một bước xử lí (một công việc cần làm).\n- Hình bình hành: nhập dữ liệu vào (đầu vào) hoặc đưa kết quả ra (đầu ra).\n- Hình thoi: kiểm tra điều kiện; có hai lối ra: Đúng và Sai.\n- Mũi tên: chỉ hướng thực hiện tiếp theo.\nSơ đồ khối trực quan, dễ theo dõi hơn liệt kê bằng lời.",
+      "examples": [
+       "Sơ đồ khối tính tổng hai số: Bắt đầu (elip) -> Nhập a, b (bình hành) -> Tổng = a + b (chữ nhật) -> Đưa ra Tổng (bình hành) -> Kết thúc (elip)."
+      ]
+     }
+    ],
+    "memorize": [
+     "Thuật toán là dãy các chỉ dẫn rõ ràng, có trình tự để giải quyết một vấn đề (nhiệm vụ).",
+     "Đầu vào (Input): cái cho trước; đầu ra (Output): kết quả nhận được.",
+     "Hai cách mô tả thuật toán: liệt kê các bước bằng ngôn ngữ tự nhiên và sơ đồ khối.",
+     "Sơ đồ khối: elip – bắt đầu/kết thúc; chữ nhật – bước xử lí; bình hành – nhập/xuất; thoi – điều kiện; mũi tên – hướng đi.",
+     "Thứ tự các bước rất quan trọng; đổi thứ tự có thể cho kết quả sai."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t6-q1",
+     "q": "Thuật toán là:",
+     "options": [
+      "Một loại máy tính",
+      "Một dãy các chỉ dẫn rõ ràng, có trình tự để giải quyết một vấn đề",
+      "Một phần mềm soạn thảo văn bản",
+      "Một con số rất lớn"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Định nghĩa thuật toán.\nDấu hiệu nhận biết: công thức nấu ăn, cách pha nước chanh đều là ví dụ của thuật toán.\nCách nghĩ: công thức nấu ăn gồm những gì? Nó được viết thế nào và để làm gì?\nTự kiểm tra: thuật toán không phải là một thiết bị."
+    },
+    {
+     "id": "t6-q2",
+     "q": "Trong thuật toán pha nước chanh, \"cốc nước chanh\" là:",
+     "options": [
+      "Đầu vào",
+      "Một bước xử lí",
+      "Đầu ra",
+      "Điều kiện"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Vai trò của cốc nước chanh trong thuật toán.\nDấu hiệu nhận biết: trong thuật toán, có thứ được cho sẵn lúc bắt đầu và có thứ chỉ nhận được khi làm xong.\nCách nghĩ: lúc bắt đầu, con đã có cốc nước chanh chưa? Khi nào thì mới có nó?\nTự kiểm tra: bước xử lí là một việc làm (như khuấy, vắt), không phải một sản phẩm."
+    },
+    {
+     "id": "t6-q3",
+     "q": "Trong thuật toán tính tổng hai số a và b, đầu vào là:",
+     "options": [
+      "Hai số a và b",
+      "Tổng a + b",
+      "Phép cộng",
+      "Màn hình máy tính"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Xác định đầu vào.\nDấu hiệu nhận biết: đầu vào là thứ phải có trước khi bắt đầu tính.\nCách nghĩ: muốn tính tổng, con cần được cho biết điều gì trước?\nTự kiểm tra: tổng là thứ tính ra được ở cuối – đó là kết quả."
+    },
+    {
+     "id": "t6-q4",
+     "q": "Trong sơ đồ khối, hình elip (hình ô van) dùng để thể hiện:",
+     "options": [
+      "Kiểm tra điều kiện",
+      "Bước xử lí",
+      "Nhập, xuất dữ liệu",
+      "Bắt đầu hoặc kết thúc thuật toán"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Ý nghĩa của hình elip.\nDấu hiệu nhận biết: trong sơ đồ khối, hình elip thường chỉ xuất hiện ở hai đầu sơ đồ.\nCách nghĩ: ở hai đầu của một quá trình là gì?\nTự kiểm tra: kiểm tra điều kiện dùng hình có hai lối ra Đúng/Sai."
+    },
+    {
+     "id": "t6-q5",
+     "q": "Trong sơ đồ khối, hình thoi dùng để thể hiện:",
+     "options": [
+      "Bắt đầu thuật toán",
+      "Kiểm tra điều kiện",
+      "Nhập dữ liệu",
+      "Kết thúc thuật toán"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Ý nghĩa của hình thoi.\nDấu hiệu nhận biết: hình thoi có các đỉnh nhọn, từ đó có thể đi ra theo hai hướng khác nhau.\nCách nghĩ: bước nào trong thuật toán cần chọn một trong hai đường đi (Đúng hoặc Sai)?\nTự kiểm tra: bắt đầu và kết thúc dùng chung một loại hình."
+    },
+    {
+     "id": "t6-q6",
+     "q": "Trong sơ đồ khối, hình bình hành dùng để thể hiện:",
+     "options": [
+      "Nhập dữ liệu vào hoặc đưa kết quả ra",
+      "Kiểm tra điều kiện",
+      "Hướng thực hiện",
+      "Bắt đầu thuật toán"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Ý nghĩa của hình bình hành.\nDấu hiệu nhận biết: hình bình hành gắn với \"cửa\" ra vào của dữ liệu.\nCách nghĩ: nhớ lại sơ đồ tính tổng: các bước \"Nhập a, b\" và \"Đưa ra Tổng\" được vẽ bằng hình gì?\nTự kiểm tra: hướng thực hiện được vẽ bằng mũi tên, không phải hình khối."
+    },
+    {
+     "id": "t6-q7",
+     "q": "Trong sơ đồ khối, hình chữ nhật dùng để thể hiện:",
+     "options": [
+      "Bắt đầu, kết thúc",
+      "Kiểm tra điều kiện",
+      "Một bước xử lí (công việc cần làm)",
+      "Hướng đi của thuật toán"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Ý nghĩa của hình chữ nhật.\nDấu hiệu nhận biết: trong sơ đồ tính tổng, bước \"Tổng = a + b\" là một việc tính toán.\nCách nghĩ: các việc như tính toán, khuấy đều, vắt chanh thuộc loại bước nào?\nTự kiểm tra: kiểm tra điều kiện dùng hình thoi."
+    },
+    {
+     "id": "t6-q8",
+     "q": "Các cách mô tả thuật toán được học trong bài là:",
+     "options": [
+      "Chỉ bằng hình vẽ tự do",
+      "Liệt kê các bước bằng ngôn ngữ tự nhiên và sơ đồ khối",
+      "Chỉ bằng bảng tính",
+      "Bằng bài hát và bài thơ"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên các cách mô tả thuật toán trong sách.\nDấu hiệu nhận biết: có một cách dùng lời, một cách dùng hình khối và mũi tên.\nCách nghĩ: nhớ lại các ví dụ: \"Bước 1, Bước 2...\" và hình elip, chữ nhật, thoi...\nTự kiểm tra: bảng tính không phải cách mô tả thuật toán trong bài."
+    },
+    {
+     "id": "t6-q9",
+     "q": "Trong sơ đồ khối, mũi tên dùng để:",
+     "options": [
+      "Trang trí sơ đồ",
+      "Kiểm tra điều kiện",
+      "Thể hiện đầu ra",
+      "Chỉ hướng thực hiện tiếp theo"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Vai trò của mũi tên.\nDấu hiệu nhận biết: mũi tên nối từ khối này sang khối khác.\nCách nghĩ: sau khi làm xong một bước, làm sao biết bước nào làm tiếp theo?\nTự kiểm tra: sơ đồ khối không có thành phần nào chỉ để trang trí."
+    },
+    {
+     "id": "t6-q10",
+     "q": "Thuật toán đánh răng: (1) Súc miệng cho sạch hết kem; (2) Lấy kem đánh răng lên bàn chải; (3) Chải răng; (4) Rửa sạch bàn chải. Thứ tự đúng là:",
+     "options": [
+      "(1) – (2) – (3) – (4)",
+      "(3) – (2) – (1) – (4)",
+      "(2) – (3) – (1) – (4)",
+      "(4) – (3) – (2) – (1)"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Sắp xếp các bước theo đúng trình tự.\nDấu hiệu nhận biết: thuật toán phải có trình tự hợp lí: việc nào làm trước mới làm được việc sau.\nCách nghĩ: muốn chải răng thì trên bàn chải phải có gì trước? Súc miệng làm sạch kem sau khi chải hay trước khi chải?\nTự kiểm tra: con thử làm theo từng thứ tự trong đầu xem có bước nào làm không được hoặc vô nghĩa không."
+    },
+    {
+     "id": "t6-q11",
+     "q": "Điều gì xảy ra nếu đổi thứ tự các bước trong một thuật toán?",
+     "options": [
+      "Kết quả có thể sai hoặc không thực hiện được",
+      "Kết quả luôn luôn giống hệt",
+      "Thuật toán sẽ nhanh hơn",
+      "Máy tính tự sửa lại thứ tự"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Ảnh hưởng của thứ tự các bước.\nDấu hiệu nhận biết: định nghĩa thuật toán nhấn mạnh từ \"có trình tự\".\nCách nghĩ: ví dụ: đi giày trước rồi mới đi tất thì sao? Kết quả có như mong muốn không?\nTự kiểm tra: máy tính làm đúng những gì được chỉ dẫn, không tự đoán ý con."
+    },
+    {
+     "id": "t6-q12",
+     "q": "Chỉ dẫn nào sau đây KHÔNG đủ rõ ràng để làm một bước trong thuật toán?",
+     "options": [
+      "Đun sôi 1 lít nước",
+      "Cho 2 thìa đường vào cốc",
+      "Rót 200 ml nước vào cốc",
+      "Cho một ít gì đó vào nồi"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm chỉ dẫn mơ hồ.\nDấu hiệu nhận biết: chỉ dẫn rõ ràng thì ai làm cũng hiểu giống nhau: làm gì, với cái gì, bao nhiêu.\nCách nghĩ: đọc từng chỉ dẫn và tự hỏi: mình biết chắc phải cho cái gì, bao nhiêu không?\nTự kiểm tra: tưởng tượng hai bạn cùng làm theo chỉ dẫn con chọn – nếu hai bạn có thể làm khác nhau thì chỉ dẫn đó chưa rõ ràng."
+    },
+    {
+     "id": "t6-q13",
+     "q": "Thuật toán tìm số lớn hơn trong hai số a, b. Với a = 7, b = 12, đầu ra là:",
+     "options": [
+      "7",
+      "19",
+      "12",
+      "5"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Kết quả của thuật toán với hai số cụ thể.\nDấu hiệu nhận biết: thuật toán so sánh hai số và đưa ra số lớn hơn – không cộng, không trừ.\nCách nghĩ: con so sánh a và b: điều kiện a > b đúng hay sai? Nếu sai thì thuật toán đưa ra số nào?\nTự kiểm tra: kết quả phải là một trong hai số đã cho, không phải tổng hay hiệu của chúng."
+    },
+    {
+     "id": "t6-q14",
+     "q": "Trong thuật toán nấu cơm, đầu vào là:",
+     "options": [
+      "Nồi cơm chín",
+      "Gạo, nước, nồi cơm điện",
+      "Việc vo gạo",
+      "Việc bấm nút nấu"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Xác định đầu vào của thuật toán nấu cơm.\nDấu hiệu nhận biết: đầu vào là nguyên liệu, dụng cụ có sẵn trước khi làm.\nCách nghĩ: trước khi bắt đầu, con cần chuẩn bị những gì?\nTự kiểm tra: vo gạo, bấm nút là các việc làm – đó là bước xử lí."
+    },
+    {
+     "id": "t6-q15",
+     "q": "Ưu điểm của mô tả thuật toán bằng sơ đồ khối so với liệt kê các bước là:",
+     "options": [
+      "Trực quan, dễ thấy trình tự và các nhánh rẽ",
+      "Không cần dùng mũi tên",
+      "Viết dài hơn",
+      "Không cần bắt đầu và kết thúc"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điểm mạnh của sơ đồ khối.\nDấu hiệu nhận biết: sơ đồ khối dùng hình và mũi tên thay cho câu văn.\nCách nghĩ: nhìn một sơ đồ có mũi tên nối các khối, con có thấy ngay bước nào làm trước, bước nào rẽ hướng không?\nTự kiểm tra: sơ đồ khối luôn có mũi tên chỉ hướng."
+    },
+    {
+     "id": "t6-q16",
+     "q": "Trong sơ đồ khối tính tổng hai số, bước \"Tổng ← a + b\" được vẽ bằng hình:",
+     "options": [
+      "Elip",
+      "Thoi",
+      "Bình hành",
+      "Chữ nhật"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chọn hình khối cho một bước tính toán.\nDấu hiệu nhận biết: \"Tổng ← a + b\" là một phép tính, máy thực hiện một công việc.\nCách nghĩ: phép tính này là bắt đầu/kết thúc, là nhập/xuất, là kiểm tra điều kiện hay là xử lí?\nTự kiểm tra: bước này không hỏi \"đúng hay sai\" nên không phải hình kiểm tra điều kiện."
+    },
+    {
+     "id": "t6-q17",
+     "q": "Trong sơ đồ khối, bước \"a > b?\" được vẽ bằng hình:",
+     "options": [
+      "Chữ nhật",
+      "Thoi",
+      "Elip",
+      "Bình hành"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn hình khối cho bước so sánh.\nDấu hiệu nhận biết: \"a > b?\" là câu hỏi, câu trả lời chỉ có thể là Đúng hoặc Sai.\nCách nghĩ: hình khối nào có hai lối ra để đi theo hai hướng khác nhau?\nTự kiểm tra: bước so sánh không phải bắt đầu hay kết thúc thuật toán."
+    },
+    {
+     "id": "t6-q18",
+     "q": "Bước \"Nhập điểm Toán và điểm Văn\" trong sơ đồ khối được vẽ bằng hình:",
+     "options": [
+      "Bình hành",
+      "Thoi",
+      "Chữ nhật",
+      "Elip"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chọn hình cho bước nhập dữ liệu.\nDấu hiệu nhận biết: chữ \"Nhập\" -> dữ liệu đi vào thuật toán.\nCách nghĩ: trong bốn loại hình, hình nào dành cho việc nhập vào và đưa ra?\nTự kiểm tra: việc nhập không có hai lối ra Đúng/Sai."
+    },
+    {
+     "id": "t6-q19",
+     "q": "Thuật toán tính trung bình cộng hai số: Bước 1: nhập a, b. Bước 2: tính S = a + b. Bước 3: tính TB = S : 2. Bước 4: đưa ra TB. Với a = 6, b = 10, đầu ra là:",
+     "options": [
+      "16",
+      "4",
+      "8",
+      "12"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Kết quả khi làm đúng theo từng bước.\nDấu hiệu nhận biết: thuật toán có hai bước tính: tính S trước, rồi lấy S chia 2.\nCách nghĩ: thay a và b vào Bước 2 để tìm S. Sau đó lấy S chia cho 2 ở Bước 3.\nTự kiểm tra: nếu con dừng ở Bước 2 thì mới có tổng, chưa phải đầu ra."
+    },
+    {
+     "id": "t6-q20",
+     "q": "Mô tả thuật toán bằng cách liệt kê các bước nghĩa là:",
+     "options": [
+      "Vẽ các hình khối nối bằng mũi tên",
+      "Dùng ngôn ngữ tự nhiên viết lần lượt từng bước",
+      "Viết bằng ngôn ngữ máy chỉ gồm số 0 và 1",
+      "Chụp ảnh từng bước"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Khái niệm \"liệt kê các bước\".\nDấu hiệu nhận biết: \"liệt kê\" là kể ra lần lượt.\nCách nghĩ: ví dụ pha nước chanh: \"Bước 1: cho đường... Bước 2: rót nước...\" được viết bằng gì?\nTự kiểm tra: hình khối nối mũi tên là cách mô tả còn lại – sơ đồ khối."
+    },
+    {
+     "id": "t6-q21",
+     "q": "Một thuật toán đúng phải:",
+     "options": [
+      "Kéo dài mãi mãi không dừng",
+      "Có các bước tuỳ ý, không cần thứ tự",
+      "Chỉ có đúng một bước",
+      "Kết thúc sau một số bước và cho ra kết quả"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Một đặc điểm cần có của thuật toán.\nDấu hiệu nhận biết: thuật toán dùng để giải quyết một vấn đề.\nCách nghĩ: nếu làm mãi không dừng, con có bao giờ nhận được kết quả không?\nTự kiểm tra: thuật toán pha nước chanh có tới 5 bước – không phải chỉ một bước."
+    },
+    {
+     "id": "t6-q22",
+     "q": "Sơ đồ khối của thuật toán luôn bắt đầu bằng khối nào?",
+     "options": [
+      "Hình thoi ghi điều kiện",
+      "Hình chữ nhật ghi phép tính",
+      "Hình elip ghi \"Bắt đầu\"",
+      "Hình bình hành ghi \"Đưa ra kết quả\""
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Khối mở đầu của sơ đồ khối.\nDấu hiệu nhận biết: mỗi sơ đồ khối có một điểm đầu và một điểm cuối được vẽ cùng loại hình.\nCách nghĩ: nhớ lại sơ đồ tính tổng: khối đầu tiên ghi chữ gì, vẽ bằng hình gì?\nTự kiểm tra: \"Đưa ra kết quả\" thường nằm gần cuối sơ đồ."
+    },
+    {
+     "id": "t6-q23",
+     "q": "Trong thuật toán \"Đi từ nhà đến trường\", đầu ra là:",
+     "options": [
+      "Con đã có mặt ở trường",
+      "Con đang ở nhà",
+      "Chiếc xe đạp",
+      "Bản đồ đường đi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Kết quả của thuật toán đi đến trường.\nDấu hiệu nhận biết: đầu ra là điều đạt được khi làm xong tất cả các bước.\nCách nghĩ: mục đích của việc đi là gì? Khi kết thúc, con ở đâu?\nTự kiểm tra: \"đang ở nhà\" là tình trạng lúc bắt đầu."
+    },
+    {
+     "id": "t6-q24",
+     "q": "Bạn An viết thuật toán: \"Bước 1: Rót nước. Bước 2: Khuấy đều. Bước 3: Lấy cốc.\" Thuật toán này sai ở đâu?",
+     "options": [
+      "Thiếu bước kết thúc bằng hình elip",
+      "Thứ tự sai: phải lấy cốc trước khi rót nước",
+      "Có quá nhiều bước",
+      "Dùng ngôn ngữ tự nhiên là sai"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm lỗi của thuật toán.\nDấu hiệu nhận biết: con thử làm theo đúng thứ tự An viết.\nCách nghĩ: ở Bước 1, An rót nước vào đâu khi chưa có thứ để đựng?\nTự kiểm tra: liệt kê bằng ngôn ngữ tự nhiên là một cách mô tả hợp lệ."
+    },
+    {
+     "id": "t6-q25",
+     "q": "Từ tiếng Anh \"Input\" trong thuật toán có nghĩa là:",
+     "options": [
+      "Đầu ra",
+      "Bước xử lí",
+      "Điều kiện",
+      "Đầu vào"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nghĩa của \"Input\".\nDấu hiệu nhận biết: \"in\" nghĩa là vào, \"out\" nghĩa là ra.\nCách nghĩ: Input bắt đầu bằng \"in\" hay \"out\"?\nTự kiểm tra: đầu ra là Output."
+    },
+    {
+     "id": "t6-q26",
+     "q": "Thuật toán kiểm tra một số n là chẵn hay lẻ: nếu n chia hết cho 2 thì thông báo \"chẵn\", nếu không thì thông báo \"lẻ\". Với n = 15, kết quả là:",
+     "options": [
+      "chẵn",
+      "lẻ",
+      "15",
+      "7"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Kết quả thuật toán với n cho trước.\nDấu hiệu nhận biết: thuật toán chỉ đưa ra một trong hai thông báo, tuỳ vào điều kiện.\nCách nghĩ: con kiểm tra điều kiện: n có chia hết cho 2 không? Điều kiện đúng thì đi nhánh nào, sai thì đi nhánh nào?\nTự kiểm tra: thuật toán thông báo bằng chữ, không đưa ra một con số."
+    },
+    {
+     "id": "t6-q27",
+     "q": "Ví dụ nào sau đây là một thuật toán trong cuộc sống?",
+     "options": [
+      "Một bức tranh phong cảnh",
+      "Tên của một bạn trong lớp",
+      "Công thức làm bánh có các bước rõ ràng",
+      "Một bài hát"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhận ra thuật toán trong đời sống.\nDấu hiệu nhận biết: thuật toán là các chỉ dẫn có trình tự để đạt một kết quả.\nCách nghĩ: thứ nào cho con biết làm gì trước, làm gì sau để có được một sản phẩm?\nTự kiểm tra: tên một bạn chỉ là thông tin, không chỉ dẫn con làm gì."
+    },
+    {
+     "id": "t6-q28",
+     "q": "Từ khối hình thoi trong sơ đồ khối có mấy hướng đi ra?",
+     "options": [
+      "Hai hướng (Đúng và Sai)",
+      "Không có hướng nào",
+      "Một hướng",
+      "Bốn hướng"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Số lối ra của khối kiểm tra điều kiện.\nDấu hiệu nhận biết: điều kiện chỉ có thể đúng hoặc sai.\nCách nghĩ: mỗi kết quả của điều kiện cần một lối đi riêng. Có mấy kết quả?\nTự kiểm tra: nếu không có hướng đi ra thì thuật toán dừng giữa chừng."
+    },
+    {
+     "id": "t6-q29",
+     "q": "Sắp xếp đúng thứ tự các khối trong sơ đồ tính diện tích hình chữ nhật: (1) Đưa ra S; (2) Bắt đầu; (3) S ← dài × rộng; (4) Nhập chiều dài, chiều rộng; (5) Kết thúc.",
+     "options": [
+      "(2) – (3) – (4) – (1) – (5)",
+      "(4) – (2) – (3) – (1) – (5)",
+      "(2) – (4) – (1) – (3) – (5)",
+      "(2) – (4) – (3) – (1) – (5)"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thứ tự các khối trong sơ đồ.\nDấu hiệu nhận biết: một khối chỉ làm được khi những thứ nó cần đã có từ các khối phía trước.\nCách nghĩ: muốn tính S phải có số liệu nào trước? Muốn đưa ra S thì S phải được tính chưa?\nTự kiểm tra: thứ tự nào không mở đầu bằng khối \"Bắt đầu\" là chưa đúng."
+    },
+    {
+     "id": "t6-q30",
+     "q": "Thuật toán: Bước 1: nhập số x. Bước 2: y ← x × 2. Bước 3: z ← y + 3. Bước 4: đưa ra z. Với x = 5, đầu ra là:",
+     "options": [
+      "10",
+      "16",
+      "8",
+      "13"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đầu ra khi làm đúng theo từng bước.\nDấu hiệu nhận biết: mỗi bước dùng kết quả của bước trước.\nCách nghĩ: thay x vào Bước 2 để tìm y. Lấy y đó thay vào Bước 3 để tìm z.\nTự kiểm tra: tính ngược lại: lấy z trừ 3 rồi chia 2, phải ra đúng x ban đầu."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Bài 16. Các cấu trúc điều khiển",
+   "theory": {
+    "intro": "Bài này con học ba cấu trúc điều khiển cơ bản dùng để mô tả mọi thuật toán: cấu trúc tuần tự, cấu trúc rẽ nhánh và cấu trúc lặp, cùng cách biểu diễn chúng bằng lời và bằng sơ đồ khối.",
+    "sections": [
+     {
+      "heading": "1. Cấu trúc tuần tự",
+      "content": "Cấu trúc tuần tự: các bước được thực hiện lần lượt, bước này xong mới đến bước kế tiếp, theo đúng thứ tự từ trên xuống dưới, không bỏ qua bước nào, không quay lại.\nTrong sơ đồ khối: các khối nối với nhau thành một đường thẳng bằng các mũi tên.\nMọi thuật toán đều có ba loại cấu trúc cơ bản: tuần tự, rẽ nhánh, lặp. Chỉ cần ba cấu trúc này là mô tả được mọi thuật toán.",
+      "examples": [
+       "Thuật toán nấu mì: đun sôi nước -> cho mì vào nồi -> đợi 3 phút -> cho gia vị -> múc ra bát. Các bước nối tiếp nhau -> cấu trúc tuần tự."
+      ]
+     },
+     {
+      "heading": "2. Cấu trúc rẽ nhánh",
+      "content": "Cấu trúc rẽ nhánh: tuỳ theo điều kiện đúng hay sai mà thực hiện các công việc khác nhau.\n- Rẽ nhánh dạng thiếu: \"Nếu <điều kiện> thì <công việc>\". Điều kiện đúng thì làm công việc; điều kiện sai thì bỏ qua, làm tiếp bước sau.\n- Rẽ nhánh dạng đủ: \"Nếu <điều kiện> thì <công việc 1>, nếu không thì <công việc 2>\". Điều kiện đúng làm công việc 1, sai làm công việc 2.\nTrong sơ đồ khối: điều kiện vẽ bằng hình thoi, có hai nhánh Đúng và Sai.",
+      "examples": [
+       "Dạng thiếu: Nếu trời mưa thì mang áo mưa.",
+       "Dạng đủ: Nếu điểm kiểm tra ≥ 5 thì thông báo \"Đạt\", nếu không thì thông báo \"Chưa đạt\"."
+      ]
+     },
+     {
+      "heading": "3. Cấu trúc lặp",
+      "content": "Cấu trúc lặp: một hoặc một nhóm công việc được thực hiện lặp đi lặp lại nhiều lần.\n- Lặp với số lần biết trước: biết trước phải lặp mấy lần. Ví dụ: \"Lặp lại 10 lần: chống đẩy\".\n- Lặp với số lần chưa biết trước (lặp có điều kiện): lặp cho đến khi một điều kiện được thoả mãn (hoặc lặp khi điều kiện còn đúng). Ví dụ: \"Lặp lại cho đến khi đầy bể: múc một xô nước đổ vào bể\".\nTrong sơ đồ khối, cấu trúc lặp có mũi tên quay ngược lên trên để làm lại các bước.\nDùng cấu trúc lặp giúp mô tả thuật toán ngắn gọn, không phải viết lại một việc nhiều lần.",
+      "examples": [
+       "Vẽ hình vuông: Lặp lại 4 lần: {đi thẳng 10 bước, quay phải 90 độ} -> lặp với số lần biết trước.",
+       "Rửa bát: Lặp lại cho đến khi hết bát bẩn: {lấy một cái bát, rửa sạch, úp lên giá} -> lặp với số lần chưa biết trước."
+      ]
+     },
+     {
+      "heading": "4. Kết hợp các cấu trúc",
+      "content": "Một thuật toán thường kết hợp nhiều cấu trúc: trong cấu trúc lặp có thể có rẽ nhánh, các bước tuần tự xen kẽ...\nKhi đọc thuật toán, con tìm dấu hiệu:\n- Có từ \"Nếu... thì...\" -> rẽ nhánh.\n- Có từ \"Lặp lại...\", \"cho đến khi\", \"trong khi\", \"... lần\" -> lặp.\n- Các bước nối tiếp không điều kiện, không lặp -> tuần tự.",
+      "examples": [
+       "Kiểm tra bài tập của 30 học sinh: Lặp lại 30 lần: {lấy vở một bạn; Nếu bạn làm đủ bài thì đánh dấu ✓, nếu không thì ghi tên bạn}. Có cả lặp và rẽ nhánh."
+      ]
+     }
+    ],
+    "memorize": [
+     "Ba cấu trúc điều khiển cơ bản: tuần tự, rẽ nhánh, lặp.",
+     "Tuần tự: các bước thực hiện lần lượt từ trên xuống.",
+     "Rẽ nhánh dạng thiếu: Nếu… thì…; dạng đủ: Nếu… thì…, nếu không thì…",
+     "Lặp: với số lần biết trước (Lặp lại n lần) hoặc số lần chưa biết trước (Lặp cho đến khi / trong khi điều kiện).",
+     "Điều kiện trong sơ đồ khối: hình thoi, hai nhánh Đúng/Sai.",
+     "Ba cấu trúc này đủ để mô tả mọi thuật toán."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t7-q1",
+     "q": "Ba cấu trúc điều khiển cơ bản để mô tả thuật toán là:",
+     "options": [
+      "Tuần tự, rẽ nhánh, lặp",
+      "Nhập, xuất, lưu",
+      "Bắt đầu, giữa, kết thúc",
+      "Cộng, trừ, nhân"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên ba cấu trúc điều khiển.\nDấu hiệu nhận biết: đây là cách các bước được \"điều khiển\": đi thẳng, chọn đường, hay làm lại.\nCách nghĩ: nhớ lại ba tên gọi trong bài: làm lần lượt, chọn một trong hai, làm đi làm lại.\nTự kiểm tra: cộng, trừ, nhân là các phép tính, không phải cấu trúc điều khiển."
+    },
+    {
+     "id": "t7-q2",
+     "q": "\"Nếu trời mưa thì mang áo mưa\" là ví dụ của cấu trúc:",
+     "options": [
+      "Tuần tự",
+      "Lặp với số lần biết trước",
+      "Rẽ nhánh dạng thiếu",
+      "Rẽ nhánh dạng đủ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhận dạng cấu trúc của câu.\nDấu hiệu nhận biết: có cặp từ \"Nếu… thì…\" -> có điều kiện.\nCách nghĩ: câu có nói phải làm gì khi trời KHÔNG mưa không? Dạng nào chỉ có việc cho trường hợp đúng?\nTự kiểm tra: câu không có việc gì được làm lại nhiều lần nên không phải lặp."
+    },
+    {
+     "id": "t7-q3",
+     "q": "\"Nếu điểm ≥ 5 thì thông báo Đạt, nếu không thì thông báo Chưa đạt\" là cấu trúc:",
+     "options": [
+      "Rẽ nhánh dạng thiếu",
+      "Rẽ nhánh dạng đủ",
+      "Lặp",
+      "Tuần tự"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhận dạng cấu trúc của câu.\nDấu hiệu nhận biết: có \"Nếu… thì…\" và thêm \"nếu không thì…\".\nCách nghĩ: câu này có chỉ ra việc làm cho cả trường hợp điều kiện đúng và trường hợp điều kiện sai không? Gọi là dạng gì?\nTự kiểm tra: không có việc gì làm lặp lại nhiều lần."
+    },
+    {
+     "id": "t7-q4",
+     "q": "Cấu trúc tuần tự là cấu trúc mà:",
+     "options": [
+      "Các bước được thực hiện lặp đi lặp lại",
+      "Chọn một trong hai việc tuỳ điều kiện",
+      "Các bước được thực hiện ngẫu nhiên",
+      "Các bước được thực hiện lần lượt, bước này xong mới đến bước sau"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Khái niệm cấu trúc tuần tự.\nDấu hiệu nhận biết: \"tuần tự\" nghĩa là theo thứ tự lần lượt.\nCách nghĩ: con xếp hàng mua đồ – lần lượt từng người. Cấu trúc tuần tự giống như vậy.\nTự kiểm tra: chọn một trong hai việc là cấu trúc rẽ nhánh."
+    },
+    {
+     "id": "t7-q5",
+     "q": "\"Lặp lại 10 lần: nhảy dây\" là ví dụ của:",
+     "options": [
+      "Lặp với số lần biết trước",
+      "Lặp với số lần chưa biết trước",
+      "Rẽ nhánh dạng đủ",
+      "Tuần tự"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Loại cấu trúc lặp trong câu.\nDấu hiệu nhận biết: có chữ \"Lặp lại\" -> cấu trúc lặp. Tiếp theo, xem số lần lặp có được cho sẵn không.\nCách nghĩ: trước khi bắt đầu, con đã biết phải nhảy bao nhiêu lần chưa?\nTự kiểm tra: câu không có \"Nếu… thì…\" nên không phải rẽ nhánh."
+    },
+    {
+     "id": "t7-q6",
+     "q": "\"Lặp lại cho đến khi đầy bể: múc một xô nước đổ vào bể\" là ví dụ của:",
+     "options": [
+      "Lặp với số lần biết trước",
+      "Rẽ nhánh dạng thiếu",
+      "Lặp với số lần chưa biết trước",
+      "Tuần tự"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Loại cấu trúc lặp.\nDấu hiệu nhận biết: \"cho đến khi\" -> việc lặp dừng lại khi một điều kiện xảy ra.\nCách nghĩ: trước khi bắt đầu, con có biết chính xác cần múc bao nhiêu xô không?\nTự kiểm tra: có từ \"Lặp lại\" nên đây không phải cấu trúc tuần tự."
+    },
+    {
+     "id": "t7-q7",
+     "q": "Trong sơ đồ khối, cấu trúc rẽ nhánh luôn có khối hình gì?",
+     "options": [
+      "Hình elip",
+      "Hình thoi",
+      "Hình bình hành",
+      "Hình tròn nhỏ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Khối đặc trưng của cấu trúc rẽ nhánh.\nDấu hiệu nhận biết: rẽ nhánh luôn cần kiểm tra một điều kiện.\nCách nghĩ: ở Bài 15, điều kiện được vẽ bằng hình gì?\nTự kiểm tra: hình elip là bắt đầu/kết thúc."
+    },
+    {
+     "id": "t7-q8",
+     "q": "Thuật toán \"Thức dậy -> Đánh răng -> Rửa mặt -> Ăn sáng -> Đi học\" thuộc cấu trúc:",
+     "options": [
+      "Rẽ nhánh",
+      "Lặp với số lần biết trước",
+      "Lặp với số lần chưa biết trước",
+      "Tuần tự"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhận dạng cấu trúc của chuỗi việc buổi sáng.\nDấu hiệu nhận biết: các việc nối nhau bằng mũi tên, không có \"nếu\", không có \"lặp lại\".\nCách nghĩ: có bước nào phải chọn hoặc phải làm lại nhiều lần không? Nếu không thì các bước chạy thế nào?\nTự kiểm tra: không có điều kiện nào nên không thể là rẽ nhánh."
+    },
+    {
+     "id": "t7-q9",
+     "q": "Trong rẽ nhánh dạng thiếu \"Nếu <điều kiện> thì <công việc>\", khi điều kiện SAI thì:",
+     "options": [
+      "Bỏ qua công việc, thực hiện bước tiếp theo",
+      "Thực hiện công việc hai lần",
+      "Dừng hẳn thuật toán",
+      "Quay lại từ đầu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điều xảy ra khi điều kiện sai trong dạng thiếu.\nDấu hiệu nhận biết: dạng thiếu chỉ có công việc cho trường hợp điều kiện đúng.\nCách nghĩ: \"Nếu trời mưa thì mang áo mưa\" – hôm trời nắng, con có mang áo mưa không? Rồi con làm gì tiếp?\nTự kiểm tra: thuật toán không dừng hẳn chỉ vì một điều kiện sai."
+    },
+    {
+     "id": "t7-q10",
+     "q": "Vì sao nên dùng cấu trúc lặp khi mô tả thuật toán?",
+     "options": [
+      "Để thuật toán dài hơn",
+      "Để thuật toán không bao giờ dừng",
+      "Để mô tả ngắn gọn, không phải viết lại một việc nhiều lần",
+      "Để bỏ qua điều kiện"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lợi ích của cấu trúc lặp.\nDấu hiệu nhận biết: so sánh viết \"đi thẳng, quay phải\" 4 lần với viết \"Lặp lại 4 lần: đi thẳng, quay phải\".\nCách nghĩ: cách viết nào ngắn hơn? Nếu cần lặp 100 lần thì sao?\nTự kiểm tra: lặp đúng cách vẫn phải dừng lại – thuật toán phải kết thúc."
+    },
+    {
+     "id": "t7-q11",
+     "q": "Thuật toán vẽ hình vuông: \"Lặp lại 4 lần: {đi thẳng 10 bước; quay phải 90 độ}\". Nhân vật đi thẳng tổng cộng bao nhiêu bước?",
+     "options": [
+      "10 bước",
+      "14 bước",
+      "90 bước",
+      "40 bước"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tổng số bước đi sau khi lặp xong.\nDấu hiệu nhận biết: mỗi lần lặp đi một số bước như nhau; có số lần lặp cho trước.\nCách nghĩ: mỗi lần lặp đi mấy bước? Lặp mấy lần? Vậy con dùng phép tính gì để tìm tổng?\nTự kiểm tra: 10 bước chỉ là quãng đường của một lần lặp."
+    },
+    {
+     "id": "t7-q12",
+     "q": "Thuật toán: \"Nếu a > b thì in ra a, nếu không thì in ra b\". Với a = 4, b = 9, máy in ra:",
+     "options": [
+      "4",
+      "9",
+      "13",
+      "Không in gì"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Kết quả của rẽ nhánh dạng đủ với số cụ thể.\nDấu hiệu nhận biết: dạng đủ luôn làm đúng một trong hai việc.\nCách nghĩ: con kiểm tra điều kiện a > b với a = 4, b = 9: đúng hay sai? Sai thì làm việc ở nhánh nào?\nTự kiểm tra: rẽ nhánh dạng đủ không bao giờ \"không làm gì\"."
+    },
+    {
+     "id": "t7-q13",
+     "q": "Thuật toán: \"Nếu n chia hết cho 5 thì in ra 'Có'\". Với n = 12, máy:",
+     "options": [
+      "In ra 'Có'",
+      "In ra 'Không'",
+      "Không in gì",
+      "In ra 12"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Kết quả của rẽ nhánh dạng thiếu khi thử với n = 12.\nDấu hiệu nhận biết: câu chỉ có \"Nếu… thì…\", không có \"nếu không thì\".\nCách nghĩ: 12 có chia hết cho 5 không? Nếu điều kiện sai, thuật toán có chỉ dẫn làm việc gì không?\nTự kiểm tra: chữ 'Không' không xuất hiện ở đâu trong thuật toán."
+    },
+    {
+     "id": "t7-q14",
+     "q": "Từ ngữ nào thường là dấu hiệu của cấu trúc lặp?",
+     "options": [
+      "\"Lặp lại… lần\", \"cho đến khi\"",
+      "\"Nếu… thì…\"",
+      "\"Bắt đầu\", \"Kết thúc\"",
+      "\"Nhập\", \"Đưa ra\""
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Từ ngữ báo hiệu có lặp.\nDấu hiệu nhận biết: lặp là làm đi làm lại.\nCách nghĩ: khi nói một việc phải làm nhiều lần, người ta thường dùng những từ nào?\nTự kiểm tra: \"Nếu… thì…\" là dấu hiệu của rẽ nhánh."
+    },
+    {
+     "id": "t7-q15",
+     "q": "Trong sơ đồ khối, cấu trúc lặp được nhận ra nhờ:",
+     "options": [
+      "Chỉ có một khối duy nhất",
+      "Không có mũi tên",
+      "Có mũi tên quay ngược lên để làm lại các bước",
+      "Có hai khối elip ở giữa sơ đồ"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đặc điểm hình vẽ của cấu trúc lặp.\nDấu hiệu nhận biết: lặp là làm lại các bước đã làm.\nCách nghĩ: muốn quay lại làm bước ở phía trên, mũi tên phải chỉ theo hướng nào?\nTự kiểm tra: sơ đồ khối nào cũng có mũi tên."
+    },
+    {
+     "id": "t7-q16",
+     "q": "Rửa bát: \"Trong khi còn bát bẩn: lấy một cái bát, rửa sạch, úp lên giá\". Đây là lặp với số lần:",
+     "options": [
+      "Biết trước là 10 lần",
+      "Chưa biết trước",
+      "Biết trước là 1 lần",
+      "Không lặp lần nào"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số lần lặp có biết trước không.\nDấu hiệu nhận biết: \"trong khi còn…\" -> việc lặp phụ thuộc vào một điều kiện.\nCách nghĩ: thuật toán có nói rõ có bao nhiêu cái bát không? Con dừng lại khi nào?\nTự kiểm tra: đề không ghi con số 10 ở đâu cả."
+    },
+    {
+     "id": "t7-q17",
+     "q": "Cô giáo chấm bài: \"Lặp lại với mỗi bài trong 35 bài: Nếu bài đúng thì cho điểm 10, nếu không thì ghi nhận xét\". Thuật toán này có những cấu trúc nào?",
+     "options": [
+      "Chỉ có tuần tự",
+      "Chỉ có rẽ nhánh",
+      "Lặp và rẽ nhánh",
+      "Chỉ có lặp"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tất cả các cấu trúc trong một thuật toán.\nDấu hiệu nhận biết: tìm cả hai loại dấu hiệu: \"Lặp lại…\" và \"Nếu… thì…\".\nCách nghĩ: con gạch chân các từ dấu hiệu. Có từ báo lặp không? Có từ báo rẽ nhánh không?\nTự kiểm tra: một thuật toán có thể kết hợp nhiều cấu trúc cùng lúc."
+    },
+    {
+     "id": "t7-q18",
+     "q": "Thuật toán: \"S ← 0; Lặp lại 3 lần: S ← S + 2; Đưa ra S\". Kết quả đưa ra là:",
+     "options": [
+      "2",
+      "5",
+      "3",
+      "6"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Giá trị của S sau khi lặp xong.\nDấu hiệu nhận biết: S bắt đầu bằng 0, mỗi lần lặp S tăng thêm một lượng như nhau.\nCách nghĩ: viết ra từng lần: sau lần 1, S bằng bao nhiêu? Sau lần 2? Sau lần 3?\nTự kiểm tra: số lần lặp nhân với lượng tăng mỗi lần phải bằng kết quả (vì S bắt đầu từ 0)."
+    },
+    {
+     "id": "t7-q19",
+     "q": "Trong rẽ nhánh dạng đủ, mỗi lần thực hiện thì:",
+     "options": [
+      "Chỉ một trong hai công việc được thực hiện",
+      "Cả hai công việc đều được thực hiện",
+      "Không công việc nào được thực hiện",
+      "Công việc được lặp mãi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số công việc được làm trong một lần rẽ nhánh dạng đủ.\nDấu hiệu nhận biết: điều kiện chỉ có thể đúng hoặc sai, không thể vừa đúng vừa sai.\nCách nghĩ: ví dụ \"Đạt/Chưa đạt\": một bạn có thể nhận cùng lúc cả hai thông báo không?\nTự kiểm tra: dạng đủ luôn có việc để làm ở cả hai nhánh, nên không thể \"không làm gì\"."
+    },
+    {
+     "id": "t7-q20",
+     "q": "Câu nào là rẽ nhánh dạng đủ?",
+     "options": [
+      "Nếu đói thì ăn cơm",
+      "Lặp lại 5 lần: vỗ tay",
+      "Nếu đèn xanh thì đi, nếu không thì dừng lại",
+      "Mở cửa, bước vào, đóng cửa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm câu có rẽ nhánh dạng đủ.\nDấu hiệu nhận biết: dạng đủ có việc làm cho cả khi điều kiện đúng và khi điều kiện sai.\nCách nghĩ: trước hết tìm các câu có điều kiện \"Nếu… thì…\". Trong số đó, câu nào nói cả trường hợp ngược lại?\nTự kiểm tra: câu \"Lặp lại 5 lần\" là lặp, không phải rẽ nhánh."
+    },
+    {
+     "id": "t7-q21",
+     "q": "\"Lặp lại 5 lần: viết từ 'chăm chỉ' vào vở\". Sau khi thực hiện, trong vở có bao nhiêu từ \"chăm chỉ\"?",
+     "options": [
+      "1",
+      "5",
+      "10",
+      "Không biết được"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số lần công việc được thực hiện.\nDấu hiệu nhận biết: lặp với số lần biết trước – con số đã có trong câu.\nCách nghĩ: mỗi lần lặp viết mấy từ? Lặp bao nhiêu lần?\nTự kiểm tra: vì số lần lặp đã cho sẵn nên chắc chắn tính được."
+    },
+    {
+     "id": "t7-q22",
+     "q": "Trong sơ đồ khối của cấu trúc rẽ nhánh, từ khối hình thoi đi ra:",
+     "options": [
+      "Một nhánh duy nhất",
+      "Ba nhánh",
+      "Không có nhánh nào",
+      "Hai nhánh: Đúng và Sai"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Số nhánh đi ra từ khối điều kiện.\nDấu hiệu nhận biết: điều kiện chỉ có hai khả năng.\nCách nghĩ: mỗi khả năng của điều kiện cần một hướng đi riêng. Có mấy khả năng?\nTự kiểm tra: nếu chỉ có một nhánh thì không gọi là \"rẽ nhánh\"."
+    },
+    {
+     "id": "t7-q23",
+     "q": "Lan tưới cây: \"Lặp lại cho đến khi tưới hết các chậu cây: tưới một chậu\". Nếu vườn có 8 chậu, việc \"tưới một chậu\" được thực hiện mấy lần?",
+     "options": [
+      "8 lần",
+      "1 lần",
+      "Vô số lần",
+      "16 lần"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số lần lặp khi đã biết số chậu.\nDấu hiệu nhận biết: lặp dừng lại khi điều kiện \"tưới hết các chậu\" xảy ra.\nCách nghĩ: mỗi lần tưới được mấy chậu? Cần tưới bao nhiêu lần thì hết tất cả các chậu?\nTự kiểm tra: lặp có điều kiện vẫn phải dừng, không lặp vô số lần."
+    },
+    {
+     "id": "t7-q24",
+     "q": "Đâu là ví dụ về cấu trúc lặp trong cuộc sống?",
+     "options": [
+      "Nếu trời lạnh thì mặc áo ấm",
+      "Chạy quanh sân trường 5 vòng",
+      "Mở sách rồi đọc bài",
+      "Nếu khát thì uống nước"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm hoạt động được làm đi làm lại.\nDấu hiệu nhận biết: cấu trúc lặp là một việc được thực hiện nhiều lần.\nCách nghĩ: trong mỗi hoạt động, có việc nào được làm đi làm lại một số lần không?\nTự kiểm tra: câu có \"Nếu… thì…\" là rẽ nhánh."
+    },
+    {
+     "id": "t7-q25",
+     "q": "Thuật toán: \"Nếu x < 0 thì x ← -x\". Với x = -6, sau khi thực hiện, x bằng:",
+     "options": [
+      "-6",
+      "0",
+      "6",
+      "-12"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Giá trị của x sau khi chạy thuật toán.\nDấu hiệu nhận biết: rẽ nhánh dạng thiếu: chỉ thay đổi x khi điều kiện đúng.\nCách nghĩ: x = -6 có nhỏ hơn 0 không? Nếu có, x ← -x nghĩa là đổi dấu x. Đổi dấu -6 được số nào?\nTự kiểm tra: nếu điều kiện đúng thì x phải khác giá trị ban đầu."
+    },
+    {
+     "id": "t7-q26",
+     "q": "Thuật toán: \"Nếu x < 0 thì x ← -x\". Với x = 5, sau khi thực hiện, x bằng:",
+     "options": [
+      "5",
+      "-5",
+      "0",
+      "10"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Giá trị của x khi điều kiện có thể không thoả mãn.\nDấu hiệu nhận biết: rẽ nhánh dạng thiếu – điều kiện sai thì bỏ qua công việc.\nCách nghĩ: 5 có nhỏ hơn 0 không? Nếu điều kiện sai, x có bị thay đổi không?\nTự kiểm tra: thuật toán không có phép cộng nào nên x không thể tăng lên."
+    },
+    {
+     "id": "t7-q27",
+     "q": "Phát biểu nào đúng?",
+     "options": [
+      "Mỗi thuật toán chỉ được dùng một loại cấu trúc",
+      "Cấu trúc lặp không bao giờ dừng",
+      "Rẽ nhánh dạng thiếu có hai công việc",
+      "Mọi thuật toán đều mô tả được bằng ba cấu trúc tuần tự, rẽ nhánh, lặp"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm phát biểu đúng về các cấu trúc điều khiển.\nDấu hiệu nhận biết: mỗi câu nói về một đặc điểm của các cấu trúc điều khiển.\nCách nghĩ: xét từng câu và thử tìm một ví dụ đã học trong bài khiến câu đó sai. Câu nào không tìm được ví dụ phản bác?\nTự kiểm tra: một thuật toán đúng phải dừng sau một số bước."
+    },
+    {
+     "id": "t7-q28",
+     "q": "Đếm từ 1 đến 100, mỗi lần nói một số: cách mô tả ngắn gọn nhất là dùng cấu trúc:",
+     "options": [
+      "Tuần tự, viết 100 bước",
+      "Rẽ nhánh dạng thiếu",
+      "Lặp",
+      "Rẽ nhánh dạng đủ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cấu trúc giúp mô tả ngắn gọn một việc phải làm nhiều lần.\nDấu hiệu nhận biết: \"mỗi lần nói một số\" – cùng một việc được làm 100 lần.\nCách nghĩ: viết 100 dòng thì quá dài. Cấu trúc nào cho phép viết việc đó một lần và nói số lần làm?\nTự kiểm tra: không có điều kiện \"nếu…\" nào trong yêu cầu."
+    },
+    {
+     "id": "t7-q29",
+     "q": "Thuật toán: \"Lặp lại 3 lần: {Nếu ô trước mặt trống thì tiến 1 ô}\". Robot đứng trước một dãy ô: ô 1 trống, ô 2 trống, ô 3 có đá chắn. Robot tiến được bao nhiêu ô?",
+     "options": [
+      "3 ô",
+      "2 ô",
+      "1 ô",
+      "0 ô"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số ô robot đi được khi kết hợp lặp và rẽ nhánh.\nDấu hiệu nhận biết: mỗi lần lặp, robot kiểm tra điều kiện trước rồi mới tiến.\nCách nghĩ: làm từng lần: lần 1 ô trước mặt có trống không? Tiến chưa? Lần 2? Lần 3 trước mặt robot là ô nào?\nTự kiểm tra: robot không thể đi xuyên qua ô có đá chắn."
+    },
+    {
+     "id": "t7-q30",
+     "q": "Thuật toán: \"T ← 1; Lặp lại 4 lần: T ← T × 2; Đưa ra T\". Kết quả là:",
+     "options": [
+      "8",
+      "4",
+      "16",
+      "9"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Giá trị T sau khi lặp xong.\nDấu hiệu nhận biết: T bắt đầu bằng 1, mỗi lần lặp T được nhân đôi.\nCách nghĩ: ghi từng lần: lúc đầu T = 1; sau lần 1 T = ?; sau lần 2 T = ?... làm đủ 4 lần.\nTự kiểm tra: đếm lại xem con đã nhân đủ 4 lần chưa, không thừa không thiếu."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "title": "Bài 17. Chương trình máy tính",
+   "theory": {
+    "intro": "Bài này con học chương trình máy tính là gì, ngôn ngữ lập trình là gì, mối liên hệ giữa thuật toán và chương trình, và làm quen với môi trường lập trình trực quan Scratch để thể hiện các cấu trúc tuần tự, rẽ nhánh, lặp.",
+    "sections": [
+     {
+      "heading": "1. Chương trình máy tính và ngôn ngữ lập trình",
+      "content": "Máy tính không tự hiểu thuật toán viết bằng lời nói. Muốn máy tính thực hiện thuật toán, cần viết thuật toán thành chương trình.\nChương trình máy tính là một dãy các lệnh mà máy tính có thể hiểu và thực hiện được.\nNgôn ngữ lập trình là ngôn ngữ dùng để viết chương trình máy tính (ví dụ: Scratch, Python, Pascal, C...).\nViết chương trình (lập trình) là chuyển thuật toán thành dãy lệnh bằng ngôn ngữ lập trình.\nMáy tính thực hiện chương trình rất nhanh và chính xác, đúng như các lệnh đã viết – nếu thuật toán sai thì kết quả cũng sai.",
+      "examples": [
+       "Thuật toán \"Chào bạn\" bằng lời: nói \"Xin chào\" trong 2 giây. Trong Scratch, con kéo khối lệnh \"nói Xin chào! trong 2 giây\" – đó là chương trình."
+      ]
+     },
+     {
+      "heading": "2. Làm quen với Scratch",
+      "content": "Scratch là ngôn ngữ lập trình trực quan: chương trình được tạo bằng cách kéo thả và ghép các khối lệnh (như ghép các miếng xếp hình), không phải gõ lệnh.\nMàn hình Scratch gồm:\n- Khu vực các nhóm lệnh và khối lệnh (bên trái).\n- Khu vực lập trình (ở giữa): nơi kéo thả, ghép các khối lệnh.\n- Sân khấu (bên phải, phía trên): nơi nhân vật hoạt động, hiển thị kết quả.\n- Khu vực nhân vật (bên dưới sân khấu): danh sách các nhân vật (sprite); nhân vật mặc định là chú mèo.\nCác nhóm lệnh có màu khác nhau: Chuyển động (xanh dương), Hiển thị (tím), Âm thanh (hồng), Sự kiện (vàng), Điều khiển (cam), Cảm biến (xanh nhạt), Các phép toán (xanh lá), Các biến số (cam đậm).",
+      "examples": [
+       "Chương trình đầu tiên: khối \"khi bấm vào lá cờ xanh\" (nhóm Sự kiện) ghép với khối \"di chuyển 10 bước\" (nhóm Chuyển động). Bấm lá cờ xanh, chú mèo đi 10 bước."
+      ]
+     },
+     {
+      "heading": "3. Thể hiện các cấu trúc điều khiển trong Scratch",
+      "content": "- Tuần tự: các khối lệnh ghép nối tiếp từ trên xuống, thực hiện lần lượt.\n- Rẽ nhánh dạng thiếu: khối \"nếu <điều kiện> thì\".\n- Rẽ nhánh dạng đủ: khối \"nếu <điều kiện> thì … nếu không thì …\".\n- Lặp với số lần biết trước: khối \"lặp lại 10\" (đổi được số lần).\n- Lặp với số lần chưa biết trước: khối \"lặp lại cho đến khi <điều kiện>\".\n- Lặp mãi mãi: khối \"liên tục\".\nCác khối rẽ nhánh và lặp nằm trong nhóm Điều khiển; điều kiện (hình lục giác) lấy từ nhóm Cảm biến hoặc Các phép toán.",
+      "examples": [
+       "Vẽ hình vuông: khi bấm vào lá cờ xanh -> lặp lại 4 { di chuyển 100 bước; xoay phải 90 độ }.",
+       "Nếu đang chạm cạnh sân khấu thì nói \"Ối!\" -> dùng khối \"nếu … thì\" với điều kiện \"đang chạm cạnh\" (nhóm Cảm biến)."
+      ]
+     },
+     {
+      "heading": "4. Chạy và dừng chương trình",
+      "content": "- Bấm lá cờ xanh phía trên sân khấu để bắt đầu chạy chương trình có khối \"khi bấm vào lá cờ xanh\".\n- Bấm nút đỏ (hình bát giác) để dừng chương trình.\n- Có thể nháy chuột vào một khối lệnh để chạy thử riêng khối đó.\nKhi kết quả chưa đúng, con kiểm tra lại thuật toán và các khối lệnh (thứ tự, số lần lặp, điều kiện), sửa rồi chạy lại.",
+      "examples": [
+       "Chú mèo chỉ vẽ được 3 cạnh thay vì 4: con kiểm tra lại số lần trong khối \"lặp lại\"."
+      ]
+     }
+    ],
+    "memorize": [
+     "Chương trình máy tính là dãy các lệnh mà máy tính có thể hiểu và thực hiện được.",
+     "Ngôn ngữ lập trình là ngôn ngữ dùng để viết chương trình (Scratch, Python...).",
+     "Chương trình là thuật toán được viết bằng ngôn ngữ lập trình.",
+     "Scratch: lập trình trực quan bằng kéo thả khối lệnh; nhân vật hoạt động trên sân khấu.",
+     "Nhóm Điều khiển: lặp lại n, lặp lại cho đến khi, liên tục, nếu… thì, nếu… thì… nếu không thì.",
+     "Bấm lá cờ xanh để chạy, nút đỏ để dừng chương trình."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t8-q1",
+     "q": "Chương trình máy tính là:",
+     "options": [
+      "Một dãy các lệnh mà máy tính có thể hiểu và thực hiện được",
+      "Một chiếc máy tính mới",
+      "Một bức tranh vẽ trên máy tính",
+      "Một trang web tin tức"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Định nghĩa chương trình máy tính.\nDấu hiệu nhận biết: chương trình là thứ \"ra lệnh\" cho máy tính làm việc.\nCách nghĩ: máy tính làm việc theo cái gì? Cái đó phải viết sao cho máy hiểu được.\nTự kiểm tra: chương trình không phải là một thiết bị phần cứng."
+    },
+    {
+     "id": "t8-q2",
+     "q": "Ngôn ngữ dùng để viết chương trình máy tính được gọi là:",
+     "options": [
+      "Ngôn ngữ tự nhiên",
+      "Ngôn ngữ lập trình",
+      "Ngôn ngữ kí hiệu tay",
+      "Tiếng mẹ đẻ"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên gọi loại ngôn ngữ để viết chương trình.\nDấu hiệu nhận biết: viết chương trình còn được gọi là \"lập trình\".\nCách nghĩ: ngôn ngữ dùng để lập trình thì gọi là gì?\nTự kiểm tra: ngôn ngữ tự nhiên là lời nói, chữ viết hằng ngày – dùng để liệt kê các bước thuật toán."
+    },
+    {
+     "id": "t8-q3",
+     "q": "Scratch là:",
+     "options": [
+      "Một phần mềm diệt virus",
+      "Một trình duyệt web",
+      "Một ngôn ngữ lập trình trực quan, tạo chương trình bằng kéo thả khối lệnh",
+      "Một phần mềm vẽ sơ đồ tư duy"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Scratch là gì.\nDấu hiệu nhận biết: trong Scratch, con ghép các khối màu như ghép hình.\nCách nghĩ: ghép các khối lệnh để điều khiển chú mèo là đang làm việc gì?\nTự kiểm tra: phần mềm vẽ sơ đồ tư duy là MindMaple."
+    },
+    {
+     "id": "t8-q4",
+     "q": "Mối quan hệ giữa thuật toán và chương trình là:",
+     "options": [
+      "Chương trình và thuật toán không liên quan gì nhau",
+      "Thuật toán được viết sau khi đã có chương trình",
+      "Thuật toán là một loại máy tính",
+      "Chương trình là thuật toán được viết bằng ngôn ngữ lập trình"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Liên hệ giữa thuật toán và chương trình.\nDấu hiệu nhận biết: máy tính không hiểu thuật toán viết bằng lời nói.\nCách nghĩ: muốn máy tính thực hiện thuật toán thì phải \"dịch\" thuật toán sang dạng nào?\nTự kiểm tra: thông thường người ta nghĩ thuật toán trước rồi mới viết chương trình."
+    },
+    {
+     "id": "t8-q5",
+     "q": "Trong Scratch, để bắt đầu chạy chương trình có khối \"khi bấm vào lá cờ xanh\", con:",
+     "options": [
+      "Bấm nút đỏ hình bát giác",
+      "Bấm vào lá cờ xanh phía trên sân khấu",
+      "Tắt máy tính",
+      "Nhấn Ctrl+P"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách chạy chương trình trong Scratch.\nDấu hiệu nhận biết: khối lệnh đầu tiên chờ một sự kiện xảy ra: \"khi bấm vào lá cờ xanh\".\nCách nghĩ: chương trình chờ sự kiện gì mới chạy? Con tạo ra sự kiện đó bằng cách nào?\nTự kiểm tra: Ctrl+P là lệnh in trong Word."
+    },
+    {
+     "id": "t8-q6",
+     "q": "Trong Scratch, nút màu đỏ (hình bát giác) phía trên sân khấu dùng để:",
+     "options": [
+      "Dừng chương trình",
+      "Chạy chương trình",
+      "Thêm nhân vật",
+      "Lưu chương trình"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tác dụng của nút đỏ.\nDấu hiệu nhận biết: hình bát giác màu đỏ giống biển báo giao thông \"STOP\".\nCách nghĩ: biển STOP màu đỏ trên đường nghĩa là gì?\nTự kiểm tra: chạy chương trình là bấm lá cờ xanh."
+    },
+    {
+     "id": "t8-q7",
+     "q": "Trong Scratch, khu vực nơi nhân vật hoạt động và hiển thị kết quả gọi là:",
+     "options": [
+      "Khu vực lập trình",
+      "Khu vực nhóm lệnh",
+      "Sân khấu",
+      "Thanh công cụ"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên vùng nhân vật biểu diễn.\nDấu hiệu nhận biết: nhân vật \"biểu diễn\" ở đây giống diễn viên trên sân diễn.\nCách nghĩ: diễn viên biểu diễn ở đâu? Scratch gọi vùng đó bằng tên tương tự.\nTự kiểm tra: khu vực lập trình là nơi con kéo thả khối lệnh, nằm ở giữa màn hình."
+    },
+    {
+     "id": "t8-q8",
+     "q": "Khối lệnh \"di chuyển 10 bước\" thuộc nhóm lệnh nào của Scratch?",
+     "options": [
+      "Âm thanh",
+      "Hiển thị",
+      "Sự kiện",
+      "Chuyển động"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Xếp khối lệnh vào đúng nhóm.\nDấu hiệu nhận biết: mỗi nhóm lệnh có tên nói lên công việc của các khối trong nhóm.\nCách nghĩ: \"di chuyển\" làm nhân vật thay đổi gì: vị trí, hình dáng hay phát ra tiếng?\nTự kiểm tra: nhóm Âm thanh chứa các khối phát tiếng."
+    },
+    {
+     "id": "t8-q9",
+     "q": "Khối \"lặp lại 10\" trong Scratch thể hiện cấu trúc:",
+     "options": [
+      "Lặp với số lần biết trước",
+      "Rẽ nhánh dạng thiếu",
+      "Rẽ nhánh dạng đủ",
+      "Lặp với số lần chưa biết trước"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cấu trúc điều khiển của khối \"lặp lại 10\".\nDấu hiệu nhận biết: khối có chữ \"lặp lại\" và một con số.\nCách nghĩ: con số 10 cho biết điều gì? Trước khi chạy, máy đã biết phải lặp bao nhiêu lần chưa?\nTự kiểm tra: khối này không có điều kiện \"nếu\" nên không phải rẽ nhánh."
+    },
+    {
+     "id": "t8-q10",
+     "q": "Khối \"nếu <điều kiện> thì … nếu không thì …\" trong Scratch thể hiện cấu trúc:",
+     "options": [
+      "Tuần tự",
+      "Rẽ nhánh dạng đủ",
+      "Lặp với số lần biết trước",
+      "Rẽ nhánh dạng thiếu"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cấu trúc của khối có \"nếu không thì\".\nDấu hiệu nhận biết: khối có hai chỗ để ghép lệnh: một cho \"thì\", một cho \"nếu không thì\".\nCách nghĩ: nhớ Bài 16: dạng nào có việc cho cả trường hợp đúng và trường hợp sai?\nTự kiểm tra: khối này không làm lại việc gì nhiều lần."
+    },
+    {
+     "id": "t8-q11",
+     "q": "Khối \"lặp lại cho đến khi <điều kiện>\" trong Scratch thể hiện:",
+     "options": [
+      "Rẽ nhánh dạng đủ",
+      "Tuần tự",
+      "Lặp với số lần chưa biết trước",
+      "Lặp với số lần biết trước"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cấu trúc của khối \"lặp lại cho đến khi\".\nDấu hiệu nhận biết: \"cho đến khi\" -> việc lặp dừng khi điều kiện xảy ra.\nCách nghĩ: khối này có ghi sẵn số lần lặp không? Máy biết trước sẽ lặp mấy lần không?\nTự kiểm tra: có chữ \"lặp lại\" nên chắc chắn không phải tuần tự."
+    },
+    {
+     "id": "t8-q12",
+     "q": "Các khối \"lặp lại\", \"nếu … thì\" nằm trong nhóm lệnh nào của Scratch?",
+     "options": [
+      "Chuyển động",
+      "Âm thanh",
+      "Hiển thị",
+      "Điều khiển"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nhóm chứa khối lặp và rẽ nhánh.\nDấu hiệu nhận biết: lặp và rẽ nhánh là các cấu trúc đã học ở Bài 16 – nhớ lại tên chung của chúng.\nCách nghĩ: tên nhóm lệnh nào trùng với tên chung của các cấu trúc đó?\nTự kiểm tra: nhóm Âm thanh chứa các khối phát tiếng."
+    },
+    {
+     "id": "t8-q13",
+     "q": "Chương trình: khi bấm vào lá cờ xanh -> lặp lại 4 { di chuyển 100 bước; xoay phải 90 độ }. Nhân vật vẽ ra (đi theo) đường hình gì?",
+     "options": [
+      "Hình tam giác",
+      "Hình vuông",
+      "Đường thẳng",
+      "Hình tròn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hình mà nhân vật đi theo.\nDấu hiệu nhận biết: mỗi lần lặp nhân vật đi một đoạn bằng nhau rồi quay một góc 90 độ.\nCách nghĩ: con thử đứng dậy đi theo: đi thẳng, quay phải một góc vuông, làm đủ 4 lần. Con quay về đâu? Đường đi có mấy cạnh bằng nhau, mấy góc vuông?\nTự kiểm tra: đường thẳng thì không cần lệnh xoay."
+    },
+    {
+     "id": "t8-q14",
+     "q": "Trong chương trình ở câu trên, nhân vật đi tổng cộng bao nhiêu bước?",
+     "options": [
+      "100 bước",
+      "104 bước",
+      "400 bước",
+      "360 bước"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tổng số bước đi của nhân vật.\nDấu hiệu nhận biết: mỗi lần lặp đi một số bước như nhau.\nCách nghĩ: mỗi lần lặp đi mấy bước? Lặp mấy lần? Dùng phép nhân.\nTự kiểm tra: 360 là tổng số độ đã xoay, không phải số bước."
+    },
+    {
+     "id": "t8-q15",
+     "q": "Khối \"nói Xin chào! trong 2 giây\" thuộc nhóm lệnh nào?",
+     "options": [
+      "Hiển thị",
+      "Chuyển động",
+      "Các phép toán",
+      "Cảm biến"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nhóm chứa khối \"nói\".\nDấu hiệu nhận biết: khối \"nói\" làm hiện một bong bóng chữ bên cạnh nhân vật.\nCách nghĩ: bong bóng chữ là thứ con nhìn thấy trên sân khấu, liên quan tới cách nhân vật hiện ra. Nhóm nào phụ trách việc nhân vật trông thế nào?\nTự kiểm tra: khối nói không làm nhân vật đổi vị trí."
+    },
+    {
+     "id": "t8-q16",
+     "q": "Khối \"khi bấm vào lá cờ xanh\" thuộc nhóm lệnh:",
+     "options": [
+      "Điều khiển",
+      "Chuyển động",
+      "Sự kiện",
+      "Âm thanh"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nhóm chứa khối \"khi bấm vào lá cờ xanh\".\nDấu hiệu nhận biết: \"khi bấm…\" là một việc xảy ra (một sự việc) làm chương trình bắt đầu.\nCách nghĩ: các khối bắt đầu bằng \"khi…\" chờ một điều gì đó xảy ra. Nhóm nào có tên chỉ \"điều xảy ra\"?\nTự kiểm tra: nhóm Chuyển động chứa các khối di chuyển, xoay."
+    },
+    {
+     "id": "t8-q17",
+     "q": "Chương trình gồm các khối ghép nối tiếp: di chuyển 10 bước -> nói \"Chào!\" trong 2 giây -> xoay 15 độ. Đây là cấu trúc:",
+     "options": [
+      "Lặp",
+      "Rẽ nhánh dạng đủ",
+      "Rẽ nhánh dạng thiếu",
+      "Tuần tự"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cấu trúc của dãy khối lệnh nối tiếp.\nDấu hiệu nhận biết: các khối nối liền nhau từ trên xuống, không có khối \"nếu\" hay \"lặp lại\".\nCách nghĩ: máy thực hiện các khối này thế nào: lần lượt, chọn một, hay làm lại?\nTự kiểm tra: không có điều kiện nào nên không phải rẽ nhánh."
+    },
+    {
+     "id": "t8-q18",
+     "q": "Khối \"liên tục\" (forever) trong Scratch có tác dụng:",
+     "options": [
+      "Thực hiện các lệnh bên trong đúng 1 lần",
+      "Lặp lại các lệnh bên trong mãi mãi cho đến khi dừng chương trình",
+      "Lặp lại đúng 10 lần",
+      "Bỏ qua các lệnh bên trong"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tác dụng của khối \"liên tục\".\nDấu hiệu nhận biết: \"liên tục\" nghĩa là không ngừng.\nCách nghĩ: khối này không có ô để ghi số lần, không có điều kiện. Vậy khi nào nó mới dừng?\nTự kiểm tra: khối lặp đúng 10 lần là \"lặp lại 10\"."
+    },
+    {
+     "id": "t8-q19",
+     "q": "Bạn Minh muốn chú mèo vẽ hình tam giác đều nhưng mèo chỉ vẽ 2 cạnh. Lỗi có thể nằm ở đâu?",
+     "options": [
+      "Số lần trong khối \"lặp lại\" đặt là 2 thay vì 3",
+      "Chưa chọn màu chữ",
+      "Sân khấu quá nhỏ",
+      "Chưa bấm nút đỏ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm nguyên nhân thiếu cạnh.\nDấu hiệu nhận biết: mỗi lần lặp vẽ được một cạnh.\nCách nghĩ: tam giác có mấy cạnh? Mèo vẽ được mấy cạnh? Số cạnh vẽ được phụ thuộc vào con số nào trong chương trình?\nTự kiểm tra: nút đỏ dùng để dừng, bấm nó không giúp vẽ thêm cạnh."
+    },
+    {
+     "id": "t8-q20",
+     "q": "Vì sao cần viết thuật toán thành chương trình bằng ngôn ngữ lập trình?",
+     "options": [
+      "Vì ngôn ngữ lập trình đẹp hơn",
+      "Vì chương trình luôn ngắn hơn thuật toán",
+      "Vì máy tính không hiểu trực tiếp thuật toán viết bằng ngôn ngữ tự nhiên",
+      "Vì thuật toán không dùng được cho con người"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lí do phải lập trình.\nDấu hiệu nhận biết: thuật toán mô tả bằng lời thì người hiểu được, còn máy tính thì sao?\nCách nghĩ: nếu con nói với máy tính \"hãy pha nước chanh\", máy có hiểu không? Máy chỉ hiểu dạng lệnh nào?\nTự kiểm tra: thuật toán vẫn rất có ích cho con người (công thức nấu ăn chẳng hạn)."
+    },
+    {
+     "id": "t8-q21",
+     "q": "Trong Scratch, nhân vật mặc định khi mở dự án mới là:",
+     "options": [
+      "Chú chó",
+      "Chú mèo",
+      "Quả bóng",
+      "Con cá"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nhân vật có sẵn khi mở Scratch.\nDấu hiệu nhận biết: nhân vật này cũng là biểu tượng của Scratch.\nCách nghĩ: nhớ lại hình ảnh con vật màu cam xuất hiện trên sân khấu khi con mở Scratch.\nTự kiểm tra: các nhân vật khác phải tự thêm từ thư viện."
+    },
+    {
+     "id": "t8-q22",
+     "q": "Chương trình: khi bấm vào lá cờ xanh -> nếu <đang chạm cạnh?> thì nói \"Ối!\". Khi bấm cờ xanh, mèo đang đứng giữa sân khấu (không chạm cạnh). Điều gì xảy ra?",
+     "options": [
+      "Mèo nói \"Ối!\"",
+      "Mèo nói \"Không chạm\"",
+      "Mèo đi đến cạnh sân khấu",
+      "Mèo không nói gì"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Kết quả của khối \"nếu … thì\" khi điều kiện sai.\nDấu hiệu nhận biết: đây là rẽ nhánh dạng thiếu, chỉ có việc làm khi điều kiện đúng.\nCách nghĩ: mèo có đang chạm cạnh không? Điều kiện sai thì khối \"nếu … thì\" có làm việc bên trong không?\nTự kiểm tra: chương trình không có khối di chuyển nào nên mèo không tự đi."
+    },
+    {
+     "id": "t8-q23",
+     "q": "Điều kiện \"đang chạm cạnh?\" trong Scratch được lấy từ nhóm lệnh:",
+     "options": [
+      "Cảm biến",
+      "Âm thanh",
+      "Hiển thị",
+      "Sự kiện"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nhóm chứa khối kiểm tra \"đang chạm…\".\nDấu hiệu nhận biết: khối này giúp nhân vật \"cảm nhận\" được mình có chạm vào cái gì không.\nCách nghĩ: nhóm nào có tên liên quan đến việc cảm nhận, phát hiện?\nTự kiểm tra: nhóm Âm thanh dùng để phát tiếng."
+    },
+    {
+     "id": "t8-q24",
+     "q": "Máy tính thực hiện chương trình như thế nào?",
+     "options": [
+      "Tự đoán ý người lập trình và sửa lệnh sai",
+      "Bỏ qua các lệnh khó",
+      "Thực hiện đúng và lần lượt theo các lệnh đã viết",
+      "Chỉ thực hiện lệnh đầu tiên"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách máy tính làm theo chương trình.\nDấu hiệu nhận biết: máy tính làm việc rất chính xác nhưng không biết suy nghĩ thay con người.\nCách nghĩ: nếu con viết sai một lệnh, máy tính có biết mà tự sửa không? Nó sẽ làm theo cái gì?\nTự kiểm tra: một chương trình có nhiều lệnh, máy không chỉ làm lệnh đầu tiên."
+    },
+    {
+     "id": "t8-q25",
+     "q": "Chương trình: lặp lại 3 { nói \"Chào!\" trong 1 giây; đợi 1 giây }. Chương trình chạy hết khoảng bao nhiêu giây?",
+     "options": [
+      "2 giây",
+      "3 giây",
+      "4 giây",
+      "6 giây"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tổng thời gian chạy chương trình.\nDấu hiệu nhận biết: mỗi lần lặp có hai khối, mỗi khối mất một khoảng thời gian.\nCách nghĩ: một lần lặp mất bao nhiêu giây (cộng thời gian hai khối)? Lặp mấy lần? Nhân lên.\nTự kiểm tra: nếu chỉ tính thời gian nói mà quên thời gian đợi thì kết quả bị thiếu."
+    },
+    {
+     "id": "t8-q26",
+     "q": "Trong Scratch, ta tạo chương trình bằng cách:",
+     "options": [
+      "Kéo thả và ghép các khối lệnh vào khu vực lập trình",
+      "Gõ lệnh bằng tiếng Anh vào ô văn bản",
+      "Vẽ sơ đồ khối trên giấy rồi chụp ảnh",
+      "Nói vào micro"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Cách lập trình trong Scratch.\nDấu hiệu nhận biết: Scratch được gọi là ngôn ngữ lập trình \"trực quan\".\nCách nghĩ: trong Scratch, các lệnh có hình dạng gì? Con dùng chuột làm gì với chúng?\nTự kiểm tra: Scratch không yêu cầu nói vào micro để lập trình."
+    },
+    {
+     "id": "t8-q27",
+     "q": "Khối \"lặp lại 5\" chứa bên trong khối \"di chuyển 20 bước\". Nhân vật đi được tổng cộng:",
+     "options": [
+      "25 bước",
+      "100 bước",
+      "20 bước",
+      "5 bước"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tổng quãng đường nhân vật đi.\nDấu hiệu nhận biết: khối bên trong được thực hiện lại theo số lần của khối lặp.\nCách nghĩ: mỗi lần đi mấy bước? Đi mấy lần? Con cộng hay nhân hai số?\nTự kiểm tra: cộng 5 với 20 là nhầm phép tính."
+    },
+    {
+     "id": "t8-q28",
+     "q": "Ngôn ngữ nào sau đây là ngôn ngữ lập trình?",
+     "options": [
+      "Tiếng Việt",
+      "Tiếng Anh",
+      "Python",
+      "Chữ nổi Braille"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhận ra một ngôn ngữ lập trình.\nDấu hiệu nhận biết: ngôn ngữ lập trình dùng để viết lệnh cho máy tính.\nCách nghĩ: ngôn ngữ nào con người dùng để nói, viết với nhau? Ngôn ngữ nào dùng để viết chương trình như Scratch?\nTự kiểm tra: tiếng Việt là ngôn ngữ tự nhiên con nói hằng ngày."
+    },
+    {
+     "id": "t8-q29",
+     "q": "Muốn chú mèo đi lại liên tục trên sân khấu và khi chạm cạnh thì quay lại, con nên dùng khối nào bao ngoài các lệnh?",
+     "options": [
+      "lặp lại 2",
+      "nếu … thì",
+      "khi bấm vào nhân vật",
+      "liên tục"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chọn khối giúp các lệnh chạy không ngừng.\nDấu hiệu nhận biết: \"đi lại liên tục\" -> cần lặp mà không giới hạn số lần.\nCách nghĩ: khối nào lặp mà không cần ghi số lần, không cần điều kiện dừng?\nTự kiểm tra: \"lặp lại 2\" chỉ cho mèo đi hai lần rồi dừng."
+    },
+    {
+     "id": "t8-q30",
+     "q": "Bạn Hà muốn chương trình: nếu nhấn phím cách thì mèo nói \"Có\", nếu không thì mèo nói \"Không\". Hà dùng khối:",
+     "options": [
+      "nếu … thì",
+      "nếu … thì … nếu không thì",
+      "lặp lại 10",
+      "di chuyển 10 bước"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn khối rẽ nhánh phù hợp yêu cầu.\nDấu hiệu nhận biết: yêu cầu có việc cho cả hai trường hợp: nhấn và không nhấn phím.\nCách nghĩ: khối rẽ nhánh nào có hai chỗ để ghép lệnh cho hai trường hợp?\nTự kiểm tra: khối \"lặp lại 10\" làm việc nhiều lần, không chọn việc theo điều kiện."
+    }
+   ]
+  }
+ ]
+}
