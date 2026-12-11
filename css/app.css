@@ -133,9 +133,55 @@ fieldset.question { margin-inline: 0; min-width: 0; }
 .question.is-ok { border-left: 4px solid var(--ok); }
 .question.is-wrong { border-left: 4px solid var(--bad); }
 
-.hint { background: var(--warn-bg); border: 1px dashed #f0c14b; border-radius: 10px; padding: 2px 10px; }
-.hint summary { cursor: pointer; font-weight: 700; color: var(--warn); font-size: 0.88rem; min-height: 32px; display: flex; align-items: center; }
-.hint p { font-size: 0.9rem; }
+.hint-btn {
+  display: inline-flex; align-items: center; gap: 4px; min-height: 40px; padding: 0 14px; margin-top: 2px;
+  border: 1px dashed #f0c14b; border-radius: 999px; background: var(--warn-bg); color: var(--warn);
+  font: inherit; font-size: 0.88rem; font-weight: 700; cursor: pointer;
+}
+.hint-btn:hover, .hint-btn[aria-expanded="true"] { background: #fff1b8; border-style: solid; }
+.hint-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Bạn nhỏ gợi ý: góc phải dưới, bong bóng lời thoại phía trên */
+.buddy {
+  position: fixed; z-index: 50; right: 10px;
+  bottom: calc(max(8px, env(safe-area-inset-bottom)) + 62px); /* chừa chỗ thanh Nộp bài */
+  display: flex; flex-direction: column; align-items: flex-end; gap: 0;
+  width: min(380px, calc(100vw - 20px)); pointer-events: none;
+}
+.buddy > * { pointer-events: auto; }
+.buddy-bubble {
+  position: relative; align-self: stretch; max-height: min(52vh, 420px); overflow: auto;
+  background: #fff; border: 2px solid #f0c14b; border-radius: 16px; padding: 8px 12px 10px;
+  box-shadow: 0 8px 24px rgba(31, 42, 68, 0.22); margin-right: 26px;
+  animation: buddy-pop 0.22s ease-out both; transform-origin: 90% 100%;
+}
+.buddy-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  font-weight: 800; color: var(--warn); font-size: 0.9rem; margin-bottom: 4px;
+}
+.buddy-close {
+  border: 0; background: var(--warn-bg); color: var(--warn); width: 40px; height: 40px; border-radius: 50%;
+  font: inherit; font-weight: 800; cursor: pointer; flex: none;
+}
+.buddy-close:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.buddy-text p { margin: 4px 0; font-size: 0.92rem; line-height: 1.45; }
+.buddy-text strong { color: var(--primary-dark); }
+.buddy-img {
+  width: 96px; height: auto; margin-top: -4px; cursor: pointer;
+  filter: drop-shadow(0 4px 6px rgba(31, 42, 68, 0.25));
+  animation: buddy-in 0.3s ease-out both, buddy-talk 1.6s ease-in-out 0.3s infinite;
+}
+.buddy-tail { /* đuôi bong bóng chỉ xuống nhân vật */
+  width: 18px; height: 18px; margin: -10px 44px 0 0; position: relative; z-index: 1;
+  background: #fff; border-right: 2px solid #f0c14b; border-bottom: 2px solid #f0c14b; transform: rotate(45deg);
+}
+@keyframes buddy-pop { from { opacity: 0; transform: scale(0.85); } to { opacity: 1; transform: scale(1); } }
+@keyframes buddy-in { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes buddy-talk { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-4px) rotate(-2deg); } }
+@media (min-width: 700px) { .buddy-img { width: 120px; } .buddy-tail { margin-right: 56px; } }
+@media (max-height: 640px) { .buddy-bubble { max-height: 40vh; } .buddy-img { width: 72px; } .buddy-tail { margin-right: 30px; } }
+@media (max-height: 460px) { .buddy-img, .buddy-tail { display: none; } .buddy-bubble { margin-right: 0; max-height: 60vh; } }
+@media (prefers-reduced-motion: reduce) { .buddy-bubble, .buddy-img { animation: none; } }
 
 .submit-bar {
   position: sticky; bottom: 0; padding: 8px 0; padding-bottom: max(8px, env(safe-area-inset-bottom));

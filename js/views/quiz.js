@@ -1,30 +1,12 @@
-// Màn làm bài: 20 câu trắc nghiệm, gợi ý dưới mỗi câu, nộp bài -> chấm điểm + xem lại + gửi mail.
+// Màn làm bài: 20 câu trắc nghiệm, nút gợi ý dưới mỗi câu (bạn nhỏ nói ở góc phải), nộp bài -> chấm điểm + xem lại + gửi mail.
 import { el, paragraphs } from '../dom.js';
 import { grade, praise } from '../quiz-engine.js';
 import { saveResult } from '../storage.js';
 import { sendResultMail } from '../mailer.js';
 import { figure } from './figure.js';
+import { hintButton, closeHint } from './hint-buddy.js';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
-
-const VOCAB_PREFIX = /^Từ vựng:\s*/u;
-
-/** "Từ vựng: go (v) = đi; school (n) = trường học" -> a row of small word chips. */
-function vocabLine(line) {
-  const items = line.replace(VOCAB_PREFIX, '').split(';').map((x) => x.trim()).filter(Boolean);
-  return el('div', { class: 'vocab' }, [
-    el('span', { class: 'vocab-title' }, ['📖 Từ vựng']),
-    ...items.map((item) => el('span', { class: 'vocab-item' }, [item])),
-  ]);
-}
-
-function hintBox(hint, open = false) {
-  const lines = String(hint).split('\n').map((l) => l.trim()).filter(Boolean);
-  return el('details', { class: 'hint', open }, [
-    el('summary', {}, ['💡 Gợi ý']),
-    ...lines.map((line) => (VOCAB_PREFIX.test(line) ? vocabLine(line) : el('p', {}, [line]))),
-  ]);
-}
 
 function questionCard(question, index, total, onPick) {
   const name = `q${index}`;
@@ -48,7 +30,7 @@ function questionCard(question, index, total, onPick) {
     ...paragraphs(question.q, 'q-text'),
     figure(question.figure),
     el('div', { class: 'options' }, options),
-    question.hint ? hintBox(question.hint) : null,
+    question.hint ? hintButton(question.hint, `câu ${index + 1}`) : null,
   ]);
 }
 
@@ -70,7 +52,7 @@ function reviewCard(item, index) {
     ...paragraphs(question.q, 'q-text'),
     figure(question.figure),
     el('div', { class: 'options' }, options),
-    question.hint ? hintBox(question.hint, !ok) : null,
+    question.hint ? hintButton(question.hint, `câu ${index + 1}`) : null,
   ]);
 }
 
@@ -85,6 +67,7 @@ function mailStatusLine(result, meta) {
 }
 
 function resultView(result, meta, actions) {
+  closeHint(); // đổi sang màn kết quả: cất bong bóng gợi ý đang mở
   const { stars, text } = praise(result.score10);
   return el('div', { class: 'result' }, [
     el('div', { class: 'card score-card', 'aria-live': 'polite' }, [
@@ -112,6 +95,7 @@ function resultView(result, meta, actions) {
  * @param {Function} opts.newTest build a brand-new random test
  */
 export function quizView({ test, poolKey, info, meta, newTest }) {
+  closeHint(); // làm lại / đề mới thay cả màn: cất bong bóng của đề cũ
   if (test.length === 0) return el('div', { class: 'card' }, ['Bài này chưa có câu hỏi. Con quay lại sau nhé!']);
 
   const root = el('div', { class: 'quiz' });

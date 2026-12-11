@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 160" role="img" aria-label="Bạn nhỏ gợi ý">
+  <!-- Nhân vật chibi tự vẽ cho app (không dùng ảnh có bản quyền). -->
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff6b0"/>
+      <stop offset="1" stop-color="#fff6b0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- bóng đèn ý tưởng -->
+  <circle cx="116" cy="22" r="20" fill="url(#glow)"/>
+  <path d="M116 9a10 10 0 0 0-6 18c1.5 1.2 2 2.6 2 4h8c0-1.4.5-2.8 2-4a10 10 0 0 0-6-18z" fill="#ffd43b" stroke="#e0a800" stroke-width="1.5"/>
+  <rect x="111.5" y="31" width="9" height="5" rx="1.5" fill="#9aa3b5"/>
+  <path d="M116 2v3M101 9l2.5 2M131 9l-2.5 2M98 22h3M131 22h3" stroke="#f0b400" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- thân -->
+  <path d="M38 150c0-24 14-38 32-38s32 14 32 38z" fill="#4f7cff"/>
+  <path d="M58 113l12 12 12-12" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+  <!-- tay giơ lên chỉ bóng đèn -->
+  <path d="M94 124c8-6 12-16 13-26" fill="none" stroke="#4f7cff" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="107" cy="94" r="7" fill="#ffd9b8"/>
+  <path d="M44 126c-5 6-7 13-6 20" fill="none" stroke="#4f7cff" stroke-width="11" stroke-linecap="round"/>
+
+  <!-- tóc phía sau -->
+  <ellipse cx="68" cy="64" rx="47" ry="45" fill="#5b3a29"/>
+  <!-- mặt -->
+  <ellipse cx="68" cy="70" rx="40" ry="38" fill="#ffd9b8"/>
+  <!-- tai -->
+  <ellipse cx="28" cy="74" rx="6" ry="8" fill="#ffcba4"/>
+  <ellipse cx="108" cy="74" rx="6" ry="8" fill="#ffcba4"/>
+  <!-- tóc mái -->
+  <path d="M24 62c2-26 22-40 46-40 22 0 40 12 44 36-8-6-16-10-24-11 2 4 2 8 0 11-6-8-16-12-26-12 1 4 0 8-3 10-4-7-11-10-18-9-6 5-12 10-19 15z" fill="#6b4532"/>
+  <path d="M66 22c4-8 12-10 18-8-6 1-10 5-12 10z" fill="#6b4532"/>
+
+  <!-- mắt to -->
+  <ellipse cx="52" cy="76" rx="8" ry="10" fill="#2b2035"/>
+  <ellipse cx="84" cy="76" rx="8" ry="10" fill="#2b2035"/>
+  <circle cx="55" cy="72" r="3.2" fill="#fff"/>
+  <circle cx="87" cy="72" r="3.2" fill="#fff"/>
+  <circle cx="50" cy="80" r="1.6" fill="#fff"/>
+  <circle cx="82" cy="80" r="1.6" fill="#fff"/>
+  <!-- lông mày -->
+  <path d="M44 62q8-4 15 0M77 62q8-4 15 0" fill="none" stroke="#5b3a29" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- má hồng -->
+  <ellipse cx="42" cy="90" rx="7" ry="4" fill="#ff9bb0" opacity=".7"/>
+  <ellipse cx="94" cy="90" rx="7" ry="4" fill="#ff9bb0" opacity=".7"/>
+  <!-- miệng đang nói -->
+  <path d="M61 92q7 9 14 0z" fill="#d9475f"/>
+  <path d="M64 95q4 3 8 0" fill="none" stroke="#ff8fa3" stroke-width="2" stroke-linecap="round"/>
+</svg>
