@@ -233,8 +233,22 @@ async function render(state) {
 }
 
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  // Có bản mới (sw.js đổi) thì tự tải lại trang 1 lần; quay lại app (mở lại từ màn hình chính) thì kiểm tra bản mới.
+  const hadController = Boolean(navigator.serviceWorker.controller);
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadController || reloaded) return;
+    reloaded = true;
+    location.reload();
+  });
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('sw.js').catch((err) => console.warn('SW lỗi:', err));
+    navigator.serviceWorker.register('sw.js')
+      .then((reg) => {
+        document.addEventListener('visibilitychange', () => {
+          if (document.visibilityState === 'visible') reg.update().catch(() => {});
+        });
+      })
+      .catch((err) => console.warn('SW lỗi:', err));
   });
 }
 
