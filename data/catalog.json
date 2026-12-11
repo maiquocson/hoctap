@@ -121,6 +121,11 @@
               "name": "Học kỳ 1",
               "file": "lop6/tiengviet_hk1.json",
               "writing": "lop6/tiengviet_hk1_tlv.json"
+            },
+            {
+              "id": "hk2",
+              "name": "Học kỳ 2",
+              "file": "lop6/tiengviet_hk2.json"
             }
           ]
         },
@@ -208,6 +213,11 @@
               "id": "hk1",
               "name": "Học kỳ 1",
               "file": "lop6/gdcd_hk1.json"
+            },
+            {
+              "id": "hk2",
+              "name": "Học kỳ 2",
+              "file": "lop6/gdcd_hk2.json"
             }
           ]
         },
@@ -220,6 +230,11 @@
               "id": "hk1",
               "name": "Học kỳ 1",
               "file": "lop6/congnghe_hk1.json"
+            },
+            {
+              "id": "hk2",
+              "name": "Học kỳ 2",
+              "file": "lop6/congnghe_hk2.json"
             }
           ]
         }

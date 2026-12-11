@@ -509,10 +509,10 @@
      "id": "t2-q3",
      "q": "Những yếu tố nào ảnh hưởng đến sự thay đổi của thời trang?",
      "options": [
-      "Chỉ có thời tiết từng mùa",
+      "Thời tiết từng mùa trong năm",
       "Văn hoá, xã hội, kinh tế, sự phát triển của khoa học công nghệ",
-      "Chỉ có ý thích của người bán hàng",
-      "Chỉ có giá của vải"
+      "Ý thích riêng của người bán hàng",
+      "Giá bán của vải ngoài chợ"
      ],
      "answer": 1,
      "recall": true,
@@ -528,7 +528,6 @@
       "Luôn thay đổi theo thời gian"
      ],
      "answer": 3,
-     "recall": true,
      "hint": "Đề hỏi gì? Đặc điểm của thời trang.\nDấu hiệu nhận biết: so sánh quần áo trong ảnh cũ của ông bà với quần áo bây giờ.\nCách nghĩ: kiểu quần áo của ông bà, bố mẹ hồi trẻ có giống hệt bây giờ không? Mốt mới xuất hiện thường xuyên hay hiếm hoi?\nTự kiểm tra: ở Việt Nam cũng có mốt mới mỗi năm – loại ý “chỉ ở nước ngoài”."
     },
     {
@@ -735,7 +734,7 @@
       "Vì mọi mốt thời trang đều xấu",
       "Vì pháp luật cấm mặc theo mốt",
       "Vì quần áo theo mốt không giặt được",
-      "Tốn kém, mất thời gian và có thể không phù hợp với bản thân, môi trường học tập"
+      "Vì tốn kém, mất thời gian và có thể không phù hợp với bản thân, môi trường học tập"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tác hại của việc chạy theo mốt quá mức.\nDấu hiệu nhận biết: “thái quá” nghĩa là vượt quá mức cần thiết.\nCách nghĩ: nếu ngày nào cũng mua đồ mới theo mốt, tiền bạc, thời gian và việc học của con sẽ ra sao?\nTự kiểm tra: không có luật nào cấm mặc theo mốt – loại ý đó."
@@ -744,25 +743,24 @@
      "id": "t2-q22",
      "q": "Thời trang giúp thể hiện điều gì của người mặc?",
      "options": [
-      "Cân nặng chính xác",
-      "Điểm số học tập",
-      "Địa chỉ nhà ở",
+      "Mức độ giàu có chính xác của gia đình",
+      "Kết quả học tập ở trường",
+      "Tình trạng sức khoẻ của người mặc",
       "Cá tính, sở thích, gu thẩm mĩ"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Điều mà trang phục theo thời trang nói lên về người mặc.\nDấu hiệu nhận biết: mỗi người chọn kiểu dáng, màu sắc khác nhau.\nCách nghĩ: nhìn cách một người phối đồ, con đoán được điều gì về tính cách và điều họ yêu thích?\nTự kiểm tra: nhìn quần áo không biết được điểm học tập – loại ý đó."
+     "hint": "Đề hỏi gì? Điều mà trang phục theo thời trang nói lên về người mặc.\nDấu hiệu nhận biết: mỗi người chọn kiểu dáng, màu sắc khác nhau.\nCách nghĩ: nhìn cách một người phối đồ, con đoán được điều gì về tính cách và điều họ yêu thích?\nTự kiểm tra: nhìn quần áo không biết được kết quả học tập – loại ý đó."
     },
     {
      "id": "t2-q23",
      "q": "Phong cách thể thao dùng được cho những ai?",
      "options": [
-      "Chỉ người cao tuổi",
+      "Dành riêng cho người cao tuổi",
       "Nhiều lứa tuổi khác nhau",
-      "Chỉ trẻ sơ sinh",
-      "Chỉ vận động viên chuyên nghiệp"
+      "Trẻ sơ sinh là chủ yếu",
+      "Duy nhất vận động viên chuyên nghiệp"
      ],
      "answer": 1,
-     "recall": true,
      "hint": "Đề hỏi gì? Đối tượng sử dụng phong cách thể thao.\nDấu hiệu nhận biết: phong cách này đơn giản, thoải mái, dễ mặc.\nCách nghĩ: con nhớ lại: trẻ em, bố mẹ, ông bà có ai mặc đồ thể thao không?\nTự kiểm tra: ai cũng có thể tập thể dục, không chỉ vận động viên – loại ý đó."
     },
     {
@@ -1055,7 +1053,7 @@
       "380 V"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Chọn điện áp định mức của quạt cho phù hợp.\nDấu hiệu nhận biết: điện áp nguồn trong nhà là 220 V.\nCách nghĩ: quy tắc: điện áp định mức của đồ dùng phải như thế nào so với điện áp nguồn?\nTự kiểm tra: đồ dùng có điện áp định mức nhỏ hơn nguồn sẽ bị cháy – loại một ý nhỏ hơn."
+     "hint": "Đề hỏi gì? Chọn điện áp định mức của quạt cho phù hợp.\nDấu hiệu nhận biết: điện áp nguồn trong nhà là 220 V.\nCách nghĩ: quy tắc: điện áp định mức của đồ dùng phải như thế nào so với điện áp nguồn?\nTự kiểm tra: đọc lại số vôn của quạt con chọn rồi so với số vôn của nguồn điện nhà Minh xem có khớp quy tắc không."
     },
     {
      "id": "t3-q13",
@@ -1073,8 +1071,8 @@
      "id": "t3-q14",
      "q": "Khi chọn mua đồ dùng điện, cần chú ý những gì?",
      "options": [
-      "Chỉ chọn loại đắt tiền nhất",
-      "Chỉ chọn loại có màu đẹp nhất",
+      "Cứ chọn loại đắt tiền nhất là tốt nhất",
+      "Màu sắc đẹp, hợp với đồ đạc trong nhà là đủ",
       "Thông số kĩ thuật hợp với nguồn điện và nhu cầu, tính năng, giá cả, tiết kiệm điện",
       "Chỉ chọn loại to nhất"
      ],
@@ -1366,7 +1364,6 @@
       "LED, đèn lồng giấy, nến"
      ],
      "answer": 0,
-     "recall": true,
      "hint": "Đề hỏi gì? Tên ba loại bóng đèn điện thông dụng.\nDấu hiệu nhận biết: đề hỏi bóng đèn ĐIỆN.\nCách nghĩ: đèn dầu, nến có cần điện không? Con loại những thứ không dùng điện rồi xem còn lại gì.\nTự kiểm tra: nến cháy bằng sáp, không phải đèn điện – loại một ý có nến."
     },
     {
@@ -1789,7 +1786,6 @@
       "Trên dây điện"
      ],
      "answer": 0,
-     "recall": true,
      "hint": "Đề hỏi gì? Vị trí của bộ phận sinh nhiệt.\nDấu hiệu nhận biết: bộ phận sinh nhiệt phải áp sát nồi nấu để truyền nhiệt.\nCách nghĩ: khi nấu nước trên bếp, lửa ở phía nào của nồi? Nồi cơm điện cũng làm nóng từ phía đó.\nTự kiểm tra: tay cầm cần mát để cầm – loại ý đó."
     },
     {
@@ -1893,7 +1889,6 @@
       "Nồi nấu tự sinh nhiệt mà không cần điện"
      ],
      "answer": 0,
-     "recall": true,
      "hint": "Đề hỏi gì? Hoạt động của nồi khi mới bắt đầu nấu.\nDấu hiệu nhận biết: lúc này gạo còn sống, nước còn nhiều.\nCách nghĩ: muốn nấu chín gạo thì cần nhiều nhiệt hay ít nhiệt? Bộ phận nào nhận lệnh, bộ phận nào nóng lên?\nTự kiểm tra: giảm nhiệt để giữ ấm là việc xảy ra khi cơm đã chín – loại ý đó."
     },
     {
@@ -1906,7 +1901,6 @@
       "Khi nồi nguội hẳn"
      ],
      "answer": 0,
-     "recall": true,
      "hint": "Đề hỏi gì? Thời điểm nồi chuyển sang giữ ấm.\nDấu hiệu nhận biết: giữ ấm là để cơm đã chín không bị nguội.\nCách nghĩ: nồi chỉ cần giữ ấm khi nào: lúc gạo còn sống hay lúc cơm đã xong? Dấu hiệu nào trong nồi cho biết cơm đã xong?\nTự kiểm tra: vừa cắm điện thì gạo còn sống, phải nấu trước – loại ý đó."
     },
     {
@@ -2081,9 +2075,9 @@
      "id": "t5-q27",
      "q": "Khi chọn mua nồi cơm điện, cần căn cứ vào những điều gì?",
      "options": [
-      "Chỉ màu sắc của nồi",
+      "Màu sắc của nồi là đủ",
       "Số người trong gia đình, chức năng, giá cả, độ an toàn",
-      "Chỉ chọn loại rẻ nhất",
+      "Cứ chọn loại rẻ nhất, không cần xem gì khác",
       "Chỉ chọn loại to nhất"
      ],
      "answer": 1,
@@ -2274,7 +2268,6 @@
       "Ở phích cắm điện"
      ],
      "answer": 1,
-     "recall": true,
      "hint": "Đề hỏi gì? Vị trí của mâm nhiệt hồng ngoại.\nDấu hiệu nhận biết: nồi đặt trên mặt bếp và nhận nhiệt từ mâm nhiệt.\nCách nghĩ: nếu mâm nhiệt ở trên mặt bếp thì có đặt nồi được không? Nhiệt phải đi từ đâu tới nồi?\nTự kiểm tra: phích cắm chỉ để lấy điện từ ổ cắm – loại ý đó."
     },
     {
@@ -2354,9 +2347,9 @@
      "id": "t6-q15",
      "q": "Bếp hồng ngoại dùng được với loại nồi nào?",
      "options": [
-      "Chỉ nồi có đáy nhiễm từ",
-      "Chỉ nồi nhựa",
-      "Chỉ nồi đất có đáy tròn",
+      "Riêng nồi có đáy nhiễm từ",
+      "Nồi nhựa loại dày",
+      "Nồi đất có đáy tròn",
       "Hầu hết các loại nồi chịu nhiệt có đáy phẳng"
      ],
      "answer": 3,
@@ -2466,7 +2459,7 @@
       "1000 W – 2000 W",
       "5 W – 10 W",
       "40 W – 60 W",
-      "100 000 W – 200 000 W"
+      "200 W – 400 W"
      ],
      "answer": 0,
      "recall": true,

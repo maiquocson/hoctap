@@ -1,0 +1,285 @@
+{
+ "title": "Tập làm văn – Ngữ văn 6 – Học kỳ 2",
+ "intro": "Phần này gồm các kiểu bài Viết con học ở Học kỳ 2 (Bài 6 đến Bài 10, sách Kết nối tri thức với cuộc sống) và thường gặp trong đề kiểm tra giữa kì 2, cuối kì 2. Đề giữa kì hay ra kể lại truyền thuyết, đóng vai nhân vật kể lại truyện cổ tích hoặc thuyết minh thuật lại một sự kiện; đề cuối kì hay ra bài trình bày ý kiến về một hiện tượng đời sống. Với mỗi kiểu bài, con hãy: 1) đọc kĩ các đề thường gặp và phần yêu cầu; 2) chọn một đề, tự lập dàn ý ra giấy theo gợi ý mở bài – thân bài – kết bài; 3) tự viết bài của mình; 4) sau cùng mới mở bài mẫu ra đọc để so sánh, học cách dùng từ, sắp xếp ý. Đừng chép thuộc lòng bài mẫu, hãy viết bằng lời văn và suy nghĩ thật của con.",
+ "types": [
+  {
+   "id": "w1",
+   "name": "Kể lại một truyền thuyết bằng lời văn của em",
+   "source": "Bài 6 – Chuyện kể về những người anh hùng (văn bản Thánh Gióng, Sơn Tinh, Thủy Tinh; Nói và nghe: Kể lại một truyền thuyết)",
+   "kind": "bai-van",
+   "prompts": [
+    "Kể lại truyền thuyết “Thánh Gióng” bằng lời văn của em.",
+    "Kể lại truyền thuyết “Sơn Tinh, Thủy Tinh” bằng lời văn của em.",
+    "Viết bài văn kể lại một truyền thuyết mà em đã học hoặc đã đọc.",
+    "Kể lại truyền thuyết “Bánh chưng, bánh giầy” (hoặc “Sự tích Hồ Gươm”) bằng lời văn của em.",
+    "Đóng vai Thánh Gióng, kể lại câu chuyện đánh giặc Ân cứu nước."
+   ],
+   "yeuCau": [
+    "Thường kể theo ngôi thứ ba (người kể giấu mình, gọi tên nhân vật); nếu đề yêu cầu đóng vai thì kể theo ngôi thứ nhất, xưng “ta” hoặc “tôi”.",
+    "Giữ đúng cốt truyện và các sự việc chính của truyền thuyết, không thêm bớt làm sai lệch câu chuyện; được dùng lời văn của em, thêm chi tiết miêu tả, lời nói nhân vật cho sinh động.",
+    "Kể theo trình tự thời gian: hoàn cảnh – sự ra đời, lai lịch nhân vật – các chiến công, sự việc chính – kết thúc truyện.",
+    "Làm nổi bật các chi tiết kì ảo và nhắc đến dấu tích còn lại (đền thờ, địa danh, lễ hội) – đây là nét riêng của truyền thuyết.",
+    "Bài văn hoàn chỉnh 3 phần, khoảng 400 – 600 chữ; kết bài nêu ý nghĩa của truyện hoặc cảm nghĩ của em."
+   ],
+   "outline": {
+    "moBai": [
+     "Giới thiệu truyền thuyết định kể: tên truyện, nhân vật chính, thời đại xảy ra câu chuyện.",
+     "Có thể nêu lí do em yêu thích câu chuyện."
+    ],
+    "thanBai": [
+     "Hoàn cảnh và sự ra đời kì lạ của nhân vật (lai lịch, nguồn gốc).",
+     "Kể lần lượt các sự việc chính theo trình tự thời gian:",
+     "– Sự việc khởi đầu: đất nước gặp chuyện gì, nhân vật được giao việc gì.",
+     "– Diễn biến: nhân vật chuẩn bị, hành động ra sao; lời nói, việc làm nổi bật.",
+     "– Sự việc cao trào: trận chiến hoặc thử thách lớn nhất, chi tiết kì ảo.",
+     "– Kết thúc: nhân vật được ghi nhớ, thờ phụng như thế nào.",
+     "Nhắc đến dấu tích còn lại ngày nay (địa danh, đền thờ, lễ hội)."
+    ],
+    "ketBai": [
+     "Nêu ý nghĩa của truyền thuyết (ca ngợi người anh hùng, giải thích hiện tượng, lòng yêu nước...).",
+     "Cảm nghĩ của em về nhân vật và bài học rút ra."
+    ]
+   },
+   "sample": {
+    "prompt": "Kể lại truyền thuyết “Thánh Gióng” bằng lời văn của em.",
+    "title": "Thánh Gióng",
+    "moBai": [
+     "Trong kho tàng truyền thuyết Việt Nam, em yêu thích nhất câu chuyện về Thánh Gióng, người anh hùng làng Gióng đã đánh tan giặc Ân từ thời Hùng Vương thứ sáu. Mỗi lần đọc lại truyện, em như được sống trong không khí hào hùng của buổi đầu dựng nước và giữ nước."
+    ],
+    "thanBai": [
+     "Ngày xưa, ở làng Gióng có hai vợ chồng ông lão chăm chỉ làm ăn, tính tình phúc đức nhưng mãi chưa có con. Một hôm, bà lão ra đồng thì thấy một vết chân rất to in trên mặt đất. Bà tò mò đặt bàn chân mình lên ướm thử. Không ngờ về nhà bà thụ thai, và mười hai tháng sau sinh ra một cậu bé mặt mũi rất khôi ngô. Hai vợ chồng mừng lắm. Thế nhưng lạ thay, đứa trẻ lên ba tuổi vẫn không biết nói, biết cười, đặt đâu thì nằm đấy.",
+     "Bấy giờ, giặc Ân kéo đến xâm lược nước ta. Thế giặc rất mạnh, vua lo lắng cho sứ giả đi khắp nơi tìm người tài giỏi cứu nước. Khi tiếng rao của sứ giả vang đến làng Gióng, đứa bé bỗng cất tiếng nói: “Mẹ ra mời sứ giả vào đây!”. Sứ giả vào, cậu bé nói rõ ràng: “Ông về tâu với vua sắm cho ta một con ngựa sắt, một cái roi sắt và một áo giáp sắt, ta sẽ phá tan lũ giặc này.”. Sứ giả vừa kinh ngạc vừa mừng rỡ, vội về tâu vua.",
+     "Từ hôm đó, Gióng lớn nhanh như thổi. Cơm ăn mấy cũng không no, áo vừa mặc xong đã căng đứt chỉ. Hai ông bà làm lụng vất vả mà không đủ nuôi con, bà con hàng xóm liền vui lòng góp gạo, góp cà nuôi cậu bé, ai cũng mong chú giết giặc cứu nước. Khi giặc đã đến chân núi Trâu, sứ giả mang ngựa sắt, roi sắt, áo giáp sắt tới. Gióng vươn vai một cái bỗng trở thành tráng sĩ mình cao hơn trượng, oai phong lẫm liệt. Tráng sĩ mặc áo giáp, cầm roi, nhảy lên lưng ngựa. Ngựa sắt hí vang, phun ra những ngọn lửa đỏ rực.",
+     "Gióng thúc ngựa phi thẳng đến nơi có giặc. Roi sắt quất tới đâu, giặc chết như rạ tới đó. Đang đánh hăng thì roi sắt gãy. Không chút nao núng, Gióng nhổ những cụm tre bên đường quật vào quân giặc. Giặc Ân tan vỡ, đạp lên nhau mà chạy. Đuổi giặc đến chân núi Sóc, Gióng một mình một ngựa lên đỉnh núi, cởi áo giáp sắt bỏ lại, rồi cả người lẫn ngựa từ từ bay lên trời.",
+     "Nhớ công ơn ấy, vua phong Gióng là Phù Đổng Thiên Vương và lập đền thờ ngay ở quê nhà. Ngày nay, mỗi năm vào tháng tư, làng Gióng lại mở hội lớn để tưởng nhớ người anh hùng. Người ta còn kể rằng những bụi tre đằng ngà ngả màu vàng óng là do bị lửa ngựa phun vào; những ao hồ liên tiếp là dấu chân ngựa; còn ngôi làng bị lửa ngựa thiêu cháy về sau được gọi là làng Cháy."
+    ],
+    "ketBai": [
+     "Truyền thuyết “Thánh Gióng” ca ngợi người anh hùng đánh giặc giữ nước và thể hiện sức mạnh đoàn kết của cả dân tộc: Gióng lớn lên nhờ cơm gạo của bà con làng xóm. Em rất khâm phục và tự hào về Thánh Gióng. Em tự nhủ phải chăm chỉ học tập, rèn luyện để sau này góp sức nhỏ bé của mình xây dựng và bảo vệ quê hương, đất nước."
+    ]
+   }
+  },
+  {
+   "id": "w2",
+   "name": "Viết bài văn thuyết minh thuật lại một sự kiện (một sinh hoạt văn hoá)",
+   "source": "Bài 6 – Chuyện kể về những người anh hùng (văn bản Ai ơi mồng chín tháng tư)",
+   "kind": "bai-van",
+   "prompts": [
+    "Viết bài văn thuyết minh thuật lại một lễ hội ở quê em (hoặc ở nơi em từng đến).",
+    "Thuật lại một sự kiện văn hoá ở trường em mà em được tham gia (hội xuân, ngày hội đọc sách, hội trại).",
+    "Viết bài văn thuật lại buổi lễ kỉ niệm Ngày Nhà giáo Việt Nam 20 – 11 ở trường em.",
+    "Thuật lại lễ khai giảng năm học mới ở trường em.",
+    "Thuyết minh thuật lại một lễ hội truyền thống mà em biết qua sách báo, phim ảnh (ví dụ: Hội Gióng, Giỗ Tổ Hùng Vương)."
+   ],
+   "yeuCau": [
+    "Mục đích là cung cấp thông tin chính xác cho người đọc: sự kiện gì, diễn ra ở đâu, khi nào, do ai tổ chức, có những ai tham gia.",
+    "Thuật lại các hoạt động theo trình tự thời gian hợp lí (trước – trong – sau), mỗi hoạt động nêu rõ diễn ra thế nào.",
+    "Có thể kể theo ngôi thứ nhất (người trực tiếp tham dự) hoặc ngôi thứ ba; dùng từ chỉ thời gian để nối các phần (đầu tiên, tiếp theo, sau đó, cuối cùng).",
+    "Kết hợp một vài chi tiết miêu tả và cảm xúc ngắn gọn, nhưng thông tin là chính; không bịa đặt sai sự thật.",
+    "Bài văn hoàn chỉnh 3 phần, khoảng 400 – 600 chữ; nêu được ý nghĩa của sự kiện."
+   ],
+   "outline": {
+    "moBai": [
+     "Giới thiệu sự kiện: tên sự kiện, thời gian, địa điểm, đơn vị tổ chức.",
+     "Nêu ấn tượng chung hoặc mục đích của sự kiện."
+    ],
+    "thanBai": [
+     "Công tác chuẩn bị: trang trí, người tham gia, không khí trước khi bắt đầu.",
+     "Thuật lại diễn biến theo trình tự thời gian:",
+     "– Phần mở đầu (phần lễ): khai mạc, phát biểu, nghi thức.",
+     "– Các hoạt động chính (phần hội): từng hoạt động diễn ra ra sao, ai tham gia, có gì nổi bật.",
+     "– Hoạt động đặc sắc nhất: tả kĩ hơn bằng vài chi tiết cụ thể.",
+     "– Phần kết thúc: bế mạc, trao giải, mọi người ra về.",
+     "Xen cảm nhận ngắn của em hoặc của người tham dự."
+    ],
+    "ketBai": [
+     "Nêu ý nghĩa của sự kiện (giữ gìn truyền thống, gắn kết mọi người...).",
+     "Cảm nghĩ, mong muốn của em."
+    ]
+   },
+   "sample": {
+    "prompt": "Thuật lại một sự kiện văn hoá ở trường em mà em được tham gia.",
+    "title": "Hội xuân ở trường em",
+    "moBai": [
+     "Mỗi năm, trước khi học sinh nghỉ Tết Nguyên đán, trường Trung học cơ sở của em lại tổ chức “Hội xuân quê hương”. Năm nay, hội xuân diễn ra vào sáng thứ bảy, ngày 25 tháng 1, tại sân trường, do Ban Giám hiệu và Liên đội phối hợp tổ chức. Đây là dịp để học sinh tìm hiểu phong tục Tết cổ truyền và vui chơi sau một học kì học tập chăm chỉ."
+    ],
+    "thanBai": [
+     "Việc chuẩn bị được tiến hành từ một tuần trước. Mỗi lớp nhận một gian hàng và tự trang trí theo chủ đề Tết xưa. Lớp em dựng gian hàng bằng tre, treo câu đối đỏ, bày mâm ngũ quả và một cành đào nhỏ. Sáng hôm ấy, sân trường rực rỡ cờ hoa, sân khấu chính treo băng rôn đỏ với dòng chữ vàng “Hội xuân quê hương”. Học sinh mặc áo dài hoặc áo tứ thân, ai cũng háo hức.",
+     "Đúng bảy giờ ba mươi phút, phần lễ khai mạc bắt đầu. Sau nghi thức chào cờ, cô Hiệu trưởng phát biểu, nhắc nhở chúng em về ý nghĩa của Tết cổ truyền và chúc mọi người một năm mới học giỏi, chăm ngoan. Tiếp theo là tiết mục múa “Mùa xuân trên những giếng dầu” và hát “Ngày Tết quê em” do các anh chị lớp chín biểu diễn, nhận được tràng pháo tay rất lớn.",
+     "Sau phần lễ là phần hội, phần được chờ đợi nhất. Hoạt động sôi nổi nhất là thi gói bánh chưng giữa các khối. Mỗi đội có ba bạn, phải gói xong hai chiếc bánh trong ba mươi phút. Ban giám khảo là các thầy cô chấm điểm theo độ vuông vức, chắc tay và đẹp mắt. Ở góc sân bên kia, các trò chơi dân gian như kéo co, ô ăn quan, bịt mắt bắt dê, nhảy bao bố diễn ra liên tục. Tiếng hò reo cổ vũ vang khắp sân trường. Lớp em tham gia kéo co và giành giải nhì của khối sáu. Các gian hàng ẩm thực cũng rất đông khách, bán bánh trôi, chè, kẹo lạc do chính học sinh làm. Toàn bộ tiền bán hàng được góp vào quỹ “Tết yêu thương” để tặng quà cho các bạn có hoàn cảnh khó khăn.",
+     "Khoảng mười một giờ, Ban tổ chức trao giải cho các đội thắng cuộc và công bố số tiền quyên góp được. Thầy Tổng phụ trách Đội cảm ơn sự đóng góp của học sinh và tuyên bố bế mạc hội xuân. Các lớp cùng nhau dọn dẹp gian hàng, sân trường lại sạch sẽ như trước."
+    ],
+    "ketBai": [
+     "Hội xuân không chỉ giúp chúng em được vui chơi thỏa thích mà còn giúp em hiểu thêm về phong tục ngày Tết của ông cha và biết chia sẻ với những bạn còn khó khăn. Em mong năm nào trường cũng tổ chức hội xuân để chúng em có thêm nhiều kỉ niệm đẹp dưới mái trường."
+    ]
+   }
+  },
+  {
+   "id": "w3",
+   "name": "Viết bài văn đóng vai nhân vật kể lại một truyện cổ tích",
+   "source": "Bài 7 – Thế giới cổ tích (văn bản Thạch Sanh, Cây khế, Vua chích chòe)",
+   "kind": "bai-van",
+   "prompts": [
+    "Đóng vai Thạch Sanh, kể lại truyện cổ tích “Thạch Sanh”.",
+    "Đóng vai người em, kể lại truyện “Cây khế”.",
+    "Đóng vai nàng công chúa, kể lại truyện “Vua chích chòe”.",
+    "Đóng vai cô Tấm, kể lại truyện cổ tích “Tấm Cám”.",
+    "Viết bài văn kể lại một truyện cổ tích mà em biết theo lời kể của một nhân vật trong truyện.",
+    "Đóng vai con chim thần (hoặc một nhân vật phụ), kể lại truyện “Cây khế”."
+   ],
+   "yeuCau": [
+    "Kể bằng ngôi thứ nhất: em nhập vai một nhân vật trong truyện, xưng “tôi” (hoặc “ta”) suốt bài, không đổi ngôi giữa chừng.",
+    "Chỉ kể những gì nhân vật đó biết, chứng kiến, trải qua; bộc lộ được suy nghĩ, cảm xúc của nhân vật.",
+    "Giữ đúng các sự việc chính và kết thúc của truyện cổ tích; được thêm chi tiết miêu tả, lời đối thoại, tâm trạng cho sinh động nhưng không làm sai cốt truyện.",
+    "Giữ các chi tiết kì ảo (thần tiên, đồ vật thần kì) – nét đặc trưng của truyện cổ tích.",
+    "Bài văn hoàn chỉnh 3 phần, khoảng 400 – 600 chữ."
+   ],
+   "outline": {
+    "moBai": [
+     "Nhân vật tự giới thiệu: tôi là ai, sống ở đâu, thời nào.",
+     "Dẫn vào câu chuyện sắp kể (vì sao tôi muốn kể lại)."
+    ],
+    "thanBai": [
+     "Hoàn cảnh, lai lịch của nhân vật “tôi”.",
+     "Kể các sự việc chính theo trình tự, qua cái nhìn của “tôi”:",
+     "– Sự việc mở đầu: tôi gặp ai, chuyện gì bắt đầu.",
+     "– Các thử thách, biến cố tôi trải qua; tôi đã làm gì, nghĩ gì.",
+     "– Các chi tiết kì ảo giúp tôi vượt qua thử thách.",
+     "– Kết thúc: số phận của nhân vật tốt và nhân vật xấu.",
+     "Xen cảm xúc của “tôi” ở từng lúc: lo sợ, đau đớn, vui mừng, tha thứ..."
+    ],
+    "ketBai": [
+     "Nhân vật “tôi” nêu suy nghĩ khi nhìn lại câu chuyện.",
+     "Bài học, thông điệp muốn gửi tới người nghe (ở hiền gặp lành, ác giả ác báo...)."
+    ]
+   },
+   "sample": {
+    "prompt": "Đóng vai Thạch Sanh, kể lại truyện cổ tích “Thạch Sanh”.",
+    "title": "Tôi là Thạch Sanh",
+    "moBai": [
+     "Tôi là Thạch Sanh, người đàn ông nghèo từng sống dưới gốc đa, về sau được làm phò mã rồi nối ngôi vua. Cuộc đời tôi đã trải qua biết bao gian nan, phải đối mặt với yêu tinh, đại bàng và cả lòng dạ độc ác của người mình gọi là anh. Hôm nay, tôi muốn kể lại câu chuyện ấy cho các bạn nghe."
+    ],
+    "thanBai": [
+     "Nghe mẹ kể lại, tôi vốn là thái tử con Ngọc Hoàng, được sai xuống đầu thai làm con hai vợ chồng già nghèo khổ mà tốt bụng. Cha tôi mất sớm, mẹ tôi cũng qua đời khi tôi còn nhỏ. Một mình tôi sống trong túp lều dưới gốc đa, hằng ngày lên rừng đốn củi. Ngọc Hoàng sai thiên thần xuống dạy tôi đủ các môn võ nghệ và phép thần thông.",
+     "Một hôm, có người bán rượu tên Lý Thông đi qua, thấy tôi khỏe mạnh liền xin kết nghĩa anh em. Tôi thật thà nhận lời và về ở cùng mẹ con hắn. Không lâu sau, đến lượt Lý Thông phải nộp mình cho chằn tinh. Hắn nói dối, nhờ tôi đi canh miếu thay một đêm. Nửa đêm, chằn tinh hiện ra, nhe nanh giơ vuốt. Tôi bình tĩnh dùng búa đánh nhau với nó, cuối cùng chém chết, chặt đầu mang về, nhặt được cả bộ cung tên bằng vàng. Lý Thông bảo tôi rằng con chằn tinh là vật nuôi của vua, giết nó sẽ bị tội chết, rồi giục tôi trốn đi. Tôi tin lời, lại về gốc đa sống một mình. Còn hắn mang đầu chằn tinh đi lĩnh thưởng, được vua phong làm Quận công.",
+     "Ít lâu sau, tôi thấy một con đại bàng khổng lồ quắp một cô gái bay ngang qua. Tôi giương cung bắn trúng cánh nó, rồi lần theo vết máu đến một cái hang sâu. Cô gái ấy chính là công chúa. Lý Thông được vua giao đi tìm công chúa, nhờ tôi chỉ đường. Tôi xuống hang, giết chết đại bàng, đưa công chúa lên. Vậy mà vừa cứu được nàng, Lý Thông đã sai quân lăn đá lấp kín cửa hang. Đau đớn biết bao khi người tôi coi như anh ruột lại muốn hại tôi! Trong hang tối, tôi phát hiện thái tử con vua Thủy Tề đang bị nhốt trong cũi sắt, liền cứu chàng. Vua Thủy Tề tạ ơn, tặng tôi một cây đàn thần.",
+     "Trở về gốc đa chưa được bao lâu, hồn chằn tinh và đại bàng tìm cách báo thù, lấy trộm vàng bạc trong kho vua mang đến bỏ dưới gốc đa để vu oan cho tôi. Tôi bị bắt giam vào ngục. Đêm đêm, tôi đem đàn ra gảy để giãi bày nỗi oan. Tiếng đàn bay đến cung điện, công chúa vốn bị câm từ khi được cứu về bỗng cất tiếng nói. Nhà vua cho gọi tôi đến, tôi kể lại hết mọi chuyện. Vua giao mẹ con Lý Thông cho tôi xử, nhưng tôi tha cho chúng về quê làm ăn. Trên đường về, chúng bị sét đánh chết, hóa thành bọ hung.",
+     "Sau đó, tôi được vua gả công chúa. Các hoàng tử mười tám nước chư hầu từng bị từ hôn tức giận kéo quân sang đánh. Tôi xin vua đừng động binh, một mình mang đàn ra gảy. Tiếng đàn làm quân giặc bủn rủn tay chân, không còn muốn đánh nhau nữa. Tôi lại sai dọn một niêu cơm nhỏ thết đãi họ. Quân lính chế giễu, nhưng ăn mãi mà niêu cơm vẫn đầy. Họ cảm phục, cúi đầu xin rút quân về nước."
+    ],
+    "ketBai": [
+     "Về sau, nhà vua truyền ngôi cho tôi. Nhìn lại những gì đã trải qua, tôi hiểu rằng người sống thật thà, tốt bụng rồi sẽ được đền đáp xứng đáng, còn kẻ gian tham, độc ác sẽ phải chịu trừng phạt. Tôi mong các bạn luôn giữ tấm lòng nhân hậu, biết yêu chuộng hòa bình và sẵn sàng giúp đỡ người khác."
+    ]
+   }
+  },
+  {
+   "id": "w4",
+   "name": "Viết bài văn trình bày ý kiến về một hiện tượng (vấn đề) mà em quan tâm",
+   "source": "Bài 8 – Khác biệt và gần gũi (mở rộng ở Bài 10 – Cuốn sách tôi yêu: hiện tượng đời sống được gợi ra từ cuốn sách đã đọc)",
+   "kind": "bai-van",
+   "prompts": [
+    "Trình bày ý kiến của em về hiện tượng học sinh sử dụng điện thoại, mạng xã hội quá nhiều.",
+    "Trình bày ý kiến của em về hiện tượng bắt nạt (bạo lực) trong trường học.",
+    "Ý kiến của em về hiện tượng xả rác bừa bãi nơi công cộng.",
+    "Trình bày ý kiến của em về việc nhiều bạn nhỏ ít đọc sách.",
+    "Ý kiến của em về việc cha mẹ thường so sánh con mình với “con nhà người ta”.",
+    "Viết bài văn trình bày ý kiến về một hiện tượng đời sống được gợi ra từ một cuốn sách em đã đọc."
+   ],
+   "yeuCau": [
+    "Nêu rõ hiện tượng (vấn đề) cần bàn và ý kiến của em ngay ở mở bài: em đồng tình hay không đồng tình, cho là tốt hay đáng lo ngại.",
+    "Thân bài đưa ra ít nhất 2 – 3 lí lẽ để giải thích vì sao em có ý kiến đó; mỗi lí lẽ có bằng chứng cụ thể (việc thật, con số, ví dụ trong cuộc sống quanh em).",
+    "Sắp xếp lí lẽ, bằng chứng theo trình tự hợp lí: thực trạng – nguyên nhân – tác hại (hoặc lợi ích) – giải pháp.",
+    "Dùng ngôi thứ nhất (“em”, “tôi”), lời văn rõ ràng, mạch lạc, thái độ tôn trọng ý kiến khác; dùng từ nối (thứ nhất, thứ hai, bên cạnh đó, vì vậy).",
+    "Bài văn hoàn chỉnh 3 phần, khoảng 400 – 600 chữ; kết bài khẳng định lại ý kiến và nêu lời kêu gọi hoặc bài học."
+   ],
+   "outline": {
+    "moBai": [
+     "Giới thiệu hiện tượng (vấn đề) đang được nhiều người quan tâm.",
+     "Nêu ngắn gọn ý kiến của em về hiện tượng đó."
+    ],
+    "thanBai": [
+     "Giải thích, mô tả hiện tượng: đó là gì, biểu hiện ra sao trong thực tế (có ví dụ cụ thể).",
+     "Trình bày ý kiến bằng lí lẽ và bằng chứng:",
+     "– Lí lẽ 1 (ví dụ: tác hại hoặc lợi ích đối với bản thân) + bằng chứng.",
+     "– Lí lẽ 2 (ví dụ: ảnh hưởng tới gia đình, bạn bè, xã hội) + bằng chứng.",
+     "– Nguyên nhân của hiện tượng.",
+     "Nêu giải pháp: bản thân em, gia đình, nhà trường cần làm gì.",
+     "Có thể nêu một ý kiến khác và trao đổi lại một cách tôn trọng."
+    ],
+    "ketBai": [
+     "Khẳng định lại ý kiến của em.",
+     "Lời kêu gọi, lời khuyên hoặc việc làm em sẽ thực hiện."
+    ]
+   },
+   "sample": {
+    "prompt": "Trình bày ý kiến của em về hiện tượng học sinh sử dụng điện thoại, mạng xã hội quá nhiều.",
+    "title": "Đừng để chiếc điện thoại lấy mất tuổi thơ",
+    "moBai": [
+     "Ngày nay, chiếc điện thoại thông minh đã trở thành vật quen thuộc trong mỗi gia đình. Không chỉ người lớn mà rất nhiều bạn học sinh cũng có điện thoại riêng. Tuy nhiên, việc không ít bạn dành quá nhiều thời gian lướt mạng xã hội, xem video và chơi trò chơi trên điện thoại là một hiện tượng đáng lo ngại. Theo em, học sinh cần biết sử dụng điện thoại một cách hợp lí, có chừng mực."
+    ],
+    "thanBai": [
+     "Dùng điện thoại quá nhiều là khi một bạn cầm máy hàng giờ liền mỗi ngày, vừa ăn cơm vừa xem, thức khuya để lướt mạng, thậm chí lén dùng trong giờ học. Ở lớp em, sau mỗi kì nghỉ cuối tuần, nhiều bạn kể say sưa về các video, trò chơi mới nhưng lại quên làm bài tập. Có bạn trong giờ ra chơi chỉ ngồi một chỗ cúi đầu nhìn màn hình, không còn chạy nhảy cùng các bạn.",
+     "Thứ nhất, thói quen này ảnh hưởng xấu đến sức khỏe. Nhìn màn hình lâu khiến mắt mỏi, dễ bị cận thị; ngồi nhiều, ít vận động khiến cơ thể yếu đi. Thức khuya dùng điện thoại làm chúng ta thiếu ngủ, sáng hôm sau đến lớp uể oải, khó tập trung. Bản thân em từng có một tuần mải xem video đến gần mười một giờ đêm, kết quả là bài kiểm tra Toán hôm ấy em làm sai rất nhiều lỗi vì buồn ngủ.",
+     "Thứ hai, dùng điện thoại quá nhiều làm việc học bị sao nhãng và khiến chúng ta xa cách người thân. Thời gian dành cho điện thoại nhiều lên thì thời gian đọc sách, học bài, trò chuyện với bố mẹ ít đi. Nhiều bữa cơm gia đình trở nên im lặng vì mỗi người một chiếc máy. Ngoài ra, trên mạng xã hội có không ít thông tin sai lệch, nội dung không phù hợp với lứa tuổi mà chúng ta chưa đủ hiểu biết để phân biệt.",
+     "Nguyên nhân của hiện tượng này là do điện thoại có quá nhiều điều hấp dẫn, trong khi nhiều bạn chưa biết tự quản lí thời gian. Một số gia đình cũng cho con dùng điện thoại thoải mái mà không đặt ra giới hạn. Dĩ nhiên, có ý kiến cho rằng điện thoại giúp học sinh tra cứu tài liệu, học trực tuyến và liên lạc với gia đình. Em đồng ý rằng điện thoại có nhiều lợi ích, nhưng lợi ích ấy chỉ có được khi chúng ta biết dùng đúng lúc, đúng mục đích.",
+     "Vì vậy, mỗi học sinh nên tự đặt ra thời gian sử dụng điện thoại, chẳng hạn không quá một giờ mỗi ngày và không dùng trước khi đi ngủ. Bố mẹ có thể cùng con thống nhất quy định, đồng thời dành thời gian trò chuyện, vui chơi cùng con. Nhà trường nên tổ chức thêm các câu lạc bộ thể thao, đọc sách để chúng em có nhiều niềm vui lành mạnh hơn."
+    ],
+    "ketBai": [
+     "Chiếc điện thoại là người bạn hữu ích nếu chúng ta biết làm chủ nó, nhưng sẽ trở thành “kẻ đánh cắp” thời gian và sức khỏe nếu ta để nó điều khiển mình. Bản thân em đã tự hứa chỉ dùng điện thoại sau khi học xong bài và dành nhiều thời gian hơn cho sách vở, cho gia đình. Em mong các bạn cũng sẽ như vậy để tuổi thơ của chúng ta thật trọn vẹn."
+    ]
+   }
+  },
+  {
+   "id": "w5",
+   "name": "Viết biên bản một cuộc họp, cuộc thảo luận",
+   "source": "Bài 9 – Trái Đất – ngôi nhà chung",
+   "kind": "bai-van",
+   "prompts": [
+    "Viết biên bản cuộc họp lớp bàn kế hoạch tham gia phong trào “Trường học xanh – sạch – đẹp”.",
+    "Viết biên bản cuộc thảo luận nhóm về giải pháp khắc phục nạn ô nhiễm môi trường ở trường em.",
+    "Viết biên bản buổi sinh hoạt lớp cuối tuần (tổng kết tuần học và kế hoạch tuần tới).",
+    "Viết biên bản cuộc họp chi đội chuẩn bị chào mừng ngày 26 – 3.",
+    "Viết biên bản cuộc họp lớp thống nhất kế hoạch chuyến tham quan dã ngoại."
+   ],
+   "yeuCau": [
+    "Biên bản là văn bản ghi lại trung thực, chính xác, đầy đủ những gì đã diễn ra trong cuộc họp, cuộc thảo luận; không thêm ý kiến riêng hay cảm xúc của người ghi.",
+    "Phần mở đầu: quốc hiệu và tiêu ngữ, tên biên bản (ghi rõ nội dung), thời gian, địa điểm, thành phần tham dự, chủ trì (chủ tọa) và thư kí.",
+    "Phần nội dung: ghi lần lượt diễn biến (ai trình bày, ý kiến đóng góp của từng người) và kết luận, những việc đã thống nhất, phân công cụ thể.",
+    "Phần kết thúc: thời gian kết thúc, chữ kí và họ tên của chủ tọa và thư kí.",
+    "Câu văn ngắn gọn, rõ ràng, dùng từ ngữ chính xác; ghi số liệu, tên người cụ thể."
+   ],
+   "outline": {
+    "moBai": [
+     "Quốc hiệu, tiêu ngữ: CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM – Độc lập – Tự do – Hạnh phúc.",
+     "Tên biên bản viết in hoa, nêu rõ nội dung (ví dụ: BIÊN BẢN HỌP LỚP...).",
+     "Thời gian, địa điểm; thành phần tham dự (có mặt, vắng mặt); chủ tọa, thư kí."
+    ],
+    "thanBai": [
+     "Diễn biến cuộc họp, ghi theo thứ tự thời gian:",
+     "– Chủ tọa nêu lí do, mục đích cuộc họp.",
+     "– Người trình bày nội dung chính (báo cáo, kế hoạch).",
+     "– Ý kiến thảo luận của các thành viên (ghi rõ tên người và nội dung ý kiến).",
+     "Kết luận của cuộc họp: những điều đã thống nhất, phân công nhiệm vụ, thời hạn thực hiện."
+    ],
+    "ketBai": [
+     "Thời gian kết thúc cuộc họp.",
+     "Chữ kí, họ tên của chủ tọa và thư kí (đặt hai bên cuối biên bản)."
+    ]
+   },
+   "sample": {
+    "prompt": "Viết biên bản cuộc họp lớp bàn kế hoạch tham gia phong trào “Trường học xanh – sạch – đẹp”.",
+    "title": "Biên bản họp lớp 6A về phong trào “Trường học xanh – sạch – đẹp”",
+    "moBai": [
+     "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập – Tự do – Hạnh phúc",
+     "BIÊN BẢN HỌP LỚP 6A\n(V/v: Kế hoạch tham gia phong trào “Trường học xanh – sạch – đẹp”)",
+     "Thời gian: 15 giờ 30 phút, thứ sáu, ngày 14 tháng 3 năm 2025.\nĐịa điểm: Phòng học lớp 6A, Trường THCS Kim Đồng.\nThành phần tham dự: Cô Nguyễn Thu Hà – giáo viên chủ nhiệm; 38/40 học sinh lớp 6A (vắng 2 bạn có phép: Lê Minh Anh, Trần Đức Huy).\nChủ tọa: Phạm Gia Bảo – lớp trưởng.\nThư kí: Đỗ Ngọc Linh – lớp phó học tập."
+    ],
+    "thanBai": [
+     "NỘI DUNG CUỘC HỌP\n1. Bạn Phạm Gia Bảo nêu lí do cuộc họp: Liên đội phát động phong trào “Trường học xanh – sạch – đẹp” từ ngày 17/3 đến ngày 17/4; lớp cần thống nhất kế hoạch tham gia.\n2. Bạn Vũ Thanh Tâm – lớp phó lao động báo cáo tình hình: lớp còn để rác ở ngăn bàn; bồn hoa trước cửa lớp có nhiều cây bị héo; chưa có thùng phân loại rác.\n3. Ý kiến thảo luận:\n– Bạn Hoàng Mai Chi đề nghị mỗi tổ mang một chậu cây xanh đặt ở hành lang và cửa sổ.\n– Bạn Nguyễn Tuấn Kiệt đề nghị làm hai thùng phân loại rác (rác tái chế và rác khác) từ thùng các-tông cũ.\n– Bạn Lý Thu Trang đề nghị thu gom giấy vụn, vỏ chai nhựa để bán, lấy tiền ủng hộ quỹ lớp. Cả lớp nhất trí.\n– Cô chủ nhiệm nhắc nhở các tổ trực nhật đúng giờ và không mang đồ ăn có túi ni lông lên lớp.\n4. Kết luận (cả lớp biểu quyết nhất trí 38/38):\n– Tổ 1, tổ 2: mỗi tổ mang 2 chậu cây xanh trước ngày 20/3, chăm sóc bồn hoa hằng ngày.\n– Tổ 3: làm hai thùng phân loại rác trước ngày 21/3.\n– Tổ 4: phụ trách thu gom giấy vụn, vỏ chai nhựa vào thứ sáu hằng tuần.\n– Lớp phó lao động theo dõi, báo cáo kết quả trong giờ sinh hoạt lớp mỗi tuần."
+    ],
+    "ketBai": [
+     "Cuộc họp kết thúc lúc 16 giờ 15 phút cùng ngày.",
+     "Chủ tọa: Phạm Gia Bảo (đã kí)          Thư kí: Đỗ Ngọc Linh (đã kí)"
+    ]
+   }
+  }
+ ]
+}
