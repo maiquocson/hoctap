@@ -122,7 +122,7 @@
      ],
      "answer": 1,
      "recall": true,
-     "hint": "Đề hỏi gì? Vi khuẩn được xếp vào giới nào.\nDấu hiệu nhận biết: vi khuẩn là sinh vật đơn bào, tế bào nhân sơ (chưa có nhân hoàn chỉnh).\nCách nghĩ: trong 5 giới, giới nào gồm những sinh vật đơn giản nhất, tế bào nhân sơ? Tên giới đó có nghĩa là \"khởi đầu sự sống\".\nTự kiểm tra: giới Thực vật gồm cơ thể đa bào có lục lạp – vi khuẩn không như vậy."
+     "hint": "Đề hỏi gì? Vi khuẩn được xếp vào giới nào.\nDấu hiệu nhận biết: vi khuẩn là sinh vật đơn bào, tế bào nhân sơ (chưa có nhân hoàn chỉnh).\nCách nghĩ: trong 5 giới, giới nào gồm những sinh vật đơn giản nhất, đơn bào và tế bào nhân sơ? Con nhớ lại đặc điểm của từng giới.\nTự kiểm tra: giới Thực vật gồm cơ thể đa bào có lục lạp – vi khuẩn không như vậy."
     },
     {
      "id": "t1-q6",
@@ -401,7 +401,7 @@
       "Nấm"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Xếp một sinh vật đơn bào nhân thực vào đúng giới.\nDấu hiệu nhận biết: \"đơn bào\" và \"nhân hoàn chỉnh\" (nhân thực).\nCách nghĩ: giới Thực vật chỉ gồm cơ thể đa bào; giới Khởi sinh chỉ gồm nhân sơ. Giới nào gồm phần lớn sinh vật đơn bào nhưng nhân thực, như trùng roi xanh có lục lạp?\nTự kiểm tra: có lục lạp nên nó không phải nấm."
+     "hint": "Đề hỏi gì? Xếp một sinh vật đơn bào nhân thực vào đúng giới.\nDấu hiệu nhận biết: \"đơn bào\" và \"nhân hoàn chỉnh\" (nhân thực).\nCách nghĩ: lần lượt so từng đặc điểm (số tế bào, có nhân hoàn chỉnh hay không, có lục lạp hay không) với đặc điểm của mỗi giới. Giới nào khớp với cả ba đặc điểm? Ví dụ quen thuộc: trùng roi xanh.\nTự kiểm tra: có lục lạp nên nó không phải nấm."
     },
     {
      "id": "t1-q29",
@@ -561,7 +561,7 @@
      ],
      "answer": 3,
      "recall": true,
-     "hint": "Đề hỏi gì? Lợi ích của vi khuẩn nốt sần.\nDấu hiệu nhận biết: nông dân thường trồng cây họ Đậu để cải tạo đất.\nCách nghĩ: vì sao trồng đậu xong đất lại tốt hơn? Vi khuẩn ở nốt sần giúp đất có thêm chất dinh dưỡng gì?\nTự kiểm tra: nếu vi khuẩn này làm cây chết thì không ai trồng đậu để cải tạo đất – loại các ý có hại."
+     "hint": "Đề hỏi gì? Lợi ích của vi khuẩn nốt sần.\nDấu hiệu nhận biết: nông dân thường trồng cây họ Đậu để cải tạo đất.\nCách nghĩ: vì sao trồng đậu xong đất lại tốt hơn? Vi khuẩn ở nốt sần giúp đất có thêm chất dinh dưỡng gì?\nTự kiểm tra: vi khuẩn nốt sần sống trên rễ mà cây vẫn xanh tốt – nên ý \"làm cây chết nhanh\" không hợp lí."
     },
     {
      "id": "t2-q7",
@@ -586,7 +586,7 @@
      ],
      "answer": 2,
      "recall": true,
-     "hint": "Đề hỏi gì? Phân biệt bệnh do vi khuẩn với bệnh do virus.\nDấu hiệu nhận biết: bài học có hai danh sách bệnh: bệnh do vi khuẩn (lao, thương hàn, uốn ván…) và bệnh do virus (cúm, quai bị…).\nCách nghĩ: nhớ lại hình dạng các loại vi khuẩn – có một loại vi khuẩn hình dấu phẩy gây bệnh tiêu chảy cấp rất nguy hiểm. Bệnh đó là bệnh gì?\nTự kiểm tra: bệnh cúm có trong danh sách bệnh do virus."
+     "hint": "Đề hỏi gì? Phân biệt bệnh do vi khuẩn với bệnh do virus.\nDấu hiệu nhận biết: bài học có hai danh sách bệnh: bệnh do vi khuẩn (lao, thương hàn, uốn ván…) và bệnh do virus (cúm, quai bị…).\nCách nghĩ: nhớ lại danh sách bệnh do vi khuẩn trong bài (có một bệnh tiêu chảy cấp rất nguy hiểm, lây qua nước uống bẩn) và so với các lựa chọn.\nTự kiểm tra: bệnh cúm có trong danh sách bệnh do virus."
     },
     {
      "id": "t2-q9",
@@ -723,7 +723,7 @@
      ],
      "answer": 1,
      "recall": true,
-     "hint": "Đề hỏi gì? Hình dạng của virus gây bệnh khảm ở cây thuốc lá.\nDấu hiệu nhận biết: virus có ba dạng hình: dạng xoắn, dạng khối, dạng hỗn hợp.\nCách nghĩ: nhớ ví dụ trong bài: virus khảm thuốc lá và virus dại được xếp cùng một dạng; virus bại liệt ở dạng khác; thể thực khuẩn ở dạng còn lại.\nTự kiểm tra: \"hình dấu phẩy\" là hình dạng của một loại vi khuẩn, không dùng cho virus."
+     "hint": "Đề hỏi gì? Hình dạng của virus gây bệnh khảm ở cây thuốc lá.\nDấu hiệu nhận biết: virus được chia thành ba kiểu hình dạng; mỗi kiểu có ví dụ riêng trong bài.\nCách nghĩ: nhớ ví dụ trong bài: virus khảm thuốc lá và virus dại được xếp cùng một kiểu; virus bại liệt ở kiểu khác; thể thực khuẩn ở kiểu còn lại.\nTự kiểm tra: \"hình dấu phẩy\" là hình dạng của một loại vi khuẩn, không dùng cho virus."
     },
     {
      "id": "t2-q20",
@@ -844,7 +844,7 @@
       "Tả, dại, HIV/AIDS"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Nhóm mà cả ba bệnh đều do vi khuẩn.\nDấu hiệu nhận biết: chữ \"chỉ gồm\" – chỉ cần một bệnh do virus là nhóm đó sai.\nCách nghĩ: con xét từng bệnh trong mỗi nhóm, đánh dấu bệnh nào thuộc danh sách bệnh do virus (cúm, sởi, quai bị, thuỷ đậu, dại, HIV…). Nhóm nào không có bệnh bị đánh dấu?\nTự kiểm tra: nhóm \"Cúm, sởi, quai bị\" toàn là bệnh do virus – ngược yêu cầu."
+     "hint": "Đề hỏi gì? Nhóm mà cả ba bệnh đều do vi khuẩn.\nDấu hiệu nhận biết: chữ \"chỉ gồm\" – chỉ cần một bệnh do virus là nhóm đó sai.\nCách nghĩ: con xét từng bệnh trong mỗi nhóm và tự hỏi: bệnh này do vi khuẩn hay do virus? Nhóm nào cả ba bệnh đều do vi khuẩn?\nTự kiểm tra: nhóm \"Cúm, sởi, quai bị\" toàn là bệnh do virus – ngược yêu cầu."
     },
     {
      "id": "t2-q30",
@@ -862,7 +862,7 @@
   },
   {
    "id": "t3",
-   "title": "Bài 30–33. Nguyên sinh vật. Nấm (và thực hành quan sát)",
+   "title": "Bài 30–33. Nguyên sinh vật. Nấm",
    "theory": {
     "intro": "Bài này con tìm hiểu hai nhóm sinh vật nhân thực: nguyên sinh vật (trùng roi, trùng giày, tảo…) và nấm (nấm rơm, nấm men, nấm mốc…). Con sẽ biết hình dạng, cách sống, vai trò của chúng, các bệnh chúng gây ra và cách phòng tránh.",
     "sections": [
@@ -1129,7 +1129,7 @@
      ],
      "answer": 1,
      "recall": true,
-     "hint": "Đề hỏi gì? Loại nấm làm ra thuốc kháng sinh penicillin.\nDấu hiệu nhận biết: tên thuốc thường được đặt theo tên của sinh vật tạo ra nó.\nCách nghĩ: con so tên thuốc với tên từng loại nấm, tìm tên có phần đầu giống nhau.\nTự kiểm tra: nấm độc đỏ gây ngộ độc, không ai dùng làm thuốc."
+     "hint": "Đề hỏi gì? Loại nấm làm ra thuốc kháng sinh penicillin.\nDấu hiệu nhận biết: penicillin được chiết ra từ một loại nấm mốc màu xanh.\nCách nghĩ: trong bốn lựa chọn, loại nào là nấm mốc? Nấm ăn, nấm men làm bánh hay nấm độc đều không dùng để làm kháng sinh.\nTự kiểm tra: nấm độc đỏ gây ngộ độc, không ai dùng làm thuốc."
     },
     {
      "id": "t3-q18",
@@ -1238,7 +1238,7 @@
       "Trùng roi xanh có lục lạp tự quang hợp, trùng giày không có lục lạp"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Điểm khác biệt giữa hai loài trùng.\nDấu hiệu nhận biết: cả hai đều là nguyên sinh vật – đơn bào, nhân thực.\nCách nghĩ: tên \"roi xanh\" gợi ý màu sắc. Màu đó do bào quan nào tạo ra? Trùng giày khi quan sát có màu đó không?\nTự kiểm tra: cả hai đều thuộc giới Nguyên sinh nên đều là nhân thực – loại ý nói về nhân sơ."
+     "hint": "Đề hỏi gì? Điểm khác biệt giữa hai loài trùng.\nDấu hiệu nhận biết: cả hai đều là nguyên sinh vật nhưng cách lấy thức ăn khác nhau.\nCách nghĩ: tên \"roi xanh\" gợi ý màu sắc. Màu đó do bào quan nào tạo ra? Trùng giày khi quan sát có màu đó không?\nTự kiểm tra: cả hai đều thuộc giới Nguyên sinh nên đều là nhân thực – loại ý nói về nhân sơ."
     },
     {
      "id": "t3-q27",
@@ -1359,7 +1359,7 @@
      ],
      "answer": 0,
      "recall": true,
-     "hint": "Đề hỏi gì? Tên bốn nhóm thực vật đã học.\nDấu hiệu nhận biết: các nhóm được chia dựa vào mạch dẫn và cách sinh sản (bào tử hay hạt, hạt lộ hay hạt trong quả).\nCách nghĩ: con nhớ lại khoá lưỡng phân trong bài: nhóm không có mạch dẫn, nhóm có mạch dẫn sinh sản bằng bào tử, và hai nhóm sinh sản bằng hạt.\nTự kiểm tra: nấm không thuộc giới Thực vật – nhóm nào có nấm thì loại."
+     "hint": "Đề hỏi gì? Tên bốn nhóm thực vật đã học.\nDấu hiệu nhận biết: các nhóm được chia dựa vào mạch dẫn và cách sinh sản (bào tử hay hạt, hạt lộ hay hạt trong quả).\nCách nghĩ: con nhớ lại khoá lưỡng phân trong bài: nhóm không có mạch dẫn, nhóm có mạch dẫn sinh sản bằng bào tử, và hai nhóm sinh sản bằng hạt.\nTự kiểm tra: dãy \"cây gỗ, cây bụi, cây cỏ, cây leo\" chia theo dáng cây, không theo mạch dẫn và cách sinh sản."
     },
     {
      "id": "t4-q2",
@@ -1485,7 +1485,7 @@
       "Vì rêu chưa có rễ thật và mạch dẫn, khó hút và vận chuyển nước"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Lí do rêu phụ thuộc vào nơi ẩm.\nDấu hiệu nhận biết: cấu tạo rêu còn đơn giản: rễ giả, chưa có mạch dẫn.\nCách nghĩ: cây cần nước. Cây cao lớn hút nước từ đất sâu nhờ rễ thật và đưa lên nhờ mạch dẫn. Rêu thiếu những bộ phận nào nên phải lấy nước trực tiếp từ nơi ẩm?\nTự kiểm tra: rêu sinh sản bằng bào tử, không có hoa, hạt – loại các lí do nói về hoa, hạt."
+     "hint": "Đề hỏi gì? Lí do rêu phụ thuộc vào nơi ẩm.\nDấu hiệu nhận biết: cấu tạo rêu còn đơn giản: rễ giả, chưa có mạch dẫn.\nCách nghĩ: cây cần nước. Cây cao lớn hút nước từ đất sâu nhờ rễ thật và đưa lên nhờ mạch dẫn. Rêu thiếu những bộ phận nào nên phải lấy nước trực tiếp từ nơi ẩm?\nTự kiểm tra: rêu sinh sản bằng bào tử chứ không bằng hạt – loại lí do nói về hạt."
     },
     {
      "id": "t4-q12",
@@ -1986,7 +1986,7 @@
      ],
      "answer": 3,
      "recall": true,
-     "hint": "Đề hỏi gì? Nhóm không xương sống có số loài lớn nhất.\nDấu hiệu nhận biết: nhóm này gồm cả tôm, cua, nhện và tất cả các loài côn trùng (ong, bướm, kiến, muỗi…).\nCách nghĩ: con nghĩ xem quanh nhà, ngoài vườn con gặp nhiều loại con vật nhỏ có chân phân đốt nhất hay nhiều loại sứa, ốc nhất?\nTự kiểm tra: Ruột khoang chỉ sống ở nước, ít loài hơn nhiều."
+     "hint": "Đề hỏi gì? Nhóm không xương sống có số loài lớn nhất.\nDấu hiệu nhận biết: nhóm này có rất nhiều loài sống quanh ta, cả trên cạn, dưới nước và trên không.\nCách nghĩ: con nghĩ xem quanh nhà, ngoài vườn con gặp nhiều loại con vật nhỏ có chân phân đốt nhất hay nhiều loại sứa, ốc nhất?\nTự kiểm tra: Ruột khoang chỉ sống ở nước, ít loài hơn nhiều."
     },
     {
      "id": "t5-q18",
@@ -3406,6 +3406,1677 @@
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tìm khối lượng thùng hàng khi biết trọng lượng.\nDấu hiệu nhận biết: biết P (N), tìm m (kg).\nCách nghĩ: m = P : 10. Con chia trọng lượng cho 10.\nTự kiểm tra: nhân khối lượng tìm được với 10 phải ra đúng 1200 N."
+    }
+   ]
+  },
+  {
+   "id": "t9",
+   "title": "Bài 44–45. Lực ma sát. Lực cản của nước",
+   "theory": {
+    "intro": "Vì sao đi trên sàn ướt dễ trượt ngã? Vì sao cá có thân hình thoi? Bài này con học về lực ma sát (ma sát trượt, ma sát nghỉ), tác dụng có lợi, có hại của ma sát, cách làm tăng hoặc giảm ma sát; và lực cản của nước, của không khí.",
+    "sections": [
+     {
+      "heading": "1. Lực ma sát là gì?",
+      "content": "Lực ma sát là lực xuất hiện ở bề mặt tiếp xúc giữa hai vật, cản trở chuyển động (hoặc xu hướng chuyển động) của vật.\n- Lực ma sát trượt: xuất hiện khi một vật trượt trên bề mặt một vật khác. Ví dụ: kéo thùng hàng trượt trên sàn; má phanh ép vào vành bánh xe.\n- Lực ma sát nghỉ: xuất hiện giữ cho vật đứng yên dù đang bị một lực tác dụng. Ví dụ: đẩy nhẹ tủ lạnh mà tủ vẫn đứng yên; quyển sách nằm yên trên mặt bàn nghiêng.\nĐộ lớn ma sát phụ thuộc vào bề mặt tiếp xúc: bề mặt càng nhám (ráp) thì ma sát càng lớn; bề mặt càng nhẵn, trơn thì ma sát càng nhỏ.",
+      "examples": [
+       "Bạn Nam đẩy cái bàn nặng nhưng bàn không nhúc nhích -> có lực ma sát nghỉ giữ bàn lại.",
+       "Bé chơi cầu trượt, quần trượt trên mặt cầu -> có lực ma sát trượt."
+      ]
+     },
+     {
+      "heading": "2. Tác dụng của lực ma sát",
+      "content": "Ma sát cản trở chuyển động:\n- Làm vật chuyển động chậm dần rồi dừng lại (quả bóng lăn trên sân cỏ rồi dừng).\n- Gây mài mòn, làm nóng các bộ phận máy, đế giày bị mòn.\nMa sát thúc đẩy (giúp) chuyển động:\n- Ma sát giữa đế giày và mặt đường giúp con đi lại không bị trượt.\n- Ma sát giữa lốp xe và mặt đường giúp xe chạy được và phanh được.\n- Ma sát giúp cầm nắm đồ vật, viết bảng bằng phấn.",
+      "examples": [
+       "Trên sàn nhà vừa lau ướt, ma sát giảm nên dễ trượt ngã.",
+       "Xích xe đạp lâu ngày không tra dầu sẽ khô, mòn nhanh và kêu to -> ma sát có hại."
+      ]
+     },
+     {
+      "heading": "3. Làm tăng hoặc giảm ma sát. Ma sát và an toàn giao thông",
+      "content": "Làm tăng ma sát (khi ma sát có lợi):\n- Tăng độ nhám bề mặt: lốp xe, đế giày có khía rãnh; rắc cát lên đường trơn.\nLàm giảm ma sát (khi ma sát có hại):\n- Tra dầu, mỡ vào xích xe, trục quay; làm nhẵn bề mặt; dùng ổ bi, bánh xe.\nAn toàn giao thông:\n- Khi trời mưa, mặt đường trơn, ma sát giữa lốp và mặt đường giảm, xe khó dừng lại -> phải giảm tốc độ, giữ khoảng cách an toàn.\n- Lốp xe mòn hết khía rãnh phải thay để đảm bảo an toàn.",
+      "examples": [
+       "Người ta rải cát lên đoạn đường dốc bị đóng băng để xe không bị trượt.",
+       "Tra dầu vào bản lề cửa để cửa đóng mở nhẹ nhàng, không kêu."
+      ]
+     },
+     {
+      "heading": "4. Lực cản của nước và không khí",
+      "content": "Khi vật chuyển động trong nước, nước tác dụng lên vật một lực cản trở chuyển động gọi là lực cản của nước.\n- Diện tích mặt cản (phần bề mặt của vật đẩy nước khi chuyển động) càng lớn thì lực cản càng lớn.\n- Vật có hình dạng thuôn, nhọn ở phía trước (cá, tàu thuyền) thì chịu lực cản nhỏ, chuyển động dễ dàng.\nKhông khí cũng gây lực cản lên vật chuyển động trong nó (lực cản của không khí). Dù nhảy dù có diện tích lớn để tăng lực cản, giúp người rơi chậm, an toàn.\nLực cản cũng có lợi: mái chèo, chân vịt đẩy vào nước giúp thuyền tiến lên; chân có màng giúp vịt bơi.",
+      "examples": [
+       "Đi bộ dưới nước khó hơn đi trên cạn vì có lực cản của nước.",
+       "Mũi tàu, mũi thuyền được làm nhọn để giảm lực cản của nước."
+      ]
+     }
+    ],
+    "memorize": [
+     "Lực ma sát xuất hiện ở bề mặt tiếp xúc giữa hai vật.",
+     "Ma sát trượt: vật trượt trên bề mặt vật khác; ma sát nghỉ: giữ vật đứng yên khi bị tác dụng lực.",
+     "Ma sát vừa cản trở chuyển động, vừa giúp chuyển động (đi lại, xe chạy, phanh xe).",
+     "Tăng ma sát: làm nhám bề mặt, khía rãnh, rắc cát; giảm ma sát: tra dầu mỡ, làm nhẵn, dùng ổ bi.",
+     "Đường trơn làm giảm ma sát, xe khó phanh -> đi chậm, giữ khoảng cách.",
+     "Vật chuyển động trong nước chịu lực cản; diện tích mặt cản càng lớn, lực cản càng lớn.",
+     "Hình dạng thuôn (thân cá, mũi tàu) giúp giảm lực cản."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t9-q1",
+     "q": "Lực ma sát xuất hiện ở đâu?",
+     "options": [
+      "Ở bề mặt tiếp xúc giữa hai vật",
+      "Ở bên trong lò xo",
+      "Ở giữa hai nam châm đặt xa nhau",
+      "Ở tâm Trái Đất"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nơi xuất hiện lực ma sát.\nDấu hiệu nhận biết: ma sát xảy ra khi đế giày cọ lên mặt đường, lốp xe lăn trên đường.\nCách nghĩ: trong các ví dụ đó, ma sát sinh ra ở chỗ nào giữa hai vật?\nTự kiểm tra: hai nam châm đặt xa nhau không chạm vào nhau."
+    },
+    {
+     "id": "t9-q2",
+     "q": "Kéo thùng hàng trượt trên sàn nhà. Lực ma sát giữa thùng và sàn là:",
+     "options": [
+      "Lực ma sát nghỉ",
+      "Lực ma sát trượt",
+      "Lực hấp dẫn",
+      "Lực đàn hồi"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Loại ma sát khi thùng đang trượt.\nDấu hiệu nhận biết: chữ \"trượt\" mô tả chuyển động của thùng trên sàn.\nCách nghĩ: ma sát nghỉ giữ vật đứng yên. Thùng đang đứng yên hay đang trượt đi? Ma sát xuất hiện khi vật trượt gọi là gì?\nTự kiểm tra: lực hấp dẫn là lực hút giữa các vật, không xuất hiện ở bề mặt tiếp xúc."
+    },
+    {
+     "id": "t9-q3",
+     "q": "Bạn Minh đẩy chiếc tủ nặng nhưng tủ vẫn đứng yên. Lực giữ cho tủ đứng yên là:",
+     "options": [
+      "Lực ma sát trượt",
+      "Lực đàn hồi của lò xo",
+      "Lực ma sát nghỉ",
+      "Lực cản của nước"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lực cân lại lực đẩy, làm tủ không di chuyển.\nDấu hiệu nhận biết: \"đẩy\" nhưng \"vẫn đứng yên\".\nCách nghĩ: tủ chưa trượt đi nên không thể là ma sát trượt. Loại ma sát nào xuất hiện để giữ vật đứng yên khi bị tác dụng lực?\nTự kiểm tra: không có nước nào ở đây – loại lực cản của nước."
+    },
+    {
+     "id": "t9-q4",
+     "q": "Trường hợp nào sau đây lực ma sát có lợi?",
+     "options": [
+      "Ma sát làm mòn xích xe đạp",
+      "Ma sát làm nóng trục máy",
+      "Ma sát làm mòn đế giày",
+      "Ma sát giữa đế giày và mặt đường giúp ta đi không bị trượt"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tình huống ma sát giúp ích cho con người.\nDấu hiệu nhận biết: ma sát có lợi là ma sát giúp ta làm được việc gì đó dễ dàng, an toàn hơn.\nCách nghĩ: với mỗi tình huống, con hỏi: ma sát ở đây gây hư hỏng hay giúp ích?\nTự kiểm tra: mòn xích xe là hư hỏng – đó là ma sát có hại."
+    },
+    {
+     "id": "t9-q5",
+     "q": "Trường hợp nào sau đây lực ma sát có hại?",
+     "options": [
+      "Ma sát làm mòn xích và líp xe đạp",
+      "Ma sát giúp phanh xe dừng lại",
+      "Ma sát giúp tay cầm được cốc nước",
+      "Ma sát giúp viết phấn lên bảng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tình huống ma sát gây bất lợi.\nDấu hiệu nhận biết: ma sát có hại thường gây mài mòn, nóng, cản trở chuyển động không mong muốn.\nCách nghĩ: với mỗi tình huống, nếu không có ma sát thì có tốt hơn không? Trường hợp nào bớt ma sát sẽ có lợi hơn?\nTự kiểm tra: nếu không có ma sát, tay sẽ không cầm được cốc nước – nên ma sát đó có lợi."
+    },
+    {
+     "id": "t9-q6",
+     "q": "Để làm giảm ma sát ở xích xe đạp, người ta:",
+     "options": [
+      "Rắc cát vào xích",
+      "Tra dầu, mỡ vào xích",
+      "Làm xích nhám hơn",
+      "Để xích bị gỉ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách làm ma sát nhỏ đi.\nDấu hiệu nhận biết: muốn giảm ma sát thì bề mặt tiếp xúc phải trơn hơn.\nCách nghĩ: thứ gì bôi vào làm các bề mặt trơn trượt, chạy êm hơn? Con nhớ khi bản lề cửa kêu cọt kẹt, người lớn thường làm gì?\nTự kiểm tra: rắc cát làm bề mặt nhám hơn – đó là cách tăng ma sát."
+    },
+    {
+     "id": "t9-q7",
+     "q": "Vì sao lốp xe và đế giày thường có khía rãnh?",
+     "options": [
+      "Để làm giảm ma sát",
+      "Để lốp và giày nhẹ hơn",
+      "Để tăng ma sát, giúp không bị trơn trượt",
+      "Để trang trí cho đẹp"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tác dụng của khía rãnh trên lốp xe, đế giày.\nDấu hiệu nhận biết: khía rãnh làm bề mặt nhám hơn.\nCách nghĩ: bề mặt càng nhám thì ma sát càng lớn hay càng nhỏ? Ma sát giữa lốp, đế giày với mặt đường có lợi hay có hại?\nTự kiểm tra: lốp mòn hết khía rãnh thì xe dễ trượt – vậy khía rãnh không có tác dụng làm giảm ma sát."
+    },
+    {
+     "id": "t9-q8",
+     "q": "Khi trời mưa, mặt đường trơn, người lái xe cần:",
+     "options": [
+      "Tăng tốc độ để về nhà nhanh",
+      "Đi sát xe phía trước",
+      "Phanh gấp liên tục",
+      "Giảm tốc độ và giữ khoảng cách an toàn với xe phía trước"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách lái xe an toàn khi đường trơn.\nDấu hiệu nhận biết: đường trơn -> ma sát giữa lốp và mặt đường giảm.\nCách nghĩ: khi ma sát giảm, xe cần quãng đường dài hơn hay ngắn hơn để dừng lại? Vậy tốc độ và khoảng cách nên thế nào?\nTự kiểm tra: đi nhanh trên đường trơn rất dễ trượt ngã – không an toàn."
+    },
+    {
+     "id": "t9-q9",
+     "q": "Vì sao sàn nhà vừa lau ướt dễ bị trượt ngã?",
+     "options": [
+      "Vì lớp nước làm giảm ma sát giữa bàn chân và sàn",
+      "Vì sàn ướt làm tăng ma sát",
+      "Vì nước làm chân nặng hơn",
+      "Vì sàn ướt có lực hút mạnh hơn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nguyên nhân dễ trượt trên sàn ướt.\nDấu hiệu nhận biết: lớp nước nằm giữa bàn chân và mặt sàn.\nCách nghĩ: lớp nước làm bề mặt trơn hơn hay nhám hơn? Khi đó ma sát giúp chân bám sàn lớn lên hay nhỏ đi?\nTự kiểm tra: nếu ma sát tăng thì chân bám chắc hơn, không thể dễ trượt."
+    },
+    {
+     "id": "t9-q10",
+     "q": "Quả bóng lăn trên sân cỏ chậm dần rồi dừng lại là do:",
+     "options": [
+      "Lực đàn hồi",
+      "Lực ma sát giữa quả bóng và mặt sân",
+      "Lực đẩy của chân",
+      "Lực hút của nam châm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lực làm quả bóng chậm dần.\nDấu hiệu nhận biết: \"chậm dần rồi dừng\" – có lực cản trở chuyển động.\nCách nghĩ: bóng lăn và cọ trên mặt cỏ. Lực nào xuất hiện ở bề mặt tiếp xúc và cản trở chuyển động?\nTự kiểm tra: chân đá bóng làm bóng bắt đầu chạy – không làm bóng chậm lại."
+    },
+    {
+     "id": "t9-q11",
+     "q": "Muốn đường dốc bị đóng băng bớt trơn trượt, người ta thường:",
+     "options": [
+      "Tưới thêm nước lên đường",
+      "Bôi dầu nhớt lên đường",
+      "Rắc cát hoặc sỏi nhỏ lên đường",
+      "Đánh bóng mặt đường"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách tăng ma sát trên đường trơn.\nDấu hiệu nhận biết: đường đóng băng rất nhẵn, ma sát nhỏ.\nCách nghĩ: muốn ma sát lớn hơn thì phải làm bề mặt nhám hơn. Thứ gì rải lên đường làm mặt đường ráp hơn?\nTự kiểm tra: dầu nhớt làm đường trơn hơn – ngược với yêu cầu."
+    },
+    {
+     "id": "t9-q12",
+     "q": "Nếu không có lực ma sát, điều gì sẽ xảy ra?",
+     "options": [
+      "Con người đi lại dễ dàng hơn",
+      "Xe phanh dừng lại nhanh hơn",
+      "Ta cầm nắm đồ vật chắc hơn",
+      "Ta không đi lại được vì chân bị trượt, xe không phanh được"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tưởng tượng thế giới không có ma sát.\nDấu hiệu nhận biết: hãy nghĩ đến lúc đi trên mặt băng hoặc sàn đổ dầu.\nCách nghĩ: ma sát giúp ta đi, giúp xe phanh, giúp tay cầm đồ. Nếu mất ma sát, những việc đó trở nên dễ hơn hay khó hơn?\nTự kiểm tra: phanh xe cần ma sát – không có ma sát thì xe không thể dừng nhanh hơn."
+    },
+    {
+     "id": "t9-q13",
+     "q": "Vì sao người đi bộ dưới nước thấy khó đi hơn đi trên cạn?",
+     "options": [
+      "Vì nước có lực cản lớn hơn không khí",
+      "Vì dưới nước không có lực ma sát",
+      "Vì chân nặng gấp đôi",
+      "Vì nước hút người xuống đáy"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lí do di chuyển trong nước khó khăn.\nDấu hiệu nhận biết: khi bước đi, cơ thể phải đẩy nước ra phía trước.\nCách nghĩ: vật chuyển động trong nước chịu lực gì cản trở? So với không khí, nước \"đặc\" hơn hay \"loãng\" hơn, cản mạnh hơn hay yếu hơn?\nTự kiểm tra: lượng chất trong cơ thể không đổi – chân không thể nặng gấp đôi."
+    },
+    {
+     "id": "t9-q14",
+     "q": "Thân cá có hình thoi, thuôn hai đầu giúp cá:",
+     "options": [
+      "Tăng lực cản của nước",
+      "Giảm lực cản của nước, bơi nhanh hơn",
+      "Nặng hơn để chìm xuống",
+      "Không chịu lực nào"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tác dụng của hình dạng thân cá.\nDấu hiệu nhận biết: vật có hình dạng thuôn, nhọn phía trước thì rẽ nước dễ dàng.\nCách nghĩ: thử nghĩ: đẩy một tấm ván phẳng và một chiếc thuyền nhọn mũi trong nước, cái nào dễ đi hơn? Vì sao?\nTự kiểm tra: mọi vật chuyển động trong nước đều chịu lực cản – nên ý \"không chịu lực nào\" sai."
+    },
+    {
+     "id": "t9-q15",
+     "q": "Mũi tàu thuyền thường được làm nhọn để:",
+     "options": [
+      "Giảm lực cản của nước",
+      "Tăng lực cản của nước",
+      "Làm tàu nặng hơn",
+      "Trang trí cho đẹp"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tác dụng của mũi tàu nhọn.\nDấu hiệu nhận biết: giống như thân cá có hình thoi.\nCách nghĩ: mũi nhọn rẽ nước sang hai bên hay đập thẳng vào nước? Điều đó làm lực cản lớn hơn hay nhỏ hơn?\nTự kiểm tra: tàu cần chạy nhanh, tiết kiệm nhiên liệu – không ai muốn tăng lực cản."
+    },
+    {
+     "id": "t9-q16",
+     "q": "Lực cản của nước lên vật càng lớn khi:",
+     "options": [
+      "Vật có hình dạng thuôn nhọn",
+      "Vật đứng yên trong nước",
+      "Diện tích mặt cản của vật càng lớn",
+      "Vật càng nhỏ"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Yếu tố làm tăng lực cản của nước.\nDấu hiệu nhận biết: \"mặt cản\" là phần bề mặt của vật đẩy nước khi chuyển động.\nCách nghĩ: lấy tay quạt trong nước: xoè bàn tay hay khép tay lại thì thấy nước cản mạnh hơn?\nTự kiểm tra: hình dạng thuôn nhọn giúp giảm lực cản – ngược với yêu cầu."
+    },
+    {
+     "id": "t9-q17",
+     "q": "Người nhảy dù rơi chậm và an toàn là nhờ:",
+     "options": [
+      "Lực ma sát giữa dù và mặt đất",
+      "Lực đẩy của nam châm",
+      "Lực đàn hồi của lò xo",
+      "Lực cản của không khí lên chiếc dù có diện tích lớn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lực giúp người nhảy dù rơi chậm.\nDấu hiệu nhận biết: dù bung ra rất rộng khi đang rơi trong không khí.\nCách nghĩ: vật chuyển động trong không khí cũng chịu lực cản giống trong nước. Diện tích mặt cản lớn thì lực cản lớn hay nhỏ?\nTự kiểm tra: khi đang rơi, dù chưa chạm đất nên chưa có ma sát với mặt đất."
+    },
+    {
+     "id": "t9-q18",
+     "q": "Vịt bơi được nhanh trong nước nhờ chân có màng. Màng chân giúp:",
+     "options": [
+      "Làm chân nhẹ hơn",
+      "Tăng diện tích đẩy nước khi quạt chân về sau, giúp vịt tiến lên",
+      "Giảm ma sát với mặt đất",
+      "Giữ ấm cho chân"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Vai trò của màng chân vịt khi bơi.\nDấu hiệu nhận biết: màng chân giống như mái chèo của thuyền.\nCách nghĩ: khi chèo thuyền, mái chèo bản to đẩy nước về phía sau thì thuyền đi về phía nào? Bản càng to thì đẩy được nhiều nước hơn hay ít hơn?\nTự kiểm tra: khi bơi, chân vịt ở trong nước chứ không chạm mặt đất."
+    },
+    {
+     "id": "t9-q19",
+     "q": "Tra dầu vào bản lề cửa bị kêu cọt kẹt nhằm:",
+     "options": [
+      "Tăng ma sát",
+      "Làm cửa nặng hơn",
+      "Giảm ma sát, cửa đóng mở nhẹ nhàng",
+      "Làm cửa đẹp hơn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Mục đích tra dầu vào bản lề.\nDấu hiệu nhận biết: tiếng cọt kẹt do các bề mặt kim loại cọ xát mạnh vào nhau.\nCách nghĩ: dầu làm bề mặt trơn hơn hay ráp hơn? Khi đó ma sát thay đổi thế nào?\nTự kiểm tra: dầu không làm thay đổi khối lượng cửa đáng kể."
+    },
+    {
+     "id": "t9-q20",
+     "q": "Quyển sách nằm yên trên mặt bàn hơi nghiêng mà không trượt xuống là nhờ:",
+     "options": [
+      "Lực ma sát nghỉ",
+      "Lực ma sát trượt",
+      "Lực cản của nước",
+      "Lực của nam châm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lực giữ quyển sách không trượt.\nDấu hiệu nhận biết: \"nằm yên\" dù mặt bàn nghiêng.\nCách nghĩ: trên mặt nghiêng, sách có xu hướng trượt xuống. Sách chưa trượt thì loại ma sát nào đang giữ nó?\nTự kiểm tra: ma sát trượt chỉ xuất hiện khi sách đang trượt."
+    },
+    {
+     "id": "t9-q21",
+     "q": "Vì sao lốp xe bị mòn hết khía rãnh cần được thay?",
+     "options": [
+      "Vì lốp mòn làm xe chạy nhanh quá",
+      "Vì lốp mòn có màu xấu",
+      "Vì lốp mòn làm xe nặng hơn",
+      "Vì lốp mòn làm giảm ma sát với mặt đường, xe dễ trượt, khó phanh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lí do an toàn khi thay lốp mòn.\nDấu hiệu nhận biết: khía rãnh trên lốp có tác dụng làm tăng ma sát.\nCách nghĩ: mất khía rãnh thì bề mặt lốp nhẵn hơn – ma sát tăng hay giảm? Điều đó ảnh hưởng thế nào khi phanh, nhất là trên đường ướt?\nTự kiểm tra: lốp mòn thì nhẹ đi chứ không nặng hơn."
+    },
+    {
+     "id": "t9-q22",
+     "q": "Bé ngồi trên cầu trượt và trượt xuống. Lực ma sát xuất hiện giữa:",
+     "options": [
+      "Quần của bé và mặt cầu trượt",
+      "Bé và không khí phía trên",
+      "Cầu trượt và bầu trời",
+      "Tay bé và tóc bé"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hai bề mặt cọ xát nhau khi bé trượt.\nDấu hiệu nhận biết: lực ma sát xuất hiện ở bề mặt tiếp xúc giữa hai vật.\nCách nghĩ: khi trượt, phần nào của bé chạm và cọ lên phần nào của cầu trượt?\nTự kiểm tra: tay và tóc không cọ xát nhau khi bé đang trượt."
+    },
+    {
+     "id": "t9-q23",
+     "q": "Một bạn bơi trong bể. Tư thế nào giúp bạn chịu lực cản của nước nhỏ nhất?",
+     "options": [
+      "Đứng thẳng và đi bộ trong nước",
+      "Dang rộng tay chân, ngực hướng về phía trước",
+      "Nằm sấp, thân thẳng, hai tay duỗi thẳng về phía trước",
+      "Ngồi co người trong nước"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tư thế giảm lực cản khi bơi.\nDấu hiệu nhận biết: lực cản nhỏ khi diện tích mặt cản nhỏ, cơ thể có dạng thuôn như thân cá.\nCách nghĩ: con tưởng tượng nhìn người bơi từ phía trước: tư thế nào cho phần cơ thể chắn nước nhỏ nhất và thuôn nhất?\nTự kiểm tra: dang rộng tay chân làm mặt cản lớn – nước cản mạnh."
+    },
+    {
+     "id": "t9-q24",
+     "q": "Trường hợp nào cần làm TĂNG ma sát?",
+     "options": [
+      "Trục quay của quạt điện",
+      "Bản lề cửa bị kêu",
+      "Xích xe đạp khô",
+      "Bậc thềm đá trơn nhẵn, dễ trượt ngã"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tình huống mà ma sát lớn hơn sẽ có lợi.\nDấu hiệu nhận biết: tăng ma sát khi cần chống trơn trượt, cần bám chắc.\nCách nghĩ: ở mỗi tình huống, con hỏi: nếu ma sát lớn hơn thì việc ở đó trở nên tốt hơn hay tệ hơn?\nTự kiểm tra: trục quạt cần quay trơn tru – ma sát lớn sẽ làm quạt nóng, quay chậm."
+    },
+    {
+     "id": "t9-q25",
+     "q": "Khi kéo một vật trượt trên mặt sàn nhám và trên mặt sàn nhẵn (cùng một vật), nhận xét đúng là:",
+     "options": [
+      "Ma sát trên hai mặt sàn bằng nhau",
+      "Ma sát trên mặt sàn nhẵn lớn hơn",
+      "Ma sát trên mặt sàn nhám lớn hơn",
+      "Không có ma sát trên mặt sàn nhám"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? So sánh ma sát trên hai mặt sàn khác nhau.\nDấu hiệu nhận biết: độ lớn ma sát phụ thuộc vào bề mặt tiếp xúc.\nCách nghĩ: con kéo một hộp trên giấy nhám và trên mặt kính: chỗ nào thấy nặng tay hơn? Vì sao?\nTự kiểm tra: hai bề mặt khác nhau nên ma sát khó mà bằng nhau."
+    },
+    {
+     "id": "t9-q26",
+     "q": "Chân vịt (cánh quạt) ở đuôi tàu thuỷ quay, đẩy nước về phía sau. Nhờ đó tàu:",
+     "options": [
+      "Chìm xuống",
+      "Tiến về phía trước",
+      "Đứng yên",
+      "Lùi về phía sau"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tác dụng của chân vịt tàu.\nDấu hiệu nhận biết: chân vịt hoạt động giống mái chèo, giống chân có màng của con vịt.\nCách nghĩ: khi chèo thuyền, mái chèo đẩy nước về phía sau thì thuyền đi về phía nào?\nTự kiểm tra: chân vịt quay để tàu di chuyển, không phải để tàu chìm."
+    },
+    {
+     "id": "t9-q27",
+     "q": "Khi viết bảng, viên phấn để lại nét chữ trên bảng là nhờ:",
+     "options": [
+      "Lực ma sát giữa phấn và mặt bảng",
+      "Lực hấp dẫn của bảng",
+      "Lực cản của không khí",
+      "Lực đàn hồi của phấn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lực giúp phấn để lại vết trên bảng.\nDấu hiệu nhận biết: viết lên tấm kính trơn bằng phấn thì rất khó ra nét.\nCách nghĩ: khi viết, phấn cọ lên mặt bảng. Mặt bảng ráp giúp phấn bị mài ra thành nét chữ – đó là tác dụng của lực gì?\nTự kiểm tra: phấn rất giòn, không có tính đàn hồi như lò xo."
+    },
+    {
+     "id": "t9-q28",
+     "q": "Ô tô đua và máy bay thường có hình dạng thuôn, khí động học nhằm:",
+     "options": [
+      "Tăng lực cản của không khí",
+      "Làm xe nặng hơn",
+      "Tăng ma sát với mặt đường",
+      "Giảm lực cản của không khí để đi nhanh hơn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Mục đích của hình dạng thuôn ở xe đua, máy bay.\nDấu hiệu nhận biết: giống thân cá, mũi tàu khi chuyển động trong nước.\nCách nghĩ: không khí cũng cản vật chuyển động. Hình dạng thuôn làm lực cản lớn lên hay nhỏ đi? Điều đó giúp xe đua thế nào?\nTự kiểm tra: xe đua cần chạy thật nhanh, nên không ai muốn tăng lực cản."
+    },
+    {
+     "id": "t9-q29",
+     "q": "Một bạn đạp xe đến gần ngã tư thì bóp phanh, xe dừng lại. Lực giúp xe dừng lại là:",
+     "options": [
+      "Lực đàn hồi của yên xe",
+      "Lực ma sát giữa má phanh và vành bánh xe (và giữa lốp với mặt đường)",
+      "Lực hút của nam châm",
+      "Lực cản của nước"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lực làm xe đạp dừng lại khi phanh.\nDấu hiệu nhận biết: khi bóp phanh, má phanh ép chặt vào vành bánh xe.\nCách nghĩ: hai bề mặt bị ép vào nhau và cọ xát – lực nào xuất hiện, cản trở bánh xe quay?\nTự kiểm tra: không có nước trong tình huống – loại lực cản của nước."
+    },
+    {
+     "id": "t9-q30",
+     "q": "Trường hợp nào sau đây KHÔNG có lực ma sát?",
+     "options": [
+      "Quả bóng lăn chậm dần trên sân",
+      "Bạn Lan đẩy tủ nhưng tủ không chuyển động",
+      "Quả táo đang rơi từ cành cây xuống, chưa chạm đất",
+      "Kéo thùng hàng trượt trên sàn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tình huống không có hai bề mặt tiếp xúc.\nDấu hiệu nhận biết: ma sát chỉ xuất hiện ở bề mặt tiếp xúc giữa hai vật.\nCách nghĩ: với mỗi trường hợp, con tìm xem vật có chạm và cọ (hoặc có xu hướng trượt) trên bề mặt vật khác không.\nTự kiểm tra: tủ không chuyển động vẫn có ma sát nghỉ giữ lại – trường hợp đó có ma sát."
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "title": "Bài 46–48. Năng lượng và sự truyền năng lượng. Một số dạng năng lượng. Sự chuyển hoá năng lượng",
+   "theory": {
+    "intro": "Mọi hoạt động quanh ta đều cần năng lượng: chạy nhảy, đun nấu, thắp sáng, xe chạy. Bài này con học năng lượng là gì, năng lượng được truyền đi như thế nào, các dạng năng lượng thường gặp, sự chuyển hoá giữa các dạng và định luật bảo toàn năng lượng.",
+    "sections": [
+     {
+      "heading": "1. Năng lượng và sự truyền năng lượng",
+      "content": "Năng lượng đặc trưng cho khả năng tác dụng lực: vật có năng lượng thì có thể tác dụng lực lên vật khác, làm vật khác chuyển động hoặc biến đổi.\nĐơn vị năng lượng là jun, kí hiệu J. Ngoài ra còn dùng kilôjun: 1 kJ = 1000 J.\nNăng lượng có thể truyền từ vật này sang vật khác, từ nơi này đến nơi khác:\n- Mặt Trời truyền năng lượng ánh sáng, nhiệt đến Trái Đất.\n- Điện năng truyền từ nhà máy điện theo dây dẫn đến nhà con.\n- Quả bóng lăn va vào quả bóng khác truyền năng lượng làm quả bóng kia chuyển động.\nNhiên liệu là những chất khi cháy toả nhiệt và phát sáng: than, củi, xăng, dầu, khí gas. Khi đốt nhiên liệu cần có oxygen.",
+      "examples": [
+       "Gió thổi làm cánh quạt cối xay gió quay -> gió có năng lượng và truyền cho cánh quạt.",
+       "2 kJ = 2 × 1000 = 2000 J."
+      ]
+     },
+     {
+      "heading": "2. Một số dạng năng lượng",
+      "content": "- Động năng: năng lượng của vật đang chuyển động. Vật có khối lượng càng lớn, chuyển động càng nhanh thì động năng càng lớn.\n- Thế năng hấp dẫn: năng lượng của vật ở trên cao (so với mặt đất). Vật càng nặng, ở càng cao thì thế năng hấp dẫn càng lớn.\n- Thế năng đàn hồi: năng lượng của vật bị biến dạng đàn hồi (lò xo bị nén, dây cung bị kéo căng).\n- Năng lượng nhiệt: vật càng nóng thì năng lượng nhiệt càng lớn.\n- Năng lượng ánh sáng (quang năng): do Mặt Trời, bóng đèn phát ra.\n- Năng lượng âm thanh: do vật dao động phát ra âm (tiếng trống, loa).\n- Năng lượng điện (điện năng).\n- Năng lượng hoá học (hoá năng): dự trữ trong thức ăn, nhiên liệu, pin, acquy.\n- Năng lượng hạt nhân.",
+      "examples": [
+       "Nước trên đập thuỷ điện ở trên cao -> có thế năng hấp dẫn.",
+       "Dây cung kéo căng -> có thế năng đàn hồi; khi thả, mũi tên bay đi -> có động năng."
+      ]
+     },
+     {
+      "heading": "3. Sự chuyển hoá năng lượng",
+      "content": "Năng lượng có thể chuyển hoá từ dạng này sang dạng khác. Ví dụ:\n- Quạt điện: điện năng -> động năng (cánh quạt quay), một phần thành nhiệt và âm thanh.\n- Bóng đèn: điện năng -> năng lượng ánh sáng và năng lượng nhiệt.\n- Bếp gas: năng lượng hoá học -> năng lượng nhiệt và ánh sáng.\n- Pin mặt trời: năng lượng ánh sáng -> điện năng.\n- Quả bóng rơi từ trên cao: thế năng hấp dẫn -> động năng.\n- Cơ thể người: năng lượng hoá học trong thức ăn -> động năng (vận động) và nhiệt (giữ ấm cơ thể).",
+      "examples": [
+       "Nồi cơm điện: điện năng -> năng lượng nhiệt làm chín cơm.",
+       "Chiếc loa: điện năng -> năng lượng âm thanh."
+      ]
+     },
+     {
+      "heading": "4. Định luật bảo toàn năng lượng",
+      "content": "Năng lượng không tự sinh ra hoặc tự mất đi, nó chỉ chuyển từ dạng này sang dạng khác hoặc truyền từ vật này sang vật khác.\nNghĩa là: tổng năng lượng trước và sau khi chuyển hoá luôn bằng nhau.\nVí dụ: bóng đèn nhận 100 J điện năng, phát ra 20 J năng lượng ánh sáng thì phần còn lại 100 − 20 = 80 J chuyển thành năng lượng nhiệt.",
+      "examples": [
+       "Một máy nhận 500 J điện năng, tạo ra 400 J động năng -> 100 J chuyển thành dạng khác (nhiệt, âm thanh).",
+       "Quả bóng nảy lên thấp dần: năng lượng không mất đi mà một phần chuyển thành nhiệt và âm thanh khi va chạm."
+      ]
+     }
+    ],
+    "memorize": [
+     "Năng lượng đặc trưng cho khả năng tác dụng lực. Đơn vị: jun (J); 1 kJ = 1000 J.",
+     "Năng lượng có thể truyền từ vật này sang vật khác, nơi này đến nơi khác.",
+     "Động năng: vật chuyển động; thế năng hấp dẫn: vật ở trên cao; thế năng đàn hồi: vật bị biến dạng đàn hồi.",
+     "Các dạng khác: nhiệt, ánh sáng, âm thanh, điện, hoá học, hạt nhân.",
+     "Năng lượng hoá học có trong thức ăn, nhiên liệu, pin.",
+     "Định luật bảo toàn: năng lượng không tự sinh ra, không tự mất đi, chỉ chuyển dạng hoặc truyền từ vật này sang vật khác."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t10-q1",
+     "q": "Đơn vị đo năng lượng là:",
+     "options": [
+      "Niutơn (N)",
+      "Kilôgam (kg)",
+      "Mét (m)",
+      "Jun (J)"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đơn vị của năng lượng.\nDấu hiệu nhận biết: trên vỏ bánh kẹo thường ghi năng lượng bằng đơn vị kJ hoặc kcal.\nCách nghĩ: chữ \"k\" trong kJ nghĩa là kilô (nghìn). Bỏ chữ \"k\" đi thì còn đơn vị gì?\nTự kiểm tra: niutơn là đơn vị của lực."
+    },
+    {
+     "id": "t10-q2",
+     "q": "3 kJ bằng bao nhiêu J?",
+     "options": [
+      "30 J",
+      "300 J",
+      "3000 J",
+      "0,003 J"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đổi kilôjun sang jun.\nDấu hiệu nhận biết: \"kilô\" nghĩa là nghìn, giống 1 kg = 1000 g.\nCách nghĩ: 1 kJ = 1000 J. Vậy 3 kJ bằng 3 lần 1000 J. Con làm phép nhân.\nTự kiểm tra: đổi từ đơn vị lớn sang đơn vị nhỏ thì con số phải lớn lên."
+    },
+    {
+     "id": "t10-q3",
+     "q": "2500 J bằng bao nhiêu kJ?",
+     "options": [
+      "25 kJ",
+      "2,5 kJ",
+      "250 kJ",
+      "2500 kJ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đổi jun sang kilôjun.\nDấu hiệu nhận biết: đổi từ đơn vị nhỏ (J) sang đơn vị lớn (kJ).\nCách nghĩ: 1000 J = 1 kJ, nên con chia số jun cho 1000. Ví dụ: 4000 J = 4 kJ.\nTự kiểm tra: nhân kết quả với 1000, phải ra lại 2500 J."
+    },
+    {
+     "id": "t10-q4",
+     "q": "Vật nào sau đây có động năng?",
+     "options": [
+      "Quyển sách nằm yên trên bàn",
+      "Chiếc ô tô đang chạy trên đường",
+      "Lò xo bị nén",
+      "Hòn đá nằm trên mặt đất"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Vật có năng lượng do chuyển động.\nDấu hiệu nhận biết: \"động năng\" – năng lượng của vật đang \"động\" (chuyển động).\nCách nghĩ: với mỗi vật, con hỏi: vật này đang đứng yên hay đang chuyển động?\nTự kiểm tra: lò xo bị nén có thế năng đàn hồi, không phải đang chuyển động."
+    },
+    {
+     "id": "t10-q5",
+     "q": "Nước trên hồ đập thuỷ điện (ở trên cao) có dạng năng lượng nào?",
+     "options": [
+      "Thế năng hấp dẫn",
+      "Năng lượng âm thanh",
+      "Năng lượng ánh sáng",
+      "Thế năng đàn hồi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Dạng năng lượng của vật ở trên cao.\nDấu hiệu nhận biết: \"ở trên cao\" so với mặt đất.\nCách nghĩ: vật ở trên cao có thể rơi xuống nhờ lực hút của Trái Đất. Năng lượng gắn với độ cao và lực hấp dẫn gọi là gì?\nTự kiểm tra: thế năng đàn hồi cần vật bị biến dạng như lò xo, dây cung – nước trên hồ không như vậy."
+    },
+    {
+     "id": "t10-q6",
+     "q": "Dây cung đang bị kéo căng có dạng năng lượng nào?",
+     "options": [
+      "Năng lượng điện",
+      "Năng lượng ánh sáng",
+      "Thế năng đàn hồi",
+      "Năng lượng hạt nhân"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Năng lượng của dây cung khi bị kéo căng.\nDấu hiệu nhận biết: dây cung bị biến dạng, thả ra thì trở lại như cũ.\nCách nghĩ: ở bài lò xo, con đã học: vật trở lại hình dạng ban đầu khi thôi tác dụng lực có tính gì? Năng lượng gắn với tính chất đó gọi là gì?\nTự kiểm tra: dây cung không phát sáng – loại năng lượng ánh sáng."
+    },
+    {
+     "id": "t10-q7",
+     "q": "Năng lượng dự trữ trong thức ăn, xăng, pin là:",
+     "options": [
+      "Động năng",
+      "Năng lượng hoá học",
+      "Thế năng đàn hồi",
+      "Năng lượng âm thanh"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Dạng năng lượng \"cất giữ\" bên trong các chất.\nDấu hiệu nhận biết: thức ăn, xăng, pin chỉ giải phóng năng lượng khi xảy ra sự biến đổi chất (tiêu hoá, đốt cháy, phản ứng trong pin).\nCách nghĩ: biến đổi chất thành chất khác thuộc lĩnh vực nào của KHTN? Tên dạng năng lượng gắn với lĩnh vực đó.\nTự kiểm tra: thức ăn nằm yên trong tủ không chuyển động – nên không phải động năng."
+    },
+    {
+     "id": "t10-q8",
+     "q": "Năng lượng đặc trưng cho:",
+     "options": [
+      "Khả năng tác dụng lực",
+      "Khối lượng của vật",
+      "Chiều dài của vật",
+      "Màu sắc của vật"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Ý nghĩa của năng lượng.\nDấu hiệu nhận biết: gió có năng lượng nên làm quay được cánh quạt; nước chảy mạnh cuốn trôi được đất đá.\nCách nghĩ: trong các ví dụ đó, vật có năng lượng đã làm gì với vật khác? Điều đó liên quan đến khái niệm nào đã học ở chương Lực?\nTự kiểm tra: màu sắc của vật không cho biết vật có làm chuyển động vật khác được hay không."
+    },
+    {
+     "id": "t10-q9",
+     "q": "Khi quạt điện hoạt động, năng lượng điện chủ yếu chuyển hoá thành:",
+     "options": [
+      "Năng lượng ánh sáng",
+      "Năng lượng hoá học",
+      "Thế năng đàn hồi",
+      "Động năng của cánh quạt"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Dạng năng lượng chính mà quạt điện tạo ra.\nDấu hiệu nhận biết: mục đích của quạt là làm cánh quay để tạo gió.\nCách nghĩ: cánh quạt quay là vật đang chuyển động – năng lượng của vật chuyển động gọi là gì?\nTự kiểm tra: quạt thường không phát sáng – năng lượng ánh sáng không phải phần chính."
+    },
+    {
+     "id": "t10-q10",
+     "q": "Bóng đèn sợi đốt khi sáng chuyển hoá điện năng thành:",
+     "options": [
+      "Năng lượng ánh sáng và năng lượng nhiệt",
+      "Động năng và thế năng",
+      "Năng lượng hoá học",
+      "Năng lượng âm thanh và động năng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Những dạng năng lượng bóng đèn sợi đốt tạo ra.\nDấu hiệu nhận biết: đèn sáng một lúc, chạm tay vào bóng thấy nóng.\nCách nghĩ: con nhìn thấy gì và cảm nhận được gì khi đèn đang bật? Mỗi điều đó ứng với một dạng năng lượng.\nTự kiểm tra: bóng đèn đứng yên, không chuyển động – không tạo ra động năng."
+    },
+    {
+     "id": "t10-q11",
+     "q": "Pin mặt trời chuyển hoá năng lượng ánh sáng thành:",
+     "options": [
+      "Năng lượng hoá học",
+      "Năng lượng điện",
+      "Năng lượng âm thanh",
+      "Thế năng hấp dẫn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Dạng năng lượng pin mặt trời tạo ra.\nDấu hiệu nhận biết: tấm pin mặt trời trên mái nhà được nối dây với các thiết bị trong nhà.\nCách nghĩ: các thiết bị như đèn, quạt, tivi cần loại năng lượng nào để hoạt động? Pin mặt trời cung cấp loại năng lượng đó.\nTự kiểm tra: tấm pin nằm yên, không phát ra tiếng động – không tạo âm thanh."
+    },
+    {
+     "id": "t10-q12",
+     "q": "Khi đun nấu bằng bếp gas, năng lượng hoá học của gas chuyển hoá thành:",
+     "options": [
+      "Điện năng",
+      "Thế năng đàn hồi",
+      "Năng lượng nhiệt và năng lượng ánh sáng",
+      "Năng lượng hạt nhân"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Năng lượng sinh ra khi gas cháy.\nDấu hiệu nhận biết: nhiên liệu khi cháy toả nhiệt và phát sáng.\nCách nghĩ: khi bật bếp gas, con thấy ngọn lửa xanh (nhìn thấy được) và nồi nóng lên. Đó là những dạng năng lượng nào?\nTự kiểm tra: bếp gas không sinh ra dòng điện."
+    },
+    {
+     "id": "t10-q13",
+     "q": "Quả bóng rơi từ trên cao xuống. Trong khi rơi, năng lượng chuyển hoá như thế nào?",
+     "options": [
+      "Động năng chuyển hoá thành thế năng hấp dẫn",
+      "Năng lượng điện chuyển hoá thành ánh sáng",
+      "Thế năng hấp dẫn chuyển hoá thành động năng",
+      "Năng lượng hoá học chuyển hoá thành nhiệt"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Sự chuyển hoá năng lượng khi vật rơi.\nDấu hiệu nhận biết: khi rơi, độ cao của bóng giảm dần còn tốc độ tăng dần.\nCách nghĩ: độ cao giảm thì thế năng hấp dẫn tăng hay giảm? Tốc độ tăng thì động năng tăng hay giảm? Vậy dạng nào biến thành dạng nào?\nTự kiểm tra: quả bóng không dùng điện – loại ý nói về điện."
+    },
+    {
+     "id": "t10-q14",
+     "q": "Định luật bảo toàn năng lượng phát biểu rằng:",
+     "options": [
+      "Năng lượng tự sinh ra khi cần",
+      "Năng lượng mất đi sau khi sử dụng",
+      "Năng lượng chỉ tồn tại ở một dạng duy nhất",
+      "Năng lượng không tự sinh ra hoặc tự mất đi, chỉ chuyển từ dạng này sang dạng khác hoặc truyền từ vật này sang vật khác"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nội dung định luật bảo toàn năng lượng.\nDấu hiệu nhận biết: \"bảo toàn\" nghĩa là giữ nguyên, không thêm không bớt.\nCách nghĩ: nếu tổng năng lượng được giữ nguyên, thì năng lượng có thể tự nhiên có thêm hay tự biến mất không? Nó chỉ có thể làm gì?\nTự kiểm tra: con đã học rất nhiều dạng năng lượng, nên ý \"chỉ một dạng duy nhất\" sai."
+    },
+    {
+     "id": "t10-q15",
+     "q": "Một bóng đèn nhận 100 J điện năng, phát ra 20 J năng lượng ánh sáng. Phần năng lượng còn lại chuyển thành nhiệt là:",
+     "options": [
+      "120 J",
+      "20 J",
+      "5 J",
+      "80 J"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lượng năng lượng nhiệt bóng đèn toả ra.\nDấu hiệu nhận biết: theo định luật bảo toàn, năng lượng nhận vào = tổng các năng lượng tạo ra.\nCách nghĩ: điện năng nhận vào chia thành hai phần: ánh sáng và nhiệt. Biết tổng và một phần, muốn tìm phần còn lại con làm phép tính gì?\nTự kiểm tra: cộng phần ánh sáng với phần nhiệt con tìm được phải bằng đúng 100 J."
+    },
+    {
+     "id": "t10-q16",
+     "q": "Một động cơ nhận 500 J điện năng, tạo ra 400 J động năng. Số năng lượng chuyển thành các dạng khác (nhiệt, âm thanh) là:",
+     "options": [
+      "100 J",
+      "900 J",
+      "400 J",
+      "1,25 J"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phần năng lượng không trở thành động năng.\nDấu hiệu nhận biết: năng lượng không tự mất đi – phần không thành động năng thì thành dạng khác.\nCách nghĩ: lấy tổng năng lượng nhận vào trừ đi phần đã thành động năng.\nTự kiểm tra: phần còn lại không thể lớn hơn tổng năng lượng nhận vào."
+    },
+    {
+     "id": "t10-q17",
+     "q": "Năng lượng từ Mặt Trời truyền đến Trái Đất dưới dạng:",
+     "options": [
+      "Năng lượng ánh sáng và năng lượng nhiệt",
+      "Năng lượng âm thanh",
+      "Thế năng đàn hồi",
+      "Năng lượng hoá học của xăng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Dạng năng lượng Mặt Trời truyền đến chúng ta.\nDấu hiệu nhận biết: ban ngày trời sáng, đứng ngoài nắng thấy nóng.\nCách nghĩ: con nhìn thấy gì và cảm nhận gì từ Mặt Trời? Mỗi điều ứng với một dạng năng lượng.\nTự kiểm tra: trong không gian không có không khí nên âm thanh từ Mặt Trời không truyền đến được."
+    },
+    {
+     "id": "t10-q18",
+     "q": "Vật nào sau đây là nhiên liệu?",
+     "options": [
+      "Nước",
+      "Cát",
+      "Than đá",
+      "Muối ăn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chất có thể đốt cháy để lấy nhiệt.\nDấu hiệu nhận biết: nhiên liệu khi cháy toả nhiệt và phát sáng.\nCách nghĩ: con thử tưởng tượng châm lửa vào từng chất: chất nào cháy được và toả nhiệt?\nTự kiểm tra: nước dùng để dập lửa – không phải nhiên liệu."
+    },
+    {
+     "id": "t10-q19",
+     "q": "Hai chiếc xe chạy cùng tốc độ: một xe tải nặng và một xe máy nhẹ. Xe nào có động năng lớn hơn?",
+     "options": [
+      "Xe máy",
+      "Hai xe bằng nhau",
+      "Xe tải",
+      "Không xe nào có động năng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? So sánh động năng của hai xe cùng tốc độ.\nDấu hiệu nhận biết: động năng phụ thuộc vào khối lượng và tốc độ; ở đây tốc độ như nhau.\nCách nghĩ: khi tốc độ bằng nhau, vật có khối lượng lớn hơn thì động năng lớn hơn hay nhỏ hơn? Xe nào nặng hơn?\nTự kiểm tra: cả hai xe đều đang chạy nên đều có động năng."
+    },
+    {
+     "id": "t10-q20",
+     "q": "Cùng một quả bóng, đặt ở độ cao nào thì có thế năng hấp dẫn lớn nhất?",
+     "options": [
+      "Trên mặt đất",
+      "Trên mặt bàn cao 1 m",
+      "Trên nóc tủ cao 2 m",
+      "Trên tầng thượng cao 10 m"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Vị trí quả bóng có thế năng hấp dẫn lớn nhất.\nDấu hiệu nhận biết: thế năng hấp dẫn phụ thuộc vào khối lượng và độ cao; ở đây cùng một quả bóng.\nCách nghĩ: vật ở càng cao thì thế năng hấp dẫn càng lớn hay càng nhỏ? Con so sánh các độ cao.\nTự kiểm tra: trên mặt đất (độ cao bằng 0 so với mặt đất) thì thế năng hấp dẫn nhỏ nhất."
+    },
+    {
+     "id": "t10-q21",
+     "q": "Khi con chạy nhảy, năng lượng hoá học từ thức ăn chuyển hoá chủ yếu thành:",
+     "options": [
+      "Điện năng và ánh sáng",
+      "Động năng và năng lượng nhiệt",
+      "Năng lượng hạt nhân",
+      "Thế năng đàn hồi của lò xo"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Năng lượng từ thức ăn biến thành gì khi vận động.\nDấu hiệu nhận biết: khi chạy nhảy, cơ thể chuyển động và nóng lên, ra mồ hôi.\nCách nghĩ: cơ thể đang chuyển động – có dạng năng lượng gì? Cơ thể nóng lên – có thêm dạng năng lượng gì?\nTự kiểm tra: cơ thể người không phát sáng như bóng đèn."
+    },
+    {
+     "id": "t10-q22",
+     "q": "Chiếc loa khi phát nhạc chuyển hoá điện năng chủ yếu thành:",
+     "options": [
+      "Năng lượng âm thanh",
+      "Năng lượng hoá học",
+      "Thế năng hấp dẫn",
+      "Năng lượng ánh sáng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Dạng năng lượng chính mà loa tạo ra.\nDấu hiệu nhận biết: công dụng của loa là để nghe.\nCách nghĩ: con dùng giác quan nào để cảm nhận cái loa đang hoạt động? Năng lượng đó gọi là gì?\nTự kiểm tra: loa không dùng để chiếu sáng."
+    },
+    {
+     "id": "t10-q23",
+     "q": "Quả bóng nảy trên sàn, mỗi lần nảy lại thấp hơn lần trước. Điều này có trái với định luật bảo toàn năng lượng không?",
+     "options": [
+      "Có, vì năng lượng của quả bóng đã mất đi",
+      "Có, vì năng lượng tự sinh ra",
+      "Không, vì quả bóng không có năng lượng",
+      "Không, vì một phần năng lượng đã chuyển thành nhiệt và âm thanh khi va chạm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Giải thích vì sao bóng nảy thấp dần mà vẫn đúng định luật bảo toàn.\nDấu hiệu nhận biết: mỗi lần chạm sàn, con nghe tiếng \"bịch\" và sàn, bóng hơi nóng lên.\nCách nghĩ: theo định luật, năng lượng không tự mất đi. Vậy phần năng lượng bóng không dùng để nảy lên đã đi đâu?\nTự kiểm tra: bóng đang nảy lên xuống, tức là đang chuyển động – không thể nói bóng không có năng lượng."
+    },
+    {
+     "id": "t10-q24",
+     "q": "Điện năng từ nhà máy điện đến được nhà con là nhờ:",
+     "options": [
+      "Truyền qua không khí bằng gió",
+      "Truyền theo đường dây dẫn điện",
+      "Truyền qua nước máy",
+      "Truyền qua ống gas"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách điện năng được truyền đi xa.\nDấu hiệu nhận biết: dọc đường phố có những cột điện với nhiều sợi dây.\nCách nghĩ: các sợi dây đó nối từ đâu đến đâu? Chúng làm nhiệm vụ gì?\nTự kiểm tra: ống gas dẫn khí đốt, không dẫn điện."
+    },
+    {
+     "id": "t10-q25",
+     "q": "Trong nhà máy thuỷ điện, nước từ hồ cao chảy xuống làm quay tua bin, phát ra điện. Chuỗi chuyển hoá năng lượng đúng là:",
+     "options": [
+      "Điện năng -> động năng -> thế năng hấp dẫn",
+      "Năng lượng hoá học -> nhiệt -> điện năng",
+      "Thế năng hấp dẫn -> động năng -> điện năng",
+      "Năng lượng ánh sáng -> điện năng -> động năng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thứ tự các dạng năng lượng trong nhà máy thuỷ điện.\nDấu hiệu nhận biết: ba giai đoạn: nước ở trên cao -> nước chảy xuống, tua bin quay -> phát ra điện.\nCách nghĩ: gắn mỗi giai đoạn với một dạng năng lượng: vật ở trên cao có năng lượng gì? Vật đang chuyển động có năng lượng gì? Cuối cùng tạo ra năng lượng gì?\nTự kiểm tra: thuỷ điện không đốt nhiên liệu – loại chuỗi bắt đầu bằng năng lượng hoá học."
+    },
+    {
+     "id": "t10-q26",
+     "q": "Lò xo bị nén khi thả ra đẩy viên bi lăn đi. Năng lượng đã chuyển hoá như thế nào?",
+     "options": [
+      "Thế năng đàn hồi chuyển hoá thành động năng của viên bi",
+      "Động năng chuyển hoá thành thế năng đàn hồi",
+      "Điện năng chuyển hoá thành động năng",
+      "Năng lượng ánh sáng chuyển hoá thành nhiệt"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Sự chuyển hoá năng lượng từ lò xo sang viên bi.\nDấu hiệu nhận biết: lúc đầu lò xo bị nén (biến dạng đàn hồi); lúc sau viên bi lăn đi (chuyển động).\nCách nghĩ: gọi tên năng lượng của lò xo bị nén và năng lượng của viên bi đang lăn. Dạng nào có trước, dạng nào có sau?\nTự kiểm tra: không có dòng điện trong thí nghiệm này."
+    },
+    {
+     "id": "t10-q27",
+     "q": "Nồi cơm điện hoạt động chuyển hoá điện năng chủ yếu thành:",
+     "options": [
+      "Năng lượng âm thanh",
+      "Động năng",
+      "Năng lượng ánh sáng",
+      "Năng lượng nhiệt"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Dạng năng lượng chính của nồi cơm điện.\nDấu hiệu nhận biết: nồi cơm điện dùng để làm chín gạo thành cơm.\nCách nghĩ: muốn gạo chín, nồi phải làm gì với nước và gạo bên trong? Năng lượng đó là dạng nào?\nTự kiểm tra: nồi cơm đứng yên trên bàn, không chuyển động – không phải động năng."
+    },
+    {
+     "id": "t10-q28",
+     "q": "Ví dụ nào sau đây cho thấy năng lượng được truyền từ vật này sang vật khác?",
+     "options": [
+      "Quyển sách nằm yên trên giá",
+      "Hòn bi đang lăn va vào hòn bi khác đang đứng yên, làm hòn bi đó lăn đi",
+      "Cái cốc đặt trên bàn",
+      "Bức tường đứng yên"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tình huống năng lượng đi từ vật này sang vật khác.\nDấu hiệu nhận biết: có một vật đang có năng lượng và một vật nhận được năng lượng, biến đổi theo.\nCách nghĩ: trong mỗi tình huống, có vật nào làm cho vật khác thay đổi trạng thái (từ đứng yên sang chuyển động) không?\nTự kiểm tra: quyển sách nằm yên, không có gì thay đổi – không thể hiện sự truyền năng lượng."
+    },
+    {
+     "id": "t10-q29",
+     "q": "Một chiếc máy nhận 2 kJ năng lượng điện. Nếu máy tạo ra 1500 J động năng thì phần năng lượng chuyển thành dạng khác là:",
+     "options": [
+      "3500 J",
+      "1498 J",
+      "500 J",
+      "1500 J"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phần năng lượng không chuyển thành động năng.\nDấu hiệu nhận biết: hai số cho ở hai đơn vị khác nhau (kJ và J) – phải đổi về cùng đơn vị trước.\nCách nghĩ: bước 1: đổi 2 kJ ra J (1 kJ = 1000 J). Bước 2: lấy tổng trừ phần động năng.\nTự kiểm tra: lỗi hay gặp là lấy 1500 trừ thẳng 2 mà quên đổi đơn vị – con kiểm tra lại bước đổi."
+    },
+    {
+     "id": "t10-q30",
+     "q": "Người ta nói \"năng lượng đã bị tiêu thụ hết\" khi đèn pin hết pin. Theo định luật bảo toàn năng lượng, cách hiểu đúng là:",
+     "options": [
+      "Năng lượng hoá học trong pin đã chuyển hoá thành ánh sáng và nhiệt toả ra môi trường",
+      "Năng lượng trong pin đã biến mất hoàn toàn",
+      "Pin tự sinh ra năng lượng mới",
+      "Pin chưa bao giờ có năng lượng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Giải thích \"hết pin\" theo định luật bảo toàn năng lượng.\nDấu hiệu nhận biết: năng lượng không tự mất đi, chỉ chuyển dạng hoặc truyền sang vật khác.\nCách nghĩ: khi đèn pin còn sáng, năng lượng trong pin đã biến thành những dạng gì? Những dạng đó đi đâu?\nTự kiểm tra: lúc mới mua, đèn pin sáng được – nên pin chắc chắn đã từng có năng lượng."
+    }
+   ]
+  },
+  {
+   "id": "t11",
+   "title": "Bài 49–51. Năng lượng hao phí. Năng lượng tái tạo. Tiết kiệm năng lượng",
+   "theory": {
+    "intro": "Khi dùng máy móc, không phải toàn bộ năng lượng đều được dùng đúng mục đích – một phần bị hao phí. Bài này con học năng lượng có ích và năng lượng hao phí, phân biệt năng lượng tái tạo và không tái tạo, vì sao và làm thế nào để tiết kiệm năng lượng.",
+    "sections": [
+     {
+      "heading": "1. Năng lượng có ích và năng lượng hao phí",
+      "content": "Khi sử dụng một thiết bị, năng lượng cung cấp cho thiết bị (năng lượng toàn phần) chuyển hoá thành:\n- Năng lượng có ích: phần năng lượng dùng đúng mục đích (vd: ánh sáng của bóng đèn, động năng của quạt).\n- Năng lượng hao phí: phần năng lượng không mong muốn, thường ở dạng nhiệt hoặc âm thanh (vd: bóng đèn nóng lên, động cơ kêu ồn).\nTheo định luật bảo toàn năng lượng:\nNăng lượng toàn phần = Năng lượng có ích + Năng lượng hao phí.\nThiết bị có năng lượng hao phí càng ít thì càng tiết kiệm (hiệu quả hơn).",
+      "examples": [
+       "Bóng đèn nhận 100 J điện năng, tạo ra 60 J ánh sáng -> năng lượng hao phí: 100 − 60 = 40 J (nhiệt).",
+       "Đèn LED ít nóng hơn đèn sợi đốt -> ít hao phí hơn, tiết kiệm điện hơn."
+      ]
+     },
+     {
+      "heading": "2. Nguồn năng lượng tái tạo và không tái tạo",
+      "content": "Năng lượng tái tạo: có sẵn trong thiên nhiên, liên tục được bổ sung, gần như không cạn kiệt:\n- Năng lượng Mặt Trời (pin mặt trời, bình nước nóng năng lượng mặt trời).\n- Năng lượng gió (tua bin gió, cối xay gió).\n- Năng lượng nước (thuỷ điện, năng lượng sóng, thuỷ triều).\n- Năng lượng sinh khối (củi, rơm rạ, phân động vật, khí sinh học biogas).\n- Năng lượng địa nhiệt (nhiệt trong lòng đất).\nNăng lượng không tái tạo: than đá, dầu mỏ, khí tự nhiên (nhiên liệu hoá thạch) – phải mất hàng triệu năm mới hình thành, dùng hết sẽ cạn kiệt; khi đốt thải nhiều khí gây ô nhiễm và hiệu ứng nhà kính.\nƯu điểm của năng lượng tái tạo: không cạn kiệt, ít gây ô nhiễm môi trường.",
+      "examples": [
+       "Cánh đồng điện gió ở Bạc Liêu dùng năng lượng gió để phát điện -> năng lượng tái tạo.",
+       "Nhà máy nhiệt điện đốt than -> dùng năng lượng không tái tạo, thải khí gây ô nhiễm."
+      ]
+     },
+     {
+      "heading": "3. Vì sao phải tiết kiệm năng lượng?",
+      "content": "Tiết kiệm năng lượng là sử dụng năng lượng hợp lí, đúng lúc, đúng chỗ, giảm năng lượng hao phí.\nLợi ích:\n- Nguồn nhiên liệu hoá thạch có hạn, đang dần cạn kiệt.\n- Giảm chi phí (tiền điện, tiền xăng) cho gia đình và xã hội.\n- Giảm khai thác, giảm khí thải, bảo vệ môi trường, giảm biến đổi khí hậu.",
+      "examples": [
+       "Tắt đèn khi ra khỏi phòng giúp giảm tiền điện và giảm lượng than phải đốt ở nhà máy nhiệt điện.",
+       "Đi xe đạp đến trường thay vì đi xe máy -> tiết kiệm xăng và giảm khí thải."
+      ]
+     },
+     {
+      "heading": "4. Biện pháp tiết kiệm năng lượng",
+      "content": "Ở gia đình, trường học:\n- Tắt các thiết bị điện khi không sử dụng; rút phích cắm khi không dùng.\n- Dùng đèn LED, thiết bị có nhãn tiết kiệm năng lượng.\n- Tận dụng ánh sáng và gió tự nhiên; mở cửa sổ thay vì bật đèn, bật điều hoà khi không cần.\n- Đặt nhiệt độ điều hoà khoảng 26 °C trở lên; đóng kín cửa khi dùng điều hoà.\n- Không mở tủ lạnh quá lâu; không để thức ăn còn nóng vào tủ lạnh.\nTrong giao thông: đi bộ, đi xe đạp, đi phương tiện công cộng; tắt máy xe khi dừng lâu.\nSử dụng năng lượng tái tạo: pin mặt trời, bình nước nóng năng lượng mặt trời, biogas.",
+      "examples": [
+       "Học bài gần cửa sổ vào ban ngày thay vì bật đèn -> tận dụng ánh sáng tự nhiên.",
+       "Gia đình dùng bình nước nóng năng lượng mặt trời thay bình nóng lạnh điện -> tiết kiệm điện."
+      ]
+     }
+    ],
+    "memorize": [
+     "Năng lượng toàn phần = năng lượng có ích + năng lượng hao phí.",
+     "Năng lượng hao phí thường ở dạng nhiệt hoặc âm thanh.",
+     "Năng lượng tái tạo: Mặt Trời, gió, nước, sinh khối, địa nhiệt.",
+     "Năng lượng không tái tạo: than đá, dầu mỏ, khí tự nhiên – sẽ cạn kiệt, gây ô nhiễm.",
+     "Tiết kiệm năng lượng: dùng hợp lí, giảm hao phí; giúp tiết kiệm tiền và bảo vệ môi trường.",
+     "Tắt thiết bị khi không dùng, dùng đèn LED, tận dụng ánh sáng tự nhiên, đi xe đạp, phương tiện công cộng."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t11-q1",
+     "q": "Năng lượng hao phí là:",
+     "options": [
+      "Phần năng lượng dùng đúng mục đích",
+      "Phần năng lượng không mong muốn, không dùng đúng mục đích",
+      "Toàn bộ năng lượng cung cấp cho thiết bị",
+      "Năng lượng được tạo ra từ hư không"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Định nghĩa năng lượng hao phí.\nDấu hiệu nhận biết: \"hao phí\" nghĩa là bị tiêu tốn vô ích, lãng phí.\nCách nghĩ: với bóng đèn, mục đích là chiếu sáng. Phần năng lượng làm bóng đèn nóng lên có phục vụ mục đích chiếu sáng không?\nTự kiểm tra: phần dùng đúng mục đích gọi là năng lượng có ích."
+    },
+    {
+     "id": "t11-q2",
+     "q": "Năng lượng hao phí thường xuất hiện dưới dạng:",
+     "options": [
+      "Năng lượng hạt nhân",
+      "Năng lượng hoá học",
+      "Năng lượng nhiệt hoặc âm thanh",
+      "Thế năng hấp dẫn"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Dạng năng lượng hao phí phổ biến.\nDấu hiệu nhận biết: máy móc chạy lâu thường nóng lên và phát ra tiếng ồn.\nCách nghĩ: \"nóng lên\" và \"phát ra tiếng ồn\" ứng với hai dạng năng lượng nào?\nTự kiểm tra: năng lượng hạt nhân không sinh ra khi quạt hay bóng đèn hoạt động."
+    },
+    {
+     "id": "t11-q3",
+     "q": "Một bóng đèn nhận 100 J điện năng, tạo ra 60 J năng lượng ánh sáng. Năng lượng hao phí là:",
+     "options": [
+      "160 J",
+      "60 J",
+      "40 J",
+      "100 J"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phần năng lượng bị hao phí của bóng đèn.\nDấu hiệu nhận biết: năng lượng toàn phần = có ích + hao phí.\nCách nghĩ: biết năng lượng toàn phần và phần có ích (ánh sáng). Muốn tìm phần hao phí, con lấy tổng trừ đi phần nào?\nTự kiểm tra: cộng phần có ích với phần hao phí vừa tìm phải ra đúng 100 J."
+    },
+    {
+     "id": "t11-q4",
+     "q": "Một quạt điện nhận 200 J điện năng, trong đó 30 J bị hao phí do nóng lên và tiếng ồn. Năng lượng có ích (động năng cánh quạt) là:",
+     "options": [
+      "170 J",
+      "230 J",
+      "30 J",
+      "200 J"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phần năng lượng có ích của quạt.\nDấu hiệu nhận biết: biết năng lượng toàn phần và phần hao phí.\nCách nghĩ: năng lượng có ích = năng lượng toàn phần − năng lượng hao phí.\nTự kiểm tra: năng lượng có ích phải nhỏ hơn năng lượng toàn phần."
+    },
+    {
+     "id": "t11-q5",
+     "q": "Công thức đúng theo định luật bảo toàn năng lượng là:",
+     "options": [
+      "Năng lượng toàn phần = Năng lượng có ích − Năng lượng hao phí",
+      "Năng lượng có ích = Năng lượng toàn phần + Năng lượng hao phí",
+      "Năng lượng hao phí = Năng lượng có ích + Năng lượng toàn phần",
+      "Năng lượng toàn phần = Năng lượng có ích + Năng lượng hao phí"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Mối liên hệ giữa năng lượng toàn phần, có ích và hao phí.\nDấu hiệu nhận biết: năng lượng cung cấp cho máy được chia thành hai phần.\nCách nghĩ: một cái bánh chia thành hai phần thì cả cái bánh bằng phần này cộng hay trừ phần kia?\nTự kiểm tra: thử với số: đèn nhận 100 J, có ích 60 J, hao phí 40 J – công thức nào đúng với ba số này?"
+    },
+    {
+     "id": "t11-q6",
+     "q": "Nguồn năng lượng nào sau đây là năng lượng tái tạo?",
+     "options": [
+      "Than đá",
+      "Dầu mỏ",
+      "Năng lượng gió",
+      "Khí tự nhiên"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nguồn năng lượng liên tục được thiên nhiên bổ sung.\nDấu hiệu nhận biết: năng lượng tái tạo không bị cạn kiệt khi sử dụng.\nCách nghĩ: với mỗi nguồn, con hỏi: dùng hết rồi thì thiên nhiên có tạo lại ngay được không, hay phải mất hàng triệu năm?\nTự kiểm tra: than đá được đào từ mỏ, dùng hết thì mỏ cạn."
+    },
+    {
+     "id": "t11-q7",
+     "q": "Nhóm nào sau đây gồm toàn nguồn năng lượng không tái tạo?",
+     "options": [
+      "Than đá, dầu mỏ, khí tự nhiên",
+      "Mặt Trời, gió, nước",
+      "Gió, than đá, sinh khối",
+      "Địa nhiệt, dầu mỏ, Mặt Trời"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhóm có cả ba nguồn đều sẽ cạn kiệt.\nDấu hiệu nhận biết: năng lượng không tái tạo thường là nhiên liệu hoá thạch, khai thác từ lòng đất.\nCách nghĩ: xét từng nguồn trong mỗi nhóm, đánh dấu nguồn nào là tái tạo. Nhóm nào không có nguồn bị đánh dấu?\nTự kiểm tra: nhóm \"Mặt Trời, gió, nước\" toàn là nguồn được thiên nhiên bổ sung liên tục – ngược yêu cầu."
+    },
+    {
+     "id": "t11-q8",
+     "q": "Vì sao than đá, dầu mỏ được gọi là năng lượng không tái tạo?",
+     "options": [
+      "Vì chúng không cháy được",
+      "Vì chúng phải mất hàng triệu năm mới hình thành, dùng hết sẽ cạn kiệt",
+      "Vì chúng có ở khắp mọi nơi",
+      "Vì chúng không gây ô nhiễm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lí do than đá, dầu mỏ không tái tạo được.\nDấu hiệu nhận biết: than đá, dầu mỏ hình thành từ xác sinh vật bị vùi lấp rất lâu trong lòng đất.\nCách nghĩ: con người khai thác chúng rất nhanh, còn tự nhiên tạo ra chúng rất chậm. Điều gì sẽ xảy ra với lượng than, dầu trong lòng đất?\nTự kiểm tra: than đá và dầu mỏ là nhiên liệu – chúng cháy được."
+    },
+    {
+     "id": "t11-q9",
+     "q": "Ưu điểm của năng lượng tái tạo so với năng lượng từ than đá, dầu mỏ là:",
+     "options": [
+      "Gây ô nhiễm nhiều hơn",
+      "Sẽ sớm bị cạn kiệt",
+      "Không cạn kiệt và ít gây ô nhiễm môi trường",
+      "Phải đào sâu trong lòng đất"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điểm tốt của năng lượng tái tạo.\nDấu hiệu nhận biết: \"tái tạo\" nghĩa là được tạo lại liên tục.\nCách nghĩ: gió, nắng có bao giờ hết không? Pin mặt trời, tua bin gió có thải khói như nhà máy đốt than không?\nTự kiểm tra: \"sớm bị cạn kiệt\" là nhược điểm của than, dầu – không phải ưu điểm."
+    },
+    {
+     "id": "t11-q10",
+     "q": "Việc làm nào sau đây giúp tiết kiệm năng lượng?",
+     "options": [
+      "Bật đèn cả ngày kể cả khi không có ai trong phòng",
+      "Mở cửa tủ lạnh thật lâu để chọn đồ",
+      "Để tivi bật khi đi ra ngoài",
+      "Tắt đèn, quạt khi ra khỏi phòng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thói quen giúp tiết kiệm năng lượng.\nDấu hiệu nhận biết: tiết kiệm là dùng năng lượng đúng lúc, đúng chỗ, không lãng phí.\nCách nghĩ: với mỗi việc làm, con hỏi: có ai đang được lợi từ năng lượng đó không, hay năng lượng bị dùng vô ích?\nTự kiểm tra: để tivi bật khi không có ai xem là lãng phí điện."
+    },
+    {
+     "id": "t11-q11",
+     "q": "Vì sao nên dùng đèn LED thay cho đèn sợi đốt?",
+     "options": [
+      "Vì đèn LED ít hao phí năng lượng nhiệt hơn, tiết kiệm điện hơn",
+      "Vì đèn LED toả nhiều nhiệt hơn",
+      "Vì đèn LED tốn nhiều điện hơn",
+      "Vì đèn LED không phát sáng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lợi ích của đèn LED.\nDấu hiệu nhận biết: chạm vào đèn sợi đốt đang sáng thấy rất nóng, chạm vào đèn LED chỉ hơi ấm.\nCách nghĩ: phần nhiệt toả ra ở bóng đèn là năng lượng có ích hay hao phí? Đèn nào toả ít nhiệt hơn thì tiết kiệm hơn?\nTự kiểm tra: đèn LED vẫn dùng để chiếu sáng – chắc chắn có phát sáng."
+    },
+    {
+     "id": "t11-q12",
+     "q": "Hai bóng đèn cùng tạo ra 50 J năng lượng ánh sáng. Đèn A tiêu thụ 100 J điện năng, đèn B tiêu thụ 60 J. Đèn nào tiết kiệm hơn?",
+     "options": [
+      "Đèn A",
+      "Hai đèn như nhau",
+      "Đèn B",
+      "Không so sánh được"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? So sánh mức tiết kiệm của hai đèn.\nDấu hiệu nhận biết: hai đèn cho cùng lượng ánh sáng có ích nhưng tiêu thụ điện khác nhau.\nCách nghĩ: tính năng lượng hao phí của mỗi đèn = điện năng − ánh sáng. Đèn nào hao phí ít hơn thì tiết kiệm hơn.\nTự kiểm tra: hai đèn tiêu thụ điện năng khác nhau mà cho cùng ánh sáng thì không thể tiết kiệm như nhau."
+    },
+    {
+     "id": "t11-q13",
+     "q": "Tiết kiệm năng lượng mang lại lợi ích nào sau đây?",
+     "options": [
+      "Làm tăng tiền điện",
+      "Làm cạn kiệt nhanh tài nguyên",
+      "Làm tăng ô nhiễm môi trường",
+      "Giảm chi phí và bảo vệ môi trường"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lợi ích của việc tiết kiệm năng lượng.\nDấu hiệu nhận biết: dùng ít điện, ít xăng hơn mà vẫn đủ nhu cầu.\nCách nghĩ: dùng ít điện thì hoá đơn tiền điện thế nào? Nhà máy phải đốt nhiều hay ít than? Khí thải nhiều hay ít?\nTự kiểm tra: tiết kiệm điện thì tiền điện giảm chứ không tăng."
+    },
+    {
+     "id": "t11-q14",
+     "q": "Bình nước nóng đặt trên mái nhà sử dụng năng lượng Mặt Trời để đun nước. Đây là việc:",
+     "options": [
+      "Sử dụng năng lượng tái tạo",
+      "Sử dụng năng lượng không tái tạo",
+      "Lãng phí năng lượng",
+      "Tạo ra năng lượng hao phí"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Xếp loại nguồn năng lượng bình nước nóng sử dụng.\nDấu hiệu nhận biết: nguồn năng lượng là ánh nắng Mặt Trời.\nCách nghĩ: ánh nắng Mặt Trời có hết đi khi ta dùng không? Ngày nào cũng có nắng chiếu lại không? Vậy nó thuộc loại nào?\nTự kiểm tra: dùng nắng có sẵn miễn phí để đun nước thì không phải lãng phí."
+    },
+    {
+     "id": "t11-q15",
+     "q": "Khí sinh học (biogas) từ phân chuồng được xếp vào nguồn năng lượng nào?",
+     "options": [
+      "Năng lượng hạt nhân",
+      "Năng lượng sinh khối (tái tạo)",
+      "Nhiên liệu hoá thạch",
+      "Năng lượng địa nhiệt"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Biogas thuộc nguồn năng lượng nào.\nDấu hiệu nhận biết: biogas được tạo ra từ phân động vật – chất thải của sinh vật.\nCách nghĩ: năng lượng lấy từ sinh vật (củi, rơm rạ, phân) được gọi bằng tên gì? Chăn nuôi hằng ngày có tạo thêm phân không?\nTự kiểm tra: nhiên liệu hoá thạch phải mất hàng triệu năm mới hình thành – phân chuồng thì có hằng ngày."
+    },
+    {
+     "id": "t11-q16",
+     "q": "Khi dùng điều hoà nhiệt độ, cách nào giúp tiết kiệm điện?",
+     "options": [
+      "Đặt nhiệt độ thật thấp, khoảng 16 °C",
+      "Mở cửa sổ khi đang bật điều hoà",
+      "Đặt nhiệt độ khoảng 26 °C và đóng kín cửa",
+      "Bật điều hoà cả khi đi vắng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách dùng điều hoà tiết kiệm.\nDấu hiệu nhận biết: điều hoà càng phải làm lạnh nhiều thì càng tốn điện.\nCách nghĩ: đặt nhiệt độ thấp hay vừa phải thì máy phải làm việc nhiều hơn? Nếu mở cửa, hơi lạnh có thoát ra ngoài không?\nTự kiểm tra: bật điều hoà khi không có ai ở nhà là lãng phí rõ ràng."
+    },
+    {
+     "id": "t11-q17",
+     "q": "Một máy bơm nhận 1000 J điện năng, năng lượng có ích là 700 J. Năng lượng hao phí là:",
+     "options": [
+      "1700 J",
+      "300 J",
+      "700 J",
+      "70 J"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Năng lượng hao phí của máy bơm.\nDấu hiệu nhận biết: toàn phần = có ích + hao phí.\nCách nghĩ: lấy năng lượng toàn phần trừ đi năng lượng có ích.\nTự kiểm tra: hao phí cộng có ích phải bằng 1000 J."
+    },
+    {
+     "id": "t11-q18",
+     "q": "Phương tiện nào giúp tiết kiệm năng lượng và giảm khí thải nhất khi đi học gần nhà?",
+     "options": [
+      "Ô tô riêng",
+      "Xe máy",
+      "Taxi",
+      "Xe đạp"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Phương tiện tiết kiệm năng lượng, ít khí thải.\nDấu hiệu nhận biết: \"gần nhà\" – quãng đường ngắn.\nCách nghĩ: phương tiện nào chạy bằng xăng, dầu? Phương tiện nào chỉ dùng sức của chính con, không thải khói?\nTự kiểm tra: ô tô riêng tốn nhiều xăng nhất cho một người đi."
+    },
+    {
+     "id": "t11-q19",
+     "q": "Khi đốt than đá, dầu mỏ để lấy năng lượng, môi trường bị ảnh hưởng như thế nào?",
+     "options": [
+      "Thải nhiều khí gây ô nhiễm và hiệu ứng nhà kính",
+      "Không khí trong lành hơn",
+      "Không ảnh hưởng gì",
+      "Làm tăng số lượng cây xanh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tác hại của việc đốt nhiên liệu hoá thạch.\nDấu hiệu nhận biết: ống khói nhà máy nhiệt điện, ống xả xe thải ra khói đen.\nCách nghĩ: khói thải đó chứa những khí gì? Chúng làm không khí sạch hơn hay bẩn hơn, Trái Đất mát hơn hay nóng lên?\nTự kiểm tra: khói đen chắc chắn không làm không khí trong lành hơn."
+    },
+    {
+     "id": "t11-q20",
+     "q": "Việc làm nào sau đây KHÔNG tiết kiệm năng lượng?",
+     "options": [
+      "Học bài gần cửa sổ vào ban ngày",
+      "Rút phích cắm sạc khi đã sạc đầy",
+      "Cho thức ăn còn nóng vào tủ lạnh",
+      "Phơi quần áo dưới nắng thay vì dùng máy sấy"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Việc làm gây tốn năng lượng.\nDấu hiệu nhận biết: chữ \"KHÔNG\" – ba việc tiết kiệm, một việc lãng phí.\nCách nghĩ: tủ lạnh có nhiệm vụ làm lạnh. Nếu cho đồ nóng vào, tủ phải làm việc nhiều hơn hay ít hơn?\nTự kiểm tra: phơi đồ dưới nắng dùng năng lượng Mặt Trời miễn phí – đó là tiết kiệm."
+    },
+    {
+     "id": "t11-q21",
+     "q": "Khi xe máy chạy, xăng cháy tạo năng lượng nhưng động cơ nóng lên và kêu ồn. Phần năng lượng làm động cơ nóng và kêu ồn là:",
+     "options": [
+      "Năng lượng có ích",
+      "Năng lượng hao phí",
+      "Năng lượng tái tạo",
+      "Năng lượng toàn phần"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Xếp loại phần năng lượng làm động cơ nóng, ồn.\nDấu hiệu nhận biết: mục đích của xe máy là chuyển động chở người.\nCách nghĩ: nóng lên và kêu ồn có giúp xe chở người đi không? Phần năng lượng không phục vụ mục đích gọi là gì?\nTự kiểm tra: xăng là nhiên liệu hoá thạch – không phải năng lượng tái tạo."
+    },
+    {
+     "id": "t11-q22",
+     "q": "Nhóm nào sau đây gồm toàn nguồn năng lượng tái tạo?",
+     "options": [
+      "Mặt Trời, gió, địa nhiệt",
+      "Than đá, gió, nước",
+      "Dầu mỏ, Mặt Trời, sinh khối",
+      "Khí tự nhiên, than đá, dầu mỏ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhóm có cả ba nguồn đều tái tạo.\nDấu hiệu nhận biết: \"gồm toàn\" – chỉ cần một nguồn không tái tạo là cả nhóm sai.\nCách nghĩ: đánh dấu các nhiên liệu hoá thạch (than đá, dầu mỏ, khí tự nhiên) trong mỗi nhóm. Nhóm nào không có dấu?\nTự kiểm tra: nhóm \"Khí tự nhiên, than đá, dầu mỏ\" toàn là nguồn không tái tạo – ngược yêu cầu."
+    },
+    {
+     "id": "t11-q23",
+     "q": "Gia đình bạn Lan lắp tấm pin mặt trời trên mái nhà. Lợi ích của việc này là:",
+     "options": [
+      "Làm tăng tiền điện hằng tháng",
+      "Làm tăng khí thải ra môi trường",
+      "Tạo ra điện từ nguồn năng lượng tái tạo, giảm tiền điện",
+      "Làm mái nhà nóng hơn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lợi ích của pin mặt trời cho gia đình.\nDấu hiệu nhận biết: pin mặt trời chuyển hoá năng lượng ánh sáng thành điện năng.\nCách nghĩ: nếu tự làm ra điện từ ánh nắng, gia đình phải mua ít điện hơn hay nhiều hơn? Pin mặt trời có đốt nhiên liệu không?\nTự kiểm tra: pin mặt trời không thải khói – loại ý tăng khí thải."
+    },
+    {
+     "id": "t11-q24",
+     "q": "Vì sao nên rút phích cắm của sạc điện thoại khi không dùng?",
+     "options": [
+      "Vì sạc cắm điện vẫn tiêu thụ một ít điện năng, gây lãng phí",
+      "Vì sạc sẽ sạc nhanh hơn",
+      "Vì sạc sẽ phát sáng",
+      "Vì sạc sẽ tạo ra điện"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lí do rút sạc khi không dùng.\nDấu hiệu nhận biết: sờ vào cục sạc đang cắm điện (không nối điện thoại) đôi khi thấy hơi ấm.\nCách nghĩ: cục sạc ấm lên chứng tỏ nó đang nhận năng lượng gì và biến thành dạng gì? Năng lượng đó có ích cho ai không?\nTự kiểm tra: cục sạc không tự tạo ra điện – nó chỉ lấy điện từ ổ cắm."
+    },
+    {
+     "id": "t11-q25",
+     "q": "Máy A nhận 500 J, có ích 400 J. Máy B nhận 500 J, có ích 350 J. Máy nào hao phí ít hơn?",
+     "options": [
+      "Máy B",
+      "Hai máy như nhau",
+      "Không tính được",
+      "Máy A"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? So sánh năng lượng hao phí của hai máy.\nDấu hiệu nhận biết: hai máy nhận cùng một lượng năng lượng.\nCách nghĩ: tính hao phí mỗi máy = năng lượng nhận vào − năng lượng có ích, rồi so sánh hai kết quả.\nTự kiểm tra: đề cho đủ số liệu của cả hai máy, nên luôn tính được."
+    },
+    {
+     "id": "t11-q26",
+     "q": "Nhà máy thuỷ điện Hoà Bình sử dụng nguồn năng lượng nào?",
+     "options": [
+      "Năng lượng của than đá",
+      "Năng lượng của dòng nước (tái tạo)",
+      "Năng lượng hạt nhân",
+      "Năng lượng của dầu mỏ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nguồn năng lượng của nhà máy thuỷ điện.\nDấu hiệu nhận biết: chữ \"thuỷ\" có nghĩa là nước.\nCách nghĩ: nhà máy thuỷ điện được xây trên sông, chặn dòng nước thành hồ. Nước chảy từ hồ cao xuống làm quay tua bin. Vậy nguồn năng lượng là gì?\nTự kiểm tra: nhà máy đốt than gọi là nhiệt điện, không phải thuỷ điện."
+    },
+    {
+     "id": "t11-q27",
+     "q": "Bạn Hùng nói: \"Năng lượng hao phí là năng lượng đã biến mất hoàn toàn.\" Nhận xét đúng là:",
+     "options": [
+      "Đúng, vì năng lượng hao phí không đo được",
+      "Đúng, vì hao phí nghĩa là mất đi",
+      "Sai, vì năng lượng hao phí vẫn tồn tại ở dạng khác như nhiệt, âm thanh toả ra môi trường",
+      "Sai, vì năng lượng hao phí là năng lượng có ích"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đánh giá câu nói về năng lượng hao phí.\nDấu hiệu nhận biết: định luật bảo toàn: năng lượng không tự mất đi.\nCách nghĩ: phần hao phí của bóng đèn chuyển thành nhiệt. Nhiệt đó có còn không, hay đã truyền ra không khí xung quanh?\nTự kiểm tra: hao phí và có ích là hai phần khác nhau – lí do \"hao phí là có ích\" không đúng."
+    },
+    {
+     "id": "t11-q28",
+     "q": "Vì sao cần tận dụng ánh sáng tự nhiên trong lớp học vào ban ngày?",
+     "options": [
+      "Để mắt mỏi hơn",
+      "Để tiết kiệm điện năng dùng cho đèn chiếu sáng",
+      "Để tăng nhiệt độ phòng",
+      "Để tăng tiền điện"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lợi ích của việc dùng ánh sáng tự nhiên.\nDấu hiệu nhận biết: ban ngày có ánh sáng Mặt Trời chiếu qua cửa sổ, miễn phí.\nCách nghĩ: nếu đủ sáng từ cửa sổ, lớp học có cần bật nhiều đèn không? Điều đó ảnh hưởng thế nào đến lượng điện sử dụng?\nTự kiểm tra: tận dụng ánh sáng tự nhiên làm tiền điện giảm chứ không tăng."
+    },
+    {
+     "id": "t11-q29",
+     "q": "Một bếp điện nhận 2000 J điện năng, trong đó 1500 J dùng để đun nóng nồi nước. Năng lượng hao phí (toả ra không khí xung quanh) chiếm bao nhiêu?",
+     "options": [
+      "500 J",
+      "3500 J",
+      "1500 J",
+      "2000 J"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phần năng lượng bếp toả ra ngoài, không dùng để đun nước.\nDấu hiệu nhận biết: phần dùng để đun nước là năng lượng có ích.\nCách nghĩ: hao phí = toàn phần − có ích. Con lấy số lớn trừ số nhỏ.\nTự kiểm tra: phần hao phí cộng phần có ích phải bằng năng lượng bếp nhận vào."
+    },
+    {
+     "id": "t11-q30",
+     "q": "Để giảm năng lượng hao phí khi đun nấu, cách nào hợp lí?",
+     "options": [
+      "Mở to lửa để lửa tràn ra ngoài đáy nồi",
+      "Đậy nắp nồi khi nấu và để lửa vừa phải",
+      "Không đậy nắp nồi",
+      "Đun nồi nhỏ trên bếp rất lớn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách đun nấu ít lãng phí nhiệt.\nDấu hiệu nhận biết: nhiệt hao phí là phần nhiệt toả ra không khí, không vào thức ăn.\nCách nghĩ: muốn ít hao phí thì phần lớn nhiệt phải đi vào nồi và giữ lại trong nồi. Con xét từng cách: nhiệt có bị toả ra không khí xung quanh nhiều không?\nTự kiểm tra: lửa tràn ra ngoài đáy nồi làm nóng không khí xung quanh – đó là hao phí."
+    }
+   ]
+  },
+  {
+   "id": "t12",
+   "title": "Bài 52–55. Chuyển động nhìn thấy của Mặt Trời. Thiên thể. Mặt Trăng. Hệ Mặt Trời. Ngân Hà",
+   "theory": {
+    "intro": "Bài này con tìm hiểu bầu trời: vì sao Mặt Trời mọc ở đằng Đông, lặn ở đằng Tây; vì sao có ngày và đêm; các hình dạng nhìn thấy của Mặt Trăng; hệ Mặt Trời với tám hành tinh và Ngân Hà – \"ngôi nhà lớn\" chứa hệ Mặt Trời.",
+    "sections": [
+     {
+      "heading": "1. Thiên thể. Chuyển động nhìn thấy của Mặt Trời",
+      "content": "Thiên thể là các vật thể tự nhiên tồn tại trong không gian vũ trụ: Mặt Trời và các ngôi sao, hành tinh, vệ tinh, sao chổi…\n- Sao (như Mặt Trời): thiên thể tự phát ra ánh sáng.\n- Hành tinh (như Trái Đất): thiên thể quay quanh một ngôi sao, không tự phát sáng.\n- Vệ tinh (như Mặt Trăng): thiên thể quay quanh một hành tinh.\nTrái Đất tự quay quanh trục từ Tây sang Đông, một vòng mất khoảng 24 giờ. Vì vậy, người trên Trái Đất thấy Mặt Trời \"chuyển động\" từ phía Đông sang phía Tây: mọc ở đằng Đông, lặn ở đằng Tây. Đó là chuyển động nhìn thấy, không phải chuyển động thật của Mặt Trời.\nNgày và đêm: Trái Đất có dạng hình cầu nên Mặt Trời chỉ chiếu sáng được một nửa. Nửa được chiếu sáng là ngày, nửa còn lại là đêm. Do Trái Đất tự quay nên mọi nơi lần lượt có ngày và đêm.",
+      "examples": [
+       "Ngồi trên tàu đang chạy, con thấy hàng cây bên đường \"chạy\" ngược lại – giống như ta thấy Mặt Trời di chuyển dù thật ra Trái Đất đang quay.",
+       "Khi Việt Nam là ban ngày thì ở phía bên kia Trái Đất (như nước Mỹ) đang là ban đêm."
+      ]
+     },
+     {
+      "heading": "2. Mặt Trăng",
+      "content": "Mặt Trăng là vệ tinh tự nhiên của Trái Đất. Mặt Trăng không tự phát sáng; ta nhìn thấy Mặt Trăng vì nó phản xạ ánh sáng Mặt Trời chiếu tới.\nMặt Trăng chuyển động quanh Trái Đất. Vì vậy, phần Mặt Trăng được chiếu sáng mà ta nhìn thấy thay đổi từng ngày, tạo ra các hình dạng (pha) của Mặt Trăng:\nTrăng mới (không nhìn thấy trăng) -> Trăng lưỡi liềm đầu tháng -> Trăng bán nguyệt đầu tháng -> Trăng tròn (khoảng ngày 15 âm lịch – ngày rằm) -> Trăng bán nguyệt cuối tháng -> Trăng lưỡi liềm cuối tháng -> Trăng mới.\nChu kì các hình dạng Mặt Trăng lặp lại khoảng 29,5 ngày (khoảng một tháng âm lịch).",
+      "examples": [
+       "Tết Trung thu (rằm tháng Tám âm lịch) ta ngắm trăng tròn.",
+       "Đêm 30 âm lịch trời tối đen, không có trăng – lúc đó là Trăng mới."
+      ]
+     },
+     {
+      "heading": "3. Hệ Mặt Trời",
+      "content": "Hệ Mặt Trời gồm Mặt Trời ở trung tâm và các thiên thể chuyển động quanh nó: 8 hành tinh cùng các vệ tinh, tiểu hành tinh, sao chổi…\nTám hành tinh theo thứ tự từ gần đến xa Mặt Trời: Sao Thuỷ, Sao Kim, Trái Đất, Sao Hoả, Sao Mộc, Sao Thổ, Sao Thiên Vương, Sao Hải Vương.\nMẹo nhớ: \"Thuỷ – Kim – Đất – Hoả – Mộc – Thổ – Thiên – Hải\".\n- Trái Đất là hành tinh thứ ba tính từ Mặt Trời.\n- Sao Mộc lớn nhất; Sao Thuỷ nhỏ nhất và gần Mặt Trời nhất.\n- 4 hành tinh gần (Thuỷ, Kim, Trái Đất, Hoả) có bề mặt đất đá, nhỏ; 4 hành tinh xa (Mộc, Thổ, Thiên Vương, Hải Vương) là hành tinh khí khổng lồ.\n- Hành tinh càng xa Mặt Trời thì thời gian quay một vòng quanh Mặt Trời càng dài. Trái Đất quay quanh Mặt Trời một vòng mất khoảng 365 ngày (một năm).\nĐơn vị thiên văn (AU) là khoảng cách trung bình từ Trái Đất đến Mặt Trời, khoảng 150 triệu km.",
+      "examples": [
+       "Sao Hoả cách Mặt Trời khoảng 1,5 AU = 1,5 × 150 = 225 triệu km.",
+       "Sao Kim là hành tinh sáng nhất trên bầu trời, được gọi là sao Hôm (buổi tối) hoặc sao Mai (buổi sáng)."
+      ]
+     },
+     {
+      "heading": "4. Ngân Hà",
+      "content": "Ngân Hà là một thiên hà – một hệ thống gồm hàng trăm tỉ ngôi sao cùng bụi và khí. Hệ Mặt Trời là một phần nhỏ nằm trong Ngân Hà.\nNgân Hà có dạng xoắn ốc (giống chiếc đĩa có các cánh tay xoắn).\nVào những đêm trời trong, không trăng, ở nơi ít ánh đèn, ta có thể thấy một dải sáng mờ màu trắng bạc vắt ngang bầu trời – đó là hình ảnh một phần Ngân Hà nhìn từ Trái Đất (dải Ngân Hà).\nTrong vũ trụ có hàng tỉ thiên hà khác nhau. Khoảng cách giữa các ngôi sao rất lớn nên người ta dùng đơn vị năm ánh sáng: quãng đường ánh sáng đi được trong một năm (khoảng 9 460 tỉ km).",
+      "examples": [
+       "Mặt Trời chỉ là một trong hàng trăm tỉ ngôi sao của Ngân Hà.",
+       "Truyền thuyết \"Ngưu Lang – Chức Nữ\" kể về dải sông Ngân trên bầu trời – chính là dải Ngân Hà."
+      ]
+     }
+    ],
+    "memorize": [
+     "Thiên thể: vật thể tự nhiên trong vũ trụ. Sao tự phát sáng; hành tinh, vệ tinh không tự phát sáng.",
+     "Trái Đất tự quay từ Tây sang Đông nên ta thấy Mặt Trời mọc ở Đông, lặn ở Tây.",
+     "Mặt Trăng là vệ tinh của Trái Đất, phản xạ ánh sáng Mặt Trời; chu kì pha khoảng 29,5 ngày.",
+     "Trăng tròn vào khoảng ngày rằm (15 âm lịch); Trăng mới vào cuối/đầu tháng âm lịch.",
+     "8 hành tinh: Thuỷ – Kim – Trái Đất – Hoả – Mộc – Thổ – Thiên Vương – Hải Vương.",
+     "Sao Mộc lớn nhất; Sao Thuỷ nhỏ nhất, gần Mặt Trời nhất; Trái Đất là hành tinh thứ 3.",
+     "1 AU ≈ 150 triệu km (khoảng cách Trái Đất – Mặt Trời).",
+     "Ngân Hà là thiên hà chứa hệ Mặt Trời, gồm hàng trăm tỉ ngôi sao."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t12-q1",
+     "q": "Thiên thể là:",
+     "options": [
+      "Các vật thể tự nhiên tồn tại trong không gian vũ trụ",
+      "Các máy bay bay trên trời",
+      "Các đám mây trên bầu trời",
+      "Các con chim bay cao"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Định nghĩa thiên thể.\nDấu hiệu nhận biết: \"thiên\" là trời, \"thể\" là vật – nhưng không phải mọi vật trên trời.\nCách nghĩ: Mặt Trời, Mặt Trăng, các ngôi sao, sao chổi đều là thiên thể. Chúng ở đâu và do con người làm ra hay có sẵn trong tự nhiên?\nTự kiểm tra: máy bay do con người chế tạo và bay trong bầu khí quyển – không phải thiên thể."
+    },
+    {
+     "id": "t12-q2",
+     "q": "Mặt Trời là một:",
+     "options": [
+      "Hành tinh",
+      "Vệ tinh",
+      "Ngôi sao",
+      "Sao chổi"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Mặt Trời thuộc loại thiên thể nào.\nDấu hiệu nhận biết: Mặt Trời tự phát ra ánh sáng và nhiệt.\nCách nghĩ: trong các loại thiên thể, loại nào tự phát sáng? Hành tinh và vệ tinh có tự phát sáng không?\nTự kiểm tra: vệ tinh là thiên thể quay quanh một hành tinh – Mặt Trời không quay quanh hành tinh nào."
+    },
+    {
+     "id": "t12-q3",
+     "q": "Vì sao hằng ngày ta thấy Mặt Trời mọc ở phía Đông và lặn ở phía Tây?",
+     "options": [
+      "Vì Mặt Trời quay quanh Trái Đất từ Đông sang Tây",
+      "Vì Trái Đất tự quay quanh trục từ Tây sang Đông",
+      "Vì Mặt Trăng che Mặt Trời",
+      "Vì gió thổi Mặt Trời từ Đông sang Tây"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nguyên nhân của chuyển động nhìn thấy của Mặt Trời.\nDấu hiệu nhận biết: \"nhìn thấy\" – không phải chuyển động thật của Mặt Trời.\nCách nghĩ: ngồi trên tàu chạy, con thấy hàng cây \"chạy\" ngược chiều với tàu. Nếu ta thấy Mặt Trời đi từ Đông sang Tây, thì thật ra vật nào đang quay, và quay theo chiều nào?\nTự kiểm tra: gió chỉ có trong khí quyển Trái Đất, không thể đẩy được Mặt Trời."
+    },
+    {
+     "id": "t12-q4",
+     "q": "Trái Đất tự quay quanh trục một vòng mất khoảng:",
+     "options": [
+      "24 giờ",
+      "12 giờ",
+      "365 ngày",
+      "29,5 ngày"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Thời gian Trái Đất tự quay hết một vòng.\nDấu hiệu nhận biết: mỗi vòng tự quay tạo ra một lần ngày và một lần đêm.\nCách nghĩ: từ lúc Mặt Trời mọc hôm nay đến lúc Mặt Trời mọc hôm sau là bao lâu?\nTự kiểm tra: 365 ngày là thời gian Trái Đất quay quanh Mặt Trời, không phải tự quay."
+    },
+    {
+     "id": "t12-q5",
+     "q": "Hiện tượng ngày và đêm xảy ra là do:",
+     "options": [
+      "Mặt Trời tắt vào ban đêm",
+      "Mặt Trăng che khuất Mặt Trời mỗi tối",
+      "Trái Đất hình cầu và tự quay quanh trục nên các nơi lần lượt được chiếu sáng",
+      "Mây che kín bầu trời vào buổi tối"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nguyên nhân có ngày và đêm.\nDấu hiệu nhận biết: Mặt Trời luôn phát sáng, không bao giờ \"tắt\".\nCách nghĩ: lấy đèn pin chiếu vào quả bóng: một nửa sáng, một nửa tối. Nếu xoay quả bóng, một điểm trên quả bóng sẽ lần lượt ở phần sáng rồi phần tối thế nào?\nTự kiểm tra: Mặt Trời là ngôi sao luôn phát sáng – ý \"Mặt Trời tắt\" sai."
+    },
+    {
+     "id": "t12-q6",
+     "q": "Mặt Trăng là:",
+     "options": [
+      "Một ngôi sao tự phát sáng",
+      "Một hành tinh quay quanh Mặt Trời",
+      "Một thiên hà",
+      "Vệ tinh tự nhiên của Trái Đất"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Mặt Trăng là loại thiên thể nào.\nDấu hiệu nhận biết: Mặt Trăng chuyển động quanh Trái Đất.\nCách nghĩ: thiên thể quay quanh một hành tinh gọi là gì? Trái Đất là hành tinh, vậy Mặt Trăng là gì của Trái Đất?\nTự kiểm tra: thiên hà là hệ thống hàng trăm tỉ ngôi sao – Mặt Trăng chỉ là một thiên thể nhỏ."
+    },
+    {
+     "id": "t12-q7",
+     "q": "Vì sao ban đêm ta nhìn thấy Mặt Trăng sáng?",
+     "options": [
+      "Vì Mặt Trăng tự phát ra ánh sáng",
+      "Vì Mặt Trăng phản xạ ánh sáng Mặt Trời chiếu tới",
+      "Vì Trái Đất chiếu đèn lên Mặt Trăng",
+      "Vì trên Mặt Trăng có lửa cháy"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nguồn gốc ánh sáng của Mặt Trăng.\nDấu hiệu nhận biết: Mặt Trăng là vệ tinh – loại thiên thể không tự phát sáng.\nCách nghĩ: một tấm gương trong phòng tối không sáng, nhưng khi có đèn chiếu vào thì nó sáng lên. Mặt Trăng \"mượn\" ánh sáng từ thiên thể nào?\nTự kiểm tra: Mặt Trăng không có không khí, không thể có lửa cháy."
+    },
+    {
+     "id": "t12-q8",
+     "q": "Trăng tròn thường xuất hiện vào khoảng ngày nào âm lịch?",
+     "options": [
+      "Ngày 1",
+      "Ngày 7",
+      "Ngày 15",
+      "Ngày 30"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Thời điểm có trăng tròn trong tháng âm lịch.\nDấu hiệu nhận biết: Tết Trung thu vào ngày rằm tháng Tám, mọi người ngắm trăng tròn.\nCách nghĩ: \"ngày rằm\" là ngày bao nhiêu âm lịch?\nTự kiểm tra: ngày 30 và ngày 1 âm lịch trời tối, gần như không thấy trăng."
+    },
+    {
+     "id": "t12-q9",
+     "q": "Chu kì các hình dạng nhìn thấy của Mặt Trăng lặp lại khoảng:",
+     "options": [
+      "24 giờ",
+      "7 ngày",
+      "365 ngày",
+      "29,5 ngày"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Bao lâu thì Mặt Trăng lại có hình dạng như cũ.\nDấu hiệu nhận biết: mỗi tháng âm lịch đều có một lần trăng tròn.\nCách nghĩ: từ rằm tháng này đến rằm tháng sau là khoảng một tháng âm lịch. Một tháng có khoảng bao nhiêu ngày?\nTự kiểm tra: 24 giờ là thời gian Trái Đất tự quay một vòng."
+    },
+    {
+     "id": "t12-q10",
+     "q": "Vì sao hình dạng nhìn thấy của Mặt Trăng thay đổi trong tháng?",
+     "options": [
+      "Vì Mặt Trăng chuyển động quanh Trái Đất nên phần được chiếu sáng mà ta thấy thay đổi",
+      "Vì Mặt Trăng bị vỡ ra rồi liền lại",
+      "Vì mây che một phần Mặt Trăng",
+      "Vì Mặt Trăng tự phát sáng lúc mạnh lúc yếu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nguyên nhân của các pha Mặt Trăng.\nDấu hiệu nhận biết: Mặt Trăng luôn được Mặt Trời chiếu sáng một nửa.\nCách nghĩ: lấy đèn chiếu vào quả bóng rồi đi vòng quanh quả bóng – lúc con thấy cả nửa sáng, lúc chỉ thấy một mảnh. Mặt Trăng đi vòng quanh vật nào?\nTự kiểm tra: Mặt Trăng không tự phát sáng – loại ý nói nó phát sáng mạnh yếu."
+    },
+    {
+     "id": "t12-q11",
+     "q": "Đêm 30 âm lịch, trời tối và không nhìn thấy Mặt Trăng. Hình dạng Mặt Trăng lúc đó gọi là:",
+     "options": [
+      "Trăng tròn",
+      "Trăng bán nguyệt",
+      "Trăng mới",
+      "Trăng lưỡi liềm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tên pha Mặt Trăng khi ta không nhìn thấy trăng.\nDấu hiệu nhận biết: đây là thời điểm bắt đầu một chu kì mới của Mặt Trăng.\nCách nghĩ: lúc này phần được chiếu sáng của Mặt Trăng quay về phía Mặt Trời, phía hướng về Trái Đất bị tối. Pha mở đầu cho chu kì mới có tên là gì?\nTự kiểm tra: trăng tròn xuất hiện vào ngày rằm, không phải ngày 30."
+    },
+    {
+     "id": "t12-q12",
+     "q": "Hệ Mặt Trời có bao nhiêu hành tinh?",
+     "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Số hành tinh quay quanh Mặt Trời.\nDấu hiệu nhận biết: mẹo nhớ \"Thuỷ – Kim – Đất – Hoả – Mộc – Thổ – Thiên – Hải\".\nCách nghĩ: con đếm số chữ trong câu mẹo, mỗi chữ là một hành tinh.\nTự kiểm tra: đếm lại một lần nữa trên ngón tay để chắc chắn không bỏ sót."
+    },
+    {
+     "id": "t12-q13",
+     "q": "Hành tinh gần Mặt Trời nhất là:",
+     "options": [
+      "Sao Kim",
+      "Trái Đất",
+      "Sao Hoả",
+      "Sao Thuỷ"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Hành tinh đứng đầu khi xếp theo khoảng cách đến Mặt Trời.\nDấu hiệu nhận biết: thứ tự từ gần đến xa bắt đầu bằng mẹo \"Thuỷ – Kim – Đất…\".\nCách nghĩ: chữ đầu tiên trong câu mẹo là tên hành tinh nào?\nTự kiểm tra: Trái Đất là hành tinh thứ ba, không phải thứ nhất."
+    },
+    {
+     "id": "t12-q14",
+     "q": "Hành tinh lớn nhất trong hệ Mặt Trời là:",
+     "options": [
+      "Sao Mộc",
+      "Sao Thổ",
+      "Trái Đất",
+      "Sao Hải Vương"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Hành tinh có kích thước lớn nhất.\nDấu hiệu nhận biết: hành tinh này thuộc nhóm hành tinh khí khổng lồ ở vòng ngoài và là hành tinh đầu tiên của nhóm đó.\nCách nghĩ: con nhớ phần ghi nhớ: hành tinh lớn nhất và hành tinh nhỏ nhất.\nTự kiểm tra: Trái Đất thuộc nhóm hành tinh đất đá nhỏ ở vòng trong."
+    },
+    {
+     "id": "t12-q15",
+     "q": "Trái Đất là hành tinh thứ mấy tính từ Mặt Trời?",
+     "options": [
+      "Thứ nhất",
+      "Thứ hai",
+      "Thứ ba",
+      "Thứ tư"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Vị trí của Trái Đất trong hệ Mặt Trời.\nDấu hiệu nhận biết: mẹo \"Thuỷ – Kim – Đất – Hoả…\".\nCách nghĩ: con đếm từ đầu câu mẹo đến chữ \"Đất\" là bao nhiêu chữ.\nTự kiểm tra: hành tinh thứ nhất là Sao Thuỷ."
+    },
+    {
+     "id": "t12-q16",
+     "q": "Thứ tự đúng của các hành tinh từ gần đến xa Mặt Trời là:",
+     "options": [
+      "Thuỷ, Kim, Trái Đất, Hoả, Mộc, Thổ, Thiên Vương, Hải Vương",
+      "Kim, Thuỷ, Trái Đất, Hoả, Thổ, Mộc, Hải Vương, Thiên Vương",
+      "Trái Đất, Thuỷ, Kim, Hoả, Mộc, Thổ, Thiên Vương, Hải Vương",
+      "Thuỷ, Kim, Hoả, Trái Đất, Mộc, Thổ, Hải Vương, Thiên Vương"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Thứ tự tám hành tinh.\nDấu hiệu nhận biết: có mẹo nhớ tám chữ trong bài.\nCách nghĩ: con so từng dãy với câu mẹo, kiểm tra từng cặp liền nhau: hành tinh thứ nhất, thứ hai, thứ ba… có đúng không?\nTự kiểm tra: dãy bắt đầu bằng Trái Đất không đúng, vì Trái Đất không phải hành tinh gần Mặt Trời nhất."
+    },
+    {
+     "id": "t12-q17",
+     "q": "Một đơn vị thiên văn (1 AU) bằng khoảng:",
+     "options": [
+      "150 nghìn km",
+      "150 triệu km",
+      "150 tỉ km",
+      "1 500 km"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Độ dài của 1 đơn vị thiên văn.\nDấu hiệu nhận biết: 1 AU là khoảng cách trung bình từ Trái Đất đến Mặt Trời – một khoảng cách rất lớn.\nCách nghĩ: con nhớ con số trong phần ghi nhớ của bài. Chú ý đơn vị đi kèm: nghìn, triệu hay tỉ?\nTự kiểm tra: 1 500 km chỉ dài bằng khoảng nửa đất nước Việt Nam – quá ngắn so với khoảng cách tới Mặt Trời."
+    },
+    {
+     "id": "t12-q18",
+     "q": "Sao Hoả cách Mặt Trời khoảng 1,5 AU. Khoảng cách đó bằng bao nhiêu km? (1 AU ≈ 150 triệu km)",
+     "options": [
+      "151,5 triệu km",
+      "100 triệu km",
+      "225 triệu km",
+      "300 triệu km"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đổi 1,5 AU ra km.\nDấu hiệu nhận biết: đề cho 1 AU ≈ 150 triệu km.\nCách nghĩ: 1,5 AU là 1,5 lần của 1 AU. Con nhân 1,5 với 150 triệu km. Mẹo: 1,5 lần = 1 lần + nửa lần.\nTự kiểm tra: kết quả phải lớn hơn 150 triệu km (vì 1,5 > 1) và nhỏ hơn 2 lần 150 triệu km."
+    },
+    {
+     "id": "t12-q19",
+     "q": "Một hành tinh cách Mặt Trời 2 AU. Khoảng cách đó bằng (1 AU ≈ 150 triệu km):",
+     "options": [
+      "75 triệu km",
+      "152 triệu km",
+      "150 triệu km",
+      "300 triệu km"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đổi 2 AU ra km.\nDấu hiệu nhận biết: 1 AU ≈ 150 triệu km.\nCách nghĩ: 2 AU gấp đôi 1 AU, nên khoảng cách cũng gấp đôi. Con nhân 150 triệu km với 2.\nTự kiểm tra: chia kết quả cho 150 triệu km phải ra đúng 2."
+    },
+    {
+     "id": "t12-q20",
+     "q": "Hành tinh nào sau đây có thời gian quay một vòng quanh Mặt Trời dài nhất?",
+     "options": [
+      "Sao Thuỷ",
+      "Trái Đất",
+      "Sao Hoả",
+      "Sao Hải Vương"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hành tinh mất nhiều thời gian nhất để đi hết một vòng quanh Mặt Trời.\nDấu hiệu nhận biết: hành tinh càng xa Mặt Trời thì quỹ đạo càng dài, thời gian quay một vòng càng lâu.\nCách nghĩ: trong bốn hành tinh, hành tinh nào ở xa Mặt Trời nhất? Dùng mẹo thứ tự tám hành tinh.\nTự kiểm tra: Sao Thuỷ gần Mặt Trời nhất nên quay một vòng nhanh nhất."
+    },
+    {
+     "id": "t12-q21",
+     "q": "Trái Đất chuyển động quanh Mặt Trời một vòng hết khoảng:",
+     "options": [
+      "365 ngày",
+      "24 giờ",
+      "29,5 ngày",
+      "7 ngày"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Thời gian Trái Đất quay hết một vòng quanh Mặt Trời.\nDấu hiệu nhận biết: khoảng thời gian này chính là một năm.\nCách nghĩ: một năm có khoảng bao nhiêu ngày?\nTự kiểm tra: 24 giờ là thời gian Trái Đất tự quay quanh trục của nó."
+    },
+    {
+     "id": "t12-q22",
+     "q": "Ngân Hà là:",
+     "options": [
+      "Một con sông lớn trên Trái Đất",
+      "Một hành tinh trong hệ Mặt Trời",
+      "Một thiên hà gồm hàng trăm tỉ ngôi sao, trong đó có hệ Mặt Trời",
+      "Một vệ tinh của Sao Mộc"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Định nghĩa Ngân Hà.\nDấu hiệu nhận biết: Ngân Hà là \"ngôi nhà lớn\" chứa cả hệ Mặt Trời của chúng ta.\nCách nghĩ: một hệ thống lớn hơn hệ Mặt Trời rất nhiều, gồm rất nhiều ngôi sao, được gọi là gì?\nTự kiểm tra: Ngân Hà có chữ \"Hà\" (sông) nhưng không phải con sông trên mặt đất."
+    },
+    {
+     "id": "t12-q23",
+     "q": "Vị trí của hệ Mặt Trời so với Ngân Hà là:",
+     "options": [
+      "Hệ Mặt Trời chứa Ngân Hà",
+      "Hệ Mặt Trời nằm trong Ngân Hà",
+      "Hệ Mặt Trời và Ngân Hà không liên quan",
+      "Ngân Hà là một hành tinh của hệ Mặt Trời"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Quan hệ giữa hệ Mặt Trời và Ngân Hà.\nDấu hiệu nhận biết: Ngân Hà gồm hàng trăm tỉ ngôi sao; Mặt Trời chỉ là một ngôi sao.\nCách nghĩ: cái gì lớn hơn, cái gì nhỏ hơn? Cái nhỏ nằm trong cái lớn hay ngược lại?\nTự kiểm tra: hệ Mặt Trời chỉ có 1 ngôi sao, không thể chứa hàng trăm tỉ ngôi sao."
+    },
+    {
+     "id": "t12-q24",
+     "q": "Muốn quan sát dải Ngân Hà rõ nhất, nên chọn điều kiện nào?",
+     "options": [
+      "Đêm trời trong, không trăng, ở nơi xa ánh đèn thành phố",
+      "Giữa trưa nắng",
+      "Đêm trăng tròn giữa thành phố đông đèn",
+      "Đêm nhiều mây mù"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điều kiện thuận lợi để nhìn thấy dải Ngân Hà.\nDấu hiệu nhận biết: dải Ngân Hà là một dải sáng rất mờ.\nCách nghĩ: một ánh sáng mờ sẽ bị \"lấn át\" bởi những nguồn sáng nào khác? Cần bầu trời tối và trong hay sáng và mù?\nTự kiểm tra: ban ngày ánh sáng Mặt Trời quá mạnh, không thấy được các ngôi sao."
+    },
+    {
+     "id": "t12-q25",
+     "q": "Sao Kim được gọi là sao Hôm, sao Mai. Sao Kim thực chất là:",
+     "options": [
+      "Một ngôi sao tự phát sáng",
+      "Một vệ tinh của Trái Đất",
+      "Một sao chổi",
+      "Một hành tinh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Sao Kim thuộc loại thiên thể nào.\nDấu hiệu nhận biết: Sao Kim nằm trong danh sách tám hành tinh quay quanh Mặt Trời.\nCách nghĩ: dù tên gọi có chữ \"sao\", điều quyết định loại thiên thể là nó quay quanh cái gì và có tự phát sáng không.\nTự kiểm tra: vệ tinh duy nhất của Trái Đất là Mặt Trăng."
+    },
+    {
+     "id": "t12-q26",
+     "q": "Khi ở Việt Nam đang là ban ngày thì ở một nước nằm phía bên kia Trái Đất đang là:",
+     "options": [
+      "Ban ngày",
+      "Ban đêm",
+      "Buổi trưa",
+      "Không có thời gian"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thời gian ở phía đối diện trên Trái Đất.\nDấu hiệu nhận biết: Mặt Trời chỉ chiếu sáng được một nửa Trái Đất cùng một lúc.\nCách nghĩ: nếu nửa có Việt Nam đang được chiếu sáng, thì nửa bên kia của quả cầu như thế nào?\nTự kiểm tra: nơi nào trên Trái Đất cũng có thời gian – loại ý \"không có thời gian\"."
+    },
+    {
+     "id": "t12-q27",
+     "q": "Bạn Nam nói: \"Mặt Trời quay quanh Trái Đất nên ta thấy Mặt Trời mọc rồi lặn.\" Nhận xét đúng là:",
+     "options": [
+      "Đúng, Mặt Trời quay quanh Trái Đất",
+      "Đúng, vì ta nhìn thấy Mặt Trời di chuyển",
+      "Sai, Trái Đất tự quay quanh trục nên ta thấy Mặt Trời như chuyển động",
+      "Sai, vì Mặt Trời đứng yên còn Mặt Trăng quay"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đánh giá cách giải thích của Nam.\nDấu hiệu nhận biết: chuyển động của Mặt Trời mà ta thấy là \"chuyển động nhìn thấy\".\nCách nghĩ: nhớ ví dụ ngồi trên tàu: ta thấy hàng cây chạy, nhưng thật ra cái gì đang chuyển động? Áp dụng vào Trái Đất và Mặt Trời.\nTự kiểm tra: \"nhìn thấy di chuyển\" chưa chắc là di chuyển thật – giống hàng cây bên đường."
+    },
+    {
+     "id": "t12-q28",
+     "q": "Bốn hành tinh vòng trong (Thuỷ, Kim, Trái Đất, Hoả) có đặc điểm chung là:",
+     "options": [
+      "Là các hành tinh khí khổng lồ",
+      "Tự phát ra ánh sáng",
+      "Ở xa Mặt Trời nhất",
+      "Kích thước nhỏ, bề mặt bằng đất đá"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đặc điểm chung của nhóm hành tinh gần Mặt Trời.\nDấu hiệu nhận biết: Trái Đất thuộc nhóm này.\nCách nghĩ: con nghĩ về Trái Đất: bề mặt là đất đá hay toàn là khí? So với Sao Mộc thì Trái Đất to hay nhỏ?\nTự kiểm tra: hành tinh không tự phát sáng – loại ý nói phát sáng."
+    },
+    {
+     "id": "t12-q29",
+     "q": "Sao Mộc cách Mặt Trời khoảng 5 AU. Khoảng cách đó gấp mấy lần khoảng cách từ Trái Đất đến Mặt Trời?",
+     "options": [
+      "5 lần",
+      "150 lần",
+      "750 lần",
+      "0,5 lần"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh khoảng cách của Sao Mộc với khoảng cách của Trái Đất đến Mặt Trời.\nDấu hiệu nhận biết: 1 AU chính là khoảng cách từ Trái Đất đến Mặt Trời.\nCách nghĩ: nếu khoảng cách của Trái Đất là 1 AU, khoảng cách của Sao Mộc là bao nhiêu AU? Lấy số lớn chia số nhỏ để biết gấp mấy lần.\nTự kiểm tra: Sao Mộc ở xa hơn Trái Đất, nên không thể chỉ bằng một nửa."
+    },
+    {
+     "id": "t12-q30",
+     "q": "Một tháng âm lịch có 2 lần trăng bán nguyệt. Nếu theo dõi Mặt Trăng trong 3 tháng âm lịch, con sẽ thấy khoảng bao nhiêu lần trăng tròn?",
+     "options": [
+      "1 lần",
+      "6 lần",
+      "3 lần",
+      "9 lần"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số lần trăng tròn trong 3 tháng âm lịch.\nDấu hiệu nhận biết: chu kì các pha Mặt Trăng khoảng 29,5 ngày – mỗi tháng âm lịch có một ngày rằm.\nCách nghĩ: mỗi chu kì có mấy lần trăng tròn? Có 3 chu kì thì nhân lên thế nào? Chú ý: thông tin về trăng bán nguyệt chỉ để con khỏi nhầm.\nTự kiểm tra: lỗi hay gặp là lấy số lần trăng bán nguyệt mỗi tháng nhân với 3 – con kiểm tra lại mình có đang đếm đúng loại trăng không."
     }
    ]
   }

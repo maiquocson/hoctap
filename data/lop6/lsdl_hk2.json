@@ -159,9 +159,9 @@
      "id": "t1-q8",
      "q": "Vì sao cư dân Văn Lang cần liên kết với nhau để trị thuỷ?",
      "options": [
-      "Vì họ muốn xây kinh đô bên bờ biển",
-      "Vì nghề trồng lúa nước ven sông thường bị lũ lụt, cần nhiều người cùng đắp đê, làm thuỷ lợi",
-      "Vì họ cần nước để chăn nuôi ngựa chiến",
+      "Vì họ muốn cùng nhau xây kinh đô lớn bên bờ biển",
+      "Vì ruộng lúa ven sông hay bị lũ, cần nhiều người đắp đê",
+      "Vì họ cần thật nhiều nước để chăn nuôi ngựa chiến",
       "Vì họ muốn buôn bán với các nước xa bằng đường biển"
      ],
      "answer": 1,
@@ -233,9 +233,9 @@
      "id": "t1-q14",
      "q": "Kinh đô của nước Âu Lạc đặt ở đâu?",
      "options": [
-      "Phong Châu (Phú Thọ)",
-      "Sim-ha-pu-ra (Quảng Nam)",
-      "Mê Linh (Hà Nội)",
+      "Phong Châu (Việt Trì, Phú Thọ)",
+      "Sim-ha-pu-ra (Trà Kiệu, Quảng Nam)",
+      "Mê Linh (ngoại thành Hà Nội)",
       "Phong Khê (Cổ Loa, Đông Anh, Hà Nội)"
      ],
      "answer": 3,
@@ -272,10 +272,10 @@
      "id": "t1-q17",
      "q": "So với nhà nước Văn Lang, nhà nước Âu Lạc có điểm gì tiến bộ hơn?",
      "options": [
-      "Âu Lạc đã có luật pháp thành văn đầy đủ",
-      "Âu Lạc không còn vua đứng đầu",
-      "Quyền lực của vua cao hơn, có quân đội mạnh, vũ khí tốt và thành luỹ kiên cố",
-      "Âu Lạc dùng chữ Hán làm chữ viết chính thức"
+      "Đã có luật pháp thành văn đầy đủ, ghi trên thẻ tre",
+      "Không còn vua, các bộ lạc tự cai quản lấy mình",
+      "Vua có quyền cao hơn, quân đội mạnh, thành luỹ kiên cố",
+      "Dùng chữ Hán làm chữ viết chính thức trong cả nước"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Điểm Âu Lạc phát triển hơn Văn Lang.\nDấu hiệu nhận biết: sách nói tổ chức Âu Lạc “về cơ bản giống Văn Lang”, nhưng có những điểm mạnh hơn về quân sự.\nCách nghĩ: nghĩ đến thành Cổ Loa và nỏ Liên Châu: chúng cho thấy Âu Lạc mạnh hơn ở mặt nào? Vua có quyền lớn hơn hay nhỏ hơn?\nTự kiểm tra: Âu Lạc vẫn có vua là An Dương Vương – lựa chọn “không còn vua” là sai."
@@ -321,7 +321,7 @@
      "id": "t1-q21",
      "q": "Nhà nước Văn Lang ra đời vào khoảng thế kỉ VII TCN. Thế kỉ VII TCN gồm những năm nào?",
      "options": [
-      "Từ năm 601 TCN đến năm 700 TCN",
+      "Từ năm 700 TCN đến năm 600 TCN",
       "Từ năm 700 TCN đến năm 601 TCN",
       "Từ năm 600 TCN đến năm 501 TCN",
       "Từ năm 701 TCN đến năm 800 TCN"
@@ -385,8 +385,8 @@
      "options": [
       "Thờ cúng tổ tiên và các vị thần tự nhiên",
       "Thờ thần Dớt trên núi Ô-lim-pơ",
-      "Theo đạo Thiên Chúa",
-      "Thờ các vị pha-ra-ông"
+      "Theo đạo Thiên Chúa từ phương Tây",
+      "Thờ các vị pha-ra-ông Ai Cập"
      ],
      "answer": 0,
      "recall": true,
@@ -397,9 +397,9 @@
      "q": "Câu chuyện “Bánh chưng, bánh giầy” cho biết điều gì về đời sống người Việt cổ?",
      "options": [
       "Người Việt cổ chủ yếu sống bằng nghề đánh cá biển",
-      "Người Việt cổ đã biết dùng chữ để ghi công thức làm bánh",
-      "Người Việt cổ chưa biết trồng trọt",
-      "Lúa gạo (nếp) là lương thực chính và người Việt có tục làm bánh dâng tổ tiên"
+      "Người Việt cổ đã biết dùng chữ để ghi cách làm bánh",
+      "Người Việt cổ chưa biết trồng trọt, chỉ đi hái lượm",
+      "Lúa nếp là lương thực chính, có tục dâng bánh tổ tiên"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Thông tin về đời sống rút ra từ một truyền thuyết.\nDấu hiệu nhận biết: bánh chưng, bánh giầy đều làm từ gạo nếp, được Lang Liêu dâng lên vua cha.\nCách nghĩ: nguyên liệu chính của bánh là gì – điều đó cho biết người xưa trồng cây gì? Làm bánh để dâng lên ai – điều đó cho biết tục lệ gì?\nTự kiểm tra: đã làm được bánh từ gạo thì không thể “chưa biết trồng trọt” – loại."
@@ -420,10 +420,10 @@
      "id": "t1-q29",
      "q": "Theo truyền thuyết Mị Châu – Trọng Thuỷ, vì sao nước Âu Lạc bị mất vào tay Triệu Đà?",
      "options": [
-      "Vì Âu Lạc không có thành luỹ",
-      "Vì quân Âu Lạc không có vũ khí",
-      "Vì An Dương Vương mất cảnh giác, mắc mưu kẻ thù, nội bộ bị chia rẽ",
-      "Vì dân Âu Lạc tự nguyện theo Triệu Đà"
+      "Vì Âu Lạc không xây dựng thành luỹ nào để phòng thủ",
+      "Vì quân Âu Lạc không có vũ khí để chống lại giặc",
+      "Vì vua mất cảnh giác, mắc mưu giặc, nội bộ chia rẽ",
+      "Vì dân Âu Lạc tự nguyện bỏ vua để theo Triệu Đà"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nguyên nhân Âu Lạc thất bại, theo bài học rút ra từ truyền thuyết.\nDấu hiệu nhận biết: Trọng Thuỷ là con Triệu Đà, sang ở rể rồi lấy trộm lẫy nỏ thần.\nCách nghĩ: Âu Lạc có thành Cổ Loa, có nỏ thần mà vẫn thua – vậy lỗi không nằm ở vũ khí. Vua đã để kẻ thù đến gần mình như thế nào?\nTự kiểm tra: Âu Lạc nổi tiếng có thành Cổ Loa – lựa chọn “không có thành luỹ” là sai."
@@ -439,6 +439,19 @@
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Một phong tục xưa còn sống trong đời sống hôm nay.\nDấu hiệu nhận biết: nghĩ đến những việc nhà con làm vào dịp Tết Nguyên đán.\nCách nghĩ: trong các lựa chọn, việc nào con thấy nhiều gia đình vẫn làm hằng năm?\nTự kiểm tra: ở thành phố ngày nay, đa số người dân ở nhà xây, chung cư – lựa chọn nói nhà sàn ở tất cả thành phố là sai."
+    }
+   ],
+   "videos": [
+    {
+     "id": "xl4wvizG5sA",
+     "title": "Bài 14. Nhà nước Văn Lang - Âu Lạc - Lịch sử 6 - [OLM]",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "nGDnoy9cuQw",
+     "title": "Tóm tắt: Thời kỳ Văn Lang - Âu Lạc (800 TCN - 208 TCN) | Thời Hồng Bàng | Lịch sử Việt Nam",
+     "channel": "Sử Lược - Tóm Tắt Lịch Sử",
+     "note": "Phim hoạt hình bản đồ tóm tắt thời Văn Lang – Âu Lạc"
     }
    ]
   },
@@ -533,7 +546,7 @@
      "options": [
       "Giữ nguyên nước Âu Lạc và để vua Âu Lạc tự cai trị",
       "Chia thành các quận, huyện và sáp nhập vào lãnh thổ Trung Quốc",
-      "Trả lại đất cho các vua Hùng",
+      "Trả lại đất cho các vua Hùng cai quản như trước",
       "Biến Âu Lạc thành một nước độc lập có vua riêng"
      ],
      "answer": 1,
@@ -557,10 +570,10 @@
      "id": "t2-q5",
      "q": "Chính quyền đô hộ phương Bắc cử ai sang cai trị nước ta?",
      "options": [
-      "Các Lạc tướng người Việt",
-      "Các tù trưởng người Chăm",
+      "Các Lạc tướng người Việt ở từng địa phương",
+      "Các tù trưởng người Chăm ở phía nam",
       "Quan lại người Hán như Thứ sử, Thái thú",
-      "Các vị vua Hùng"
+      "Các vị vua Hùng cùng các Lạc hầu"
      ],
      "answer": 2,
      "recall": true,
@@ -570,9 +583,9 @@
      "id": "t2-q6",
      "q": "Vì sao chính quyền đô hộ xây thành luỹ và đặt quân đồn trú ở các nơi quan trọng?",
      "options": [
-      "Để giúp nhân dân chống lũ lụt",
-      "Để bảo vệ nước ta khỏi các nước khác",
-      "Để làm chợ buôn bán cho người Việt",
+      "Để giúp nhân dân đắp đê chống lũ lụt hằng năm",
+      "Để bảo vệ nước ta khỏi sự xâm lược của nước khác",
+      "Để làm chợ cho người Việt đến buôn bán",
       "Để kiểm soát và đàn áp các cuộc nổi dậy của người Việt"
      ],
      "answer": 3,
@@ -595,10 +608,10 @@
      "id": "t2-q8",
      "q": "Vì sao chính quyền đô hộ nắm độc quyền về sắt?",
      "options": [
-      "Để người Việt khó có sắt làm công cụ sản xuất và vũ khí chống lại chúng",
-      "Vì nước ta không có mỏ sắt",
-      "Để dạy người Việt nghề rèn sắt",
-      "Vì sắt không dùng được ở nước ta"
+      "Để người Việt khó có công cụ, vũ khí chống lại chúng",
+      "Vì nước ta không hề có mỏ sắt để khai thác",
+      "Để mở lò dạy cho người Việt nghề rèn sắt",
+      "Vì sắt không dùng được trong nghề nông nước ta"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Mục đích của việc độc quyền sắt.\nDấu hiệu nhận biết: sắt dùng làm cả lưỡi cày lẫn giáo, mác, kiếm.\nCách nghĩ: nếu người Việt có nhiều sắt, họ có thể rèn ra thứ gì để chống lại kẻ đô hộ? Kẻ đô hộ có muốn điều đó không?\nTự kiểm tra: độc quyền là giữ chặt không cho người khác có, ngược với “dạy nghề” – loại."
@@ -607,10 +620,10 @@
      "id": "t2-q9",
      "q": "Những sản vật nào nhân dân ta bị bắt cống nạp cho chính quyền đô hộ?",
      "options": [
-      "Lúa mì, nho, ô liu",
-      "Tiền giấy, xe máy",
+      "Lúa mì, nho, ô liu, rượu vang",
+      "Tiền giấy, xe máy, đồ nhựa",
       "Ngà voi, sừng tê, ngọc trai, đồi mồi",
-      "Dầu mỏ, than đá"
+      "Dầu mỏ, than đá, khí đốt"
      ],
      "answer": 2,
      "recall": true,
@@ -620,10 +633,10 @@
      "id": "t2-q10",
      "q": "Về văn hoá, chính quyền đô hộ phương Bắc thực hiện chính sách gì?",
      "options": [
-      "Khuyến khích người Việt giữ phong tục riêng",
+      "Khuyến khích người Việt giữ phong tục, tiếng nói riêng",
       "Truyền bá chữ Hán, Nho giáo, ép người Việt theo phong tục Hán",
-      "Dạy người Việt chữ Phạn của Ấn Độ",
-      "Cấm người Hán sang sống ở nước ta"
+      "Dạy người Việt chữ Phạn và đạo Hin-đu của Ấn Độ",
+      "Cấm người Hán sang sinh sống lẫn với người Việt"
      ],
      "answer": 1,
      "recall": true,
@@ -633,10 +646,10 @@
      "id": "t2-q11",
      "q": "Mục đích sâu xa của chính sách văn hoá mà chính quyền đô hộ thực hiện là gì?",
      "options": [
-      "Giúp người Việt phát triển văn hoá riêng",
-      "Giúp người Việt buôn bán với nước ngoài",
+      "Giúp người Việt phát triển văn hoá riêng của mình",
+      "Giúp người Việt buôn bán với nhiều nước ngoài",
       "Đồng hoá dân tộc Việt, biến người Việt thành người Hán",
-      "Xây dựng nhiều trường học miễn phí cho dân nghèo"
+      "Xây nhiều trường học miễn phí cho dân nghèo"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ý đồ thật sự phía sau việc ép theo chữ Hán, phong tục Hán.\nDấu hiệu nhận biết: “đồng” nghĩa là giống nhau.\nCách nghĩ: nếu sau nhiều đời, người Việt quên tiếng nói, phong tục của mình và sống y hệt người Hán, thì dân tộc Việt còn tồn tại không? Kẻ đô hộ được lợi gì?\nTự kiểm tra: kẻ đô hộ không muốn người Việt mạnh lên, nên “giúp phát triển văn hoá riêng” là ngược mục đích – loại."
@@ -646,9 +659,9 @@
      "q": "Thời Bắc thuộc, trong nông nghiệp đã có chuyển biến gì mới?",
      "options": [
       "Công cụ sắt được dùng phổ biến, dùng trâu bò kéo cày",
-      "Người dân bỏ hẳn trồng lúa để chăn nuôi ngựa",
-      "Bắt đầu dùng máy cày chạy bằng xăng",
-      "Quay lại dùng công cụ bằng đá"
+      "Người dân bỏ hẳn trồng lúa, chuyển sang nuôi ngựa",
+      "Bắt đầu dùng máy cày chạy bằng xăng để cày ruộng",
+      "Quay lại dùng công cụ bằng đá như thời nguyên thuỷ"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tiến bộ trong nghề nông thời Bắc thuộc.\nDấu hiệu nhận biết: thời Văn Lang đã có công cụ đồng và bắt đầu có sắt; thời Bắc thuộc là bước tiếp theo.\nCách nghĩ: công cụ bằng kim loại nào ngày càng nhiều lên? Con vật nào giúp người nông dân kéo cày cho đỡ sức?\nTự kiểm tra: máy cày chạy xăng là máy móc hiện đại, thời xưa chưa có – loại."
@@ -708,10 +721,10 @@
      "id": "t2-q17",
      "q": "Vì sao các cuộc khởi nghĩa chống phương Bắc liên tiếp nổ ra trong thời Bắc thuộc?",
      "options": [
-      "Vì người Việt muốn sang chiếm đất Trung Quốc",
-      "Vì nhân dân bị áp bức, bóc lột nặng nề và luôn muốn giành lại độc lập",
+      "Vì người Việt muốn sang chiếm đất của Trung Quốc",
+      "Vì dân bị áp bức nặng nề, luôn muốn giành độc lập",
       "Vì quan lại phương Bắc khuyến khích người Việt nổi dậy",
-      "Vì người Việt muốn được học chữ Hán"
+      "Vì người Việt muốn được học chữ Hán nhiều hơn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nguyên nhân của các cuộc khởi nghĩa.\nDấu hiệu nhận biết: liên hệ các chính sách vừa học: thuế nặng, cống nạp, độc quyền, đồng hoá.\nCách nghĩ: sống dưới những chính sách ấy, người dân cảm thấy thế nào? Họ mong muốn điều gì cho đất nước?\nTự kiểm tra: kẻ đô hộ luôn đàn áp chứ không khuyến khích nổi dậy – loại."
@@ -720,9 +733,9 @@
      "id": "t2-q18",
      "q": "Việc phải cống nạp sản vật quý và nộp thuế nặng gây ra hậu quả gì cho người Việt?",
      "options": [
-      "Người Việt trở nên giàu có hơn",
+      "Người Việt trở nên giàu có, sung túc hơn",
       "Kinh tế nước ta phát triển vượt bậc",
-      "Người dân không phải lao động nữa",
+      "Người dân không phải lao động vất vả nữa",
       "Đời sống nhân dân cực khổ, của cải bị vơ vét"
      ],
      "answer": 3,
@@ -793,10 +806,10 @@
      "id": "t2-q24",
      "q": "Việc dùng trâu bò kéo cày và công cụ sắt thời Bắc thuộc có tác dụng gì?",
      "options": [
-      "Làm cho đất đai cằn cỗi hơn",
+      "Làm cho đất đai ngày càng cằn cỗi, khô cứng hơn",
       "Giúp mở rộng diện tích trồng trọt, năng suất lúa tăng",
-      "Làm người dân phải bỏ ruộng",
-      "Khiến nghề nông bị thay hẳn bằng nghề buôn"
+      "Làm người dân phải bỏ ruộng đi nơi khác sinh sống",
+      "Khiến nghề nông bị thay hẳn bằng nghề buôn bán"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lợi ích của công cụ mới trong nông nghiệp.\nDấu hiệu nhận biết: cày sắt sắc và bền hơn; trâu bò khoẻ hơn sức người.\nCách nghĩ: với công cụ tốt hơn, một người nông dân có cày được nhiều ruộng hơn, sâu hơn không? Ruộng cày kĩ thì lúa sẽ ra sao?\nTự kiểm tra: công cụ tốt giúp sản xuất, không thể làm người dân bỏ ruộng – loại."
@@ -806,21 +819,21 @@
      "q": "Vì sao dù bị đô hộ, kinh tế nước ta thời Bắc thuộc vẫn có bước phát triển?",
      "options": [
       "Nhờ chính quyền đô hộ hết lòng chăm lo cho dân",
-      "Nhờ người Việt không phải nộp thuế",
-      "Nhờ sức lao động bền bỉ, sáng tạo của nhân dân và việc tiếp thu kĩ thuật mới",
-      "Nhờ nước ta không còn lũ lụt"
+      "Nhờ người Việt được miễn nộp thuế cho kẻ đô hộ",
+      "Nhờ nhân dân lao động bền bỉ, tiếp thu kĩ thuật mới",
+      "Nhờ nước ta không còn lũ lụt, hạn hán như trước"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Lí do kinh tế vẫn tiến lên trong hoàn cảnh bị bóc lột.\nDấu hiệu nhận biết: chính quyền đô hộ luôn kìm hãm, vơ vét – vậy động lực phát triển phải đến từ phía người Việt.\nCách nghĩ: ai trực tiếp cày ruộng, rèn sắt, làm gốm? Khi tiếp xúc với kĩ thuật mới (cày sắt, làm giấy…), họ đã làm gì?\nTự kiểm tra: người Việt bị đánh thuế rất nặng – lựa chọn nói “không phải nộp thuế” là sai."
+     "hint": "Đề hỏi gì? Lí do kinh tế vẫn tiến lên trong hoàn cảnh bị bóc lột.\nDấu hiệu nhận biết: chính quyền đô hộ luôn kìm hãm, vơ vét – vậy động lực phát triển phải đến từ phía người Việt.\nCách nghĩ: ai trực tiếp cày ruộng, rèn sắt, làm gốm? Khi tiếp xúc với kĩ thuật mới (cày sắt, làm giấy…), họ đã làm gì?\nTự kiểm tra: người Việt bị đánh thuế rất nặng – lựa chọn nói được “miễn nộp thuế” là sai."
     },
     {
      "id": "t2-q26",
      "q": "Thông tin nào sau đây đúng về chính sách cai trị của phong kiến phương Bắc?",
      "options": [
       "Quan lại người Hán nắm quyền cai trị, dần nắm đến cấp huyện",
-      "Các vua Hùng vẫn được giữ ngôi vua",
-      "Người Việt được tự do khai thác muối và sắt",
-      "Người Việt được miễn mọi loại thuế"
+      "Các vua Hùng vẫn được giữ ngôi vua và cai quản dân",
+      "Người Việt được tự do khai thác, buôn bán muối và sắt",
+      "Người Việt được miễn mọi loại thuế và cống nạp"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Chọn nhận xét đúng về chính sách đô hộ.\nDấu hiệu nhận biết: nhớ lại ba mặt: chính trị, kinh tế, văn hoá.\nCách nghĩ: với từng lựa chọn, con đối chiếu với điều đã học: muối và sắt do ai nắm? Thuế nặng hay nhẹ? Ai nắm bộ máy cai trị?\nTự kiểm tra: muối và sắt bị chính quyền đô hộ độc quyền – lựa chọn nói người Việt tự do khai thác là sai."
@@ -829,10 +842,10 @@
      "id": "t2-q27",
      "q": "Người Việt thời Bắc thuộc tiếp thu chữ Hán nhưng đọc theo cách phát âm của mình. Điều đó cho thấy:",
      "options": [
-      "Người Việt đã bị đồng hoá hoàn toàn",
-      "Người Việt tiếp thu có chọn lọc, vẫn giữ được tiếng nói của dân tộc",
-      "Người Việt không biết chữ Hán",
-      "Người Việt bỏ tiếng Việt để nói tiếng Hán"
+      "Người Việt đã bị đồng hoá hoàn toàn theo người Hán",
+      "Người Việt chọn lọc khi tiếp thu, giữ được tiếng nói",
+      "Người Việt hoàn toàn không biết đọc chữ Hán",
+      "Người Việt bỏ tiếng Việt để chuyển sang nói tiếng Hán"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Ý nghĩa của việc học chữ Hán nhưng đọc theo cách Việt.\nDấu hiệu nhận biết: chữ là của người Hán, nhưng cách đọc lại là của người Việt.\nCách nghĩ: nếu bị đồng hoá thật thì người Việt sẽ đọc theo tiếng của ai? Ở đây họ đọc theo tiếng của ai? Vậy tiếng nói dân tộc còn hay mất?\nTự kiểm tra: đã đọc được chữ Hán thì không thể “không biết chữ Hán” – loại."
@@ -841,13 +854,25 @@
      "id": "t2-q28",
      "q": "Chính sách nào sau đây thuộc lĩnh vực kinh tế của chính quyền đô hộ?",
      "options": [
-      "Mở trường dạy chữ Hán",
-      "Chia nước ta thành quận, huyện",
-      "Ép người Việt theo phong tục Hán",
-      "Bắt nhân dân cống nạp sản vật và nộp tô thuế nặng"
+      "Mở trường dạy chữ Hán cho con em người Việt",
+      "Chia nước ta thành các quận, huyện để cai trị",
+      "Ép người Việt theo phong tục, lễ nghi của người Hán",
+      "Bắt dân cống nạp sản vật, nộp tô thuế nặng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Phân loại chính sách theo lĩnh vực.\nDấu hiệu nhận biết: kinh tế liên quan đến của cải, tiền, thuế, sản vật; chính trị liên quan đến bộ máy cai trị; văn hoá liên quan đến chữ viết, phong tục.\nCách nghĩ: con xếp từng lựa chọn vào một trong ba nhóm chính trị – kinh tế – văn hoá.\nTự kiểm tra: chia quận, huyện là việc tổ chức bộ máy cai trị – thuộc chính trị, loại."
+    }
+   ],
+   "videos": [
+    {
+     "id": "EGYgOtJBa6s",
+     "title": "Bài 15. Chính sách cai trị của các triều đại phong kiến phương Bắc... -Lịch sử 6 - [OLM]",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "p8ic9f_--Os",
+     "title": "Chính sách cai trị của các triều đại phong kiến phương Bắc - Lịch sử 6",
+     "channel": "Lớp học Lịch Sử và Địa Lí cô Phạm Hà"
     }
    ]
   },
@@ -981,8 +1006,8 @@
      "id": "t3-q6",
      "q": "Khởi nghĩa Hai Bà Trưng có ý nghĩa nào đặc biệt về vai trò của phụ nữ Việt Nam?",
      "options": [
-      "Cho thấy phụ nữ chỉ làm việc nhà",
-      "Khẳng định vai trò to lớn của phụ nữ trong sự nghiệp đấu tranh giữ nước",
+      "Cho thấy phụ nữ chỉ nên lo việc trong gia đình",
+      "Khẳng định phụ nữ có vai trò to lớn trong việc giữ nước",
       "Cho thấy phụ nữ không được tham gia việc nước",
       "Cho thấy phụ nữ chỉ đứng sau hỗ trợ nam giới"
      ],
@@ -1019,10 +1044,10 @@
      "id": "t3-q9",
      "q": "Câu nói “muốn cưỡi cơn gió mạnh, đạp luồng sóng dữ, chém cá kình ở biển Đông…” thể hiện điều gì ở Bà Triệu?",
      "options": [
-      "Ý chí quật cường, quyết tâm đánh giặc, không chịu làm nô lệ",
-      "Mong muốn trở thành người đi biển giỏi",
-      "Ước mơ đi đánh cá ở biển Đông",
-      "Mong muốn được sang sống ở phương Bắc"
+      "Ý chí quật cường, quyết đánh giặc, không chịu làm nô lệ",
+      "Mong muốn trở thành người đi biển giỏi nhất vùng",
+      "Ước mơ ra biển Đông đánh bắt thật nhiều cá lớn",
+      "Mong muốn được sang sống, làm quan ở phương Bắc"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ý nghĩa của câu nói nổi tiếng.\nDấu hiệu nhận biết: “cơn gió mạnh”, “sóng dữ”, “cá kình” là hình ảnh ví von cho những khó khăn, kẻ thù lớn.\nCách nghĩ: câu nói đầy đủ còn có ý “đánh đuổi quân Ngô… cởi ách nô lệ”. Vậy Bà muốn làm gì, với thái độ ra sao?\nTự kiểm tra: “chém cá kình” không phải nói chuyện đánh cá thật mà là hình ảnh so sánh – loại lựa chọn hiểu theo nghĩa đen về đánh cá."
@@ -1081,10 +1106,10 @@
      "id": "t3-q14",
      "q": "Việc Lý Bí xưng hoàng đế, đặt tên nước riêng có ý nghĩa gì?",
      "options": [
-      "Thể hiện nước ta là một phần của phương Bắc",
-      "Khẳng định nước ta độc lập, ngang hàng với các triều đại phương Bắc",
+      "Thể hiện nước ta tự nhận là một phần của phương Bắc",
+      "Khẳng định nước ta độc lập, ngang hàng với phương Bắc",
       "Cho thấy Lý Bí muốn sang làm vua ở Trung Quốc",
-      "Cho thấy nhân dân không ủng hộ Lý Bí"
+      "Cho thấy nhân dân không ủng hộ, đi theo Lý Bí"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Ý nghĩa của việc xưng “hoàng đế”.\nDấu hiệu nhận biết: thời đó, chỉ vua Trung Quốc mới tự xưng là hoàng đế, coi các nước khác thấp hơn mình.\nCách nghĩ: khi người Việt cũng xưng hoàng đế và có tên nước riêng, điều đó cho thấy ta tự coi mình thế nào so với phương Bắc?\nTự kiểm tra: đặt tên nước riêng thì không thể là “một phần của phương Bắc” – loại."
@@ -1119,10 +1144,10 @@
      "id": "t3-q17",
      "q": "Vì sao Triệu Quang Phục chọn đầm Dạ Trạch làm căn cứ kháng chiến?",
      "options": [
-      "Vì đầm lầy rộng, lau sậy um tùm, thuận lợi để đánh du kích, quân giặc khó tiến vào",
-      "Vì ở đó có nhiều thành luỹ kiên cố bằng đá",
-      "Vì đó là nơi buôn bán sầm uất",
-      "Vì quân Lương không biết đường đến đó"
+      "Vì đầm lầy, lau sậy rậm rạp, hợp với lối đánh du kích",
+      "Vì ở đó có nhiều thành luỹ kiên cố xây bằng đá",
+      "Vì đó là nơi buôn bán sầm uất, dễ mua lương thực",
+      "Vì ở đó có sẵn kho vũ khí lớn của nhà Lương"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lợi thế của căn cứ đầm Dạ Trạch.\nDấu hiệu nhận biết: “đầm” là vùng nước lầy rộng, cây cỏ rậm rạp; “du kích” là đánh nhỏ, bất ngờ rồi rút.\nCách nghĩ: quân Lương đông và mạnh, quen đánh trên đất khô. Vào vùng đầm lầy, họ sẽ gặp khó khăn gì? Nghĩa quân quen địa hình được lợi gì?\nTự kiểm tra: một đầm lầy hoang vắng không thể là nơi “buôn bán sầm uất” – loại."
@@ -1169,10 +1194,10 @@
      "id": "t3-q21",
      "q": "Nguyên nhân trực tiếp khiến nhân dân Hoan Châu theo Mai Thúc Loan khởi nghĩa là gì?",
      "options": [
-      "Nhà Đường bắt dân đi học chữ Phạn",
+      "Nhà Đường bắt dân Hoan Châu đi học chữ Phạn",
       "Nhân dân muốn sang buôn bán với nhà Đường",
-      "Dân phu phải gánh sản vật đi cống nạp cho nhà Đường rất cực khổ",
-      "Quân Chăm-pa đánh vào Hoan Châu"
+      "Dân phu phải gánh sản vật đi cống nạp rất cực khổ",
+      "Quân Chăm-pa kéo đến đánh chiếm Hoan Châu"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do trước mắt làm bùng nổ khởi nghĩa.\nDấu hiệu nhận biết: nhớ chính sách bóc lột về kinh tế: tô thuế, lao dịch, cống nạp.\nCách nghĩ: Mai Thúc Loan kêu gọi những người đang phải làm việc nặng nhọc gì cho kẻ đô hộ? Họ bất bình vì điều gì?\nTự kiểm tra: Mai Thúc Loan còn liên kết với Chăm-pa – nên Chăm-pa không phải nguyên nhân gây khởi nghĩa, loại."
@@ -1244,9 +1269,9 @@
      "id": "t3-q27",
      "q": "Vì sao nói các cuộc khởi nghĩa trước thế kỉ X tuy phần lớn thất bại nhưng vẫn có ý nghĩa to lớn?",
      "options": [
-      "Vì sau mỗi cuộc khởi nghĩa, nhà Hán đều trả lại độc lập",
-      "Vì các cuộc khởi nghĩa giúp người Việt sang chiếm đất phương Bắc",
-      "Vì thể hiện tinh thần yêu nước, ý chí giành độc lập bền bỉ, chuẩn bị cho thắng lợi năm 938",
+      "Vì sau mỗi cuộc khởi nghĩa, phương Bắc đều trả lại độc lập",
+      "Vì giúp người Việt sang chiếm được đất phương Bắc",
+      "Vì nuôi dưỡng ý chí độc lập, chuẩn bị cho thắng lợi 938",
       "Vì các cuộc khởi nghĩa giúp chính quyền đô hộ mạnh lên"
      ],
      "answer": 2,
@@ -1276,6 +1301,31 @@
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Khoảng cách từ năm 542 đến năm 2026.\nDấu hiệu nhận biết: cả hai năm đều thuộc Công nguyên.\nCách nghĩ: lấy năm sau trừ năm trước. Con đặt tính dọc, trừ cẩn thận từng hàng, nhớ phần mượn.\nTự kiểm tra: phép cộng 2026 + 542 chỉ dùng khi có một năm TCN – loại kết quả của phép cộng."
+    }
+   ],
+   "videos": [
+    {
+     "id": "Rw_X9CIlzmw",
+     "title": "Bài 16. Các cuộc khởi nghĩa tiêu biểu giành độc lập trước thế kỉ X (P1) - Lịch sử 6 - [OLM]",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "ZaZdVCuTdbA",
+     "title": "HAI BÀ TRƯNG PHẤT CỜ KHỞI NGHĨA | NỮ NHÂN NƯỚC VIỆT  - PHIM HOẠT HÌNH LỊCH SỬ VIỆT NAM HAY NHẤT",
+     "channel": "Vietnamese Culture",
+     "note": "Phim hoạt hình lịch sử"
+    },
+    {
+     "id": "FC5Rf5daGz0",
+     "title": "Khởi Nghĩa Hai Bà Trưng |  Tóm tắt nhanh lịch sử Việt Nam - Kênh tóm tắt lịch sử EZ Sử !",
+     "channel": "EZ Sử",
+     "note": "Tóm tắt bằng bản đồ"
+    },
+    {
+     "id": "rXhquyRxX5Q",
+     "title": "SỰ TÍCH BÀ TRIỆU - PHIM HOẠT HÌNH LỊCH SỬ VIỆT NAM - MIỀN CỔ TÍCH",
+     "channel": "Miền Cổ Tích",
+     "note": "Phim hoạt hình lịch sử"
     }
    ]
   },
@@ -1355,9 +1405,9 @@
      "id": "t4-q2",
      "q": "Phong tục nào sau đây được người Việt giữ gìn trong thời Bắc thuộc?",
      "options": [
-      "Ướp xác người chết",
+      "Ướp xác người chết rồi đặt trong lăng mộ",
       "Nhuộm răng, ăn trầu, làm bánh chưng, bánh giầy",
-      "Xây kim tự tháp",
+      "Xây kim tự tháp làm lăng mộ cho vua",
       "Hoả táng rồi thả tro xuống biển"
      ],
      "answer": 1,
@@ -1368,10 +1418,10 @@
      "id": "t4-q3",
      "q": "Vì sao làng xã được xem là nơi giữ gìn văn hoá Việt trong thời Bắc thuộc?",
      "options": [
-      "Vì quan lại người Hán sống tập trung ở làng",
-      "Vì ở làng mọi người đều nói tiếng Hán",
-      "Vì chính quyền đô hộ khó với tới tận làng, người dân vẫn sống theo nếp cũ",
-      "Vì làng xã là nơi xây thành luỹ của kẻ đô hộ"
+      "Vì quan lại người Hán sống tập trung ở các làng",
+      "Vì ở làng mọi người đều chuyển sang nói tiếng Hán",
+      "Vì kẻ đô hộ khó với tới làng, dân vẫn sống nếp cũ",
+      "Vì làng xã là nơi kẻ đô hộ xây thành luỹ"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Vai trò của làng trong việc giữ văn hoá.\nDấu hiệu nhận biết: kẻ đô hộ chủ yếu ở các thành, trị sở lớn.\nCách nghĩ: ở làng, ai sống với ai, theo phong tục nào? Quan lại người Hán có ở sát bên từng gia đình không?\nTự kiểm tra: nếu ở làng mọi người đều nói tiếng Hán thì làng đã không giữ được văn hoá Việt – loại."
@@ -1393,9 +1443,9 @@
      "id": "t4-q5",
      "q": "Việc người Việt tiếp thu Phật giáo, Nho giáo nhưng hoà vào tín ngưỡng dân gian của mình cho thấy điều gì?",
      "options": [
-      "Người Việt bỏ hết tín ngưỡng cũ",
-      "Người Việt tiếp thu có chọn lọc, làm phong phú thêm văn hoá dân tộc",
-      "Người Việt bị đồng hoá hoàn toàn",
+      "Người Việt bỏ hết tín ngưỡng cũ của mình",
+      "Người Việt chọn lọc cái mới, làm giàu văn hoá mình",
+      "Người Việt đã bị đồng hoá hoàn toàn",
       "Người Việt không muốn học hỏi gì từ bên ngoài"
      ],
      "answer": 1,
@@ -1405,10 +1455,10 @@
      "id": "t4-q6",
      "q": "Kĩ thuật nào người Việt học thêm được trong thời Bắc thuộc?",
      "options": [
-      "Đúc trống đồng",
-      "Trồng lúa nước",
+      "Đúc trống, thạp đồng",
+      "Trồng lúa nước, đắp đê",
       "Làm giấy, làm thuỷ tinh",
-      "Làm nhà sàn"
+      "Làm nhà sàn bằng tre"
      ],
      "answer": 2,
      "recall": true,
@@ -1444,10 +1494,10 @@
      "id": "t4-q9",
      "q": "Việc nào sau đây thuộc cuộc cải cách của Khúc Hạo?",
      "options": [
-      "Bắt dân cống nạp ngà voi, sừng tê",
-      "Cử người Việt cai quản đến tận xã, định lại mức thuế, bãi bỏ lao dịch nặng nề",
-      "Mời quan lại người Hán sang cai trị",
-      "Cắm cọc trên sông Bạch Đằng"
+      "Bắt dân cống nạp ngà voi, sừng tê cho nhà Đường",
+      "Cử người Việt cai quản đến xã, giảm nhẹ thuế, lao dịch",
+      "Mời quan lại người Hán sang giúp việc cai trị",
+      "Cho cắm cọc gỗ trên sông Bạch Đằng"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nội dung cải cách của Khúc Hạo.\nDấu hiệu nhận biết: cải cách nhằm xây dựng chính quyền tự chủ của người Việt và làm cho dân yên vui.\nCách nghĩ: với từng lựa chọn, con tự hỏi: việc này giúp người Việt tự quản lí đất nước và làm dân đỡ khổ, hay ngược lại?\nTự kiểm tra: cắm cọc trên sông Bạch Đằng là việc của Ngô Quyền năm 938 – loại."
@@ -1456,10 +1506,10 @@
      "id": "t4-q10",
      "q": "Ý nghĩa của việc họ Khúc giành quyền tự chủ đầu thế kỉ X là gì?",
      "options": [
-      "Mở đầu thời Bắc thuộc",
-      "Đánh tan hoàn toàn quân Nam Hán",
-      "Chấm dứt về cơ bản ách đô hộ, tạo tiền đề cho nền độc lập hoàn toàn",
-      "Lập ra nước Vạn Xuân"
+      "Mở đầu thời kì Bắc thuộc của nước ta",
+      "Đánh tan hoàn toàn quân xâm lược Nam Hán",
+      "Cơ bản chấm dứt ách đô hộ, mở đường cho độc lập",
+      "Lập ra nước Vạn Xuân, xưng hoàng đế"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ý nghĩa sự kiện năm 905.\nDấu hiệu nhận biết: người Việt tự nắm chính quyền, nhưng trên danh nghĩa vẫn xưng Tiết độ sứ – một chức quan của nhà Đường.\nCách nghĩ: đây đã là độc lập hoàn toàn chưa? Nếu chưa, nó đã làm được điều gì quan trọng và mở đường cho sự kiện nào sau đó?\nTự kiểm tra: nước Vạn Xuân do Lý Bí lập từ năm 544 – loại."
@@ -1481,9 +1531,9 @@
      "id": "t4-q12",
      "q": "Vì sao quân Nam Hán có cớ sang xâm lược nước ta lần thứ hai (năm 938)?",
      "options": [
-      "Vì Kiều Công Tiễn giết Dương Đình Nghệ rồi sai người sang cầu cứu nhà Nam Hán",
-      "Vì Ngô Quyền sang đánh Nam Hán trước",
-      "Vì nhân dân ta mời quân Nam Hán sang",
+      "Vì Kiều Công Tiễn giết Dương Đình Nghệ, cầu cứu Nam Hán",
+      "Vì Ngô Quyền đem quân sang đánh Nam Hán trước",
+      "Vì nhân dân ta sai người sang mời quân Nam Hán",
       "Vì Khúc Hạo từ chối nộp cống cho nhà Đường"
      ],
      "answer": 0,
@@ -1519,10 +1569,10 @@
      "id": "t4-q15",
      "q": "Trong trận Bạch Đằng, Ngô Quyền cho cắm cọc ở đâu?",
      "options": [
-      "Trên các ngọn núi quanh sông",
+      "Trên các ngọn núi đá ở hai bên bờ sông",
       "Ở lòng sông Bạch Đằng, nơi gần cửa biển",
-      "Xung quanh thành Cổ Loa",
-      "Trên bãi biển xa cửa sông"
+      "Xung quanh các vòng thành Cổ Loa",
+      "Trên bãi cát ngoài biển, xa cửa sông"
      ],
      "answer": 1,
      "recall": true,
@@ -1532,10 +1582,10 @@
      "id": "t4-q16",
      "q": "Vì sao Ngô Quyền cho nhử quân Nam Hán vào sông Bạch Đằng lúc nước triều đang lên?",
      "options": [
-      "Để thuyền giặc đi qua bãi cọc mà không biết vì cọc bị nước che khuất",
-      "Để quân ta dễ bơi qua sông",
-      "Để thuyền giặc mắc cạn ngay lập tức",
-      "Vì nước lên thì quân ta mới nấu ăn được"
+      "Để thuyền giặc đi qua bãi cọc mà không biết có cọc",
+      "Để quân ta dễ dàng bơi qua sông đánh giặc",
+      "Để thuyền giặc mắc cạn ngay khi vừa vào sông",
+      "Vì nước lên thì quân ta mới chở được lương thực"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do chọn thời điểm nước triều lên để nhử địch.\nDấu hiệu nhận biết: khi nước triều lên, mặt sông dâng cao; khi triều rút, mặt nước hạ xuống.\nCách nghĩ: nước dâng cao thì những cây cọc dưới lòng sông có nhìn thấy được không? Thuyền giặc có đi qua được dễ dàng không?\nTự kiểm tra: nước lên thì thuyền nổi cao, không thể mắc cạn – loại."
@@ -1544,10 +1594,10 @@
      "id": "t4-q17",
      "q": "Khi nước triều rút, điều gì xảy ra với thuyền quân Nam Hán?",
      "options": [
-      "Thuyền giặc trôi ra biển an toàn",
-      "Thuyền giặc tiến được sâu vào đất liền",
-      "Thuyền giặc quay đầu chạy, va vào cọc nhọn, vỡ và đắm rất nhiều",
-      "Thuyền giặc được nước nâng lên cao hơn"
+      "Thuyền giặc trôi ra biển an toàn, không bị hại",
+      "Thuyền giặc tiến được sâu vào trong đất liền",
+      "Thuyền giặc tháo chạy, va vào cọc, vỡ và đắm",
+      "Thuyền giặc được nước nâng lên cao hơn trước"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Diễn biến khi nước triều xuống.\nDấu hiệu nhận biết: nước rút thì mặt sông hạ thấp, đầu cọc nhô gần mặt nước.\nCách nghĩ: lúc ấy quân ta đổ ra đánh, giặc phải tháo chạy ra phía biển. Trên đường chạy có gì đang chờ chúng?\nTự kiểm tra: nước rút thì mặt nước thấp xuống chứ không nâng thuyền lên – loại."
@@ -1568,10 +1618,10 @@
      "id": "t4-q19",
      "q": "Chiến thắng Bạch Đằng năm 938 có ý nghĩa gì?",
      "options": [
-      "Mở đầu thời Bắc thuộc",
-      "Giúp nhà Đường chiếm lại nước ta",
-      "Lập ra nước Văn Lang",
-      "Chấm dứt hơn một nghìn năm Bắc thuộc, mở ra thời kì độc lập lâu dài"
+      "Mở đầu thời kì Bắc thuộc của nước ta",
+      "Giúp nhà Đường chiếm lại quyền cai trị nước ta",
+      "Lập ra nước Văn Lang, nhà nước đầu tiên",
+      "Chấm dứt thời Bắc thuộc, mở ra thời kì độc lập lâu dài"
      ],
      "answer": 3,
      "recall": true,
@@ -1642,10 +1692,10 @@
      "id": "t4-q25",
      "q": "Bài học nào rút ra từ cách đánh giặc của Ngô Quyền trên sông Bạch Đằng?",
      "options": [
-      "Chỉ cần có quân đông hơn địch là thắng",
-      "Biết lợi dụng địa hình và quy luật tự nhiên để lấy yếu đánh mạnh",
-      "Nên chờ giặc tự rút về nước",
-      "Nên cầu cứu nước ngoài giúp đỡ"
+      "Chỉ cần có quân đông hơn địch là chắc chắn thắng",
+      "Biết dựa vào địa hình, thiên nhiên để lấy yếu đánh mạnh",
+      "Nên chờ đợi để giặc tự rút quân về nước",
+      "Nên cầu cứu nước ngoài sang giúp đỡ"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Điểm tài giỏi trong cách đánh của Ngô Quyền.\nDấu hiệu nhận biết: Ngô Quyền dùng bãi cọc, chọn đúng giờ nước lên, nước rút.\nCách nghĩ: quân Nam Hán có thuyền to, quân đông. Ngô Quyền đã thắng nhờ sức mạnh hay nhờ mưu kế? Mưu kế ấy dựa vào điều gì của thiên nhiên?\nTự kiểm tra: cầu cứu nước ngoài là việc làm của kẻ phản bội Kiều Công Tiễn – loại."
@@ -1667,9 +1717,9 @@
      "q": "Vì sao sau hơn một nghìn năm Bắc thuộc, người Việt vẫn không bị đồng hoá?",
      "options": [
       "Vì kẻ đô hộ không hề muốn đồng hoá người Việt",
-      "Vì người Việt có ý thức giữ gìn tiếng nói, phong tục, đồng thời tiếp thu có chọn lọc văn hoá bên ngoài",
-      "Vì người Việt không học chữ Hán",
-      "Vì thời Bắc thuộc rất ngắn"
+      "Vì người Việt giữ tiếng nói, phong tục, chọn lọc cái mới",
+      "Vì người Việt hoàn toàn không học chữ Hán",
+      "Vì thời Bắc thuộc chỉ kéo dài rất ngắn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nguyên nhân người Việt giữ được bản sắc.\nDấu hiệu nhận biết: nhớ hai ý chính của Bài 17: bảo tồn và tiếp thu có chọn lọc.\nCách nghĩ: người Việt đã giữ những gì của mình? Với cái của người khác, họ học như thế nào?\nTự kiểm tra: thời Bắc thuộc kéo dài hơn một nghìn năm – lựa chọn nói “rất ngắn” là sai."
@@ -1680,11 +1730,35 @@
      "options": [
       "Chính sự khoan dung, giản dị, nhân dân được yên vui",
       "Thuế má nặng nề, dân phải lao dịch nhiều",
-      "Chính quyền chỉ lo xây thành luỹ",
-      "Nhân dân phải học chữ Hán bắt buộc"
+      "Chính quyền chỉ lo xây thành luỹ, đồn trú",
+      "Nhân dân bắt buộc phải học chữ Hán"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Nghĩa của lời khen dành cho Khúc Hạo.\nDấu hiệu nhận biết: “an” là yên, “lạc” là vui; “khoan” là rộng lượng, “giản” là đơn giản.\nCách nghĩ: ghép nghĩa bốn chữ lại: cách cai trị ấy làm cho dân sống thế nào?\nTự kiểm tra: thuế nặng, lao dịch nhiều thì dân không thể “an, lạc” – loại."
+     "hint": "Đề hỏi gì? Nghĩa của lời khen dành cho Khúc Hạo.\nDấu hiệu nhận biết: đây là lời KHEN, nên phải mô tả một cách cai trị tốt cho dân.\nCách nghĩ: con nghĩ đến những từ quen có các chữ ấy: “bình an”, “lạc quan”, “khoan dung”, “đơn giản”. Cách cai trị như vậy làm cho dân sống thế nào?\nTự kiểm tra: thuế nặng, lao dịch nhiều thì dân không thể “an, lạc” – loại."
+    }
+   ],
+   "videos": [
+    {
+     "id": "ZWHBTt-qrC0",
+     "title": "Bài 17. Bước ngoặt lịch sử đầu thế kỉ X (Phần 1) - Sử 6 -  [OLM.VN]",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "KSSCE5YTFSA",
+     "title": "Tóm Tắt Thời Kỳ TỰ CHỦ (905 - 938): KHÚC THỪA DỤ, DƯƠNG ĐÌNH NGHỆ [Lịch sử Việt Nam P11]",
+     "channel": "Dòng Chảy Sử Việt",
+     "note": "Tóm tắt thời kỳ tự chủ 905–938"
+    },
+    {
+     "id": "7dxxr-X4Hvo",
+     "title": "Bài 17. Bước ngoặt lịch sử đầu thế kỉ X (Phần 3) - Sử 6 - [OLM.VN]",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "cPEcXv8qJBc",
+     "title": "Chiến Thắng Bạch Đằng - Phim  Hoạt Hình Lịch Sử Việt Nam Hay Nhất 2018",
+     "channel": "Phim Hoạt Hình Việt Nam",
+     "note": "Phim hoạt hình lịch sử"
     }
    ]
   },
@@ -1829,22 +1903,22 @@
      "id": "t5-q7",
      "q": "Vì sao cư dân Chăm-pa phát triển mạnh nghề biển và buôn bán đường biển?",
      "options": [
-      "Vì Chăm-pa nằm sâu trong lục địa",
+      "Vì Chăm-pa nằm sâu trong lục địa, xa biển",
       "Vì Chăm-pa có nhiều thảo nguyên rộng lớn",
-      "Vì Chăm-pa không có đất để trồng trọt",
-      "Vì lãnh thổ giáp biển, có nhiều vũng vịnh, nằm trên đường biển giao thương"
+      "Vì Chăm-pa hoàn toàn không có đất trồng trọt",
+      "Vì bờ biển dài, nhiều vũng vịnh, gần đường buôn"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Điều kiện giúp người Chăm giỏi nghề biển.\nDấu hiệu nhận biết: Chăm-pa là dải đất dài ven biển miền Trung.\nCách nghĩ: nhìn bản đồ miền Trung, con thấy bờ biển dài hay ngắn? Các con thuyền buôn đi giữa Ấn Độ và Trung Quốc có đi ngang qua đây không?\nTự kiểm tra: người Chăm vẫn trồng lúa nước, làm ruộng bậc thang – nên “không có đất để trồng trọt” là sai."
+     "hint": "Đề hỏi gì? Điều kiện giúp người Chăm giỏi nghề biển.\nDấu hiệu nhận biết: Chăm-pa là dải đất dài ven biển miền Trung.\nCách nghĩ: nhìn bản đồ miền Trung, con thấy bờ biển dài hay ngắn? Các con thuyền buôn đi giữa Ấn Độ và Trung Quốc có đi ngang qua đây không?\nTự kiểm tra: người Chăm vẫn trồng lúa nước, làm ruộng bậc thang – nên lựa chọn nói “không có đất trồng trọt” là sai."
     },
     {
      "id": "t5-q8",
      "q": "Để làm nông nghiệp trên vùng đất hẹp, nhiều đồi, người Chăm đã biết:",
      "options": [
-      "Chăn nuôi ngựa trên thảo nguyên",
-      "Làm ruộng bậc thang và dùng guồng nước tưới ruộng",
-      "Trồng lúa mì và nho",
-      "Dùng máy bơm điện để lấy nước"
+      "Chăn nuôi ngựa trên các thảo nguyên rộng",
+      "Làm ruộng bậc thang, dùng guồng nước tưới ruộng",
+      "Trồng lúa mì và nho trên sườn đồi",
+      "Dùng máy bơm điện để đưa nước lên ruộng"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Kĩ thuật nông nghiệp của người Chăm.\nDấu hiệu nhận biết: đất miền Trung hẹp, dốc, sông ngắn.\nCách nghĩ: muốn trồng lúa trên sườn đồi thì phải làm ruộng hình gì để giữ nước? Muốn đưa nước từ sông lên ruộng cao thì cần dụng cụ gì?\nTự kiểm tra: máy bơm điện là máy móc hiện đại, thời cổ chưa có – loại."
@@ -1879,10 +1953,10 @@
      "id": "t5-q11",
      "q": "Công trình kiến trúc tiêu biểu nhất của người Chăm, được công nhận là di sản văn hoá thế giới, là:",
      "options": [
-      "Thành Cổ Loa",
+      "Thành Cổ Loa (Hà Nội)",
       "Khu đền tháp Mỹ Sơn (Quảng Nam)",
-      "Kim tự tháp Kê-ốp",
-      "Đền Ăng-co Vát"
+      "Kim tự tháp Kê-ốp (Ai Cập)",
+      "Đền Ăng-co Vát (Cam-pu-chia)"
      ],
      "answer": 1,
      "recall": true,
@@ -1892,10 +1966,10 @@
      "id": "t5-q12",
      "q": "Tục lệ mai táng đặc trưng của người Chăm là:",
      "options": [
-      "Ướp xác rồi đặt trong kim tự tháp",
-      "Chôn người chết trong thạp đồng",
-      "Hoả táng rồi bỏ tro vào bình (vò) thả xuống sông, biển",
-      "Chôn người chết dưới nền nhà sàn"
+      "Ướp xác rồi đặt trong kim tự tháp lớn",
+      "Chôn người chết trong thạp đồng có nắp đậy",
+      "Hoả táng, bỏ tro vào vò thả xuống sông, biển",
+      "Chôn người chết dưới nền nhà sàn của mình"
      ],
      "answer": 2,
      "recall": true,
@@ -1919,9 +1993,9 @@
      "q": "Người Chăm khai thác những lâm sản quý nào để buôn bán?",
      "options": [
       "Trầm hương, ngà voi, sừng tê, quế",
-      "Than đá, dầu mỏ",
-      "Lúa mì, ô liu",
-      "Lông cừu, da hải cẩu"
+      "Than đá, dầu mỏ, khí đốt",
+      "Lúa mì, ô liu, nho",
+      "Lông cừu, da hải cẩu, cá tuyết"
      ],
      "answer": 0,
      "recall": true,
@@ -1957,9 +2031,9 @@
      "id": "t5-q17",
      "q": "Lãnh thổ chủ yếu của Phù Nam thuộc vùng nào của nước ta ngày nay?",
      "options": [
-      "Bắc Bộ",
-      "Bắc Trung Bộ",
-      "Tây Nguyên",
+      "Bắc Bộ (đồng bằng sông Hồng)",
+      "Bắc Trung Bộ (Thanh Hoá – Huế)",
+      "Tây Nguyên (các cao nguyên)",
       "Nam Bộ (đồng bằng sông Cửu Long)"
      ],
      "answer": 3,
@@ -2033,9 +2107,9 @@
      "id": "t5-q23",
      "q": "Ở di chỉ Óc Eo, các nhà khảo cổ tìm thấy đồ trang sức Ấn Độ và nhiều hiện vật nước ngoài khác. Điều đó cho thấy:",
      "options": [
-      "Phù Nam không có thợ thủ công",
+      "Phù Nam không có thợ thủ công nào",
       "Phù Nam là một phần lãnh thổ của Ấn Độ",
-      "Phù Nam có quan hệ giao lưu, buôn bán với nhiều nước",
+      "Phù Nam giao lưu, buôn bán với nhiều nước",
       "Người Phù Nam chưa biết làm đồ trang sức"
      ],
      "answer": 2,
@@ -2046,9 +2120,9 @@
      "q": "Điểm giống nhau giữa văn hoá Chăm-pa và văn hoá Phù Nam là:",
      "options": [
       "Đều chịu ảnh hưởng mạnh của văn hoá Ấn Độ",
-      "Đều dùng chữ Hán làm chữ viết chính",
-      "Đều có tục ướp xác",
-      "Đều theo Nho giáo"
+      "Đều dùng chữ Hán làm chữ viết chính thức",
+      "Đều có tục ướp xác người chết",
+      "Đều lấy Nho giáo làm tư tưởng chính"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nét chung về văn hoá của hai vương quốc phía nam.\nDấu hiệu nhận biết: cả hai cùng theo Ấn Độ giáo, Phật giáo; người Chăm dùng chữ từ chữ Phạn.\nCách nghĩ: những tôn giáo và chữ viết ấy đến từ nền văn minh nào?\nTự kiểm tra: chữ Hán là chữ của Trung Quốc, ảnh hưởng ở phía bắc nước ta, không phải chữ của người Chăm – loại."
@@ -2093,10 +2167,10 @@
      "id": "t5-q28",
      "q": "Vì sao các đền tháp Chăm và tượng Phật Phù Nam có giá trị lớn với lịch sử Việt Nam hôm nay?",
      "options": [
-      "Vì chúng được xây dựng trong năm 2000",
-      "Vì chúng là bằng chứng về các nền văn hoá cổ đặc sắc trên đất nước ta, góp phần làm phong phú văn hoá Việt Nam",
-      "Vì chúng do người Hán mang sang",
-      "Vì chúng không còn tồn tại"
+      "Vì chúng mới được xây dựng vào năm 2000",
+      "Vì là bằng chứng về văn hoá cổ trên đất nước ta",
+      "Vì chúng do người Hán mang sang nước ta",
+      "Vì chúng đã hoàn toàn không còn tồn tại"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Giá trị của di tích Chăm-pa, Phù Nam đối với chúng ta ngày nay.\nDấu hiệu nhận biết: đây là tư liệu hiện vật (nhớ Bài 2 HK1) do cư dân cổ để lại.\nCách nghĩ: các công trình ấy cho ta biết gì về người xưa? Chúng nằm trên lãnh thổ nước nào ngày nay, thuộc về kho tàng văn hoá của ai?\nTự kiểm tra: các đền tháp có từ hơn một nghìn năm trước – không thể xây năm 2000, loại."
@@ -2112,6 +2186,29 @@
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hoạt động hợp với đồng bằng phù sa nóng ẩm.\nDấu hiệu nhận biết: đồng bằng châu thổ sông Cửu Long, khí hậu nóng, mưa nhiều.\nCách nghĩ: ở đồng bằng sông Cửu Long ngày nay, cây lương thực chính là gì? Thời xưa cư dân Đông Nam Á cũng trồng cây ấy.\nTự kiểm tra: khí hậu nóng quanh năm thì không có băng tuyết – loại."
+    }
+   ],
+   "videos": [
+    {
+     "id": "kAdQ6unKTqc",
+     "title": "Bài 18. Vương quốc Chăm-pa (Phần 1) - Sử 6 -  [OLM.VN]",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "wnyYD337yQs",
+     "title": "Vương quốc Chăm pa từ thế kỉ II đến thế kỉ X",
+     "channel": "Lớp học Lịch Sử và Địa Lí cô Phạm Hà"
+    },
+    {
+     "id": "vsxDkPDLDbQ",
+     "title": "Bài 19. Vương quốc Phù Nam (Phần 1) - Sử 6 - [OLM.VN]",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "f6Q7VU3o3lc",
+     "title": "Vương quốc Phù Nam: Đế chế HÙNG MẠNH đầu tiên ở Đông Nam Á | Tóm Tắt Lịch Sử Việt Nam",
+     "channel": "Sử Lược - Tóm Tắt Lịch Sử",
+     "note": "Tóm tắt bằng bản đồ"
     }
    ]
   },
@@ -2292,10 +2389,10 @@
      "id": "t6-q10",
      "q": "Lớp ô-dôn có vai trò gì đối với sự sống trên Trái Đất?",
      "options": [
-      "Tạo ra mây và mưa cho mặt đất",
-      "Sinh ra gió Tín phong",
-      "Cung cấp khí oxy cho con người thở",
-      "Ngăn cản phần lớn tia bức xạ có hại của Mặt Trời"
+      "Tạo ra mây, mưa và sấm chớp cho mặt đất",
+      "Sinh ra các loại gió thổi thường xuyên",
+      "Cung cấp phần lớn khí oxy cho con người thở",
+      "Ngăn phần lớn tia bức xạ có hại từ Mặt Trời"
      ],
      "answer": 3,
      "recall": true,
@@ -2336,7 +2433,6 @@
       "Ở hai cực"
      ],
      "answer": 2,
-     "recall": true,
      "hint": "Đề hỏi gì? Nơi sinh ra khối khí nóng.\nDấu hiệu nhận biết: khối khí mang tính chất của nơi nó hình thành.\nCách nghĩ: nơi nào trên Trái Đất nhận nhiều ánh sáng và nhiệt của Mặt Trời nhất – gần xích đạo hay gần cực? Vùng đó có vĩ độ cao hay thấp?\nTự kiểm tra: hai cực quanh năm băng giá – không thể sinh ra khối khí nóng."
     },
     {
@@ -2349,7 +2445,6 @@
       "Hình thành ở vùng vĩ độ cao, nhiệt độ tương đối thấp"
      ],
      "answer": 3,
-     "recall": true,
      "hint": "Đề hỏi gì? Đặc điểm của khối khí lạnh.\nDấu hiệu nhận biết: khối khí nóng và khối khí lạnh được phân loại theo nhiệt độ.\nCách nghĩ: khối khí lạnh phải hình thành ở vùng lạnh. Vùng lạnh nằm gần cực hay gần xích đạo, vĩ độ cao hay thấp?\nTự kiểm tra: “độ ẩm lớn” là cách phân loại theo bề mặt (biển hay đất liền), không nói về nóng lạnh – loại."
     },
     {
@@ -2362,7 +2457,6 @@
       "Luôn lạnh giá"
      ],
      "answer": 0,
-     "recall": true,
      "hint": "Đề hỏi gì? Tính chất của khối khí hình thành trên biển, đại dương.\nDấu hiệu nhận biết: bên dưới khối khí này là mặt nước mênh mông.\nCách nghĩ: nước biển bốc hơi suốt ngày đêm thì không khí bên trên chứa nhiều hay ít hơi nước?\nTự kiểm tra: khối khí đại dương có thể hình thành ở cả vùng nóng lẫn vùng lạnh, nên “luôn lạnh giá” không đúng – loại."
     },
     {
@@ -2446,10 +2540,10 @@
      "id": "t6-q22",
      "q": "Các đai áp cao trên Trái Đất nằm ở đâu?",
      "options": [
-      "Ở xích đạo và khoảng vĩ độ 60°",
+      "Ở xích đạo và khoảng vĩ độ 60° hai bán cầu",
       "Ở khoảng vĩ độ 30° hai bán cầu và ở hai cực",
-      "Chỉ ở xích đạo",
-      "Ở khoảng vĩ độ 45° hai bán cầu"
+      "Ở khoảng vĩ độ 30° và 60° hai bán cầu",
+      "Ở khoảng vĩ độ 45° hai bán cầu và hai cực"
      ],
      "answer": 1,
      "recall": true,
@@ -2486,7 +2580,7 @@
      "options": [
       "Từ hai cực về khoảng vĩ độ 60°",
       "Từ khoảng vĩ độ 30° lên khoảng vĩ độ 60°",
-      "Từ các đai áp cao ở khoảng vĩ độ 30° về xích đạo",
+      "Từ khoảng vĩ độ 30° về xích đạo",
       "Từ xích đạo lên khoảng vĩ độ 30°"
      ],
      "answer": 2,
@@ -2497,10 +2591,10 @@
      "id": "t6-q26",
      "q": "Gió Tây ôn đới thổi từ đâu đến đâu?",
      "options": [
-      "Từ khoảng vĩ độ 30° lên khoảng vĩ độ 60°",
-      "Từ khoảng vĩ độ 30° về xích đạo",
-      "Từ hai cực về khoảng vĩ độ 60°",
-      "Từ khoảng vĩ độ 60° về xích đạo"
+      "Từ vĩ độ 30° lên vĩ độ 60°",
+      "Từ vĩ độ 30° về xích đạo",
+      "Từ hai cực về vĩ độ 60°",
+      "Từ vĩ độ 60° về xích đạo"
      ],
      "answer": 0,
      "recall": true,
@@ -2554,6 +2648,29 @@
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Loại gió thổi thường xuyên ở khoảng vĩ độ 45°B.\nDấu hiệu nhận biết: 45°B nằm giữa 30°B và 60°B.\nCách nghĩ: mỗi loại gió chính hoạt động trong một khoảng vĩ độ. Khoảng từ 30° đến 60° là phạm vi của loại gió nào?\nTự kiểm tra: gió Tín phong chỉ thổi từ 30° về xích đạo, không lên tới 45°B – loại."
+    }
+   ],
+   "videos": [
+    {
+     "id": "UqcGJ3cWoro",
+     "title": "Khám Phá Các Tầng Khí Quyển | Phim Hoạt Hình Mới 2020 | Hoạt Hình Khoa Học Hay Nhất",
+     "channel": "Hoạt Hình Khám Phá Khoa Học Cùng Dr.Binocs",
+     "note": "Hoạt hình khoa học"
+    },
+    {
+     "id": "QzLH1jJPn5s",
+     "title": "Bài 13. Khí quyển của Trái Đất. Các khối khí. Khí áp và gió (phần 1) - Địa lí 6 [OLM.VN]",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "rylXO_7Li1c",
+     "title": "Khí áp và gió - Địa lí 6 | Hoc10",
+     "channel": "Học 1 biết 10"
+    },
+    {
+     "id": "qa1Nxt16AM0",
+     "title": "Bài 13. Khí quyển của Trái Đất. Các khối khí. Khí áp và gió (phần 2) - Địa Lí 6 [OLM.VN]",
+     "channel": "Học trực tuyến OLM"
     }
    ]
   },
@@ -2633,10 +2750,10 @@
      "id": "t7-q2",
      "q": "Vì sao khi đo nhiệt độ không khí, người ta phải đặt nhiệt kế trong bóng râm?",
      "options": [
-      "Để nhiệt kế không bị mưa làm ướt",
-      "Để dễ đọc số hơn",
-      "Để nhiệt kế không bị ánh nắng chiếu trực tiếp làm sai kết quả",
-      "Để nhiệt kế không bị gió thổi bay"
+      "Để nhiệt kế không bị nước mưa làm ướt, hỏng",
+      "Để người đo dễ đọc con số trên nhiệt kế hơn",
+      "Để ánh nắng chiếu thẳng không làm sai kết quả",
+      "Để nhiệt kế không bị gió mạnh thổi bay đi"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do đặt nhiệt kế trong bóng râm.\nDấu hiệu nhận biết: ta muốn đo nhiệt độ của không khí, không phải đo độ nóng của vật bị nắng chiếu.\nCách nghĩ: một cái ghế để ngoài nắng sờ vào thấy nóng hơn hẳn không khí xung quanh. Nếu nhiệt kế để ngoài nắng thì con số đo được sẽ ra sao?\nTự kiểm tra: dễ đọc số không liên quan đến nắng hay râm – loại."
@@ -2645,10 +2762,10 @@
      "id": "t7-q3",
      "q": "Nhiệt độ trung bình ngày được tính như thế nào?",
      "options": [
-      "Lấy nhiệt độ lúc 12 giờ trưa",
-      "Lấy nhiệt độ cao nhất trừ nhiệt độ thấp nhất trong ngày",
-      "Lấy nhiệt độ cao nhất cộng nhiệt độ thấp nhất trong ngày",
-      "Cộng nhiệt độ các lần đo trong ngày rồi chia cho số lần đo"
+      "Lấy nhiệt độ đo được lúc 12 giờ trưa",
+      "Lấy nhiệt độ cao nhất trừ nhiệt độ thấp nhất",
+      "Lấy nhiệt độ cao nhất cộng nhiệt độ thấp nhất",
+      "Cộng nhiệt độ các lần đo rồi chia cho số lần đo"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách tính nhiệt độ trung bình ngày.\nDấu hiệu nhận biết: từ “trung bình” – giống cách tính điểm trung bình các bài kiểm tra.\nCách nghĩ: muốn tính điểm trung bình của 3 bài kiểm tra, con làm những phép tính nào? Nhiệt độ trung bình cũng làm tương tự.\nTự kiểm tra: “cao nhất trừ thấp nhất” là cách tính một đại lượng khác (biên độ nhiệt) – loại."
@@ -2681,10 +2798,10 @@
      "id": "t7-q6",
      "q": "Biên độ nhiệt là gì?",
      "options": [
-      "Nhiệt độ trung bình trong ngày",
-      "Tổng nhiệt độ các lần đo trong ngày",
-      "Nhiệt độ cao nhất trong năm",
-      "Hiệu số giữa nhiệt độ cao nhất và nhiệt độ thấp nhất"
+      "Nhiệt độ trung bình của các lần đo trong ngày",
+      "Tổng nhiệt độ của các lần đo trong ngày",
+      "Nhiệt độ cao nhất đo được trong cả năm",
+      "Hiệu giữa nhiệt độ cao nhất và thấp nhất"
      ],
      "answer": 3,
      "recall": true,
@@ -2742,10 +2859,10 @@
      "id": "t7-q11",
      "q": "Vì sao vùng vĩ độ thấp có nhiệt độ không khí cao hơn vùng vĩ độ cao?",
      "options": [
-      "Vì vùng vĩ độ thấp có nhiều núi cao",
-      "Vì vùng vĩ độ thấp có góc chiếu tia sáng Mặt Trời lớn, nhận nhiều nhiệt",
-      "Vì vùng vĩ độ thấp ở xa Mặt Trời hơn",
-      "Vì vùng vĩ độ thấp có ít mây"
+      "Vì vùng vĩ độ thấp có nhiều núi cao, đất đá nóng",
+      "Vì góc chiếu tia sáng Mặt Trời lớn, nhận nhiều nhiệt",
+      "Vì vùng vĩ độ thấp nằm xa Mặt Trời hơn vùng cực",
+      "Vì vùng vĩ độ thấp quanh năm có rất ít mây che"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nguyên nhân vùng gần xích đạo nóng hơn.\nDấu hiệu nhận biết: nhớ lại cách Mặt Trời chiếu sáng Trái Đất hình cầu (Bài 8).\nCách nghĩ: chiếu đèn pin thẳng xuống bàn và chiếu xiên: cách nào làm chỗ được chiếu nóng hơn? Ở xích đạo tia sáng chiếu gần thẳng hay xiên?\nTự kiểm tra: núi cao thì lại lạnh hơn, không làm nóng – loại."
@@ -2803,9 +2920,9 @@
      "id": "t7-q16",
      "q": "Vì sao về mùa hè, vùng ven biển thường mát hơn vùng nằm sâu trong đất liền?",
      "options": [
-      "Vì vùng ven biển ở gần cực hơn",
+      "Vì vùng ven biển nằm gần cực Bắc hơn",
       "Vì vùng ven biển không có ánh nắng Mặt Trời",
-      "Vì nước biển nóng lên chậm hơn đất liền nên điều hoà nhiệt độ",
+      "Vì nước biển nóng lên chậm, điều hoà nhiệt độ",
       "Vì vùng ven biển có địa hình cao hơn"
      ],
      "answer": 2,
@@ -2833,7 +2950,6 @@
       "Không khí chứa hơi nước"
      ],
      "answer": 3,
-     "recall": true,
      "hint": "Đề hỏi gì? Nguyên nhân làm không khí ẩm.\nDấu hiệu nhận biết: “ẩm” nghĩa là có nước, hơi ướt.\nCách nghĩ: trong các thành phần của không khí, thành phần nào liên quan đến nước?\nTự kiểm tra: bụi làm không khí bẩn, không làm không khí ẩm – loại."
     },
     {
@@ -2878,10 +2994,10 @@
      "id": "t7-q22",
      "q": "Hơi nước trong không khí ngưng tụ thành hạt nước khi nào?",
      "options": [
-      "Khi không khí đã bão hoà mà vẫn được cung cấp thêm hơi nước hoặc bị lạnh đi",
-      "Khi không khí bị nóng lên mạnh",
-      "Khi không khí chưa bão hoà và rất khô",
-      "Khi có gió thổi mạnh từ đất liền ra biển"
+      "Khi đã bão hoà mà vẫn thêm hơi nước, hoặc bị lạnh đi",
+      "Khi không khí bị nóng lên rất mạnh vào buổi trưa",
+      "Khi không khí chưa bão hoà và còn rất khô ráo",
+      "Khi có gió thổi mạnh từ đất liền ra ngoài biển"
      ],
      "answer": 0,
      "recall": true,
@@ -2891,10 +3007,10 @@
      "id": "t7-q23",
      "q": "Sáng sớm mùa đông, con thấy có những giọt nước đọng trên lá cây. Đó là hiện tượng gì?",
      "options": [
-      "Nước mưa đọng lại từ hôm trước",
-      "Hơi nước trong không khí bị lạnh đi về đêm và ngưng tụ thành sương",
-      "Cây tự tiết nước ra lá",
-      "Nước ngầm dâng lên mặt lá"
+      "Nước mưa từ hôm trước còn đọng lại trên lá",
+      "Hơi nước bị lạnh về đêm, ngưng tụ thành sương",
+      "Cây tự tiết nước từ thân ra ngoài lá",
+      "Nước ngầm dưới đất dâng lên mặt lá"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Giải thích hiện tượng giọt nước trên lá buổi sáng.\nDấu hiệu nhận biết: không có mưa, nhưng vẫn có nước xuất hiện sau một đêm lạnh.\nCách nghĩ: ban đêm nhiệt độ hạ xuống. Không khí lạnh đi thì hơi nước trong không khí sẽ ra sao? Giống mặt ngoài cốc nước đá bị đọng nước.\nTự kiểm tra: đề không nói có mưa, nên ý “nước mưa đọng lại” không có căn cứ – loại."
@@ -2903,10 +3019,10 @@
      "id": "t7-q24",
      "q": "Mây được hình thành như thế nào?",
      "options": [
-      "Do khói bụi từ nhà máy bay lên cao",
-      "Do khí nitơ tụ lại trên cao",
-      "Do hơi nước bốc lên cao, gặp lạnh ngưng tụ thành những hạt nước nhỏ tụ lại",
-      "Do gió thổi cát bụi từ hoang mạc lên"
+      "Do khói bụi từ các nhà máy bay lên cao tụ lại",
+      "Do khí nitơ tụ lại thành từng đám trên cao",
+      "Do hơi nước lên cao gặp lạnh, ngưng tụ thành hạt nhỏ",
+      "Do gió thổi cát bụi từ hoang mạc lên trời cao"
      ],
      "answer": 2,
      "recall": true,
@@ -2916,10 +3032,10 @@
      "id": "t7-q25",
      "q": "Mưa được hình thành khi nào?",
      "options": [
-      "Khi các hạt nước trong mây to dần, nặng dần và rơi xuống",
-      "Khi mây bị gió thổi tan",
-      "Khi trời có nắng to",
-      "Khi không khí trở nên rất khô"
+      "Khi hạt nước trong mây to, nặng dần rồi rơi xuống",
+      "Khi các đám mây bị gió mạnh thổi tan ra hết",
+      "Khi trời nắng to, không khí nóng lên nhanh",
+      "Khi không khí trở nên rất khô, ít hơi nước"
      ],
      "answer": 0,
      "recall": true,
@@ -2932,7 +3048,7 @@
       "Ẩm kế",
       "Khí áp kế",
       "Nhiệt kế",
-      "Vũ kế (thùng đo mưa)"
+      "Vũ kế"
      ],
      "answer": 3,
      "recall": true,
@@ -2954,10 +3070,10 @@
      "id": "t7-q28",
      "q": "Lượng mưa của một tháng được tính bằng cách nào?",
      "options": [
-      "Lấy lượng mưa của ngày mưa nhiều nhất",
+      "Lấy lượng mưa của ngày mưa nhiều nhất trong tháng",
       "Cộng lượng mưa của tất cả các ngày trong tháng",
-      "Lấy lượng mưa trung bình của một ngày",
-      "Cộng lượng mưa của 12 tháng"
+      "Lấy lượng mưa trung bình của một ngày bất kì",
+      "Cộng lượng mưa của cả 12 tháng trong năm"
      ],
      "answer": 1,
      "recall": true,
@@ -2986,7 +3102,19 @@
       "Mưa phùn"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Dạng nước rơi xuống khi trời rất lạnh.\nDấu hiệu nhận biết: dưới 0°C nước chuyển sang thể rắn (đóng băng).\nCách nghĩ: các hạt nước trong mây gặp nhiệt độ dưới 0°C sẽ đóng băng thành những tinh thể nhỏ. Rơi xuống, chúng phủ trắng mặt đất. Đó là gì?\nTự kiểm tra: sương mù là hơi nước ngưng tụ sát mặt đất, không rơi từ mây xuống – loại."
+     "hint": "Đề hỏi gì? Dạng nước rơi xuống khi trời rất lạnh.\nDấu hiệu nhận biết: dưới 0°C nước chuyển sang thể rắn (đóng băng).\nCách nghĩ: các hạt nước trong mây gặp nhiệt độ dưới 0°C sẽ đóng băng. Trong các lựa chọn, dạng nào là nước ở thể rắn, dạng nào là nước ở thể lỏng?\nTự kiểm tra: sương mù là hơi nước ngưng tụ sát mặt đất, không rơi từ mây xuống – loại."
+    }
+   ],
+   "videos": [
+    {
+     "id": "-jJhoU4xCNI",
+     "title": "Bài 14. Nhiệt độ và mưa. Thời tiết và khí hậu (phần 1) - Địa Lí 6 - Cánh diều [OLM.VN]",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "8O-MPKwJDZ8",
+     "title": "Bài 14. Nhiệt độ và mưa. Thời tiết và khí hậu (phần 2) - Địa Lí 6 - Cánh diều [OLM.VN]",
+     "channel": "Học trực tuyến OLM"
     }
    ]
   },
@@ -3057,9 +3185,9 @@
      "id": "t8-q2",
      "q": "Khí hậu là gì?",
      "options": [
-      "Tình hình nắng, mưa của một ngày",
-      "Nhiệt độ cao nhất trong năm",
-      "Sự lặp đi lặp lại của tình hình thời tiết ở một địa phương trong nhiều năm, trở thành quy luật",
+      "Tình hình nắng, mưa của một ngày cụ thể ở một nơi",
+      "Nhiệt độ cao nhất đo được trong một năm",
+      "Thời tiết lặp lại nhiều năm, trở thành quy luật",
       "Các hiện tượng xảy ra ở tầng bình lưu"
      ],
      "answer": 2,
@@ -3097,7 +3225,7 @@
       "Thời tiết chỉ có ở nước ta, khí hậu có ở mọi nơi",
       "Thời tiết đo bằng nhiệt kế, khí hậu đo bằng vũ kế",
       "Thời tiết có tính quy luật, khí hậu luôn thay đổi",
-      "Thời tiết diễn ra trong thời gian ngắn, hay thay đổi; khí hậu là quy luật trong thời gian dài"
+      "Thời tiết ngắn, hay thay đổi; khí hậu là quy luật lâu dài"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? So sánh thời tiết và khí hậu.\nDấu hiệu nhận biết: so sánh về độ dài thời gian và tính ổn định.\nCách nghĩ: dự báo thời tiết nói về mấy ngày? Khi nói khí hậu một nơi, người ta dựa vào bao nhiêu năm quan sát?\nTự kiểm tra: nơi nào trên Trái Đất cũng có thời tiết, nên ý “chỉ có ở nước ta” sai – loại."
@@ -3106,10 +3234,10 @@
      "id": "t8-q6",
      "q": "Yếu tố nào sau đây KHÔNG dùng để nói về thời tiết, khí hậu?",
      "options": [
-      "Nhiệt độ",
-      "Lượng mưa",
+      "Nhiệt độ không khí",
+      "Lượng mưa trong ngày",
       "Độ cao của ngọn núi",
-      "Gió"
+      "Hướng và tốc độ gió"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm yếu tố không thuộc thời tiết, khí hậu.\nDấu hiệu nhận biết: các yếu tố thời tiết là trạng thái của khí quyển, thay đổi theo ngày, theo mùa.\nCách nghĩ: con thử nghe bản tin dự báo thời tiết: người ta đọc những thông tin gì? Yếu tố nào không bao giờ có trong bản tin vì nó gần như không đổi?\nTự kiểm tra: “nhiệt độ” luôn được đọc trong bản tin thời tiết – loại."
@@ -3195,10 +3323,10 @@
      "id": "t8-q13",
      "q": "Đặc điểm nào sau đây là của đới ôn hoà (ôn đới)?",
      "options": [
-      "Nóng quanh năm, gió Tín phong",
-      "Lạnh giá quanh năm, gió Đông cực",
+      "Nóng quanh năm, có gió Tín phong thổi thường xuyên",
+      "Lạnh giá quanh năm, có gió Đông cực",
       "Nhiệt độ trung bình, các mùa rõ rệt, gió Tây ôn đới",
-      "Không có gió, không có mưa"
+      "Hầu như không có gió, không có mưa"
      ],
      "answer": 2,
      "recall": true,
@@ -3208,9 +3336,9 @@
      "id": "t8-q14",
      "q": "Đặc điểm nào sau đây là của đới lạnh (hàn đới)?",
      "options": [
-      "Lạnh giá quanh năm, gió Đông cực, lượng mưa dưới 500 mm",
-      "Nóng quanh năm, lượng mưa 1000–2000 mm",
-      "Bốn mùa rõ rệt, gió Tây ôn đới",
+      "Lạnh giá quanh năm, gió Đông cực, mưa dưới 500 mm",
+      "Nóng quanh năm, lượng mưa từ 1000–2000 mm",
+      "Bốn mùa rõ rệt, có gió Tây ôn đới thổi",
       "Nóng ẩm, rừng rậm xanh tốt quanh năm"
      ],
      "answer": 0,
@@ -3258,10 +3386,10 @@
      "id": "t8-q18",
      "q": "Hiện tượng nào sau đây là biểu hiện của biến đổi khí hậu?",
      "options": [
-      "Ngày và đêm luân phiên nhau",
+      "Ngày và đêm luân phiên nhau trên Trái Đất",
       "Động đất ở vùng tiếp xúc các mảng kiến tạo",
-      "Các mùa trong năm",
-      "Mực nước biển dâng cao, băng ở hai cực tan nhanh"
+      "Các mùa nối tiếp nhau trong năm",
+      "Mực nước biển dâng, băng ở hai cực tan nhanh"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm hiện tượng do khí hậu thay đổi gây ra.\nDấu hiệu nhận biết: biến đổi khí hậu làm Trái Đất nóng lên.\nCách nghĩ: khi Trái Đất nóng lên thì băng sẽ ra sao? Nước từ băng chảy ra biển làm mực nước biển thế nào?\nTự kiểm tra: động đất do vận động bên trong lòng Trái Đất (nội sinh), không do khí hậu – loại."
@@ -3270,9 +3398,9 @@
      "id": "t8-q19",
      "q": "Nguyên nhân chủ yếu gây ra biến đổi khí hậu hiện nay là:",
      "options": [
-      "Trái Đất tự quay quanh trục",
-      "Hoạt động của con người thải ra nhiều khí nhà kính",
-      "Mặt Trăng quay quanh Trái Đất",
+      "Trái Đất tự quay quanh trục mỗi ngày",
+      "Con người thải ra quá nhiều khí nhà kính",
+      "Mặt Trăng chuyển động quanh Trái Đất",
       "Núi lửa phun trào ở khắp nơi mỗi ngày"
      ],
      "answer": 1,
@@ -3320,9 +3448,9 @@
      "q": "Khi có tin bão sắp đổ bộ vào địa phương, gia đình con nên làm gì?",
      "options": [
       "Ra biển đánh cá để tranh thủ trước khi bão đến",
-      "Đi chơi ở bờ sông xem nước lên",
+      "Rủ nhau ra bờ sông xem nước lên cho vui",
       "Không quan tâm vì bão chỉ là thời tiết bình thường",
-      "Theo dõi bản tin, chằng chống nhà cửa và sơ tán theo hướng dẫn của chính quyền"
+      "Theo dõi tin bão, chằng chống nhà, sơ tán khi được yêu cầu"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách ứng phó an toàn khi có bão.\nDấu hiệu nhận biết: bão là thiên tai nguy hiểm, ngày càng mạnh hơn do biến đổi khí hậu.\nCách nghĩ: việc nào giúp bảo vệ tính mạng và nhà cửa? Việc nào đưa mình đến gần nơi nguy hiểm?\nTự kiểm tra: ra biển lúc sắp có bão rất nguy hiểm cho tính mạng – loại."
@@ -3411,6 +3539,24 @@
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tháng mưa ít nhất.\nDấu hiệu nhận biết: trên biểu đồ là cột thấp nhất; trong bảng là số nhỏ nhất.\nCách nghĩ: so sánh các số có hai chữ số: so hàng chục trước; nếu hai số cùng hàng chục thì so tiếp hàng đơn vị.\nTự kiểm tra: tháng 11 có 43 mm, hàng chục là 4 – lớn hơn nhiều tháng khác, loại."
+    }
+   ],
+   "videos": [
+    {
+     "id": "reukxDGg5eY",
+     "title": "Bài 15. Biến đổi khí hậu và ứng phó với biến đổi khí hậu - Địa Lí 6 - Cánh diều [OLM.VN]",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "AIkI_nPkZJ4",
+     "title": "Các vùng khí hậu | Nguyên nhân BIẾN ĐỔI KHÍ HẬU | Hoạt Hình Khoa Học Vui",
+     "channel": "Hoạt Hình Khám Phá Khoa Học Cùng Dr.Binocs",
+     "note": "Hoạt hình khoa học"
+    },
+    {
+     "id": "1ZwSTu3-0gM",
+     "title": "BÀI 17: BIẾN ĐỔI KHÍ HẬU LÀ GÌ ? | LỊCH SỬ & ĐỊA LÝ 6 - KẾT NỐI TRI THỨC",
+     "channel": "Luyện thi cùng cô Thu"
     }
    ]
   },
@@ -3566,13 +3712,13 @@
      "id": "t9-q8",
      "q": "Vì sao nói nguồn nước ngọt con người dễ sử dụng là rất ít?",
      "options": [
-      "Vì nước ngọt chiếm hơn một nửa lượng nước Trái Đất nhưng bị ô nhiễm hết",
-      "Vì nước ngọt chỉ có ở vùng cực",
-      "Vì phần lớn nước ngọt nằm ở dạng băng và nước ngầm, nước sông hồ chỉ chiếm phần rất nhỏ",
-      "Vì nước ngọt không tham gia vào vòng tuần hoàn"
+      "Vì nước ngọt rất nhiều nhưng đã bị ô nhiễm gần hết",
+      "Vì nước ngọt chỉ có ở vùng cực và trên núi cao",
+      "Vì phần lớn nước ngọt là băng và nước ngầm",
+      "Vì nước ngọt không tham gia vòng tuần hoàn"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Giải thích vì sao nước ngọt dùng được lại ít.\nDấu hiệu nhận biết: nhìn vào cách nước ngọt được chia thành băng, nước ngầm và nước mặt.\nCách nghĩ: băng ở cực và núi cao có dễ lấy không? Nước ngầm phải làm gì mới dùng được? Còn lại sông, hồ chiếm bao nhiêu?\nTự kiểm tra: nước ngọt chỉ khoảng 2,5% tổng lượng nước, nên ý nói “hơn một nửa” là sai."
+     "hint": "Đề hỏi gì? Giải thích vì sao nước ngọt dùng được lại ít.\nDấu hiệu nhận biết: nhìn vào cách nước ngọt được chia thành băng, nước ngầm và nước mặt.\nCách nghĩ: băng ở cực và núi cao có dễ lấy không? Nước ngầm phải làm gì mới dùng được? Còn lại sông, hồ chiếm bao nhiêu?\nTự kiểm tra: nước ngọt chỉ khoảng 2,5% tổng lượng nước, nên ý nói nước ngọt “rất nhiều” là sai."
     },
     {
      "id": "t9-q9",
@@ -3584,7 +3730,6 @@
       "Nước bốc hơi"
      ],
      "answer": 3,
-     "recall": true,
      "hint": "Đề hỏi gì? Nước ở biển bắt đầu vòng tuần hoàn bằng cách nào.\nDấu hiệu nhận biết: muốn lên trời thành mây, nước phải chuyển từ thể lỏng sang thể nào?\nCách nghĩ: Mặt Trời đốt nóng mặt biển, nước biến đổi ra sao? (giống nồi nước đun sôi bốc khói).\nTự kiểm tra: trên mặt biển không có đất để nước thấm xuống."
     },
     {
@@ -3603,10 +3748,10 @@
      "id": "t9-q11",
      "q": "Vòng tuần hoàn lớn khác vòng tuần hoàn nhỏ ở điểm nào?",
      "options": [
-      "Vòng lớn không có quá trình bốc hơi",
-      "Vòng lớn chỉ diễn ra trên mặt biển",
-      "Vòng lớn có mây được gió đưa vào đất liền gây mưa, rồi nước chảy ra biển",
-      "Vòng lớn không có mưa"
+      "Vòng lớn không có quá trình nước bốc hơi",
+      "Vòng lớn chỉ diễn ra ngay trên mặt biển",
+      "Vòng lớn có mây bay vào đất liền gây mưa",
+      "Vòng lớn hoàn toàn không có mưa rơi"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Điểm khác nhau giữa hai vòng tuần hoàn.\nDấu hiệu nhận biết: vòng nhỏ chỉ diễn ra ngay trên biển, đại dương.\nCách nghĩ: vòng lớn “đi xa” hơn: hơi nước từ biển đi tới đâu rồi mới mưa? Mưa xong nước quay lại biển bằng đường nào?\nTự kiểm tra: cả hai vòng đều bắt đầu bằng bốc hơi, nên ý “không bốc hơi” là sai."
@@ -3704,9 +3849,9 @@
      "id": "t9-q19",
      "q": "Lưu lượng nước của sông là gì?",
      "options": [
-      "Lượng nước chảy qua mặt cắt ngang lòng sông ở một địa điểm trong 1 giây",
-      "Chiều dài của dòng sông từ nguồn đến cửa",
-      "Độ sâu trung bình của lòng sông",
+      "Lượng nước chảy qua mặt cắt ngang lòng sông trong 1 giây",
+      "Chiều dài của dòng sông từ nguồn đến cửa sông",
+      "Độ sâu trung bình của lòng sông ở một nơi",
       "Tổng diện tích vùng đất cung cấp nước cho sông"
      ],
      "answer": 0,
@@ -3766,10 +3911,10 @@
      "id": "t9-q24",
      "q": "Việc nào sau đây là lợi ích của sông đối với đời sống và sản xuất?",
      "options": [
-      "Cung cấp nước tưới, phát triển thuỷ điện và giao thông đường thuỷ",
+      "Cấp nước tưới, làm thuỷ điện, giao thông",
       "Gây ngập lụt vùng đồng bằng khi có lũ lớn",
-      "Làm mặn hoá đất nông nghiệp",
-      "Làm sạt lở bờ sông"
+      "Làm đất nông nghiệp ven biển bị nhiễm mặn",
+      "Làm sạt lở bờ sông, cuốn trôi nhà cửa"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lợi ích của sông.\nDấu hiệu nhận biết: đề hỏi mặt có lợi, không hỏi mặt gây hại.\nCách nghĩ: con đọc từng ý: điều đó giúp ích hay gây thiệt hại cho con người?\nTự kiểm tra: ngập lụt khi lũ lớn là tác hại của sông, không phải lợi ích."
@@ -3780,7 +3925,7 @@
      "options": [
       "Dòng chảy thường xuyên trên bề mặt lục địa",
       "Vùng nước mặn rộng lớn bao quanh các lục địa",
-      "Vùng trũng chứa nước, thường rộng và sâu, nằm trong đất liền",
+      "Vùng trũng chứa nước, nằm trong đất liền",
       "Lớp nước nằm trong các tầng đất đá"
      ],
      "answer": 2,
@@ -3797,7 +3942,6 @@
       "Băng hà tan"
      ],
      "answer": 0,
-     "recall": true,
      "hint": "Đề hỏi gì? Nguồn gốc của Biển Hồ (Gia Lai).\nDấu hiệu nhận biết: Tây Nguyên có nhiều đất đỏ ba-dan do núi lửa phun trào từ xa xưa.\nCách nghĩ: hồ có dạng gần tròn trên cao nguyên đất ba-dan gợi con nhớ đến địa hình gì đã học ở chương trước?\nTự kiểm tra: nước ta ở vùng nhiệt đới nên không có hồ do băng hà tạo thành."
     },
     {
@@ -3810,17 +3954,16 @@
       "Hồ nhân tạo"
      ],
      "answer": 3,
-     "recall": true,
      "hint": "Đề hỏi gì? Loại hồ của hồ Hoà Bình, hồ Dầu Tiếng.\nDấu hiệu nhận biết: hồ Hoà Bình gắn với nhà máy thuỷ điện trên sông Đà.\nCách nghĩ: muốn làm thuỷ điện, con người phải xây gì chắn ngang sông? Hồ tạo ra khi đó do tự nhiên hay do con người?\nTự kiểm tra: nước ta không có hồ băng hà."
     },
     {
      "id": "t9-q28",
      "q": "Hồ Tây (Hà Nội) vốn là một đoạn sông Hồng cũ bị tách ra. Đó là loại hồ có nguồn gốc:",
      "options": [
-      "Miệng núi lửa",
+      "Miệng núi lửa đã tắt",
       "Vết tích của khúc sông",
-      "Nhân tạo",
-      "Băng hà"
+      "Do con người đào đắp",
+      "Do băng hà bào mòn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nguồn gốc hồ Tây.\nDấu hiệu nhận biết: đề nói rõ: hồ vốn là một đoạn sông cũ.\nCách nghĩ: khi sông đổi dòng, khúc sông uốn cong bị bỏ lại tạo thành hồ hình móng ngựa. Hồ đó mang nguồn gốc gì?\nTự kiểm tra: hồ Tây không do con người đào hay đắp đập, nên không phải hồ nhân tạo."
@@ -3829,10 +3972,10 @@
      "id": "t9-q29",
      "q": "Nước ngầm là gì?",
      "options": [
-      "Nước trong các hồ sâu trên núi",
-      "Nước nằm trong các tầng đất, đá dưới mặt đất",
-      "Nước đóng băng ở vùng cực",
-      "Hơi nước trong không khí"
+      "Nước trong các hồ sâu trên núi cao",
+      "Nước trong các tầng đất, đá dưới mặt đất",
+      "Nước đóng thành băng ở vùng cực",
+      "Hơi nước lơ lửng trong không khí"
      ],
      "answer": 1,
      "recall": true,
@@ -3842,10 +3985,10 @@
      "id": "t9-q30",
      "q": "Vì sao khai thác nước ngầm quá mức lại gây hại?",
      "options": [
-      "Làm tăng lượng mưa ở địa phương",
-      "Làm sông có nhiều phù sa hơn",
-      "Làm băng ở vùng cực tan nhanh",
-      "Mực nước ngầm hạ thấp, đất bị lún và nước dễ bị nhiễm mặn"
+      "Làm lượng mưa ở địa phương tăng lên nhiều",
+      "Làm nước sông chứa nhiều phù sa hơn",
+      "Làm băng ở vùng cực tan nhanh hơn",
+      "Nước ngầm hạ thấp, đất lún, dễ nhiễm mặn"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tác hại của việc hút nước ngầm quá nhiều.\nDấu hiệu nhận biết: nước ngầm nằm trong các lớp đất đá, giúp đỡ mặt đất bên trên.\nCách nghĩ: nếu rút hết nước khỏi các lớp đất đá, mặt đất phía trên sẽ thế nào? Ở vùng gần biển, chỗ trống đó dễ bị nước gì tràn vào?\nTự kiểm tra: hút nước giếng không thể làm trời mưa nhiều hơn."
@@ -3855,9 +3998,9 @@
      "q": "Băng hà hình thành chủ yếu ở đâu?",
      "options": [
       "Ở vùng cực và trên các đỉnh núi cao",
-      "Ở vùng xích đạo nóng ẩm",
-      "Ở các đồng bằng châu thổ",
-      "Ở đáy các đại dương"
+      "Ở vùng xích đạo nóng ẩm quanh năm",
+      "Ở các đồng bằng châu thổ rộng lớn",
+      "Ở đáy các đại dương sâu thẳm"
      ],
      "answer": 0,
      "recall": true,
@@ -3867,13 +4010,36 @@
      "id": "t9-q32",
      "q": "Khi Trái Đất nóng lên, băng hà tan nhanh sẽ gây ra hậu quả nào?",
      "options": [
-      "Mực nước biển hạ thấp",
-      "Các đại dương bị đóng băng",
-      "Mực nước biển dâng cao, nhiều vùng ven biển bị ngập",
-      "Nước ngầm tăng lên ở mọi nơi"
+      "Mực nước biển hạ thấp, lộ ra nhiều đảo mới",
+      "Các đại dương bị đóng băng thêm",
+      "Mực nước biển dâng, vùng ven biển bị ngập",
+      "Nước ngầm tăng lên ở mọi nơi trên Trái Đất"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Hậu quả của băng tan.\nDấu hiệu nhận biết: băng tan thành nước rồi chảy về đâu?\nCách nghĩ: nếu đổ thêm nước vào một chậu đầy, mực nước trong chậu thay đổi thế nào? Biển cũng vậy.\nTự kiểm tra: nóng lên thì băng tan chứ không làm đại dương đóng băng."
+    }
+   ],
+   "videos": [
+    {
+     "id": "SCcsIxvyYjA",
+     "title": "Vòng tuần hoàn của nước | Hoạt Hình Khoa Học Vui 2021 | Phim tài liệu khoa học kiến thức",
+     "channel": "Hoạt Hình Khám Phá Khoa Học Cùng Dr.Binocs",
+     "note": "Hoạt hình: vòng tuần hoàn của nước"
+    },
+    {
+     "id": "X0S6wl3Iy5w",
+     "title": "Bài 17. Các thành phần chủ yếu của thuỷ quyển. Tuần hoàn nước trên Trái Đất - Địa Lí 6 - Cánh diều",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "7oGZKawDUb0",
+     "title": "Địa lí 6 - Vòng tuần hoàn của nước",
+     "channel": "Sách Giáo Khoa Cánh Diều"
+    },
+    {
+     "id": "w0oxcFsz6k8",
+     "title": "Địa lí 6 Bài 20: Sông và hồ, nước ngầm và băng hà - trang 158, 162 - Kết nối tri thức",
+     "channel": "VietJack Tiểu học & THCS"
     }
    ]
   },
@@ -3990,9 +4156,9 @@
      "q": "Biển khác đại dương ở điểm nào?",
      "options": [
       "Biển là nước ngọt còn đại dương là nước mặn",
-      "Biển là bộ phận của đại dương, nằm ven các lục địa",
-      "Biển rộng lớn hơn đại dương",
-      "Biển nằm sâu trong lòng lục địa, không thông với đại dương"
+      "Biển là bộ phận của đại dương, nằm ven lục địa",
+      "Biển rộng lớn và sâu hơn đại dương",
+      "Biển nằm sâu trong lục địa, không thông đại dương"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Phân biệt biển và đại dương.\nDấu hiệu nhận biết: Biển Đông là một phần của Thái Bình Dương.\nCách nghĩ: biển nằm ở đâu so với lục địa và so với đại dương? Biển là một phần hay là cái bao trùm?\nTự kiểm tra: nước biển và nước đại dương đều mặn, nên ý “biển là nước ngọt” sai."
@@ -4038,10 +4204,10 @@
      "id": "t10-q9",
      "q": "Vì sao nước biển có vị mặn?",
      "options": [
-      "Do nước mưa rơi xuống biển có vị mặn",
-      "Do con người đổ muối xuống biển",
-      "Do băng ở vùng cực tan ra",
-      "Do nước sông hoà tan muối từ đất đá lục địa mang ra biển và do núi lửa dưới đáy biển"
+      "Do nước mưa rơi xuống biển vốn có vị mặn",
+      "Do con người đổ muối xuống biển từ lâu",
+      "Do băng ở vùng cực tan ra chảy vào biển",
+      "Do sông hoà tan muối từ đất đá đổ ra biển"
      ],
      "answer": 3,
      "recall": true,
@@ -4051,10 +4217,10 @@
      "id": "t10-q10",
      "q": "Vùng biển nào sau đây có độ muối cao hơn?",
      "options": [
-      "Vùng biển mưa nhiều quanh năm",
+      "Vùng biển nóng ẩm, mưa nhiều quanh năm",
       "Vùng biển khô nóng, ít mưa, ít sông đổ vào",
-      "Vùng biển có nhiều sông lớn đổ vào",
-      "Vùng biển lạnh có nhiều băng tan"
+      "Vùng biển có nhiều sông lớn đổ nước vào",
+      "Vùng biển lạnh, có nhiều băng tan chảy vào"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Điều kiện làm biển mặn hơn.\nDấu hiệu nhận biết: độ muối thay đổi theo lượng nước ngọt đổ vào và lượng nước bốc hơi.\nCách nghĩ: pha nước muối: thêm nước lã thì nhạt hay mặn hơn? Để nắng làm nước bay hơi thì nhạt hay mặn hơn?\nTự kiểm tra: nhiều sông đổ vào tức là thêm nước ngọt – biển sẽ nhạt đi."
@@ -4063,10 +4229,10 @@
      "id": "t10-q11",
      "q": "Nhiệt độ nước biển thay đổi như thế nào?",
      "options": [
-      "Tăng dần từ xích đạo về hai cực",
-      "Càng xuống sâu nước càng nóng",
-      "Giảm dần từ vùng xích đạo về hai cực và giảm theo độ sâu",
-      "Giống nhau ở mọi nơi"
+      "Tăng dần từ xích đạo về cực, giảm theo độ sâu",
+      "Giảm dần từ xích đạo về cực, tăng theo độ sâu",
+      "Giảm dần từ xích đạo về cực, giảm theo độ sâu",
+      "Giống nhau ở mọi nơi và ở mọi độ sâu"
      ],
      "answer": 2,
      "recall": true,
@@ -4103,9 +4269,9 @@
      "q": "Sóng thần thường do nguyên nhân nào gây ra?",
      "options": [
       "Động đất hoặc núi lửa phun dưới đáy biển",
-      "Gió nhẹ thổi trên mặt biển",
-      "Sức hút của Mặt Trời",
-      "Nước sông đổ ra biển"
+      "Gió nhẹ thổi đều trên mặt biển",
+      "Sức hút của Mặt Trời và Mặt Trăng",
+      "Nước sông lớn đổ mạnh ra biển"
      ],
      "answer": 0,
      "recall": true,
@@ -4115,10 +4281,10 @@
      "id": "t10-q15",
      "q": "Khi có cảnh báo sóng thần, người dân ven biển nên làm gì?",
      "options": [
-      "Ra bãi biển để quan sát sóng",
-      "Lên thuyền ra khơi đánh cá",
-      "Ở yên trong nhà sát mép nước",
-      "Nhanh chóng di chuyển lên vùng đất cao, xa bờ biển"
+      "Ra bãi biển để quan sát và chụp ảnh sóng",
+      "Lên thuyền ra khơi tiếp tục đánh cá",
+      "Ở yên trong nhà sát mép nước chờ sóng qua",
+      "Nhanh chóng lên vùng đất cao, xa bờ biển"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách ứng phó với sóng thần.\nDấu hiệu nhận biết: sóng thần dâng cao, tràn sâu vào đất liền ven biển.\nCách nghĩ: nơi nào nước khó tràn tới nhất: chỗ thấp gần biển hay chỗ cao, xa biển?\nTự kiểm tra: ra bãi biển xem sóng là đi vào đúng nơi nguy hiểm nhất."
@@ -4140,10 +4306,10 @@
      "id": "t10-q17",
      "q": "Nguyên nhân sinh ra thuỷ triều là gì?",
      "options": [
-      "Gió thổi thường xuyên",
+      "Các loại gió thổi thường xuyên",
       "Sức hút của Mặt Trăng và Mặt Trời",
-      "Động đất ở đáy biển",
-      "Nước sông đổ ra biển"
+      "Động đất ở dưới đáy biển sâu",
+      "Nước sông đổ ra biển vào mùa lũ"
      ],
      "answer": 1,
      "recall": true,
@@ -4190,10 +4356,10 @@
      "id": "t10-q21",
      "q": "Hoạt động nào sau đây con người lợi dụng thuỷ triều?",
      "options": [
-      "Trồng lúa trên ruộng bậc thang",
-      "Khai thác than đá",
-      "Làm thuỷ điện trên sông vùng núi",
-      "Làm muối, cho tàu thuyền ra vào cảng, làm điện thuỷ triều"
+      "Trồng lúa trên ruộng bậc thang ở vùng núi",
+      "Khai thác than đá trong các hầm mỏ",
+      "Làm thuỷ điện trên sông ở vùng núi",
+      "Làm muối, đưa tàu vào cảng, làm điện thuỷ triều"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ứng dụng của thuỷ triều.\nDấu hiệu nhận biết: thuỷ triều chỉ có ở biển và vùng ven biển.\nCách nghĩ: nước biển lên xuống đều đặn giúp ích gì cho người dân ven biển?\nTự kiểm tra: ruộng bậc thang ở vùng núi cao, không liên quan đến nước biển."
@@ -4215,10 +4381,10 @@
      "id": "t10-q23",
      "q": "Nguyên nhân chủ yếu sinh ra các dòng biển là gì?",
      "options": [
-      "Sức hút của Mặt Trăng",
-      "Động đất dưới đáy biển",
-      "Các loại gió thổi thường xuyên trên Trái Đất",
-      "Nước mưa rơi xuống biển"
+      "Sức hút của Mặt Trăng, Mặt Trời",
+      "Động đất, núi lửa dưới đáy biển",
+      "Các loại gió thổi thường xuyên",
+      "Nước mưa rơi xuống mặt biển"
      ],
      "answer": 2,
      "recall": true,
@@ -4265,10 +4431,10 @@
      "id": "t10-q27",
      "q": "Vì sao nơi dòng biển nóng gặp dòng biển lạnh thường có nhiều cá?",
      "options": [
-      "Vì nước ở đó rất nhạt, không có muối",
+      "Vì nước ở đó rất nhạt, gần như không có muối",
       "Vì nước ở đó luôn đứng yên, không chảy",
-      "Vì ở đó không có sóng",
-      "Vì nước ở đó có nhiều thức ăn (sinh vật phù du) cho cá"
+      "Vì ở đó hoàn toàn không có sóng biển",
+      "Vì nước ở đó có nhiều sinh vật phù du làm thức ăn"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Giải thích ngư trường ở nơi hai dòng biển gặp nhau.\nDấu hiệu nhận biết: cá tập trung ở nơi chúng dễ kiếm ăn.\nCách nghĩ: khi nước nóng và nước lạnh hoà trộn, các chất dinh dưỡng được khuấy lên. Điều đó có lợi gì cho cá?\nTự kiểm tra: nước biển ở đâu cũng có muối nên ý “không có muối” sai."
@@ -4297,6 +4463,25 @@
      "answer": 1,
      "recall": true,
      "hint": "Đề hỏi gì? Các vận động của nước biển.\nDấu hiệu nhận biết: bài học chia làm ba mục về sự chuyển động của nước biển.\nCách nghĩ: con nhớ: nước nhấp nhô tại chỗ gọi là gì? Nước dâng lên rút xuống theo chu kì gọi là gì? Nước chảy thành dòng giữa biển gọi là gì?\nTự kiểm tra: lũ là hiện tượng của sông, không phải vận động của nước biển."
+    }
+   ],
+   "videos": [
+    {
+     "id": "0Z1B2mj4NeA",
+     "title": "Bài 19. Biển và đại dương. Một số đặc điểm của môi trường biển - Địa Lí 6 - Cánh diều [OLM.VN]",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "qIORqnvgEgk",
+     "title": "Những dạng vận động của nước biển - Khám phá địa lí",
+     "channel": "Bé Mimi Phương Thảo",
+     "note": "Các dạng vận động của nước biển"
+    },
+    {
+     "id": "0f4ecpz6Who",
+     "title": "Thủy triều là gì? - Khám phá địa lý",
+     "channel": "Bé Mimi Phương Thảo",
+     "note": "Thuỷ triều là gì?"
     }
    ]
   },
@@ -4393,7 +4578,6 @@
       "Tầng chứa mùn – tầng tích tụ – tầng đá mẹ"
      ],
      "answer": 3,
-     "recall": true,
      "hint": "Đề hỏi gì? Thứ tự các tầng đất.\nDấu hiệu nhận biết: tầng chứa mùn nhận lá cây rụng nên phải nằm ở đâu; đá mẹ là đá bị phá vỡ nên gần lớp đá bên dưới.\nCách nghĩ: xác định tầng trên cùng và tầng sát đá gốc trước, tầng còn lại đặt vào giữa.\nTự kiểm tra: tầng đá mẹ không thể nằm trên cùng vì lá cây rụng xuống phải tích ở mặt đất."
     },
     {
@@ -4438,9 +4622,9 @@
      "id": "t11-q7",
      "q": "Vì sao chất hữu cơ chiếm tỉ lệ nhỏ nhưng lại rất quan trọng đối với đất?",
      "options": [
-      "Vì nó tạo thành chất mùn, làm đất màu mỡ, cung cấp dinh dưỡng cho cây",
-      "Vì nó làm đất cứng như đá",
-      "Vì nó làm đất bị mặn",
+      "Vì nó tạo ra chất mùn, làm đất màu mỡ cho cây",
+      "Vì nó làm cho đất trở nên cứng như đá",
+      "Vì nó làm cho đất bị nhiễm mặn nhiều hơn",
       "Vì nó làm nước không thấm được vào đất"
      ],
      "answer": 0,
@@ -4488,8 +4672,8 @@
      "id": "t11-q11",
      "q": "Vì sao ở sườn núi dốc, lớp đất thường mỏng hơn ở nơi bằng phẳng?",
      "options": [
-      "Vì sườn dốc không có đá mẹ",
-      "Vì sườn dốc không có mưa",
+      "Vì ở sườn dốc hoàn toàn không có đá mẹ",
+      "Vì ở sườn dốc quanh năm không có mưa",
       "Vì nước mưa dễ rửa trôi, xói mòn đất ở sườn dốc",
       "Vì sườn dốc có quá nhiều chất hữu cơ"
      ],
@@ -4518,20 +4702,19 @@
       "Đất đài nguyên"
      ],
      "answer": 2,
-     "recall": true,
      "hint": "Đề hỏi gì? Nhóm đất phổ biến ở vùng nhiệt đới.\nDấu hiệu nhận biết: tên các nhóm đất thường gắn với vùng khí hậu nơi chúng hình thành.\nCách nghĩ: nước ta thuộc vùng khí hậu nào? Nhóm đất nào mang tên vùng khí hậu đó?\nTự kiểm tra: thảo nguyên ôn đới ở vùng ôn hoà, không phải nước ta."
     },
     {
      "id": "t11-q14",
      "q": "Sinh vật trên Trái Đất có thể sống ở những nơi nào?",
      "options": [
-      "Trên lục địa, trong đất, trong không khí và trong nước",
-      "Chỉ trên lục địa",
-      "Chỉ trong đại dương",
-      "Chỉ ở vùng nhiệt đới"
+      "Ở khắp nơi: lục địa, trong đất, không khí và nước",
+      "Trên lục địa, nhưng không sống được trong đất",
+      "Trong nước và trên cạn, trừ vùng cực lạnh giá",
+      "Chỉ ở những vùng nhiệt đới nóng ẩm"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Phạm vi sinh sống của sinh vật.\nDấu hiệu nhận biết: con nghĩ đến chim trên trời, giun trong đất, cá dưới biển.\nCách nghĩ: kể ra những nơi con từng thấy có sinh vật sống: chỉ một nơi hay ở khắp nơi?\nTự kiểm tra: vùng cực vẫn có gấu trắng, chim cánh cụt nên ý “chỉ ở vùng nhiệt đới” sai."
+     "hint": "Đề hỏi gì? Phạm vi sinh sống của sinh vật.\nDấu hiệu nhận biết: con nghĩ đến chim trên trời, giun trong đất, cá dưới biển.\nCách nghĩ: kể ra những nơi con từng thấy có sinh vật sống: chỉ một vài nơi hay ở khắp nơi? Vùng cực lạnh giá có loài vật nào sinh sống không?\nTự kiểm tra: giun, dế sống ngay trong đất – lựa chọn nói sinh vật không sống được trong đất là sai."
     },
     {
      "id": "t11-q15",
@@ -4573,10 +4756,10 @@
      "id": "t11-q18",
      "q": "Rừng nhiệt đới phân bố ở đâu?",
      "options": [
-      "Từ vòng cực đến cực",
-      "Chỉ ở bán cầu Bắc",
-      "Từ chí tuyến đến vòng cực",
-      "Từ vùng Xích đạo đến hết vành đai nhiệt đới ở cả hai bán cầu"
+      "Từ vòng cực đến cực ở cả hai bán cầu",
+      "Chỉ ở bán cầu Bắc, quanh chí tuyến Bắc",
+      "Từ chí tuyến đến vòng cực ở hai bán cầu",
+      "Từ Xích đạo đến hết vành đai nhiệt đới"
      ],
      "answer": 3,
      "recall": true,
@@ -4599,10 +4782,10 @@
      "id": "t11-q20",
      "q": "Một vùng có nhiệt độ TB năm 27°C, lượng mưa TB năm 2 300 mm. Vùng này có đủ điều kiện cho rừng nhiệt đới phát triển không?",
      "options": [
-      "Không, vì nhiệt độ quá cao",
+      "Không, vì nhiệt độ quá cao so với mức cần",
       "Không, vì lượng mưa chưa tới 1 700 mm",
-      "Có, vì nhiệt độ trên 21°C và lượng mưa trên 1 700 mm",
-      "Có, vì chỉ cần nhiệt độ trên 21°C là đủ, không cần xét lượng mưa"
+      "Có, vì cả nhiệt độ và lượng mưa đều đạt mức cần",
+      "Có, vì chỉ cần nhiệt độ trên 21°C là đủ"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? So sánh số liệu với điều kiện của rừng nhiệt đới.\nDấu hiệu nhận biết: điều kiện gồm HAI mốc: nhiệt độ trên 21°C và lượng mưa trên 1 700 mm.\nCách nghĩ: so sánh 27 với 21, rồi so sánh 2 300 với 1 700. Cả hai điều kiện có cùng được thoả mãn không?\nTự kiểm tra: nhớ phải xét cả nhiệt độ lẫn lượng mưa, thiếu một điều kiện là chưa đủ."
@@ -4611,10 +4794,10 @@
      "id": "t11-q21",
      "q": "Đặc điểm nào đúng với rừng nhiệt đới?",
      "options": [
-      "Rừng chỉ có một tầng cây thấp",
-      "Rừng chủ yếu là cây lá kim",
-      "Rừng chỉ có rêu và địa y",
-      "Rừng có nhiều tầng, nhiều dây leo, động vật rất phong phú"
+      "Rừng chỉ có một tầng cây thấp, thưa thớt",
+      "Rừng chủ yếu là cây lá kim cao, thẳng",
+      "Rừng chủ yếu là rêu, địa y và cây bụi",
+      "Rừng nhiều tầng, nhiều dây leo, động vật phong phú"
      ],
      "answer": 3,
      "recall": true,
@@ -4626,8 +4809,8 @@
      "options": [
       "Mưa đều quanh năm, cây xanh tốt quanh năm",
       "Có mùa khô, vào mùa khô nhiều cây rụng lá",
-      "Chỉ có ở vùng cực",
-      "Không có động vật sinh sống"
+      "Chỉ có ở vùng cực và vùng núi cao",
+      "Không có động vật nào sinh sống"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Điểm khác biệt của rừng nhiệt đới gió mùa.\nDấu hiệu nhận biết: chữ “gió mùa” cho biết khí hậu chia thành mùa mưa và mùa khô.\nCách nghĩ: vào mùa ít mưa, cây phải làm gì để giảm mất nước?\nTự kiểm tra: mưa đều quanh năm là đặc điểm của rừng mưa nhiệt đới ở Xích đạo."
@@ -4649,9 +4832,9 @@
      "q": "Việc làm nào góp phần bảo vệ rừng nhiệt đới?",
      "options": [
       "Trồng rừng, ngăn chặn chặt phá và đốt rừng",
-      "Đốt rừng để lấy đất trồng trọt",
-      "Săn bắt động vật quý hiếm để bán",
-      "Khai thác gỗ không có kế hoạch"
+      "Đốt rừng để lấy đất trồng cây công nghiệp",
+      "Săn bắt động vật quý hiếm để bán lấy tiền",
+      "Khai thác gỗ ồ ạt, không có kế hoạch"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hành động bảo vệ rừng.\nDấu hiệu nhận biết: đề hỏi việc làm có lợi cho rừng.\nCách nghĩ: con xét mỗi việc: làm xong thì rừng nhiều thêm, được giữ lại hay bị mất đi?\nTự kiểm tra: đốt rừng làm rẫy làm rừng mất đi – không phải bảo vệ."
@@ -4674,7 +4857,7 @@
      "q": "Đới ôn hoà có đặc điểm nổi bật nào?",
      "options": [
       "Có bốn mùa xuân, hạ, thu, đông rõ rệt",
-      "Nóng quanh năm",
+      "Nóng quanh năm, không có mùa đông",
       "Băng tuyết phủ gần như quanh năm",
       "Chỉ có mùa mưa và mùa khô"
      ],
@@ -4711,13 +4894,35 @@
      "id": "t11-q29",
      "q": "Một bạn tìm hiểu lớp phủ thực vật ở địa phương (Bài 26). Việc làm nào phù hợp nhất?",
      "options": [
-      "Nhổ hết cây dại về để đếm",
-      "Quan sát, ghi chép, chụp ảnh các loại cây và hỏi người lớn về vai trò của chúng",
+      "Nhổ hết cây dại mang về nhà để đếm",
+      "Quan sát, ghi chép, chụp ảnh và hỏi người lớn",
       "Chỉ chép lại thông tin trên mạng, không quan sát",
-      "Chặt cành cây để mang về lớp cho bạn xem"
+      "Chặt cành cây mang về lớp cho các bạn xem"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Cách làm bài thực hành tìm hiểu thực vật ở địa phương.\nDấu hiệu nhận biết: bài thực hành yêu cầu tìm hiểu thực tế nhưng vẫn phải bảo vệ thiên nhiên.\nCách nghĩ: tìm hiểu tốt cần quan sát tận nơi, ghi lại kết quả; đồng thời có làm hại cây cối không?\nTự kiểm tra: chặt cành, nhổ cây là làm hại thực vật – không phù hợp."
+     "hint": "Đề hỏi gì? Cách làm bài thực hành tìm hiểu thực vật ở địa phương.\nDấu hiệu nhận biết: bài thực hành yêu cầu tìm hiểu thực tế nhưng vẫn phải bảo vệ thiên nhiên.\nCách nghĩ: tìm hiểu tốt cần quan sát tận nơi, ghi lại kết quả; đồng thời có làm hại cây cối không?\nTự kiểm tra: chặt cành cây là làm hại thực vật – không phù hợp."
+    }
+   ],
+   "videos": [
+    {
+     "id": "NCq4wQ07tsI",
+     "title": "Bài 21. Lớp đất trên Trái Đất - Địa Lí 6 - Cánh diều [OLM.VN]",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "xjqBDFLKKck",
+     "title": "Địa lí 6 Bài 22: Lớp đất trên Trái Đất - trang 168, 170 - Kết nối tri thức (HAY NHẤT)",
+     "channel": "VietJack Tiểu học & THCS"
+    },
+    {
+     "id": "1FfMu04f5xA",
+     "title": "Địa lí 6 Bài 24: Rừng nhiệt đới - trang 174 - Kết nối tri thức (HAY NHẤT)",
+     "channel": "VietJack Tiểu học & THCS"
+    },
+    {
+     "id": "JDzP8McuM5c",
+     "title": "Bài 22. Sự đa dạng của thế giới sinh vật.Các đới thiên nhiên trên TĐ - Địa Lí 6 - Cánh diều [OLM.VN]",
+     "channel": "Học trực tuyến OLM"
     }
    ]
   },
@@ -4810,9 +5015,9 @@
      "id": "t12-q4",
      "q": "Dân số tăng quá nhanh gây ra khó khăn nào?",
      "options": [
-      "Thừa nhiều đất đai bỏ hoang",
-      "Thiếu việc làm, nhà ở, cạn kiệt tài nguyên, ô nhiễm môi trường",
-      "Thiếu người đi học, trường học bỏ trống",
+      "Thừa nhiều đất đai bỏ hoang không ai dùng",
+      "Thiếu việc làm, nhà ở; tài nguyên cạn kiệt dần",
+      "Thiếu học sinh, nhiều trường học bị bỏ trống",
       "Tài nguyên thiên nhiên ngày càng nhiều thêm"
      ],
      "answer": 1,
@@ -4822,10 +5027,10 @@
      "id": "t12-q5",
      "q": "Nhận xét nào đúng về sự phân bố dân cư trên thế giới?",
      "options": [
-      "Phân bố đều khắp mọi nơi",
+      "Phân bố đều khắp mọi nơi trên Trái Đất",
       "Phân bố không đều: nơi rất đông, nơi rất thưa",
-      "Chỉ tập trung ở vùng cực",
-      "Chỉ tập trung ở hoang mạc"
+      "Chỉ tập trung ở các vùng cực lạnh giá",
+      "Tập trung chủ yếu ở các hoang mạc"
      ],
      "answer": 1,
      "recall": true,
@@ -4835,10 +5040,10 @@
      "id": "t12-q6",
      "q": "Dân cư thường tập trung đông đúc ở những nơi nào?",
      "options": [
-      "Hoang mạc khô hạn",
-      "Vùng núi cao hiểm trở",
-      "Vùng cực băng giá",
-      "Đồng bằng, ven biển, khí hậu ấm áp, giao thông thuận lợi"
+      "Hoang mạc khô hạn, ít mưa quanh năm",
+      "Vùng núi cao hiểm trở, đi lại khó khăn",
+      "Vùng cực băng giá, rất lạnh",
+      "Đồng bằng ven biển, khí hậu ấm, đi lại dễ dàng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nơi dân cư tập trung đông.\nDấu hiệu nhận biết: con người chọn nơi dễ sống, dễ làm ăn.\nCách nghĩ: nơi nào đất bằng dễ làm nhà, trồng trọt; có nước; khí hậu dễ chịu; đi lại thuận tiện?\nTự kiểm tra: vùng cực quá lạnh, khó trồng trọt và đi lại – nên thưa dân."
@@ -4848,9 +5053,9 @@
      "q": "Vì sao hoang mạc Xa-ha-ra (châu Phi) có rất ít người sinh sống?",
      "options": [
       "Vì khí hậu khô nóng, thiếu nước, khó trồng trọt",
-      "Vì ở đó có quá nhiều rừng rậm",
-      "Vì ở đó mưa nhiều quanh năm",
-      "Vì ở đó có quá nhiều sông lớn gây lũ"
+      "Vì ở đó có quá nhiều rừng rậm nhiệt đới",
+      "Vì ở đó mưa rất nhiều quanh năm",
+      "Vì có quá nhiều sông lớn gây lũ lụt"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Giải thích vì sao hoang mạc thưa dân.\nDấu hiệu nhận biết: hoang mạc là nơi rất ít mưa.\nCách nghĩ: con người cần gì nhất để sống và trồng trọt? Ở hoang mạc thứ đó có đủ không?\nTự kiểm tra: hoang mạc rất ít mưa nên ý “mưa nhiều quanh năm” sai."
@@ -4921,8 +5126,8 @@
      "id": "t12-q13",
      "q": "Tỉnh A có mật độ 120 người/km², tỉnh B có mật độ 1 200 người/km². Nhận xét nào đúng?",
      "options": [
-      "Tỉnh A đông đúc hơn tỉnh B",
-      "Hai tỉnh đông đúc như nhau",
+      "Tỉnh A đông đúc hơn, mật độ gấp 10 lần tỉnh B",
+      "Hai tỉnh đông đúc như nhau vì cùng có số 12",
       "Tỉnh B đông đúc hơn, mật độ gấp 10 lần tỉnh A",
       "Tỉnh B có diện tích lớn gấp 10 lần tỉnh A"
      ],
@@ -4959,10 +5164,10 @@
      "id": "t12-q16",
      "q": "Thiên nhiên có vai trò gì đối với con người?",
      "options": [
-      "Chỉ gây ra thiên tai cho con người",
-      "Là nơi sinh sống và cung cấp tài nguyên cho con người",
-      "Không ảnh hưởng gì đến con người",
-      "Chỉ cung cấp cảnh đẹp để du lịch"
+      "Chỉ gây ra thiên tai, hiểm hoạ cho con người",
+      "Là nơi sinh sống, cung cấp tài nguyên cho con người",
+      "Không ảnh hưởng gì đến đời sống con người",
+      "Chỉ cung cấp cảnh đẹp để đi du lịch"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Vai trò của thiên nhiên với con người.\nDấu hiệu nhận biết: nghĩ đến không khí ta thở, nước ta uống, đất ta trồng lúa.\nCách nghĩ: những thứ đó lấy từ đâu? Con người sống ở đâu nếu không có Trái Đất tự nhiên?\nTự kiểm tra: nói “không ảnh hưởng gì” là sai vì ta thở không khí của thiên nhiên mỗi ngày."
@@ -4971,10 +5176,10 @@
      "id": "t12-q17",
      "q": "Thứ nào sau đây là tài nguyên thiên nhiên?",
      "options": [
-      "Nhà cửa, cầu đường",
+      "Nhà cửa, cầu đường, trường học",
       "Nước, đất, khoáng sản, rừng",
-      "Máy móc, ô tô",
-      "Quần áo, sách vở"
+      "Máy móc, ô tô, xe máy",
+      "Quần áo, sách vở, bút"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nhận biết tài nguyên thiên nhiên.\nDấu hiệu nhận biết: tài nguyên thiên nhiên có sẵn trong tự nhiên, không do con người làm ra.\nCách nghĩ: với mỗi nhóm, con tự hỏi: cái này có sẵn trong tự nhiên hay do con người sản xuất, xây dựng?\nTự kiểm tra: nhà cửa, cầu đường do con người xây – không phải tài nguyên thiên nhiên."
@@ -5008,8 +5213,8 @@
      "q": "Việc làm nào là tác động TIÊU CỰC của con người đến thiên nhiên?",
      "options": [
       "Xây hồ chứa nước để tưới tiêu",
-      "Cải tạo đất bạc màu",
-      "Khai thác khoáng sản quá mức, không có kế hoạch",
+      "Cải tạo đất bạc màu cho màu mỡ",
+      "Khai thác khoáng sản bừa bãi, quá mức",
       "Lập vườn quốc gia bảo vệ động vật"
      ],
      "answer": 2,
@@ -5031,10 +5236,10 @@
      "id": "t12-q22",
      "q": "Phát triển bền vững là gì?",
      "options": [
-      "Sự phát triển nhanh nhất có thể, khai thác hết tài nguyên ngay bây giờ",
-      "Sự phát triển đáp ứng nhu cầu hiện tại mà không làm tổn hại đến khả năng đáp ứng nhu cầu của thế hệ tương lai",
-      "Sự phát triển chỉ dành cho các nước giàu",
-      "Ngừng khai thác mọi tài nguyên thiên nhiên"
+      "Phát triển thật nhanh, khai thác hết tài nguyên ngay",
+      "Đáp ứng nhu cầu hôm nay mà không làm hại thế hệ sau",
+      "Sự phát triển chỉ dành riêng cho các nước giàu",
+      "Ngừng hẳn việc khai thác mọi tài nguyên thiên nhiên"
      ],
      "answer": 1,
      "recall": true,
@@ -5044,10 +5249,10 @@
      "id": "t12-q23",
      "q": "Việc làm nào thể hiện khai thác tài nguyên thông minh?",
      "options": [
-      "Đốt rừng làm nương rẫy",
-      "Đánh bắt cá bằng thuốc nổ",
-      "Dùng năng lượng Mặt Trời, năng lượng gió thay dần than đá",
-      "Khai thác cát bừa bãi trên sông"
+      "Đốt rừng làm nương rẫy trên sườn đồi",
+      "Đánh bắt cá bằng thuốc nổ, xung điện",
+      "Dùng năng lượng Mặt Trời, gió thay dần than đá",
+      "Khai thác cát bừa bãi trên các dòng sông"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nhận biết cách khai thác tài nguyên thông minh.\nDấu hiệu nhận biết: khai thác thông minh là dùng tài nguyên hợp lí, tiết kiệm, ưu tiên nguồn sạch, không cạn kiệt.\nCách nghĩ: nguồn năng lượng nào không bao giờ cạn và ít gây ô nhiễm? Than đá dùng mãi có hết không?\nTự kiểm tra: đánh cá bằng thuốc nổ giết cả cá con – làm cạn nguồn lợi, không thông minh."
@@ -5056,10 +5261,10 @@
      "id": "t12-q24",
      "q": "Bạn Nam tắt điện, khoá vòi nước khi không dùng, mang bình nước cá nhân đến trường. Những việc này thể hiện điều gì?",
      "options": [
-      "Sử dụng tài nguyên tiết kiệm, góp phần bảo vệ môi trường",
-      "Lãng phí tài nguyên",
-      "Khai thác tài nguyên quá mức",
-      "Gây ô nhiễm không khí"
+      "Sử dụng tài nguyên tiết kiệm, bảo vệ môi trường",
+      "Lãng phí tài nguyên điện, nước",
+      "Khai thác tài nguyên quá mức cần thiết",
+      "Gây ô nhiễm không khí ở trường học"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ý nghĩa các việc làm của bạn Nam.\nDấu hiệu nhận biết: các việc đều làm giảm lượng điện, nước, rác thải nhựa phải dùng.\nCách nghĩ: dùng ít điện, ít nước, ít chai nhựa thì tài nguyên được giữ lại hay bị phí phạm?\nTự kiểm tra: các việc ấy không làm khói bụi tăng lên, nên ý ô nhiễm không khí không hợp."
@@ -5068,10 +5273,10 @@
      "id": "t12-q25",
      "q": "Vì sao phải tái chế, tái sử dụng đồ dùng (chai lọ, giấy, túi vải…)?",
      "options": [
-      "Để làm tăng lượng rác thải",
+      "Để làm tăng lượng rác thải ra môi trường",
       "Để phải khai thác nhiều tài nguyên hơn",
-      "Để giảm rác thải và tiết kiệm tài nguyên thiên nhiên",
-      "Để làm đồ dùng mau hỏng"
+      "Để giảm rác thải, tiết kiệm tài nguyên",
+      "Để đồ dùng nhanh hỏng, phải mua mới"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lợi ích của tái chế, tái sử dụng.\nDấu hiệu nhận biết: giấy làm từ gỗ cây rừng; chai nhựa làm từ dầu mỏ.\nCách nghĩ: nếu dùng lại hoặc tái chế giấy, thì phải chặt ít cây hơn hay nhiều cây hơn? Lượng rác thải ra thế nào?\nTự kiểm tra: tái chế giúp giảm rác chứ không làm rác tăng lên."
@@ -5093,9 +5298,9 @@
      "q": "Bảo vệ tự nhiên có ý nghĩa gì?",
      "options": [
       "Chỉ để làm cảnh đẹp cho khách du lịch",
-      "Để con người không được sử dụng tài nguyên nữa",
-      "Để tăng diện tích đất xây nhà máy",
-      "Giữ gìn môi trường sống và tài nguyên cho hiện tại và các thế hệ sau"
+      "Để con người không được dùng tài nguyên nữa",
+      "Để có thêm đất xây dựng nhà máy",
+      "Giữ môi trường sống, tài nguyên cho mai sau"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý nghĩa của việc bảo vệ tự nhiên.\nDấu hiệu nhận biết: tự nhiên là môi trường sống và nguồn tài nguyên của con người.\nCách nghĩ: nếu tự nhiên bị phá hoại, con người hôm nay và con cháu sau này sẽ ra sao?\nTự kiểm tra: bảo vệ tự nhiên không có nghĩa là cấm dùng tài nguyên, mà là dùng hợp lí."
@@ -5105,9 +5310,9 @@
      "q": "Trong bài thực hành tìm hiểu mối quan hệ giữa con người và thiên nhiên ở địa phương (Bài 30), bước nào nên làm đầu tiên?",
      "options": [
       "Viết ngay báo cáo khi chưa thu thập thông tin",
-      "Thành lập nhóm, chọn nội dung và phân công nhiệm vụ",
-      "Trình bày kết quả trước lớp",
-      "Đánh giá điểm cho các nhóm khác"
+      "Lập nhóm, chọn nội dung, phân công nhiệm vụ",
+      "Trình bày kết quả của nhóm trước lớp",
+      "Chấm điểm, nhận xét bài của các nhóm khác"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Bước đầu tiên của bài thực hành nhóm.\nDấu hiệu nhận biết: một bài thực hành có trình tự: chuẩn bị -> tìm hiểu -> viết báo cáo -> trình bày.\nCách nghĩ: trước khi đi tìm hiểu thực tế, nhóm cần làm gì để biết ai làm việc gì, tìm hiểu về điều gì?\nTự kiểm tra: chưa có thông tin thì chưa thể viết báo cáo."
@@ -5123,6 +5328,18 @@
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nhận biết thiên tai.\nDấu hiệu nhận biết: “thiên tai” là tai hoạ do thiên nhiên gây ra.\nCách nghĩ: trong các nhóm, nhóm nào là hiện tượng tự nhiên gây thiệt hại; nhóm nào là việc con người chủ động làm?\nTự kiểm tra: xây đê là việc con người làm để chống lũ, không phải thiên tai."
+    }
+   ],
+   "videos": [
+    {
+     "id": "lCQ-gzEhsjU",
+     "title": "Bài 25. Con người và thiên nhiên - Địa Lí 6 - Cánh diều [OLM.VN]",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "x_pVG7DhbDY",
+     "title": "Địa lí 6 Bài 29: Bảo vệ tự nhiên và khai thác thông minh các TNTN - trang 187, 188 -Kết nối tri thức",
+     "channel": "VietJack Tiểu học & THCS"
     }
    ]
   }

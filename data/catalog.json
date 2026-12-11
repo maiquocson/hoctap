@@ -202,6 +202,11 @@
               "id": "hk1",
               "name": "Học kỳ 1",
               "file": "lop6/lsdl_hk1.json"
+            },
+            {
+              "id": "hk2",
+              "name": "Học kỳ 2",
+              "file": "lop6/lsdl_hk2.json"
             }
           ]
         },
