@@ -1,6 +1,8 @@
 // Tập làm văn: các dạng đề hay ra thi, dàn ý 3 phần và bài văn mẫu cho từng dạng.
 import { el } from '../dom.js';
 
+const POEM_LINE_MAX = 45;
+
 const PARTS = [
   ['moBai', 'Mở bài'],
   ['thanBai', 'Thân bài'],
@@ -37,7 +39,9 @@ function outlineCard(type, labels) {
 function essayParagraph(text) {
   if (!text.includes('\n')) return el('p', { class: 'essay-para' }, [text]);
   const lines = text.split('\n').map((l) => l.trim()).filter(Boolean);
-  return el('p', { class: 'essay-poem' }, lines.flatMap((line, i) => (i ? [el('br'), line] : [line])));
+  // Dòng ngắn (thơ, quốc hiệu) -> căn giữa; dòng dài (biên bản: thời gian, địa điểm...) -> căn trái.
+  const isPoem = lines.every((l) => l.length <= POEM_LINE_MAX);
+  return el('p', { class: isPoem ? 'essay-poem' : 'essay-lines' }, lines.flatMap((line, i) => (i ? [el('br'), line] : [line])));
 }
 
 function sampleCard(type, labels) {

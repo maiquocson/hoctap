@@ -1,6 +1,6 @@
 // Service worker: network-first cho mọi thứ (luôn lấy bản mới khi có mạng, không cần đổi version
 // mỗi lần cập nhật), tự dùng bản đã lưu khi mất mạng hoặc mạng quá chậm.
-const CACHE = 'hoctap-v10';
+const CACHE = 'hoctap-v11';
 const NETWORK_TIMEOUT_MS = 4000;
 const SCOPE = new URL(self.registration.scope);
 const SHELL = [

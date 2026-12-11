@@ -125,7 +125,8 @@
             {
               "id": "hk2",
               "name": "Học kỳ 2",
-              "file": "lop6/tiengviet_hk2.json"
+              "file": "lop6/tiengviet_hk2.json",
+              "writing": "lop6/tiengviet_hk2_tlv.json"
             }
           ]
         },
