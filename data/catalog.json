@@ -28,6 +28,11 @@
               "id": "hk1",
               "name": "Học kỳ 1",
               "file": "lop3/tiengviet_hk1.json"
+            },
+            {
+              "id": "hk2",
+              "name": "Học kỳ 2",
+              "file": "lop3/tiengviet_hk2.json"
             }
           ]
         },
@@ -40,6 +45,11 @@
               "id": "hk1",
               "name": "Học kỳ 1",
               "file": "lop3/toan_hk1.json"
+            },
+            {
+              "id": "hk2",
+              "name": "Học kỳ 2",
+              "file": "lop3/toan_hk2.json"
             }
           ]
         },
@@ -52,6 +62,11 @@
               "id": "hk1",
               "name": "Học kỳ 1",
               "file": "lop3/anh_hk1.json"
+            },
+            {
+              "id": "hk2",
+              "name": "Học kỳ 2",
+              "file": "lop3/anh_hk2.json"
             }
           ]
         },
@@ -64,6 +79,11 @@
               "id": "hk1",
               "name": "Học kỳ 1",
               "file": "lop3/tinhoc_hk1.json"
+            },
+            {
+              "id": "hk2",
+              "name": "Học kỳ 2",
+              "file": "lop3/tinhoc_hk2.json"
             }
           ]
         },
@@ -76,6 +96,11 @@
               "id": "hk1",
               "name": "Học kỳ 1",
               "file": "lop3/congnghe_hk1.json"
+            },
+            {
+              "id": "hk2",
+              "name": "Học kỳ 2",
+              "file": "lop3/congnghe_hk2.json"
             }
           ]
         }
@@ -120,6 +145,11 @@
               "id": "hk1",
               "name": "Học kỳ 1",
               "file": "lop6/anh_hk1.json"
+            },
+            {
+              "id": "hk2",
+              "name": "Học kỳ 2",
+              "file": "lop6/anh_hk2.json"
             }
           ]
         },

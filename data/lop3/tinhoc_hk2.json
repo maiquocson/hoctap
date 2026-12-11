@@ -1,0 +1,3377 @@
+{
+ "title": "Tin học lớp 3 – Học kỳ 2",
+ "lessons": [
+  {
+   "id": "t1",
+   "title": "Bài 9. Thực hành với tệp và thư mục trong máy tính",
+   "theory": {
+    "intro": "Chủ đề 3 – Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin. Ở Bài 8 con đã biết tệp, thư mục và cây thư mục. Bài 9 là bài thực hành: con mở cửa sổ làm việc với tệp và thư mục, tạo thư mục mới, đổi tên, xoá thư mục và tìm một tệp cho trước.",
+    "sections": [
+     {
+      "heading": "1. Mở cửa sổ làm việc với tệp và thư mục",
+      "content": "Bước 1: Nháy đúp chuột vào biểu tượng This PC (hoặc File Explorer) trên màn hình nền.\nBước 2: Nháy chuột vào This PC ở khung bên trái và quan sát khung bên phải: con thấy các ổ đĩa như ổ C:, ổ D:.\nBước 3: Nháy đúp vào một ổ đĩa (ví dụ ổ C:) để xem bên trong có những thư mục và tệp nào.\nCửa sổ có hai khung:\n- Khung bên trái: hiện cây thư mục (các ổ đĩa, thư mục xếp lồng nhau).\n- Khung bên phải: hiện nội dung bên trong ổ đĩa hoặc thư mục đang chọn.",
+      "examples": [
+       "Muốn xem trong ổ D: có gì → nháy đúp vào ổ D: ở khung bên phải, hoặc nháy vào ổ D: ở khung bên trái.",
+       "Nháy đúp vào thư mục “Hoc tap” → khung bên phải hiện các tệp và thư mục con nằm trong “Hoc tap”."
+      ]
+     },
+     {
+      "heading": "2. Tạo thư mục mới",
+      "content": "Bước 1: Mở nơi muốn đặt thư mục mới (ví dụ chọn ổ D: ở khung bên trái).\nBước 2: Trên dải lệnh Home, chọn New Folder.\nBước 3: Thư mục mới xuất hiện với tên tạm là “New folder”. Con gõ tên mới (ví dụ “Truyen tranh”) rồi nhấn phím Enter.\nMuốn tạo thư mục con bên trong “Truyen tranh”: nháy đúp để mở “Truyen tranh” trước, rồi làm lại các bước trên.",
+      "examples": [
+       "Tạo cây thư mục: ổ D: → “Truyen tranh” → ba thư mục con “Do-re-mon”, “Trang Quynh”, “Co-nan”.",
+       "Nếu quên mở “Truyen tranh” trước khi chọn New Folder, thư mục mới sẽ nằm ngay trong ổ D: chứ không nằm trong “Truyen tranh”."
+      ]
+     },
+     {
+      "heading": "3. Đổi tên thư mục",
+      "content": "Bước 1: Nháy chuột để chọn thư mục cần đổi tên.\nBước 2: Trên dải lệnh Home, chọn Rename.\nBước 3: Gõ tên mới rồi nhấn Enter.\nĐổi tên chỉ thay tên gọi, các tệp bên trong thư mục vẫn còn nguyên.",
+      "examples": [
+       "Chọn thư mục “Do-re-mon” → Rename → gõ “Hoang tu Ech” → Enter."
+      ]
+     },
+     {
+      "heading": "4. Xoá thư mục",
+      "content": "Bước 1: Nháy chuột để chọn thư mục cần xoá.\nBước 2: Trên dải lệnh Home, chọn Delete.\nChú ý: xoá thư mục thì mọi tệp và thư mục con bên trong nó cũng bị xoá theo. Thư mục bị xoá được đưa vào Thùng rác (Recycle Bin). Trước khi xoá, con cần kiểm tra kĩ và chỉ xoá thư mục của mình.",
+      "examples": [
+       "Chọn thư mục “Co-nan” → Delete → thư mục “Co-nan” biến mất khỏi “Truyen tranh”."
+      ]
+     },
+     {
+      "heading": "5. Tìm tệp trong thư mục cho trước",
+      "content": "Muốn tìm một tệp, con cần biết tệp nằm trong thư mục nào, rồi mở lần lượt từng thư mục theo đường đi trên cây thư mục, từ ngoài vào trong.\nCó hai cách mở:\n- Nháy vào thư mục, thư mục con ở khung bên trái.\n- Nháy đúp vào từng thư mục ở khung bên phải.",
+      "examples": [
+       "Tìm tệp “ho_va_ca.jpg” nằm trong D: → “Hinh anh” → “Dong vat”: mở ổ D:, nháy đúp “Hinh anh”, nháy đúp “Dong vat” rồi tìm tệp ở khung bên phải."
+      ]
+     }
+    ],
+    "memorize": [
+     "Khung bên trái hiện cây thư mục; khung bên phải hiện nội dung thư mục đang chọn.",
+     "Nháy đúp vào thư mục để mở và xem bên trong.",
+     "Tạo thư mục: mở nơi cần tạo → Home → New Folder → gõ tên → Enter.",
+     "Đổi tên: chọn thư mục → Home → Rename → gõ tên mới → Enter.",
+     "Xoá: chọn thư mục → Home → Delete. Xoá thư mục thì mọi thứ bên trong cũng bị xoá.",
+     "Muốn làm gì với thư mục nào thì phải chọn thư mục đó trước.",
+     "Tìm tệp: mở lần lượt các thư mục theo đường đi trên cây thư mục."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t1-q1",
+     "q": "Để mở cửa sổ làm việc với tệp và thư mục, em nháy đúp chuột vào biểu tượng nào trên màn hình nền?",
+     "options": [
+      "Recycle Bin",
+      "This PC",
+      "Paint",
+      "Basic Mouse Skills"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Biểu tượng nào mở ra nơi xem các ổ đĩa, thư mục và tệp.\nDấu hiệu nhận biết: trong bài, sau khi mở biểu tượng này con nháy vào mục cùng tên ở khung bên trái để thấy các ổ đĩa.\nCách nghĩ: con nhớ lại biểu tượng có hình chiếc máy tính trên màn hình nền. Nó có tên là gì?\nTự kiểm tra: Paint là phần mềm vẽ tranh – không phải nơi xem thư mục."
+    },
+    {
+     "id": "t1-q2",
+     "q": "Trong cửa sổ làm việc với tệp và thư mục, khung bên trái hiển thị gì?",
+     "options": [
+      "Chỉ hiển thị các bức ảnh",
+      "Bàn phím ảo để gõ chữ",
+      "Cây thư mục gồm các ổ đĩa và thư mục",
+      "Nội dung của một trang chiếu"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nhiệm vụ của khung bên trái trong cửa sổ.\nDấu hiệu nhận biết: cửa sổ có hai khung: một khung cho con thấy “cả cái cây”, một khung cho con thấy bên trong một thư mục.\nCách nghĩ: nhớ lại Bài 8: các thư mục lồng nhau tạo thành cấu trúc gì? Khung bên trái giúp con nhìn cấu trúc đó.\nTự kiểm tra: trang chiếu thuộc phần mềm trình chiếu, không thuộc cửa sổ thư mục."
+    },
+    {
+     "id": "t1-q3",
+     "q": "Trong cửa sổ làm việc với tệp và thư mục, khung bên phải hiển thị gì?",
+     "options": [
+      "Nội dung bên trong ổ đĩa hoặc thư mục đang chọn",
+      "Danh sách các phần mềm trò chơi",
+      "Ngày giờ của máy tính",
+      "Hình nền của màn hình"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Khung bên phải dùng để cho con xem gì.\nDấu hiệu nhận biết: khi con chọn một thư mục ở khung bên trái, khung bên phải thay đổi theo.\nCách nghĩ: chọn thư mục “Truyen tranh” thì con thấy các thư mục “Do-re-mon”, “Co-nan” hiện ra ở đâu?\nTự kiểm tra: ngày giờ thường hiện ở góc thanh công việc, không phải trong khung bên phải."
+    },
+    {
+     "id": "t1-q4",
+     "q": "Muốn xem bên trong ổ đĩa D: có những gì, em làm thế nào?",
+     "options": [
+      "Nháy nút phải chuột vào màn hình nền",
+      "Nhấn phím Delete",
+      "Nháy đúp chuột vào ổ đĩa D:",
+      "Kéo thả ổ D: vào Thùng rác"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thao tác để mở ổ đĩa D: ra xem.\nDấu hiệu nhận biết: muốn “vào trong” một ổ đĩa hay một thư mục, con dùng thao tác chuột đã học để mở.\nCách nghĩ: con mở một biểu tượng trên màn hình nền bằng thao tác chuột nào? Mở ổ đĩa cũng làm như vậy.\nTự kiểm tra: làm xong, khung bên phải phải hiện ra các thư mục, tệp nằm trong ổ D:. Thao tác con chọn có làm được vậy không?"
+    },
+    {
+     "id": "t1-q5",
+     "q": "Lệnh New Folder nằm trên dải lệnh nào?",
+     "options": [
+      "Home",
+      "View",
+      "Share",
+      "File"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên dải lệnh chứa lệnh tạo thư mục mới.\nDấu hiệu nhận biết: trong bài, ba lệnh New Folder, Rename, Delete nằm cùng một dải lệnh.\nCách nghĩ: nhớ lại bước 2 của việc tạo thư mục: trên dải lệnh nào, con chọn New Folder?\nTự kiểm tra: đọc lại các bước tạo thư mục trong phần lý thuyết."
+    },
+    {
+     "id": "t1-q6",
+     "q": "Lệnh nào dùng để tạo thư mục mới?",
+     "options": [
+      "Rename",
+      "Delete",
+      "Copy",
+      "New Folder"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên lệnh tạo thư mục mới.\nDấu hiệu nhận biết: trên dải lệnh Home có lệnh tạo, lệnh đổi tên và lệnh xoá thư mục.\nCách nghĩ: nhớ lại bước 2 khi tạo thư mục “Truyen tranh” trong bài: con chọn lệnh gì?\nTự kiểm tra: Delete nghĩa là xoá – chắc chắn không dùng để tạo."
+    },
+    {
+     "id": "t1-q7",
+     "q": "Lệnh nào dùng để đổi tên thư mục?",
+     "options": [
+      "New Folder",
+      "Rename",
+      "Delete",
+      "Open"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên lệnh đổi tên thư mục.\nDấu hiệu nhận biết: lệnh này nằm trên dải lệnh Home, dùng sau khi đã chọn thư mục.\nCách nghĩ: nhớ lại ví dụ đổi tên thư mục “Do-re-mon” trong bài: con chọn lệnh gì?\nTự kiểm tra: Open nghĩa là mở – mở thì không đổi được tên."
+    },
+    {
+     "id": "t1-q8",
+     "q": "Lệnh nào dùng để xoá thư mục đang chọn?",
+     "options": [
+      "Delete",
+      "Rename",
+      "New Folder",
+      "Save"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên lệnh xoá thư mục.\nDấu hiệu nhận biết: lệnh này cùng tên với một phím trên bàn phím dùng để xoá kí tự.\nCách nghĩ: nhớ lại bước xoá thư mục “Co-nan” trong bài: chọn thư mục, rồi chọn lệnh gì trên dải lệnh Home?\nTự kiểm tra: Save nghĩa là lưu – lưu lại chứ không xoá đi."
+    },
+    {
+     "id": "t1-q9",
+     "q": "Khi vừa chọn New Folder, thư mục mới có tên tạm là gì?",
+     "options": [
+      "Thu muc 1",
+      "Folder moi",
+      "New folder",
+      "Khong ten"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên mà máy tự đặt cho thư mục vừa tạo.\nDấu hiệu nhận biết: máy tính tự đặt một tên tạm, con sẽ gõ tên mới đè lên.\nCách nghĩ: nhớ lại bước 3 của việc tạo thư mục trong phần lý thuyết.\nTự kiểm tra: máy không tự đặt tên tiếng Việt cho thư mục."
+    },
+    {
+     "id": "t1-q10",
+     "q": "Sau khi gõ tên mới cho thư mục, em nhấn phím nào để kết thúc?",
+     "options": [
+      "Phím Esc",
+      "Phím Enter",
+      "Phím Delete",
+      "Phím cách (Space)"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím dùng để xác nhận tên vừa gõ.\nDấu hiệu nhận biết: phím này cũng dùng để xuống dòng khi gõ văn bản.\nCách nghĩ: nhớ lại bước cuối của việc tạo hay đổi tên thư mục trong bài.\nTự kiểm tra: phím Delete sẽ xoá thư mục – không phải để xác nhận tên."
+    },
+    {
+     "id": "t1-q11",
+     "q": "Em muốn tạo thư mục “Co-nan” nằm bên trong thư mục “Truyen tranh”. Việc đầu tiên em cần làm là gì?",
+     "options": [
+      "Chọn lệnh Delete",
+      "Đổi tên thư mục “Truyen tranh”",
+      "Tắt máy tính",
+      "Nháy đúp mở thư mục “Truyen tranh”"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Muốn thư mục con nằm trong “Truyen tranh” thì phải làm gì trước.\nDấu hiệu nhận biết: thư mục mới luôn được tạo ở chỗ đang mở.\nCách nghĩ: nếu con đang đứng ở ổ D: mà tạo thư mục thì nó nằm ở đâu? Vậy để nó nằm trong “Truyen tranh”, con phải “đi vào” đâu trước?\nTự kiểm tra: đổi tên hay xoá “Truyen tranh” không giúp tạo thêm thư mục con."
+    },
+    {
+     "id": "t1-q12",
+     "q": "Bạn Na đang mở ổ D: và chọn New Folder để tạo thư mục “Hoc tap”. Thư mục “Hoc tap” sẽ nằm ở đâu?",
+     "options": [
+      "Ngay trong ổ D:",
+      "Trong ổ C:",
+      "Trong Thùng rác",
+      "Trên màn hình nền"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vị trí của thư mục mới tạo.\nDấu hiệu nhận biết: thư mục mới xuất hiện ở nơi đang mở khi bấm New Folder.\nCách nghĩ: bạn Na đang mở nơi nào khi bấm lệnh? Thư mục mới sẽ xuất hiện ngay tại nơi đó.\nTự kiểm tra: Thùng rác chứa đồ đã xoá, không phải chỗ tạo thư mục mới."
+    },
+    {
+     "id": "t1-q13",
+     "q": "Trước khi chọn lệnh Rename để đổi tên thư mục “Do-re-mon”, em phải làm gì?",
+     "options": [
+      "Nháy chuột chọn thư mục “Do-re-mon”",
+      "Nháy chuột vào Thùng rác",
+      "Mở phần mềm trình chiếu",
+      "Tạo một thư mục mới"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bước cần làm trước khi đổi tên.\nDấu hiệu nhận biết: máy tính chỉ làm việc với thư mục đang được chọn.\nCách nghĩ: nếu con không chọn thư mục nào, máy có biết con muốn đổi tên thư mục nào không?\nTự kiểm tra: tạo thêm thư mục mới không liên quan đến việc đổi tên thư mục đã có."
+    },
+    {
+     "id": "t1-q14",
+     "q": "Em đổi tên thư mục “Do-re-mon” thành “Hoang tu Ech”. Các tệp bên trong thư mục đó sẽ thế nào?",
+     "options": [
+      "Bị xoá hết",
+      "Vẫn còn nguyên trong thư mục",
+      "Chuyển sang ổ C:",
+      "Biến thành thư mục con"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đổi tên có ảnh hưởng tới các tệp bên trong không.\nDấu hiệu nhận biết: đổi tên chỉ thay chữ ghi trên nhãn của thư mục.\nCách nghĩ: giống như con thay nhãn tên trên chiếc hộp bút: bút trong hộp có mất đi không?\nTự kiểm tra: chỉ lệnh xoá mới làm mất các tệp."
+    },
+    {
+     "id": "t1-q15",
+     "q": "Em xoá thư mục “Truyen tranh” có chứa 3 thư mục con. Ba thư mục con đó sẽ thế nào?",
+     "options": [
+      "Vẫn nằm lại trong ổ D:",
+      "Tự chuyển ra màn hình nền",
+      "Bị xoá theo",
+      "Được đổi tên mới"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điều gì xảy ra với thư mục con khi xoá thư mục chứa nó.\nDấu hiệu nhận biết: thư mục con nằm bên trong thư mục lớn.\nCách nghĩ: nếu con vứt cả chiếc hộp đi thì những thứ đựng trong hộp đi đâu?\nTự kiểm tra: lệnh xoá không làm việc đổi tên thư mục."
+    },
+    {
+     "id": "t1-q16",
+     "q": "Vì sao trước khi xoá thư mục, em cần kiểm tra thật kĩ?",
+     "options": [
+      "Vì xoá thư mục làm máy tính chạy chậm",
+      "Vì xoá thư mục sẽ tắt máy tính",
+      "Vì xoá thư mục làm hỏng chuột",
+      "Vì xoá thư mục thì các tệp bên trong cũng bị xoá theo"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lí do phải cẩn thận khi xoá.\nDấu hiệu nhận biết: thư mục có thể chứa nhiều tệp quan trọng của em và của người khác.\nCách nghĩ: khi xoá một thư mục, những gì nằm bên trong nó bị ảnh hưởng thế nào? Điều đó có thể gây mất gì?\nTự kiểm tra: xoá thư mục là việc trên màn hình, không làm hỏng chiếc chuột."
+    },
+    {
+     "id": "t1-q17",
+     "q": "Thư mục bị xoá bằng lệnh Delete được đưa vào đâu?",
+     "options": [
+      "Thùng rác (Recycle Bin)",
+      "Ổ đĩa D:",
+      "Thư mục New folder",
+      "Phần mềm Paint"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nơi chứa thư mục vừa bị xoá.\nDấu hiệu nhận biết: trên màn hình nền có một biểu tượng hình chiếc thùng.\nCách nghĩ: ngoài đời, đồ không dùng nữa con bỏ vào đâu? Máy tính cũng có một chỗ giống vậy.\nTự kiểm tra: Paint là phần mềm vẽ, không chứa thư mục."
+    },
+    {
+     "id": "t1-q18",
+     "q": "Em muốn tìm tệp ảnh “con_meo.jpg” nằm trong ổ D: → thư mục “Hinh anh” → thư mục “Vat nuoi”. Em mở theo thứ tự nào?",
+     "options": [
+      "Mở “Vat nuoi” → “Hinh anh” → ổ D:",
+      "Mở ổ D: → “Hinh anh” → “Vat nuoi”",
+      "Mở “Hinh anh” → ổ D: → “Vat nuoi”",
+      "Mở ổ C: → “Vat nuoi” → “Hinh anh”"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thứ tự mở các thư mục để đến được tệp.\nDấu hiệu nhận biết: đề cho đường đi của tệp trên cây thư mục: cái đứng trước chứa cái đứng sau.\nCách nghĩ: con phải mở cái “bọc ngoài cùng” trước hay cái nằm sâu nhất trước? Chưa mở cái ngoài thì có thấy cái bên trong không?\nTự kiểm tra: tệp nằm trong ổ D:, vậy bắt đầu từ ổ khác là đi sai đường."
+    },
+    {
+     "id": "t1-q19",
+     "q": "Có mấy cách mở thư mục để tìm tệp được nêu trong bài?",
+     "options": [
+      "1 cách",
+      "3 cách",
+      "4 cách",
+      "2 cách"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Số cách mở thư mục khi tìm tệp.\nDấu hiệu nhận biết: cửa sổ có hai khung, mỗi khung cho một cách mở.\nCách nghĩ: nhớ lại: một cách dùng khung bên trái, một cách dùng khung bên phải. Đếm xem.\nTự kiểm tra: đọc lại phần “Tìm tệp trong thư mục cho trước”."
+    },
+    {
+     "id": "t1-q20",
+     "q": "Ở khung bên phải, muốn mở thư mục “Hoc tap” em làm thao tác nào?",
+     "options": [
+      "Nháy đúp chuột vào thư mục",
+      "Nháy nút phải chuột một lần",
+      "Lăn nút cuộn chuột",
+      "Nhấn phím Delete"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thao tác chuột để mở thư mục ở khung bên phải.\nDấu hiệu nhận biết: mở thư mục giống mở một biểu tượng trên màn hình nền.\nCách nghĩ: lúc đầu bài, con mở biểu tượng This PC trên màn hình nền bằng thao tác chuột nào? Làm tương tự với thư mục.\nTự kiểm tra: phím Delete dùng để xoá, không dùng để mở."
+    },
+    {
+     "id": "t1-q21",
+     "q": "Bạn Minh nháy một lần vào thư mục “Am nhac” rồi chọn Delete. Điều gì xảy ra?",
+     "options": [
+      "Thư mục “Am nhac” được mở ra",
+      "Thư mục “Am nhac” được đổi tên",
+      "Thư mục “Am nhac” bị xoá",
+      "Một thư mục mới được tạo"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Kết quả của các thao tác bạn Minh làm.\nDấu hiệu nhận biết: nháy một lần là chọn; sau đó lệnh được chọn sẽ áp dụng cho thư mục đó.\nCách nghĩ: lệnh Delete có nghĩa là gì? Áp dụng lên thư mục đang chọn thì sao?\nTự kiểm tra: muốn mở thì phải nháy đúp, bạn Minh chỉ nháy một lần."
+    },
+    {
+     "id": "t1-q22",
+     "q": "Bạn Lan tạo nhầm thư mục tên “Truyen tranhh” (thừa chữ h). Cách sửa nhanh nhất là gì?",
+     "options": [
+      "Xoá ổ đĩa D:",
+      "Chọn thư mục rồi dùng Rename để gõ lại tên đúng",
+      "Tắt máy rồi bật lại",
+      "Tạo thêm thư mục “New folder”"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách sửa tên thư mục bị gõ sai.\nDấu hiệu nhận biết: chỉ có tên bị sai, thư mục vẫn cần dùng.\nCách nghĩ: lệnh nào giúp con đặt lại tên mà không phải làm lại từ đầu?\nTự kiểm tra: tắt máy bật lại không làm thay đổi tên thư mục."
+    },
+    {
+     "id": "t1-q23",
+     "q": "Trong ví dụ của bài, thư mục “Truyen tranh” được tạo trong ổ đĩa nào?",
+     "options": [
+      "Ổ C:",
+      "Ổ E:",
+      "Thùng rác",
+      "Ổ D:"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Ổ đĩa chứa thư mục “Truyen tranh” trong bài thực hành.\nDấu hiệu nhận biết: bước 1 của nhiệm vụ tạo thư mục là chọn một ổ đĩa ở khung bên trái.\nCách nghĩ: nhớ lại: ổ C: thường chứa phần mềm của máy; bài thực hành chọn ổ khác để lưu đồ của mình.\nTự kiểm tra: Thùng rác không phải là ổ đĩa."
+    },
+    {
+     "id": "t1-q24",
+     "q": "Ổ đĩa C:, ổ đĩa D: trong máy tính dùng để làm gì?",
+     "options": [
+      "Lưu trữ tệp và thư mục",
+      "Phát ra âm thanh",
+      "Gõ chữ vào máy",
+      "Chiếu hình lên tường"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Công dụng của ổ đĩa.\nDấu hiệu nhận biết: trên cây thư mục, ổ đĩa nằm ở gốc, mọi thư mục đều nằm trong ổ đĩa.\nCách nghĩ: nếu thư mục giống ngăn tủ thì ổ đĩa giống cái gì? Cái đó dùng để làm gì?\nTự kiểm tra: phát âm thanh là việc của loa, không phải ổ đĩa."
+    },
+    {
+     "id": "t1-q25",
+     "q": "Để thấy các ổ đĩa của máy tính, em nháy chuột vào mục nào ở khung bên trái?",
+     "options": [
+      "Desktop",
+      "This PC",
+      "Music",
+      "Pictures"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Mục ở khung bên trái giúp hiện các ổ đĩa.\nDấu hiệu nhận biết: mục này cùng tên với biểu tượng con nháy đúp lúc đầu.\nCách nghĩ: nhớ lại Nhiệm vụ 1 của bài: nháy vào mục nào rồi quan sát khung bên phải?\nTự kiểm tra: Music, Pictures là thư mục chứa nhạc và ảnh, không hiện các ổ đĩa."
+    },
+    {
+     "id": "t1-q26",
+     "q": "Em muốn sắp xếp ảnh chụp chuyến tham quan vào một chỗ riêng. Em nên làm gì?",
+     "options": [
+      "Xoá hết các ảnh cũ",
+      "Đổi tên ổ đĩa D:",
+      "Tạo một thư mục mới, ví dụ “Tham quan”, rồi để ảnh vào đó",
+      "Mở phần mềm luyện gõ phím"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách để các ảnh chuyến tham quan nằm gọn một chỗ.\nDấu hiệu nhận biết: thư mục dùng để chứa và sắp xếp tệp.\nCách nghĩ: giống như con dùng một chiếc hộp riêng để đựng bút màu, trong máy tính con dùng gì để đựng riêng một nhóm tệp?\nTự kiểm tra: xoá ảnh cũ không giúp sắp xếp ảnh mới."
+    },
+    {
+     "id": "t1-q27",
+     "q": "Trong các tên sau, tên nào đặt cho thư mục chứa truyện tranh là dễ hiểu nhất?",
+     "options": [
+      "New folder",
+      "abc123",
+      "Thu muc moi 2",
+      "Truyen tranh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tên thư mục nào giúp nhìn là biết bên trong có gì.\nDấu hiệu nhận biết: tên thư mục tốt là tên nói lên nội dung bên trong.\nCách nghĩ: nếu con đặt tên khó hiểu, sau này mở máy con có nhớ trong đó chứa gì không? Tên nào nói đúng “truyện tranh”?\nTự kiểm tra: “New folder” chỉ là tên tạm do máy tự đặt."
+    },
+    {
+     "id": "t1-q28",
+     "q": "Bạn Hà muốn xoá thư mục “Bai tap” của bạn Nam trên máy tính chung của lớp. Bạn Hà nên làm gì?",
+     "options": [
+      "Hỏi ý kiến bạn Nam trước khi xoá",
+      "Xoá ngay không cần hỏi",
+      "Đổi tên rồi xoá",
+      "Chuyển vào thùng rác rồi tắt máy"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách cư xử đúng khi muốn xoá thư mục không phải của mình.\nDấu hiệu nhận biết: thư mục đó thuộc về người khác, bên trong có thể có bài làm quan trọng.\nCách nghĩ: nếu ai đó xoá bài tập của con mà không hỏi, con cảm thấy thế nào?\nTự kiểm tra: đổi tên rồi xoá thì vẫn là xoá đồ của bạn mà không hỏi."
+    },
+    {
+     "id": "t1-q29",
+     "q": "Thứ tự đúng các bước đổi tên thư mục là gì?",
+     "options": [
+      "Gõ tên mới → chọn thư mục → Rename → Enter",
+      "Chọn thư mục → Rename → gõ tên mới → Enter",
+      "Rename → Enter → chọn thư mục → gõ tên mới",
+      "Enter → gõ tên mới → Rename → chọn thư mục"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Sắp xếp các bước đổi tên thư mục cho đúng.\nDấu hiệu nhận biết: mỗi bước phải làm được ngay sau bước đứng trước nó.\nCách nghĩ: con tự hỏi: chưa chọn thư mục thì máy có biết gõ tên vào đâu không? Phím Enter dùng để kết thúc hay bắt đầu?\nTự kiểm tra: thứ tự nào bắt đầu bằng phím Enter là sai, vì Enter là bước xác nhận."
+    },
+    {
+     "id": "t1-q30",
+     "q": "Em muốn mở thư mục “Ke chuyen” nằm trong ổ D:. Ở khung bên trái, em có thể làm gì?",
+     "options": [
+      "Nháy vào ổ D: rồi nháy vào thư mục “Ke chuyen”",
+      "Nhấn phím Delete hai lần",
+      "Kéo thư mục “Ke chuyen” vào Thùng rác",
+      "Chọn lệnh Rename"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách mở thư mục bằng khung bên trái.\nDấu hiệu nhận biết: khung bên trái hiện cây thư mục, con đi từ ổ đĩa vào thư mục.\nCách nghĩ: thư mục “Ke chuyen” nằm trong đâu? Con cần mở nơi chứa nó trước rồi mới chọn nó.\nTự kiểm tra: Rename chỉ đổi tên, không mở được thư mục."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Bài 10. Bảo vệ thông tin khi dùng máy tính",
+   "theory": {
+    "intro": "Chủ đề 4 – Đạo đức, pháp luật và văn hoá trong môi trường số. Bài 10 giúp con biết máy tính có thể lưu giữ và trao đổi thông tin của em và gia đình, thông tin có thể bị lộ ra ngoài, và con cần làm gì để bảo vệ thông tin cá nhân.",
+    "sections": [
+     {
+      "heading": "1. Máy tính lưu trữ thông tin của em và gia đình",
+      "content": "Máy tính có thể lưu giữ nhiều thông tin về em và gia đình, ví dụ:\n- Ảnh chụp gia đình, ảnh sinh nhật của em.\n- Họ tên, ngày sinh, địa chỉ nhà, số điện thoại của bố mẹ.\n- Bài làm, tranh vẽ, video của em.\nNhững thông tin riêng về một người (họ tên, địa chỉ, số điện thoại, ảnh, mật khẩu…) gọi là thông tin cá nhân.",
+      "examples": [
+       "Tệp “sinh_nhat_em.jpg” trong máy tính là ảnh của em → đó là thông tin cá nhân.",
+       "Tên trường, tên lớp, địa chỉ nhà em cũng là thông tin cá nhân."
+      ]
+     },
+     {
+      "heading": "2. Trao đổi thông tin qua máy tính",
+      "content": "Thông tin trong máy tính có thể được chuyển cho người khác theo hai cách:\n- Qua thiết bị nhớ: chép tệp vào USB (thẻ nhớ) rồi cắm sang máy khác.\n- Qua Internet: gửi tin nhắn, thư điện tử, chia sẻ ảnh lên mạng.\nTrao đổi thông tin rất tiện lợi nhưng nếu không cẩn thận, thông tin riêng có thể bị lộ ra ngoài.",
+      "examples": [
+       "Mẹ chép ảnh từ máy tính vào USB để mang đi in → trao đổi qua thiết bị nhớ.",
+       "Chị gửi bài tập cho cô giáo bằng thư điện tử → trao đổi qua Internet."
+      ]
+     },
+     {
+      "heading": "3. Thông tin bị lộ có thể gây hại thế nào?",
+      "content": "Nếu thông tin cá nhân bị lộ, kẻ xấu có thể lợi dụng để:\n- Đe doạ, bắt nạt em.\n- Lừa đảo em và gia đình (giả làm người quen để xin tiền, xin mật khẩu).\n- Tống tiền.\nVì vậy, mỗi người, kể cả trẻ em, đều phải có ý thức bảo vệ thông tin của mình và của gia đình.",
+      "examples": [
+       "Một người lạ biết địa chỉ nhà và giờ em đi học → có thể chờ để dụ dỗ em.",
+       "Kẻ xấu biết mật khẩu của em → có thể vào tài khoản và giả làm em để lừa bạn bè."
+      ]
+     },
+     {
+      "heading": "4. Em làm gì để bảo vệ thông tin?",
+      "content": "- Không cho người lạ biết họ tên, địa chỉ nhà, trường lớp, số điện thoại của em và gia đình.\n- Không gửi tệp cho người lạ và không nhận, không mở tệp do người lạ gửi.\n- Giữ bí mật mật khẩu, không cho bạn bè hay người lạ biết. Chỉ bố mẹ được biết.\n- Không đăng ảnh, thông tin riêng lên mạng khi chưa hỏi bố mẹ.\n- Khi có người lạ hỏi thông tin hoặc đe doạ, em báo ngay cho bố mẹ, thầy cô.",
+      "examples": [
+       "Một tài khoản lạ nhắn: “Cho anh xin địa chỉ nhà để gửi quà” → em không trả lời và báo bố mẹ.",
+       "Bạn hỏi mượn mật khẩu để chơi trò chơi → em lịch sự từ chối."
+      ]
+     }
+    ],
+    "memorize": [
+     "Máy tính có thể lưu trữ thông tin của em và gia đình.",
+     "Có thể trao đổi thông tin qua thiết bị nhớ (USB) hoặc qua Internet.",
+     "Thông tin cá nhân: họ tên, địa chỉ, số điện thoại, ảnh, trường lớp, mật khẩu…",
+     "Không cho người lạ biết tên, địa chỉ nhà của em và gia đình.",
+     "Không gửi tệp cho người lạ, không nhận tệp từ người lạ.",
+     "Giữ bí mật mật khẩu.",
+     "Thông tin bị lộ có thể bị kẻ xấu dùng để đe doạ, bắt nạt, lừa đảo, tống tiền.",
+     "Gặp điều bất thường trên mạng, báo ngay cho bố mẹ, thầy cô."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t2-q1",
+     "q": "Máy tính có thể lưu trữ những thông tin nào về em và gia đình?",
+     "options": [
+      "Chỉ lưu được các bài hát",
+      "Ảnh gia đình, họ tên, địa chỉ, số điện thoại",
+      "Không lưu được thông tin gì về con người",
+      "Chỉ lưu được trò chơi"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Loại thông tin về em và gia đình mà máy tính có thể giữ lại.\nDấu hiệu nhận biết: trong máy tính có tệp hình ảnh, văn bản, âm thanh, video.\nCách nghĩ: ảnh sinh nhật của con, danh bạ số điện thoại của bố mẹ có thể lưu thành tệp trong máy không?\nTự kiểm tra: nhớ lại Bài 8: trong máy tính có tệp văn bản, hình ảnh, âm thanh, video – thông tin về con người có lưu thành những tệp đó được không?"
+    },
+    {
+     "id": "t2-q2",
+     "q": "Có những cách nào để trao đổi thông tin bằng máy tính được nêu trong bài?",
+     "options": [
+      "Qua thiết bị nhớ (USB) hoặc qua Internet",
+      "Chỉ qua đường bưu điện",
+      "Chỉ qua loa máy tính",
+      "Qua bàn phím và chuột"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Hai cách chuyển thông tin từ máy tính này sang người khác.\nDấu hiệu nhận biết: một cách dùng vật cầm tay mang đi được, một cách dùng mạng.\nCách nghĩ: mẹ mang ảnh đi in bằng cái gì? Chị gửi bài cho cô giáo bằng cách nào?\nTự kiểm tra: bàn phím, chuột dùng để nhập thông tin vào máy, không dùng để gửi đi."
+    },
+    {
+     "id": "t2-q3",
+     "q": "Thông tin nào sau đây là thông tin cá nhân của em?",
+     "options": [
+      "Tên một bài hát thiếu nhi",
+      "Màu của bầu trời",
+      "Địa chỉ nhà em",
+      "Tên thủ đô của Việt Nam"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm thông tin riêng gắn với bản thân em.\nDấu hiệu nhận biết: thông tin cá nhân là thông tin cho biết em là ai, ở đâu, liên lạc thế nào.\nCách nghĩ: con tự hỏi với từng lựa chọn: thông tin này chỉ nói về riêng em, hay ai cũng biết?\nTự kiểm tra: tên thủ đô là kiến thức chung mà mọi người đều biết."
+    },
+    {
+     "id": "t2-q4",
+     "q": "Thông tin nào sau đây KHÔNG phải là thông tin cá nhân?",
+     "options": [
+      "Số điện thoại của mẹ em",
+      "Mật khẩu của em",
+      "Ảnh chụp gia đình em",
+      "Tên một loài hoa"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm thông tin không phải là thông tin riêng của em hay gia đình.\nDấu hiệu nhận biết: thông tin cá nhân gắn với một người cụ thể.\nCách nghĩ: lần lượt hỏi: thông tin này có giúp người lạ biết về em hay gia đình em không?\nTự kiểm tra: mật khẩu là thông tin rất riêng, cần giữ bí mật."
+    },
+    {
+     "id": "t2-q5",
+     "q": "Một người lạ nhắn tin hỏi địa chỉ nhà em để “gửi quà”. Em nên làm gì?",
+     "options": [
+      "Gửi ngay địa chỉ nhà",
+      "Không trả lời và báo cho bố mẹ",
+      "Gửi thêm số điện thoại của bố mẹ",
+      "Hẹn gặp người đó ở cổng trường"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách xử lí khi người lạ xin thông tin cá nhân.\nDấu hiệu nhận biết: người hỏi là người lạ, thứ được hỏi là địa chỉ nhà.\nCách nghĩ: nếu kẻ xấu biết nhà em ở đâu thì điều gì nguy hiểm có thể xảy ra? Ai là người con cần kể lại chuyện này?\nTự kiểm tra: lời mời “gửi quà” từ người lạ không làm cho việc cho địa chỉ trở nên an toàn."
+    },
+    {
+     "id": "t2-q6",
+     "q": "Một tài khoản lạ gửi cho em một tệp và bảo “mở ra xem có quà”. Em nên làm gì?",
+     "options": [
+      "Không mở tệp và báo cho bố mẹ",
+      "Mở ngay để xem quà",
+      "Gửi tệp đó cho các bạn cùng lớp",
+      "Lưu tệp vào máy rồi mở sau"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách xử lí tệp do người lạ gửi.\nDấu hiệu nhận biết: người gửi là một tài khoản lạ, lại dụ em bằng “quà”.\nCách nghĩ: tệp từ người lạ có thể chứa thứ gì làm hại máy tính hoặc lấy thông tin của em? Bài học dặn gì về tệp của người lạ?\nTự kiểm tra: gửi tiếp cho bạn bè là làm các bạn cũng gặp nguy hiểm."
+    },
+    {
+     "id": "t2-q7",
+     "q": "Bạn thân hỏi mượn mật khẩu tài khoản học tập của em. Em nên làm gì?",
+     "options": [
+      "Cho bạn mượn vì là bạn thân",
+      "Viết mật khẩu lên bảng lớp",
+      "Lịch sự từ chối, giữ bí mật mật khẩu",
+      "Đổi mật khẩu thành tên của bạn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách giữ mật khẩu khi có người hỏi.\nDấu hiệu nhận biết: mật khẩu là “chìa khoá” vào tài khoản của em.\nCách nghĩ: con có đưa chìa khoá nhà cho người khác giữ không? Bài học dặn mật khẩu chỉ ai được biết?\nTự kiểm tra: viết lên bảng thì cả lớp đều biết – càng không an toàn."
+    },
+    {
+     "id": "t2-q8",
+     "q": "Vì sao em không nên cho người lạ biết thông tin cá nhân?",
+     "options": [
+      "Vì thông tin cá nhân rất dài, khó gõ",
+      "Vì kẻ xấu có thể lợi dụng để đe doạ, lừa đảo",
+      "Vì máy tính sẽ chạy chậm",
+      "Vì người lạ không biết đọc"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lí do cần giữ kín thông tin cá nhân.\nDấu hiệu nhận biết: bài học nói về những điều xấu có thể xảy ra khi thông tin bị lộ.\nCách nghĩ: nếu một kẻ xấu biết tên, nhà, trường của con, họ có thể làm những gì gây hại cho con và gia đình?\nTự kiểm tra: việc thông tin dài hay ngắn không liên quan đến an toàn."
+    },
+    {
+     "id": "t2-q9",
+     "q": "Kẻ xấu có thể dùng thông tin cá nhân bị lộ để làm gì?",
+     "options": [
+      "Đe doạ, bắt nạt, lừa đảo, tống tiền",
+      "Giúp em học giỏi hơn",
+      "Sửa máy tính cho em",
+      "Tặng quà sinh nhật cho em"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Những việc xấu kẻ gian có thể làm với thông tin bị lộ.\nDấu hiệu nhận biết: đề nói “kẻ xấu”, vậy việc họ làm sẽ có hại cho em.\nCách nghĩ: nhớ lại phần “Thông tin bị lộ có thể gây hại thế nào?” trong bài.\nTự kiểm tra: giúp em học giỏi là việc tốt – kẻ xấu không làm việc đó."
+    },
+    {
+     "id": "t2-q10",
+     "q": "Ai là người em có thể cho biết mật khẩu của mình?",
+     "options": [
+      "Người lạ trên mạng",
+      "Bạn cùng lớp",
+      "Người bán hàng",
+      "Bố mẹ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Người được phép biết mật khẩu của em.\nDấu hiệu nhận biết: mật khẩu là bí mật; càng nhiều người biết thì càng dễ bị lộ.\nCách nghĩ: với từng người, con hỏi: người này có phải người con biết rõ, luôn lo cho sự an toàn của con không? Người đó có cần biết mật khẩu để giúp con không?\nTự kiểm tra: người lạ trên mạng là người con không biết rõ."
+    },
+    {
+     "id": "t2-q11",
+     "q": "Em định đăng ảnh cả nhà đi chơi kèm địa chỉ nhà lên mạng. Em nên làm gì trước?",
+     "options": [
+      "Đăng ngay cho mọi người cùng xem",
+      "Đăng thêm số điện thoại cho đầy đủ",
+      "Hỏi ý kiến bố mẹ trước khi đăng",
+      "Gửi cho người lạ xem trước"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Việc cần làm trước khi đăng ảnh và thông tin gia đình lên mạng.\nDấu hiệu nhận biết: ảnh gia đình và địa chỉ nhà là thông tin của cả nhà, không chỉ của riêng em.\nCách nghĩ: thông tin đó là của ai? Ai cần đồng ý trước khi chia sẻ cho người khác thấy?\nTự kiểm tra: thêm số điện thoại là làm lộ thêm thông tin."
+    },
+    {
+     "id": "t2-q12",
+     "q": "USB (thẻ nhớ) là gì?",
+     "options": [
+      "Một phần mềm vẽ tranh",
+      "Một thiết bị nhớ dùng để chép và mang thông tin đi",
+      "Một trang web tìm kiếm",
+      "Một loại bàn phím"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên gọi đúng của USB.\nDấu hiệu nhận biết: trong bài, USB là một cách để trao đổi thông tin.\nCách nghĩ: mẹ chép ảnh vào USB rồi cầm đi in – vậy USB giống như cái gì?\nTự kiểm tra: USB là đồ vật cầm được, không phải phần mềm hay trang web."
+    },
+    {
+     "id": "t2-q13",
+     "q": "Khi có người lạ nhắn tin đe doạ em trên mạng, em nên làm gì?",
+     "options": [
+      "Báo ngay cho bố mẹ hoặc thầy cô",
+      "Giấu kín không kể với ai",
+      "Nhắn lại đe doạ người đó",
+      "Gửi ảnh của em cho người đó"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách xử lí khi bị đe doạ trên mạng.\nDấu hiệu nhận biết: em là trẻ em, gặp chuyện nguy hiểm cần người lớn giúp.\nCách nghĩ: con tự giải quyết được không? Ai có thể bảo vệ con trong chuyện này?\nTự kiểm tra: gửi thêm ảnh cho người lạ là làm lộ thêm thông tin."
+    },
+    {
+     "id": "t2-q14",
+     "q": "Câu nào sau đây nói ĐÚNG về việc bảo vệ thông tin?",
+     "options": [
+      "Trẻ em không cần bảo vệ thông tin",
+      "Chỉ người lớn mới có thông tin cá nhân",
+      "Thông tin trên máy tính không bao giờ bị lộ",
+      "Mỗi người, kể cả trẻ em, cần bảo vệ thông tin của mình và gia đình"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Câu nói đúng về ai cần bảo vệ thông tin.\nDấu hiệu nhận biết: em cũng có họ tên, ảnh, trường lớp, mật khẩu riêng.\nCách nghĩ: trẻ em có thông tin cá nhân không? Nếu có thì có cần bảo vệ không?\nTự kiểm tra: bài học nói thông tin có thể bị lộ khi trao đổi nếu không cẩn thận."
+    },
+    {
+     "id": "t2-q15",
+     "q": "Bạn An gửi ảnh chụp thẻ học sinh (có họ tên, trường, lớp) cho một người lạ quen trên mạng. Việc làm đó thế nào?",
+     "options": [
+      "Không an toàn, vì làm lộ thông tin cá nhân",
+      "An toàn, vì chỉ là một tấm ảnh",
+      "An toàn, vì người đó tự nhận là bạn",
+      "Không sao, vì thẻ học sinh không có thông tin gì"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đánh giá việc làm của bạn An.\nDấu hiệu nhận biết: thẻ học sinh có họ tên, trường, lớp; người nhận là người lạ.\nCách nghĩ: người lạ có ảnh đó thì biết thêm những gì về An? Họ có thể tìm đến An không?\nTự kiểm tra: một người “tự nhận” là bạn trên mạng vẫn là người con chưa biết rõ."
+    },
+    {
+     "id": "t2-q16",
+     "q": "Em gặp người lạ trên trò chơi trực tuyến, người đó hỏi tên trường em đang học. Em nên trả lời thế nào?",
+     "options": [
+      "Nói tên trường và cả tên lớp",
+      "Không cho biết và báo bố mẹ nếu người đó hỏi nhiều",
+      "Nói tên trường và giờ tan học",
+      "Gửi ảnh chụp cổng trường"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách trả lời người lạ hỏi tên trường.\nDấu hiệu nhận biết: tên trường cũng là thông tin cá nhân vì giúp người khác tìm ra em.\nCách nghĩ: biết em học trường nào, người lạ có thể đến đâu để tìm em?\nTự kiểm tra: gửi ảnh cổng trường cũng giống như nói ra tên trường."
+    },
+    {
+     "id": "t2-q17",
+     "q": "Cách nào giúp mật khẩu của em an toàn hơn?",
+     "options": [
+      "Dùng ngày sinh của em làm mật khẩu và kể cho bạn bè",
+      "Viết mật khẩu lên bàn học",
+      "Không cho người khác biết mật khẩu",
+      "Đặt mật khẩu là “123”"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Việc làm giữ an toàn cho mật khẩu.\nDấu hiệu nhận biết: mật khẩu an toàn là mật khẩu người khác không đoán được và không biết được.\nCách nghĩ: với mỗi cách, con tự hỏi: người khác có dễ biết hoặc dễ đoán mật khẩu không?\nTự kiểm tra: “123” là dãy số ai cũng đoán ra."
+    },
+    {
+     "id": "t2-q18",
+     "q": "Em có thể trao đổi thông tin qua Internet bằng cách nào?",
+     "options": [
+      "Gửi thư điện tử, tin nhắn",
+      "Cắm USB vào máy",
+      "In ra giấy",
+      "Gọi to qua cửa sổ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách trao đổi thông tin có dùng Internet.\nDấu hiệu nhận biết: Internet là mạng kết nối các máy tính trên khắp thế giới.\nCách nghĩ: trong các cách này, cách nào gửi được thông tin đi xa mà không phải cầm đồ vật mang đi?\nTự kiểm tra: cắm USB là trao đổi qua thiết bị nhớ, không phải qua Internet."
+    },
+    {
+     "id": "t2-q19",
+     "q": "Chép bài tập từ máy tính ở nhà vào USB rồi mang lên máy tính ở trường là trao đổi thông tin theo cách nào?",
+     "options": [
+      "Qua Internet",
+      "Qua thư tay",
+      "Qua điện thoại",
+      "Qua thiết bị nhớ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách trao đổi thông tin trong ví dụ.\nDấu hiệu nhận biết: bài tập được chép ra rồi mang từ nhà lên trường.\nCách nghĩ: nhớ lại hai cách trao đổi thông tin được nêu trong bài. Trong ví dụ, bài tập được chuyển đi nhờ cái gì?\nTự kiểm tra: ví dụ không dùng mạng để gửi bài."
+    },
+    {
+     "id": "t2-q20",
+     "q": "Nhận được tin nhắn: “Con hãy gửi mật khẩu cho cô để cô kiểm tra tài khoản” từ một tài khoản lạ, tự xưng là cô giáo. Em làm gì?",
+     "options": [
+      "Gửi ngay vì là cô giáo",
+      "Không gửi, hỏi lại bố mẹ hoặc cô giáo trực tiếp ở lớp",
+      "Gửi mật khẩu của bạn khác",
+      "Đổi mật khẩu rồi gửi mật khẩu mới"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách xử lí khi tài khoản lạ xin mật khẩu.\nDấu hiệu nhận biết: tài khoản lạ có thể giả danh người quen để lừa đảo.\nCách nghĩ: con có chắc người nhắn đúng là cô giáo không? Làm sao để kiểm tra mà không gửi mật khẩu?\nTự kiểm tra: gửi mật khẩu mới thì kẻ xấu vẫn vào được tài khoản."
+    },
+    {
+     "id": "t2-q21",
+     "q": "Việc làm nào sau đây giúp bảo vệ thông tin khi dùng máy tính?",
+     "options": [
+      "Nhận mọi tệp người lạ gửi",
+      "Kể tên trường, lớp cho người lạ",
+      "Không gửi tệp cho người lạ",
+      "Đăng mật khẩu lên mạng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn việc làm giúp thông tin an toàn.\nDấu hiệu nhận biết: bảo vệ thông tin là giữ cho thông tin không lọt vào tay người lạ, kẻ xấu.\nCách nghĩ: với mỗi việc, hỏi: việc này làm thông tin của em kín hơn hay lộ ra hơn?\nTự kiểm tra: kể tên trường cho người lạ là làm lộ thông tin."
+    },
+    {
+     "id": "t2-q22",
+     "q": "Việc làm nào sau đây có thể làm lộ thông tin của gia đình em?",
+     "options": [
+      "Đọc truyện trên máy tính",
+      "Đọc to số điện thoại của bố cho người lạ gọi điện hỏi",
+      "Tắt máy tính sau khi dùng",
+      "Hỏi bố mẹ trước khi đăng ảnh"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc làm khiến thông tin gia đình bị lộ.\nDấu hiệu nhận biết: thông tin gia đình gồm số điện thoại, địa chỉ, ảnh của bố mẹ, anh chị…\nCách nghĩ: việc nào đưa thông tin của gia đình cho người không quen biết?\nTự kiểm tra: hỏi bố mẹ trước khi đăng ảnh là việc làm đúng."
+    },
+    {
+     "id": "t2-q23",
+     "q": "Bạn Bình nói: “Mình là trẻ con, chẳng ai thèm lấy thông tin của mình đâu.” Em thấy ý kiến đó thế nào?",
+     "options": [
+      "Đúng, trẻ em không có thông tin gì",
+      "Sai, nhưng trẻ em chỉ cần giữ kín mật khẩu, còn tên trường, địa chỉ thì kể thoải mái",
+      "Sai, vì kẻ xấu vẫn có thể lợi dụng thông tin của trẻ em",
+      "Đúng, vì máy tính tự bảo vệ hết"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ý kiến của Bình đúng hay sai và vì sao.\nDấu hiệu nhận biết: bài học nói “mỗi người, kể cả trẻ em” đều cần bảo vệ thông tin.\nCách nghĩ: kẻ xấu có thể bắt nạt, dụ dỗ, lừa trẻ em không? Thông tin của em có giúp chúng tìm đến bố mẹ em không?\nTự kiểm tra: máy tính không tự biết điều gì là bí mật của em."
+    },
+    {
+     "id": "t2-q24",
+     "q": "Em dùng máy tính chung ở thư viện và đăng nhập tài khoản học tập. Khi dùng xong, em nên làm gì?",
+     "options": [
+      "Đăng xuất tài khoản trước khi rời đi",
+      "Để nguyên cho người sau dùng tiếp",
+      "Viết mật khẩu ra giấy dán lên màn hình",
+      "Tắt màn hình nhưng vẫn đăng nhập"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Việc cần làm để người sau không vào được tài khoản của em.\nDấu hiệu nhận biết: máy tính chung có nhiều người dùng sau em.\nCách nghĩ: nếu tài khoản vẫn mở, người ngồi sau có xem được thông tin của em không?\nTự kiểm tra: tắt màn hình không làm tài khoản đóng lại."
+    },
+    {
+     "id": "t2-q25",
+     "q": "Trong các thông tin sau, thông tin nào em có thể chia sẻ với bạn bè cùng lớp mà không lo bị lộ bí mật?",
+     "options": [
+      "Mật khẩu tài khoản",
+      "Mã số thẻ ngân hàng của bố",
+      "Bộ phim hoạt hình em yêu thích",
+      "Mật khẩu wifi của nhà"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thông tin nào không phải là bí mật cần giữ.\nDấu hiệu nhận biết: thông tin bí mật là thông tin kẻ xấu có thể dùng để vào tài khoản hay lấy tiền.\nCách nghĩ: nếu cả lớp biết thông tin này, có điều gì xấu xảy ra với em hay gia đình không?\nTự kiểm tra: mật khẩu, dù của tài khoản nào, đều cần giữ kín."
+    },
+    {
+     "id": "t2-q26",
+     "q": "Một trang web hiện thông báo: “Chúc mừng bạn trúng thưởng! Nhập họ tên, địa chỉ để nhận quà.” Em nên làm gì?",
+     "options": [
+      "Nhập ngay để nhận quà",
+      "Nhập địa chỉ của bạn thân",
+      "Nhập số điện thoại của mẹ",
+      "Không nhập gì, đóng trang và hỏi bố mẹ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách xử lí thông báo trúng thưởng lạ trên mạng.\nDấu hiệu nhận biết: trang web lạ đòi thông tin cá nhân để “nhận quà”.\nCách nghĩ: con có tham gia cuộc thi nào đâu mà lại trúng thưởng? Đây có thể là trò gì của kẻ xấu?\nTự kiểm tra: nhập thông tin của người khác cũng là làm lộ thông tin."
+    },
+    {
+     "id": "t2-q27",
+     "q": "Thông tin cá nhân của em có thể bị lộ khi nào?",
+     "options": [
+      "Khi em trao đổi thông tin trên máy tính mà không cẩn thận",
+      "Khi em ngủ",
+      "Khi em đọc sách giấy",
+      "Khi em tắt máy tính"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lúc nào thông tin cá nhân của em có thể lọt ra ngoài.\nDấu hiệu nhận biết: thông tin chỉ bị lộ khi nó đến được tay người khác.\nCách nghĩ: trong mỗi tình huống, thông tin của em có được gửi đi cho ai không?\nTự kiểm tra: đọc sách giấy không gửi thông tin của em cho ai."
+    },
+    {
+     "id": "t2-q28",
+     "q": "Bạn Mai nhận được tin nhắn bắt nạt từ một người lạ. Bạn bè có thể giúp Mai bằng cách nào?",
+     "options": [
+      "Chia sẻ tin nhắn đó cho cả lớp cười",
+      "Khuyên Mai kể với bố mẹ, thầy cô",
+      "Nhắn tin chửi lại người lạ",
+      "Bảo Mai giữ bí mật một mình"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc làm đúng khi bạn bị bắt nạt trên mạng.\nDấu hiệu nhận biết: chuyện bắt nạt cần người lớn giúp xử lí.\nCách nghĩ: việc nào giúp Mai an toàn hơn, việc nào làm Mai buồn hơn hoặc rắc rối hơn?\nTự kiểm tra: chửi lại có thể khiến chuyện trở nên tệ hơn."
+    },
+    {
+     "id": "t2-q29",
+     "q": "Em muốn chia sẻ bức tranh mình vẽ cho ông bà ở quê xem qua mạng. Cách làm nào an toàn?",
+     "options": [
+      "Đăng lên trang công khai kèm địa chỉ nhà",
+      "Gửi cho mọi người lạ trong nhóm trò chơi",
+      "Nhờ bố mẹ gửi riêng cho ông bà",
+      "Gửi kèm mật khẩu tài khoản của em"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách chia sẻ tranh an toàn với người thân.\nDấu hiệu nhận biết: người cần xem chỉ là ông bà – người thân quen.\nCách nghĩ: cách nào chỉ gửi đến đúng người cần nhận, không để lộ thêm thông tin nào khác?\nTự kiểm tra: kèm địa chỉ nhà khi đăng công khai là làm lộ thông tin."
+    },
+    {
+     "id": "t2-q30",
+     "q": "Khi dùng máy tính, thông tin của em được lưu trong máy dưới dạng gì?",
+     "options": [
+      "Các quyển vở",
+      "Các tệp",
+      "Các viên pin",
+      "Các nút bấm"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Dạng lưu thông tin trong máy tính.\nDấu hiệu nhận biết: con đã học ở Bài 8, Bài 9: ảnh, bài làm trong máy đều có tên và biểu tượng riêng.\nCách nghĩ: những thứ được lưu trong thư mục gọi chung là gì?\nTự kiểm tra: pin dùng để cấp điện, không chứa thông tin."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Bài 11. Bài trình chiếu của em",
+   "theory": {
+    "intro": "Chủ đề 5 – Ứng dụng tin học. Bài 11 giúp con làm quen với phần mềm trình chiếu PowerPoint: khởi động phần mềm, nhận biết màn hình làm việc, gõ chữ, thêm trang chiếu, chèn và chỉnh hình ảnh, rồi lưu bài trình chiếu.",
+    "sections": [
+     {
+      "heading": "1. Phần mềm trình chiếu là gì?",
+      "content": "Phần mềm trình chiếu giúp con làm các trang chiếu (slide) có chữ và hình ảnh để giới thiệu, thuyết trình trước lớp.\nMột bài trình chiếu gồm nhiều trang chiếu, chiếu lần lượt từng trang một.\nPhần mềm hay dùng: Microsoft PowerPoint, biểu tượng là chữ P màu cam.\nKhởi động: nháy đúp chuột vào biểu tượng PowerPoint trên màn hình nền.",
+      "examples": [
+       "Bài giới thiệu “Các loài hoa em yêu” gồm 3 trang chiếu: trang 1 ghi tên bài, trang 2 giới thiệu hoa hồng, trang 3 giới thiệu hoa sen."
+      ]
+     },
+     {
+      "heading": "2. Màn hình làm việc của PowerPoint",
+      "content": "Các thành phần chính:\n- Dải lệnh (ở trên cùng): gồm các thẻ File, Home, Insert… chứa các lệnh.\n- Khung trang chiếu (bên trái): hiện các trang chiếu thu nhỏ theo thứ tự 1, 2, 3…\n- Vùng soạn thảo (ở giữa, lớn nhất): nơi con gõ chữ, chèn hình cho trang chiếu đang chọn.\nTrên trang chiếu có các khung có sẵn ghi “Click to add title” (nháy để thêm tiêu đề), “Click to add text”… để con gõ chữ.",
+      "examples": [
+       "Muốn sửa trang chiếu số 2 → nháy vào trang số 2 ở khung bên trái, trang đó hiện to ở vùng soạn thảo."
+      ]
+     },
+     {
+      "heading": "3. Gõ chữ và thêm trang chiếu",
+      "content": "Gõ chữ: nháy chuột vào khung “Click to add title” rồi gõ tiêu đề, ví dụ “Các loài hoa”.\nThêm trang chiếu mới: trên dải lệnh Home, chọn New Slide. Trang mới xuất hiện ngay sau trang đang chọn.",
+      "examples": [
+       "Trang 1: gõ tiêu đề “Các loài hoa em yêu”. Chọn Home → New Slide để có trang 2, gõ “Hoa hồng”."
+      ]
+     },
+     {
+      "heading": "4. Chèn hình ảnh và điều chỉnh hình",
+      "content": "Chèn hình: trên dải lệnh Insert, chọn Pictures, tìm và chọn tệp ảnh rồi nháy Insert.\nThay đổi kích thước: nháy chọn hình, kéo thả các nút tròn nhỏ ở góc hình (nên kéo ở góc để hình không bị méo).\nDi chuyển hình: đưa con trỏ chuột vào giữa hình, kéo thả hình đến vị trí mới.\nHình minh hoạ giúp trang chiếu sinh động, dễ hiểu hơn.",
+      "examples": [
+       "Trang “Hoa hồng”: Insert → Pictures → chọn tệp “hoa_hong.jpg” → Insert. Kéo góc ảnh để thu nhỏ, kéo ảnh sang bên phải chữ."
+      ]
+     },
+     {
+      "heading": "5. Lưu và trình chiếu",
+      "content": "Lưu bài: chọn File → Save. Lần lưu đầu tiên, hộp thoại Save As hiện ra: chọn thư mục cần lưu, gõ tên tệp (ví dụ “Cac loai hoa”) rồi nháy Save.\nTrình chiếu: nhấn phím F5 để chiếu từ trang đầu tiên, nhấn Enter hoặc nháy chuột để sang trang tiếp, nhấn Esc để thoát chế độ trình chiếu.",
+      "examples": [
+       "Lưu bài “Cac loai hoa” vào thư mục “Hoc tap” ở ổ D: để lần sau mở ra làm tiếp."
+      ]
+     }
+    ],
+    "memorize": [
+     "Phần mềm trình chiếu (PowerPoint) giúp tạo các trang chiếu có chữ và hình ảnh.",
+     "Khởi động: nháy đúp vào biểu tượng PowerPoint trên màn hình nền.",
+     "Màn hình: dải lệnh ở trên, khung trang chiếu bên trái, vùng soạn thảo ở giữa.",
+     "Thêm trang chiếu: Home → New Slide.",
+     "Chèn hình: Insert → Pictures → chọn ảnh → Insert.",
+     "Đổi kích thước hình: kéo nút tròn ở góc; di chuyển hình: kéo thả hình.",
+     "Lưu: File → Save → hộp thoại Save As → gõ tên → Save.",
+     "Trình chiếu: F5; thoát trình chiếu: Esc."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t3-q1",
+     "q": "Phần mềm trình chiếu dùng để làm gì?",
+     "options": [
+      "Tạo các trang chiếu có chữ và hình ảnh để giới thiệu, thuyết trình",
+      "Luyện gõ bàn phím",
+      "Tìm kiếm thông tin trên Internet",
+      "Diệt virus máy tính"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Công dụng của phần mềm trình chiếu.\nDấu hiệu nhận biết: “trình chiếu” nghĩa là đưa nội dung lên màn hình cho nhiều người cùng xem.\nCách nghĩ: khi con giới thiệu “Các loài hoa” trước lớp, con cần cho các bạn xem gì trên màn hình?\nTự kiểm tra: tìm thông tin trên Internet là việc của trình duyệt web."
+    },
+    {
+     "id": "t3-q2",
+     "q": "Phần mềm trình chiếu được học trong Bài 11 có tên là gì?",
+     "options": [
+      "Paint",
+      "Microsoft PowerPoint",
+      "Basic Mouse Skills",
+      "Kids Games Learning Science"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên phần mềm trình chiếu.\nDấu hiệu nhận biết: biểu tượng phần mềm là chữ P màu cam.\nCách nghĩ: tên phần mềm này bắt đầu bằng chữ cái nào giống trên biểu tượng?\nTự kiểm tra: Paint cũng bắt đầu bằng P nhưng là phần mềm vẽ tranh."
+    },
+    {
+     "id": "t3-q3",
+     "q": "Muốn khởi động phần mềm trình chiếu, em làm thế nào?",
+     "options": [
+      "Nhấn phím Esc",
+      "Nháy nút phải chuột vào màn hình nền",
+      "Nháy đúp chuột vào biểu tượng PowerPoint trên màn hình nền",
+      "Chọn lệnh New Slide"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thao tác mở phần mềm trình chiếu.\nDấu hiệu nhận biết: mở một phần mềm từ màn hình nền giống như mở thư mục.\nCách nghĩ: thao tác chuột nào con thường dùng để mở một biểu tượng?\nTự kiểm tra: New Slide là lệnh bên trong phần mềm – phải mở phần mềm rồi mới dùng được."
+    },
+    {
+     "id": "t3-q4",
+     "q": "Mỗi trang trong bài trình chiếu được gọi là gì?",
+     "options": [
+      "Thư mục",
+      "Trang chiếu (slide)",
+      "Tệp ảnh",
+      "Dải lệnh"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên gọi mỗi trang của bài trình chiếu.\nDấu hiệu nhận biết: tên gọi này có chữ “chiếu” giống tên phần mềm.\nCách nghĩ: bài trình chiếu gồm nhiều “trang” chiếu lần lượt – mỗi trang gọi là gì?\nTự kiểm tra: thư mục là nơi chứa tệp trong máy tính, không phải một trang."
+    },
+    {
+     "id": "t3-q5",
+     "q": "Lệnh New Slide nằm trên dải lệnh nào?",
+     "options": [
+      "Home",
+      "Insert",
+      "File",
+      "View"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Dải lệnh chứa lệnh thêm trang chiếu.\nDấu hiệu nhận biết: dải lệnh này cũng chứa New Folder khi làm việc với thư mục ở Bài 9.\nCách nghĩ: nhớ lại bước thêm trang chiếu trong bài: chọn dải lệnh nào rồi chọn New Slide?\nTự kiểm tra: File dùng để lưu, mở tệp."
+    },
+    {
+     "id": "t3-q6",
+     "q": "Lệnh nào dùng để thêm một trang chiếu mới?",
+     "options": [
+      "Pictures",
+      "Save",
+      "New Slide",
+      "Rename"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên lệnh thêm trang chiếu.\nDấu hiệu nhận biết: “slide” nghĩa là trang chiếu, “new” nghĩa là mới.\nCách nghĩ: ghép hai từ tiếng Anh: trang chiếu + mới.\nTự kiểm tra: Pictures dùng để chèn hình, không thêm trang."
+    },
+    {
+     "id": "t3-q7",
+     "q": "Để chèn hình ảnh vào trang chiếu, em chọn dải lệnh Insert rồi chọn lệnh gì?",
+     "options": [
+      "New Slide",
+      "Pictures",
+      "Save",
+      "Delete"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên lệnh chèn hình ảnh.\nDấu hiệu nhận biết: “picture” trong tiếng Anh nghĩa là bức tranh, bức ảnh.\nCách nghĩ: con cần chèn ảnh – lệnh nào có nghĩa là “các bức ảnh”?\nTự kiểm tra: Delete là xoá, không phải chèn."
+    },
+    {
+     "id": "t3-q8",
+     "q": "“Insert” trên dải lệnh có nghĩa là gì?",
+     "options": [
+      "Xoá",
+      "Lưu",
+      "Chèn",
+      "Mở"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nghĩa của từ Insert.\nDấu hiệu nhận biết: trên dải lệnh này có lệnh Pictures dùng để đưa ảnh vào trang chiếu.\nCách nghĩ: đưa thêm một thứ vào trang chiếu thì gọi là gì?\nTự kiểm tra: lưu là Save, nằm trong File."
+    },
+    {
+     "id": "t3-q9",
+     "q": "Trong màn hình PowerPoint, vùng lớn nhất ở giữa dùng để làm gì?",
+     "options": [
+      "Hiện danh sách ổ đĩa",
+      "Hiện các trang chiếu thu nhỏ",
+      "Chứa các thẻ lệnh",
+      "Soạn nội dung (gõ chữ, chèn hình) cho trang chiếu đang chọn"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Công dụng của vùng ở giữa màn hình.\nDấu hiệu nhận biết: vùng ở giữa hiện trang chiếu thật to.\nCách nghĩ: con gõ tiêu đề, kéo hình ảnh ở đâu trên màn hình?\nTự kiểm tra: danh sách ổ đĩa là của cửa sổ thư mục, không phải PowerPoint."
+    },
+    {
+     "id": "t3-q10",
+     "q": "Khung bên trái màn hình PowerPoint hiển thị gì?",
+     "options": [
+      "Các trang chiếu thu nhỏ theo thứ tự",
+      "Cây thư mục",
+      "Bàn phím ảo",
+      "Hình nền máy tính"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nội dung của khung bên trái trong PowerPoint.\nDấu hiệu nhận biết: khung này đánh số 1, 2, 3… theo thứ tự các trang.\nCách nghĩ: muốn chuyển sang sửa trang số 2, con nháy vào đâu?\nTự kiểm tra: cây thư mục là khung bên trái của cửa sổ thư mục ở Bài 9."
+    },
+    {
+     "id": "t3-q11",
+     "q": "Em muốn gõ tiêu đề cho trang chiếu. Em nháy chuột vào đâu?",
+     "options": [
+      "Vào biểu tượng Thùng rác",
+      "Vào khung “Click to add title”",
+      "Vào nút đóng cửa sổ",
+      "Vào dải lệnh Insert"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chỗ để gõ tiêu đề trên trang chiếu.\nDấu hiệu nhận biết: trang chiếu mới có sẵn các khung chữ để con gõ nội dung vào.\nCách nghĩ: tiêu đề là chữ nằm trên trang chiếu. Con phải nháy vào chỗ nào trên trang chiếu để con trỏ soạn thảo nhấp nháy ở đó?\nTự kiểm tra: nút đóng cửa sổ sẽ tắt phần mềm."
+    },
+    {
+     "id": "t3-q12",
+     "q": "Trang chiếu mới được thêm bằng New Slide sẽ xuất hiện ở đâu?",
+     "options": [
+      "Ngay sau trang chiếu đang chọn",
+      "Trong thư mục Thùng rác",
+      "Trên màn hình nền",
+      "Thay thế trang chiếu đầu tiên"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Vị trí của trang chiếu mới.\nDấu hiệu nhận biết: trang mới được thêm vào trong bài trình chiếu đang làm.\nCách nghĩ: nếu đang chọn trang 1 rồi bấm New Slide, trang mới sẽ là trang số mấy?\nTự kiểm tra: thêm trang không làm mất trang cũ."
+    },
+    {
+     "id": "t3-q13",
+     "q": "Muốn hình ảnh to hơn mà không bị méo, em làm thế nào?",
+     "options": [
+      "Kéo thả nút tròn ở góc hình",
+      "Kéo thả nút ở giữa cạnh trên",
+      "Nhấn phím Delete",
+      "Nhấn phím Esc"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách phóng to hình mà vẫn giữ hình dạng.\nDấu hiệu nhận biết: khi chọn hình, quanh hình có các nút tròn nhỏ ở góc và ở giữa các cạnh.\nCách nghĩ: hình không bị méo khi chiều ngang và chiều cao cùng to ra. Nút nào khi kéo làm thay đổi được cả hai chiều cùng lúc?\nTự kiểm tra: sau khi kéo, nhìn lại hình: hình có bị bẹt ra hay dài ra không?"
+    },
+    {
+     "id": "t3-q14",
+     "q": "Muốn di chuyển hình sang vị trí khác trên trang chiếu, em làm thế nào?",
+     "options": [
+      "Nháy đúp vào biểu tượng PowerPoint",
+      "Nhấn phím F5",
+      "Chọn lệnh New Slide",
+      "Đưa con trỏ vào giữa hình rồi kéo thả đến chỗ mới"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thao tác di chuyển hình.\nDấu hiệu nhận biết: di chuyển đồ vật trên màn hình là dùng thao tác chuột đã học ở Bài 4.\nCách nghĩ: thao tác chuột nào giúp “cầm” một thứ lên và đặt sang chỗ khác?\nTự kiểm tra: F5 dùng để trình chiếu, không di chuyển hình."
+    },
+    {
+     "id": "t3-q15",
+     "q": "Để lưu bài trình chiếu, em chọn:",
+     "options": [
+      "Home → New Slide",
+      "Insert → Pictures",
+      "File → Save",
+      "Home → Delete"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Các bước bắt đầu lưu bài trình chiếu.\nDấu hiệu nhận biết: “save” nghĩa là lưu.\nCách nghĩ: lệnh Save nằm trong thẻ nào ở góc trái của dải lệnh?\nTự kiểm tra: Insert → Pictures dùng để chèn hình."
+    },
+    {
+     "id": "t3-q16",
+     "q": "Khi lưu bài trình chiếu lần đầu, hộp thoại nào hiện ra để em đặt tên tệp?",
+     "options": [
+      "Save As",
+      "New Slide",
+      "Pictures",
+      "Recycle Bin"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên hộp thoại hiện ra khi lưu lần đầu.\nDấu hiệu nhận biết: tên hộp thoại có chữ “Save” giống tên lệnh lưu.\nCách nghĩ: nhớ lại Nhiệm vụ 3 của bài: chọn File → Save thì hộp thoại gì xuất hiện?\nTự kiểm tra: Recycle Bin là Thùng rác."
+    },
+    {
+     "id": "t3-q17",
+     "q": "Trong hộp thoại Save As, sau khi gõ tên tệp, em nháy nút nào để lưu?",
+     "options": [
+      "Cancel",
+      "Delete",
+      "Save",
+      "Insert"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nút xác nhận lưu trong hộp thoại.\nDấu hiệu nhận biết: Cancel nghĩa là huỷ bỏ.\nCách nghĩ: con muốn lưu, vậy nút nào có nghĩa là “lưu”?\nTự kiểm tra: Delete sẽ xoá chứ không lưu."
+    },
+    {
+     "id": "t3-q18",
+     "q": "Phím nào dùng để trình chiếu bài từ trang đầu tiên?",
+     "options": [
+      "Esc",
+      "F5",
+      "Enter",
+      "Delete"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím bắt đầu trình chiếu.\nDấu hiệu nhận biết: phím này nằm ở hàng phím chức năng trên cùng bàn phím (F1, F2…).\nCách nghĩ: nhớ lại phần “Lưu và trình chiếu” trong bài.\nTự kiểm tra: Esc dùng để thoát."
+    },
+    {
+     "id": "t3-q19",
+     "q": "Khi đang trình chiếu, muốn thoát ra để sửa bài, em nhấn phím nào?",
+     "options": [
+      "Esc",
+      "F5",
+      "Enter",
+      "Phím cách"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím thoát chế độ trình chiếu.\nDấu hiệu nhận biết: phím này ở góc trên bên trái bàn phím, tên viết tắt của “escape” (thoát ra).\nCách nghĩ: con nhớ phím nào thường dùng để “thoát”, “huỷ”?\nTự kiểm tra: F5 là để bắt đầu chiếu."
+    },
+    {
+     "id": "t3-q20",
+     "q": "Vì sao nên chèn hình minh hoạ vào trang chiếu?",
+     "options": [
+      "Để tệp nhỏ hơn",
+      "Để máy tính chạy nhanh hơn",
+      "Để không phải gõ chữ",
+      "Để trang chiếu sinh động, dễ hiểu hơn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lợi ích của hình minh hoạ.\nDấu hiệu nhận biết: người xem nhìn hình thì dễ nhớ, dễ hiểu hơn chỉ đọc chữ.\nCách nghĩ: con thích xem một trang toàn chữ hay trang có hình bông hoa đẹp bên cạnh? Vì sao?\nTự kiểm tra: thêm hình làm tệp to lên chứ không nhỏ đi."
+    },
+    {
+     "id": "t3-q21",
+     "q": "Bạn Lan muốn làm bài giới thiệu 3 loài hoa, mỗi loài một trang, thêm một trang tiêu đề ở đầu. Bài trình chiếu có bao nhiêu trang chiếu?",
+     "options": [
+      "3 trang",
+      "5 trang",
+      "4 trang",
+      "2 trang"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đếm số trang chiếu cần làm.\nDấu hiệu nhận biết: có trang cho các loài hoa và có thêm một trang tiêu đề.\nCách nghĩ: mỗi loài một trang thì 3 loài cần mấy trang? Thêm trang tiêu đề thì con cộng thêm mấy?\nTự kiểm tra: đếm lại bằng cách liệt kê tên từng trang ra giấy."
+    },
+    {
+     "id": "t3-q22",
+     "q": "Bạn Nam đang ở trang chiếu 1, muốn thêm trang 2 để giới thiệu hoa sen. Bạn Nam làm gì?",
+     "options": [
+      "Chọn Insert → Pictures",
+      "Chọn Home → New Slide",
+      "Chọn File → Save",
+      "Nhấn phím Esc"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lệnh để có thêm trang chiếu mới.\nDấu hiệu nhận biết: Nam cần một trang mới, chưa cần hình.\nCách nghĩ: lệnh nào trong bài dùng để thêm trang chiếu? Lệnh đó nằm trên dải lệnh nào?\nTự kiểm tra: File → Save chỉ lưu bài, không thêm trang."
+    },
+    {
+     "id": "t3-q23",
+     "q": "Bạn Hoa chèn ảnh nhưng ảnh to quá che hết chữ. Bạn Hoa nên làm gì?",
+     "options": [
+      "Chọn ảnh, kéo nút tròn ở góc vào trong để thu nhỏ",
+      "Xoá hết chữ trên trang",
+      "Tắt máy tính",
+      "Thêm một trang chiếu mới"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách sửa khi ảnh quá to.\nDấu hiệu nhận biết: ảnh có thể đổi kích thước bằng các nút tròn quanh ảnh.\nCách nghĩ: kéo nút ở góc ra ngoài thì ảnh to lên; muốn ảnh nhỏ lại thì kéo về hướng nào?\nTự kiểm tra: xoá chữ thì mất nội dung đã gõ."
+    },
+    {
+     "id": "t3-q24",
+     "q": "Em muốn lưu bài trình chiếu vào thư mục “Hoc tap” ở ổ D:. Trong hộp thoại Save As, em cần làm gì trước khi gõ tên tệp?",
+     "options": [
+      "Nhấn phím F5",
+      "Chọn lệnh New Slide",
+      "Đóng hộp thoại",
+      "Chọn đến thư mục “Hoc tap” trong ổ D:"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Việc cần làm để tệp được lưu đúng chỗ.\nDấu hiệu nhận biết: hộp thoại Save As cho con chọn nơi lưu và đặt tên tệp.\nCách nghĩ: giống Bài 9: muốn tệp nằm trong thư mục nào thì con phải mở đến thư mục đó. Con làm vậy trong hộp thoại.\nTự kiểm tra: đóng hộp thoại thì bài chưa được lưu."
+    },
+    {
+     "id": "t3-q25",
+     "q": "Vì sao em cần lưu bài trình chiếu?",
+     "options": [
+      "Để lần sau mở ra xem hoặc làm tiếp",
+      "Để bài trình chiếu tự chiếu",
+      "Để xoá bài cũ",
+      "Để máy tính tắt nhanh hơn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lợi ích của việc lưu bài.\nDấu hiệu nhận biết: nếu không lưu, khi tắt phần mềm bài làm có còn không?\nCách nghĩ: con hãy nghĩ: hôm sau đến lớp, con muốn mở bài ra trình bày thì bài phải được làm gì trước đó?\nTự kiểm tra: lưu không làm bài tự chiếu."
+    },
+    {
+     "id": "t3-q26",
+     "q": "Thứ tự các bước tạo trang chiếu có hình là gì?",
+     "options": [
+      "Lưu bài → gõ tiêu đề → khởi động phần mềm → chèn hình",
+      "Khởi động phần mềm → gõ tiêu đề → chèn hình → lưu bài",
+      "Chèn hình → khởi động phần mềm → lưu bài → gõ tiêu đề",
+      "Gõ tiêu đề → lưu bài → chèn hình → khởi động phần mềm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Sắp xếp các bước làm bài trình chiếu.\nDấu hiệu nhận biết: mỗi bước phải làm được ngay sau bước đứng trước nó.\nCách nghĩ: chưa mở phần mềm thì có gõ chữ, chèn hình được không? Lưu bài nên làm sau khi đã làm xong nội dung hay trước?\nTự kiểm tra: thứ tự nào bắt đầu bằng “Lưu bài” là sai vì chưa có gì để lưu."
+    },
+    {
+     "id": "t3-q27",
+     "q": "Trong một bài trình chiếu, các trang chiếu được chiếu thế nào?",
+     "options": [
+      "Tất cả hiện cùng một lúc",
+      "Chỉ chiếu trang cuối cùng",
+      "Lần lượt từng trang một theo thứ tự",
+      "Chiếu ngẫu nhiên không theo thứ tự"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách các trang chiếu hiện ra khi trình chiếu.\nDấu hiệu nhận biết: khung bên trái đánh số các trang 1, 2, 3…\nCách nghĩ: khi trình chiếu, nhấn Enter thì chuyển sang trang nào?\nTự kiểm tra: nếu chỉ chiếu trang cuối thì làm nhiều trang để làm gì?"
+    },
+    {
+     "id": "t3-q28",
+     "q": "Khi đang trình chiếu, muốn sang trang tiếp theo, em làm gì?",
+     "options": [
+      "Nhấn phím Esc",
+      "Nhấn phím Delete",
+      "Nháy đúp vào biểu tượng Thùng rác",
+      "Nhấn phím Enter hoặc nháy chuột"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Cách chuyển sang trang chiếu tiếp theo khi trình chiếu.\nDấu hiệu nhận biết: khi trình chiếu, mỗi lần con ra một “tín hiệu” thì máy chuyển sang trang sau.\nCách nghĩ: nhớ lại phần trình chiếu trong bài: có hai cách để sang trang mới, một cách dùng bàn phím, một cách dùng chuột.\nTự kiểm tra: Delete dùng để xoá, không dùng khi trình chiếu."
+    },
+    {
+     "id": "t3-q29",
+     "q": "Bạn Tú vừa trình chiếu xong và muốn thêm một tấm ảnh vào trang 2. Bạn Tú cần làm gì trước?",
+     "options": [
+      "Nhấn Esc để thoát trình chiếu",
+      "Nhấn F5 lần nữa",
+      "Tắt máy tính",
+      "Xoá trang 2"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Việc cần làm trước khi sửa bài.\nDấu hiệu nhận biết: khi đang trình chiếu, màn hình chỉ hiện trang chiếu để xem, không có dải lệnh.\nCách nghĩ: muốn dùng lệnh Insert → Pictures thì con phải quay về màn hình nào? Phím nào giúp quay về?\nTự kiểm tra: F5 là bắt đầu chiếu lại từ đầu."
+    },
+    {
+     "id": "t3-q30",
+     "q": "Trên dải lệnh, thẻ nào chứa lệnh Save để lưu bài?",
+     "options": [
+      "Insert",
+      "Home",
+      "File",
+      "Design"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Thẻ chứa lệnh lưu.\nDấu hiệu nhận biết: thẻ này nằm ngoài cùng bên trái dải lệnh, cùng tên với “tệp”.\nCách nghĩ: lưu tệp thì vào thẻ có tên là “tệp” trong tiếng Anh.\nTự kiểm tra: Insert chứa lệnh chèn hình."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Bài 12. Tìm hiểu về thế giới tự nhiên",
+   "theory": {
+    "intro": "Chủ đề 5 – Ứng dụng tin học. Bài 12 giới thiệu phần mềm Kids Games Learning Science. Con dùng phần mềm để khám phá Hệ Mặt Trời (lái tên lửa bay đến các hành tinh) và tìm hiểu vòng đời của loài bướm, rồi ghi chép và chia sẻ điều mình khám phá được.",
+    "sections": [
+     {
+      "heading": "1. Phần mềm Kids Games Learning Science",
+      "content": "Đây là phần mềm học tập giúp con tìm hiểu khoa học qua trò chơi.\nKhởi động: nháy đúp chuột vào biểu tượng Kids Games Learning Science trên màn hình nền.\nMàn hình chính có nhiều biểu tượng, mỗi biểu tượng dẫn tới một chủ đề: biểu tượng tên lửa – khám phá Hệ Mặt Trời; biểu tượng quả địa cầu – tìm hiểu vòng đời của con vật…\nCon dùng các thao tác chuột: nháy chuột để chọn, kéo thả để ghép hình, xếp hình.",
+      "examples": [
+       "Nháy vào biểu tượng tên lửa → vào trò chơi khám phá Hệ Mặt Trời."
+      ]
+     },
+     {
+      "heading": "2. Khám phá Hệ Mặt Trời",
+      "content": "Các bước:\n- Nháy chọn biểu tượng khám phá Hệ Mặt Trời, chọn nhân vật em thích.\n- Lắp tên lửa: kéo thả từng bộ phận của tên lửa vào đúng vị trí.\n- Chọn hành tinh muốn đến, ví dụ Sao Kim.\n- Điều khiển tên lửa: nháy chuột vào bên trái hoặc bên phải tên lửa để tên lửa bay sang trái hoặc sang phải, ăn các ngôi sao và tránh thiên thạch, vật cản.\n- Khi tên lửa đến nơi, quan sát hành tinh và đọc thông tin, ghi vào vở.",
+      "examples": [
+       "Thấy thiên thạch ở phía trước bên trái → nháy chuột vào bên phải tên lửa để lái tránh sang phải."
+      ]
+     },
+     {
+      "heading": "3. Hệ Mặt Trời và Sao Kim",
+      "content": "Hệ Mặt Trời có Mặt Trời ở giữa và 8 hành tinh quay quanh. Tính từ Mặt Trời ra: Sao Thuỷ, Sao Kim, Trái Đất, Sao Hoả, Sao Mộc, Sao Thổ, Sao Thiên Vương, Sao Hải Vương.\nTrái Đất – nơi chúng ta sống – là hành tinh thứ ba.\nSao Kim là hành tinh thứ hai, ở gần Trái Đất. Sao Kim rất nóng, được bao phủ bởi lớp mây dày, và là một trong những vật sáng nhất trên bầu trời đêm (người ta gọi là sao Hôm, sao Mai).",
+      "examples": [
+       "Sao Kim nằm giữa Sao Thuỷ và Trái Đất."
+      ]
+     },
+     {
+      "heading": "4. Vòng đời của loài bướm",
+      "content": "Nháy vào biểu tượng quả địa cầu, chọn chủ đề vòng đời của sâu bướm. Nháy chọn từng hình và kéo thả vào đúng vị trí trong vòng đời.\nVòng đời của bướm gồm 4 giai đoạn: Trứng → Sâu → Nhộng (kén) → Bướm. Bướm trưởng thành lại đẻ trứng, vòng đời lặp lại.",
+      "examples": [
+       "Hình con sâu đang ăn lá đặt sau hình quả trứng; hình con bướm đặt sau hình cái kén."
+      ]
+     },
+     {
+      "heading": "5. Ghi chép và chia sẻ",
+      "content": "Sau mỗi nhiệm vụ, con ghi vào vở những điều quan sát được (đặc điểm Sao Kim, các giai đoạn phát triển của bướm).\nCuối cùng, con trao đổi với bạn về những điều mình khám phá được. Phần mềm học tập giúp con vừa chơi vừa học, hiểu thêm về thế giới tự nhiên.",
+      "examples": [
+       "Em kể với bạn: “Sao Kim nóng lắm và có mây dày bao quanh.”"
+      ]
+     }
+    ],
+    "memorize": [
+     "Kids Games Learning Science là phần mềm giúp tìm hiểu thế giới tự nhiên qua trò chơi.",
+     "Khởi động: nháy đúp vào biểu tượng phần mềm trên màn hình nền.",
+     "Lắp tên lửa và xếp vòng đời bằng thao tác kéo thả chuột.",
+     "Lái tên lửa: nháy chuột vào bên trái hoặc bên phải tên lửa; ăn sao, tránh thiên thạch.",
+     "Hệ Mặt Trời có 8 hành tinh; Trái Đất là hành tinh thứ ba, Sao Kim là hành tinh thứ hai.",
+     "Vòng đời của bướm: Trứng → Sâu → Nhộng → Bướm.",
+     "Quan sát, ghi chép vào vở và chia sẻ với bạn điều em khám phá được."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t4-q1",
+     "q": "Phần mềm được dùng trong Bài 12 để tìm hiểu thế giới tự nhiên có tên là gì?",
+     "options": [
+      "Microsoft PowerPoint",
+      "Kids Games Learning Science",
+      "Basic Mouse Skills",
+      "Paint"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên phần mềm học khoa học trong bài.\nDấu hiệu nhận biết: tên phần mềm có chữ “Science” nghĩa là khoa học.\nCách nghĩ: phần mềm nào vừa là trò chơi (Games) vừa giúp học khoa học?\nTự kiểm tra: PowerPoint là phần mềm trình chiếu."
+    },
+    {
+     "id": "t4-q2",
+     "q": "Muốn mở phần mềm Kids Games Learning Science, em làm thế nào?",
+     "options": [
+      "Nháy đúp chuột vào biểu tượng phần mềm trên màn hình nền",
+      "Nhấn phím F5",
+      "Chọn lệnh New Slide",
+      "Lăn nút cuộn chuột"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách khởi động phần mềm.\nDấu hiệu nhận biết: mọi phần mềm có biểu tượng trên màn hình nền đều mở giống nhau.\nCách nghĩ: con đã mở PowerPoint ở Bài 11 bằng thao tác chuột nào?\nTự kiểm tra: F5 là phím trình chiếu trong PowerPoint."
+    },
+    {
+     "id": "t4-q3",
+     "q": "Trong phần mềm, để khám phá Hệ Mặt Trời em nháy vào biểu tượng nào?",
+     "options": [
+      "Quả địa cầu",
+      "Con bướm",
+      "Tên lửa",
+      "Bông hoa"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Biểu tượng dẫn tới trò chơi khám phá Hệ Mặt Trời.\nDấu hiệu nhận biết: muốn bay vào vũ trụ thì cần phương tiện gì?\nCách nghĩ: nhớ lại: trong trò chơi con phải lắp và lái một phương tiện bay đến các hành tinh. Biểu tượng là hình phương tiện ấy.\nTự kiểm tra: quả địa cầu dẫn tới chủ đề vòng đời con vật."
+    },
+    {
+     "id": "t4-q4",
+     "q": "Để lắp tên lửa trong trò chơi, em dùng thao tác chuột nào?",
+     "options": [
+      "Nháy nút phải chuột",
+      "Lăn nút cuộn",
+      "Nháy đúp chuột",
+      "Kéo thả từng bộ phận vào đúng vị trí"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thao tác chuột để ghép các bộ phận tên lửa.\nDấu hiệu nhận biết: con phải đưa từng bộ phận từ chỗ này sang chỗ khác.\nCách nghĩ: thao tác nào giúp con “nhấc” một vật lên và “đặt” vào chỗ mới?\nTự kiểm tra: lăn nút cuộn dùng để cuộn trang, không di chuyển vật."
+    },
+    {
+     "id": "t4-q5",
+     "q": "Khi điều khiển tên lửa, muốn tên lửa bay sang bên phải, em làm gì?",
+     "options": [
+      "Nháy chuột vào bên phải tên lửa",
+      "Nháy chuột vào bên trái tên lửa",
+      "Nhấn phím Esc",
+      "Nháy đúp vào tên lửa"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách lái tên lửa sang phải.\nDấu hiệu nhận biết: trong trò chơi, con nháy chuột ở một bên của tên lửa thì tên lửa bay về phía đó.\nCách nghĩ: muốn đi về phía nào thì con nháy chuột ở phía nào?\nTự kiểm tra: Esc thường dùng để thoát, không lái tên lửa."
+    },
+    {
+     "id": "t4-q6",
+     "q": "Trong trò chơi lái tên lửa, em cần làm gì?",
+     "options": [
+      "Đâm vào càng nhiều thiên thạch càng tốt",
+      "Ăn các ngôi sao và tránh thiên thạch",
+      "Đứng yên không di chuyển",
+      "Bay ra khỏi màn hình"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhiệm vụ khi lái tên lửa.\nDấu hiệu nhận biết: thiên thạch là những tảng đá bay trong vũ trụ, va vào sẽ nguy hiểm.\nCách nghĩ: ngôi sao thường là phần thưởng trong trò chơi. Cái gì nên lấy, cái gì nên tránh?\nTự kiểm tra: đọc lại việc con chọn: làm như vậy tên lửa có bay đến hành tinh an toàn không?"
+    },
+    {
+     "id": "t4-q7",
+     "q": "Hệ Mặt Trời có bao nhiêu hành tinh?",
+     "options": [
+      "7 hành tinh",
+      "9 hành tinh",
+      "8 hành tinh",
+      "10 hành tinh"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Số hành tinh trong Hệ Mặt Trời.\nDấu hiệu nhận biết: các hành tinh: Thuỷ, Kim, Trái Đất, Hoả, Mộc, Thổ, Thiên Vương, Hải Vương.\nCách nghĩ: con đếm các tên trong danh sách ở trên.\nTự kiểm tra: đếm lại bằng ngón tay cho chắc."
+    },
+    {
+     "id": "t4-q8",
+     "q": "Ở giữa Hệ Mặt Trời là gì?",
+     "options": [
+      "Trái Đất",
+      "Mặt Trăng",
+      "Sao Kim",
+      "Mặt Trời"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Thiên thể ở trung tâm Hệ Mặt Trời.\nDấu hiệu nhận biết: tên của hệ được đặt theo thiên thể ở giữa.\nCách nghĩ: các hành tinh quay quanh cái gì? Tên hệ là “Hệ … ”?\nTự kiểm tra: Mặt Trăng quay quanh Trái Đất, không ở giữa hệ."
+    },
+    {
+     "id": "t4-q9",
+     "q": "Trái Đất là hành tinh thứ mấy tính từ Mặt Trời?",
+     "options": [
+      "Thứ nhất",
+      "Thứ hai",
+      "Thứ ba",
+      "Thứ tư"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Vị trí của Trái Đất trong Hệ Mặt Trời.\nDấu hiệu nhận biết: thứ tự từ Mặt Trời: Sao Thuỷ, Sao Kim, Trái Đất, Sao Hoả…\nCách nghĩ: con đếm theo thứ tự ở trên, đến Trái Đất là số mấy?\nTự kiểm tra: đếm lại từ hành tinh gần Mặt Trời nhất."
+    },
+    {
+     "id": "t4-q10",
+     "q": "Sao Kim là hành tinh thứ mấy tính từ Mặt Trời?",
+     "options": [
+      "Thứ hai",
+      "Thứ nhất",
+      "Thứ ba",
+      "Thứ năm"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Vị trí của Sao Kim.\nDấu hiệu nhận biết: Sao Kim nằm giữa Sao Thuỷ và Trái Đất.\nCách nghĩ: Sao Thuỷ là thứ nhất, Trái Đất là thứ ba – vậy hành tinh nằm giữa hai hành tinh đó là thứ mấy?\nTự kiểm tra: kiểm tra bằng cách đọc lại thứ tự các hành tinh."
+    },
+    {
+     "id": "t4-q11",
+     "q": "Hành tinh nào nằm ngay giữa Sao Thuỷ và Trái Đất?",
+     "options": [
+      "Sao Hoả",
+      "Sao Kim",
+      "Sao Mộc",
+      "Sao Thổ"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên hành tinh nằm giữa Sao Thuỷ và Trái Đất.\nDấu hiệu nhận biết: đây là hành tinh con chọn để bay tới trong trò chơi.\nCách nghĩ: đọc lại thứ tự: Sao Thuỷ, …, Trái Đất. Chỗ trống là hành tinh nào?\nTự kiểm tra: Sao Hoả nằm sau Trái Đất, xa Mặt Trời hơn."
+    },
+    {
+     "id": "t4-q12",
+     "q": "Đặc điểm nào sau đây là của Sao Kim?",
+     "options": [
+      "Rất lạnh, phủ đầy băng tuyết",
+      "Có nhiều cây xanh và con người sinh sống",
+      "Rất nóng, bao phủ bởi lớp mây dày",
+      "Là hành tinh xa Mặt Trời nhất"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đặc điểm của Sao Kim.\nDấu hiệu nhận biết: Sao Kim gần Mặt Trời hơn Trái Đất.\nCách nghĩ: hành tinh càng gần Mặt Trời thì thường nóng hơn hay lạnh hơn?\nTự kiểm tra: chỉ Trái Đất có con người sinh sống."
+    },
+    {
+     "id": "t4-q13",
+     "q": "Hành tinh nào xa Mặt Trời nhất trong Hệ Mặt Trời?",
+     "options": [
+      "Sao Hải Vương",
+      "Sao Thổ",
+      "Trái Đất",
+      "Sao Thuỷ"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Hành tinh ở cuối danh sách tính từ Mặt Trời.\nDấu hiệu nhận biết: thứ tự hành tinh tính từ Mặt Trời đi ra xa.\nCách nghĩ: hành tinh cuối cùng trong danh sách 8 hành tinh là hành tinh nào?\nTự kiểm tra: Sao Thuỷ là hành tinh gần nhất."
+    },
+    {
+     "id": "t4-q14",
+     "q": "Khi tên lửa đến hành tinh, em cần làm gì?",
+     "options": [
+      "Tắt ngay phần mềm",
+      "Quan sát, đọc thông tin và ghi đặc điểm vào vở",
+      "Xoá phần mềm khỏi máy",
+      "Nhấn phím Delete"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc cần làm khi tên lửa đã đến nơi.\nDấu hiệu nhận biết: mục đích của trò chơi là tìm hiểu về hành tinh.\nCách nghĩ: con chơi để học điều gì? Làm sao để nhớ lâu điều đã học?\nTự kiểm tra: xoá phần mềm thì lần sau không học được nữa."
+    },
+    {
+     "id": "t4-q15",
+     "q": "Để tìm hiểu vòng đời của con vật, em nháy vào biểu tượng nào?",
+     "options": [
+      "Tên lửa",
+      "Mặt Trời",
+      "Quả địa cầu",
+      "Ngôi sao"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Biểu tượng dẫn tới chủ đề vòng đời con vật.\nDấu hiệu nhận biết: biểu tượng này hình Trái Đất thu nhỏ, nơi các con vật sinh sống.\nCách nghĩ: nhớ lại Nhiệm vụ 2 của bài: bắt đầu bằng việc nháy vào biểu tượng gì?\nTự kiểm tra: tên lửa dẫn tới trò chơi Hệ Mặt Trời."
+    },
+    {
+     "id": "t4-q16",
+     "q": "Trong Bài 12, em tìm hiểu vòng đời của loài vật nào?",
+     "options": [
+      "Con ếch",
+      "Con gà",
+      "Con bướm",
+      "Con cá"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Loài vật có vòng đời được tìm hiểu trong bài.\nDấu hiệu nhận biết: loài này lúc nhỏ là con sâu.\nCách nghĩ: con sâu lớn lên sẽ biến thành con gì?\nTự kiểm tra: gà nở ra từ trứng và lớn lên vẫn là gà, không qua giai đoạn sâu."
+    },
+    {
+     "id": "t4-q17",
+     "q": "Vòng đời của bướm gồm mấy giai đoạn?",
+     "options": [
+      "2 giai đoạn",
+      "3 giai đoạn",
+      "5 giai đoạn",
+      "4 giai đoạn"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Số giai đoạn trong vòng đời của bướm.\nDấu hiệu nhận biết: các giai đoạn: trứng, sâu, nhộng, bướm.\nCách nghĩ: con đếm các giai đoạn trong danh sách.\nTự kiểm tra: đếm lại bằng ngón tay."
+    },
+    {
+     "id": "t4-q18",
+     "q": "Thứ tự đúng trong vòng đời của bướm là:",
+     "options": [
+      "Trứng → Sâu → Nhộng → Bướm",
+      "Sâu → Trứng → Bướm → Nhộng",
+      "Nhộng → Trứng → Sâu → Bướm",
+      "Bướm → Nhộng → Sâu → Trứng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Sắp xếp các giai đoạn phát triển của bướm.\nDấu hiệu nhận biết: vòng đời bắt đầu từ khi con vật mới ra đời.\nCách nghĩ: con vật nhỏ xíu đầu tiên chui ra từ đâu? Sau đó nó lớn lên qua những giai đoạn nào? Con nhớ lại các hình đã kéo thả trong trò chơi.\nTự kiểm tra: thứ tự nào bắt đầu bằng con bướm trưởng thành thì đi ngược thời gian."
+    },
+    {
+     "id": "t4-q19",
+     "q": "Trong vòng đời của bướm, giai đoạn nào đứng ngay sau “Sâu”?",
+     "options": [
+      "Trứng",
+      "Nhộng",
+      "Bướm",
+      "Nòng nọc"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Giai đoạn tiếp theo sau khi là con sâu.\nDấu hiệu nhận biết: con sâu ăn nhiều lá rồi cuộn mình lại trong một cái kén.\nCách nghĩ: giai đoạn nằm trong kén gọi là gì?\nTự kiểm tra: nòng nọc là giai đoạn của con ếch, không phải của bướm."
+    },
+    {
+     "id": "t4-q20",
+     "q": "Trong vòng đời của bướm, giai đoạn nào đứng ngay trước “Bướm”?",
+     "options": [
+      "Trứng",
+      "Sâu",
+      "Nhộng",
+      "Hạt giống"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Giai đoạn ngay trước khi thành bướm.\nDấu hiệu nhận biết: bướm chui ra từ một cái kén.\nCách nghĩ: con vật ở trong kén gọi là gì?\nTự kiểm tra: hạt giống là của cây, không phải của con vật."
+    },
+    {
+     "id": "t4-q21",
+     "q": "Để xếp các hình vòng đời của bướm vào đúng vị trí, em dùng thao tác nào?",
+     "options": [
+      "Nháy đúp vào từng hình",
+      "Gõ phím Enter",
+      "Nháy chọn hình rồi kéo thả vào vị trí",
+      "Nhấn phím F5"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thao tác xếp hình vào vòng đời.\nDấu hiệu nhận biết: con phải di chuyển từng hình đến chỗ trống.\nCách nghĩ: giống như lắp tên lửa, con dùng thao tác nào để di chuyển một hình?\nTự kiểm tra: F5 là phím trình chiếu của PowerPoint."
+    },
+    {
+     "id": "t4-q22",
+     "q": "Bạn Minh đặt hình con bướm ngay sau hình quả trứng. Bạn Minh đã xếp đúng chưa?",
+     "options": [
+      "Đúng, vì bướm nở ra từ trứng",
+      "Chưa đúng, vì sau trứng là giai đoạn sâu",
+      "Đúng, vì trứng và bướm đứng cạnh nhau",
+      "Chưa đúng, vì trứng phải đứng cuối cùng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Kiểm tra cách xếp của bạn Minh.\nDấu hiệu nhận biết: từ quả trứng nở ra một con vật nhỏ.\nCách nghĩ: con vật nhỏ nở ra từ trứng bướm trông như thế nào? Nó đã có cánh chưa?\nTự kiểm tra: đọc lại vòng đời từ đầu đến cuối để so sánh."
+    },
+    {
+     "id": "t4-q23",
+     "q": "Vì sao gọi là “vòng đời” của bướm?",
+     "options": [
+      "Vì con bướm bay thành vòng tròn",
+      "Vì bướm chỉ sống một ngày",
+      "Vì sâu có hình tròn",
+      "Vì bướm trưởng thành lại đẻ trứng, các giai đoạn lặp lại"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lí do có chữ “vòng” trong “vòng đời”.\nDấu hiệu nhận biết: sau giai đoạn bướm, chuyện gì xảy ra tiếp theo?\nCách nghĩ: con bướm lớn sẽ làm gì để có những con bướm mới? Khi đó ta quay lại giai đoạn nào?\nTự kiểm tra: “vòng” ở đây không nói về hình dáng của con vật."
+    },
+    {
+     "id": "t4-q24",
+     "q": "Sau khi khám phá xong bằng phần mềm, bài học gợi ý em làm gì với bạn?",
+     "options": [
+      "Trao đổi với bạn về những điều em khám phá được",
+      "Giấu kín không nói cho ai",
+      "Xoá phần mềm để bạn không dùng được",
+      "Đổi tên phần mềm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Việc làm cùng bạn ở cuối bài.\nDấu hiệu nhận biết: Nhiệm vụ 3 của bài là chia sẻ.\nCách nghĩ: cùng nhau kể lại điều đã học giúp con và bạn thế nào?\nTự kiểm tra: đổi tên phần mềm không giúp học thêm điều gì."
+    },
+    {
+     "id": "t4-q25",
+     "q": "Phần mềm Kids Games Learning Science giúp em điều gì?",
+     "options": [
+      "Gõ phím nhanh hơn bằng mười ngón",
+      "Vừa chơi vừa học, hiểu thêm về thế giới tự nhiên",
+      "Làm bài trình chiếu",
+      "Sắp xếp thư mục trong máy"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Lợi ích của phần mềm.\nDấu hiệu nhận biết: tên bài là “Tìm hiểu về thế giới tự nhiên”.\nCách nghĩ: trong bài, con đã khám phá những gì: hành tinh, con vật… Đó là kiến thức về điều gì?\nTự kiểm tra: làm bài trình chiếu là việc của PowerPoint."
+    },
+    {
+     "id": "t4-q26",
+     "q": "Bạn Lan thấy thiên thạch bay tới ở phía bên phải tên lửa. Lan nên làm gì?",
+     "options": [
+      "Nháy chuột vào bên phải tên lửa",
+      "Nháy chuột vào bên trái tên lửa để lái tránh sang trái",
+      "Không làm gì cả",
+      "Tắt phần mềm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách lái tên lửa tránh thiên thạch.\nDấu hiệu nhận biết: nháy chuột ở bên nào thì tên lửa bay về bên đó.\nCách nghĩ: thiên thạch ở bên phải thì tên lửa nên đi về phía nào để không va vào?\nTự kiểm tra: tắt phần mềm thì không chơi tiếp được."
+    },
+    {
+     "id": "t4-q27",
+     "q": "Bạn Nam muốn lái tên lửa đến hành tinh nằm ngay sau Trái Đất (tính từ Mặt Trời đi ra). Nam cần nháy chọn hành tinh nào?",
+     "options": [
+      "Sao Kim",
+      "Sao Thuỷ",
+      "Mặt Trăng",
+      "Sao Hoả"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hành tinh Nam cần chọn làm đích đến.\nDấu hiệu nhận biết: “ngay sau Trái Đất” – tính theo thứ tự từ Mặt Trời đi ra xa.\nCách nghĩ: con đọc lại thứ tự 8 hành tinh tính từ Mặt Trời, tìm Trái Đất rồi nhìn hành tinh đứng liền sau nó.\nTự kiểm tra: Mặt Trăng quay quanh Trái Đất, không phải hành tinh."
+    },
+    {
+     "id": "t4-q28",
+     "q": "Bạn Huy muốn ghi lại các đặc điểm của Sao Kim đã đọc được trong phần mềm. Huy nên ghi vào đâu?",
+     "options": [
+      "Vào vở ghi chép",
+      "Lên mặt bàn",
+      "Lên màn hình máy tính bằng bút",
+      "Không cần ghi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nơi ghi lại điều quan sát được.\nDấu hiệu nhận biết: bài học yêu cầu ghi lại để nhớ và để chia sẻ.\nCách nghĩ: ở lớp, con ghi bài học vào đâu cho gọn gàng, đúng nội quy?\nTự kiểm tra: viết lên màn hình sẽ làm bẩn và hỏng máy."
+    },
+    {
+     "id": "t4-q29",
+     "q": "Bạn Tú nói: “Chơi trò chơi trên máy tính chỉ để giải trí, không học được gì.” Sau Bài 12, em thấy ý kiến đó thế nào?",
+     "options": [
+      "Đúng, trò chơi chỉ để giải trí",
+      "Chưa đúng, vì máy tính tự dạy được mọi điều, không cần thầy cô",
+      "Chưa đúng, có những phần mềm trò chơi giúp em học khoa học",
+      "Đúng, chỉ sách mới giúp học"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhận xét ý kiến của bạn Tú.\nDấu hiệu nhận biết: trong bài, con đã học về hành tinh và vòng đời con bướm qua phần mềm.\nCách nghĩ: con có học được điều gì mới khi chơi trò lái tên lửa không?\nTự kiểm tra: nhớ lại tên phần mềm: có cả chữ “Games” lẫn chữ “Learning”."
+    },
+    {
+     "id": "t4-q30",
+     "q": "Trong trò chơi lái tên lửa, những ngôi sao em ăn được có tác dụng gì?",
+     "options": [
+      "Làm tên lửa bị hỏng",
+      "Là phần thưởng, giúp em ghi điểm",
+      "Làm trò chơi kết thúc ngay",
+      "Làm tên lửa bay ngược lại"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Vai trò của các ngôi sao trong trò chơi.\nDấu hiệu nhận biết: bài dặn: ăn các ngôi sao, tránh thiên thạch.\nCách nghĩ: nếu ngôi sao gây hại thì bài có bảo con ăn nó không?\nTự kiểm tra: thứ làm tên lửa bị hỏng là thứ con phải tránh."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Bài 13. Luyện tập sử dụng chuột",
+   "theory": {
+    "intro": "Chủ đề 5 – Ứng dụng tin học. Bài 13 giúp con luyện các thao tác chuột bằng phần mềm Basic Mouse Skills và dùng nút cuộn chuột để chuyển qua lại giữa các trang chiếu của bài trình chiếu đã làm ở Bài 11.",
+    "sections": [
+     {
+      "heading": "1. Nhắc lại các thao tác với chuột",
+      "content": "Cầm chuột đúng cách: úp lòng bàn tay lên chuột, ngón trỏ đặt lên nút trái, ngón giữa đặt lên nút phải, ngón cái và các ngón còn lại giữ hai bên chuột.\nCác thao tác chuột cơ bản:\n- Di chuyển chuột: đẩy chuột trên mặt bàn để con trỏ di chuyển trên màn hình.\n- Nháy chuột: nhấn nút trái một lần rồi thả ra (để chọn).\n- Nháy đúp chuột: nhấn nhanh nút trái hai lần liên tiếp (để mở).\n- Nháy nút phải chuột: nhấn nút phải một lần (để hiện bảng chọn).\n- Kéo thả chuột: nhấn giữ nút trái, di chuyển chuột đến vị trí mới rồi thả nút ra (để di chuyển đối tượng).\n- Lăn nút cuộn: dùng ngón trỏ lăn nút ở giữa chuột (để cuộn trang).",
+      "examples": [
+       "Mở thư mục → nháy đúp. Chọn thư mục để đổi tên → nháy chuột. Di chuyển hình trên trang chiếu → kéo thả."
+      ]
+     },
+     {
+      "heading": "2. Phần mềm Basic Mouse Skills",
+      "content": "Đây là phần mềm giúp con luyện thao tác chuột.\nCách làm:\n- Nháy đúp chuột vào biểu tượng Basic Mouse Skills trên màn hình nền để mở phần mềm.\n- Nhấn một phím bất kì hoặc nháy chuột để bắt đầu.\n- Trên màn hình xuất hiện hình vuông. Con di chuyển con trỏ chuột tới hình vuông và làm đúng thao tác mà phần mềm yêu cầu.\n- Sau khi hoàn thành các mức luyện tập, phần mềm hiện tổng điểm của con.",
+      "examples": [
+       "Ở mức nháy đúp, hình vuông xuất hiện → con đưa con trỏ vào hình vuông rồi nháy đúp chuột."
+      ]
+     },
+     {
+      "heading": "3. Năm mức luyện tập",
+      "content": "Basic Mouse Skills có 5 mức, mỗi mức luyện một thao tác:\nMức 1 – Di chuyển chuột.\nMức 2 – Nháy chuột.\nMức 3 – Nháy đúp chuột.\nMức 4 – Nháy nút phải chuột.\nMức 5 – Kéo thả chuột.\nLàm càng chính xác, càng nhanh thì điểm càng cao.",
+      "examples": [
+       "Ở mức kéo thả, con nhấn giữ nút trái trên hình, kéo đến đúng chỗ rồi mới thả tay."
+      ]
+     },
+     {
+      "heading": "4. Dùng nút cuộn để chuyển trang chiếu",
+      "content": "- Tìm tệp bài trình chiếu đã làm ở Bài 11 và nháy đúp vào tên tệp để mở.\n- Đưa con trỏ chuột vào vùng soạn thảo.\n- Lăn nút cuộn về phía trước hoặc về phía sau để chuyển sang trang chiếu trước hoặc trang chiếu sau, quan sát sự thay đổi.\n- Luyện tập xong, đóng phần mềm trình chiếu.",
+      "examples": [
+       "Đang ở trang 1, lăn nút cuộn về phía mình (xuống dưới) → sang trang 2; lăn ra phía trước (lên trên) → quay lại trang 1."
+      ]
+     }
+    ],
+    "memorize": [
+     "Ngón trỏ đặt lên nút trái, ngón giữa đặt lên nút phải chuột.",
+     "Năm thao tác: di chuyển, nháy, nháy đúp, nháy nút phải, kéo thả chuột.",
+     "Nháy đúp: nhấn nhanh nút trái hai lần liên tiếp.",
+     "Kéo thả: nhấn giữ nút trái, di chuyển chuột, rồi thả nút.",
+     "Basic Mouse Skills có 5 mức luyện tập, cuối cùng hiện tổng điểm.",
+     "Lăn nút cuộn trong vùng soạn thảo để chuyển qua lại giữa các trang chiếu."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t5-q1",
+     "q": "Phần mềm dùng để luyện các thao tác chuột trong Bài 13 có tên là gì?",
+     "options": [
+      "Kids Games Learning Science",
+      "Microsoft PowerPoint",
+      "Basic Mouse Skills",
+      "Paint"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên phần mềm luyện chuột.\nDấu hiệu nhận biết: “mouse” trong tiếng Anh nghĩa là con chuột, “skills” nghĩa là kĩ năng.\nCách nghĩ: phần mềm nào có chữ “Mouse” trong tên?\nTự kiểm tra: PowerPoint là phần mềm trình chiếu."
+    },
+    {
+     "id": "t5-q2",
+     "q": "Phần mềm Basic Mouse Skills có bao nhiêu mức luyện tập?",
+     "options": [
+      "3 mức",
+      "5 mức",
+      "4 mức",
+      "6 mức"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Số mức luyện tập.\nDấu hiệu nhận biết: mỗi mức luyện một thao tác chuột cơ bản.\nCách nghĩ: con đếm các thao tác: di chuyển, nháy, nháy đúp, nháy phải, kéo thả.\nTự kiểm tra: đếm lại bằng ngón tay."
+    },
+    {
+     "id": "t5-q3",
+     "q": "Để bắt đầu luyện tập sau khi mở Basic Mouse Skills, em làm gì?",
+     "options": [
+      "Nhấn một phím bất kì hoặc nháy chuột",
+      "Nhấn phím F5",
+      "Tắt máy tính",
+      "Chọn Home → New Slide"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Cách bắt đầu luyện tập.\nDấu hiệu nhận biết: màn hình đầu tiên của phần mềm chờ con ra hiệu để bắt đầu.\nCách nghĩ: nhớ lại bước 2 của Nhiệm vụ 1 trong bài.\nTự kiểm tra: New Slide là lệnh của phần mềm trình chiếu."
+    },
+    {
+     "id": "t5-q4",
+     "q": "Trong Basic Mouse Skills, hình gì xuất hiện để em thực hiện thao tác chuột?",
+     "options": [
+      "Hình tròn",
+      "Hình tam giác",
+      "Hình ngôi sao",
+      "Hình vuông"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Hình xuất hiện trên màn hình luyện tập.\nDấu hiệu nhận biết: con đưa con trỏ chuột vào hình này rồi làm thao tác được yêu cầu.\nCách nghĩ: nhớ lại bước 3 trong bài: hình có bốn cạnh bằng nhau.\nTự kiểm tra: đọc lại phần “Phần mềm Basic Mouse Skills”."
+    },
+    {
+     "id": "t5-q5",
+     "q": "Sau khi hoàn thành các mức luyện tập, phần mềm Basic Mouse Skills hiện gì?",
+     "options": [
+      "Tổng điểm của em",
+      "Một bài trình chiếu mới",
+      "Cây thư mục",
+      "Hình Hệ Mặt Trời"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Kết quả cuối cùng phần mềm đưa ra.\nDấu hiệu nhận biết: phần mềm chấm xem con làm nhanh và chính xác đến đâu.\nCách nghĩ: khi chơi xong một trò chơi, con thường được xem gì?\nTự kiểm tra: cây thư mục là của cửa sổ thư mục."
+    },
+    {
+     "id": "t5-q6",
+     "q": "Mức luyện tập đầu tiên của Basic Mouse Skills là thao tác nào?",
+     "options": [
+      "Kéo thả chuột",
+      "Nháy đúp chuột",
+      "Di chuyển chuột",
+      "Nháy nút phải chuột"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Thao tác ở mức 1.\nDấu hiệu nhận biết: các mức đi từ dễ đến khó.\nCách nghĩ: thao tác nào dễ nhất, phải làm được trước thì mới làm được các thao tác khác?\nTự kiểm tra: kéo thả là thao tác khó nhất, ở mức cuối."
+    },
+    {
+     "id": "t5-q7",
+     "q": "Mức luyện tập cuối cùng (mức 5) là thao tác nào?",
+     "options": [
+      "Di chuyển chuột",
+      "Nháy chuột",
+      "Nháy đúp chuột",
+      "Kéo thả chuột"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Thao tác ở mức 5.\nDấu hiệu nhận biết: thao tác ở mức cuối là thao tác khó nhất, phải phối hợp nhấn giữ và di chuyển.\nCách nghĩ: thao tác nào vừa phải giữ nút vừa phải di chuyển chuột?\nTự kiểm tra: di chuyển chuột là mức đầu tiên."
+    },
+    {
+     "id": "t5-q8",
+     "q": "Khi cầm chuột, ngón trỏ đặt lên đâu?",
+     "options": [
+      "Nút trái chuột",
+      "Nút phải chuột",
+      "Cạnh bên trái chuột",
+      "Dưới đáy chuột"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Vị trí của ngón trỏ khi cầm chuột.\nDấu hiệu nhận biết: ngón trỏ là ngón dùng nhiều nhất để nháy chuột.\nCách nghĩ: nút nào được nhấn nhiều nhất khi nháy và nháy đúp? Ngón trỏ đặt lên nút ấy.\nTự kiểm tra: ngón đặt lên nút phải là ngón giữa."
+    },
+    {
+     "id": "t5-q9",
+     "q": "Khi cầm chuột, ngón giữa đặt lên đâu?",
+     "options": [
+      "Nút trái chuột",
+      "Nút phải chuột",
+      "Dưới đáy chuột",
+      "Bàn phím"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Vị trí của ngón giữa khi cầm chuột.\nDấu hiệu nhận biết: ngón trỏ đặt lên nút trái.\nCách nghĩ: ngón giữa nằm cạnh ngón trỏ, về phía bên phải bàn tay phải – vậy nó đặt lên nút nào?\nTự kiểm tra: ngón đặt lên nút trái là ngón trỏ."
+    },
+    {
+     "id": "t5-q10",
+     "q": "Nháy đúp chuột là thao tác gì?",
+     "options": [
+      "Nhấn nút phải một lần",
+      "Nhấn giữ nút trái rồi di chuyển",
+      "Nhấn nhanh nút trái hai lần liên tiếp",
+      "Lăn nút cuộn"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Cách làm thao tác nháy đúp.\nDấu hiệu nhận biết: “đúp” nghĩa là đôi, hai lần.\nCách nghĩ: nháy đúp dùng nút nào và nhấn mấy lần?\nTự kiểm tra: nhấn giữ rồi di chuyển là kéo thả."
+    },
+    {
+     "id": "t5-q11",
+     "q": "Kéo thả chuột được thực hiện thế nào?",
+     "options": [
+      "Nhấn giữ nút trái, di chuyển chuột đến vị trí mới rồi thả nút",
+      "Nhấn nhanh nút trái hai lần",
+      "Nhấn nút phải một lần",
+      "Đẩy chuột trên mặt bàn mà không nhấn nút"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Các bước làm thao tác kéo thả.\nDấu hiệu nhận biết: tên thao tác có hai phần: “kéo” và “thả”.\nCách nghĩ: muốn “kéo” một vật thì phải giữ vật đó trong lúc di chuyển. Ngón tay giữ nút nào? Khi nào mới “thả”?\nTự kiểm tra: đẩy chuột mà không nhấn nút chỉ là di chuyển chuột."
+    },
+    {
+     "id": "t5-q12",
+     "q": "Muốn mở một thư mục hay một tệp, em thường dùng thao tác chuột nào?",
+     "options": [
+      "Nháy nút phải chuột",
+      "Lăn nút cuộn",
+      "Kéo thả chuột",
+      "Nháy đúp chuột"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thao tác để mở thư mục, tệp.\nDấu hiệu nhận biết: ở Bài 9 con đã mở thư mục “Truyen tranh” để tạo thư mục con.\nCách nghĩ: con làm gì với nút trái chuột để mở thư mục đó?\nTự kiểm tra: lăn nút cuộn chỉ để cuộn trang."
+    },
+    {
+     "id": "t5-q13",
+     "q": "Muốn di chuyển hình ảnh trên trang chiếu sang vị trí khác, em dùng thao tác nào?",
+     "options": [
+      "Nháy nút phải chuột",
+      "Kéo thả chuột",
+      "Nháy đúp chuột",
+      "Lăn nút cuộn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thao tác để dời hình sang chỗ khác.\nDấu hiệu nhận biết: di chuyển một vật trên màn hình cần “cầm” nó lên rồi “đặt” xuống.\nCách nghĩ: thao tác nào có phần giữ nút và di chuyển?\nTự kiểm tra: nháy đúp thường để mở, không dời được hình."
+    },
+    {
+     "id": "t5-q14",
+     "q": "Nháy nút phải chuột thường dùng để làm gì?",
+     "options": [
+      "Hiện bảng chọn các lệnh",
+      "Mở thư mục",
+      "Di chuyển hình",
+      "Cuộn trang"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tác dụng của nháy nút phải chuột.\nDấu hiệu nhận biết: khi nháy nút phải, một danh sách nhỏ các lệnh hiện ra cạnh con trỏ.\nCách nghĩ: con thử nhớ lại: nháy nút phải vào màn hình nền thì thấy gì xuất hiện?\nTự kiểm tra: mở thư mục là việc của nháy đúp."
+    },
+    {
+     "id": "t5-q15",
+     "q": "Muốn chọn một thư mục để đổi tên, em dùng thao tác nào?",
+     "options": [
+      "Kéo thả chuột",
+      "Lăn nút cuộn",
+      "Nháy chuột (nháy nút trái một lần)",
+      "Nháy đúp chuột"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thao tác để chọn thư mục.\nDấu hiệu nhận biết: chọn khác với mở: chọn thì thư mục được tô sáng nhưng chưa mở ra.\nCách nghĩ: nếu nháy đúp thì thư mục sẽ thế nào? Vậy để chỉ chọn mà chưa mở, con nhấn mấy lần?\nTự kiểm tra: kéo thả sẽ dời thư mục đi chỗ khác."
+    },
+    {
+     "id": "t5-q16",
+     "q": "Trong Nhiệm vụ 2 của Bài 13, em dùng bộ phận nào của chuột để chuyển qua lại giữa các trang chiếu?",
+     "options": [
+      "Nút trái",
+      "Nút phải",
+      "Dây chuột",
+      "Nút cuộn"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Bộ phận chuột dùng để chuyển trang chiếu.\nDấu hiệu nhận biết: bộ phận này nằm ở giữa hai nút, có thể lăn được.\nCách nghĩ: nhớ lại tên của Nhiệm vụ 2 trong bài.\nTự kiểm tra: dây chuột chỉ để nối chuột với máy tính."
+    },
+    {
+     "id": "t5-q17",
+     "q": "Muốn dùng nút cuộn để chuyển trang chiếu, em cần đặt con trỏ chuột ở đâu?",
+     "options": [
+      "Ở vùng soạn thảo của phần mềm trình chiếu",
+      "Ở thanh công việc phía dưới",
+      "Ở biểu tượng Thùng rác",
+      "Ở ngoài màn hình"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Vị trí con trỏ khi lăn nút cuộn.\nDấu hiệu nhận biết: vùng này là vùng lớn ở giữa, hiện trang chiếu đang chọn.\nCách nghĩ: nhớ lại bước 3 của Nhiệm vụ 2 trong bài: đưa con trỏ vào đâu rồi mới lăn?\nTự kiểm tra: Thùng rác không liên quan đến trang chiếu."
+    },
+    {
+     "id": "t5-q18",
+     "q": "Tệp bài trình chiếu dùng để luyện nút cuộn trong Bài 13 là tệp em đã làm ở bài nào?",
+     "options": [
+      "Bài 9",
+      "Bài 10",
+      "Bài 11",
+      "Bài 12"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Bài học tạo ra tệp trình chiếu.\nDấu hiệu nhận biết: bài học có tên “Bài trình chiếu của em”.\nCách nghĩ: con nhớ lại bài nào con làm bài giới thiệu các loài hoa bằng PowerPoint?\nTự kiểm tra: Bài 9 là bài thực hành với tệp và thư mục."
+    },
+    {
+     "id": "t5-q19",
+     "q": "Em muốn mở tệp bài trình chiếu đã lưu. Em làm thế nào?",
+     "options": [
+      "Nháy nút phải vào tên tệp rồi chọn Delete",
+      "Nháy đúp chuột vào tên tệp",
+      "Kéo tệp vào Thùng rác",
+      "Lăn nút cuộn trên màn hình nền"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách mở tệp đã lưu.\nDấu hiệu nhận biết: tệp mở giống như thư mục.\nCách nghĩ: con mở thư mục bằng thao tác nào? Mở tệp cũng làm như vậy.\nTự kiểm tra: kéo vào Thùng rác là xoá tệp."
+    },
+    {
+     "id": "t5-q20",
+     "q": "Khi đang ở trang chiếu 2, em lăn nút cuộn để quay lại trang 1. Trên màn hình sẽ thấy gì?",
+     "options": [
+      "Trang chiếu 1 hiện ra ở vùng soạn thảo",
+      "Phần mềm bị tắt",
+      "Trang chiếu 2 bị xoá",
+      "Một trang chiếu mới được thêm vào"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Kết quả khi lăn nút cuộn để lùi trang.\nDấu hiệu nhận biết: lăn nút cuộn chỉ chuyển giữa các trang đã có.\nCách nghĩ: lăn nút cuộn có thêm, xoá hay chỉ đổi trang đang xem?\nTự kiểm tra: thêm trang mới phải dùng New Slide."
+    },
+    {
+     "id": "t5-q21",
+     "q": "Bạn Nam nháy chuột chậm hai lần (cách nhau lâu) vào một thư mục nhưng thư mục không mở. Vì sao?",
+     "options": [
+      "Vì phải nháy nút phải",
+      "Vì phải lăn nút cuộn",
+      "Vì nháy đúp phải nhấn hai lần thật nhanh, liên tiếp",
+      "Vì máy tính bị hỏng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lí do thư mục không mở.\nDấu hiệu nhận biết: Nam nhấn hai lần nhưng cách nhau lâu.\nCách nghĩ: nháy đúp khác hai lần nháy chuột rời nhau ở điểm nào?\nTự kiểm tra: chưa có dấu hiệu nào cho thấy máy bị hỏng."
+    },
+    {
+     "id": "t5-q22",
+     "q": "Bạn Hoa kéo hình đến đúng chỗ nhưng chưa thả nút chuột, hình vẫn dính theo con trỏ. Hoa cần làm gì?",
+     "options": [
+      "Nhấn nút phải chuột",
+      "Thả nút trái chuột ra",
+      "Nháy đúp chuột",
+      "Lăn nút cuộn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Bước còn thiếu của thao tác kéo thả.\nDấu hiệu nhận biết: kéo thả gồm: nhấn giữ – di chuyển – thả.\nCách nghĩ: Hoa đã làm xong những bước nào? Còn thiếu bước nào?\nTự kiểm tra: nháy đúp không phải là một bước của kéo thả."
+    },
+    {
+     "id": "t5-q23",
+     "q": "Thao tác nào KHÔNG thuộc 5 mức luyện tập của Basic Mouse Skills?",
+     "options": [
+      "Nháy chuột",
+      "Kéo thả chuột",
+      "Nháy nút phải chuột",
+      "Lăn nút cuộn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm thao tác không có trong 5 mức luyện tập của Basic Mouse Skills.\nDấu hiệu nhận biết: mỗi mức của phần mềm luyện đúng một thao tác chuột, từ mức 1 đến mức 5.\nCách nghĩ: con kể lại lần lượt 5 mức, rồi so với từng lựa chọn: thao tác nào không có trong danh sách con vừa kể?\nTự kiểm tra: nháy nút phải chuột là mức 4."
+    },
+    {
+     "id": "t5-q24",
+     "q": "Muốn luyện thao tác chuột thành thạo, em nên làm gì?",
+     "options": [
+      "Luyện tập thường xuyên với phần mềm luyện chuột",
+      "Chỉ dùng bàn phím",
+      "Đập mạnh chuột xuống bàn",
+      "Không bao giờ dùng chuột"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách để dùng chuột thành thạo.\nDấu hiệu nhận biết: tên bài là “Luyện tập sử dụng chuột”.\nCách nghĩ: muốn làm giỏi một việc gì đó, con cần làm việc đó thế nào?\nTự kiểm tra: đập mạnh chuột sẽ làm hỏng chuột."
+    },
+    {
+     "id": "t5-q25",
+     "q": "Ở mức nháy nút phải chuột, khi hình vuông xuất hiện em cần làm gì?",
+     "options": [
+      "Nháy đúp nút trái vào hình vuông",
+      "Đưa con trỏ vào hình vuông rồi nháy nút phải",
+      "Kéo hình vuông ra ngoài",
+      "Nhấn phím Enter"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thao tác cần làm ở mức nháy nút phải.\nDấu hiệu nhận biết: mỗi mức yêu cầu đúng một thao tác, theo tên của mức.\nCách nghĩ: trước hết con cần đưa con trỏ đến đâu? Sau đó tên mức bảo con nhấn nút nào?\nTự kiểm tra: Enter là phím bàn phím, không phải thao tác chuột."
+    },
+    {
+     "id": "t5-q26",
+     "q": "Vì sao các mức luyện tập trong Basic Mouse Skills sắp xếp từ di chuyển chuột đến kéo thả?",
+     "options": [
+      "Vì đi từ thao tác dễ đến thao tác khó",
+      "Vì kéo thả ít dùng nhất",
+      "Vì di chuyển chuột không quan trọng",
+      "Vì sắp xếp ngẫu nhiên"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lí do sắp xếp các mức theo thứ tự đó.\nDấu hiệu nhận biết: kéo thả cần phải biết di chuyển chuột và nhấn nút trước.\nCách nghĩ: thao tác nào là “nền tảng” cho các thao tác sau? Học từ dễ đến khó hay từ khó đến dễ?\nTự kiểm tra: kéo thả dùng rất nhiều khi làm trang chiếu và xếp hình."
+    },
+    {
+     "id": "t5-q27",
+     "q": "Trong Bài 12, để lắp các bộ phận của tên lửa, em đã dùng thao tác chuột nào được luyện ở mức 5?",
+     "options": [
+      "Nháy nút phải chuột",
+      "Nháy đúp chuột",
+      "Kéo thả chuột",
+      "Di chuyển chuột"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thao tác chuột dùng khi lắp tên lửa.\nDấu hiệu nhận biết: lắp tên lửa là đưa từng bộ phận vào đúng vị trí.\nCách nghĩ: mức 5 luyện thao tác gì? Thao tác đó có giúp con đưa bộ phận đi chỗ khác không?\nTự kiểm tra: nháy đúp dùng để mở, không đưa vật đi được."
+    },
+    {
+     "id": "t5-q28",
+     "q": "Khi lăn nút cuộn về phía mình (xuống dưới) trong vùng soạn thảo, trang chiếu thay đổi thế nào?",
+     "options": [
+      "Bài trình chiếu bị đóng lại",
+      "Trang chiếu bị xoá",
+      "Lùi về trang chiếu trước",
+      "Chuyển sang trang chiếu tiếp theo"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tác dụng khi lăn nút cuộn xuống.\nDấu hiệu nhận biết: lăn xuống giống như con lật sách đi tiếp về phía sau.\nCách nghĩ: khi con cuộn trang web xuống, con thấy phần nội dung phía trước hay phía sau?\nTự kiểm tra: lăn nút cuộn không xoá được trang chiếu."
+    },
+    {
+     "id": "t5-q29",
+     "q": "Luyện tập nút cuộn xong, bài học yêu cầu em làm gì cuối cùng?",
+     "options": [
+      "Xoá tệp trình chiếu",
+      "Đóng phần mềm trình chiếu",
+      "Đổi tên tệp trình chiếu",
+      "Thêm 10 trang chiếu mới"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Bước cuối của Nhiệm vụ 2.\nDấu hiệu nhận biết: luyện xong thì không cần dùng phần mềm nữa.\nCách nghĩ: dùng xong một phần mềm, con nên làm gì với nó?\nTự kiểm tra: xoá tệp thì mất bài đã làm ở Bài 11."
+    },
+    {
+     "id": "t5-q30",
+     "q": "Ở mức kéo thả của Basic Mouse Skills, em thả nút chuột vào lúc nào?",
+     "options": [
+      "Ngay khi vừa nhấn nút",
+      "Khi con trỏ còn ở ngoài hình",
+      "Trước khi di chuyển chuột",
+      "Khi đã kéo hình đến đúng vị trí cần đặt"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thời điểm thả nút chuột khi kéo thả.\nDấu hiệu nhận biết: kéo thả gồm ba việc nối tiếp: nhấn giữ – di chuyển – thả.\nCách nghĩ: nếu thả tay quá sớm thì hình dừng ở đâu? Vậy con chờ đến lúc nào mới thả?\nTự kiểm tra: thả ngay khi vừa nhấn thì hình chưa kịp di chuyển chút nào."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Bài 14. Em thực hiện công việc như thế nào",
+   "theory": {
+    "intro": "Chủ đề 6 – Giải quyết vấn đề với sự trợ giúp của máy tính. Bài 14 giúp con hiểu: nhiều công việc phải làm theo từng bước, đúng thứ tự; một việc lớn có thể chia thành những việc nhỏ hơn để dễ hiểu, dễ làm.",
+    "sections": [
+     {
+      "heading": "1. Công việc được thực hiện theo từng bước",
+      "content": "Nhiều công việc hằng ngày gồm nhiều bước. Mỗi bước là một việc nhỏ.\nCác bước phải làm theo một thứ tự nhất định. Nếu đổi thứ tự, công việc có thể không hoàn thành hoặc làm sai.\nKhi làm một việc, con tự hỏi: “Việc gì làm trước? Việc gì làm sau?”",
+      "examples": [
+       "Buổi sáng của An: thức dậy → vệ sinh cá nhân → ăn sáng → đi giày dép → đến trường.",
+       "Nếu An đi giày trước rồi mới thức dậy thì không hợp lí – thứ tự bị sai."
+      ]
+     },
+     {
+      "heading": "2. Ví dụ: các bước rửa tay",
+      "content": "Rửa tay đúng cách cũng có các bước theo thứ tự:\nBước 1: Làm ướt hai bàn tay.\nBước 2: Xoa xà phòng.\nBước 3: Chà kĩ lòng bàn tay, mu bàn tay, kẽ ngón tay.\nBước 4: Rửa sạch xà phòng dưới vòi nước.\nBước 5: Lau khô tay bằng khăn sạch.\nNếu lau khô tay trước rồi mới rửa thì tay vẫn ướt – công việc không đạt kết quả.",
+      "examples": [
+       "Pha cốc nước cam: rửa và cắt cam → vắt cam lấy nước → cho nước cam vào cốc → thêm nước và đường → khuấy đều."
+      ]
+     },
+     {
+      "heading": "3. Chia việc lớn thành những việc nhỏ hơn",
+      "content": "Một việc lớn có thể chia thành nhiều việc nhỏ hơn. Mỗi việc nhỏ dễ hiểu và dễ thực hiện hơn.\nChia nhỏ công việc giúp con:\n- Biết rõ mình cần làm những gì.\n- Không bỏ sót việc nào.\n- Có thể chia việc cho nhiều người cùng làm.",
+      "examples": [
+       "Việc “Chải răng” chia thành: chải răng cửa, chải răng hàm bên trái, chải răng hàm bên phải.",
+       "Việc “Dọn dẹp góc học tập” chia thành: xếp sách vở lên giá, cất bút vào hộp, lau bàn."
+      ]
+     },
+     {
+      "heading": "4. Bước và việc nhỏ trong máy tính",
+      "content": "Làm việc với máy tính cũng theo các bước.\nVí dụ, tạo thư mục mới: mở nơi cần tạo → chọn Home → chọn New Folder → gõ tên → nhấn Enter.\nVí dụ, làm bài trình chiếu: khởi động phần mềm → gõ chữ → chèn hình → lưu bài.",
+      "examples": [
+       "Nếu gõ tên trước khi chọn New Folder thì chưa có thư mục nào để đặt tên – thứ tự sai."
+      ]
+     }
+    ],
+    "memorize": [
+     "Nhiều công việc được thực hiện theo từng bước.",
+     "Mỗi bước là một việc nhỏ; các bước phải làm theo thứ tự nhất định.",
+     "Đổi thứ tự các bước có thể làm công việc không hoàn thành đúng.",
+     "Một việc lớn có thể chia thành những việc nhỏ hơn.",
+     "Chia nhỏ công việc giúp việc dễ hiểu và dễ thực hiện hơn."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t6-q1",
+     "q": "Nhiều công việc hằng ngày được thực hiện như thế nào?",
+     "options": [
+      "Theo từng bước, đúng thứ tự",
+      "Làm tất cả cùng một lúc",
+      "Làm bước nào trước cũng được",
+      "Chỉ làm bước cuối cùng"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Cách thực hiện các công việc hằng ngày.\nDấu hiệu nhận biết: tên bài: “Em thực hiện công việc như thế nào”.\nCách nghĩ: nhớ lại buổi sáng của bạn An: An làm nhiều việc cùng lúc hay lần lượt từng việc?\nTự kiểm tra: nếu chỉ làm bước cuối thì các bước trước bị bỏ sót."
+    },
+    {
+     "id": "t6-q2",
+     "q": "Trong một công việc gồm nhiều bước, mỗi bước là gì?",
+     "options": [
+      "Một phần mềm",
+      "Một việc nhỏ",
+      "Một thư mục",
+      "Một trang chiếu"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Mỗi bước trong công việc được hiểu là gì.\nDấu hiệu nhận biết: công việc lớn gồm nhiều phần nhỏ ghép lại.\nCách nghĩ: trong việc rửa tay, “làm ướt tay” là một bước. Nó là một cái gì so với cả việc rửa tay?\nTự kiểm tra: thư mục, trang chiếu là đồ vật trong máy tính, không phải bước."
+    },
+    {
+     "id": "t6-q3",
+     "q": "Điều gì có thể xảy ra nếu thực hiện các bước không đúng thứ tự?",
+     "options": [
+      "Công việc luôn xong nhanh hơn",
+      "Công việc luôn đẹp hơn",
+      "Công việc có thể không hoàn thành hoặc bị sai",
+      "Không có gì thay đổi"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hậu quả của việc đảo thứ tự các bước.\nDấu hiệu nhận biết: ví dụ: lau khô tay trước rồi mới rửa tay.\nCách nghĩ: làm như ví dụ trên thì cuối cùng tay con khô hay ướt? Việc rửa tay có đạt kết quả không?\nTự kiểm tra: đọc lại phần 1 của bài."
+    },
+    {
+     "id": "t6-q4",
+     "q": "Sắp xếp các việc buổi sáng của bạn An cho hợp lí: (1) đi giày dép, (2) thức dậy, (3) vệ sinh cá nhân.",
+     "options": [
+      "(1) → (2) → (3)",
+      "(3) → (1) → (2)",
+      "(1) → (3) → (2)",
+      "(2) → (3) → (1)"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thứ tự hợp lí của ba việc buổi sáng.\nDấu hiệu nhận biết: mỗi việc chỉ làm được khi những việc cần có trước nó đã xong.\nCách nghĩ: con tưởng tượng buổi sáng của chính mình: việc nào phải xong rồi mới làm được việc kia? Đi giày dép là ngay trước khi làm gì?\nTự kiểm tra: đọc lại thứ tự con chọn như đang kể chuyện buổi sáng của An – nghe có hợp lí từ đầu đến cuối không?"
+    },
+    {
+     "id": "t6-q5",
+     "q": "Bước đầu tiên khi rửa tay là gì?",
+     "options": [
+      "Làm ướt hai bàn tay",
+      "Lau khô tay",
+      "Rửa sạch xà phòng",
+      "Chà kẽ ngón tay"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bước bắt đầu của việc rửa tay.\nDấu hiệu nhận biết: bước đầu tiên là bước chuẩn bị cho tất cả các bước sau.\nCách nghĩ: con đọc từng lựa chọn và hỏi: có bước nào phải làm trước bước này không? Nếu có thì nó không phải bước đầu tiên.\nTự kiểm tra: lau khô tay là bước kết thúc."
+    },
+    {
+     "id": "t6-q6",
+     "q": "Bước cuối cùng khi rửa tay là gì?",
+     "options": [
+      "Xoa xà phòng",
+      "Lau khô tay bằng khăn sạch",
+      "Làm ướt tay",
+      "Chà lòng bàn tay"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Bước kết thúc việc rửa tay.\nDấu hiệu nhận biết: làm xong bước cuối thì việc rửa tay hoàn tất, tay sẵn sàng cầm sách vở.\nCách nghĩ: con đọc từng lựa chọn và hỏi: sau bước này còn phải làm bước nào nữa không? Nếu còn thì nó chưa phải bước cuối.\nTự kiểm tra: làm ướt tay là bước đầu tiên."
+    },
+    {
+     "id": "t6-q7",
+     "q": "Bạn Bình lau khô tay xong mới xoa xà phòng và rửa tay. Bạn Bình đã làm đúng chưa?",
+     "options": [
+      "Đúng, vì bước nào trước cũng được",
+      "Chưa đúng, vì phải rửa bằng nước nóng thì tay mới sạch",
+      "Chưa đúng, vì sai thứ tự nên tay vẫn ướt khi xong",
+      "Đúng, vì có dùng xà phòng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đánh giá cách rửa tay của bạn Bình.\nDấu hiệu nhận biết: các bước rửa tay phải theo đúng thứ tự.\nCách nghĩ: làm như Bình thì sau bước cuối cùng, tay Bình ướt hay khô?\nTự kiểm tra: có dùng xà phòng chưa đủ, còn phải xét thứ tự."
+    },
+    {
+     "id": "t6-q8",
+     "q": "Một việc lớn có thể được chia thành gì?",
+     "options": [
+      "Những việc nhỏ hơn",
+      "Những thư mục",
+      "Những tệp ảnh",
+      "Những trang chiếu"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Một việc lớn có thể tách ra thành gì.\nDấu hiệu nhận biết: phần 2 của bài: “Chia một việc thành …”.\nCách nghĩ: ví dụ “chải răng” được chia ra thành mấy việc như chải răng cửa, chải răng hàm… Đó là những gì?\nTự kiểm tra: tệp ảnh, trang chiếu là đồ vật trong máy tính."
+    },
+    {
+     "id": "t6-q9",
+     "q": "Chia việc lớn thành những việc nhỏ hơn có lợi gì?",
+     "options": [
+      "Làm việc khó hiểu hơn",
+      "Làm việc dễ hiểu và dễ thực hiện hơn",
+      "Làm mất nhiều thời gian hơn",
+      "Không có lợi gì"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lợi ích của việc chia nhỏ công việc.\nDấu hiệu nhận biết: một việc nhỏ thì đơn giản hơn một việc lớn.\nCách nghĩ: dọn cả căn phòng một lúc hay dọn lần lượt từng góc thì dễ làm hơn?\nTự kiểm tra: nếu chia nhỏ mà khó hơn thì người ta đã không chia."
+    },
+    {
+     "id": "t6-q10",
+     "q": "Việc “Chải răng” trong bài được chia thành những việc nhỏ nào?",
+     "options": [
+      "Chải răng cửa, chải răng hàm trái, chải răng hàm phải",
+      "Mua bàn chải, mua kem đánh răng",
+      "Rửa mặt, chải tóc",
+      "Ăn sáng, uống sữa"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Các việc nhỏ của việc chải răng.\nDấu hiệu nhận biết: các việc nhỏ đều phải là một phần của việc chải răng.\nCách nghĩ: khi chải răng, con chải những vùng răng nào trong miệng?\nTự kiểm tra: rửa mặt, chải tóc là việc khác, không phải phần của chải răng."
+    },
+    {
+     "id": "t6-q11",
+     "q": "Việc nào sau đây là một việc nhỏ của việc “Dọn dẹp góc học tập”?",
+     "options": [
+      "Đi đá bóng",
+      "Xếp sách vở lên giá",
+      "Xem phim hoạt hình",
+      "Đi ngủ trưa"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm việc thuộc về dọn dẹp góc học tập.\nDấu hiệu nhận biết: việc nhỏ phải góp phần làm góc học tập gọn gàng.\nCách nghĩ: con tự hỏi với từng việc: làm xong việc này thì góc học tập gọn hơn không?\nTự kiểm tra: đá bóng diễn ra ở sân, không ở góc học tập."
+    },
+    {
+     "id": "t6-q12",
+     "q": "Việc nào KHÔNG phải là một bước khi pha cốc nước cam?",
+     "options": [
+      "Vắt cam lấy nước",
+      "Cho nước cam vào cốc",
+      "Tưới cây",
+      "Khuấy đều"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm việc không thuộc việc pha nước cam.\nDấu hiệu nhận biết: các bước pha nước cam đều làm với quả cam, cốc, nước, đường.\nCách nghĩ: việc nào không giúp con có được cốc nước cam?\nTự kiểm tra: khuấy đều là bước cuối để đường tan."
+    },
+    {
+     "id": "t6-q13",
+     "q": "Trong việc tạo thư mục mới, bước nào trong các bước sau phải làm TRƯỚC TIÊN?",
+     "options": [
+      "Gõ tên thư mục",
+      "Nhấn Enter",
+      "Đổi tên thư mục",
+      "Chọn lệnh New Folder"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Bước làm trước trong việc tạo thư mục.\nDấu hiệu nhận biết: phải có thư mục rồi mới đặt tên được.\nCách nghĩ: nếu chưa tạo thư mục, con gõ tên vào đâu?\nTự kiểm tra: nhấn Enter là để kết thúc việc đặt tên."
+    },
+    {
+     "id": "t6-q14",
+     "q": "Sắp xếp các bước làm bài trình chiếu: (1) chèn hình, (2) khởi động phần mềm, (3) lưu bài, (4) gõ chữ.",
+     "options": [
+      "(2) → (4) → (1) → (3)",
+      "(3) → (2) → (4) → (1)",
+      "(1) → (2) → (3) → (4)",
+      "(4) → (1) → (3) → (2)"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thứ tự hợp lí các bước làm bài trình chiếu.\nDấu hiệu nhận biết: mỗi bước phải làm được ngay sau bước đứng trước nó.\nCách nghĩ: chưa mở phần mềm thì gõ chữ ở đâu? Lưu bài khi đã làm xong hay khi chưa có gì?\nTự kiểm tra: thứ tự nào bắt đầu bằng “lưu bài” là sai."
+    },
+    {
+     "id": "t6-q15",
+     "q": "Gieo hạt đậu vào chậu gồm các bước: (1) tưới nước, (2) cho đất vào chậu, (3) đặt hạt vào đất và lấp đất. Thứ tự đúng là:",
+     "options": [
+      "(1) → (3) → (2)",
+      "(2) → (3) → (1)",
+      "(3) → (1) → (2)",
+      "(3) → (2) → (1)"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thứ tự hợp lí khi gieo hạt.\nDấu hiệu nhận biết: hạt cần được đặt vào trong đất.\nCách nghĩ: chưa có đất trong chậu thì đặt hạt vào đâu? Tưới nước trước hay sau khi đã có hạt trong đất?\nTự kiểm tra: đọc lại thứ tự con chọn và tưởng tượng làm theo: đến cuối, hạt có nằm trong đất ẩm không?"
+    },
+    {
+     "id": "t6-q16",
+     "q": "Bạn Mai chia việc “Chuẩn bị đi học” thành: soạn sách vở, mặc đồng phục, đeo cặp. Bạn Mai đã làm gì?",
+     "options": [
+      "Bỏ qua công việc",
+      "Đổi tên công việc",
+      "Chia việc lớn thành những việc nhỏ hơn",
+      "Làm tất cả cùng một lúc"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Gọi tên việc bạn Mai đã làm.\nDấu hiệu nhận biết: một việc được tách thành nhiều việc.\nCách nghĩ: “Chuẩn bị đi học” là việc lớn hay nhỏ? Ba việc Mai liệt kê là gì so với nó?\nTự kiểm tra: Mai vẫn làm việc, không bỏ qua."
+    },
+    {
+     "id": "t6-q17",
+     "q": "Việc nào sau đây cần làm theo các bước có thứ tự?",
+     "options": [
+      "Mặc áo khoác",
+      "Nấu cơm",
+      "Uống một ngụm nước",
+      "Nhìn lên bầu trời"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm công việc có nhiều bước theo thứ tự.\nDấu hiệu nhận biết: việc có nhiều bước là việc phải làm nhiều việc nhỏ lần lượt.\nCách nghĩ: con thử kể ra các bước của từng việc. Việc nào có nhiều bước, mỗi bước phải trước – sau rõ ràng?\nTự kiểm tra: nhìn lên bầu trời chỉ là một hành động đơn giản."
+    },
+    {
+     "id": "t6-q18",
+     "q": "Vì sao khi làm việc, em nên tự hỏi “Việc gì làm trước? Việc gì làm sau?”",
+     "options": [
+      "Để làm cho lâu hơn",
+      "Để không cần làm bước nào",
+      "Để bỏ bớt bước khó",
+      "Để làm đúng thứ tự, công việc hoàn thành đúng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lợi ích của việc suy nghĩ về thứ tự.\nDấu hiệu nhận biết: bài học nói đổi thứ tự có thể làm hỏng công việc.\nCách nghĩ: biết rõ thứ tự thì kết quả công việc thế nào?\nTự kiểm tra: bỏ bớt bước có thể làm công việc thiếu sót."
+    },
+    {
+     "id": "t6-q19",
+     "q": "Việc “Làm thiệp tặng mẹ” có thể chia thành các việc nhỏ nào?",
+     "options": [
+      "Gấp giấy, vẽ hình, viết lời chúc",
+      "Đá bóng, chơi cầu lông",
+      "Tưới cây, nhổ cỏ",
+      "Rửa bát, quét nhà"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Các việc nhỏ của việc làm thiệp.\nDấu hiệu nhận biết: việc nhỏ phải góp phần làm ra tấm thiệp.\nCách nghĩ: để có một tấm thiệp, con cần làm gì với giấy, bút màu?\nTự kiểm tra: tưới cây, nhổ cỏ là việc làm vườn."
+    },
+    {
+     "id": "t6-q20",
+     "q": "Trong việc mặc áo sơ mi, bước nào làm sau cùng?",
+     "options": [
+      "Xỏ tay vào ống tay áo",
+      "Lấy áo ra khỏi tủ",
+      "Cài cúc áo",
+      "Khoác áo lên vai"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Bước kết thúc việc mặc áo sơ mi.\nDấu hiệu nhận biết: con chỉ cài được cúc khi áo đã ở trên người.\nCách nghĩ: con hãy tưởng tượng mình mặc áo: việc nào làm đầu tiên, việc nào làm khi áo đã mặc vào rồi?\nTự kiểm tra: lấy áo ra khỏi tủ là việc làm đầu tiên."
+    },
+    {
+     "id": "t6-q21",
+     "q": "Bạn Tuấn muốn gõ tên mới cho thư mục nhưng chưa chọn thư mục nào. Bạn Tuấn đã thiếu bước nào?",
+     "options": [
+      "Chọn thư mục cần đổi tên",
+      "Nhấn phím Enter",
+      "Tắt máy tính",
+      "Xoá thư mục"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bước bị thiếu khi đổi tên thư mục.\nDấu hiệu nhận biết: đổi tên thư mục gồm: chọn thư mục → Rename → gõ tên → Enter.\nCách nghĩ: Tuấn bắt đầu từ bước nào? Bước nào đứng trước bước đó mà Tuấn chưa làm?\nTự kiểm tra: Enter là bước cuối, không phải bước bị thiếu ở đầu."
+    },
+    {
+     "id": "t6-q22",
+     "q": "Câu nào sau đây nói ĐÚNG?",
+     "options": [
+      "Mọi công việc đều chỉ có một bước",
+      "Một việc lớn có thể chia thành nhiều việc nhỏ",
+      "Thứ tự các bước không bao giờ quan trọng",
+      "Chia nhỏ công việc làm việc khó hơn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm câu nói đúng với nội dung bài.\nDấu hiệu nhận biết: bài có hai ý chính: làm theo bước và chia nhỏ công việc.\nCách nghĩ: con so sánh từng câu với hai ý chính trên. Câu nào khớp?\nTự kiểm tra: ví dụ rửa tay có nhiều bước, nên câu “chỉ có một bước” là sai."
+    },
+    {
+     "id": "t6-q23",
+     "q": "Cả lớp chuẩn bị buổi liên hoan. Cô giáo chia: tổ 1 trang trí lớp, tổ 2 chuẩn bị bánh kẹo, tổ 3 tập văn nghệ. Việc chia này giúp gì?",
+     "options": [
+      "Chỉ một tổ phải làm hết mọi việc",
+      "Không ai biết mình phải làm gì",
+      "Mỗi tổ biết rõ việc của mình, nhiều người cùng làm nên nhanh hơn",
+      "Buổi liên hoan bị huỷ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lợi ích của việc chia việc lớn cho các tổ.\nDấu hiệu nhận biết: việc lớn “chuẩn bị liên hoan” được chia thành ba việc nhỏ.\nCách nghĩ: khi mỗi tổ nhận một việc nhỏ, các tổ có biết rõ mình làm gì không? Cùng làm một lúc thì nhanh hay chậm?\nTự kiểm tra: cô đã chia cho cả ba tổ, không phải một tổ."
+    },
+    {
+     "id": "t6-q24",
+     "q": "Sắp xếp các bước gọt và ăn quả táo: (1) ăn táo, (2) rửa sạch táo, (3) gọt vỏ và cắt miếng.",
+     "options": [
+      "(1) → (2) → (3)",
+      "(3) → (2) → (1)",
+      "(2) → (1) → (3)",
+      "(2) → (3) → (1)"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thứ tự hợp lí để ăn táo.\nDấu hiệu nhận biết: ăn là việc làm sau khi đã chuẩn bị xong.\nCách nghĩ: táo cần sạch trước khi gọt hay gọt rồi mới rửa? Ăn trước hay chuẩn bị trước?\nTự kiểm tra: thứ tự nào để “ăn táo” ở đầu là không hợp lí."
+    },
+    {
+     "id": "t6-q25",
+     "q": "Việc “Chuẩn bị bữa sáng” KHÔNG nên chia thành việc nhỏ nào sau đây?",
+     "options": [
+      "Đun nước",
+      "Lấy bát đũa",
+      "Bày đồ ăn ra bàn",
+      "Đi ngủ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm việc không thuộc về chuẩn bị bữa sáng.\nDấu hiệu nhận biết: việc nhỏ phải giúp có được bữa sáng.\nCách nghĩ: con tự hỏi: làm việc này có giúp bữa sáng sẵn sàng không?\nTự kiểm tra: lấy bát đũa là việc cần cho bữa ăn."
+    },
+    {
+     "id": "t6-q26",
+     "q": "Khi đi qua đường ở nơi có vạch kẻ cho người đi bộ, thứ tự nào hợp lí?",
+     "options": [
+      "Đi ngay → nhìn đèn → dừng lại",
+      "Dừng lại → quan sát đèn và xe → đi qua khi an toàn",
+      "Chạy thật nhanh → dừng lại → quan sát",
+      "Quan sát sau khi đã sang đường"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thứ tự an toàn khi qua đường.\nDấu hiệu nhận biết: phải biết đường có an toàn không trước khi bước xuống.\nCách nghĩ: nếu đi ngay rồi mới nhìn thì có kịp tránh xe không? Việc quan sát cần làm lúc nào?\nTự kiểm tra: quan sát sau khi sang đường thì không còn tác dụng."
+    },
+    {
+     "id": "t6-q27",
+     "q": "Bạn Hà gói quà: (1) bọc giấy gói, (2) đặt quà vào hộp, (3) buộc nơ. Thứ tự đúng là:",
+     "options": [
+      "(2) → (1) → (3)",
+      "(3) → (1) → (2)",
+      "(1) → (3) → (2)",
+      "(1) → (2) → (3)"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thứ tự gói quà hợp lí.\nDấu hiệu nhận biết: mỗi bước phải làm được với những gì đã có sau bước trước.\nCách nghĩ: bọc giấy kín hộp trước thì còn cho quà vào hộp được không? Nơ được buộc lúc gói xong hay lúc đầu?\nTự kiểm tra: thứ tự nào buộc nơ đầu tiên là không hợp lí."
+    },
+    {
+     "id": "t6-q28",
+     "q": "Bạn Long chia việc “Học thuộc bài thơ 4 khổ” thành: học khổ 1, học khổ 2, học khổ 3, học khổ 4. Cách làm này giúp Long thế nào?",
+     "options": [
+      "Bài thơ dài thêm",
+      "Không học được khổ nào",
+      "Học từng phần nhỏ nên dễ thuộc hơn",
+      "Phải học lại từ đầu mỗi ngày"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lợi ích của việc chia nhỏ khi học thuộc.\nDấu hiệu nhận biết: một khổ thơ ngắn hơn cả bài thơ.\nCách nghĩ: học thuộc 4 câu một lúc hay 16 câu một lúc thì dễ hơn?\nTự kiểm tra: chia nhỏ không làm bài thơ dài thêm."
+    },
+    {
+     "id": "t6-q29",
+     "q": "Khi tạo thư mục con “Co-nan” trong “Truyen tranh”, bước “mở thư mục Truyen tranh” phải làm lúc nào?",
+     "options": [
+      "Sau khi nhấn Enter",
+      "Trước khi chọn New Folder",
+      "Sau khi gõ tên “Co-nan”",
+      "Không cần làm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thời điểm cần mở thư mục “Truyen tranh”.\nDấu hiệu nhận biết: thư mục mới được tạo ở nơi đang mở.\nCách nghĩ: muốn “Co-nan” nằm trong “Truyen tranh” thì khi bấm New Folder con phải đang ở đâu?\nTự kiểm tra: nếu không mở, “Co-nan” sẽ nằm ngoài “Truyen tranh”."
+    },
+    {
+     "id": "t6-q30",
+     "q": "Bạn Lan làm bánh: (1) nướng bánh, (2) trộn bột, (3) ăn bánh. Thứ tự đúng là:",
+     "options": [
+      "(1) → (2) → (3)",
+      "(3) → (2) → (1)",
+      "(2) → (3) → (1)",
+      "(2) → (1) → (3)"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thứ tự hợp lí khi làm bánh.\nDấu hiệu nhận biết: muốn nướng thì phải có bột đã trộn sẵn.\nCách nghĩ: việc nào phải có trước thì mới làm được việc sau? Ăn bánh được khi bánh đã thế nào?\nTự kiểm tra: đọc lại thứ tự con chọn và tưởng tượng làm theo – có bước nào dùng thứ chưa có không?"
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Bài 15. Công việc được thực hiện theo điều kiện",
+   "theory": {
+    "intro": "Chủ đề 6 – Giải quyết vấn đề với sự trợ giúp của máy tính. Bài 15 giúp con biết: có những việc chỉ được làm khi một điều kiện xảy ra, và cách dùng câu “Nếu … thì …” để mô tả những việc như vậy.",
+    "sections": [
+     {
+      "heading": "1. Có những việc chỉ làm khi điều kiện xảy ra",
+      "content": "Có những công việc không phải lúc nào cũng làm, mà chỉ làm khi một điều kiện nào đó xảy ra.\nĐiều kiện là tình huống, sự việc phải xảy ra (hoặc phải đúng) thì việc mới được thực hiện.\nNếu điều kiện không xảy ra thì không làm việc đó (hoặc làm việc khác).",
+      "examples": [
+       "Phơi quần áo chỉ làm khi quần áo đã giặt xong. Điều kiện: “giặt xong”; việc: “phơi quần áo”.",
+       "Mang áo mưa khi trời mưa. Nếu trời nắng thì không cần mang áo mưa."
+      ]
+     },
+     {
+      "heading": "2. Câu “Nếu … thì …”",
+      "content": "Ta dùng câu “Nếu … thì …” để mô tả việc được thực hiện theo điều kiện:\nNếu <điều kiện xảy ra> thì <thực hiện việc>.\n- Phần sau chữ “Nếu” là điều kiện.\n- Phần sau chữ “thì” là việc (hành động) được làm khi điều kiện xảy ra.",
+      "examples": [
+       "“Nếu đèn giao thông màu đỏ thì em phải dừng lại.” Điều kiện: đèn giao thông màu đỏ. Việc: em phải dừng lại.",
+       "“Nếu trời tối thì em bật đèn.” Điều kiện: trời tối. Việc: bật đèn."
+      ]
+     },
+     {
+      "heading": "3. Tìm điều kiện và việc trong câu",
+      "content": "Cách tìm:\nBước 1: Tìm chữ “Nếu” và chữ “thì” trong câu.\nBước 2: Phần nằm giữa “Nếu” và “thì” là điều kiện.\nBước 3: Phần nằm sau “thì” là việc cần làm.\nChú ý: câu có thể viết khác đi nhưng vẫn có điều kiện, ví dụ “Khi chuông reo, em vào lớp” → điều kiện: chuông reo; việc: vào lớp.",
+      "examples": [
+       "“Nếu bài tập làm xong thì em được xem phim hoạt hình.” → Điều kiện: bài tập làm xong. Việc: xem phim hoạt hình."
+      ]
+     },
+     {
+      "heading": "4. Máy móc cũng làm việc theo điều kiện",
+      "content": "Nhiều máy móc làm việc theo điều kiện:\n- Nếu trời tối thì đèn đường tự bật sáng.\n- Nếu có người đến gần thì cửa tự động mở ra.\n- Nếu cơm chín thì nồi cơm điện chuyển sang giữ ấm.\nMáy tính cũng được con người chỉ dẫn làm việc theo điều kiện như vậy.",
+      "examples": [
+       "Trò chơi lái tên lửa: nếu em nháy chuột bên trái tên lửa thì tên lửa bay sang trái."
+      ]
+     }
+    ],
+    "memorize": [
+     "Có những công việc chỉ được thực hiện khi một điều kiện xảy ra.",
+     "Câu mô tả việc theo điều kiện: Nếu <điều kiện> thì <việc>.",
+     "Phần sau “Nếu” là điều kiện; phần sau “thì” là việc cần làm.",
+     "Ví dụ: Nếu đèn giao thông màu đỏ thì em phải dừng lại.",
+     "Máy móc (đèn đường, cửa tự động, nồi cơm điện) cũng làm việc theo điều kiện."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t7-q1",
+     "q": "Câu nào dùng để mô tả công việc được thực hiện theo điều kiện?",
+     "options": [
+      "“Nếu … thì …”",
+      "“Vì … nên …”",
+      "“Tuy … nhưng …”",
+      "“Ai … làm gì …”"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Mẫu câu dùng cho việc làm theo điều kiện.\nDấu hiệu nhận biết: tên bài là “Công việc được thực hiện theo điều kiện”.\nCách nghĩ: nhớ lại ví dụ đèn đỏ trong bài: câu đó bắt đầu bằng chữ gì, ở giữa có chữ gì?\nTự kiểm tra: “Ai … làm gì” là mẫu câu giới thiệu hoạt động, không nói về điều kiện."
+    },
+    {
+     "id": "t7-q2",
+     "q": "Trong câu “Nếu … thì …”, phần đứng sau chữ “Nếu” là gì?",
+     "options": [
+      "Việc cần làm",
+      "Điều kiện",
+      "Tên người",
+      "Kết quả cuối cùng"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên gọi phần đứng sau chữ “Nếu”.\nDấu hiệu nhận biết: mẫu câu: Nếu <…> thì <việc>.\nCách nghĩ: trong câu “Nếu trời mưa thì em mang áo mưa”, “trời mưa” là cái phải xảy ra trước hay là việc em làm?\nTự kiểm tra: phần đứng sau “thì” mới là việc cần làm."
+    },
+    {
+     "id": "t7-q3",
+     "q": "Trong câu “Nếu … thì …”, phần đứng sau chữ “thì” là gì?",
+     "options": [
+      "Điều kiện",
+      "Thời gian",
+      "Việc (hành động) được làm",
+      "Địa điểm"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên gọi phần đứng sau chữ “thì”.\nDấu hiệu nhận biết: mẫu câu: Nếu <điều kiện> thì <…>.\nCách nghĩ: trong câu “Nếu trời tối thì em bật đèn”, “bật đèn” là điều phải xảy ra hay là việc em làm?\nTự kiểm tra: phần đứng sau “Nếu” mới là điều kiện."
+    },
+    {
+     "id": "t7-q4",
+     "q": "Trong câu “Nếu đèn giao thông màu đỏ thì em phải dừng lại”, điều kiện là gì?",
+     "options": [
+      "Em phải dừng lại",
+      "Em đi tiếp",
+      "Đèn giao thông màu xanh",
+      "Đèn giao thông màu đỏ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm điều kiện trong câu.\nDấu hiệu nhận biết: điều kiện nằm giữa chữ “Nếu” và chữ “thì”.\nCách nghĩ: con gạch chân phần nằm giữa hai chữ đó trong câu.\nTự kiểm tra: phần sau “thì” là việc làm, không phải điều kiện."
+    },
+    {
+     "id": "t7-q5",
+     "q": "Trong câu “Nếu đèn giao thông màu đỏ thì em phải dừng lại”, việc em làm là gì?",
+     "options": [
+      "Em phải dừng lại",
+      "Đèn giao thông màu đỏ",
+      "Đèn chuyển sang xanh",
+      "Em chạy qua đường"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm việc em làm trong câu.\nDấu hiệu nhận biết: việc nằm sau chữ “thì”.\nCách nghĩ: con gạch chân phần đứng sau chữ “thì” trong câu.\nTự kiểm tra: phần nằm sau “Nếu” là điều kiện, không phải việc."
+    },
+    {
+     "id": "t7-q6",
+     "q": "Việc “phơi quần áo” trong bài được thực hiện khi nào?",
+     "options": [
+      "Khi trời tối",
+      "Khi quần áo đã giặt xong",
+      "Khi đi học về",
+      "Khi đói bụng"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Điều kiện để phơi quần áo trong ví dụ của bài.\nDấu hiệu nhận biết: phơi quần áo là việc làm sau một việc khác liên quan đến quần áo.\nCách nghĩ: quần áo bẩn thì có đem phơi ngay không? Phải xong việc gì trước?\nTự kiểm tra: đói bụng thì cần ăn, không liên quan đến phơi đồ."
+    },
+    {
+     "id": "t7-q7",
+     "q": "Hoàn thành câu: “Nếu trời mưa thì em …”",
+     "options": [
+      "mang áo mưa",
+      "đội mũ chống nắng",
+      "tưới cây ngoài vườn",
+      "phơi chăn ngoài sân"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chọn việc phù hợp với điều kiện “trời mưa”.\nDấu hiệu nhận biết: việc sau “thì” phải hợp lí khi điều kiện xảy ra.\nCách nghĩ: khi trời mưa, con cần làm gì để không bị ướt?\nTự kiểm tra: đọc lại cả câu với lựa chọn của con – câu có hợp lí không?"
+    },
+    {
+     "id": "t7-q8",
+     "q": "Hoàn thành câu: “Nếu trời tối thì em …”",
+     "options": [
+      "tắt đèn",
+      "bật đèn",
+      "kéo rèm cho nắng vào",
+      "đeo kính râm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn việc phù hợp với điều kiện “trời tối”.\nDấu hiệu nhận biết: trời tối thì trong phòng thiếu ánh sáng.\nCách nghĩ: khi thiếu ánh sáng, con làm gì để nhìn rõ?\nTự kiểm tra: kính râm dùng khi trời nắng chói."
+    },
+    {
+     "id": "t7-q9",
+     "q": "Hoàn thành câu: “Nếu … thì em vào lớp.”",
+     "options": [
+      "trời nắng to",
+      "em đói bụng",
+      "trống báo hết giờ ra chơi",
+      "em được điểm 10"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn điều kiện phù hợp với việc “vào lớp”.\nDấu hiệu nhận biết: điều kiện là sự việc xảy ra trước, làm em phải vào lớp.\nCách nghĩ: ở trường, con nghe thấy gì thì biết đã đến lúc vào lớp?\nTự kiểm tra: đọc lại cả câu với lựa chọn của con – có đúng điều thường xảy ra ở trường không?"
+    },
+    {
+     "id": "t7-q10",
+     "q": "Câu nào sau đây có dạng “Nếu … thì …”?",
+     "options": [
+      "Em thích ăn kem.",
+      "Hôm nay là thứ Hai.",
+      "Bạn Lan đang đọc sách.",
+      "Nếu em đói thì em ăn cơm."
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm câu nêu việc làm theo điều kiện.\nDấu hiệu nhận biết: câu theo điều kiện có hai phần: điều kiện và việc.\nCách nghĩ: con tìm câu có hai chữ báo hiệu điều kiện và việc làm.\nTự kiểm tra: câu “Hôm nay là thứ Hai” chỉ giới thiệu ngày, không có việc làm."
+    },
+    {
+     "id": "t7-q11",
+     "q": "Câu “Khi chuông reo, em vào lớp” có điều kiện là gì?",
+     "options": [
+      "Chuông reo",
+      "Em vào lớp",
+      "Em ra về",
+      "Chuông hỏng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm điều kiện trong câu không có chữ “Nếu”.\nDấu hiệu nhận biết: chữ “Khi” cũng giới thiệu sự việc phải xảy ra trước.\nCách nghĩ: con đổi câu thành “Nếu … thì em vào lớp” – chỗ trống là gì?\nTự kiểm tra: việc em làm không phải là điều kiện."
+    },
+    {
+     "id": "t7-q12",
+     "q": "Đèn đường tự động bật sáng theo điều kiện nào?",
+     "options": [
+      "Khi trời sáng",
+      "Khi trời tối",
+      "Khi có mưa",
+      "Khi có người hát"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điều kiện làm đèn đường tự bật.\nDấu hiệu nhận biết: đèn đường dùng để chiếu sáng đường đi.\nCách nghĩ: lúc nào trên đường thiếu ánh sáng nên cần đèn?\nTự kiểm tra: khi trời sáng thì bật đèn sẽ lãng phí điện."
+    },
+    {
+     "id": "t7-q13",
+     "q": "Cửa tự động ở siêu thị mở ra khi nào?",
+     "options": [
+      "Khi trời mưa",
+      "Khi siêu thị đóng cửa",
+      "Khi có người đến gần",
+      "Khi có tiếng nhạc"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điều kiện để cửa tự động mở.\nDấu hiệu nhận biết: cửa tự động mở ra để giúp ai đó đi qua.\nCách nghĩ: cửa cần mở cho ai? Khi nào thì cần mở?\nTự kiểm tra: khi siêu thị đóng cửa thì cửa không mở cho khách."
+    },
+    {
+     "id": "t7-q14",
+     "q": "“Nếu cơm chín thì nồi cơm điện chuyển sang chế độ giữ ấm.” Việc được thực hiện là gì?",
+     "options": [
+      "Cơm chín",
+      "Cắm điện nồi cơm",
+      "Vo gạo",
+      "Nồi chuyển sang chế độ giữ ấm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm việc trong câu.\nDấu hiệu nhận biết: việc nằm sau chữ “thì”.\nCách nghĩ: con tìm chữ “thì” trong câu, đọc phần phía sau.\nTự kiểm tra: phần sau “Nếu” là điều kiện, không phải việc."
+    },
+    {
+     "id": "t7-q15",
+     "q": "Hoàn thành câu cho hợp lí: “Nếu em làm xong bài tập thì …”",
+     "options": [
+      "em được đi chơi",
+      "em chưa làm bài",
+      "bài tập chưa xong",
+      "em quên làm bài"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chọn việc hợp lí khi điều kiện “làm xong bài tập” xảy ra.\nDấu hiệu nhận biết: phần sau “thì” là việc được làm khi điều kiện đã xảy ra.\nCách nghĩ: khi bài tập đã xong, con có thể làm gì tiếp? Phần con chọn có trái với điều kiện không?\nTự kiểm tra: đọc lại cả câu – có chỗ nào nói ngược nhau không?"
+    },
+    {
+     "id": "t7-q16",
+     "q": "Bạn Minh nói: “Nếu đèn xanh thì em dừng lại.” Câu của Minh có hợp lí không?",
+     "options": [
+      "Hợp lí, vì đèn xanh là để dừng",
+      "Chưa hợp lí, vì đèn xanh là được đi",
+      "Chưa hợp lí, vì đèn xanh thì phải chạy thật nhanh qua đường",
+      "Hợp lí, vì không có đèn xanh"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Kiểm tra câu của bạn Minh.\nDấu hiệu nhận biết: điều kiện là đèn xanh; việc là dừng lại.\nCách nghĩ: theo luật giao thông, đèn xanh báo hiệu điều gì?\nTự kiểm tra: nhớ lại ví dụ đèn đỏ trong bài để so sánh."
+    },
+    {
+     "id": "t7-q17",
+     "q": "Câu “Nếu nước sôi thì mẹ tắt bếp” có điều kiện là gì?",
+     "options": [
+      "Mẹ tắt bếp",
+      "Mẹ bật bếp",
+      "Nước sôi",
+      "Nước lạnh"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm điều kiện trong câu.\nDấu hiệu nhận biết: điều kiện nằm giữa chữ “Nếu” và chữ “thì”.\nCách nghĩ: con gạch chân phần giữa hai chữ đó.\nTự kiểm tra: việc của mẹ là phần sau “thì”."
+    },
+    {
+     "id": "t7-q18",
+     "q": "Trong trò chơi lái tên lửa ở Bài 12: “Nếu nháy chuột vào bên trái tên lửa thì …”",
+     "options": [
+      "tên lửa bay sang phải",
+      "trò chơi kết thúc",
+      "tên lửa dừng lại",
+      "tên lửa bay sang trái"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Kết quả khi nháy chuột bên trái tên lửa.\nDấu hiệu nhận biết: trong trò chơi, nháy chuột ở bên nào thì tên lửa đi về bên đó.\nCách nghĩ: con nháy ở bên nào? Vậy tên lửa sẽ bay về phía nào?\nTự kiểm tra: đọc lại câu hoàn chỉnh xem có khớp với cách chơi đã học không."
+    },
+    {
+     "id": "t7-q19",
+     "q": "Việc nào sau đây là việc được thực hiện theo điều kiện?",
+     "options": [
+      "Nếu trời lạnh thì em mặc áo ấm",
+      "Em là học sinh lớp 3",
+      "Con mèo có bốn chân",
+      "Mặt Trời mọc ở phía đông"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm câu mô tả việc làm phụ thuộc điều kiện.\nDấu hiệu nhận biết: việc theo điều kiện chỉ làm khi có điều kiện xảy ra.\nCách nghĩ: câu nào có cả điều kiện và việc làm? Các câu còn lại có phải là việc làm không?\nTự kiểm tra: “Con mèo có bốn chân” chỉ nêu đặc điểm."
+    },
+    {
+     "id": "t7-q20",
+     "q": "Hoàn thành câu: “Nếu bạn bị ngã thì em …”",
+     "options": [
+      "cười to",
+      "đỡ bạn dậy và hỏi thăm",
+      "chạy đi chỗ khác",
+      "chụp ảnh đăng lên mạng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn việc làm tốt khi bạn bị ngã.\nDấu hiệu nhận biết: bạn bị ngã có thể bị đau.\nCách nghĩ: nếu con bị ngã, con muốn bạn làm gì cho mình?\nTự kiểm tra: đăng ảnh bạn lên mạng khi chưa hỏi là không nên."
+    },
+    {
+     "id": "t7-q21",
+     "q": "“Nếu em đánh răng xong thì em đi ngủ.” Việc nào phải xảy ra TRƯỚC?",
+     "options": [
+      "Em đi ngủ",
+      "Em thức dậy",
+      "Em đánh răng xong",
+      "Em ăn sáng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm sự việc phải xảy ra trước.\nDấu hiệu nhận biết: điều kiện phải xảy ra trước, việc làm sau.\nCách nghĩ: trong câu, phần nào là điều kiện?\nTự kiểm tra: “đi ngủ” là việc nằm sau “thì”."
+    },
+    {
+     "id": "t7-q22",
+     "q": "Bạn An viết: “Nếu em đi ngủ thì trời tối.” Câu này có vấn đề gì?",
+     "options": [
+      "Không có vấn đề gì",
+      "Thiếu chữ “Nếu”",
+      "Câu quá dài",
+      "Đảo ngược điều kiện và việc, nên không hợp lí"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm lỗi trong câu của An.\nDấu hiệu nhận biết: trời tối không xảy ra vì em đi ngủ.\nCách nghĩ: cái gì phải xảy ra trước: trời tối hay em đi ngủ? Đặt chúng vào đúng chỗ trong câu “Nếu … thì …”.\nTự kiểm tra: câu có đủ chữ “Nếu” và “thì” rồi."
+    },
+    {
+     "id": "t7-q23",
+     "q": "Hoàn thành câu: “Nếu cây khô héo vì thiếu nước thì em …”",
+     "options": [
+      "tưới nước cho cây",
+      "nhổ cây đi",
+      "che kín cây lại",
+      "cho cây vào tủ lạnh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chọn việc phù hợp khi cây thiếu nước.\nDấu hiệu nhận biết: điều kiện cho biết lí do cây héo.\nCách nghĩ: cây thiếu thứ gì? Con cần cho cây thêm thứ đó bằng cách nào?\nTự kiểm tra: nhổ cây đi thì không cứu được cây."
+    },
+    {
+     "id": "t7-q24",
+     "q": "Điều kiện là gì?",
+     "options": [
+      "Việc làm sau cùng của một công việc",
+      "Tình huống, sự việc phải xảy ra thì việc mới được thực hiện",
+      "Tên một phần mềm",
+      "Một bước bất kì"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Ý nghĩa của từ “điều kiện”.\nDấu hiệu nhận biết: trong câu “Nếu … thì …”, điều kiện đứng sau chữ “Nếu”.\nCách nghĩ: trong ví dụ “Nếu đèn đỏ thì em dừng lại”, “đèn đỏ” có vai trò gì đối với việc dừng lại?\nTự kiểm tra: điều kiện không phải là tên phần mềm."
+    },
+    {
+     "id": "t7-q25",
+     "q": "“Nếu cô giáo gọi tên em thì em đứng dậy trả lời.” Nếu cô giáo KHÔNG gọi tên em thì sao?",
+     "options": [
+      "Em vẫn phải đứng dậy trả lời",
+      "Em không đứng dậy trả lời",
+      "Em ra khỏi lớp",
+      "Em gọi tên cô giáo"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc gì xảy ra khi điều kiện không xảy ra.\nDấu hiệu nhận biết: việc sau “thì” chỉ làm khi điều kiện xảy ra.\nCách nghĩ: điều kiện ở đây là gì? Nếu điều kiện đó không xảy ra thì em có cần làm việc kia không?\nTự kiểm tra: ra khỏi lớp không liên quan đến câu."
+    },
+    {
+     "id": "t7-q26",
+     "q": "Hoàn thành câu: “Nếu … thì em mặc áo ấm.”",
+     "options": [
+      "trời nóng",
+      "trời lạnh",
+      "em khát nước",
+      "em đi bơi"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn điều kiện phù hợp với việc mặc áo ấm.\nDấu hiệu nhận biết: áo ấm dùng để giữ ấm cơ thể.\nCách nghĩ: khi nào cơ thể con cần được giữ ấm?\nTự kiểm tra: đọc lại cả câu với lựa chọn của con, câu có hợp lí không?"
+    },
+    {
+     "id": "t7-q27",
+     "q": "Câu nào mô tả ĐÚNG việc làm theo điều kiện?",
+     "options": [
+      "Nếu điện thoại hết pin thì em sạc pin",
+      "Nếu điện thoại đầy pin thì em sạc pin",
+      "Nếu điện thoại hết pin thì em tháo pin vứt đi",
+      "Nếu em sạc pin thì điện thoại hết pin"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm câu có điều kiện và việc hợp lí.\nDấu hiệu nhận biết: việc làm phải phù hợp với điều kiện, điều kiện xảy ra trước.\nCách nghĩ: khi nào thì cần sạc pin? Sạc pin giúp điều gì?\nTự kiểm tra: câu nào đảo ngược điều kiện và việc thì không hợp lí."
+    },
+    {
+     "id": "t7-q28",
+     "q": "Hoàn thành câu: “Nếu em được tặng quà thì em …”",
+     "options": [
+      "giật lấy quà",
+      "nói lời cảm ơn",
+      "vứt quà đi",
+      "không nói gì"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn cách cư xử phù hợp khi được tặng quà.\nDấu hiệu nhận biết: đây là tình huống ứng xử lịch sự.\nCách nghĩ: khi ai đó tặng con một món quà, con nên nói gì?\nTự kiểm tra: giật lấy quà là không lịch sự."
+    },
+    {
+     "id": "t7-q29",
+     "q": "Câu “Nếu đèn giao thông màu vàng thì …” nên điền việc nào?",
+     "options": [
+      "tăng tốc thật nhanh",
+      "đi lùi",
+      "giảm tốc độ, chuẩn bị dừng lại",
+      "bấm còi liên tục"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Việc nên làm khi đèn vàng.\nDấu hiệu nhận biết: đèn vàng báo hiệu đèn sắp chuyển sang đỏ.\nCách nghĩ: sắp đến đèn đỏ thì người đi đường cần chuẩn bị điều gì?\nTự kiểm tra: bấm còi liên tục gây ồn và không an toàn."
+    },
+    {
+     "id": "t7-q30",
+     "q": "Bạn Hoa nói: “Mọi công việc đều phải có điều kiện mới làm.” Ý kiến đó thế nào?",
+     "options": [
+      "Đúng, việc gì cũng cần điều kiện",
+      "Chưa đúng, vì không có việc nào cần điều kiện cả",
+      "Đúng, vì không có việc nào làm ngay được",
+      "Chưa đúng, chỉ có một số việc làm theo điều kiện"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhận xét ý kiến của bạn Hoa.\nDấu hiệu nhận biết: bài nói “có những công việc” chỉ làm khi điều kiện xảy ra.\nCách nghĩ: “có những” nghĩa là tất cả hay chỉ một số? Con có việc nào làm hằng ngày không cần điều kiện gì không?\nTự kiểm tra: đọc lại câu đầu tiên trong phần 1 của bài."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "title": "Bài 16. Công việc của em và sự trợ giúp của máy tính",
+   "theory": {
+    "intro": "Chủ đề 6 – Giải quyết vấn đề với sự trợ giúp của máy tính. Bài 16 giúp con biết chia một công việc lớn thành các việc nhỏ, nhận ra việc nào máy tính có thể giúp, rồi thực hành làm bài trình chiếu giới thiệu ý tưởng trồng hoa trước lớp học.",
+    "sections": [
+     {
+      "heading": "1. Chia công việc và tìm việc máy tính giúp được",
+      "content": "Một công việc lớn có thể chia thành nhiều việc nhỏ (đã học ở Bài 14).\nTrong các việc nhỏ đó, có việc con tự làm bằng suy nghĩ, trao đổi, viết vẽ trên giấy; có việc máy tính có thể giúp con làm nhanh hơn, đẹp hơn.\nMáy tính có thể giúp: tìm thông tin trên Internet, gõ chữ, chèn hình, làm trang chiếu, vẽ tranh, lưu trữ và chia sẻ sản phẩm.\nMáy tính không tự nghĩ ra ý tưởng thay con – ý tưởng là của con.",
+      "examples": [
+       "Việc “Làm bưu thiếp chúc mừng”: nghĩ lời chúc (em tự làm) → vẽ, trang trí bằng phần mềm (máy tính giúp) → in ra (máy tính và máy in giúp)."
+      ]
+     },
+     {
+      "heading": "2. Ví dụ: làm bài trình chiếu giới thiệu ý tưởng",
+      "content": "Việc lớn “Làm bài trình chiếu giới thiệu ý tưởng” chia thành 4 bước:\nBước 1 – Lên ý tưởng: con suy nghĩ, trao đổi với bạn xem muốn giới thiệu điều gì.\nBước 2 – Chuẩn bị nội dung: viết ra giấy những ý chính, chuẩn bị hình ảnh.\nBước 3 – Tạo các trang chiếu: dùng phần mềm trình chiếu gõ chữ, chèn hình.\nBước 4 – Hoàn thiện sản phẩm: xem lại, sửa lỗi, trình chiếu và lưu tệp.\nBước 3 và Bước 4 thực hiện được trên máy tính.",
+      "examples": [
+       "Lên ý tưởng: “Trồng hoa trước lớp học cho đẹp”. Chuẩn bị nội dung: chọn loài hoa, nơi trồng, cách chăm sóc."
+      ]
+     },
+     {
+      "heading": "3. Thực hành: bài trình chiếu “Trồng hoa trước lớp học”",
+      "content": "Bước 1: Khởi động phần mềm trình chiếu.\nBước 2: Tạo 6 trang chiếu theo gợi ý, ví dụ: (1) tên bài và tên em; (2) lí do trồng hoa; (3) chọn loài hoa; (4) nơi trồng; (5) cách chăm sóc; (6) lời cảm ơn.\nBước 3: Chèn hình minh hoạ để trang chiếu sinh động.\nBước 4: Trình chiếu toàn màn hình để xem lại (phím F5), sau đó lưu tệp (File → Save).",
+      "examples": [
+       "Trang 3 “Chọn loài hoa”: gõ “Hoa mười giờ, hoa cúc” và chèn ảnh hai loài hoa."
+      ]
+     },
+     {
+      "heading": "4. Máy tính là người trợ giúp",
+      "content": "Máy tính giúp con làm việc nhanh hơn, sản phẩm đẹp hơn, dễ sửa, dễ lưu và dễ chia sẻ.\nNhưng con vẫn là người quyết định: con nghĩ ý tưởng, chọn nội dung, sắp xếp thứ tự các bước và kiểm tra sản phẩm.\nKhi dùng hình ảnh, thông tin từ Internet, con nhờ thầy cô, bố mẹ giúp chọn nguồn an toàn.",
+      "examples": [
+       "Sửa một chữ viết sai trên trang chiếu chỉ cần xoá và gõ lại, không phải viết lại cả trang như trên giấy."
+      ]
+     }
+    ],
+    "memorize": [
+     "Việc lớn có thể chia thành các việc nhỏ; một số việc nhỏ có thể làm trên máy tính.",
+     "Làm bài trình chiếu gồm 4 bước: lên ý tưởng → chuẩn bị nội dung → tạo trang chiếu → hoàn thiện sản phẩm.",
+     "Tạo trang chiếu và hoàn thiện sản phẩm được thực hiện trên máy tính.",
+     "Máy tính giúp làm nhanh hơn, đẹp hơn, dễ sửa, dễ lưu và dễ chia sẻ.",
+     "Ý tưởng và quyết định là của em, máy tính chỉ là người trợ giúp.",
+     "Trình chiếu toàn màn hình: F5; lưu: File → Save."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t8-q1",
+     "q": "Bài trình chiếu giới thiệu ý tưởng trong Bài 16 được chia thành mấy bước?",
+     "options": [
+      "3 bước",
+      "5 bước",
+      "4 bước",
+      "6 bước"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Số bước của việc làm bài trình chiếu giới thiệu ý tưởng.\nDấu hiệu nhận biết: các bước: lên ý tưởng, chuẩn bị nội dung, tạo trang chiếu, hoàn thiện sản phẩm.\nCách nghĩ: con đếm các bước trong danh sách trên.\nTự kiểm tra: đếm lại bằng ngón tay cho chắc."
+    },
+    {
+     "id": "t8-q2",
+     "q": "Bước đầu tiên khi làm bài trình chiếu giới thiệu ý tưởng là gì?",
+     "options": [
+      "Lên ý tưởng",
+      "Hoàn thiện sản phẩm",
+      "Tạo các trang chiếu",
+      "Lưu tệp"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bước bắt đầu của công việc.\nDấu hiệu nhận biết: bước đầu tiên là bước không cần dùng kết quả của bước nào khác.\nCách nghĩ: chưa biết sẽ nói về cái gì thì có chuẩn bị nội dung hay tạo trang chiếu được không?\nTự kiểm tra: hoàn thiện sản phẩm là việc làm sau cùng."
+    },
+    {
+     "id": "t8-q3",
+     "q": "Bước cuối cùng khi làm bài trình chiếu giới thiệu ý tưởng là gì?",
+     "options": [
+      "Lên ý tưởng",
+      "Chuẩn bị nội dung",
+      "Tạo các trang chiếu",
+      "Hoàn thiện sản phẩm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Bước kết thúc công việc.\nDấu hiệu nhận biết: bước cuối được làm khi các trang chiếu đã có đủ, để sản phẩm sẵn sàng đem đi trình bày.\nCách nghĩ: bước nào chỉ làm được khi đã có đủ các trang chiếu?\nTự kiểm tra: lên ý tưởng là bước bắt đầu."
+    },
+    {
+     "id": "t8-q4",
+     "q": "Trong 4 bước làm bài trình chiếu, những bước nào thực hiện được trên máy tính?",
+     "options": [
+      "Lên ý tưởng và chuẩn bị nội dung",
+      "Tạo các trang chiếu và hoàn thiện sản phẩm",
+      "Chỉ có lên ý tưởng",
+      "Không có bước nào"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Các bước có thể làm trên máy tính.\nDấu hiệu nhận biết: phần mềm trình chiếu giúp gõ chữ, chèn hình, trình chiếu và lưu.\nCách nghĩ: đọc tên từng bước trong 4 bước và hỏi: bước này có cần ngồi trước máy tính, dùng phần mềm trình chiếu không?\nTự kiểm tra: máy tính là người trợ giúp, vậy không thể nói máy tính chẳng giúp được bước nào."
+    },
+    {
+     "id": "t8-q5",
+     "q": "Việc nào sau đây máy tính KHÔNG làm thay em được?",
+     "options": [
+      "Gõ chữ lên trang chiếu",
+      "Lưu tệp bài trình chiếu",
+      "Nghĩ ra ý tưởng của riêng em",
+      "Chèn hình vào trang chiếu"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm việc mà chỉ em mới làm được.\nDấu hiệu nhận biết: máy tính làm theo chỉ dẫn của con người.\nCách nghĩ: việc nào cần đến suy nghĩ, mong muốn riêng của con?\nTự kiểm tra: lưu tệp là việc máy tính làm khi con chọn File → Save."
+    },
+    {
+     "id": "t8-q6",
+     "q": "Trong bài thực hành, em tạo bài trình chiếu giới thiệu ý tưởng gì?",
+     "options": [
+      "Trồng hoa trước lớp học",
+      "Khám phá Hệ Mặt Trời",
+      "Vòng đời của bướm",
+      "Luyện gõ phím"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Chủ đề của bài trình chiếu thực hành.\nDấu hiệu nhận biết: ý tưởng làm đẹp cho lớp học.\nCách nghĩ: nhớ lại phần thực hành: ý tưởng liên quan đến cây cối, hoa lá quanh lớp.\nTự kiểm tra: Hệ Mặt Trời là nội dung của Bài 12."
+    },
+    {
+     "id": "t8-q7",
+     "q": "Bài thực hành yêu cầu tạo bao nhiêu trang chiếu?",
+     "options": [
+      "3 trang",
+      "6 trang",
+      "4 trang",
+      "10 trang"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Số trang chiếu cần tạo trong bài thực hành.\nDấu hiệu nhận biết: gợi ý gồm: tên bài, lí do, chọn hoa, nơi trồng, cách chăm sóc, lời cảm ơn.\nCách nghĩ: con đếm các trang trong danh sách gợi ý.\nTự kiểm tra: đếm lại bằng ngón tay."
+    },
+    {
+     "id": "t8-q8",
+     "q": "Để bài trình chiếu sinh động hơn, em nên làm gì?",
+     "options": [
+      "Chỉ dùng chữ màu đen",
+      "Xoá bớt trang chiếu",
+      "Không gõ tiêu đề",
+      "Chèn hình minh hoạ phù hợp"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách làm trang chiếu sinh động.\nDấu hiệu nhận biết: người xem dễ hiểu và thích thú hơn khi nhìn thấy hình ảnh.\nCách nghĩ: trang “Chọn loài hoa” sẽ hấp dẫn hơn nếu có thêm gì?\nTự kiểm tra: xoá bớt trang thì mất nội dung."
+    },
+    {
+     "id": "t8-q9",
+     "q": "Để trình chiếu toàn màn hình, em nhấn phím nào?",
+     "options": [
+      "F5",
+      "Esc",
+      "Delete",
+      "Enter"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím trình chiếu.\nDấu hiệu nhận biết: con đã dùng phím này ở Bài 11.\nCách nghĩ: phím này nằm ở hàng phím chức năng trên cùng bàn phím.\nTự kiểm tra: Esc dùng để thoát trình chiếu."
+    },
+    {
+     "id": "t8-q10",
+     "q": "Việc “Chuẩn bị nội dung” cho bài trình chiếu là gì?",
+     "options": [
+      "Nhấn phím F5",
+      "Viết ra những ý chính và chuẩn bị hình ảnh",
+      "Tắt máy tính",
+      "Lưu tệp"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Ý nghĩa của bước chuẩn bị nội dung.\nDấu hiệu nhận biết: bước này nằm sau “lên ý tưởng” và trước “tạo các trang chiếu”.\nCách nghĩ: có ý tưởng rồi, trước khi gõ vào máy, con cần có sẵn những gì để đưa lên trang chiếu?\nTự kiểm tra: F5 là để trình chiếu khi bài đã xong."
+    },
+    {
+     "id": "t8-q11",
+     "q": "Máy tính giúp em điều gì khi làm bài trình chiếu?",
+     "options": [
+      "Tự nghĩ ra ý tưởng thay em",
+      "Tự đi trồng hoa",
+      "Làm sản phẩm nhanh hơn, đẹp hơn, dễ sửa và dễ lưu",
+      "Tự trình bày trước lớp thay em"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lợi ích máy tính mang lại.\nDấu hiệu nhận biết: máy tính là “người trợ giúp”, không phải người làm thay mọi việc.\nCách nghĩ: khi gõ chữ, chèn hình, sửa lỗi trên máy so với viết vẽ trên giấy, cái nào nhanh và gọn hơn?\nTự kiểm tra: máy tính không thể ra sân trồng hoa."
+    },
+    {
+     "id": "t8-q12",
+     "q": "Bạn Lan nói: “Có máy tính rồi thì em không cần suy nghĩ gì nữa.” Ý kiến đó thế nào?",
+     "options": [
+      "Đúng, máy tính làm hết mọi việc",
+      "Chưa đúng, vì máy tính chỉ dùng để chơi trò chơi",
+      "Đúng, chỉ cần bật máy là xong",
+      "Chưa đúng, em vẫn phải nghĩ ý tưởng và quyết định nội dung"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhận xét ý kiến của bạn Lan.\nDấu hiệu nhận biết: bài học nói: em vẫn là người quyết định.\nCách nghĩ: trong 4 bước, bước nào phải do con tự suy nghĩ?\nTự kiểm tra: đọc lại phần “Máy tính là người trợ giúp”."
+    },
+    {
+     "id": "t8-q13",
+     "q": "Em muốn sửa một chữ viết sai trên trang chiếu. Cách nào nhanh nhất?",
+     "options": [
+      "Xoá chữ sai và gõ lại chữ đúng",
+      "Làm lại cả bài trình chiếu",
+      "Tắt máy rồi bật lại",
+      "In ra giấy rồi sửa bằng bút"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách sửa lỗi nhanh trên máy tính.\nDấu hiệu nhận biết: một ưu điểm của máy tính là dễ sửa.\nCách nghĩ: chỉ sai một chữ thì con có cần làm lại từ đầu không?\nTự kiểm tra: tắt máy không sửa được chữ sai."
+    },
+    {
+     "id": "t8-q14",
+     "q": "Việc “Làm bưu thiếp chúc mừng” gồm: nghĩ lời chúc, vẽ và trang trí, in ra. Việc nào em tự làm, không cần máy tính?",
+     "options": [
+      "In ra",
+      "Vẽ và trang trí bằng phần mềm",
+      "Nghĩ lời chúc",
+      "Lưu tệp bưu thiếp"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm việc nhỏ em tự làm bằng suy nghĩ.\nDấu hiệu nhận biết: máy tính giúp làm các việc dùng phần mềm, máy in.\nCách nghĩ: việc nào cần đến tình cảm, suy nghĩ của chính con?\nTự kiểm tra: in ra cần đến máy in."
+    },
+    {
+     "id": "t8-q15",
+     "q": "Trong bài thực hành, trang chiếu đầu tiên nên ghi gì?",
+     "options": [
+      "Cách chăm sóc hoa",
+      "Tên bài trình chiếu và tên em",
+      "Lời cảm ơn",
+      "Nơi trồng hoa"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nội dung của trang chiếu đầu tiên.\nDấu hiệu nhận biết: trang đầu giới thiệu cho người xem biết bài nói về gì và ai làm.\nCách nghĩ: khi mở đầu bài thuyết trình, con giới thiệu gì trước tiên?\nTự kiểm tra: lời cảm ơn thường để ở cuối."
+    },
+    {
+     "id": "t8-q16",
+     "q": "Trong bài thực hành, trang chiếu cuối cùng nên là gì?",
+     "options": [
+      "Lời cảm ơn",
+      "Tên bài",
+      "Lí do trồng hoa",
+      "Chọn loài hoa"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nội dung trang kết thúc bài trình chiếu.\nDấu hiệu nhận biết: trang cuối dùng để kết thúc phần trình bày một cách lịch sự.\nCách nghĩ: khi trình bày xong trước lớp, con thường nói câu gì với cô và các bạn?\nTự kiểm tra: tên bài là trang mở đầu."
+    },
+    {
+     "id": "t8-q17",
+     "q": "Sau khi trình chiếu xem lại bài, em cần làm gì để giữ lại sản phẩm?",
+     "options": [
+      "Xoá tệp",
+      "Lưu tệp bằng File → Save",
+      "Tắt máy ngay không lưu",
+      "Nhấn phím Delete"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc cần làm để không mất bài.\nDấu hiệu nhận biết: bài chưa lưu sẽ mất khi tắt phần mềm.\nCách nghĩ: lệnh nào giúp bài trình chiếu được ghi lại trong máy?\nTự kiểm tra: xoá tệp là làm mất bài."
+    },
+    {
+     "id": "t8-q18",
+     "q": "Sắp xếp các bước làm bài trình chiếu: (1) tạo trang chiếu, (2) lên ý tưởng, (3) hoàn thiện sản phẩm, (4) chuẩn bị nội dung.",
+     "options": [
+      "(1) → (2) → (3) → (4)",
+      "(4) → (2) → (1) → (3)",
+      "(2) → (1) → (4) → (3)",
+      "(2) → (4) → (1) → (3)"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thứ tự đúng các bước.\nDấu hiệu nhận biết: mỗi bước cần dùng kết quả của bước đứng trước nó.\nCách nghĩ: con tự hỏi lần lượt: việc gì làm trước nhất? Sau đó cần có gì trong tay thì mới tạo được trang chiếu?\nTự kiểm tra: đọc lại thứ tự con chọn như kể lại cách làm – có bước nào phải dùng thứ chưa có không?"
+    },
+    {
+     "id": "t8-q19",
+     "q": "Bạn Nam bỏ qua bước “Lên ý tưởng”, mở ngay phần mềm và ngồi nhìn trang chiếu trống. Điều gì có thể xảy ra?",
+     "options": [
+      "Nam làm rất nhanh",
+      "Phần mềm tự làm bài cho Nam",
+      "Nam không biết phải gõ gì lên trang chiếu",
+      "Bài trình chiếu tự lưu"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hậu quả khi bỏ qua bước đầu.\nDấu hiệu nhận biết: bước đầu giúp con biết mình muốn nói điều gì.\nCách nghĩ: chưa có ý tưởng, chưa có nội dung, thì Nam có biết gõ gì không?\nTự kiểm tra: phần mềm không tự nghĩ nội dung."
+    },
+    {
+     "id": "t8-q20",
+     "q": "Việc nào sau đây máy tính có thể giúp em?",
+     "options": [
+      "Tìm hình ảnh các loài hoa trên Internet (có người lớn hướng dẫn)",
+      "Tưới nước cho hoa",
+      "Đào đất trồng hoa",
+      "Nhổ cỏ quanh gốc hoa"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm việc máy tính làm được.\nDấu hiệu nhận biết: máy tính làm việc với thông tin: chữ, hình ảnh, âm thanh.\nCách nghĩ: việc nào là việc với thông tin, việc nào phải dùng tay chân ngoài vườn?\nTự kiểm tra: máy tính không thể cầm bình tưới."
+    },
+    {
+     "id": "t8-q21",
+     "q": "Khi lấy hình ảnh từ Internet cho bài trình chiếu, em nên làm gì?",
+     "options": [
+      "Tải bất kì tệp nào người lạ gửi",
+      "Nhờ thầy cô hoặc bố mẹ giúp chọn nguồn an toàn",
+      "Nhập mật khẩu vào mọi trang web",
+      "Gửi địa chỉ nhà để nhận ảnh"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách lấy hình ảnh an toàn trên Internet.\nDấu hiệu nhận biết: Bài 10 dặn bảo vệ thông tin và không nhận tệp từ người lạ.\nCách nghĩ: ai có thể giúp con biết trang web nào an toàn?\nTự kiểm tra: gửi địa chỉ nhà là làm lộ thông tin cá nhân."
+    },
+    {
+     "id": "t8-q22",
+     "q": "Trong bài thực hành, việc nào thuộc bước “Tạo các trang chiếu”?",
+     "options": [
+      "Bàn với bạn nên trồng hoa gì",
+      "Viết ý chính ra giấy nháp",
+      "Mời các bạn xem bài trình chiếu",
+      "Gõ chữ và chèn hình vào từng trang trong phần mềm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Việc thuộc bước tạo trang chiếu.\nDấu hiệu nhận biết: bước này làm trên máy tính với phần mềm trình chiếu.\nCách nghĩ: việc nào cần dùng phần mềm PowerPoint?\nTự kiểm tra: bàn với bạn nên trồng hoa gì là bước lên ý tưởng."
+    },
+    {
+     "id": "t8-q23",
+     "q": "Trong bài thực hành, việc nào thuộc bước “Lên ý tưởng”?",
+     "options": [
+      "Bàn với bạn về việc trồng hoa trước lớp học",
+      "Chèn ảnh hoa vào trang 3",
+      "Nhấn F5 để trình chiếu",
+      "Lưu tệp vào thư mục"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Việc thuộc bước lên ý tưởng.\nDấu hiệu nhận biết: lên ý tưởng là suy nghĩ, trao đổi xem muốn làm gì.\nCách nghĩ: việc nào chưa cần đến máy tính, chỉ cần suy nghĩ và nói chuyện?\nTự kiểm tra: chèn ảnh là việc của bước tạo trang chiếu."
+    },
+    {
+     "id": "t8-q24",
+     "q": "Bước “Hoàn thiện sản phẩm” gồm những việc nào?",
+     "options": [
+      "Nghĩ ra ý tưởng mới",
+      "Xem lại, sửa lỗi, trình chiếu thử và lưu tệp",
+      "Đi mua hạt giống",
+      "Chuẩn bị bút màu"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Những việc trong bước hoàn thiện sản phẩm.\nDấu hiệu nhận biết: hoàn thiện nghĩa là làm cho sản phẩm hoàn chỉnh, không còn lỗi.\nCách nghĩ: khi đã có đủ các trang chiếu, con cần làm gì để chắc chắn bài tốt và không bị mất?\nTự kiểm tra: nghĩ ý tưởng là bước đầu tiên."
+    },
+    {
+     "id": "t8-q25",
+     "q": "Bạn Hà làm xong 6 trang chiếu nhưng quên lưu và tắt máy. Điều gì xảy ra?",
+     "options": [
+      "Bài được lưu tự động vào thư mục của Hà",
+      "Bài được gửi cho cô giáo",
+      "Bài có thể bị mất, phải làm lại",
+      "Bài được in ra giấy"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hậu quả của việc quên lưu bài.\nDấu hiệu nhận biết: bài chưa lưu thì không có tệp trong máy.\nCách nghĩ: không có tệp thì lần sau Hà mở cái gì ra để trình chiếu?\nTự kiểm tra: máy không tự gửi bài cho cô giáo."
+    },
+    {
+     "id": "t8-q26",
+     "q": "Vì sao nên chia việc “Làm bài trình chiếu” thành các bước nhỏ?",
+     "options": [
+      "Để dễ làm, không bỏ sót và biết bước nào nhờ máy tính giúp",
+      "Để bài dài hơn",
+      "Để không phải dùng máy tính",
+      "Để mất nhiều thời gian hơn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lợi ích của việc chia nhỏ công việc.\nDấu hiệu nhận biết: Bài 14 và Bài 16 đều nói về chia việc lớn thành việc nhỏ.\nCách nghĩ: khi chia ra từng bước, con có biết rõ mình làm gì tiếp theo không? Có nhận ra việc nào làm trên máy không?\nTự kiểm tra: chia nhỏ không làm bài dài thêm."
+    },
+    {
+     "id": "t8-q27",
+     "q": "Sau khi trình chiếu toàn màn hình để xem lại, em muốn thoát ra sửa bài. Em nhấn phím nào?",
+     "options": [
+      "F5",
+      "Enter",
+      "Esc",
+      "Phím cách"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím thoát trình chiếu.\nDấu hiệu nhận biết: phím này ở góc trên bên trái bàn phím.\nCách nghĩ: nhớ lại Bài 11: phím nào dùng để “thoát ra”?\nTự kiểm tra: F5 dùng để bắt đầu trình chiếu."
+    },
+    {
+     "id": "t8-q28",
+     "q": "Việc lớn “Tổ chức sinh nhật cho em gái” có việc nhỏ nào máy tính giúp được?",
+     "options": [
+      "Thổi nến",
+      "Cắt bánh",
+      "Làm thiệp mời bằng phần mềm rồi in ra",
+      "Ôm chúc mừng em gái"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Việc nhỏ có thể làm với máy tính.\nDấu hiệu nhận biết: máy tính giúp làm việc với chữ, hình ảnh, in ấn.\nCách nghĩ: trong các việc, việc nào cần gõ chữ, vẽ hình?\nTự kiểm tra: thổi nến là việc phải tự làm bằng miệng."
+    },
+    {
+     "id": "t8-q29",
+     "q": "Em muốn bài trình chiếu “Trồng hoa trước lớp học” có cả chữ và ảnh. Em dùng lệnh nào để chèn ảnh?",
+     "options": [
+      "Home → New Slide",
+      "Insert → Pictures",
+      "File → Save",
+      "Home → Rename"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Lệnh chèn ảnh vào trang chiếu.\nDấu hiệu nhận biết: chèn tiếng Anh là Insert; ảnh tiếng Anh là picture.\nCách nghĩ: ghép hai từ ở trên lại, lệnh nào đúng?\nTự kiểm tra: New Slide là để thêm trang, không phải thêm ảnh."
+    },
+    {
+     "id": "t8-q30",
+     "q": "Em muốn cô giáo xem bài trình chiếu ở lớp vào hôm sau. Máy tính giúp em việc gì?",
+     "options": [
+      "Tự mang bài đến lớp",
+      "Tự nghĩ thêm nội dung mới",
+      "Tự chấm điểm cho bài",
+      "Lưu bài thành tệp để mở ra trình chiếu hoặc gửi cho cô"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Máy tính giúp gì để chia sẻ sản phẩm.\nDấu hiệu nhận biết: máy tính giúp lưu trữ và chia sẻ thông tin.\nCách nghĩ: muốn hôm sau còn bài để mở ra, hôm nay con phải làm gì với bài trên máy?\nTự kiểm tra: máy tính không tự nghĩ nội dung thay con."
+    }
+   ]
+  }
+ ]
+}
