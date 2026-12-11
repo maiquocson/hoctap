@@ -109,7 +109,7 @@
      ],
      "answer": 3,
      "recall": true,
-     "hint": "Đề hỏi gì? Số giới trong hệ thống phân loại sinh vật đã học.\nDấu hiệu nhận biết: giới là bậc phân loại lớn nhất.\nCách nghĩ: con kể tên lần lượt các giới: giới có vi khuẩn, giới có trùng roi và tảo, giới có nấm, giới có cây xanh, giới có con vật… rồi đếm.\nTự kiểm tra: đếm lại trên ngón tay, mỗi ngón một giới, đảm bảo không bỏ sót giới của vi khuẩn."
+     "hint": "Đề hỏi gì? Số giới trong hệ thống phân loại sinh vật đã học.\nDấu hiệu nhận biết: giới là bậc phân loại lớn nhất; mỗi giới có đặc điểm riêng về tế bào và cách lấy thức ăn.\nCách nghĩ: con nhớ lại bảng các giới trong bài, kể tên từng giới kèm một ví dụ sinh vật, rồi đếm.\nTự kiểm tra: xem con đã kể giới của vi khuẩn và giới của nấm chưa – hai giới này hay bị quên."
     },
     {
      "id": "t1-q5",
@@ -134,7 +134,7 @@
       "Đơn bào, nhân thực, sống kí sinh"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Những đặc điểm chung của cây xanh.\nDấu hiệu nhận biết: cây xanh có màu xanh lục và tự làm ra chất dinh dưỡng từ ánh sáng.\nCách nghĩ: một cái cây có một hay nhiều tế bào? Cây tự tạo thức ăn hay phải đi ăn sinh vật khác? Bào quan nào giúp cây làm việc đó?\nTự kiểm tra: \"di chuyển được, dị dưỡng\" là đặc điểm của động vật – loại ý đó."
+     "hint": "Đề hỏi gì? Những đặc điểm chung của cây xanh.\nDấu hiệu nhận biết: nghĩ về một cây xanh quen thuộc như cây lúa, cây ngô.\nCách nghĩ: một cái cây có một hay nhiều tế bào? Cây tự tạo thức ăn hay phải đi ăn sinh vật khác? Bào quan nào giúp cây làm việc đó?\nTự kiểm tra: \"di chuyển được, dị dưỡng\" là đặc điểm của động vật – loại ý đó."
     },
     {
      "id": "t1-q7",
@@ -305,11 +305,11 @@
       "Mèo và con rắn"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Những con vật trong danh sách không có chân.\nDấu hiệu nhận biết: \"có chân – không có chân\" là cặp đặc điểm đối lập ở bước 1.\nCách nghĩ: con hình dung từng con vật: con nào đi bằng chân? Con nào bơi bằng vây hoặc bò bằng thân?\nTự kiểm tra: chim sẻ có hai chân để đậu trên cành – nó thuộc nhóm còn lại."
+     "hint": "Đề hỏi gì? Những con vật trong danh sách không có chân.\nDấu hiệu nhận biết: \"có chân – không có chân\" là cặp đặc điểm đối lập ở bước 1.\nCách nghĩ: con hình dung từng con vật: con nào đi bằng chân? Con nào bơi bằng vây hoặc bò bằng thân?\nTự kiểm tra: đọc lại hai con vật con chọn: cả hai đều phải là con vật không có chân."
     },
     {
      "id": "t1-q21",
-     "q": "Tiếp câu trên: để tách mèo và chim sẻ, cặp đặc điểm phù hợp là:",
+     "q": "Cho 4 con vật: cá chép, con mèo, chim sẻ, con rắn. Sau bước chia \"có chân – không có chân\", nhóm có chân gồm mèo và chim sẻ. Để tách mèo và chim sẻ, cặp đặc điểm phù hợp là:",
      "options": [
       "Sống ở nước – sống trên cạn",
       "Có chân – không có chân",
@@ -317,7 +317,7 @@
       "Có mắt – không có mắt"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Đặc điểm khác nhau rõ ràng giữa mèo và chim sẻ.\nDấu hiệu nhận biết: cả mèo và chim sẻ đều có chân, đều có mắt, đều sống trên cạn.\nCách nghĩ: một cặp đặc điểm chỉ dùng được khi hai con vật mỗi con thuộc một bên. Con thử sờ (tưởng tượng) bộ lông của chim và của mèo xem có giống nhau không.\nTự kiểm tra: cặp \"có chân – không có chân\" đã dùng ở bước trước và không tách được hai con này."
+     "hint": "Đề hỏi gì? Đặc điểm khác nhau rõ ràng giữa mèo và chim sẻ.\nDấu hiệu nhận biết: mèo và chim sẻ đã cùng nằm trong một nhóm sau bước 1, nên cặp đặc điểm của bước 1 không dùng lại được.\nCách nghĩ: một cặp đặc điểm chỉ dùng được khi mỗi con vật thuộc một bên. Con lần lượt thử từng cặp: mèo ở bên nào, chim sẻ ở bên nào?\nTự kiểm tra: nếu cả hai con cùng rơi vào một bên của cặp đặc điểm thì cặp đó không tách được chúng."
     },
     {
      "id": "t1-q22",
@@ -401,7 +401,7 @@
       "Nấm"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Xếp một sinh vật đơn bào nhân thực vào đúng giới.\nDấu hiệu nhận biết: \"đơn bào\" và \"nhân hoàn chỉnh\" (nhân thực).\nCách nghĩ: lần lượt so từng đặc điểm (số tế bào, có nhân hoàn chỉnh hay không, có lục lạp hay không) với đặc điểm của mỗi giới. Giới nào khớp với cả ba đặc điểm? Ví dụ quen thuộc: trùng roi xanh.\nTự kiểm tra: có lục lạp nên nó không phải nấm."
+     "hint": "Đề hỏi gì? Xếp một sinh vật đơn bào nhân thực vào đúng giới.\nDấu hiệu nhận biết: \"đơn bào\" và \"nhân hoàn chỉnh\" (nhân thực).\nCách nghĩ: lần lượt so từng đặc điểm (số tế bào, có nhân hoàn chỉnh hay không, có lục lạp hay không) với đặc điểm của mỗi giới. Giới nào khớp với cả ba đặc điểm?\nTự kiểm tra: có lục lạp nên nó không phải nấm."
     },
     {
      "id": "t1-q29",
@@ -426,6 +426,19 @@
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? So sánh giới của hai loài cây và nêu lí do đúng.\nDấu hiệu nhận biết: giới được xác định bằng cấu tạo tế bào và cách lấy thức ăn, không phải bằng kích thước hay tên gọi.\nCách nghĩ: rêu và dương xỉ có màu xanh lục không? Chúng có tự tạo chất hữu cơ nhờ ánh sáng không? Đặc điểm đó thuộc giới nào?\nTự kiểm tra: con mèo và con hổ khác kích thước nhưng vẫn cùng giới – nên kích thước không quyết định giới."
+    }
+   ],
+   "videos": [
+    {
+     "id": "NBHOsURV_AE",
+     "title": "Bài 25. Hệ thống phân loại sinh vật (phần 1)- Khoa học tự nhiên 6- Sách Kết nối tri thức...- OLM.VN",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "66hQGsmq3iw",
+     "title": "Bài 26: KHÓA LƯỠNG PHÂN- Khoa học tự nhiên lớp 6- Sách Kết nối tri thức với cuộc sống- [OLM.VN]",
+     "channel": "Học trực tuyến OLM",
+     "note": "Khoá lưỡng phân"
     }
    ]
   },
@@ -511,7 +524,7 @@
      ],
      "answer": 0,
      "recall": true,
-     "hint": "Đề hỏi gì? Tên gọi nhóm vi khuẩn có hình que.\nDấu hiệu nhận biết: tên nhóm vi khuẩn được đặt theo hình dạng của nó.\nCách nghĩ: \"cầu\" gợi hình quả bóng tròn, \"xoắn\" gợi lò xo, \"phẩy\" gợi dấu phẩy. Còn lại tên nào ứng với cây que thẳng?\nTự kiểm tra: vi khuẩn tả hình dấu phẩy có tên nhóm khác – không phải hình que."
+     "hint": "Đề hỏi gì? Tên gọi nhóm vi khuẩn có hình que.\nDấu hiệu nhận biết: tên nhóm vi khuẩn được đặt theo hình dạng của nó.\nCách nghĩ: mỗi tên nhóm có một chữ gợi tả hình dạng. Con đọc từng tên, hình dung hình dạng mà chữ đó gợi ra, rồi tìm tên ứng với chiếc que thẳng.\nTự kiểm tra: vi khuẩn tả hình dấu phẩy có tên nhóm khác – không phải hình que."
     },
     {
      "id": "t2-q3",
@@ -548,7 +561,7 @@
      ],
      "answer": 0,
      "recall": true,
-     "hint": "Đề hỏi gì? Loại vi khuẩn có ích dùng trong chế biến thực phẩm.\nDấu hiệu nhận biết: dưa muối và sữa chua đều có vị chua do sinh ra một loại acid.\nCách nghĩ: ba lựa chọn là vi khuẩn gây bệnh nguy hiểm. Loại vi khuẩn nào tạo ra acid làm chua thực phẩm mà con đã học ở bài thực hành?\nTự kiểm tra: vi khuẩn lao gây bệnh ở phổi – không ai dùng nó để làm thức ăn."
+     "hint": "Đề hỏi gì? Loại vi khuẩn có ích dùng trong chế biến thực phẩm.\nDấu hiệu nhận biết: dưa muối và sữa chua đều có vị chua do sinh ra một loại acid.\nCách nghĩ: nhớ lại bài thực hành làm sữa chua: loại vi khuẩn nào có trong \"men\" và tạo ra acid làm chua sữa?\nTự kiểm tra: vi khuẩn lao gây bệnh ở phổi – không ai dùng nó để làm thức ăn."
     },
     {
      "id": "t2-q6",
@@ -586,7 +599,7 @@
      ],
      "answer": 2,
      "recall": true,
-     "hint": "Đề hỏi gì? Phân biệt bệnh do vi khuẩn với bệnh do virus.\nDấu hiệu nhận biết: bài học có hai danh sách bệnh: bệnh do vi khuẩn (lao, thương hàn, uốn ván…) và bệnh do virus (cúm, quai bị…).\nCách nghĩ: nhớ lại danh sách bệnh do vi khuẩn trong bài (có một bệnh tiêu chảy cấp rất nguy hiểm, lây qua nước uống bẩn) và so với các lựa chọn.\nTự kiểm tra: bệnh cúm có trong danh sách bệnh do virus."
+     "hint": "Đề hỏi gì? Phân biệt bệnh do vi khuẩn với bệnh do virus.\nDấu hiệu nhận biết: bài học có hai danh sách bệnh: bệnh do vi khuẩn (lao, thương hàn, uốn ván…) và bệnh do virus (cúm, quai bị…).\nCách nghĩ: với từng bệnh, con tự hỏi: bệnh này nằm trong danh sách bệnh do vi khuẩn hay danh sách bệnh do virus?\nTự kiểm tra: bệnh cúm có trong danh sách bệnh do virus."
     },
     {
      "id": "t2-q9",
@@ -647,7 +660,7 @@
      ],
      "answer": 0,
      "recall": true,
-     "hint": "Đề hỏi gì? Nhiệt độ giúp vi khuẩn lactic hoạt động tốt.\nDấu hiệu nhận biết: vi khuẩn là sinh vật sống, quá nóng thì chết, quá lạnh thì hoạt động rất chậm.\nCách nghĩ: nhiệt độ nước sôi và nhiệt độ nước đá đều không hợp. Nhiệt độ hơi ấm, gần bằng cơ thể người, là bao nhiêu?\nTự kiểm tra: ở nhiệt độ nước sôi, mọi vi khuẩn đều bị tiêu diệt."
+     "hint": "Đề hỏi gì? Nhiệt độ giúp vi khuẩn lactic hoạt động tốt.\nDấu hiệu nhận biết: vi khuẩn là sinh vật sống, quá nóng thì chết, quá lạnh thì hoạt động rất chậm.\nCách nghĩ: nhiệt độ nước sôi và nhiệt độ nước đá đều không hợp. Con nhớ lại nhiệt độ ủ trong bài thực hành – hũ sữa được giữ ấm chứ không nóng bỏng.\nTự kiểm tra: ở nhiệt độ nước sôi, mọi vi khuẩn đều bị tiêu diệt."
     },
     {
      "id": "t2-q14",
@@ -771,7 +784,7 @@
       "Cố định đạm cho cây họ Đậu"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Một ứng dụng có lợi của virus.\nDấu hiệu nhận biết: ba lựa chọn là vai trò có lợi của vi khuẩn mà con vừa học.\nCách nghĩ: virus gây bệnh, nhưng chính virus đã làm yếu đi có thể giúp cơ thể làm quen để chống bệnh. Ngoài ra, virus gây bệnh cho sâu hại có thể dùng để làm gì?\nTự kiểm tra: làm sữa chua là nhờ vi khuẩn lactic – không phải virus."
+     "hint": "Đề hỏi gì? Một ứng dụng có lợi của virus.\nDấu hiệu nhận biết: cần phân biệt việc có ích do virus mang lại với việc có ích do vi khuẩn mang lại.\nCách nghĩ: virus gây bệnh, nhưng chính virus đã làm yếu đi có thể giúp cơ thể làm quen để chống bệnh. Ngoài ra, virus gây bệnh cho sâu hại có thể dùng để làm gì?\nTự kiểm tra: làm sữa chua là nhờ vi khuẩn lactic – không phải virus."
     },
     {
      "id": "t2-q24",
@@ -858,6 +871,29 @@
      "answer": 1,
      "hint": "Đề hỏi gì? Cách ngăn bệnh do virus lây sang cây khoẻ.\nDấu hiệu nhận biết: bệnh do virus, virus sống bên trong tế bào cây và có thể được côn trùng mang sang cây khác.\nCách nghĩ: ở người, khi có bệnh lây, ta cách li người bệnh và diệt muỗi. Với cây trồng, con áp dụng cách tương tự như thế nào?\nTự kiểm tra: kháng sinh không diệt được virus – loại ý phun kháng sinh."
     }
+   ],
+   "videos": [
+    {
+     "id": "2eedrewTIwY",
+     "title": "Bài 29. VIRUS (phần 1) - Khoa học tự nhiên lớp 6 - Sách Kết nối tri thức với cuộc sống - OLM.VN",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "K-alh2yV5Zg",
+     "title": "VIRUS | Toàn bộ những gì bạn cần biết | Kiến Thức Thú Vị | Hoạt Hình Giáo Dục",
+     "channel": "Hoạt Hình Khám Phá Khoa Học Cùng Dr.Binocs",
+     "note": "Hoạt hình khoa học"
+    },
+    {
+     "id": "33MA2qYXWpE",
+     "title": "Bài 27: VI KHUẨN (phần 1) - Khoa học tự nhiên lớp 6 - Sách Kết nối tri thức với cuộc sống - [OLM.VN]",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "VK6SwhuxyzU",
+     "title": "Khoa học tự nhiên lớp 6 - Kết nối tri thức - Bài 27: Vi khuẩn",
+     "channel": "Thầy Nguyễn Chí Sơn "
+    }
    ]
   },
   {
@@ -941,7 +977,7 @@
       "Trùng sốt rét"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Nguyên sinh vật sống tự dưỡng.\nDấu hiệu nhận biết: lục lạp chứa chất diệp lục có màu xanh lục.\nCách nghĩ: trong tên các loài trùng, tên nào gợi màu sắc của lục lạp? Sinh vật có màu đó thường tự quang hợp được.\nTự kiểm tra: trùng sốt rét sống kí sinh trong máu người – nó không quang hợp."
+     "hint": "Đề hỏi gì? Nguyên sinh vật sống tự dưỡng.\nDấu hiệu nhận biết: lục lạp chứa chất diệp lục có màu xanh lục.\nCách nghĩ: khi quan sát dưới kính hiển vi, loài trùng nào có màu xanh lục? Màu đó cho biết nó có bào quan gì?\nTự kiểm tra: trùng sốt rét sống kí sinh trong máu người – nó không quang hợp."
     },
     {
      "id": "t3-q3",
@@ -953,7 +989,7 @@
       "Hình xoắn lò xo"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Hình dạng của trùng biến hình.\nDấu hiệu nhận biết: tên gọi \"biến hình\" – \"biến\" là thay đổi, \"hình\" là hình dạng.\nCách nghĩ: ghép nghĩa hai chữ trong tên lại, con sẽ đoán được hình dạng của nó có cố định hay không.\nTự kiểm tra: hình chiếc giày là của một loài trùng khác có tên gọi theo hình dạng đó."
+     "hint": "Đề hỏi gì? Hình dạng của trùng biến hình.\nDấu hiệu nhận biết: tên của loài trùng này được đặt theo đặc điểm hình dạng của nó.\nCách nghĩ: trùng biến hình di chuyển và bắt mồi nhờ chân giả. Mỗi lần thò chân giả ra, hình dạng cơ thể nó có giữ nguyên không?\nTự kiểm tra: hình chiếc giày là của một loài trùng khác có tên gọi theo hình dạng đó."
     },
     {
      "id": "t3-q4",
@@ -966,7 +1002,7 @@
      ],
      "answer": 3,
      "recall": true,
-     "hint": "Đề hỏi gì? Sinh vật gây bệnh sốt rét.\nDấu hiệu nhận biết: bệnh này được học trong bài Nguyên sinh vật.\nCách nghĩ: tác nhân gây bệnh thường được đặt tên theo chính căn bệnh nó gây ra. Con nhớ lại tên các loài trùng trong bài.\nTự kiểm tra: bệnh do nấm thường là bệnh ngoài da như hắc lào, lang ben – khác với sốt rét."
+     "hint": "Đề hỏi gì? Sinh vật gây bệnh sốt rét.\nDấu hiệu nhận biết: bệnh sốt rét gây sốt cao, rét run từng cơn và lây qua muỗi đốt.\nCách nghĩ: nhớ lại các danh sách bệnh đã học: bệnh do vi khuẩn, do virus, do nấm, do nguyên sinh vật. Sốt rét nằm ở danh sách nào?\nTự kiểm tra: bệnh do nấm thường là bệnh ngoài da như hắc lào, lang ben – khác với sốt rét."
     },
     {
      "id": "t3-q5",
@@ -979,7 +1015,7 @@
      ],
      "answer": 0,
      "recall": true,
-     "hint": "Đề hỏi gì? Con đường lây của bệnh sốt rét.\nDấu hiệu nhận biết: trùng sốt rét sống trong máu người bệnh.\nCách nghĩ: nếu mầm bệnh ở trong máu, thì loài vật nào hút máu người bệnh rồi lại đốt người khoẻ, mang mầm bệnh theo?\nTự kiểm tra: bắt tay không làm máu người bệnh đi sang người khác."
+     "hint": "Đề hỏi gì? Con đường lây của bệnh sốt rét.\nDấu hiệu nhận biết: trùng sốt rét sống trong máu người bệnh.\nCách nghĩ: mầm bệnh nằm trong máu, nên phải có cách lấy máu người bệnh rồi đưa vào máu người khoẻ. Con xét từng lựa chọn xem cách nào làm được như vậy.\nTự kiểm tra: bắt tay không làm máu người bệnh đi sang người khác."
     },
     {
      "id": "t3-q6",
@@ -1065,7 +1101,7 @@
      ],
      "answer": 2,
      "recall": true,
-     "hint": "Đề hỏi gì? Loại nấm chỉ có một tế bào.\nDấu hiệu nhận biết: nấm đơn bào rất nhỏ, không nhìn thấy từng cá thể bằng mắt thường.\nCách nghĩ: những cây nấm con thấy ở chợ (có mũ, có cuống) là đơn bào hay đa bào? Loại nấm nào dùng làm bánh mì, nấu rượu mà con không thấy hình cây nấm?\nTự kiểm tra: nấm hương to bằng bàn tay, có mũ và cuống – chắc chắn gồm rất nhiều tế bào."
+     "hint": "Đề hỏi gì? Loại nấm chỉ có một tế bào.\nDấu hiệu nhận biết: nấm đơn bào rất nhỏ, không nhìn thấy từng cá thể bằng mắt thường.\nCách nghĩ: những cây nấm có mũ, có cuống mà con thấy ở chợ gồm một hay rất nhiều tế bào? Nấm đơn bào thì không mọc thành hình cây nấm.\nTự kiểm tra: nấm hương to bằng bàn tay, có mũ và cuống – chắc chắn gồm rất nhiều tế bào."
     },
     {
      "id": "t3-q13",
@@ -1078,7 +1114,7 @@
      ],
      "answer": 1,
      "recall": true,
-     "hint": "Đề hỏi gì? Cấu tạo ngoài của nấm đảm (nấm rơm).\nDấu hiệu nhận biết: nấm không phải thực vật nên không có rễ, thân, lá thật sự.\nCách nghĩ: con hình dung cây nấm rơm: phần trên tròn như cái ô, phần dưới thẳng như cái cán, phần cắm xuống rơm là những sợi nhỏ. Mỗi phần có tên gì?\nTự kiểm tra: hoa, quả, hạt là cơ quan sinh sản của cây có hoa – nấm không có."
+     "hint": "Đề hỏi gì? Cấu tạo ngoài của nấm đảm (nấm rơm).\nDấu hiệu nhận biết: nấm không phải thực vật nên không có rễ, thân, lá thật sự.\nCách nghĩ: con hình dung một cây nấm rơm từ trên xuống dưới và gọi tên từng phần theo đúng tên trong bài, không mượn tên bộ phận của cây xanh hay của con vật.\nTự kiểm tra: hoa, quả, hạt là cơ quan sinh sản của cây có hoa – nấm không có."
     },
     {
      "id": "t3-q14",
@@ -1091,7 +1127,7 @@
      ],
      "answer": 1,
      "recall": true,
-     "hint": "Đề hỏi gì? Hình thức sinh sản chủ yếu của nấm.\nDấu hiệu nhận biết: dưới mũ nấm rơm có các phiến mỏng chứa rất nhiều hạt li ti.\nCách nghĩ: những hạt li ti đó không phải hạt của cây; chúng là cơ quan sinh sản rất nhỏ, bay theo gió. Tên gọi của chúng là gì?\nTự kiểm tra: đẻ trứng, đẻ con là cách sinh sản của động vật."
+     "hint": "Đề hỏi gì? Hình thức sinh sản chủ yếu của nấm.\nDấu hiệu nhận biết: dưới mũ nấm rơm có các phiến mỏng chứa rất nhiều cơ quan sinh sản li ti, bay theo gió.\nCách nghĩ: rêu và dương xỉ cũng sinh sản bằng loại cơ quan rất nhỏ này. Con nhớ lại tên của nó.\nTự kiểm tra: hạt chỉ có ở cây Hạt trần và Hạt kín – nấm không thuộc các nhóm đó."
     },
     {
      "id": "t3-q15",
@@ -1116,7 +1152,7 @@
      ],
      "answer": 0,
      "recall": true,
-     "hint": "Đề hỏi gì? Hai sinh vật tạo nên địa y.\nDấu hiệu nhận biết: địa y là ví dụ về kiểu sống cộng sinh của nấm.\nCách nghĩ: trong cộng sinh, mỗi bên giúp bên kia một việc. Nấm hút nước, khoáng; bên còn lại phải tự quang hợp được để cung cấp chất hữu cơ. Sinh vật nào có lục lạp, sống chung với nấm?\nTự kiểm tra: virus không có cấu tạo tế bào, không thể sống chung lâu dài kiểu này."
+     "hint": "Đề hỏi gì? Hai sinh vật tạo nên địa y.\nDấu hiệu nhận biết: địa y là ví dụ về kiểu sống cộng sinh của nấm.\nCách nghĩ: trong cộng sinh, mỗi bên giúp bên kia một việc. Nấm hút nước, muối khoáng; bên còn lại phải tự làm ra chất hữu cơ. Con nhớ lại ví dụ địa y trong bài.\nTự kiểm tra: virus không có cấu tạo tế bào, không thể sống chung lâu dài kiểu này."
     },
     {
      "id": "t3-q17",
@@ -1129,7 +1165,7 @@
      ],
      "answer": 1,
      "recall": true,
-     "hint": "Đề hỏi gì? Loại nấm làm ra thuốc kháng sinh penicillin.\nDấu hiệu nhận biết: penicillin được chiết ra từ một loại nấm mốc màu xanh.\nCách nghĩ: trong bốn lựa chọn, loại nào là nấm mốc? Nấm ăn, nấm men làm bánh hay nấm độc đều không dùng để làm kháng sinh.\nTự kiểm tra: nấm độc đỏ gây ngộ độc, không ai dùng làm thuốc."
+     "hint": "Đề hỏi gì? Loại nấm làm ra thuốc kháng sinh penicillin.\nDấu hiệu nhận biết: penicillin được lấy ra từ một loại nấm mốc màu xanh.\nCách nghĩ: nhớ lại phần vai trò làm thuốc của nấm trong bài.\nTự kiểm tra: nấm độc đỏ gây ngộ độc, không ai dùng làm thuốc."
     },
     {
      "id": "t3-q18",
@@ -1154,7 +1190,7 @@
      ],
      "answer": 0,
      "recall": true,
-     "hint": "Đề hỏi gì? Bệnh do nấm gây ra trên cơ thể người.\nDấu hiệu nhận biết: bệnh do nấm ở người thường là bệnh ngoài da, gây ngứa, thành vòng tròn trên da.\nCách nghĩ: nhớ lại các danh sách: bệnh do nguyên sinh vật, bệnh do virus, bệnh do vi khuẩn, bệnh do nấm. Bệnh nào là bệnh ngoài da?\nTự kiểm tra: sốt rét do trùng sốt rét – không phải nấm."
+     "hint": "Đề hỏi gì? Bệnh do nấm gây ra trên cơ thể người.\nDấu hiệu nhận biết: nấm thích nơi ẩm ướt, nên bệnh do nấm ở người thường gặp ở những chỗ da hay ẩm, ra mồ hôi.\nCách nghĩ: nhớ lại các danh sách: bệnh do nguyên sinh vật, do virus, do vi khuẩn, do nấm. Lựa chọn nào nằm trong danh sách bệnh do nấm?\nTự kiểm tra: sốt rét do trùng sốt rét – không phải nấm."
     },
     {
      "id": "t3-q20",
@@ -1202,7 +1238,7 @@
       "Mộc nhĩ"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Nấm ăn được.\nDấu hiệu nhận biết: nấm ăn được thường bán ở chợ, dùng nấu các món như miến xào, canh.\nCách nghĩ: con nhớ món nem rán hay miến xào có thứ nấm màu đen, giòn giòn. Đó là nấm gì?\nTự kiểm tra: bánh mì đã mốc thì phải bỏ đi, không ăn."
+     "hint": "Đề hỏi gì? Nấm ăn được.\nDấu hiệu nhận biết: nấm ăn được thường bán ở chợ, dùng nấu các món như miến xào, canh.\nCách nghĩ: với từng loại, con hỏi: nấm này ăn được, hay gây độc, gây bệnh, làm hỏng thức ăn?\nTự kiểm tra: bánh mì đã mốc thì phải bỏ đi, không ăn."
     },
     {
      "id": "t3-q24",
@@ -1238,7 +1274,7 @@
       "Trùng roi xanh có lục lạp tự quang hợp, trùng giày không có lục lạp"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Điểm khác biệt giữa hai loài trùng.\nDấu hiệu nhận biết: cả hai đều là nguyên sinh vật nhưng cách lấy thức ăn khác nhau.\nCách nghĩ: tên \"roi xanh\" gợi ý màu sắc. Màu đó do bào quan nào tạo ra? Trùng giày khi quan sát có màu đó không?\nTự kiểm tra: cả hai đều thuộc giới Nguyên sinh nên đều là nhân thực – loại ý nói về nhân sơ."
+     "hint": "Đề hỏi gì? Điểm khác biệt giữa hai loài trùng.\nDấu hiệu nhận biết: cả hai đều là nguyên sinh vật nhưng cách lấy thức ăn khác nhau.\nCách nghĩ: so sánh cách lấy thức ăn của hai loài: loài nào tự làm ra chất hữu cơ, loài nào phải ăn sinh vật khác? Bào quan nào giúp tự làm ra chất hữu cơ?\nTự kiểm tra: cả hai đều thuộc giới Nguyên sinh nên đều là nhân thực – loại ý nói về nhân sơ."
     },
     {
      "id": "t3-q27",
@@ -1250,7 +1286,7 @@
       "Làm vắc xin"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Một ứng dụng của tảo trong đời sống.\nDấu hiệu nhận biết: tảo được nhắc đến trong phần \"dùng làm thực phẩm, nguyên liệu\".\nCách nghĩ: con đã từng ăn món tráng miệng mềm, dẻo, trong suốt, làm từ \"rau câu\" chưa? Món đó tên là gì?\nTự kiểm tra: thuốc kháng sinh penicillin được làm từ nấm mốc – không phải tảo."
+     "hint": "Đề hỏi gì? Một ứng dụng của tảo trong đời sống.\nDấu hiệu nhận biết: tảo được nhắc đến trong phần \"dùng làm thực phẩm, nguyên liệu\".\nCách nghĩ: tảo được dùng làm thực phẩm, nguyên liệu. Rau câu được dùng trong nhà bếp, hay trong nhà máy thuốc, nhà máy phân bón?\nTự kiểm tra: thuốc kháng sinh penicillin được làm từ nấm mốc – không phải tảo."
     },
     {
      "id": "t3-q28",
@@ -1287,6 +1323,29 @@
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Điều kiện sống phù hợp cho nấm rơm.\nDấu hiệu nhận biết: nấm sống dị dưỡng, thường mọc ở nơi ẩm ướt có nhiều chất hữu cơ.\nCách nghĩ: ngoài tự nhiên, con hay thấy nấm mọc ở nơi khô nắng hay nơi ẩm mát? Nấm rơm lấy thức ăn từ đâu?\nTự kiểm tra: thuốc diệt nấm sẽ làm chết chính cây nấm con muốn trồng."
+    }
+   ],
+   "videos": [
+    {
+     "id": "IxSGKCse_bA",
+     "title": "Bài 30: NGUYÊN SINH VẬT (phần 1) - Khoa học tự nhiên lớp 6 - Kết nối tri thức với cuộc sống - OLM.VN",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "tE2_IlzOz-8",
+     "title": "Khoa học tự nhiên lớp 6 - Kết nối tri thức - Bài 30: Nguyên sinh vật",
+     "channel": "Thầy Nguyễn Chí Sơn "
+    },
+    {
+     "id": "A1yj1Kse3nk",
+     "title": "Bài 32. Nấm (phần 1) - Khoa học tự nhiên lớp 6 - Sách Kết nối tri thức với cuộc sống - OLM.VN",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "IJrnjzIRsek",
+     "title": "ĐA DẠNG NẤM: nấm ăn được, NẤM ĐỘC và NẤM MỐC | KHTN 6",
+     "channel": "BÀI HỌC THÚ VỊ",
+     "note": "Nấm ăn được, nấm độc và nấm mốc"
     }
    ]
   },
@@ -1372,7 +1431,7 @@
      ],
      "answer": 3,
      "recall": true,
-     "hint": "Đề hỏi gì? Nhóm thực vật không có hệ thống ống dẫn nước và chất dinh dưỡng.\nDấu hiệu nhận biết: cây không có mạch dẫn thường rất nhỏ, thấp, chỉ sống được nơi ẩm.\nCách nghĩ: trong bốn nhóm, nhóm nào gồm những cây nhỏ xíu bám trên tường, trên đá ẩm?\nTự kiểm tra: Hạt kín có những cây cao hàng chục mét – chắc chắn phải có mạch dẫn."
+     "hint": "Đề hỏi gì? Nhóm thực vật không có hệ thống ống dẫn nước và chất dinh dưỡng.\nDấu hiệu nhận biết: cây không có mạch dẫn thường rất nhỏ, thấp, chỉ sống được nơi ẩm.\nCách nghĩ: nhớ lại khoá lưỡng phân thực vật trong bài: bước 1 dùng cặp \"có mạch dẫn – không có mạch dẫn\". Nhóm nào bị tách riêng ra ở bước này?\nTự kiểm tra: Hạt kín có những cây cao hàng chục mét – chắc chắn phải có mạch dẫn."
     },
     {
      "id": "t4-q3",
@@ -1398,7 +1457,7 @@
      ],
      "answer": 1,
      "recall": true,
-     "hint": "Đề hỏi gì? Cơ quan sinh sản của rêu và dương xỉ.\nDấu hiệu nhận biết: rêu và dương xỉ chưa có hoa, quả, hạt.\nCách nghĩ: con nhớ những đốm nâu ở mặt dưới lá dương xỉ – đó là túi chứa gì? Thứ đó cũng là cách sinh sản của nấm.\nTự kiểm tra: hai nhóm sinh sản bằng hạt là Hạt trần và Hạt kín – không phải rêu, dương xỉ."
+     "hint": "Đề hỏi gì? Cơ quan sinh sản của rêu và dương xỉ.\nDấu hiệu nhận biết: rêu và dương xỉ là hai nhóm thực vật có cấu tạo đơn giản nhất.\nCách nghĩ: con nhớ lại những đốm nâu ở mặt dưới lá dương xỉ và các túi nhỏ trên ngọn cây rêu – bên trong chứa gì?\nTự kiểm tra: hai nhóm sinh sản bằng hạt là Hạt trần và Hạt kín – không phải rêu, dương xỉ."
     },
     {
      "id": "t4-q5",
@@ -1411,7 +1470,7 @@
      ],
      "answer": 0,
      "recall": true,
-     "hint": "Đề hỏi gì? Vị trí của túi bào tử ở dương xỉ.\nDấu hiệu nhận biết: khi quan sát dương xỉ, người ta thường lật lá lên để tìm những đốm màu nâu.\nCách nghĩ: lật lá lên tức là đang nhìn vào mặt nào của lá?\nTự kiểm tra: dương xỉ không có quả, không có nón."
+     "hint": "Đề hỏi gì? Vị trí của túi bào tử ở dương xỉ.\nDấu hiệu nhận biết: túi bào tử của dương xỉ tụ lại thành những đốm nhỏ màu nâu.\nCách nghĩ: con nhớ lại hình ảnh cây dương xỉ trong bài thực hành: các đốm nâu nằm ở bộ phận nào của cây?\nTự kiểm tra: dương xỉ không có quả nên túi bào tử không thể nằm trong quả."
     },
     {
      "id": "t4-q6",
@@ -1423,7 +1482,7 @@
       "Có quả chứa nhiều hạt"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Dấu hiệu bên ngoài để nhận ra dương xỉ.\nDấu hiệu nhận biết: dương xỉ sinh sản bằng bào tử, chưa có hoa, quả, hạt.\nCách nghĩ: loại các đặc điểm liên quan đến hoa, quả, hạt, nón. Còn lại đặc điểm nào nói về lá và bào tử?\nTự kiểm tra: nón mang hạt là đặc điểm của cây Hạt trần như thông."
+     "hint": "Đề hỏi gì? Dấu hiệu bên ngoài để nhận ra dương xỉ.\nDấu hiệu nhận biết: dương xỉ là nhóm thực vật có mạch dẫn nhưng sinh sản bằng bào tử.\nCách nghĩ: nhớ lại cách nhận biết dương xỉ trong bài thực hành: nhìn vào lá non và mặt dưới lá thấy gì? So với từng lựa chọn.\nTự kiểm tra: nón mang hạt là đặc điểm của cây Hạt trần như thông."
     },
     {
      "id": "t4-q7",
@@ -1435,7 +1494,7 @@
       "Hạt trần"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Xếp cây thông vào đúng nhóm.\nDấu hiệu nhận biết: cây thông không có hoa, \"quả thông\" thực ra là nón, hạt nằm lộ trên các vảy của nón.\nCách nghĩ: cây sinh sản bằng hạt nhưng hạt không được bao trong quả thì thuộc nhóm nào? Chữ \"trần\" nghĩa là gì?\nTự kiểm tra: thông là cây gỗ cao lớn nên chắc chắn có mạch dẫn – không thể là rêu."
+     "hint": "Đề hỏi gì? Xếp cây thông vào đúng nhóm.\nDấu hiệu nhận biết: cây thông không có hoa, \"quả thông\" thực ra là nón, hạt nằm lộ trên các vảy của nón.\nCách nghĩ: cây sinh sản bằng hạt nhưng hạt không được bao trong quả thì thuộc nhóm nào?\nTự kiểm tra: thông là cây gỗ cao lớn nên chắc chắn có mạch dẫn – không thể là rêu."
     },
     {
      "id": "t4-q8",
@@ -1448,7 +1507,7 @@
      ],
      "answer": 1,
      "recall": true,
-     "hint": "Đề hỏi gì? Điều làm nhóm Hạt kín khác ba nhóm còn lại.\nDấu hiệu nhận biết: tên \"Hạt kín\" – hạt được giấu kín bên trong một bộ phận.\nCách nghĩ: khi bổ quả cam, quả bưởi, hạt nằm ở đâu? Trước khi có quả, cây phải có bộ phận gì?\nTự kiểm tra: \"hạt nằm lộ trên lá noãn hở\" là đặc điểm của Hạt trần – ngược với \"kín\"."
+     "hint": "Đề hỏi gì? Điều làm nhóm Hạt kín khác ba nhóm còn lại.\nDấu hiệu nhận biết: Hạt kín là nhóm thực vật tiến hoá nhất, có bộ phận mà ba nhóm kia chưa có.\nCách nghĩ: so sánh cây cam với cây thông và cây dương xỉ: cây cam có bộ phận nào mà hai cây kia không có?\nTự kiểm tra: \"hạt nằm lộ trên lá noãn hở\" là đặc điểm của Hạt trần – ngược với \"kín\"."
     },
     {
      "id": "t4-q9",
@@ -1461,7 +1520,7 @@
      ],
      "answer": 0,
      "recall": true,
-     "hint": "Đề hỏi gì? Nhóm có nhiều loài nhất, sống ở nhiều môi trường nhất.\nDấu hiệu nhận biết: hầu hết các cây con thấy hằng ngày (lúa, rau, cây ăn quả, cây hoa) đều thuộc một nhóm.\nCách nghĩ: con kể tên mười cây quen thuộc. Phần lớn chúng có hoa và quả không? Vậy chúng thuộc nhóm nào?\nTự kiểm tra: Rêu chỉ sống được nơi ẩm, ít loài hơn nhiều."
+     "hint": "Đề hỏi gì? Nhóm có nhiều loài nhất, sống ở nhiều môi trường nhất.\nDấu hiệu nhận biết: hầu hết các cây con thấy hằng ngày (lúa, rau, cây ăn quả, cây hoa) đều thuộc một nhóm.\nCách nghĩ: con kể tên mười cây quen thuộc rồi xếp mỗi cây vào một trong bốn nhóm. Nhóm nào có nhiều cây nhất?\nTự kiểm tra: Rêu chỉ sống được nơi ẩm, ít loài hơn nhiều."
     },
     {
      "id": "t4-q10",
@@ -1497,7 +1556,7 @@
       "Hạt trần sống dưới nước, Hạt kín sống trên cạn"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? So sánh hai nhóm cây sinh sản bằng hạt.\nDấu hiệu nhận biết: cả hai nhóm đều có mạch dẫn và đều sinh sản bằng hạt.\nCách nghĩ: điểm khác nằm ở chỗ hạt được bảo vệ hay không. Muốn hạt được bao kín thì cây phải có bộ phận gì bọc ngoài hạt?\nTự kiểm tra: nếu cả hai đều sinh sản bằng hạt thì ý nói \"bằng bào tử\" là sai."
+     "hint": "Đề hỏi gì? So sánh hai nhóm cây sinh sản bằng hạt.\nDấu hiệu nhận biết: Hạt trần và Hạt kín là hai nhóm thực vật sinh sản bằng hạt.\nCách nghĩ: điểm khác nằm ở chỗ hạt được bảo vệ hay không. Muốn hạt được bao kín thì cây phải có bộ phận gì bọc ngoài hạt?\nTự kiểm tra: nếu cả hai đều sinh sản bằng hạt thì ý nói \"bằng bào tử\" là sai."
     },
     {
      "id": "t4-q13",
@@ -1593,7 +1652,7 @@
       "Rêu"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Nhóm nằm riêng một bên khi chia theo mạch dẫn.\nDấu hiệu nhận biết: mạch dẫn giúp cây hút nước từ sâu và đưa lên cao, nên cây có mạch dẫn mới có thể cao lớn.\nCách nghĩ: trong 4 nhóm, chỉ có 1 nhóm khác 3 nhóm còn lại về mạch dẫn. Nhóm nào gồm những cây nhỏ bé, chưa có rễ thật?\nTự kiểm tra: cây Hạt kín như cây mít cao hàng chục mét – chắc chắn có mạch dẫn."
+     "hint": "Đề hỏi gì? Nhóm nằm riêng một bên khi chia theo mạch dẫn.\nDấu hiệu nhận biết: mạch dẫn giúp cây hút nước từ sâu và đưa lên cao, nên cây có mạch dẫn mới có thể cao lớn.\nCách nghĩ: trong 4 nhóm, chỉ có 1 nhóm khác 3 nhóm còn lại về mạch dẫn. Con xét từng nhóm: có cây nào trong nhóm cao lớn được không?\nTự kiểm tra: cây Hạt kín như cây mít cao hàng chục mét – chắc chắn có mạch dẫn."
     },
     {
      "id": "t4-q21",
@@ -1665,7 +1724,7 @@
       "Sống trên cạn – sống dưới nước"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Cặp đặc điểm tách được cây vạn tuế và cây cam.\nDấu hiệu nhận biết: cả hai cây đều có lá, có mạch dẫn, sống trên cạn.\nCách nghĩ: một cặp đặc điểm chỉ dùng được khi mỗi cây thuộc một bên. Cây cam ra thứ gì mà vạn tuế không có?\nTự kiểm tra: cả hai đều có lá – cặp \"có lá – không có lá\" không tách được."
+     "hint": "Đề hỏi gì? Cặp đặc điểm tách được cây vạn tuế và cây cam.\nDấu hiệu nhận biết: vạn tuế thuộc nhóm Hạt trần, cam thuộc nhóm Hạt kín.\nCách nghĩ: một cặp đặc điểm chỉ dùng được khi mỗi cây thuộc một bên. Cây cam ra thứ gì mà vạn tuế không có?\nTự kiểm tra: cả hai đều có lá – cặp \"có lá – không có lá\" không tách được."
     },
     {
      "id": "t4-q27",
@@ -1714,6 +1773,19 @@
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Thứ tự các nhóm từ đơn giản đến phức tạp.\nDấu hiệu nhận biết: nhóm càng có thêm bộ phận mới (rễ thật, mạch dẫn, hạt, hoa, quả) thì càng tiến hoá.\nCách nghĩ: nhóm nào đơn giản nhất (chưa có mạch dẫn)? Nhóm nào có mạch dẫn nhưng còn sinh sản bằng bào tử? Nhóm nào có hạt nhưng chưa có quả? Nhóm nào đầy đủ nhất?\nTự kiểm tra: dãy bắt đầu bằng Hạt kín là xếp từ cao xuống thấp – ngược yêu cầu."
+    }
+   ],
+   "videos": [
+    {
+     "id": "UrjoCBLquvc",
+     "title": "Bài 34: THỰC VẬT (phần 1) - Khoa học tự nhiên lớp 6 - Sách Kết nối tri thức với cuộc sống - OLM.VN",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "0mztflHJ7cY",
+     "title": "Đa dạng thực vật",
+     "channel": "Giáo dục số - GDS Media",
+     "note": "Đa dạng thực vật"
     }
    ]
   },
@@ -1786,7 +1858,7 @@
      ],
      "answer": 1,
      "recall": true,
-     "hint": "Đề hỏi gì? Tiêu chí chia giới Động vật thành hai nhóm lớn.\nDấu hiệu nhận biết: tên hai nhóm lớn đều nói đến một bộ phận nằm dọc lưng con vật.\nCách nghĩ: con sờ dọc lưng mình sẽ thấy một chuỗi xương. Con giun có chuỗi xương đó không? Đó chính là tiêu chí chia nhóm.\nTự kiểm tra: cá và cua đều sống ở nước nhưng thuộc hai nhóm lớn khác nhau – nơi sống không phải tiêu chí."
+     "hint": "Đề hỏi gì? Tiêu chí chia giới Động vật thành hai nhóm lớn.\nDấu hiệu nhận biết: tiêu chí này dựa vào cấu tạo bên trong cơ thể con vật.\nCách nghĩ: so sánh con giun đất với con ếch: con nào có bộ xương nâng đỡ bên trong, chạy dọc lưng? Con nào không có?\nTự kiểm tra: cá và cua đều sống ở nước nhưng thuộc hai nhóm lớn khác nhau – nơi sống không phải tiêu chí."
     },
     {
      "id": "t5-q2",
@@ -1812,7 +1884,7 @@
      ],
      "answer": 0,
      "recall": true,
-     "hint": "Đề hỏi gì? Nhóm của sứa, thuỷ tức, san hô.\nDấu hiệu nhận biết: chúng sống ở nước, cơ thể đối xứng toả tròn, ruột có dạng một cái túi.\nCách nghĩ: tên nhóm gợi tả phần ruột rỗng như một khoang. Con ghép đặc điểm \"ruột dạng túi\" với tên nhóm.\nTự kiểm tra: Chân khớp phải có chân phân đốt – sứa không có chân."
+     "hint": "Đề hỏi gì? Nhóm của sứa, thuỷ tức, san hô.\nDấu hiệu nhận biết: chúng sống ở nước, cơ thể đối xứng toả tròn, ruột có dạng một cái túi.\nCách nghĩ: nhớ lại tên bốn nhóm động vật không xương sống và đặc điểm từng nhóm. Nhóm nào có cơ thể đối xứng toả tròn, sống ở nước?\nTự kiểm tra: Chân khớp phải có chân phân đốt – sứa không có chân."
     },
     {
      "id": "t5-q4",
@@ -1825,7 +1897,7 @@
      ],
      "answer": 3,
      "recall": true,
-     "hint": "Đề hỏi gì? Đặc điểm nhận biết nhóm Chân khớp.\nDấu hiệu nhận biết: tên \"chân khớp\" – chân được nối bằng các khớp.\nCách nghĩ: con nhìn chân con tôm, con châu chấu: chân có chia đốt không? Bên ngoài cơ thể có lớp vỏ cứng không?\nTự kiểm tra: \"cơ thể mềm, có vỏ đá vôi\" là đặc điểm của ốc, trai – nhóm khác."
+     "hint": "Đề hỏi gì? Đặc điểm nhận biết nhóm Chân khớp.\nDấu hiệu nhận biết: ví dụ của nhóm này: tôm, cua, nhện, châu chấu.\nCách nghĩ: con nhìn chân con tôm, con châu chấu: chân có chia đốt không? Bên ngoài cơ thể có lớp vỏ cứng không?\nTự kiểm tra: \"cơ thể mềm, có vỏ đá vôi\" là đặc điểm của ốc, trai – nhóm khác."
     },
     {
      "id": "t5-q5",
@@ -1837,7 +1909,7 @@
       "Chân khớp"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Xếp mực, bạch tuộc vào đúng nhóm.\nDấu hiệu nhận biết: mực và bạch tuộc có cơ thể mềm, không có xương sống, không có chân phân đốt.\nCách nghĩ: dù sống dưới nước và bơi giỏi, chúng có vây và mang như cá không? Có cột sống không? Cơ thể chúng cứng hay mềm?\nTự kiểm tra: cá phải có xương sống – mực không có."
+     "hint": "Đề hỏi gì? Xếp mực, bạch tuộc vào đúng nhóm.\nDấu hiệu nhận biết: mực và bạch tuộc sống ở biển nhưng không có xương sống.\nCách nghĩ: xét bốn nhóm không xương sống: mực có chân phân đốt không? Có giống sứa (ruột dạng túi, đối xứng toả tròn) không? Cơ thể chúng cứng hay mềm?\nTự kiểm tra: cá phải có xương sống – mực không có."
     },
     {
      "id": "t5-q6",
@@ -1850,7 +1922,7 @@
      ],
      "answer": 0,
      "recall": true,
-     "hint": "Đề hỏi gì? Nơi giun đũa, giun kim sống trong cơ thể người.\nDấu hiệu nhận biết: người bị giun thường đau bụng, gầy yếu, phải uống thuốc tẩy giun.\nCách nghĩ: thuốc tẩy giun được uống vào bụng – vậy giun ở cơ quan nào? Giun lấy chất dinh dưỡng từ thức ăn ở đâu?\nTự kiểm tra: giun không sống trên da như chấy, rận."
+     "hint": "Đề hỏi gì? Nơi giun đũa, giun kim sống trong cơ thể người.\nDấu hiệu nhận biết: người bị giun thường đau bụng, gầy yếu, phải uống thuốc tẩy giun.\nCách nghĩ: giun đũa, giun kim lấy chất dinh dưỡng từ thức ăn trong cơ thể người. Thức ăn được tiêu hoá ở cơ quan nào?\nTự kiểm tra: giun không sống trên da như chấy, rận."
     },
     {
      "id": "t5-q7",
@@ -1876,7 +1948,7 @@
      ],
      "answer": 2,
      "recall": true,
-     "hint": "Đề hỏi gì? Cơ quan hô hấp của cá.\nDấu hiệu nhận biết: cá sống hoàn toàn dưới nước, lấy oxygen hoà tan trong nước.\nCách nghĩ: khi quan sát con cá, con thấy hai bên đầu có nắp đóng mở liên tục, bên trong có những tấm đỏ. Đó là bộ phận gì?\nTự kiểm tra: phổi dùng để thở trong không khí – cá ở dưới nước không thở bằng phổi."
+     "hint": "Đề hỏi gì? Cơ quan hô hấp của cá.\nDấu hiệu nhận biết: cá sống hoàn toàn dưới nước, lấy oxygen hoà tan trong nước.\nCách nghĩ: quan sát con cá, con thấy hai bên đầu có nắp đóng mở liên tục khi cá thở. Bên dưới nắp đó là cơ quan hô hấp – tên gọi là gì?\nTự kiểm tra: phổi dùng để thở trong không khí – cá ở dưới nước không thở bằng phổi."
     },
     {
      "id": "t5-q9",
@@ -1888,7 +1960,7 @@
       "Lưỡng cư"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Xếp con ếch vào đúng lớp.\nDấu hiệu nhận biết: ếch có da trần, luôn ẩm ướt, sống vừa ở nước vừa ở cạn.\nCách nghĩ: \"lưỡng\" nghĩa là hai, \"cư\" nghĩa là ở. Con ghép nghĩa đó với cách sống của ếch.\nTự kiểm tra: bò sát có da khô phủ vảy sừng – da ếch thì trơn và ẩm."
+     "hint": "Đề hỏi gì? Xếp con ếch vào đúng lớp.\nDấu hiệu nhận biết: ếch có da trần, luôn ẩm ướt, sống vừa ở nước vừa ở cạn.\nCách nghĩ: so các đặc điểm của ếch với đặc điểm từng lớp động vật có xương sống đã học. Lớp nào khớp với da trần và cách sống của ếch?\nTự kiểm tra: bò sát có da khô phủ vảy sừng – da ếch thì trơn và ẩm."
     },
     {
      "id": "t5-q10",
@@ -1913,7 +1985,7 @@
       "Sống trên cạn"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Đặc điểm riêng của chim mà các lớp khác không có.\nDấu hiệu nhận biết: chữ \"chỉ có ở\" – đặc điểm mà bò sát, lưỡng cư, thú không có.\nCách nghĩ: rắn, rùa cũng đẻ trứng; chó, mèo cũng có xương sống. Vậy bộ phận nào phủ ngoài cơ thể chim mà con vật khác không có?\nTự kiểm tra: rùa, rắn cũng đẻ trứng – nên đẻ trứng không phải đặc điểm riêng của chim."
+     "hint": "Đề hỏi gì? Đặc điểm riêng của chim mà các lớp khác không có.\nDấu hiệu nhận biết: chữ \"chỉ có ở\" – đặc điểm mà bò sát, lưỡng cư, thú không có.\nCách nghĩ: với từng đặc điểm, con thử tìm một con vật không phải chim mà cũng có đặc điểm đó. Đặc điểm nào không tìm được con vật nào khác?\nTự kiểm tra: rùa, rắn cũng đẻ trứng – nên đẻ trứng không phải đặc điểm riêng của chim."
     },
     {
      "id": "t5-q12",
@@ -1925,7 +1997,7 @@
       "Cá voi có kích thước rất lớn"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Lí do cá voi thuộc lớp Thú dù sống dưới nước.\nDấu hiệu nhận biết: lớp Thú còn gọi là Động vật có vú.\nCách nghĩ: điều gì làm nên đặc trưng của \"động vật có vú\"? Con non của thú được nuôi bằng thứ gì? Cá voi có làm như vậy không?\nTự kiểm tra: cá chép cũng có vây, cũng bơi giỏi – nên vây và bơi giỏi không phải lí do."
+     "hint": "Đề hỏi gì? Lí do cá voi thuộc lớp Thú dù sống dưới nước.\nDấu hiệu nhận biết: lớp Thú còn gọi là Động vật có vú.\nCách nghĩ: điều gì làm nên đặc trưng của \"động vật có vú\"? Con non của thú được nuôi bằng thứ gì? Cá voi có làm như vậy không?\nTự kiểm tra: con voi cũng rất to – kích thước lớn không phải lí do để xếp một con vật vào lớp Thú."
     },
     {
      "id": "t5-q13",
@@ -1937,7 +2009,7 @@
       "Thú"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Lớp của con dơi.\nDấu hiệu nhận biết: dơi có lông mao, đẻ con, nuôi con bằng sữa; cánh là màng da, không có lông vũ.\nCách nghĩ: biết bay không quyết định lớp. Hãy so đặc điểm lông và cách sinh sản của dơi với đặc điểm từng lớp.\nTự kiểm tra: chim có lông vũ và đẻ trứng – dơi không như vậy."
+     "hint": "Đề hỏi gì? Lớp của con dơi.\nDấu hiệu nhận biết: dơi biết bay, nhưng biết bay hay không không quyết định lớp.\nCách nghĩ: so bộ lông, cách sinh sản và cách nuôi con của dơi với đặc điểm từng lớp.\nTự kiểm tra: chim có lông vũ và đẻ trứng – dơi không như vậy."
     },
     {
      "id": "t5-q14",
@@ -1949,7 +2021,7 @@
       "Ruột khoang"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Xếp con nhện vào nhóm động vật.\nDấu hiệu nhận biết: \"chân phân đốt\", \"vỏ cứng bên ngoài\".\nCách nghĩ: nhóm nào có bộ xương ngoài và chân chia đốt nối bằng khớp? Nhện không phải côn trùng nhưng vẫn có những đặc điểm đó.\nTự kiểm tra: giun không có chân – loại nhóm Giun."
+     "hint": "Đề hỏi gì? Xếp con nhện vào nhóm động vật.\nDấu hiệu nhận biết: \"chân phân đốt\", \"vỏ cứng bên ngoài\".\nCách nghĩ: so hai đặc điểm của nhện với đặc điểm bốn nhóm động vật không xương sống đã học. Nhóm nào khớp cả hai?\nTự kiểm tra: giun không có chân – loại nhóm Giun."
     },
     {
      "id": "t5-q15",
@@ -1961,7 +2033,7 @@
       "Ếch, cóc, cá chép"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Nhóm có cả ba con vật đều là thú.\nDấu hiệu nhận biết: thú có lông mao, đẻ con và nuôi con bằng sữa.\nCách nghĩ: xét từng con trong mỗi nhóm: con đó đẻ con, nuôi con bằng sữa không? Nhớ rằng có những con sống dưới nước hoặc biết bay mà vẫn là thú.\nTự kiểm tra: gà có lông vũ, đẻ trứng – nhóm có gà thì sai."
+     "hint": "Đề hỏi gì? Nhóm có cả ba con vật đều là thú.\nDấu hiệu nhận biết: thú có lông mao, đẻ con và nuôi con bằng sữa.\nCách nghĩ: xét từng con trong mỗi nhóm: con đó đẻ con, nuôi con bằng sữa không? Đừng để nơi sống hay cách di chuyển đánh lừa.\nTự kiểm tra: gà có lông vũ, đẻ trứng – nhóm có gà thì sai."
     },
     {
      "id": "t5-q16",
@@ -1973,7 +2045,7 @@
       "Giun"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Nhóm của ốc, trai, hến.\nDấu hiệu nhận biết: chúng có cơ thể mềm, bên ngoài có vỏ cứng bằng đá vôi.\nCách nghĩ: khi ăn ốc, phần thịt bên trong mềm hay cứng? Nhóm nào được đặt tên theo đặc điểm của phần cơ thể đó?\nTự kiểm tra: vỏ ốc là đá vôi, không có chân phân đốt – không phải Chân khớp."
+     "hint": "Đề hỏi gì? Nhóm của ốc, trai, hến.\nDấu hiệu nhận biết: chúng có vỏ cứng bằng đá vôi bọc bên ngoài.\nCách nghĩ: vỏ đá vôi khác lớp vỏ kitin của tôm, cua. Bên trong vỏ, cơ thể ốc như thế nào? Nhóm nào có đặc điểm đó?\nTự kiểm tra: vỏ ốc là đá vôi, không có chân phân đốt – không phải Chân khớp."
     },
     {
      "id": "t5-q17",
@@ -1986,7 +2058,7 @@
      ],
      "answer": 3,
      "recall": true,
-     "hint": "Đề hỏi gì? Nhóm không xương sống có số loài lớn nhất.\nDấu hiệu nhận biết: nhóm này có rất nhiều loài sống quanh ta, cả trên cạn, dưới nước và trên không.\nCách nghĩ: con nghĩ xem quanh nhà, ngoài vườn con gặp nhiều loại con vật nhỏ có chân phân đốt nhất hay nhiều loại sứa, ốc nhất?\nTự kiểm tra: Ruột khoang chỉ sống ở nước, ít loài hơn nhiều."
+     "hint": "Đề hỏi gì? Nhóm không xương sống có số loài lớn nhất.\nDấu hiệu nhận biết: nhóm này có rất nhiều loài sống quanh ta, cả trên cạn, dưới nước và trên không.\nCách nghĩ: quanh nhà, ngoài vườn con gặp những con vật không xương sống nào nhiều nhất (ruồi, muỗi, kiến, bướm…)? Chúng thuộc nhóm nào?\nTự kiểm tra: Ruột khoang chỉ sống ở nước, ít loài hơn nhiều."
     },
     {
      "id": "t5-q18",
@@ -2130,7 +2202,7 @@
       "Con chim bồ câu"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tìm con vật không có cột sống.\nDấu hiệu nhận biết: động vật không xương sống gồm Ruột khoang, Giun, Thân mềm, Chân khớp.\nCách nghĩ: xét từng con: nó thuộc lớp Cá, Lưỡng cư, Bò sát, Chim, Thú hay thuộc một trong bốn nhóm không xương sống? Con vật nào mềm oặt, không có bộ xương bên trong?\nTự kiểm tra: con rắn tuy không có chân nhưng có một cột sống dài – nó có xương sống."
+     "hint": "Đề hỏi gì? Tìm con vật không có cột sống.\nDấu hiệu nhận biết: động vật không xương sống gồm Ruột khoang, Giun, Thân mềm, Chân khớp.\nCách nghĩ: xét từng con: nó thuộc lớp Cá, Lưỡng cư, Bò sát, Chim, Thú hay thuộc một trong bốn nhóm không xương sống?\nTự kiểm tra: con rắn tuy không có chân nhưng có một cột sống dài – nó có xương sống."
     },
     {
      "id": "t5-q30",
@@ -2143,6 +2215,18 @@
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Vai trò của chó nghiệp vụ.\nDấu hiệu nhận biết: chó nghiệp vụ làm việc cùng lực lượng công an, bộ đội.\nCách nghĩ: phát hiện ma tuý, tìm tội phạm giúp ích cho xã hội ở mặt nào? Đó là ăn uống, làm đồ dùng hay giữ gìn trật tự an toàn?\nTự kiểm tra: chó nghiệp vụ không bị dùng để lấy thịt hay lấy da."
+    }
+   ],
+   "videos": [
+    {
+     "id": "lyoOj_XkbFs",
+     "title": "Bài 36. ĐỘNG VẬT (phần 1) - Khoa học tự nhiên lớp 6 - sách Kết nối tri thức với cuộc sống - OLM.VN",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "mtQc8LWWvaU",
+     "title": "Khoa học tự nhiên lớp 6 - Kết nối tri thức - Bài 36: Động vật",
+     "channel": "Thầy Nguyễn Chí Sơn "
     }
    ]
   },
@@ -2215,7 +2299,7 @@
      ],
      "answer": 0,
      "recall": true,
-     "hint": "Đề hỏi gì? Định nghĩa đa dạng sinh học.\nDấu hiệu nhận biết: \"sinh học\" – liên quan đến sinh vật; \"đa dạng\" – nhiều, phong phú.\nCách nghĩ: đa dạng sinh học nói đến toàn bộ thế giới sống: nhiều loại sinh vật, mỗi loại nhiều con, sống ở nhiều nơi khác nhau. Lựa chọn nào bao quát đủ ba ý đó?\nTự kiểm tra: nhà máy không phải sinh vật – loại ý đó."
+     "hint": "Đề hỏi gì? Định nghĩa đa dạng sinh học.\nDấu hiệu nhận biết: \"sinh học\" – liên quan đến sinh vật; \"đa dạng\" – nhiều, phong phú.\nCách nghĩ: đa dạng sinh học nói đến toàn bộ thế giới sống ở một nơi. Lựa chọn nào nói đủ về sinh vật, không chỉ một phần nhỏ?\nTự kiểm tra: nhà máy không phải sinh vật – loại ý đó."
     },
     {
      "id": "t6-q2",
@@ -2224,11 +2308,11 @@
       "Hoang mạc",
       "Vùng Bắc Cực",
       "Rừng mưa nhiệt đới",
-      "Sa mạc cát"
+      "Đồng cỏ khô hạn"
      ],
      "answer": 2,
      "recall": true,
-     "hint": "Đề hỏi gì? Nơi có nhiều loài sinh vật nhất.\nDấu hiệu nhận biết: sinh vật phát triển mạnh khi có đủ nước, ánh sáng và nhiệt độ ấm áp.\nCách nghĩ: so sánh các môi trường: nơi nào khô hạn, nơi nào băng giá, nơi nào vừa nóng vừa ẩm, mưa nhiều quanh năm?\nTự kiểm tra: vùng Bắc Cực quanh năm băng tuyết, rất ít loài sinh sống."
+     "hint": "Đề hỏi gì? Nơi có nhiều loài sinh vật nhất.\nDấu hiệu nhận biết: sinh vật phát triển mạnh khi có đủ nước, ánh sáng và nhiệt độ ấm áp.\nCách nghĩ: so sánh lượng nước và nhiệt độ ở từng môi trường. Nơi nào thuận lợi nhất để cây mọc thành nhiều tầng và nhiều loài động vật sinh sống?\nTự kiểm tra: vùng Bắc Cực quanh năm băng tuyết, rất ít loài sinh sống."
     },
     {
      "id": "t6-q3",
@@ -2264,7 +2348,7 @@
       "Có vảy sừng giữ ẩm"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Đặc điểm giúp lạc đà thích nghi với hoang mạc.\nDấu hiệu nhận biết: lạc đà có bộ phận nhô cao trên lưng.\nCách nghĩ: ở hoang mạc rất khó tìm thức ăn và nước. Bộ phận nhô lên trên lưng lạc đà chứa gì để dùng dần khi thiếu thức ăn?\nTự kiểm tra: mang là cơ quan thở của cá – lạc đà là thú, thở bằng phổi."
+     "hint": "Đề hỏi gì? Đặc điểm giúp lạc đà thích nghi với hoang mạc.\nDấu hiệu nhận biết: lạc đà có bộ phận nhô cao trên lưng.\nCách nghĩ: ở hoang mạc rất khó tìm thức ăn và nước, con vật cần dự trữ để dùng dần. Lạc đà có bộ phận nào đặc biệt giúp làm việc đó?\nTự kiểm tra: mang là cơ quan thở của cá – lạc đà là thú, thở bằng phổi."
     },
     {
      "id": "t6-q6",
@@ -2301,7 +2385,7 @@
      ],
      "answer": 3,
      "recall": true,
-     "hint": "Đề hỏi gì? Tên vườn quốc gia được thành lập sớm nhất ở nước ta.\nDấu hiệu nhận biết: vườn quốc gia này nằm ở tỉnh Ninh Bình.\nCách nghĩ: con nhớ ví dụ trong phần \"Suy giảm và bảo vệ đa dạng sinh học\" của bài.\nTự kiểm tra: Cát Tiên nằm ở phía Nam, không thuộc tỉnh Ninh Bình."
+     "hint": "Đề hỏi gì? Tên vườn quốc gia được thành lập sớm nhất ở nước ta.\nDấu hiệu nhận biết: vườn quốc gia này được thành lập năm 1962, ở miền Bắc.\nCách nghĩ: con nhớ lại phần ghi nhớ của bài về vườn quốc gia đầu tiên.\nTự kiểm tra: Cát Tiên nằm ở phía Nam, không thuộc tỉnh Ninh Bình."
     },
     {
      "id": "t6-q9",
@@ -2386,7 +2470,7 @@
       "Thước dây"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Dụng cụ giúp nhìn rõ vật ở xa.\nDấu hiệu nhận biết: chim ở trên cao, nếu lại gần chim sẽ sợ bay mất.\nCách nghĩ: kính lúp và kính hiển vi dùng để nhìn vật nhỏ đặt gần mắt. Dụng cụ nào giúp phóng to vật ở xa?\nTự kiểm tra: thước dây dùng để đo chiều dài, không giúp nhìn rõ hơn."
+     "hint": "Đề hỏi gì? Dụng cụ giúp nhìn rõ vật ở xa.\nDấu hiệu nhận biết: chim ở trên cao, nếu lại gần chim sẽ sợ bay mất.\nCách nghĩ: con cần dụng cụ giúp nhìn rõ vật ở rất xa, không phải vật nhỏ đặt sát mắt.\nTự kiểm tra: thước dây dùng để đo chiều dài, không giúp nhìn rõ hơn."
     },
     {
      "id": "t6-q16",
@@ -2398,7 +2482,7 @@
       "Đồng hồ bấm giây"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Công cụ giúp phân loại sinh vật.\nDấu hiệu nhận biết: muốn phân loại cần so sánh đặc điểm của sinh vật với đặc điểm của các nhóm.\nCách nghĩ: ở bài đầu chương, con đã học một cách chia sinh vật thành từng cặp nhóm đối lập để nhận ra từng loài. Đó là gì?\nTự kiểm tra: nhiệt kế đo nhiệt độ, không giúp xếp nhóm sinh vật."
+     "hint": "Đề hỏi gì? Công cụ giúp phân loại sinh vật.\nDấu hiệu nhận biết: muốn phân loại cần so sánh đặc điểm của sinh vật với đặc điểm của các nhóm.\nCách nghĩ: phân loại cần so sánh đặc điểm, không phải đo một đại lượng. Ở bài đầu chương, con đã học công cụ nào để nhận ra từng loài?\nTự kiểm tra: nhiệt kế đo nhiệt độ, không giúp xếp nhóm sinh vật."
     },
     {
      "id": "t6-q17",
@@ -2434,7 +2518,7 @@
       "Vì không có ánh sáng"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Lí do rừng mưa nhiệt đới có rất nhiều loài.\nDấu hiệu nhận biết: tên gọi \"rừng mưa nhiệt đới\" đã gợi đặc điểm khí hậu.\nCách nghĩ: \"mưa\" cho thấy có nhiều nước, \"nhiệt đới\" cho thấy ấm nóng. Điều kiện đó có thuận lợi cho cây cối và động vật không? Nhiều tầng cây thì có nhiều chỗ ở hay ít?\nTự kiểm tra: băng tuyết là đặc điểm của vùng cực – trái với \"nhiệt đới\"."
+     "hint": "Đề hỏi gì? Lí do rừng mưa nhiệt đới có rất nhiều loài.\nDấu hiệu nhận biết: tên gọi \"rừng mưa nhiệt đới\" đã gợi đặc điểm khí hậu.\nCách nghĩ: điều kiện nóng ẩm, nhiều nước có thuận lợi cho cây cối và động vật không? Rừng có nhiều tầng cây thì có nhiều chỗ ở hay ít?\nTự kiểm tra: băng tuyết là đặc điểm của vùng cực – trái với \"nhiệt đới\"."
     },
     {
      "id": "t6-q20",
@@ -2546,15 +2630,15 @@
     },
     {
      "id": "t6-q29",
-     "q": "Tiếp câu trên, nhóm bạn Nam ở cùng vườn trường chỉ ghi được 9 loài. Kết luận nào hợp lí?",
+     "q": "Ở cùng một vườn trường, nhóm bạn Hoa ghi được 20 loài sinh vật, còn nhóm bạn Nam chỉ ghi được 9 loài. Kết luận nào hợp lí?",
      "options": [
-      "Vườn trường của Nam có đa dạng sinh học cao hơn",
-      "Vườn trường không có sinh vật",
+      "Đa dạng sinh học của vườn trường đã giảm đi 11 loài",
+      "Nhóm Nam quan sát kĩ hơn nhóm Hoa",
       "Nhóm Hoa quan sát kĩ hơn nên ghi nhận được nhiều loài hơn",
-      "Hai nhóm ghi được số loài bằng nhau"
+      "Vườn trường chỉ có đúng 9 loài sinh vật"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Giải thích vì sao hai nhóm ở cùng một nơi lại ghi số loài khác nhau.\nDấu hiệu nhận biết: \"cùng vườn trường\" – sinh vật ở đó là như nhau cho cả hai nhóm.\nCách nghĩ: nếu nơi quan sát giống nhau mà kết quả khác nhau, thì sự khác biệt nằm ở nơi quan sát hay ở cách quan sát của mỗi nhóm?\nTự kiểm tra: so số loài của hai nhóm: một bên 9, bên kia là tổng con tính ở câu trước – hai số đó có bằng nhau không?"
+     "hint": "Đề hỏi gì? Giải thích vì sao hai nhóm ở cùng một nơi lại ghi được số loài khác nhau.\nDấu hiệu nhận biết: \"cùng một vườn trường\" – sinh vật ở đó là như nhau cho cả hai nhóm.\nCách nghĩ: nơi quan sát giống nhau mà kết quả khác nhau, thì sự khác biệt nằm ở vườn trường hay ở cách quan sát của mỗi nhóm? Nhóm nào tìm ra nhiều loài hơn?\nTự kiểm tra: nhóm Hoa đã thấy 20 loài, nên vườn trường không thể chỉ có 9 loài."
     },
     {
      "id": "t6-q30",
@@ -2567,6 +2651,18 @@
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách bảo vệ một loài đang có nguy cơ biến mất.\nDấu hiệu nhận biết: \"chỉ còn vài cây\" – loài này rất quý hiếm.\nCách nghĩ: muốn loài không mất đi, con cần làm gì để mọi người biết nó quý hiếm, giữ an toàn cho những cây còn lại và làm tăng số cây?\nTự kiểm tra: bán cho người buôn gỗ làm số cây còn lại giảm thêm."
+    }
+   ],
+   "videos": [
+    {
+     "id": "Fv-In0jfSYw",
+     "title": "Bài 38. Đa dạng sinh học (phần 1) - KHTN lớp 6 - Kết nối tri thức với cuộc sống - OLM.VN",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "6sRhl5iaUwY",
+     "title": "Đa dạng sinh học",
+     "channel": "Giáo dục số - GDS Media"
     }
    ]
   },
@@ -2644,7 +2740,7 @@
      ],
      "answer": 2,
      "recall": true,
-     "hint": "Đề hỏi gì? Tên đơn vị dùng để đo lực.\nDấu hiệu nhận biết: đơn vị này được đặt theo tên một nhà bác học người Anh nổi tiếng với câu chuyện quả táo rơi.\nCách nghĩ: con nhớ lại: kg đo khối lượng, m đo chiều dài, s đo thời gian. Lực có đơn vị riêng là gì?\nTự kiểm tra: kilôgam là đơn vị khối lượng – không phải lực."
+     "hint": "Đề hỏi gì? Tên đơn vị dùng để đo lực.\nDấu hiệu nhận biết: đơn vị này được đặt theo tên một nhà bác học.\nCách nghĩ: con nhớ lại đơn vị ghi trên bảng chia vạch của lực kế.\nTự kiểm tra: kilôgam là đơn vị khối lượng – không phải lực."
     },
     {
      "id": "t7-q3",
@@ -2657,7 +2753,7 @@
      ],
      "answer": 1,
      "recall": true,
-     "hint": "Đề hỏi gì? Tên dụng cụ đo lực.\nDấu hiệu nhận biết: tên dụng cụ đo thường ghép tên đại lượng với chữ \"kế\" (nhiệt kế đo nhiệt độ).\nCách nghĩ: theo cách đặt tên đó, dụng cụ đo lực sẽ có tên là gì?\nTự kiểm tra: thước dây đo chiều dài."
+     "hint": "Đề hỏi gì? Tên dụng cụ đo lực.\nDấu hiệu nhận biết: tên dụng cụ đo thường ghép tên đại lượng với chữ \"kế\" (nhiệt kế đo nhiệt độ).\nCách nghĩ: nhớ lại dụng cụ dùng trong bài để đo lực: bên trong có lò xo, kim chỉ trên bảng chia vạch ghi đơn vị niutơn.\nTự kiểm tra: thước dây đo chiều dài."
     },
     {
      "id": "t7-q4",
@@ -2681,11 +2777,11 @@
       "Không gây ra tác dụng nào"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tác dụng của lực bóp lên quả bóng.\nDấu hiệu nhận biết: \"bị méo đi\" – hình dạng thay đổi.\nCách nghĩ: lực có ba tác dụng: thay đổi tốc độ, thay đổi hướng, làm biến dạng. Quả bóng trong tay có đang chuyển động không? Cái gì của quả bóng đã thay đổi?\nTự kiểm tra: quả bóng nằm yên trong tay, không bay đi đâu – nên không nói đến tốc độ."
+     "hint": "Đề hỏi gì? Tác dụng của lực bóp lên quả bóng.\nDấu hiệu nhận biết: so sánh quả bóng trước và sau khi bóp.\nCách nghĩ: lực có ba tác dụng: thay đổi tốc độ, thay đổi hướng, làm biến dạng. Quả bóng trong tay có đang chuyển động không? Cái gì của quả bóng đã thay đổi?\nTự kiểm tra: quả bóng nằm yên trong tay, không bay đi đâu – nên không nói đến tốc độ."
     },
     {
      "id": "t7-q6",
-     "q": "Cầu thủ đánh đầu làm quả bóng đang bay đổi hướng vào khung thành. Lực đã:",
+     "q": "Quả bóng đang bay về phía cầu thủ, cầu thủ đánh đầu làm bóng bay chếch vào khung thành. Lực của đầu cầu thủ đã:",
      "options": [
       "Làm bóng biến dạng mãi mãi",
       "Làm thay đổi hướng chuyển động của bóng",
@@ -2693,7 +2789,7 @@
       "Làm bóng nặng hơn"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tác dụng chính của lực đánh đầu trong tình huống.\nDấu hiệu nhận biết: chữ \"đổi hướng\" trong đề.\nCách nghĩ: trước khi chạm đầu bóng bay về phía nào? Sau khi chạm đầu bóng bay về phía nào? Điều gì đã thay đổi?\nTự kiểm tra: lực không làm thay đổi khối lượng của quả bóng."
+     "hint": "Đề hỏi gì? Tác dụng chính của lực đánh đầu trong tình huống.\nDấu hiệu nhận biết: so sánh đường bay của bóng trước và sau khi chạm đầu.\nCách nghĩ: trước khi chạm đầu bóng bay về phía nào? Sau khi chạm đầu bóng bay về phía nào? Điều gì đã thay đổi?\nTự kiểm tra: lực không làm thay đổi khối lượng của quả bóng."
     },
     {
      "id": "t7-q7",
@@ -2705,7 +2801,7 @@
       "Lực của gió thổi căng cánh buồm"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Lực xuất hiện khi hai vật không chạm nhau.\nDấu hiệu nhận biết: lực không tiếp xúc tác dụng \"từ xa\".\nCách nghĩ: với mỗi lực, con hỏi: vật gây ra lực có chạm vào vật chịu lực không? Tay chạm xe, chân chạm bóng, gió chạm buồm… còn trường hợp nào hai vật cách nhau?\nTự kiểm tra: khi đá bóng, chân phải chạm vào bóng – đó là lực tiếp xúc."
+     "hint": "Đề hỏi gì? Lực xuất hiện khi hai vật không chạm nhau.\nDấu hiệu nhận biết: lực không tiếp xúc tác dụng \"từ xa\".\nCách nghĩ: với mỗi lực, con hỏi: vật gây ra lực có chạm vào vật chịu lực không?\nTự kiểm tra: khi đá bóng, chân phải chạm vào bóng – đó là lực tiếp xúc."
     },
     {
      "id": "t7-q8",
@@ -2863,7 +2959,7 @@
       "Lực ma sát"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Loại lực giữa thước nhựa và mẩu giấy.\nDấu hiệu nhận biết: cụm từ \"không chạm\" trong đề.\nCách nghĩ: lực tiếp xúc cần hai vật chạm nhau. Ở đây thước có chạm vào giấy không? Vậy lực này thuộc loại nào?\nTự kiểm tra: tay không chạm vào mẩu giấy nên không phải lực của tay."
+     "hint": "Đề hỏi gì? Loại lực giữa thước nhựa và mẩu giấy.\nDấu hiệu nhận biết: để ý xem thước nhựa có chạm vào mẩu giấy hay không.\nCách nghĩ: lực tiếp xúc cần hai vật chạm nhau. Ở đây thước có chạm vào giấy không? Vậy lực này thuộc loại nào?\nTự kiểm tra: tay không chạm vào mẩu giấy nên không phải lực của tay."
     },
     {
      "id": "t7-q21",
@@ -2986,6 +3082,20 @@
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do không đo lực lớn hơn GHĐ.\nDấu hiệu nhận biết: GHĐ là giá trị lớn nhất ghi trên lực kế.\nCách nghĩ: thang đo chỉ đến 5 N. Nếu lực kéo lớn gấp nhiều lần, lò xo sẽ bị kéo dài thế nào? Sau đó lò xo có trở lại như cũ không?\nTự kiểm tra: khối lượng của lực kế không thay đổi khi đo."
     }
+   ],
+   "videos": [
+    {
+     "id": "y51A-pIN1vI",
+     "title": "Bài 40: Lực là gì? - Khoa học tự nhiên lớp 6 (Sách Kết nối tri thức...) - OLM.VN",
+     "channel": "Học trực tuyến OLM",
+     "note": "Lực là gì?"
+    },
+    {
+     "id": "NTaTO0_iCbw",
+     "title": "Bài 41: Biểu diễn lực (phần 1) - Khoa học tự nhiên 6 (Sách Kết nối tri thức...) - OLM.VN",
+     "channel": "Học trực tuyến OLM",
+     "note": "Biểu diễn lực"
+    }
    ]
   },
   {
@@ -3086,8 +3196,7 @@
       "Δl = l0 − l"
      ],
      "answer": 0,
-     "recall": true,
-     "hint": "Đề hỏi gì? Cách tính độ giãn của lò xo.\nDấu hiệu nhận biết: l là chiều dài khi bị kéo (dài hơn), l0 là chiều dài tự nhiên (ngắn hơn).\nCách nghĩ: \"độ giãn\" là phần dài thêm ra. Muốn biết dài thêm bao nhiêu thì lấy số lớn trừ số nhỏ hay cộng hai số?\nTự kiểm tra: lấy số nhỏ trừ số lớn sẽ ra số âm – không hợp lí với độ dài."
+     "hint": "Đề hỏi gì? Cách tính độ giãn của lò xo.\nDấu hiệu nhận biết: l là chiều dài khi bị kéo (dài hơn), l0 là chiều dài tự nhiên (ngắn hơn).\nCách nghĩ: \"độ giãn\" là phần dài thêm so với lúc đầu. Thử với lò xo dài 10 cm, kéo ra thành 12 cm: phần dài thêm tính bằng phép gì?\nTự kiểm tra: lấy số nhỏ trừ số lớn sẽ ra số âm – không hợp lí với độ dài."
     },
     {
      "id": "t8-q5",
@@ -3210,7 +3319,7 @@
       "50 kg"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Đổi trọng lượng 5 N sang khối lượng, đáp án tính bằng gam hoặc kg.\nDấu hiệu nhận biết: m = P : 10 (kg), sau đó có thể đổi sang gam.\nCách nghĩ: tính m bằng kg trước, rồi đổi sang gam bằng cách nhân với 1000. Mẹo kiểm tra: 1 N ứng với khoảng 100 g.\nTự kiểm tra: dùng mẹo 1 N ≈ 100 g: 5 N phải ứng với khoảng 5 lần 100 g."
+     "hint": "Đề hỏi gì? Đổi trọng lượng 5 N sang khối lượng, đáp án tính bằng gam hoặc kg.\nDấu hiệu nhận biết: m = P : 10 (kg), sau đó có thể đổi sang gam.\nCách nghĩ: tính m bằng kg trước, rồi đổi sang gam bằng cách nhân với 1000. Mẹo kiểm tra: 1 N ứng với khoảng 100 g.\nTự kiểm tra: đổi khối lượng con tìm được ra kg rồi nhân với 10, phải ra đúng 5 N."
     },
     {
      "id": "t8-q15",
@@ -3285,7 +3394,7 @@
       "Bằng 0"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Khối lượng có thay đổi khi đổi nơi không.\nDấu hiệu nhận biết: khối lượng là lượng chất của vật; trọng lượng là lực hút của thiên thể lên vật.\nCách nghĩ: khi mang vật lên Mặt Trăng, lượng chất trong vật có bị mất đi hay thêm vào không? Cái gì thay đổi là lực hút, không phải lượng chất.\nTự kiểm tra: vật vẫn tồn tại trên Mặt Trăng, nên khối lượng không thể bằng 0."
+     "hint": "Đề hỏi gì? Khối lượng có thay đổi khi đổi nơi không.\nDấu hiệu nhận biết: khối lượng là lượng chất của vật; trọng lượng là lực hút của thiên thể lên vật.\nCách nghĩ: khi mang vật lên Mặt Trăng, lượng chất trong vật có bị mất đi hay thêm vào không? Đại lượng nào thay đổi theo nơi, đại lượng nào không?\nTự kiểm tra: vật vẫn tồn tại trên Mặt Trăng, nên khối lượng không thể bằng 0."
     },
     {
      "id": "t8-q21",
@@ -3393,7 +3502,7 @@
       "Ánh sáng chiếu vào đĩa cân"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Nguyên tắc hoạt động của cân đồng hồ.\nDấu hiệu nhận biết: tên gọi \"cân đồng hồ (lò xo)\".\nCách nghĩ: khi đặt vật lên đĩa, vật đè xuống làm bộ phận nào bên trong bị nén hay giãn? Vật càng nặng thì bộ phận đó biến dạng thế nào, kim quay thế nào?\nTự kiểm tra: ánh sáng không làm kim cân quay được."
+     "hint": "Đề hỏi gì? Nguyên tắc hoạt động của cân đồng hồ.\nDấu hiệu nhận biết: vật đặt lên đĩa càng nặng thì kim quay càng nhiều.\nCách nghĩ: khi đặt vật lên đĩa, vật đè xuống làm bộ phận nào bên trong bị nén hay giãn? Vật càng nặng thì bộ phận đó biến dạng thế nào, kim quay thế nào?\nTự kiểm tra: ánh sáng không làm kim cân quay được."
     },
     {
      "id": "t8-q30",
@@ -3406,6 +3515,29 @@
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tìm khối lượng thùng hàng khi biết trọng lượng.\nDấu hiệu nhận biết: biết P (N), tìm m (kg).\nCách nghĩ: m = P : 10. Con chia trọng lượng cho 10.\nTự kiểm tra: nhân khối lượng tìm được với 10 phải ra đúng 1200 N."
+    }
+   ],
+   "videos": [
+    {
+     "id": "Hh3MwHSUP0A",
+     "title": "Bài 42: Biến dạng của lò xo (phần 1) - Khoa học tự nhiên 6 (Sách Kết nối tri thức...) - OLM.VN",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "ITu6iOH7SqQ",
+     "title": "Bài 42: Biến dạng của lò xo (phần 2) - Khoa học tự nhiên 6 (Sách Kết nối tri thức...) - OLM.VN",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "Pn5RoxtrmkI",
+     "title": "Bài 43: Trọng lượng, lực hấp dẫn - Khoa học tự nhiên lớp 6 (Sách Kết nối tri thức...) - OLM.VN",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "GPv3HHRKKK0",
+     "title": "Khám Phá Bí Ẩn của Trái Đất : TRỌNG LỰC | Phim hoạt hình Khoa học Hay Nhất 2020",
+     "channel": "Hoạt Hình Khám Phá Khoa Học Cùng Dr.Binocs",
+     "note": "Hoạt hình khoa học: trọng lực"
     }
    ]
   },
@@ -3494,7 +3626,7 @@
       "Lực cản của nước"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Lực cân lại lực đẩy, làm tủ không di chuyển.\nDấu hiệu nhận biết: \"đẩy\" nhưng \"vẫn đứng yên\".\nCách nghĩ: tủ chưa trượt đi nên không thể là ma sát trượt. Loại ma sát nào xuất hiện để giữ vật đứng yên khi bị tác dụng lực?\nTự kiểm tra: không có nước nào ở đây – loại lực cản của nước."
+     "hint": "Đề hỏi gì? Lực cân lại lực đẩy, làm tủ không di chuyển.\nDấu hiệu nhận biết: \"đẩy\" nhưng \"vẫn đứng yên\".\nCách nghĩ: nhớ lại hai loại ma sát đã học và khi nào mỗi loại xuất hiện. Trong tình huống này, tủ đang trượt hay vẫn đứng yên?\nTự kiểm tra: không có nước nào ở đây – loại lực cản của nước."
     },
     {
      "id": "t9-q4",
@@ -3530,7 +3662,7 @@
       "Để xích bị gỉ"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Cách làm ma sát nhỏ đi.\nDấu hiệu nhận biết: muốn giảm ma sát thì bề mặt tiếp xúc phải trơn hơn.\nCách nghĩ: thứ gì bôi vào làm các bề mặt trơn trượt, chạy êm hơn? Con nhớ khi bản lề cửa kêu cọt kẹt, người lớn thường làm gì?\nTự kiểm tra: rắc cát làm bề mặt nhám hơn – đó là cách tăng ma sát."
+     "hint": "Đề hỏi gì? Cách làm ma sát nhỏ đi.\nDấu hiệu nhận biết: muốn giảm ma sát thì bề mặt tiếp xúc phải trơn hơn.\nCách nghĩ: thứ gì bôi vào làm các bề mặt trơn hơn, chạy êm hơn?\nTự kiểm tra: rắc cát làm bề mặt nhám hơn – đó là cách tăng ma sát."
     },
     {
      "id": "t9-q7",
@@ -3650,7 +3782,6 @@
       "Vật càng nhỏ"
      ],
      "answer": 2,
-     "recall": true,
      "hint": "Đề hỏi gì? Yếu tố làm tăng lực cản của nước.\nDấu hiệu nhận biết: \"mặt cản\" là phần bề mặt của vật đẩy nước khi chuyển động.\nCách nghĩ: lấy tay quạt trong nước: xoè bàn tay hay khép tay lại thì thấy nước cản mạnh hơn?\nTự kiểm tra: hình dạng thuôn nhọn giúp giảm lực cản – ngược với yêu cầu."
     },
     {
@@ -3821,6 +3952,29 @@
      "answer": 2,
      "hint": "Đề hỏi gì? Tình huống không có hai bề mặt tiếp xúc.\nDấu hiệu nhận biết: ma sát chỉ xuất hiện ở bề mặt tiếp xúc giữa hai vật.\nCách nghĩ: với mỗi trường hợp, con tìm xem vật có chạm và cọ (hoặc có xu hướng trượt) trên bề mặt vật khác không.\nTự kiểm tra: tủ không chuyển động vẫn có ma sát nghỉ giữ lại – trường hợp đó có ma sát."
     }
+   ],
+   "videos": [
+    {
+     "id": "QBf13Gm3BoE",
+     "title": "Bài 44: Lực ma sát (phần 1) - Khoa học tự nhiên lớp 6 (Sách Kết nối tri thức...) - OLM.VN",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "WjSXCidIO08",
+     "title": "Bài 44: Lực ma sát (phần 2) - Khoa học tự nhiên lớp 6 (Sách Kết nối tri thức...) - OLM.VN",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "e7RegaRUNL0",
+     "title": "Bài 45: Lực cản của nước - Khoa học tự nhiên lớp 6 (Sách Kết nối tri thức...) - OLM.VN",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "qnG6rm0kvDE",
+     "title": "THÍ NGHIỆM -  LỰC CẢN CỦA NƯỚC",
+     "channel": "Thí nghiệm vật lý",
+     "note": "Thí nghiệm lực cản của nước"
+    }
    ]
   },
   {
@@ -3883,7 +4037,7 @@
      ],
      "answer": 3,
      "recall": true,
-     "hint": "Đề hỏi gì? Đơn vị của năng lượng.\nDấu hiệu nhận biết: trên vỏ bánh kẹo thường ghi năng lượng bằng đơn vị kJ hoặc kcal.\nCách nghĩ: chữ \"k\" trong kJ nghĩa là kilô (nghìn). Bỏ chữ \"k\" đi thì còn đơn vị gì?\nTự kiểm tra: niutơn là đơn vị của lực."
+     "hint": "Đề hỏi gì? Đơn vị của năng lượng.\nDấu hiệu nhận biết: trên vỏ bánh kẹo thường ghi năng lượng bằng đơn vị kJ hoặc kcal.\nCách nghĩ: nhớ lại đơn vị năng lượng trong bài; chú ý phân biệt với đơn vị của lực đã học ở chương trước.\nTự kiểm tra: niutơn là đơn vị của lực."
     },
     {
      "id": "t10-q2",
@@ -3931,7 +4085,7 @@
       "Thế năng đàn hồi"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Dạng năng lượng của vật ở trên cao.\nDấu hiệu nhận biết: \"ở trên cao\" so với mặt đất.\nCách nghĩ: vật ở trên cao có thể rơi xuống nhờ lực hút của Trái Đất. Năng lượng gắn với độ cao và lực hấp dẫn gọi là gì?\nTự kiểm tra: thế năng đàn hồi cần vật bị biến dạng như lò xo, dây cung – nước trên hồ không như vậy."
+     "hint": "Đề hỏi gì? Dạng năng lượng của vật ở trên cao.\nDấu hiệu nhận biết: \"ở trên cao\" so với mặt đất.\nCách nghĩ: vật ở trên cao có thể rơi xuống nhờ lực hút của Trái Đất. Trong các dạng năng lượng đã học, dạng nào gắn với độ cao của vật?\nTự kiểm tra: thế năng đàn hồi cần vật bị biến dạng như lò xo, dây cung – nước trên hồ không như vậy."
     },
     {
      "id": "t10-q6",
@@ -4236,6 +4390,18 @@
      "answer": 0,
      "hint": "Đề hỏi gì? Giải thích \"hết pin\" theo định luật bảo toàn năng lượng.\nDấu hiệu nhận biết: năng lượng không tự mất đi, chỉ chuyển dạng hoặc truyền sang vật khác.\nCách nghĩ: khi đèn pin còn sáng, năng lượng trong pin đã biến thành những dạng gì? Những dạng đó đi đâu?\nTự kiểm tra: lúc mới mua, đèn pin sáng được – nên pin chắc chắn đã từng có năng lượng."
     }
+   ],
+   "videos": [
+    {
+     "id": "WoqzonYhS8o",
+     "title": "Bài 46: Năng lượng và sự truyền năng lượng - Khoa học tự nhiên 6 (Sách Kết nối tri thức...) - OLM.VN",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "qN3VZOm5M-0",
+     "title": "Khoa học tự nhiên lớp 6 - Kết nối tri thức - Bài 46: Năng lượng và sự truyền năng lượng",
+     "channel": "Thầy Nguyễn Chí Sơn "
+    }
    ]
   },
   {
@@ -4311,7 +4477,7 @@
      ],
      "answer": 2,
      "recall": true,
-     "hint": "Đề hỏi gì? Dạng năng lượng hao phí phổ biến.\nDấu hiệu nhận biết: máy móc chạy lâu thường nóng lên và phát ra tiếng ồn.\nCách nghĩ: \"nóng lên\" và \"phát ra tiếng ồn\" ứng với hai dạng năng lượng nào?\nTự kiểm tra: năng lượng hạt nhân không sinh ra khi quạt hay bóng đèn hoạt động."
+     "hint": "Đề hỏi gì? Dạng năng lượng hao phí phổ biến.\nDấu hiệu nhận biết: máy móc chạy lâu thường nóng lên và phát ra tiếng ồn.\nCách nghĩ: khi bóng đèn sáng hay quạt quay, phần năng lượng không phục vụ mục đích chính thường biểu hiện ra sao? Con dùng tay và tai để cảm nhận.\nTự kiểm tra: năng lượng hạt nhân không sinh ra khi quạt hay bóng đèn hoạt động."
     },
     {
      "id": "t11-q3",
@@ -4347,7 +4513,6 @@
       "Năng lượng toàn phần = Năng lượng có ích + Năng lượng hao phí"
      ],
      "answer": 3,
-     "recall": true,
      "hint": "Đề hỏi gì? Mối liên hệ giữa năng lượng toàn phần, có ích và hao phí.\nDấu hiệu nhận biết: năng lượng cung cấp cho máy được chia thành hai phần.\nCách nghĩ: một cái bánh chia thành hai phần thì cả cái bánh bằng phần này cộng hay trừ phần kia?\nTự kiểm tra: thử với số: đèn nhận 100 J, có ích 60 J, hao phí 40 J – công thức nào đúng với ba số này?"
     },
     {
@@ -4468,7 +4633,7 @@
       "Năng lượng địa nhiệt"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Biogas thuộc nguồn năng lượng nào.\nDấu hiệu nhận biết: biogas được tạo ra từ phân động vật – chất thải của sinh vật.\nCách nghĩ: năng lượng lấy từ sinh vật (củi, rơm rạ, phân) được gọi bằng tên gì? Chăn nuôi hằng ngày có tạo thêm phân không?\nTự kiểm tra: nhiên liệu hoá thạch phải mất hàng triệu năm mới hình thành – phân chuồng thì có hằng ngày."
+     "hint": "Đề hỏi gì? Biogas thuộc nguồn năng lượng nào.\nDấu hiệu nhận biết: biogas được tạo ra từ phân động vật – chất thải của sinh vật.\nCách nghĩ: nguồn năng lượng này có gốc từ sinh vật. Chăn nuôi hằng ngày có tạo thêm phân không? Vậy nguồn này có bị cạn kiệt không?\nTự kiểm tra: nhiên liệu hoá thạch phải mất hàng triệu năm mới hình thành – phân chuồng thì có hằng ngày."
     },
     {
      "id": "t11-q16",
@@ -4600,7 +4765,7 @@
       "Năng lượng của dầu mỏ"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Nguồn năng lượng của nhà máy thuỷ điện.\nDấu hiệu nhận biết: chữ \"thuỷ\" có nghĩa là nước.\nCách nghĩ: nhà máy thuỷ điện được xây trên sông, chặn dòng nước thành hồ. Nước chảy từ hồ cao xuống làm quay tua bin. Vậy nguồn năng lượng là gì?\nTự kiểm tra: nhà máy đốt than gọi là nhiệt điện, không phải thuỷ điện."
+     "hint": "Đề hỏi gì? Nguồn năng lượng của nhà máy thuỷ điện.\nDấu hiệu nhận biết: chữ \"thuỷ\" có nghĩa là nước.\nCách nghĩ: nhà máy thuỷ điện được xây trên sông, chặn dòng thành hồ. Thứ gì chảy xuống làm quay tua bin?\nTự kiểm tra: nhà máy đốt than gọi là nhiệt điện, không phải thuỷ điện."
     },
     {
      "id": "t11-q27",
@@ -4649,6 +4814,26 @@
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách đun nấu ít lãng phí nhiệt.\nDấu hiệu nhận biết: nhiệt hao phí là phần nhiệt toả ra không khí, không vào thức ăn.\nCách nghĩ: muốn ít hao phí thì phần lớn nhiệt phải đi vào nồi và giữ lại trong nồi. Con xét từng cách: nhiệt có bị toả ra không khí xung quanh nhiều không?\nTự kiểm tra: lửa tràn ra ngoài đáy nồi làm nóng không khí xung quanh – đó là hao phí."
+    }
+   ],
+   "videos": [
+    {
+     "id": "bO0a8BWjUgg",
+     "title": "Bài 48: Sự chuyển hóa năng lượng - Khoa học tự nhiên 6 (Sách Kết nối tri thức...) - OLM.VN",
+     "channel": "Học trực tuyến OLM",
+     "note": "Sự chuyển hoá và bảo toàn năng lượng"
+    },
+    {
+     "id": "MNq4rik_UBU",
+     "title": "Bài 49: Năng lượng hao phí - Khoa học tự nhiên 6 (Sách Kết nối tri thức...) - OLM.VN",
+     "channel": "Học trực tuyến OLM",
+     "note": "Năng lượng hao phí"
+    },
+    {
+     "id": "riGrgEeG1w0",
+     "title": "Bài 51: Tiết kiệm năng lượng - Khoa học tự nhiên 6 (Sách Kết nối tri thức...) - OLM.VN",
+     "channel": "Học trực tuyến OLM",
+     "note": "Tiết kiệm năng lượng"
     }
    ]
   },
@@ -4777,7 +4962,7 @@
      ],
      "answer": 3,
      "recall": true,
-     "hint": "Đề hỏi gì? Mặt Trăng là loại thiên thể nào.\nDấu hiệu nhận biết: Mặt Trăng chuyển động quanh Trái Đất.\nCách nghĩ: thiên thể quay quanh một hành tinh gọi là gì? Trái Đất là hành tinh, vậy Mặt Trăng là gì của Trái Đất?\nTự kiểm tra: thiên hà là hệ thống hàng trăm tỉ ngôi sao – Mặt Trăng chỉ là một thiên thể nhỏ."
+     "hint": "Đề hỏi gì? Mặt Trăng là loại thiên thể nào.\nDấu hiệu nhận biết: Mặt Trăng chuyển động quanh Trái Đất.\nCách nghĩ: nhớ lại định nghĩa sao, hành tinh, vệ tinh, thiên hà. Một thiên thể quay quanh Trái Đất thuộc loại nào?\nTự kiểm tra: thiên hà là hệ thống hàng trăm tỉ ngôi sao – Mặt Trăng chỉ là một thiên thể nhỏ."
     },
     {
      "id": "t12-q7",
@@ -4802,7 +4987,7 @@
      ],
      "answer": 2,
      "recall": true,
-     "hint": "Đề hỏi gì? Thời điểm có trăng tròn trong tháng âm lịch.\nDấu hiệu nhận biết: Tết Trung thu vào ngày rằm tháng Tám, mọi người ngắm trăng tròn.\nCách nghĩ: \"ngày rằm\" là ngày bao nhiêu âm lịch?\nTự kiểm tra: ngày 30 và ngày 1 âm lịch trời tối, gần như không thấy trăng."
+     "hint": "Đề hỏi gì? Thời điểm có trăng tròn trong tháng âm lịch.\nDấu hiệu nhận biết: trăng tròn rơi vào khoảng giữa tháng âm lịch.\nCách nghĩ: tháng âm lịch có khoảng 29–30 ngày. Giữa tháng là khoảng ngày nào?\nTự kiểm tra: ngày 30 và ngày 1 âm lịch trời tối, gần như không thấy trăng."
     },
     {
      "id": "t12-q9",
@@ -4839,7 +5024,7 @@
       "Trăng lưỡi liềm"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Tên pha Mặt Trăng khi ta không nhìn thấy trăng.\nDấu hiệu nhận biết: đây là thời điểm bắt đầu một chu kì mới của Mặt Trăng.\nCách nghĩ: lúc này phần được chiếu sáng của Mặt Trăng quay về phía Mặt Trời, phía hướng về Trái Đất bị tối. Pha mở đầu cho chu kì mới có tên là gì?\nTự kiểm tra: trăng tròn xuất hiện vào ngày rằm, không phải ngày 30."
+     "hint": "Đề hỏi gì? Tên pha Mặt Trăng khi ta không nhìn thấy trăng.\nDấu hiệu nhận biết: lúc này Mặt Trăng nằm giữa Trái Đất và Mặt Trời, nửa được chiếu sáng quay về phía Mặt Trời.\nCách nghĩ: nhớ lại thứ tự các pha trong một chu kì. Pha nào ứng với lúc ta hoàn toàn không thấy trăng?\nTự kiểm tra: trăng tròn xuất hiện vào ngày rằm, không phải ngày 30."
     },
     {
      "id": "t12-q12",
@@ -4852,7 +5037,7 @@
      ],
      "answer": 1,
      "recall": true,
-     "hint": "Đề hỏi gì? Số hành tinh quay quanh Mặt Trời.\nDấu hiệu nhận biết: mẹo nhớ \"Thuỷ – Kim – Đất – Hoả – Mộc – Thổ – Thiên – Hải\".\nCách nghĩ: con đếm số chữ trong câu mẹo, mỗi chữ là một hành tinh.\nTự kiểm tra: đếm lại một lần nữa trên ngón tay để chắc chắn không bỏ sót."
+     "hint": "Đề hỏi gì? Số hành tinh quay quanh Mặt Trời.\nDấu hiệu nhận biết: bài có câu mẹo nhớ tên các hành tinh, mỗi chữ ứng với một hành tinh.\nCách nghĩ: con đọc thầm câu mẹo và đếm số chữ.\nTự kiểm tra: đếm lại một lần nữa trên ngón tay để chắc chắn không bỏ sót."
     },
     {
      "id": "t12-q13",
@@ -4865,7 +5050,7 @@
      ],
      "answer": 3,
      "recall": true,
-     "hint": "Đề hỏi gì? Hành tinh đứng đầu khi xếp theo khoảng cách đến Mặt Trời.\nDấu hiệu nhận biết: thứ tự từ gần đến xa bắt đầu bằng mẹo \"Thuỷ – Kim – Đất…\".\nCách nghĩ: chữ đầu tiên trong câu mẹo là tên hành tinh nào?\nTự kiểm tra: Trái Đất là hành tinh thứ ba, không phải thứ nhất."
+     "hint": "Đề hỏi gì? Hành tinh đứng đầu khi xếp theo khoảng cách đến Mặt Trời.\nDấu hiệu nhận biết: bài có câu mẹo nhớ thứ tự tám hành tinh từ gần đến xa Mặt Trời.\nCách nghĩ: con đọc thầm câu mẹo: chữ đầu tiên ứng với hành tinh nào?\nTự kiểm tra: Trái Đất là hành tinh thứ ba, không phải thứ nhất."
     },
     {
      "id": "t12-q14",
@@ -4878,7 +5063,7 @@
      ],
      "answer": 0,
      "recall": true,
-     "hint": "Đề hỏi gì? Hành tinh có kích thước lớn nhất.\nDấu hiệu nhận biết: hành tinh này thuộc nhóm hành tinh khí khổng lồ ở vòng ngoài và là hành tinh đầu tiên của nhóm đó.\nCách nghĩ: con nhớ phần ghi nhớ: hành tinh lớn nhất và hành tinh nhỏ nhất.\nTự kiểm tra: Trái Đất thuộc nhóm hành tinh đất đá nhỏ ở vòng trong."
+     "hint": "Đề hỏi gì? Hành tinh có kích thước lớn nhất.\nDấu hiệu nhận biết: hành tinh này thuộc nhóm hành tinh khí khổng lồ ở vòng ngoài.\nCách nghĩ: con nhớ phần ghi nhớ: hành tinh lớn nhất và hành tinh nhỏ nhất.\nTự kiểm tra: Trái Đất thuộc nhóm hành tinh đất đá nhỏ ở vòng trong."
     },
     {
      "id": "t12-q15",
@@ -4891,7 +5076,7 @@
      ],
      "answer": 2,
      "recall": true,
-     "hint": "Đề hỏi gì? Vị trí của Trái Đất trong hệ Mặt Trời.\nDấu hiệu nhận biết: mẹo \"Thuỷ – Kim – Đất – Hoả…\".\nCách nghĩ: con đếm từ đầu câu mẹo đến chữ \"Đất\" là bao nhiêu chữ.\nTự kiểm tra: hành tinh thứ nhất là Sao Thuỷ."
+     "hint": "Đề hỏi gì? Vị trí của Trái Đất trong hệ Mặt Trời.\nDấu hiệu nhận biết: bài có câu mẹo nhớ thứ tự tám hành tinh từ gần đến xa Mặt Trời.\nCách nghĩ: con đọc thầm câu mẹo và đếm đến khi gặp Trái Đất.\nTự kiểm tra: hành tinh thứ nhất là Sao Thuỷ."
     },
     {
      "id": "t12-q16",
@@ -4979,7 +5164,7 @@
      ],
      "answer": 2,
      "recall": true,
-     "hint": "Đề hỏi gì? Định nghĩa Ngân Hà.\nDấu hiệu nhận biết: Ngân Hà là \"ngôi nhà lớn\" chứa cả hệ Mặt Trời của chúng ta.\nCách nghĩ: một hệ thống lớn hơn hệ Mặt Trời rất nhiều, gồm rất nhiều ngôi sao, được gọi là gì?\nTự kiểm tra: Ngân Hà có chữ \"Hà\" (sông) nhưng không phải con sông trên mặt đất."
+     "hint": "Đề hỏi gì? Định nghĩa Ngân Hà.\nDấu hiệu nhận biết: Ngân Hà là \"ngôi nhà lớn\" chứa cả hệ Mặt Trời của chúng ta.\nCách nghĩ: con xếp từ nhỏ đến lớn: hành tinh – hệ Mặt Trời – … Ngân Hà là hệ thống ở bậc nào, gồm những gì?\nTự kiểm tra: Ngân Hà có chữ \"Hà\" (sông) nhưng không phải con sông trên mặt đất."
     },
     {
      "id": "t12-q23",
@@ -5016,7 +5201,7 @@
       "Một hành tinh"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Sao Kim thuộc loại thiên thể nào.\nDấu hiệu nhận biết: Sao Kim nằm trong danh sách tám hành tinh quay quanh Mặt Trời.\nCách nghĩ: dù tên gọi có chữ \"sao\", điều quyết định loại thiên thể là nó quay quanh cái gì và có tự phát sáng không.\nTự kiểm tra: vệ tinh duy nhất của Trái Đất là Mặt Trăng."
+     "hint": "Đề hỏi gì? Sao Kim thuộc loại thiên thể nào.\nDấu hiệu nhận biết: Sao Kim không tự phát sáng; ta thấy nó sáng vì nó phản xạ ánh sáng Mặt Trời.\nCách nghĩ: dù tên gọi có chữ \"sao\", điều quyết định loại thiên thể là nó quay quanh cái gì và có tự phát sáng không.\nTự kiểm tra: tên gọi có chữ \"sao\" chưa chắc là ngôi sao – hãy xét nó quay quanh thiên thể nào."
     },
     {
      "id": "t12-q26",
@@ -5077,6 +5262,29 @@
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Số lần trăng tròn trong 3 tháng âm lịch.\nDấu hiệu nhận biết: chu kì các pha Mặt Trăng khoảng 29,5 ngày – mỗi tháng âm lịch có một ngày rằm.\nCách nghĩ: mỗi chu kì có mấy lần trăng tròn? Có 3 chu kì thì nhân lên thế nào? Chú ý: thông tin về trăng bán nguyệt chỉ để con khỏi nhầm.\nTự kiểm tra: lỗi hay gặp là lấy số lần trăng bán nguyệt mỗi tháng nhân với 3 – con kiểm tra lại mình có đang đếm đúng loại trăng không."
+    }
+   ],
+   "videos": [
+    {
+     "id": "5WoEWbYhRRc",
+     "title": "Bài 52: Chuyển động nhìn thấy của Mặt Trời, Thiên thể - KHTN 6 (Kết nối tri thức với CS) - OLM.VN",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "x0ggLr13ap4",
+     "title": "Khoa học tự nhiên lớp 6 - Kết nối tri thức - Bài 52: Chuyển động nhìn thấy của Mặt Trời - Thiên thể",
+     "channel": "Thầy Nguyễn Chí Sơn "
+    },
+    {
+     "id": "n1438BQIEdQ",
+     "title": "Bài 53: Mặt Trăng - Khoa học tự nhiên 6 (Kết nối tri thức với cuộc sống) - OLM.VN",
+     "channel": "Học trực tuyến OLM"
+    },
+    {
+     "id": "vLk4jMlzDnc",
+     "title": "Vì sao có NGÀY ĐÊM, TRĂNG TRÒN, NHẬT THỰC, NGUYỆT THỰC? | KHTN 6",
+     "channel": "BÀI HỌC THÚ VỊ",
+     "note": "Vì sao có trăng tròn, trăng khuyết"
     }
    ]
   }
