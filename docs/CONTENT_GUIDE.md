@@ -52,10 +52,19 @@
    - Có thể làm mẫu bằng **một ví dụ khác** với số/từ khác đề bài.
    - `node tools/validate.mjs` báo `LỘ ĐÁP ÁN` nếu gợi ý chứa nguyên văn đáp án đúng -> phải viết lại.
 4. **Tiếng Anh**: câu hỏi và đáp án bằng tiếng Anh; phần `hint` và `theory` giải thích bằng **tiếng Việt**, kèm nghĩa tiếng Việt của từ/câu chính. Dạng câu: chọn từ đúng, chọn nghĩa, hoàn thành câu, chọn câu trả lời phù hợp, tìm từ khác loại, sắp xếp từ (đưa câu đã sắp xếp làm đáp án)...
-5. **Tiếng Việt / Ngữ văn**: dạng câu: nhận biết từ loại (từ chỉ sự vật, hoạt động, đặc điểm...), kiểu câu, dấu câu, biện pháp tu từ (so sánh, nhân hoá...), chính tả (s/x, ch/tr, dấu hỏi/ngã...), từ đồng nghĩa/trái nghĩa, nghĩa của từ, đọc hiểu đoạn ngắn **tự viết** (không chép nguyên văn bài đọc trong sách).
+5. **Tiếng Việt / Ngữ văn**: dạng câu: nhận biết từ loại (từ chỉ sự vật, hoạt động, đặc điểm...), kiểu câu, dấu câu, biện pháp tu từ (so sánh, nhân hoá...), chính tả (s/x, ch/tr, dấu hỏi/ngã...), từ đồng nghĩa/trái nghĩa, nghĩa của từ, đọc hiểu văn bản **trong sách** (nhân vật, sự việc, chi tiết, ý nghĩa, câu/từ trích từ bài đọc).
+   Ngữ liệu lấy từ bài đọc và phần Luyện từ và câu / Thực hành tiếng Việt của bài đó; chỉ trích **câu, khổ thơ ngắn** (1–3 câu hoặc 2–4 dòng thơ), không chép lại cả bài đọc.
 6. **Toán**: số cụ thể, tính toán chính xác, có bài toán có lời văn ngắn. Ở bài toán có lời văn, **dạng bài mới là điều quan trọng, số không cần lớn**: lớp 3 nên dùng số nhỏ (≤ 20 đồ vật) để vẽ được hình minh hoạ (xem `docs/FIGURES.md`). Ký hiệu: dùng `×` và `:` (chia) theo cách viết ở Việt Nam, số thập phân dùng dấu phẩy (`2,5`).
 7. Văn bản thuần (không HTML, không markdown). Xuống dòng bằng `\n`.
 8. `id` bài: `t1`, `t2`... theo đề cương. `id` câu: `<id bài>-q<số>`, duy nhất trong cả file.
+
+## Ưu tiên nội dung sách giáo khoa
+
+Câu hỏi, đáp án và lý thuyết **ưu tiên lấy từ SGK** của bộ sách đang theo (Kết nối tri thức với cuộc sống, bộ dùng chung toàn quốc từ năm học 2026–2027 theo Quyết định 3588/QĐ-BGDĐT; Tiếng Anh Global Success):
+- Dùng đúng **văn bản, nhân vật, ví dụ, định nghĩa, thuật ngữ, số liệu và bài tập** trong bài học tương ứng của sách.
+- Chỉ **tự viết** câu ví dụ khi sách không có ngữ liệu phù hợp cho ý kiến thức đó; khoảng **2/3 số câu** mỗi bài nên gắn với nội dung sách.
+- Không có bản sách gốc thì đối chiếu qua trang giải SGK uy tín (loigiaihay.com, vietjack.com, hoc247.net...). Khi hai nguồn khác nhau, theo nguồn trích nguyên văn sách.
+- Video trong `videos` phải đúng bộ sách và đúng bài (bộ sách khác thường đánh số bài khác).
 
 ## Quy trình cho mỗi bộ (lớp × môn)
 

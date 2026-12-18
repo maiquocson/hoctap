@@ -331,7 +331,7 @@ Ghi chú chung:
    - Kiểu văn bản: thơ lục bát, lục bát biến thể; ca dao (vần, nhịp, số tiếng)
    - Thực hành tiếng Việt: **từ đồng âm, từ đa nghĩa**; **hoán dụ**; so sánh, nhân hoá; nghĩa của thành ngữ
    - Viết: tập làm thơ lục bát; đoạn văn ghi cảm xúc về bài thơ lục bát
-5. **t5 – Bài 5 Những nẻo đường xứ sở (kí, du kí)** — Cô Tô (Nguyễn Tuân); Hang Én (Hà My); Cửu Long Giang ta đi
+5. **t5 – Bài 5 Những nẻo đường xứ sở (kí, du kí)** — Cô Tô (Nguyễn Tuân); Hang Én (Hà My); Cửu Long Giang ta ơi
    - Kiểu văn bản: kí, du kí; người kể ngôi thứ nhất, yếu tố miêu tả và biểu cảm
    - Thực hành tiếng Việt: ẩn dụ, so sánh, nhân hoá; dấu ngoặc kép (đánh dấu từ dùng với nghĩa đặc biệt, lời dẫn); dấu gạch ngang
    - Viết: bài văn tả cảnh sinh hoạt
@@ -431,5 +431,5 @@ Ghi chú chung:
 Ghi chú độ tin cậy:
 - Mục lục Toán 3/4/5 và tên bài Tiếng Việt 3/4/5 lấy trực tiếp từ nguồn trên.
 - Toán 6 (Chương I–V, Bài 1–22) và Tiếng Anh 3, 6 (tên unit, mẫu câu, ngữ pháp, phát âm) theo mục lục SGK KNTT / Global Success đã biết; chưa có trang web đối chiếu riêng trong lần tra cứu này — nên kiểm tra lại với SGK.
-- Một số mẫu câu Tiếng Anh 5 (Unit 2, 4, 5, 9, 10) và văn bản "đọc kết nối chủ điểm" Ngữ văn 6 (Bắt nạt, Bức tranh của em gái tôi, Con chào mào, Cây tre Việt Nam, Cửu Long Giang ta đi) điền theo hiểu biết về SGK; nguồn web chỉ xác nhận một phần.
+- Một số mẫu câu Tiếng Anh 5 (Unit 2, 4, 5, 9, 10) và văn bản "đọc kết nối chủ điểm" Ngữ văn 6 (Bắt nạt, Bức tranh của em gái tôi, Con chào mào, Cây tre Việt Nam, Cửu Long Giang ta ơi) điền theo hiểu biết về SGK; nguồn web chỉ xác nhận một phần.
 - Tên bài 5 Tiếng Việt 5 trong PPCT ghi "Tiếng hát nảy mầm" (nhiều khả năng là "Tiếng hạt nảy mầm") — đối chiếu SGK khi nhập dữ liệu.
