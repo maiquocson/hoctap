@@ -15,6 +15,98 @@
   ],
   "grades": [
     {
+      "id": "lop1",
+      "name": "Lớp 1",
+      "student": "Khánh Minh",
+      "subjects": [
+        {
+          "id": "tiengviet",
+          "name": "Tiếng Việt",
+          "icon": "📖",
+          "semesters": [
+            {
+              "id": "hk1",
+              "name": "Học kỳ 1",
+              "file": "lop1/tiengviet_hk1.json"
+            },
+            {
+              "id": "hk2",
+              "name": "Học kỳ 2",
+              "file": "lop1/tiengviet_hk2.json"
+            }
+          ]
+        },
+        {
+          "id": "toan",
+          "name": "Toán",
+          "icon": "🔢",
+          "semesters": [
+            {
+              "id": "hk1",
+              "name": "Học kỳ 1",
+              "file": "lop1/toan_hk1.json"
+            },
+            {
+              "id": "hk2",
+              "name": "Học kỳ 2",
+              "file": "lop1/toan_hk2.json"
+            }
+          ]
+        },
+        {
+          "id": "tnxh",
+          "name": "Tự nhiên và Xã hội",
+          "icon": "🌱",
+          "semesters": [
+            {
+              "id": "hk1",
+              "name": "Học kỳ 1",
+              "file": "lop1/tnxh_hk1.json"
+            },
+            {
+              "id": "hk2",
+              "name": "Học kỳ 2",
+              "file": "lop1/tnxh_hk2.json"
+            }
+          ]
+        },
+        {
+          "id": "daoduc",
+          "name": "Đạo đức",
+          "icon": "🤝",
+          "semesters": [
+            {
+              "id": "hk1",
+              "name": "Học kỳ 1",
+              "file": "lop1/daoduc_hk1.json"
+            },
+            {
+              "id": "hk2",
+              "name": "Học kỳ 2",
+              "file": "lop1/daoduc_hk2.json"
+            }
+          ]
+        },
+        {
+          "id": "anh",
+          "name": "Tiếng Anh",
+          "icon": "🔤",
+          "semesters": [
+            {
+              "id": "hk1",
+              "name": "Học kỳ 1",
+              "file": "lop1/anh_hk1.json"
+            },
+            {
+              "id": "hk2",
+              "name": "Học kỳ 2",
+              "file": "lop1/anh_hk2.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "lop3",
       "name": "Lớp 3",
       "student": "Tuấn Minh",

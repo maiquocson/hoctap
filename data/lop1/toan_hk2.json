@@ -1,0 +1,3877 @@
+{
+ "title": "Toán lớp 1 – Học kỳ 2",
+ "lessons": [
+  {
+   "id": "t1",
+   "title": "Bài 21. Số có hai chữ số",
+   "theory": {
+    "intro": "Bài này giúp con đếm, đọc, viết các số có hai chữ số (từ 10 đến 99). Con biết mỗi số gồm mấy chục và mấy đơn vị, và làm quen với các số tròn chục.",
+    "sections": [
+     {
+      "heading": "1. Chục và đơn vị",
+      "content": "10 đơn vị là 1 chục.\nTrong sách, mỗi túi có 10 quả cà chua, mỗi cây có 10 quả. Đếm theo túi là đếm theo chục.\nSố có hai chữ số: chữ số bên trái chỉ số chục, chữ số bên phải chỉ số đơn vị.",
+      "examples": [
+       "1 túi 10 quả và 3 quả lẻ: có 13 quả.",
+       "37 gồm 3 chục và 7 đơn vị.",
+       "72 gồm 7 chục và 2 đơn vị."
+      ]
+     },
+     {
+      "heading": "2. Số tròn chục",
+      "content": "Số tròn chục có chữ số 0 ở hàng đơn vị: 10, 20, 30, 40, 50, 60, 70, 80, 90.\nĐọc: mười, hai mươi, ba mươi, bốn mươi, năm mươi, sáu mươi, bảy mươi, tám mươi, chín mươi.",
+      "examples": [
+       "5 chục là 50, đọc là năm mươi.",
+       "50 gồm 5 chục và 0 đơn vị."
+      ]
+     },
+     {
+      "heading": "3. Đọc số có hai chữ số",
+      "content": "Đọc số chục trước, rồi đọc số đơn vị.\nSố từ 11 đến 19 đọc là \"mười ...\": mười một, mười hai, ..., mười chín.\nTừ 21 trở đi: chữ số 1 ở hàng đơn vị đọc là \"mốt\", chữ số 5 đọc là \"lăm\", chữ số 4 có thể đọc là \"tư\".",
+      "examples": [
+       "15 đọc là mười lăm.",
+       "21 đọc là hai mươi mốt.",
+       "99 đọc là chín mươi chín.",
+       "45 đọc là bốn mươi lăm."
+      ]
+     },
+     {
+      "heading": "4. Viết số có hai chữ số",
+      "content": "Nghe đọc số, con viết chữ số hàng chục trước, rồi viết chữ số hàng đơn vị.\nVí dụ: \"sáu mươi tám\" -> 6 chục, 8 đơn vị -> viết 68.",
+      "examples": [
+       "\"Tám mươi tư\" viết là 84.",
+       "\"Chín mươi mốt\" viết là 91."
+      ]
+     },
+     {
+      "heading": "5. Số có một chữ số và số có hai chữ số",
+      "content": "Số có một chữ số: 0, 1, 2, ..., 9.\nSố có hai chữ số: từ 10 đến 99. Số có hai chữ số bé nhất là 10, lớn nhất là 99.",
+      "examples": [
+       "Trong các số 1, 30, 2, 50, 8: số có một chữ số là 1, 2, 8; số tròn chục là 30, 50."
+      ]
+     }
+    ],
+    "memorize": [
+     "10 đơn vị = 1 chục.",
+     "Số có hai chữ số: bên trái là chục, bên phải là đơn vị.",
+     "Số tròn chục: 10, 20, 30, 40, 50, 60, 70, 80, 90.",
+     "Đọc số chục trước, số đơn vị sau.",
+     "21 đọc \"hai mươi mốt\", 25 đọc \"hai mươi lăm\".",
+     "Số có hai chữ số bé nhất là 10, lớn nhất là 99."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t1-q1",
+     "q": "Có 1 túi 10 quả cà chua và 4 quả lẻ. Có tất cả bao nhiêu quả?",
+     "figure": {
+      "type": "groups",
+      "count": 1,
+      "each": 10,
+      "icon": "🍅",
+      "caption": "1 túi 10 quả, thêm 4 quả lẻ"
+     },
+     "options": [
+      "10",
+      "41",
+      "14",
+      "5"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đếm tất cả số quả cà chua.\nDấu hiệu nhận biết: 1 túi là 1 chục quả.\nCách nghĩ: 1 chục và mấy đơn vị? Viết chữ số chục trước, chữ số đơn vị sau.\nTự kiểm tra: đếm tiếp từ 10: 11, 12, ... thêm đủ số quả lẻ."
+    },
+    {
+     "id": "t1-q2",
+     "q": "Số 37 gồm:",
+     "options": [
+      "3 chục và 7 đơn vị",
+      "7 chục và 3 đơn vị",
+      "3 chục và 0 đơn vị",
+      "37 chục"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tách số thành chục và đơn vị.\nDấu hiệu nhận biết: chữ số bên trái chỉ chục, chữ số bên phải chỉ đơn vị.\nCách nghĩ: ví dụ 25 gồm 2 chục và 5 đơn vị. Con làm giống vậy với số trong đề.\nTự kiểm tra: ghép lại chục và đơn vị con chọn, phải ra đúng số trong đề."
+    },
+    {
+     "id": "t1-q3",
+     "q": "Số gồm 4 chục và 6 đơn vị là:",
+     "options": [
+      "64",
+      "40",
+      "10",
+      "46"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Viết số khi biết số chục và số đơn vị.\nDấu hiệu nhận biết: chục viết trước (bên trái), đơn vị viết sau.\nCách nghĩ: ví dụ 2 chục 3 đơn vị viết là 23.\nTự kiểm tra: đừng viết ngược chữ số chục và đơn vị."
+    },
+    {
+     "id": "t1-q4",
+     "q": "Số gồm 8 chục và 4 đơn vị là:",
+     "options": [
+      "48",
+      "84",
+      "804",
+      "12"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết số có hai chữ số.\nDấu hiệu nhận biết: có số chục và số đơn vị.\nCách nghĩ: chữ số chục đứng bên trái, chữ số đơn vị đứng bên phải. Ví dụ 5 chục 1 đơn vị là 51.\nTự kiểm tra: số con viết chỉ có hai chữ số."
+    },
+    {
+     "id": "t1-q5",
+     "q": "Số 50 gồm:",
+     "options": [
+      "0 chục và 5 đơn vị",
+      "5 chục và 0 đơn vị",
+      "5 chục và 5 đơn vị",
+      "50 chục"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tách số tròn chục thành chục và đơn vị.\nDấu hiệu nhận biết: chữ số 0 ở hàng đơn vị.\nCách nghĩ: chữ số bên trái là mấy chục? Chữ số bên phải là mấy đơn vị?\nTự kiểm tra: số tròn chục thì không có đơn vị lẻ."
+    },
+    {
+     "id": "t1-q6",
+     "q": "Số 91 gồm:",
+     "options": [
+      "1 chục và 9 đơn vị",
+      "9 chục và 0 đơn vị",
+      "91 đơn vị và 1 chục",
+      "9 chục và 1 đơn vị"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số chục và số đơn vị của số trong đề.\nDấu hiệu nhận biết: số có hai chữ số.\nCách nghĩ: nhìn chữ số bên trái -> số chục; chữ số bên phải -> số đơn vị.\nTự kiểm tra: ghép lại phải ra đúng số trong đề."
+    },
+    {
+     "id": "t1-q7",
+     "q": "5 chục là:",
+     "options": [
+      "50",
+      "5",
+      "15",
+      "55"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Viết số tròn chục.\nDấu hiệu nhận biết: chỉ có chục, không có đơn vị lẻ.\nCách nghĩ: 1 chục là 10, 2 chục là 20, 3 chục là 30... đếm tiếp theo chục.\nTự kiểm tra: số tròn chục có chữ số 0 ở bên phải."
+    },
+    {
+     "id": "t1-q8",
+     "q": "Số \"hai mươi\" viết là:",
+     "options": [
+      "2",
+      "12",
+      "20",
+      "200"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Viết số từ cách đọc.\nDấu hiệu nhận biết: \"mươi\" cho biết số chục; không đọc thêm đơn vị.\nCách nghĩ: \"hai mươi\" là mấy chục? Hàng đơn vị không có thì viết 0.\nTự kiểm tra: số con viết phải có hai chữ số."
+    },
+    {
+     "id": "t1-q9",
+     "q": "Số 60 đọc là:",
+     "options": [
+      "sáu",
+      "mười sáu",
+      "sáu không",
+      "sáu mươi"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đọc số tròn chục.\nDấu hiệu nhận biết: chữ số 0 ở hàng đơn vị.\nCách nghĩ: số tròn chục đọc như \"ba mươi\", \"bốn mươi\"... Con đọc số trong đề theo cách đó.\nTự kiểm tra: không đọc chữ số 0 thành \"không\"."
+    },
+    {
+     "id": "t1-q10",
+     "q": "Số 99 đọc là:",
+     "options": [
+      "chín chín",
+      "chín mươi chín",
+      "chín mươi",
+      "mười chín"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đọc số có hai chữ số.\nDấu hiệu nhận biết: đọc số chục trước, rồi số đơn vị.\nCách nghĩ: ví dụ 88 đọc là \"tám mươi tám\". Con đọc số trong đề giống vậy.\nTự kiểm tra: cách đọc phải có chữ \"mươi\" vì số chục lớn hơn 1."
+    },
+    {
+     "id": "t1-q11",
+     "q": "Số 15 đọc là:",
+     "options": [
+      "mười năm",
+      "một năm",
+      "mười lăm",
+      "năm mươi"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đọc số 15.\nDấu hiệu nhận biết: số từ 11 đến 19 bắt đầu bằng \"mười\".\nCách nghĩ: chữ số 5 đứng sau \"mười\" thì đọc là \"lăm\", không đọc là \"năm\".\nTự kiểm tra: \"năm mươi\" là số tròn chục, khác số trong đề."
+    },
+    {
+     "id": "t1-q12",
+     "q": "Số 21 đọc là:",
+     "options": [
+      "hai mươi mốt",
+      "hai mươi một",
+      "mười hai",
+      "hai một"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đọc số 21.\nDấu hiệu nhận biết: chữ số 1 ở hàng đơn vị, số chục từ 2 trở lên.\nCách nghĩ: từ 21 trở đi, chữ số 1 ở hàng đơn vị đọc là \"mốt\". Ví dụ 31 đọc là \"ba mươi mốt\".\nTự kiểm tra: \"mười hai\" là số có 1 chục, không phải số trong đề."
+    },
+    {
+     "id": "t1-q13",
+     "q": "Số 19 đọc là:",
+     "options": [
+      "chín mươi",
+      "một chín",
+      "mười chín",
+      "chín mươi mốt"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đọc số 19.\nDấu hiệu nhận biết: số có 1 chục đọc bắt đầu bằng \"mười\".\nCách nghĩ: \"mười\" rồi đọc tiếp chữ số đơn vị.\nTự kiểm tra: đừng đảo thứ tự, chục đọc trước."
+    },
+    {
+     "id": "t1-q14",
+     "q": "Số \"bốn mươi lăm\" viết là:",
+     "options": [
+      "45",
+      "54",
+      "405",
+      "40"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Viết số từ cách đọc.\nDấu hiệu nhận biết: \"bốn mươi\" là số chục, \"lăm\" là số đơn vị.\nCách nghĩ: \"lăm\" chính là năm đơn vị. Viết chữ số chục rồi chữ số đơn vị.\nTự kiểm tra: số có hai chữ số, chục bên trái."
+    },
+    {
+     "id": "t1-q15",
+     "q": "Số \"tám mươi tư\" viết là:",
+     "options": [
+      "48",
+      "80",
+      "804",
+      "84"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Viết số từ cách đọc.\nDấu hiệu nhận biết: \"tư\" ở cuối là chữ số 4 ở hàng đơn vị.\nCách nghĩ: \"tám mươi\" -> chữ số chục là mấy? Sau đó viết chữ số đơn vị.\nTự kiểm tra: đọc lại số con viết xem có giống đề không."
+    },
+    {
+     "id": "t1-q16",
+     "q": "Số \"bảy mươi hai\" viết là:",
+     "options": [
+      "27",
+      "72",
+      "702",
+      "70"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết số từ cách đọc.\nDấu hiệu nhận biết: \"mươi\" đứng sau số chục.\nCách nghĩ: số chục là mấy? Số đơn vị là mấy? Ghép chục trước, đơn vị sau.\nTự kiểm tra: số con viết chỉ có hai chữ số."
+    },
+    {
+     "id": "t1-q17",
+     "q": "Số \"sáu mươi mốt\" viết là:",
+     "options": [
+      "16",
+      "61",
+      "60",
+      "601"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết số từ cách đọc.\nDấu hiệu nhận biết: \"mốt\" là 1 đơn vị.\nCách nghĩ: ví dụ \"hai mươi mốt\" viết là 21. Con làm tương tự.\nTự kiểm tra: chữ số chục phải đứng bên trái."
+    },
+    {
+     "id": "t1-q18",
+     "q": "Trong các số 1, 30, 2, 50, 8, có mấy số tròn chục?",
+     "options": [
+      "3 số",
+      "5 số",
+      "1 số",
+      "2 số"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đếm các số tròn chục.\nDấu hiệu nhận biết: số tròn chục có hai chữ số, chữ số bên phải là 0.\nCách nghĩ: xem lần lượt từng số, số nào có chữ số 0 ở cuối?\nTự kiểm tra: số có một chữ số thì không phải số tròn chục."
+    },
+    {
+     "id": "t1-q19",
+     "q": "Trong các số 1, 30, 2, 50, 8, có mấy số có một chữ số?",
+     "options": [
+      "3 số",
+      "2 số",
+      "5 số",
+      "4 số"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm số có một chữ số.\nDấu hiệu nhận biết: số có một chữ số là từ 0 đến 9.\nCách nghĩ: số nào chỉ viết bằng một chữ số? Đếm chúng.\nTự kiểm tra: số tròn chục có hai chữ số, không tính."
+    },
+    {
+     "id": "t1-q20",
+     "q": "Số có hai chữ số bé nhất là:",
+     "options": [
+      "11",
+      "9",
+      "10",
+      "1"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số có hai chữ số nhỏ nhất.\nDấu hiệu nhận biết: số có hai chữ số bắt đầu ngay sau số có một chữ số lớn nhất.\nCách nghĩ: số có một chữ số lớn nhất là mấy? Số liền sau nó là số nào?\nTự kiểm tra: số con chọn phải có hai chữ số."
+    },
+    {
+     "id": "t1-q21",
+     "q": "Số có hai chữ số lớn nhất là:",
+     "options": [
+      "90",
+      "100",
+      "98",
+      "99"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm số có hai chữ số lớn nhất.\nDấu hiệu nhận biết: cả chữ số chục và đơn vị phải lớn nhất có thể.\nCách nghĩ: chữ số lớn nhất là mấy? Đặt nó vào cả hàng chục và hàng đơn vị.\nTự kiểm tra: số con chọn không được có ba chữ số."
+    },
+    {
+     "id": "t1-q22",
+     "q": "Trên bàn có 1 chục viên kẹo và 5 viên kẹo lẻ. Có tất cả bao nhiêu viên kẹo?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "🍬",
+        "items": [
+         {
+          "icon": "🍬",
+          "count": 10
+         }
+        ],
+        "caption": "1 chục viên kẹo"
+       },
+       {
+        "who": "🍬",
+        "items": [
+         {
+          "icon": "🍬",
+          "count": 5
+         }
+        ],
+        "caption": "kẹo lẻ"
+       },
+       {
+        "who": "🍬",
+        "items": [
+         {
+          "icon": "🍬",
+          "count": "?"
+         }
+        ],
+        "caption": "Tất cả mấy viên?"
+       }
+      ]
+     },
+     "options": [
+      "6",
+      "15",
+      "51",
+      "10"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tổng số viên kẹo.\nDấu hiệu nhận biết: 1 chục là 10 viên.\nCách nghĩ: 1 chục và mấy đơn vị? Viết thành số có hai chữ số.\nTự kiểm tra: đếm tiếp từ 10 thêm số kẹo lẻ."
+    },
+    {
+     "id": "t1-q23",
+     "q": "Mỗi cây có 10 quả. Có 3 cây. Có tất cả bao nhiêu quả?",
+     "figure": {
+      "type": "groups",
+      "count": 3,
+      "each": 10,
+      "icon": "🍊",
+      "caption": "3 cây, mỗi cây 10 quả"
+     },
+     "options": [
+      "13",
+      "3",
+      "30",
+      "10"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số quả trên tất cả các cây.\nDấu hiệu nhận biết: mỗi cây là 1 chục quả.\nCách nghĩ: có mấy cây thì có mấy chục quả. Đếm theo chục: 10, 20, ...\nTự kiểm tra: kết quả là số tròn chục."
+    },
+    {
+     "id": "t1-q24",
+     "q": "Mỗi túi có 10 quả cà chua. Có 7 túi. Có bao nhiêu quả cà chua?",
+     "options": [
+      "70",
+      "17",
+      "7",
+      "77"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số quả cà chua trong các túi.\nDấu hiệu nhận biết: 1 túi = 1 chục quả.\nCách nghĩ: mấy túi là mấy chục quả? Viết số tròn chục đó.\nTự kiểm tra: số con chọn có chữ số 0 ở hàng đơn vị."
+    },
+    {
+     "id": "t1-q25",
+     "q": "Số liền sau của 39 là:",
+     "options": [
+      "38",
+      "30",
+      "40",
+      "310"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số đứng ngay sau 39 khi đếm.\nDấu hiệu nhận biết: \"liền sau\" là thêm 1.\nCách nghĩ: đếm tiếp sau 39. Khi đủ 10 đơn vị thì thành thêm 1 chục.\nTự kiểm tra: số liền sau phải lớn hơn số trong đề."
+    },
+    {
+     "id": "t1-q26",
+     "q": "Số liền trước của 60 là:",
+     "options": [
+      "59",
+      "61",
+      "50",
+      "69"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số đứng ngay trước 60 khi đếm.\nDấu hiệu nhận biết: \"liền trước\" là bớt 1.\nCách nghĩ: đếm lùi từ 60 một bước.\nTự kiểm tra: số liền trước phải bé hơn số trong đề."
+    },
+    {
+     "id": "t1-q27",
+     "q": "Số 46 gồm 4 chục và mấy đơn vị?",
+     "options": [
+      "4 đơn vị",
+      "0 đơn vị",
+      "46 đơn vị",
+      "6 đơn vị"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số đơn vị của 46.\nDấu hiệu nhận biết: chữ số bên phải chỉ đơn vị.\nCách nghĩ: nhìn chữ số ở bên phải của số.\nTự kiểm tra: số chục đã cho rồi, con chỉ cần tìm phần còn lại."
+    },
+    {
+     "id": "t1-q28",
+     "q": "Trên bàn có 15 viên kẹo, 4 hộp quà và 5 bông hoa. Có bao nhiêu hộp quà?",
+     "options": [
+      "15",
+      "4",
+      "5",
+      "24"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số hộp quà trên bàn.\nDấu hiệu nhận biết: đề cho nhiều loại đồ vật.\nCách nghĩ: đọc kĩ đề, tìm con số đứng trước chữ \"hộp quà\".\nTự kiểm tra: không cộng các đồ vật khác vào."
+    },
+    {
+     "id": "t1-q29",
+     "q": "Số nào là số tròn chục?",
+     "options": [
+      "18",
+      "80",
+      "81",
+      "8"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm số tròn chục.\nDấu hiệu nhận biết: số tròn chục có hai chữ số, đơn vị là 0.\nCách nghĩ: xem chữ số bên phải của từng số.\nTự kiểm tra: số có một chữ số không phải số tròn chục."
+    },
+    {
+     "id": "t1-q30",
+     "q": "Số nào có 2 chữ số giống nhau?",
+     "options": [
+      "50",
+      "15",
+      "51",
+      "55"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số có chữ số chục và chữ số đơn vị giống nhau.\nDấu hiệu nhận biết: so chữ số bên trái với chữ số bên phải.\nCách nghĩ: ví dụ 33 có hai chữ số giống nhau.\nTự kiểm tra: số tròn chục có chữ số 0 ở cuối nên không giống."
+    },
+    {
+     "id": "t1-q31",
+     "q": "Bạn chim cánh cụt mang số 30. Số đó đọc là:",
+     "options": [
+      "ba mươi",
+      "mười ba",
+      "ba",
+      "ba không"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đọc số tròn chục.\nDấu hiệu nhận biết: chữ số 0 ở hàng đơn vị.\nCách nghĩ: ví dụ 40 đọc là \"bốn mươi\".\nTự kiểm tra: \"mười ...\" là số có 1 chục."
+    },
+    {
+     "id": "t1-q32",
+     "q": "Số gồm 2 chục và 0 đơn vị là:",
+     "options": [
+      "2",
+      "02",
+      "20",
+      "22"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Viết số khi biết chục và đơn vị.\nDấu hiệu nhận biết: 0 đơn vị -> chữ số bên phải là 0.\nCách nghĩ: viết chữ số chục trước, rồi chữ số 0.\nTự kiểm tra: số tròn chục có hai chữ số."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Bài 22–24. So sánh số có hai chữ số. Bảng các số từ 1 đến 100",
+   "theory": {
+    "intro": "Bài này giúp con so sánh hai số có hai chữ số, tìm số lớn nhất, bé nhất, sắp xếp số theo thứ tự và làm quen với bảng các số từ 1 đến 100.",
+    "sections": [
+     {
+      "heading": "1. So sánh hai số có hai chữ số",
+      "content": "Bước 1: so sánh chữ số hàng chục. Số nào có chữ số chục lớn hơn thì số đó lớn hơn.\nBước 2: nếu chữ số chục bằng nhau thì so sánh chữ số hàng đơn vị.\nDấu: > (lớn hơn), < (bé hơn), = (bằng nhau). Miệng dấu luôn mở về phía số lớn hơn.",
+      "examples": [
+       "24 > 19 vì 2 chục lớn hơn 1 chục.",
+       "35 < 37 vì cùng 3 chục, 5 đơn vị bé hơn 7 đơn vị.",
+       "68 = 68.",
+       "90 > 89."
+      ]
+     },
+     {
+      "heading": "2. Số lớn nhất, số bé nhất. Sắp xếp thứ tự",
+      "content": "Muốn tìm số lớn nhất (bé nhất), con so sánh lần lượt từng cặp số.\nSắp xếp từ bé đến lớn: viết số bé nhất trước, số lớn nhất cuối cùng.",
+      "examples": [
+       "Trong các số 31, 35, 40: số bé nhất là 31, số lớn nhất là 40.",
+       "Các xe mang số 47, 74, 70 xếp từ bé đến lớn: 47, 70, 74."
+      ]
+     },
+     {
+      "heading": "3. So sánh trong bài toán",
+      "content": "Trong sách: lớp 1A có 33 bạn, lớp 1B có 30 bạn, lớp 1C có 35 bạn.\nSo sánh các số: 30 < 33 < 35.\nLớp đông nhất là lớp có số lớn nhất, lớp ít bạn nhất là lớp có số bé nhất.",
+      "examples": [
+       "1A có nhiều bạn hơn 1B vì 33 > 30.",
+       "Lớp 1C có nhiều bạn nhất."
+      ]
+     },
+     {
+      "heading": "4. Bảng các số từ 1 đến 100",
+      "content": "Bảng có 10 hàng, mỗi hàng 10 số. Đi sang phải một ô: số thêm 1. Đi xuống một ô: số thêm 10.\n100 đọc là \"một trăm\", là số liền sau của 99.\nCác số có hai chữ số giống nhau: 11, 22, 33, 44, 55, 66, 77, 88, 99.",
+      "examples": [
+       "Ô bên phải số 45 là 46.",
+       "Ô bên dưới số 45 là 55."
+      ]
+     }
+    ],
+    "memorize": [
+     "So sánh chữ số chục trước, chục bằng nhau mới so sánh đơn vị.",
+     "Dấu > đọc là \"lớn hơn\", dấu < đọc là \"bé hơn\".",
+     "Miệng dấu mở về phía số lớn hơn.",
+     "Trong bảng số: sang phải thêm 1, xuống dưới thêm 10.",
+     "100 đọc là \"một trăm\".",
+     "Số có hai chữ số lớn nhất là 99."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t2-q1",
+     "q": "Điền dấu: 24 ... 19",
+     "options": [
+      "<",
+      "=",
+      ">",
+      "+"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? So sánh hai số để chọn dấu.\nDấu hiệu nhận biết: hai số có chữ số chục khác nhau.\nCách nghĩ: so sánh chữ số chục của hai số. Số nào nhiều chục hơn thì lớn hơn.\nTự kiểm tra: miệng dấu phải mở về phía số lớn hơn."
+    },
+    {
+     "id": "t2-q2",
+     "q": "Điền dấu: 35 ... 37",
+     "options": [
+      "<",
+      ">",
+      "=",
+      "-"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh 35 và 37.\nDấu hiệu nhận biết: hai số cùng chữ số chục.\nCách nghĩ: chục bằng nhau thì so sánh chữ số đơn vị.\nTự kiểm tra: đọc lại cả câu \"35 ... 37\" xem có đúng không."
+    },
+    {
+     "id": "t2-q3",
+     "q": "Điền dấu: 68 ... 68",
+     "options": [
+      ">",
+      "<",
+      "+",
+      "="
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? So sánh hai số.\nDấu hiệu nhận biết: nhìn kĩ cả chữ số chục và đơn vị của hai số.\nCách nghĩ: chục có giống nhau không? Đơn vị có giống nhau không?\nTự kiểm tra: dấu + không dùng để so sánh."
+    },
+    {
+     "id": "t2-q4",
+     "q": "Điền dấu: 56 ... 65",
+     "options": [
+      ">",
+      "<",
+      "=",
+      "-"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? So sánh 56 và 65.\nDấu hiệu nhận biết: hai số dùng cùng hai chữ số nhưng đổi chỗ.\nCách nghĩ: số nào có chữ số chục lớn hơn?\nTự kiểm tra: đừng nhìn chữ số đơn vị trước."
+    },
+    {
+     "id": "t2-q5",
+     "q": "Điền dấu: 90 ... 89",
+     "options": [
+      "<",
+      ">",
+      "=",
+      "+"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? So sánh 90 và 89.\nDấu hiệu nhận biết: chữ số chục khác nhau.\nCách nghĩ: 9 chục so với 8 chục, bên nào nhiều hơn? Chữ số đơn vị lúc này không cần xét.\nTự kiểm tra: đếm: 89 rồi mới đến số nào?"
+    },
+    {
+     "id": "t2-q6",
+     "q": "Điền dấu: 71 ... 81",
+     "options": [
+      ">",
+      "=",
+      "-",
+      "<"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? So sánh 71 và 81.\nDấu hiệu nhận biết: chữ số đơn vị giống nhau, chục khác nhau.\nCách nghĩ: so sánh 7 chục và 8 chục.\nTự kiểm tra: miệng dấu mở về phía số lớn hơn."
+    },
+    {
+     "id": "t2-q7",
+     "q": "Số nào lớn hơn: 47 hay 74?",
+     "options": [
+      "74",
+      "47",
+      "Hai số bằng nhau",
+      "Không so sánh được"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số lớn hơn trong hai số.\nDấu hiệu nhận biết: hai số đổi chỗ chữ số cho nhau.\nCách nghĩ: xem chữ số hàng chục của từng số.\nTự kiểm tra: số nhiều chục hơn thì lớn hơn."
+    },
+    {
+     "id": "t2-q8",
+     "q": "Số nào bé hơn: 52 hay 25?",
+     "options": [
+      "52",
+      "Hai số bằng nhau",
+      "25",
+      "Không so sánh được"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số bé hơn trong hai số.\nDấu hiệu nhận biết: so chữ số hàng chục.\nCách nghĩ: số nào có ít chục hơn?\nTự kiểm tra: đếm từ 1 lên, gặp số nào trước thì số đó bé hơn."
+    },
+    {
+     "id": "t2-q9",
+     "q": "Trong các số 31, 35, 40, số lớn nhất là:",
+     "options": [
+      "35",
+      "31",
+      "30",
+      "40"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số lớn nhất trong ba số.\nDấu hiệu nhận biết: so sánh chữ số chục trước.\nCách nghĩ: số nào có chữ số chục lớn nhất? Nếu nhiều số cùng chục thì xét đơn vị.\nTự kiểm tra: số con chọn phải có trong đề."
+    },
+    {
+     "id": "t2-q10",
+     "q": "Trong các số 31, 35, 40, số bé nhất là:",
+     "options": [
+      "35",
+      "31",
+      "40",
+      "13"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số bé nhất trong ba số.\nDấu hiệu nhận biết: có hai số cùng chữ số chục.\nCách nghĩ: tìm những số có chữ số chục bé nhất, rồi so đơn vị của chúng.\nTự kiểm tra: số con chọn phải có trong đề."
+    },
+    {
+     "id": "t2-q11",
+     "q": "Ba xe mang số 80, 30, 90. Xếp theo thứ tự từ bé đến lớn là:",
+     "options": [
+      "90, 80, 30",
+      "80, 30, 90",
+      "30, 80, 90",
+      "30, 90, 80"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Xếp ba số từ bé đến lớn.\nDấu hiệu nhận biết: \"từ bé đến lớn\" -> số bé nhất đứng đầu.\nCách nghĩ: tìm số bé nhất viết trước, rồi số tiếp theo, số lớn nhất viết cuối.\nTự kiểm tra: mỗi số đứng sau phải lớn hơn số đứng trước."
+    },
+    {
+     "id": "t2-q12",
+     "q": "Ba xe mang số 47, 74, 70. Xếp theo thứ tự từ bé đến lớn là:",
+     "options": [
+      "47, 70, 74",
+      "47, 74, 70",
+      "74, 70, 47",
+      "70, 47, 74"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Xếp ba số từ bé đến lớn.\nDấu hiệu nhận biết: có hai số cùng 7 chục.\nCách nghĩ: số có ít chục nhất đứng đầu. Hai số cùng chục thì so chữ số đơn vị.\nTự kiểm tra: đọc lại dãy, số sau phải lớn hơn số trước."
+    },
+    {
+     "id": "t2-q13",
+     "q": "Lớp 1A có 33 bạn, lớp 1B có 30 bạn. Lớp nào có nhiều bạn hơn?",
+     "options": [
+      "Lớp 1B",
+      "Hai lớp bằng nhau",
+      "Lớp 1A",
+      "Không biết được"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lớp có nhiều học sinh hơn.\nDấu hiệu nhận biết: \"nhiều hơn\" -> tìm số lớn hơn.\nCách nghĩ: so sánh 33 và 30: cùng chục, so đơn vị.\nTự kiểm tra: lớp nhiều bạn hơn ứng với số lớn hơn."
+    },
+    {
+     "id": "t2-q14",
+     "q": "Lớp 1A có 33 bạn, lớp 1B có 30 bạn, lớp 1C có 35 bạn. Lớp nào có nhiều bạn nhất?",
+     "options": [
+      "Lớp 1C",
+      "Lớp 1A",
+      "Lớp 1B",
+      "Ba lớp bằng nhau"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lớp đông nhất.\nDấu hiệu nhận biết: \"nhiều nhất\" -> tìm số lớn nhất.\nCách nghĩ: ba số cùng 3 chục, con so sánh chữ số đơn vị.\nTự kiểm tra: số của lớp con chọn phải lớn hơn hai số kia."
+    },
+    {
+     "id": "t2-q15",
+     "q": "Lớp 1A có 33 bạn, lớp 1B có 30 bạn, lớp 1C có 35 bạn. Lớp nào có ít bạn nhất?",
+     "options": [
+      "Lớp 1A",
+      "Lớp 1C",
+      "Ba lớp bằng nhau",
+      "Lớp 1B"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lớp ít bạn nhất.\nDấu hiệu nhận biết: \"ít nhất\" -> tìm số bé nhất.\nCách nghĩ: so sánh chữ số đơn vị của ba số.\nTự kiểm tra: số của lớp con chọn phải bé hơn hai số kia."
+    },
+    {
+     "id": "t2-q16",
+     "q": "Số liền sau của 99 là:",
+     "options": [
+      "98",
+      "100",
+      "90",
+      "99"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số đứng ngay sau 99.\nDấu hiệu nhận biết: 99 là ô cuối của hàng thứ chín trong bảng số.\nCách nghĩ: thêm 1 vào số lớn nhất có hai chữ số. Khi đếm đủ 10 chục thì ta được một số mới.\nTự kiểm tra: số liền sau phải lớn hơn 99."
+    },
+    {
+     "id": "t2-q17",
+     "q": "Trong bảng các số từ 1 đến 100, số ở ngay bên phải số 45 là:",
+     "options": [
+      "44",
+      "46",
+      "55",
+      "35"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ô bên phải số 45.\nDấu hiệu nhận biết: đi sang phải một ô thì số thêm 1.\nCách nghĩ: số liền sau của 45 là số nào?\nTự kiểm tra: đi xuống mới thêm 10, đây là đi sang phải."
+    },
+    {
+     "id": "t2-q18",
+     "q": "Trong bảng các số từ 1 đến 100, số ở ngay bên dưới số 45 là:",
+     "options": [
+      "46",
+      "44",
+      "35",
+      "55"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ô bên dưới số 45.\nDấu hiệu nhận biết: đi xuống một ô thì số thêm 1 chục.\nCách nghĩ: giữ nguyên chữ số đơn vị, chữ số chục thêm 1.\nTự kiểm tra: số bên dưới luôn lớn hơn số bên trên."
+    },
+    {
+     "id": "t2-q19",
+     "q": "Số nào có hai chữ số giống nhau?",
+     "options": [
+      "77",
+      "70",
+      "17",
+      "71"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số có chữ số chục giống chữ số đơn vị.\nDấu hiệu nhận biết: trong bảng, các số này nằm trên đường chéo.\nCách nghĩ: so chữ số bên trái và bên phải của từng số.\nTự kiểm tra: ví dụ 22 có hai chữ số giống nhau."
+    },
+    {
+     "id": "t2-q20",
+     "q": "Các số tròn chục bé hơn 100 có mấy số?",
+     "options": [
+      "10 số",
+      "100 số",
+      "9 số",
+      "8 số"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đếm các số tròn chục bé hơn 100.\nDấu hiệu nhận biết: số tròn chục: 10, 20, 30, ...\nCách nghĩ: viết lần lượt các số tròn chục từ 10, dừng trước 100, rồi đếm.\nTự kiểm tra: 100 không bé hơn 100 nên không tính."
+    },
+    {
+     "id": "t2-q21",
+     "q": "Số \"một trăm\" viết là:",
+     "options": [
+      "10",
+      "99",
+      "90",
+      "100"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Viết số \"một trăm\".\nDấu hiệu nhận biết: đây là số liền sau của 99.\nCách nghĩ: con đếm tiếp: chín mươi tám, chín mươi chín, rồi đến số nào? Số đó gồm 10 chục.\nTự kiểm tra: số này lớn hơn mọi số có hai chữ số."
+    },
+    {
+     "id": "t2-q22",
+     "q": "Hình A có 20 ô vuông, hình B có 6 ô, hình C có 19 ô, hình D có 11 ô. Hình nào có ít ô vuông nhất?",
+     "options": [
+      "Hình A",
+      "Hình B",
+      "Hình C",
+      "Hình D"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hình có ít ô vuông nhất.\nDấu hiệu nhận biết: \"ít nhất\" -> tìm số bé nhất.\nCách nghĩ: số có một chữ số luôn bé hơn số có hai chữ số.\nTự kiểm tra: số ô của hình con chọn phải bé hơn ba hình kia."
+    },
+    {
+     "id": "t2-q23",
+     "q": "Hình A có 20 ô vuông, hình B có 6 ô, hình C có 19 ô, hình D có 11 ô. Hình nào có 19 ô vuông?",
+     "options": [
+      "Hình A",
+      "Hình B",
+      "Hình C",
+      "Hình D"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hình có đúng 19 ô vuông.\nDấu hiệu nhận biết: đọc kĩ số ô của từng hình.\nCách nghĩ: dò từng hình, so số ô với 19.\nTự kiểm tra: 19 và 20 rất gần nhau, con đọc kĩ."
+    },
+    {
+     "id": "t2-q24",
+     "q": "Câu nào đúng?",
+     "options": [
+      "45 < 54",
+      "45 > 54",
+      "45 = 54",
+      "54 < 45"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chọn câu so sánh đúng.\nDấu hiệu nhận biết: hai số đổi chỗ chữ số.\nCách nghĩ: số nào có chữ số chục lớn hơn thì lớn hơn. Rồi xem dấu có mở về phía số đó không.\nTự kiểm tra: đọc thành lời \"... bé hơn ...\" xem có đúng không."
+    },
+    {
+     "id": "t2-q25",
+     "q": "Câu nào sai?",
+     "options": [
+      "60 > 59",
+      "59 < 60",
+      "60 < 59",
+      "60 = 60"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm câu so sánh sai.\nDấu hiệu nhận biết: 59 và 60 là hai số liền nhau.\nCách nghĩ: số nào đứng sau khi đếm thì lớn hơn. Kiểm tra từng câu.\nTự kiểm tra: câu sai là câu đọc lên thấy không đúng."
+    },
+    {
+     "id": "t2-q26",
+     "q": "Số lớn nhất trong các số 89, 98, 90, 80 là:",
+     "options": [
+      "98",
+      "90",
+      "89",
+      "80"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số lớn nhất.\nDấu hiệu nhận biết: nhiều số cùng có 8 chục hoặc 9 chục.\nCách nghĩ: tìm các số có chữ số chục lớn nhất, rồi so chữ số đơn vị.\nTự kiểm tra: số con chọn phải lớn hơn tất cả số còn lại."
+    },
+    {
+     "id": "t2-q27",
+     "q": "Số bé nhất trong các số 12, 21, 11, 20 là:",
+     "options": [
+      "12",
+      "20",
+      "21",
+      "11"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số bé nhất.\nDấu hiệu nhận biết: có hai số 1 chục, hai số 2 chục.\nCách nghĩ: chọn các số có 1 chục, rồi so chữ số đơn vị.\nTự kiểm tra: đếm từ 10 lên, số nào gặp trước?"
+    },
+    {
+     "id": "t2-q28",
+     "q": "Sắp xếp các số 48, 25, 42, 74 theo thứ tự từ bé đến lớn:",
+     "options": [
+      "25, 48, 42, 74",
+      "25, 42, 48, 74",
+      "74, 48, 42, 25",
+      "42, 25, 48, 74"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Xếp bốn số từ bé đến lớn.\nDấu hiệu nhận biết: có hai số cùng 4 chục.\nCách nghĩ: so sánh chữ số chục để biết số bé nhất, lớn nhất. Hai số cùng chục thì so đơn vị.\nTự kiểm tra: mỗi số sau phải lớn hơn số trước."
+    },
+    {
+     "id": "t2-q29",
+     "q": "Dùng hai thẻ số 3 và 7, ghép được số có hai chữ số lớn nhất là:",
+     "options": [
+      "37",
+      "73",
+      "10",
+      "77"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ghép hai thẻ thành số lớn nhất.\nDấu hiệu nhận biết: mỗi thẻ dùng một lần.\nCách nghĩ: muốn số lớn nhất, đặt thẻ lớn hơn vào hàng chục.\nTự kiểm tra: số ghép phải dùng đúng hai thẻ 3 và 7."
+    },
+    {
+     "id": "t2-q30",
+     "q": "Dùng hai thẻ số 8 và 3, ghép được số có hai chữ số bé nhất là:",
+     "options": [
+      "83",
+      "11",
+      "33",
+      "38"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ghép hai thẻ thành số bé nhất.\nDấu hiệu nhận biết: mỗi thẻ dùng một lần.\nCách nghĩ: muốn số bé nhất, đặt thẻ bé hơn vào hàng chục.\nTự kiểm tra: số ghép phải dùng đúng hai thẻ trong đề."
+    },
+    {
+     "id": "t2-q31",
+     "q": "Số liền trước của 100 là:",
+     "options": [
+      "99",
+      "98",
+      "90",
+      "10"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số đứng ngay trước 100.\nDấu hiệu nhận biết: \"liền trước\" -> bớt 1.\nCách nghĩ: trong bảng số, 100 là ô cuối cùng. Ô ngay trước nó là số nào?\nTự kiểm tra: số đó phải là số có hai chữ số."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Bài 25–28. Độ dài và đo độ dài",
+   "theory": {
+    "intro": "Bài này giúp con so sánh dài hơn – ngắn hơn, cao hơn – thấp hơn, đo độ dài bằng gang tay, sải tay, bước chân và bằng thước có vạch xăng-ti-mét.",
+    "sections": [
+     {
+      "heading": "1. Dài hơn, ngắn hơn",
+      "content": "Đặt hai vật thẳng hàng ở một đầu. Vật nào thò ra dài hơn ở đầu kia thì vật đó dài hơn, vật kia ngắn hơn.\nVới ba, bốn vật: so sánh từng cặp để tìm vật dài nhất, ngắn nhất.",
+      "examples": [
+       "Chiếc thước dài hơn chiếc bút chì.",
+       "Con sâu C ngắn hơn con sâu A."
+      ]
+     },
+     {
+      "heading": "2. Cao hơn, thấp hơn",
+      "content": "Đứng trên cùng một mặt đất, ai (cái gì) có đỉnh lên cao hơn thì cao hơn.\nTrong sách: hươu cao cổ cao hơn ngựa; trong nhóm bạn, Nam cao nhất, Mi thấp nhất.",
+      "examples": [
+       "Hươu cao cổ cao hơn ngựa.",
+       "Ngựa thấp hơn hươu cao cổ."
+      ]
+     },
+     {
+      "heading": "3. Đo bằng gang tay, sải tay, bước chân",
+      "content": "Gang tay: khoảng cách từ đầu ngón cái đến đầu ngón giữa khi xoè bàn tay.\nSải tay: dang thẳng hai tay, từ đầu ngón tay này đến đầu ngón tay kia.\nBước chân: một bước đi.\nVật nhỏ (mặt bàn) đo bằng gang tay; vật dài (bảng lớp) đo bằng sải tay; quãng đường, bức tường đo bằng bước chân.",
+      "examples": [
+       "Bảng lớp dài khoảng 3 sải tay.",
+       "Mặt bàn học dài khoảng 6 gang tay.",
+       "Gang tay của em dài khoảng 5 cm."
+      ]
+     },
+     {
+      "heading": "4. Xăng-ti-mét (cm)",
+      "content": "Xăng-ti-mét là đơn vị đo độ dài, viết tắt là cm.\nCách đo: đặt thước dọc theo vật, vạch 0 của thước ngang với một đầu của vật. Đầu kia của vật chỉ vào vạch số nào thì vật dài bấy nhiêu xăng-ti-mét.",
+      "examples": [
+       "Băng giấy đỏ dài 6 cm, băng giấy vàng dài 4 cm, băng giấy xanh dài 8 cm.",
+       "Bàn chải đánh răng dài 7 cm."
+      ]
+     },
+     {
+      "heading": "5. So sánh độ dài bằng số đo",
+      "content": "Khi đã đo bằng cùng đơn vị, số đo lớn hơn thì vật dài hơn.\nVí dụ trong sách: túi bút dài 15 cm. Bút chì dài 9 cm và cục tẩy dài 3 cm cho vào túi được; thước kẻ dài 20 cm thì không cho vào được vì 20 cm > 15 cm.",
+      "examples": [
+       "Bút chì A dài 10 cm, bút chì B dài 8 cm, bút chì C dài 12 cm: bút chì A và C dài hơn 8 cm."
+      ]
+     }
+    ],
+    "memorize": [
+     "Xăng-ti-mét viết tắt là cm.",
+     "Đo: đặt vạch 0 của thước ngang với một đầu của vật.",
+     "Số đo lớn hơn thì vật dài hơn.",
+     "Đơn vị đo bằng cơ thể: gang tay, sải tay, bước chân.",
+     "Vật dài nhất có số đo lớn nhất, vật ngắn nhất có số đo bé nhất.",
+     "Muốn so cao thấp, các vật phải đứng trên cùng một mặt."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t3-q1",
+     "q": "Xăng-ti-mét viết tắt là:",
+     "options": [
+      "xm",
+      "mc",
+      "cm",
+      "ct"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách viết tắt của đơn vị xăng-ti-mét.\nDấu hiệu nhận biết: đơn vị đo độ dài con học trên thước kẻ.\nCách nghĩ: nhìn trên thước kẻ của con, sau các số thường có hai chữ cái viết tắt nào?\nTự kiểm tra: chữ viết tắt gồm hai chữ cái viết thường."
+    },
+    {
+     "id": "t3-q2",
+     "q": "Muốn đo độ dài, con đặt thước thế nào?",
+     "options": [
+      "Vạch 0 ngang với một đầu của vật",
+      "Vạch 1 ngang với một đầu của vật",
+      "Đặt thước ở đâu cũng được",
+      "Đặt thước chéo qua vật"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách đặt thước khi đo.\nDấu hiệu nhận biết: thước bắt đầu từ vạch nào?\nCách nghĩ: đặt thước dọc theo vật. Đầu vật phải trùng với vạch bắt đầu của thước.\nTự kiểm tra: nếu bắt đầu sai vạch thì số đo sẽ bị sai."
+    },
+    {
+     "id": "t3-q3",
+     "q": "Băng giấy đỏ dài 6 cm, băng giấy vàng dài 4 cm. Băng giấy nào dài hơn?",
+     "options": [
+      "Băng giấy vàng",
+      "Hai băng dài bằng nhau",
+      "Không biết được",
+      "Băng giấy đỏ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Băng giấy dài hơn.\nDấu hiệu nhận biết: hai số đo cùng đơn vị cm.\nCách nghĩ: so sánh hai số đo. Số đo lớn hơn thì băng giấy dài hơn.\nTự kiểm tra: dài hơn ứng với số lớn hơn."
+    },
+    {
+     "id": "t3-q4",
+     "q": "Băng giấy đỏ dài 6 cm, vàng dài 4 cm, xanh dài 8 cm. Băng giấy nào dài nhất?",
+     "options": [
+      "Băng giấy đỏ",
+      "Băng giấy xanh",
+      "Băng giấy vàng",
+      "Ba băng bằng nhau"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Băng giấy dài nhất.\nDấu hiệu nhận biết: \"dài nhất\" -> số đo lớn nhất.\nCách nghĩ: so sánh ba số đo, tìm số lớn nhất.\nTự kiểm tra: số đo của băng con chọn lớn hơn hai băng kia."
+    },
+    {
+     "id": "t3-q5",
+     "q": "Băng giấy đỏ dài 6 cm, vàng dài 4 cm, xanh dài 8 cm. Băng giấy nào ngắn nhất?",
+     "options": [
+      "Băng giấy đỏ",
+      "Băng giấy vàng",
+      "Băng giấy xanh",
+      "Ba băng bằng nhau"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Băng giấy ngắn nhất.\nDấu hiệu nhận biết: \"ngắn nhất\" -> số đo bé nhất.\nCách nghĩ: so sánh ba số đo, tìm số bé nhất.\nTự kiểm tra: số đo của băng con chọn bé hơn hai băng kia."
+    },
+    {
+     "id": "t3-q6",
+     "q": "Ngựa hay hươu cao cổ cao hơn?",
+     "options": [
+      "Ngựa",
+      "Bằng nhau",
+      "Không biết được",
+      "Hươu cao cổ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Con vật cao hơn.\nDấu hiệu nhận biết: so sánh chiều cao của hai con vật.\nCách nghĩ: con hãy nhớ hình hai con vật. Con nào có cái cổ rất dài, đầu vươn lên cao?\nTự kiểm tra: tên của con vật đó cũng gợi ý cho con."
+    },
+    {
+     "id": "t3-q7",
+     "q": "Thước kẻ hay bút chì thường dài hơn?",
+     "options": [
+      "Thước kẻ",
+      "Bút chì",
+      "Bằng nhau",
+      "Không so được"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đồ vật nào dài hơn.\nDấu hiệu nhận biết: hai đồ dùng học tập quen thuộc.\nCách nghĩ: con thử đặt bút chì nằm cạnh thước, thẳng một đầu. Vật nào thò ra ở đầu kia?\nTự kiểm tra: vật thò ra là vật dài hơn."
+    },
+    {
+     "id": "t3-q8",
+     "q": "Túi bút dài 15 cm. Thước kẻ dài 20 cm. Thước kẻ có cho vào túi bút được không?",
+     "options": [
+      "Được, vì 20 cm ngắn hơn 15 cm",
+      "Được, vì hai số bằng nhau",
+      "Không được, vì 20 cm dài hơn 15 cm",
+      "Được, vì thước nào cũng vừa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thước có vừa túi bút không.\nDấu hiệu nhận biết: vật cho vào được phải ngắn hơn (hoặc bằng) túi.\nCách nghĩ: so sánh 20 và 15. Thước dài hơn hay ngắn hơn túi?\nTự kiểm tra: đọc lại lí do con chọn, so sánh có đúng không?"
+    },
+    {
+     "id": "t3-q9",
+     "q": "Túi bút dài 15 cm. Đồ vật nào dưới đây cho vào túi bút được?",
+     "options": [
+      "Thước kẻ dài 20 cm",
+      "Cây gậy dài 30 cm",
+      "Que dài 18 cm",
+      "Bút chì dài 9 cm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đồ vật vừa túi bút.\nDấu hiệu nhận biết: vật phải ngắn hơn 15 cm.\nCách nghĩ: so sánh số đo của từng vật với 15.\nTự kiểm tra: số đo vật con chọn phải bé hơn 15."
+    },
+    {
+     "id": "t3-q10",
+     "q": "Bút chì A dài 10 cm, B dài 8 cm, C dài 12 cm. Bút chì nào dài nhất?",
+     "options": [
+      "Bút chì A",
+      "Bút chì C",
+      "Bút chì B",
+      "Ba bút bằng nhau"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Bút chì dài nhất.\nDấu hiệu nhận biết: \"dài nhất\" -> số đo lớn nhất.\nCách nghĩ: so sánh ba số đo.\nTự kiểm tra: số có hai chữ số lớn hơn số có một chữ số."
+    },
+    {
+     "id": "t3-q11",
+     "q": "Bút chì A dài 10 cm, B dài 8 cm, C dài 12 cm. Bút chì nào ngắn nhất?",
+     "options": [
+      "Bút chì A",
+      "Bút chì C",
+      "Bút chì B",
+      "Ba bút bằng nhau"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Bút chì ngắn nhất.\nDấu hiệu nhận biết: \"ngắn nhất\" -> số đo bé nhất.\nCách nghĩ: tìm số đo bé nhất trong ba số.\nTự kiểm tra: số đo của bút con chọn bé hơn hai bút kia."
+    },
+    {
+     "id": "t3-q12",
+     "q": "Bút sáp dài 7 cm, cục tẩy dài 2 cm, tua vít dài 9 cm. Vật nào dài nhất?",
+     "options": [
+      "Tua vít",
+      "Bút sáp",
+      "Cục tẩy",
+      "Ba vật bằng nhau"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vật dài nhất.\nDấu hiệu nhận biết: các số đo cùng đơn vị cm.\nCách nghĩ: so sánh ba số đo, số nào lớn nhất?\nTự kiểm tra: vật dài nhất có số đo lớn nhất."
+    },
+    {
+     "id": "t3-q13",
+     "q": "Gang tay của con dài khoảng:",
+     "options": [
+      "1 cm",
+      "50 cm",
+      "12 cm",
+      "100 cm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ước lượng độ dài gang tay.\nDấu hiệu nhận biết: gang tay là khoảng cách từ ngón cái đến ngón giữa khi xoè tay.\nCách nghĩ: con xoè tay đặt lên thước kẻ để xem. 1 cm rất ngắn, chỉ bằng bề ngang móng tay.\nTự kiểm tra: gang tay của bé ngắn hơn chiếc thước kẻ của con."
+    },
+    {
+     "id": "t3-q14",
+     "q": "Bàn học của con dài khoảng:",
+     "options": [
+      "6 gang tay",
+      "6 cm",
+      "6 sải tay",
+      "60 bước chân"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Ước lượng chiều dài bàn học.\nDấu hiệu nhận biết: chọn đơn vị phù hợp với vật cỡ vừa.\nCách nghĩ: con thử đo bàn bằng tay của con. Cái bàn dài hơn nhiều so với chiếc bút, nhưng ngắn hơn bức tường.\nTự kiểm tra: một cái bàn không thể ngắn bằng cục tẩy."
+    },
+    {
+     "id": "t3-q15",
+     "q": "Bảng lớp của con dài khoảng:",
+     "options": [
+      "3 gang tay",
+      "3 cm",
+      "30 cm",
+      "3 sải tay"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ước lượng chiều dài bảng lớp.\nDấu hiệu nhận biết: bảng lớp là vật rất dài.\nCách nghĩ: vật rất dài nên đo bằng đơn vị dài: dang hai tay ra để đo.\nTự kiểm tra: bảng lớp dài hơn rất nhiều so với cái thước kẻ của con."
+    },
+    {
+     "id": "t3-q16",
+     "q": "Muốn đo chiều dài bức tường lớp học, cách nào phù hợp?",
+     "options": [
+      "Đo bằng ngón tay",
+      "Đếm bước chân",
+      "Đo bằng cục tẩy",
+      "Đo bằng hạt đậu"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách đo vật rất dài.\nDấu hiệu nhận biết: bức tường rất dài.\nCách nghĩ: vật rất dài nên chọn cách đo bằng đơn vị lớn, đi dọc theo tường.\nTự kiểm tra: đo bằng vật nhỏ thì phải đếm rất lâu."
+    },
+    {
+     "id": "t3-q17",
+     "q": "Cáo cách Thỏ 2 cây, cách Sóc 5 cây. Cáo đứng gần bạn nào hơn?",
+     "options": [
+      "Gần Sóc hơn",
+      "Gần Thỏ hơn",
+      "Gần cả hai như nhau",
+      "Không biết được"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cáo đứng gần ai hơn.\nDấu hiệu nhận biết: khoảng cách ít cây hơn thì gần hơn.\nCách nghĩ: so sánh 2 cây và 5 cây. Ít cây hơn là gần hơn.\nTự kiểm tra: số bé hơn là khoảng cách ngắn hơn."
+    },
+    {
+     "id": "t3-q18",
+     "q": "Sóc đi đến hạt dẻ: đường vàng hết 10 bước chân, đường xanh hết 8 bước chân. Đường nào ngắn hơn?",
+     "options": [
+      "Đường vàng",
+      "Hai đường bằng nhau",
+      "Không biết được",
+      "Đường xanh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đường đi ngắn hơn.\nDấu hiệu nhận biết: ít bước chân hơn thì đường ngắn hơn.\nCách nghĩ: so sánh 10 và 8.\nTự kiểm tra: đường ngắn hơn ứng với số bước bé hơn."
+    },
+    {
+     "id": "t3-q19",
+     "q": "Thỏ, Cáo và Sóc chạy thi. Thỏ về thứ nhất, Cáo về thứ hai. Sóc về thứ mấy?",
+     "options": [
+      "Thứ ba",
+      "Thứ nhất",
+      "Thứ hai",
+      "Thứ tư"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thứ tự về đích của Sóc.\nDấu hiệu nhận biết: có ba bạn chạy thi.\nCách nghĩ: thứ nhất và thứ hai đã có bạn rồi. Còn lại vị trí nào?\nTự kiểm tra: chỉ có ba bạn nên không có vị trí thứ tư."
+    },
+    {
+     "id": "t3-q20",
+     "q": "Robot A cao 87 cm, robot B cao 97 cm, robot C cao 91 cm. Robot nào cao nhất?",
+     "options": [
+      "Robot A",
+      "Robot C",
+      "Robot B",
+      "Ba robot bằng nhau"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Robot cao nhất.\nDấu hiệu nhận biết: \"cao nhất\" -> số đo lớn nhất.\nCách nghĩ: so chữ số chục trước. Hai số cùng 9 chục thì so đơn vị.\nTự kiểm tra: số đo con chọn phải lớn hơn hai số kia."
+    },
+    {
+     "id": "t3-q21",
+     "q": "Robot A cao 87 cm, robot B cao 97 cm, robot C cao 91 cm. Robot nào thấp nhất?",
+     "options": [
+      "Robot B",
+      "Robot C",
+      "Ba robot bằng nhau",
+      "Robot A"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Robot thấp nhất.\nDấu hiệu nhận biết: \"thấp nhất\" -> số đo bé nhất.\nCách nghĩ: số nào có chữ số chục bé nhất?\nTự kiểm tra: số đo con chọn phải bé hơn hai số kia."
+    },
+    {
+     "id": "t3-q22",
+     "q": "Bước chân của Mai dài 32 cm, Việt dài 30 cm, Nam dài 34 cm. Bạn nào có bước chân dài nhất?",
+     "options": [
+      "Mai",
+      "Nam",
+      "Việt",
+      "Ba bạn bằng nhau"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Bạn có bước chân dài nhất.\nDấu hiệu nhận biết: ba số đo cùng 3 chục.\nCách nghĩ: chục bằng nhau thì so chữ số đơn vị.\nTự kiểm tra: dài nhất ứng với số lớn nhất."
+    },
+    {
+     "id": "t3-q23",
+     "q": "Bước chân của Mai dài 32 cm, Việt dài 30 cm, Nam dài 34 cm. Bạn nào có bước chân ngắn nhất?",
+     "options": [
+      "Mai",
+      "Nam",
+      "Việt",
+      "Ba bạn bằng nhau"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Bạn có bước chân ngắn nhất.\nDấu hiệu nhận biết: ba số đo cùng 3 chục.\nCách nghĩ: so chữ số đơn vị, tìm số bé nhất.\nTự kiểm tra: ngắn nhất ứng với số bé nhất."
+    },
+    {
+     "id": "t3-q24",
+     "q": "Băng giấy A dài 5 ô, B dài 8 ô, C dài 6 ô, D dài 4 ô. Băng giấy nào dài nhất?",
+     "options": [
+      "Băng B",
+      "Băng A",
+      "Băng C",
+      "Băng D"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Băng giấy dài nhất.\nDấu hiệu nhận biết: các băng đo bằng số ô vuông.\nCách nghĩ: băng nào có nhiều ô nhất?\nTự kiểm tra: so lần lượt từng cặp số."
+    },
+    {
+     "id": "t3-q25",
+     "q": "Băng giấy A dài 5 ô, B dài 8 ô, C dài 6 ô, D dài 4 ô. Băng giấy nào ngắn nhất?",
+     "options": [
+      "Băng A",
+      "Băng B",
+      "Băng D",
+      "Băng C"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Băng giấy ngắn nhất.\nDấu hiệu nhận biết: so số ô của các băng.\nCách nghĩ: băng nào có ít ô nhất?\nTự kiểm tra: số ô của băng con chọn bé hơn ba băng kia."
+    },
+    {
+     "id": "t3-q26",
+     "q": "Bút chì A dài 10 cm, B dài 8 cm, C dài 12 cm. Có mấy bút chì dài hơn 8 cm?",
+     "options": [
+      "2 bút chì",
+      "1 bút chì",
+      "3 bút chì",
+      "Không có bút nào"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm bút chì dài hơn 8 cm.\nDấu hiệu nhận biết: \"dài hơn 8 cm\" -> số đo lớn hơn 8.\nCách nghĩ: xét từng bút: số đo có lớn hơn 8 không? Bằng 8 thì không tính.\nTự kiểm tra: đếm lại các bút con đã chọn."
+    },
+    {
+     "id": "t3-q27",
+     "q": "Bạn Nam cao nhất, bạn Mi thấp nhất trong nhóm. Câu nào đúng?",
+     "options": [
+      "Mi cao hơn Nam",
+      "Nam thấp hơn Mi",
+      "Nam và Mi cao bằng nhau",
+      "Mi thấp hơn Nam"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chọn câu so sánh đúng về Nam và Mi.\nDấu hiệu nhận biết: \"cao nhất\", \"thấp nhất\".\nCách nghĩ: người cao nhất thì cao hơn mọi bạn khác. Vậy Mi so với Nam thế nào?\nTự kiểm tra: đọc lại câu con chọn có hợp với đề không."
+    },
+    {
+     "id": "t3-q28",
+     "q": "Cái cây cao nhất trong hàng là cây:",
+     "options": [
+      "có ngọn thấp hơn tất cả",
+      "có ngọn lên cao hơn tất cả các cây khác",
+      "có nhiều lá nhất",
+      "đứng ở đầu hàng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hiểu thế nào là \"cao nhất\".\nDấu hiệu nhận biết: các cây cùng mọc trên một mặt đất.\nCách nghĩ: so sánh chiều cao là nhìn xem ngọn cây vươn lên đến đâu.\nTự kiểm tra: số lá hay vị trí đứng không cho biết cây cao hay thấp."
+    },
+    {
+     "id": "t3-q29",
+     "q": "Cái dập ghim dài 8 cm, lọ keo dài 7 cm. Câu nào đúng?",
+     "options": [
+      "Lọ keo dài hơn dập ghim",
+      "Dập ghim dài hơn lọ keo",
+      "Hai vật dài bằng nhau",
+      "Dập ghim ngắn hơn lọ keo"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? So sánh độ dài hai vật.\nDấu hiệu nhận biết: hai số đo cùng đơn vị cm.\nCách nghĩ: so sánh 8 và 7, số nào lớn hơn?\nTự kiểm tra: vật có số đo lớn hơn là vật dài hơn."
+    },
+    {
+     "id": "t3-q30",
+     "q": "Một băng giấy dài 6 cm. Đặt thước đúng cách, đầu kia của băng giấy chỉ vào vạch số mấy?",
+     "options": [
+      "Vạch 0",
+      "Vạch 7",
+      "Vạch 5",
+      "Vạch 6"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Vạch thước ở đầu kia của băng giấy.\nDấu hiệu nhận biết: một đầu băng giấy đặt ở vạch 0.\nCách nghĩ: băng giấy dài mấy cm thì đầu kia chỉ đúng vạch đó.\nTự kiểm tra: vạch 0 là đầu bắt đầu, không phải đầu kia."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Bài 29–30. Phép cộng (không nhớ) trong phạm vi 100",
+   "theory": {
+    "intro": "Bài này giúp con cộng số có hai chữ số với số có một chữ số và với số có hai chữ số (không nhớ), cộng nhẩm số tròn chục và giải bài toán có lời văn.",
+    "sections": [
+     {
+      "heading": "1. Đặt tính rồi tính",
+      "content": "Bước 1: viết số thứ nhất, viết số thứ hai bên dưới sao cho đơn vị thẳng cột đơn vị, chục thẳng cột chục. Viết dấu + bên trái, kẻ gạch ngang.\nBước 2: cộng từ phải sang trái: cộng hàng đơn vị trước, viết kết quả thẳng cột đơn vị; rồi cộng hàng chục.",
+      "examples": [
+       "71 + 5: 1 cộng 5 bằng 6, viết 6; hạ 7, viết 7. Vậy 71 + 5 = 76.",
+       "42 + 4 = 46; 73 + 6 = 79; 34 + 5 = 39."
+      ]
+     },
+     {
+      "heading": "2. Cộng số có hai chữ số với số có một chữ số",
+      "content": "Số có một chữ số chỉ cộng vào hàng đơn vị. Chữ số hàng chục giữ nguyên.\nChú ý: viết số có một chữ số thẳng cột đơn vị, không viết thẳng cột chục.",
+      "examples": [
+       "11 + 8 = 19.",
+       "94 + 4 = 98."
+      ]
+     },
+     {
+      "heading": "3. Cộng số có hai chữ số với số có hai chữ số",
+      "content": "Cộng đơn vị với đơn vị, chục với chục.",
+      "examples": [
+       "15 + 24: 5 + 4 = 9, 1 + 2 = 3. Vậy 15 + 24 = 39.",
+       "10 + 26 = 36."
+      ]
+     },
+     {
+      "heading": "4. Cộng nhẩm số tròn chục",
+      "content": "Đổi số tròn chục ra chục rồi cộng.\nMẫu trong sách: 10 + 50: 1 chục + 5 chục = 6 chục. Vậy 10 + 50 = 60.",
+      "examples": [
+       "30 + 40 = 70 (3 chục + 4 chục = 7 chục).",
+       "20 + 50 = 70."
+      ]
+     },
+     {
+      "heading": "5. Bài toán có lời văn",
+      "content": "Các chữ \"tất cả\", \"cả hai\", \"thêm\", \"bay đến\" cho biết số lượng gộp lại -> làm phép cộng.\nTrình bày: Bài giải – phép tính có tên đơn vị – Đáp số.",
+      "examples": [
+       "Mai gấp 25 chiếc thuyền, Mi gấp 3 chiếc. Cả hai bạn gấp được: 25 + 3 = 28 (chiếc thuyền).",
+       "Trên cây có 15 con chim, có thêm 24 con bay đến: 15 + 24 = 39 (con chim)."
+      ]
+     }
+    ],
+    "memorize": [
+     "Đặt tính: đơn vị thẳng đơn vị, chục thẳng chục.",
+     "Cộng từ phải sang trái: đơn vị trước, chục sau.",
+     "Cộng với số có một chữ số: chỉ hàng đơn vị thay đổi.",
+     "Cộng nhẩm tròn chục: 3 chục + 4 chục = 7 chục.",
+     "\"Tất cả\", \"thêm\", \"cả hai\" -> phép cộng.",
+     "Bài giải có: câu lời giải, phép tính, đáp số."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t4-q1",
+     "q": "11 + 8 = ?",
+     "options": [
+      "91",
+      "18",
+      "19",
+      "29"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Kết quả phép cộng.\nDấu hiệu nhận biết: cộng số có hai chữ số với số có một chữ số.\nCách nghĩ: đặt tính thẳng cột: đơn vị thẳng đơn vị, chục thẳng chục. Cộng từ phải sang trái: cộng đơn vị trước, rồi cộng chục.\nTự kiểm tra: chữ số chục giữ nguyên vì chỉ cộng thêm đơn vị."
+    },
+    {
+     "id": "t4-q2",
+     "q": "71 + 5 = ?",
+     "options": [
+      "76",
+      "75",
+      "12",
+      "66"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Kết quả phép cộng.\nDấu hiệu nhận biết: số có một chữ số cộng vào hàng đơn vị.\nCách nghĩ: đặt tính thẳng cột: đơn vị thẳng đơn vị, chục thẳng chục. Cộng từ phải sang trái: cộng đơn vị trước, rồi cộng chục.\nTự kiểm tra: kết quả phải lớn hơn 71."
+    },
+    {
+     "id": "t4-q3",
+     "q": "94 + 4 = ?",
+     "options": [
+      "94",
+      "90",
+      "99",
+      "98"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Kết quả phép cộng.\nDấu hiệu nhận biết: cộng thêm một số có một chữ số.\nCách nghĩ: đặt tính thẳng cột: đơn vị thẳng đơn vị, chục thẳng chục. Cộng từ phải sang trái: cộng đơn vị trước, rồi cộng chục.\nTự kiểm tra: kết quả vẫn có 9 chục."
+    },
+    {
+     "id": "t4-q4",
+     "q": "42 + 4 = ?",
+     "options": [
+      "82",
+      "46",
+      "45",
+      "86"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Kết quả phép cộng.\nDấu hiệu nhận biết: 4 là số có một chữ số.\nCách nghĩ: viết 4 thẳng cột đơn vị. Cộng đơn vị: 2 + 4, rồi hạ chữ số chục.\nTự kiểm tra: đừng cộng 4 vào hàng chục."
+    },
+    {
+     "id": "t4-q5",
+     "q": "73 + 6 = ?",
+     "options": [
+      "13",
+      "79",
+      "78",
+      "69"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Kết quả phép cộng.\nDấu hiệu nhận biết: số có hai chữ số cộng số có một chữ số.\nCách nghĩ: đặt tính thẳng cột: đơn vị thẳng đơn vị, chục thẳng chục. Cộng từ phải sang trái: cộng đơn vị trước, rồi cộng chục.\nTự kiểm tra: lấy kết quả đếm lùi 6 bước, phải về 73."
+    },
+    {
+     "id": "t4-q6",
+     "q": "34 + 5 = ?",
+     "options": [
+      "84",
+      "38",
+      "49",
+      "39"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Kết quả phép cộng.\nDấu hiệu nhận biết: số có một chữ số cộng vào đơn vị.\nCách nghĩ: đặt tính thẳng cột: đơn vị thẳng đơn vị, chục thẳng chục. Cộng từ phải sang trái: cộng đơn vị trước, rồi cộng chục.\nTự kiểm tra: chữ số chục vẫn là 3."
+    },
+    {
+     "id": "t4-q7",
+     "q": "15 + 24 = ?",
+     "options": [
+      "39",
+      "93",
+      "29",
+      "38"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Kết quả phép cộng hai số có hai chữ số.\nDấu hiệu nhận biết: cả hai số đều có chục và đơn vị.\nCách nghĩ: cộng đơn vị: 5 + 4; cộng chục: 1 + 2. Viết kết quả: chục trước, đơn vị sau.\nTự kiểm tra: kết quả phải lớn hơn cả 15 và 24."
+    },
+    {
+     "id": "t4-q8",
+     "q": "10 + 26 = ?",
+     "options": [
+      "27",
+      "16",
+      "36",
+      "46"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Kết quả phép cộng.\nDấu hiệu nhận biết: 10 là 1 chục.\nCách nghĩ: thêm 1 chục vào 26: đơn vị giữ nguyên, chục thêm 1.\nTự kiểm tra: thêm 10 thì chữ số đơn vị không đổi."
+    },
+    {
+     "id": "t4-q9",
+     "q": "32 + 15 = ?",
+     "options": [
+      "57",
+      "46",
+      "17",
+      "47"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Kết quả phép cộng.\nDấu hiệu nhận biết: cộng hai số có hai chữ số.\nCách nghĩ: đặt tính thẳng cột: đơn vị thẳng đơn vị, chục thẳng chục. Cộng từ phải sang trái: cộng đơn vị trước, rồi cộng chục.\nTự kiểm tra: cộng đơn vị: 2 + 5; cộng chục: 3 + 1."
+    },
+    {
+     "id": "t4-q10",
+     "q": "71 + 24 = ?",
+     "options": [
+      "85",
+      "95",
+      "94",
+      "47"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Kết quả phép cộng.\nDấu hiệu nhận biết: cộng hai số có hai chữ số, không nhớ.\nCách nghĩ: đặt tính thẳng cột: đơn vị thẳng đơn vị, chục thẳng chục. Cộng từ phải sang trái: cộng đơn vị trước, rồi cộng chục.\nTự kiểm tra: kết quả phải bé hơn 100."
+    },
+    {
+     "id": "t4-q11",
+     "q": "23 + 64 = ?",
+     "options": [
+      "78",
+      "86",
+      "87",
+      "97"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Kết quả phép cộng.\nDấu hiệu nhận biết: cộng hai số có hai chữ số.\nCách nghĩ: đặt tính thẳng cột: đơn vị thẳng đơn vị, chục thẳng chục. Cộng từ phải sang trái: cộng đơn vị trước, rồi cộng chục.\nTự kiểm tra: đơn vị 3 + 4, chục 2 + 6."
+    },
+    {
+     "id": "t4-q12",
+     "q": "10 + 50 = ?",
+     "options": [
+      "60",
+      "15",
+      "50",
+      "51"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cộng nhẩm hai số tròn chục.\nDấu hiệu nhận biết: cả hai số đều tròn chục.\nCách nghĩ: 10 là 1 chục, 50 là 5 chục. Cộng số chục rồi đổi ra số.\nTự kiểm tra: tổng hai số tròn chục cũng là số tròn chục."
+    },
+    {
+     "id": "t4-q13",
+     "q": "30 + 40 = ?",
+     "options": [
+      "7",
+      "34",
+      "70",
+      "80"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cộng nhẩm số tròn chục.\nDấu hiệu nhận biết: cả hai số đều tròn chục.\nCách nghĩ: 3 chục cộng 4 chục bằng mấy chục?\nTự kiểm tra: kết quả là số tròn chục, có hai chữ số."
+    },
+    {
+     "id": "t4-q14",
+     "q": "20 + 40 = ?",
+     "options": [
+      "60",
+      "24",
+      "42",
+      "50"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cộng nhẩm số tròn chục.\nDấu hiệu nhận biết: hai số tròn chục.\nCách nghĩ: đổi ra chục: 2 chục và 4 chục. Cộng lại được mấy chục?\nTự kiểm tra: số tròn chục có 0 ở hàng đơn vị."
+    },
+    {
+     "id": "t4-q15",
+     "q": "10 + 30 = ?",
+     "options": [
+      "13",
+      "31",
+      "30",
+      "40"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cộng nhẩm số tròn chục.\nDấu hiệu nhận biết: hai số tròn chục.\nCách nghĩ: 1 chục và 3 chục gộp lại là mấy chục?\nTự kiểm tra: kết quả lớn hơn 30."
+    },
+    {
+     "id": "t4-q16",
+     "q": "Phép tính nào có kết quả bé nhất?",
+     "options": [
+      "80 + 3",
+      "2 + 40",
+      "50 + 4",
+      "30 + 30"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Phép tính có kết quả bé nhất.\nDấu hiệu nhận biết: mỗi lựa chọn là một phép cộng.\nCách nghĩ: tính kết quả từng phép tính rồi so sánh, tìm số bé nhất.\nTự kiểm tra: con tính lại phép đã chọn một lần nữa."
+    },
+    {
+     "id": "t4-q17",
+     "q": "Mai gấp được 25 chiếc thuyền, Mi gấp được 3 chiếc thuyền. Hỏi cả hai bạn gấp được bao nhiêu chiếc thuyền?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "⛵",
+          "count": 25
+         }
+        ],
+        "caption": "Mai: 25 chiếc"
+       },
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "⛵",
+          "count": 3
+         }
+        ],
+        "caption": "Mi: 3 chiếc"
+       },
+       {
+        "who": "👭",
+        "items": [
+         {
+          "icon": "⛵",
+          "count": "?"
+         }
+        ],
+        "caption": "Cả hai: ? chiếc"
+       }
+      ]
+     },
+     "options": [
+      "22 chiếc",
+      "28 chiếc",
+      "55 chiếc",
+      "27 chiếc"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số thuyền của cả hai bạn.\nDấu hiệu nhận biết: \"cả hai bạn\" -> gộp lại.\nCách nghĩ: gộp lại thì làm phép cộng hay phép trừ? Lấy số thuyền của Mai và Mi gộp lại.\nTự kiểm tra: cả hai bạn phải có nhiều thuyền hơn Mai."
+    },
+    {
+     "id": "t4-q18",
+     "q": "Có hai cây cà chua. Một cây có 10 quả, một cây có 26 quả. Hỏi cả hai cây có bao nhiêu quả?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "🌱",
+        "items": [
+         {
+          "icon": "🍅",
+          "count": 10
+         }
+        ],
+        "caption": "Cây 1: 10 quả"
+       },
+       {
+        "who": "🌱",
+        "items": [
+         {
+          "icon": "🍅",
+          "count": 26
+         }
+        ],
+        "caption": "Cây 2: 26 quả"
+       },
+       {
+        "who": "🧺",
+        "items": [
+         {
+          "icon": "🍅",
+          "count": "?"
+         }
+        ],
+        "caption": "Cả hai cây?"
+       }
+      ]
+     },
+     "options": [
+      "16 quả",
+      "27 quả",
+      "46 quả",
+      "36 quả"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số quả của cả hai cây.\nDấu hiệu nhận biết: \"cả hai cây\" -> gộp lại.\nCách nghĩ: làm phép cộng số quả hai cây. Cộng đơn vị, rồi cộng chục.\nTự kiểm tra: kết quả lớn hơn số quả của từng cây."
+    },
+    {
+     "id": "t4-q19",
+     "q": "Trên cây có 15 con chim. Lát sau có thêm 24 con chim bay đến. Hỏi trên cây có tất cả bao nhiêu con chim?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "🌳",
+        "items": [
+         {
+          "icon": "🐦",
+          "count": 15
+         }
+        ],
+        "caption": "Có 15 con chim"
+       },
+       {
+        "who": "🌳",
+        "items": [
+         {
+          "icon": "🐦",
+          "count": 24
+         }
+        ],
+        "caption": "Bay đến 24 con"
+       },
+       {
+        "who": "🌳",
+        "items": [
+         {
+          "icon": "🐦",
+          "count": "?"
+         }
+        ],
+        "caption": "Tất cả ? con"
+       }
+      ]
+     },
+     "options": [
+      "39 con",
+      "9 con",
+      "29 con",
+      "49 con"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số chim trên cây lúc sau.\nDấu hiệu nhận biết: \"thêm\", \"bay đến\", \"tất cả\".\nCách nghĩ: chim bay đến thì số chim nhiều lên hay ít đi? Chọn phép tính phù hợp rồi tính.\nTự kiểm tra: số chim lúc sau phải nhiều hơn lúc đầu."
+    },
+    {
+     "id": "t4-q20",
+     "q": "Lá súng chở được 17 chú ếch con. Trên lá đã có 14 chú. Cần thêm mấy chú nữa thì lá đầy?",
+     "options": [
+      "31 chú",
+      "7 chú",
+      "3 chú",
+      "4 chú"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số ếch cần thêm để đủ 17 chú.\nDấu hiệu nhận biết: đã có 14, muốn có đủ 17.\nCách nghĩ: con đếm tiếp từ 14: 15, 16, 17. Con đếm thêm mấy bước?\nTự kiểm tra: lấy 14 cộng số con chọn phải ra 17."
+    },
+    {
+     "id": "t4-q21",
+     "q": "Lớp 1A có 32 bạn, lớp 1B có 35 bạn đi cắm trại. Hỏi cả hai lớp có bao nhiêu bạn đi cắm trại?",
+     "options": [
+      "3 bạn",
+      "57 bạn",
+      "66 bạn",
+      "67 bạn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số bạn của cả hai lớp.\nDấu hiệu nhận biết: \"cả hai lớp\" -> phép cộng.\nCách nghĩ: đặt tính thẳng cột: đơn vị thẳng đơn vị, chục thẳng chục. Cộng từ phải sang trái: cộng đơn vị trước, rồi cộng chục.\nTự kiểm tra: cộng đơn vị 2 + 5, chục 3 + 3."
+    },
+    {
+     "id": "t4-q22",
+     "q": "Mai hái được 23 bông hoa, Mi hái được 14 bông hoa. Hỏi hai chị em hái được bao nhiêu bông hoa?",
+     "options": [
+      "9 bông",
+      "37 bông",
+      "27 bông",
+      "47 bông"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số hoa của hai chị em.\nDấu hiệu nhận biết: gộp số hoa của hai người.\nCách nghĩ: làm phép cộng. Đơn vị cộng đơn vị, chục cộng chục.\nTự kiểm tra: kết quả lớn hơn 23."
+    },
+    {
+     "id": "t4-q23",
+     "q": "Số? 40 + ... = 42",
+     "options": [
+      "20",
+      "4",
+      "2",
+      "82"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số còn thiếu.\nDấu hiệu nhận biết: 40 là số tròn chục, kết quả có 4 chục.\nCách nghĩ: 40 đã đủ 4 chục, còn thiếu mấy đơn vị để thành kết quả?\nTự kiểm tra: thay số con chọn vào, tính lại xem có đúng không."
+    },
+    {
+     "id": "t4-q24",
+     "q": "Số? 52 + ... = 55",
+     "options": [
+      "3",
+      "30",
+      "5",
+      "7"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm số còn thiếu.\nDấu hiệu nhận biết: chữ số chục của 52 và kết quả giống nhau.\nCách nghĩ: chỉ hàng đơn vị thay đổi. Từ 2 đến 5 cần thêm mấy?\nTự kiểm tra: thay vào và tính lại."
+    },
+    {
+     "id": "t4-q25",
+     "q": "Phép tính nào có kết quả bằng 70?",
+     "options": [
+      "20 + 5",
+      "60 + 20",
+      "20 + 50",
+      "7 + 0"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phép cộng có kết quả bằng số trong đề.\nDấu hiệu nhận biết: kết quả là số tròn chục.\nCách nghĩ: tính từng phép bằng cách đổi ra chục. Ví dụ 10 + 20 là 1 chục + 2 chục.\nTự kiểm tra: tính lại phép con chọn."
+    },
+    {
+     "id": "t4-q26",
+     "q": "Trong phép đặt tính 34 + 5, số 5 viết thẳng cột với chữ số nào?",
+     "options": [
+      "Chữ số 4",
+      "Chữ số 3",
+      "Viết ở giữa",
+      "Viết bên trái số 3"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách viết khi đặt tính.\nDấu hiệu nhận biết: 5 là số có một chữ số, chỉ có hàng đơn vị.\nCách nghĩ: đơn vị thẳng đơn vị. Trong 34, chữ số nào ở hàng đơn vị?\nTự kiểm tra: viết sai cột sẽ ra kết quả sai."
+    },
+    {
+     "id": "t4-q27",
+     "q": "Khi cộng 15 + 24, con cộng hàng nào trước?",
+     "options": [
+      "Hàng chục",
+      "Hàng nào cũng được",
+      "Cộng 1 với 4 trước",
+      "Hàng đơn vị"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thứ tự cộng khi đặt tính.\nDấu hiệu nhận biết: phép cộng đặt tính theo cột.\nCách nghĩ: con cộng từ phải sang trái. Cột bên phải là hàng gì?\nTự kiểm tra: nhớ lại các ví dụ trong bài."
+    },
+    {
+     "id": "t4-q28",
+     "q": "56 + 41 = ?",
+     "options": [
+      "87",
+      "97",
+      "96",
+      "15"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Kết quả phép cộng.\nDấu hiệu nhận biết: cộng hai số có hai chữ số.\nCách nghĩ: đặt tính thẳng cột: đơn vị thẳng đơn vị, chục thẳng chục. Cộng từ phải sang trái: cộng đơn vị trước, rồi cộng chục.\nTự kiểm tra: kết quả bé hơn 100."
+    },
+    {
+     "id": "t4-q29",
+     "q": "47 + 20 = ?",
+     "options": [
+      "49",
+      "67",
+      "27",
+      "77"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Kết quả phép cộng.\nDấu hiệu nhận biết: 20 là số tròn chục.\nCách nghĩ: cộng thêm 2 chục: chữ số đơn vị giữ nguyên, chữ số chục thêm 2.\nTự kiểm tra: chữ số đơn vị của kết quả vẫn là 7."
+    },
+    {
+     "id": "t4-q30",
+     "q": "Mai có 10 bước, Việt nhiều hơn Mai 5 bước. Việt có bao nhiêu bước?",
+     "options": [
+      "5 bước",
+      "10 bước",
+      "50 bước",
+      "15 bước"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số bước của Việt.\nDấu hiệu nhận biết: \"nhiều hơn 5 bước\".\nCách nghĩ: Việt có bằng Mai rồi thêm 5 bước nữa. Thêm vào là phép gì?\nTự kiểm tra: số bước của Việt phải lớn hơn của Mai."
+    },
+    {
+     "id": "t4-q31",
+     "q": "Tàu A có 10 toa, tàu B có 12 toa. Hai tàu có tất cả bao nhiêu toa?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "🚂",
+        "items": [
+         {
+          "icon": "🚃",
+          "count": 10
+         }
+        ],
+        "caption": "Tàu A: 10 toa"
+       },
+       {
+        "who": "🚂",
+        "items": [
+         {
+          "icon": "🚃",
+          "count": 12
+         }
+        ],
+        "caption": "Tàu B: 12 toa"
+       },
+       {
+        "who": "🚉",
+        "items": [
+         {
+          "icon": "🚃",
+          "count": "?"
+         }
+        ],
+        "caption": "Tất cả ? toa"
+       }
+      ]
+     },
+     "options": [
+      "22 toa",
+      "2 toa",
+      "12 toa",
+      "21 toa"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tổng số toa của hai tàu.\nDấu hiệu nhận biết: \"tất cả\" -> phép cộng.\nCách nghĩ: đặt tính thẳng cột: đơn vị thẳng đơn vị, chục thẳng chục. Cộng từ phải sang trái: cộng đơn vị trước, rồi cộng chục.\nTự kiểm tra: kết quả lớn hơn số toa của mỗi tàu."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Bài 31–33. Phép trừ (không nhớ) trong phạm vi 100. Luyện tập chung",
+   "theory": {
+    "intro": "Bài này giúp con trừ số có hai chữ số cho số có một chữ số và cho số có hai chữ số (không nhớ), trừ nhẩm số tròn chục, giải bài toán có lời văn và luyện tập cả cộng lẫn trừ.",
+    "sections": [
+     {
+      "heading": "1. Đặt tính rồi tính phép trừ",
+      "content": "Viết số bị trừ ở trên, số trừ ở dưới: đơn vị thẳng đơn vị, chục thẳng chục. Viết dấu − bên trái, kẻ gạch ngang.\nTrừ từ phải sang trái: trừ hàng đơn vị trước, rồi trừ hàng chục.",
+      "examples": [
+       "29 − 5: 9 trừ 5 bằng 4, viết 4; hạ 2, viết 2. Vậy 29 − 5 = 24.",
+       "48 − 5 = 43."
+      ]
+     },
+     {
+      "heading": "2. Trừ số có hai chữ số cho số có hai chữ số",
+      "content": "Trừ đơn vị cho đơn vị, chục cho chục.",
+      "examples": [
+       "75 − 25 = 50.",
+       "74 − 21 = 53.",
+       "86 − 50 = 36."
+      ]
+     },
+     {
+      "heading": "3. Trừ nhẩm số tròn chục",
+      "content": "Mẫu trong sách: 70 − 50: 7 chục − 5 chục = 2 chục. Vậy 70 − 50 = 20.",
+      "examples": [
+       "90 − 70 = 20.",
+       "80 − 10 = 70.",
+       "60 − 50 = 10."
+      ]
+     },
+     {
+      "heading": "4. Bài toán có lời văn",
+      "content": "Các chữ \"còn lại\", \"xuống xe\", \"hái xuống\", \"rụng\", \"cho đi\" cho biết số lượng bớt đi -> làm phép trừ.\nBiết tổng hai nhóm và một nhóm, tìm nhóm kia -> cũng làm phép trừ.",
+      "examples": [
+       "Xe buýt chở 29 hành khách, 5 người xuống xe. Trên xe còn: 29 − 5 = 24 (hành khách).",
+       "Có 18 bạn rùa và thỏ, trong đó 8 bạn rùa. Số bạn thỏ: 18 − 8 = 10 (bạn)."
+      ]
+     },
+     {
+      "heading": "5. Thử lại phép trừ bằng phép cộng",
+      "content": "Lấy kết quả cộng với số trừ, nếu ra số bị trừ thì phép trừ đúng.",
+      "examples": [
+       "74 − 21 = 53. Thử lại: 53 + 21 = 74. Đúng."
+      ]
+     }
+    ],
+    "memorize": [
+     "Đặt tính: đơn vị thẳng đơn vị, chục thẳng chục.",
+     "Trừ từ phải sang trái: đơn vị trước, chục sau.",
+     "Trừ nhẩm tròn chục: 7 chục − 5 chục = 2 chục.",
+     "\"Còn lại\", \"bớt\", \"rụng\", \"xuống xe\" -> phép trừ.",
+     "Biết cả hai nhóm và một nhóm, tìm nhóm kia: lấy tổng trừ nhóm đã biết.",
+     "Thử lại: kết quả + số trừ = số bị trừ."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t5-q1",
+     "q": "29 − 5 = ?",
+     "options": [
+      "34",
+      "79",
+      "24",
+      "23"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Kết quả phép trừ.\nDấu hiệu nhận biết: số có hai chữ số trừ số có một chữ số.\nCách nghĩ: đặt tính thẳng cột: đơn vị thẳng đơn vị, chục thẳng chục. Trừ từ phải sang trái: trừ đơn vị trước, rồi trừ chục.\nTự kiểm tra: chữ số chục giữ nguyên."
+    },
+    {
+     "id": "t5-q2",
+     "q": "48 − 5 = ?",
+     "options": [
+      "43",
+      "53",
+      "42",
+      "98"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Kết quả phép trừ.\nDấu hiệu nhận biết: trừ số có một chữ số.\nCách nghĩ: chỉ trừ ở hàng đơn vị: 8 − 5, chục giữ nguyên.\nTự kiểm tra: kết quả bé hơn 48."
+    },
+    {
+     "id": "t5-q3",
+     "q": "98 − 3 = ?",
+     "options": [
+      "68",
+      "93",
+      "94",
+      "95"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Kết quả phép trừ.\nDấu hiệu nhận biết: trừ số có một chữ số.\nCách nghĩ: đặt tính thẳng cột: đơn vị thẳng đơn vị, chục thẳng chục. Trừ từ phải sang trái: trừ đơn vị trước, rồi trừ chục.\nTự kiểm tra: lấy kết quả cộng 3 phải ra 98."
+    },
+    {
+     "id": "t5-q4",
+     "q": "66 − 5 = ?",
+     "options": [
+      "16",
+      "61",
+      "60",
+      "71"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Kết quả phép trừ.\nDấu hiệu nhận biết: 5 chỉ trừ vào hàng đơn vị.\nCách nghĩ: đặt tính thẳng cột: đơn vị thẳng đơn vị, chục thẳng chục. Trừ từ phải sang trái: trừ đơn vị trước, rồi trừ chục.\nTự kiểm tra: đừng trừ 5 vào hàng chục."
+    },
+    {
+     "id": "t5-q5",
+     "q": "77 − 7 = ?",
+     "options": [
+      "0",
+      "70",
+      "7",
+      "77"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Kết quả phép trừ.\nDấu hiệu nhận biết: số trừ bằng chữ số đơn vị của số bị trừ.\nCách nghĩ: trừ hàng đơn vị trước: 7 − 7 còn mấy? Hàng chục giữ nguyên.\nTự kiểm tra: kết quả là số tròn chục."
+    },
+    {
+     "id": "t5-q6",
+     "q": "Hai phép tính nào có cùng kết quả?",
+     "options": [
+      "98 − 3 và 66 − 5",
+      "77 − 7 và 65 − 4",
+      "66 − 5 và 96 − 1",
+      "98 − 3 và 96 − 1"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm cặp phép trừ có kết quả bằng nhau.\nDấu hiệu nhận biết: mỗi lựa chọn có hai phép trừ.\nCách nghĩ: tính từng phép trừ, rồi so sánh hai kết quả trong mỗi cặp.\nTự kiểm tra: tính lại cả hai phép trong cặp con chọn."
+    },
+    {
+     "id": "t5-q7",
+     "q": "Diều nào ghi phép tính có kết quả lớn hơn 55?",
+     "options": [
+      "59 − 2",
+      "59 − 6",
+      "59 − 9",
+      "58 − 3"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phép trừ có kết quả lớn hơn 55.\nDấu hiệu nhận biết: \"lớn hơn 55\" -> bằng 55 thì không được.\nCách nghĩ: tính kết quả từng phép, rồi so sánh với 55.\nTự kiểm tra: kết quả bằng 55 không phải lớn hơn 55."
+    },
+    {
+     "id": "t5-q8",
+     "q": "70 − 50 = ?",
+     "options": [
+      "40",
+      "2",
+      "20",
+      "30"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Trừ nhẩm số tròn chục.\nDấu hiệu nhận biết: cả hai số tròn chục.\nCách nghĩ: 7 chục trừ 5 chục bằng mấy chục? Đổi ra số.\nTự kiểm tra: kết quả là số tròn chục."
+    },
+    {
+     "id": "t5-q9",
+     "q": "80 − 10 = ?",
+     "options": [
+      "90",
+      "8",
+      "79",
+      "70"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Trừ nhẩm số tròn chục.\nDấu hiệu nhận biết: hai số tròn chục.\nCách nghĩ: 8 chục bớt 1 chục còn mấy chục?\nTự kiểm tra: cộng kết quả với 10 phải ra 80."
+    },
+    {
+     "id": "t5-q10",
+     "q": "60 − 50 = ?",
+     "options": [
+      "1",
+      "10",
+      "11",
+      "20"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Trừ nhẩm số tròn chục.\nDấu hiệu nhận biết: hai số tròn chục.\nCách nghĩ: 6 chục bớt 5 chục còn mấy chục?\nTự kiểm tra: kết quả là số tròn chục, có hai chữ số."
+    },
+    {
+     "id": "t5-q11",
+     "q": "90 − 20 = ?",
+     "options": [
+      "7",
+      "80",
+      "70",
+      "60"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Trừ nhẩm số tròn chục.\nDấu hiệu nhận biết: hai số tròn chục.\nCách nghĩ: đổi ra chục rồi trừ.\nTự kiểm tra: kết quả bé hơn 90."
+    },
+    {
+     "id": "t5-q12",
+     "q": "75 − 25 = ?",
+     "options": [
+      "50",
+      "100",
+      "40",
+      "55"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Kết quả phép trừ.\nDấu hiệu nhận biết: hai số có cùng chữ số đơn vị.\nCách nghĩ: đặt tính thẳng cột: đơn vị thẳng đơn vị, chục thẳng chục. Trừ từ phải sang trái: trừ đơn vị trước, rồi trừ chục.\nTự kiểm tra: lấy kết quả cộng 25 phải ra 75."
+    },
+    {
+     "id": "t5-q13",
+     "q": "86 − 64 = ?",
+     "options": [
+      "32",
+      "12",
+      "22",
+      "20"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Kết quả phép trừ.\nDấu hiệu nhận biết: trừ hai số có hai chữ số.\nCách nghĩ: đặt tính thẳng cột: đơn vị thẳng đơn vị, chục thẳng chục. Trừ từ phải sang trái: trừ đơn vị trước, rồi trừ chục.\nTự kiểm tra: đơn vị 6 − 4, chục 8 − 6."
+    },
+    {
+     "id": "t5-q14",
+     "q": "77 − 53 = ?",
+     "options": [
+      "24",
+      "34",
+      "20",
+      "33"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Kết quả phép trừ.\nDấu hiệu nhận biết: trừ hai số có hai chữ số.\nCách nghĩ: đặt tính thẳng cột: đơn vị thẳng đơn vị, chục thẳng chục. Trừ từ phải sang trái: trừ đơn vị trước, rồi trừ chục.\nTự kiểm tra: thử lại bằng phép cộng."
+    },
+    {
+     "id": "t5-q15",
+     "q": "95 − 41 = ?",
+     "options": [
+      "44",
+      "64",
+      "53",
+      "54"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Kết quả phép trừ.\nDấu hiệu nhận biết: trừ hai số có hai chữ số.\nCách nghĩ: đặt tính thẳng cột: đơn vị thẳng đơn vị, chục thẳng chục. Trừ từ phải sang trái: trừ đơn vị trước, rồi trừ chục.\nTự kiểm tra: cộng kết quả với 41 phải ra 95."
+    },
+    {
+     "id": "t5-q16",
+     "q": "Một xe buýt chở 29 hành khách. Đến bến có 5 hành khách xuống xe. Hỏi trên xe còn lại bao nhiêu hành khách?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "🚌",
+        "items": [
+         {
+          "icon": "🧑",
+          "count": 29
+         }
+        ],
+        "caption": "Xe chở 29 khách"
+       },
+       {
+        "who": "🚌",
+        "to": "🚏",
+        "items": [
+         {
+          "icon": "🧑",
+          "count": 5
+         }
+        ],
+        "caption": "5 khách xuống"
+       },
+       {
+        "who": "🚌",
+        "items": [
+         {
+          "icon": "🧑",
+          "count": "?"
+         }
+        ],
+        "caption": "Còn lại ? khách"
+       }
+      ]
+     },
+     "options": [
+      "34 hành khách",
+      "24 hành khách",
+      "25 hành khách",
+      "19 hành khách"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số khách còn trên xe.\nDấu hiệu nhận biết: \"xuống xe\", \"còn lại\" -> bớt đi.\nCách nghĩ: lúc đầu có bao nhiêu người? Bao nhiêu người xuống? Bớt đi thì làm phép gì?\nTự kiểm tra: số khách còn lại phải ít hơn lúc đầu."
+    },
+    {
+     "id": "t5-q17",
+     "q": "Có 18 bạn rùa và thỏ chơi trốn tìm, trong đó có 8 bạn rùa. Hỏi có bao nhiêu bạn thỏ?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "🌳",
+        "items": [
+         {
+          "icon": "🐢",
+          "count": 8
+         },
+         {
+          "icon": "🐰",
+          "count": "?"
+         }
+        ],
+        "caption": "Tất cả 18 bạn, 8 bạn rùa"
+       }
+      ]
+     },
+     "options": [
+      "26 bạn",
+      "10 bạn",
+      "8 bạn",
+      "18 bạn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số bạn thỏ.\nDấu hiệu nhận biết: biết cả hai nhóm và một nhóm.\nCách nghĩ: lấy tất cả các bạn bớt đi số bạn rùa thì còn số bạn thỏ.\nTự kiểm tra: số rùa cộng số thỏ phải ra 18."
+    },
+    {
+     "id": "t5-q18",
+     "q": "Cây dừa có 48 quả. Các bạn đã hái xuống 5 quả. Hỏi trên cây còn lại bao nhiêu quả dừa?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "🌴",
+        "items": [
+         {
+          "icon": "🥥",
+          "count": 48
+         }
+        ],
+        "caption": "Cây có 48 quả"
+       },
+       {
+        "who": "🌴",
+        "to": "👧",
+        "items": [
+         {
+          "icon": "🥥",
+          "count": 5
+         }
+        ],
+        "caption": "Hái xuống 5 quả"
+       },
+       {
+        "who": "🌴",
+        "items": [
+         {
+          "icon": "🥥",
+          "count": "?"
+         }
+        ],
+        "caption": "Còn lại ? quả"
+       }
+      ]
+     },
+     "options": [
+      "53 quả",
+      "42 quả",
+      "98 quả",
+      "43 quả"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số dừa còn trên cây.\nDấu hiệu nhận biết: \"hái xuống\", \"còn lại\".\nCách nghĩ: số dừa trên cây ít đi. Lấy số dừa lúc đầu bớt số đã hái.\nTự kiểm tra: cộng số dừa còn lại với số đã hái phải ra 48."
+    },
+    {
+     "id": "t5-q19",
+     "q": "Vườn có 75 cây nhãn và cây vải, trong đó có 25 cây nhãn. Hỏi có bao nhiêu cây vải?",
+     "options": [
+      "50 cây",
+      "100 cây",
+      "40 cây",
+      "25 cây"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số cây vải.\nDấu hiệu nhận biết: biết tổng số cây và số cây nhãn.\nCách nghĩ: lấy tổng số cây bớt đi số cây nhãn.\nTự kiểm tra: số cây nhãn cộng số cây vải phải bằng 75."
+    },
+    {
+     "id": "t5-q20",
+     "q": "Có 86 viên gạch. Rô-bốt lấy 50 viên để xây tường. Hỏi còn lại bao nhiêu viên gạch?",
+     "options": [
+      "56 viên",
+      "46 viên",
+      "36 viên",
+      "30 viên"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số gạch còn lại.\nDấu hiệu nhận biết: \"lấy\", \"còn lại\" -> bớt đi.\nCách nghĩ: trừ đi 5 chục: chữ số đơn vị giữ nguyên, chữ số chục bớt 5.\nTự kiểm tra: kết quả cộng 50 phải ra 86."
+    },
+    {
+     "id": "t5-q21",
+     "q": "Cây thị có 74 quả. Gió làm rụng 21 quả. Hỏi trên cây còn lại bao nhiêu quả?",
+     "options": [
+      "95 quả",
+      "43 quả",
+      "52 quả",
+      "53 quả"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số quả thị còn lại.\nDấu hiệu nhận biết: \"rụng\", \"còn lại\".\nCách nghĩ: đặt tính thẳng cột: đơn vị thẳng đơn vị, chục thẳng chục. Trừ từ phải sang trái: trừ đơn vị trước, rồi trừ chục.\nTự kiểm tra: số quả còn lại phải ít hơn 74."
+    },
+    {
+     "id": "t5-q22",
+     "q": "Một chiến binh uống 49 quả bầu nước trong hai ngày. Ngày thứ nhất uống 25 quả. Hỏi ngày thứ hai uống bao nhiêu quả?",
+     "options": [
+      "74 quả",
+      "24 quả",
+      "14 quả",
+      "25 quả"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số quả bầu uống ngày thứ hai.\nDấu hiệu nhận biết: biết tổng hai ngày và số của một ngày.\nCách nghĩ: lấy tổng bớt đi số của ngày thứ nhất.\nTự kiểm tra: cộng số của hai ngày phải ra 49."
+    },
+    {
+     "id": "t5-q23",
+     "q": "Tàu C có 15 toa, trong đó 3 toa chở hàng, còn lại là toa chở khách. Có bao nhiêu toa chở khách?",
+     "options": [
+      "18 toa",
+      "13 toa",
+      "12 toa",
+      "3 toa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số toa chở khách.\nDấu hiệu nhận biết: \"còn lại\" -> bớt đi số toa chở hàng.\nCách nghĩ: lấy tổng số toa trừ số toa chở hàng.\nTự kiểm tra: toa hàng cộng toa khách phải bằng 15."
+    },
+    {
+     "id": "t5-q24",
+     "q": "Quả dưa nào ghi phép tính có kết quả lớn nhất?",
+     "options": [
+      "70 − 20",
+      "54 − 14",
+      "35 − 10",
+      "60 − 30"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phép trừ có kết quả lớn nhất.\nDấu hiệu nhận biết: mỗi quả dưa ghi một phép trừ.\nCách nghĩ: tính kết quả từng phép, rồi so sánh tìm số lớn nhất.\nTự kiểm tra: tính lại phép con chọn."
+    },
+    {
+     "id": "t5-q25",
+     "q": "Bạn nào cầm thẻ có kết quả lớn nhất?",
+     "options": [
+      "Thẻ 65 − 41",
+      "Thẻ 89 − 60",
+      "Thẻ 67 − 36",
+      "Thẻ 58 − 30"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thẻ có kết quả lớn nhất.\nDấu hiệu nhận biết: so sánh kết quả, không so sánh số bị trừ.\nCách nghĩ: tính từng thẻ, viết kết quả ra rồi so sánh.\nTự kiểm tra: số bị trừ lớn nhất chưa chắc cho kết quả lớn nhất."
+    },
+    {
+     "id": "t5-q26",
+     "q": "20 + 40 + 1 = ?",
+     "options": [
+      "61",
+      "60",
+      "25",
+      "71"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính dãy hai phép cộng.\nDấu hiệu nhận biết: có hai dấu cộng.\nCách nghĩ: tính từ trái sang phải: tính 20 + 40 trước, rồi cộng tiếp 1.\nTự kiểm tra: kết quả không phải số tròn chục vì cộng thêm 1."
+    },
+    {
+     "id": "t5-q27",
+     "q": "15 − 2 − 1 = ?",
+     "options": [
+      "14",
+      "13",
+      "18",
+      "12"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính dãy hai phép trừ.\nDấu hiệu nhận biết: có hai dấu trừ.\nCách nghĩ: tính từ trái sang phải: 15 − 2 trước, rồi trừ tiếp 1.\nTự kiểm tra: kết quả phải bé hơn 15."
+    },
+    {
+     "id": "t5-q28",
+     "q": "40 + 15 + 2 = ?",
+     "options": [
+      "55",
+      "57",
+      "59",
+      "47"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính dãy hai phép cộng.\nDấu hiệu nhận biết: có hai dấu cộng.\nCách nghĩ: tính 40 + 15 trước, rồi cộng tiếp 2.\nTự kiểm tra: tính lại từng bước."
+    },
+    {
+     "id": "t5-q29",
+     "q": "Số? 47 − ... = 40",
+     "options": [
+      "4",
+      "7",
+      "40",
+      "47"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm số trừ còn thiếu.\nDấu hiệu nhận biết: kết quả là số tròn chục.\nCách nghĩ: muốn hàng đơn vị còn 0, phải bớt đi hết số đơn vị của 47.\nTự kiểm tra: thay số vào, tính lại."
+    },
+    {
+     "id": "t5-q30",
+     "q": "74 − 21 = 53. Con thử lại thế nào?",
+     "options": [
+      "53 − 21 = 32",
+      "74 + 21 = 95",
+      "53 + 20 = 73",
+      "53 + 21 = 74"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách thử lại phép trừ.\nDấu hiệu nhận biết: thử lại phép trừ bằng phép cộng.\nCách nghĩ: lấy kết quả cộng với số trừ, xem có ra số bị trừ không.\nTự kiểm tra: phép thử lại phải ra đúng số bị trừ."
+    },
+    {
+     "id": "t5-q31",
+     "q": "Phép tính nào đúng?",
+     "options": [
+      "67 − 47 = 20",
+      "67 − 47 = 30",
+      "67 − 47 = 24",
+      "67 − 47 = 10"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Kết quả đúng của 67 − 47.\nDấu hiệu nhận biết: hai số có cùng chữ số đơn vị.\nCách nghĩ: đặt tính thẳng cột: đơn vị thẳng đơn vị, chục thẳng chục. Trừ từ phải sang trái: trừ đơn vị trước, rồi trừ chục.\nTự kiểm tra: cộng kết quả với 47 phải ra 67."
+    },
+    {
+     "id": "t5-q32",
+     "q": "45 + 33 = ?",
+     "options": [
+      "12",
+      "77",
+      "78",
+      "88"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Kết quả phép cộng.\nDấu hiệu nhận biết: cộng hai số có hai chữ số.\nCách nghĩ: cộng đơn vị với đơn vị, chục với chục.\nTự kiểm tra: kết quả lớn hơn 45."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Bài 34. Xem giờ đúng trên đồng hồ (và phần xem giờ Bài 36–37)",
+   "theory": {
+    "intro": "Bài này giúp con xem giờ đúng trên đồng hồ: biết kim ngắn, kim dài, đọc giờ và biết lúc mấy giờ thì làm việc gì.",
+    "sections": [
+     {
+      "heading": "1. Mặt đồng hồ",
+      "content": "Mặt đồng hồ có các số từ 1 đến 12.\nĐồng hồ có kim ngắn chỉ giờ và kim dài chỉ phút.",
+      "figure": {
+       "type": "clock",
+       "hour": 9,
+       "minute": 0
+      },
+      "examples": [
+       "Đồng hồ trong hình: kim dài chỉ số 12, kim ngắn chỉ số 9 -> 9 giờ."
+      ]
+     },
+     {
+      "heading": "2. Xem giờ đúng",
+      "content": "Khi kim dài chỉ vào số 12 thì đồng hồ chỉ giờ đúng.\nKim ngắn chỉ vào số nào thì đó là số giờ.\nKhi cả hai kim cùng chỉ vào số 12 thì đồng hồ chỉ 12 giờ.",
+      "examples": [
+       "Kim dài chỉ 12, kim ngắn chỉ 3 -> 3 giờ.",
+       "Hai kim trùng nhau ở số 12 -> 12 giờ."
+      ]
+     },
+     {
+      "heading": "3. Giờ và công việc hằng ngày",
+      "content": "Trong sách, các bạn học bài lúc 9 giờ, đi ăn lúc 11 giờ, đá bóng lúc 5 giờ, đi ngủ lúc 10 giờ.\nCon nên dậy sớm, ăn đúng giờ, ngủ đúng giờ. Không nên thức dậy lúc 10 giờ sáng hay chơi điện tử lúc 10 giờ tối như bạn Việt.",
+      "examples": [
+       "Câu chuyện Rùa và Thỏ: xuất phát lúc 6 giờ, Thỏ bắt bướm lúc 7 giờ, Thỏ ngủ quên lúc 9 giờ, Rùa về đích lúc 10 giờ."
+      ]
+     },
+     {
+      "heading": "4. So sánh giờ sớm, muộn",
+      "content": "Trong cùng một buổi, giờ có số bé hơn là sớm hơn, giờ có số lớn hơn là muộn hơn.\nVí dụ trong sách: ở công viên, ảo thuật lúc 3 giờ, phim hoạt hình 5D lúc 4 giờ, xiếc cá heo lúc 5 giờ (buổi chiều). Mi đến lúc 2 giờ chiều thì kịp xem cả ba tiết mục này.",
+      "examples": [
+       "7 giờ sáng sớm hơn 8 giờ sáng."
+      ]
+     }
+    ],
+    "memorize": [
+     "Kim ngắn chỉ giờ, kim dài chỉ phút.",
+     "Kim dài chỉ số 12 -> giờ đúng.",
+     "Kim ngắn chỉ số nào -> bấy nhiêu giờ.",
+     "Hai kim cùng chỉ số 12 -> 12 giờ.",
+     "Mặt đồng hồ có các số từ 1 đến 12."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t6-q1",
+     "q": "Đồng hồ chỉ mấy giờ?",
+     "figure": {
+      "type": "clock",
+      "hour": 3,
+      "minute": 0
+     },
+     "options": [
+      "12 giờ",
+      "4 giờ",
+      "3 giờ",
+      "2 giờ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đọc giờ đúng trên đồng hồ.\nDấu hiệu nhận biết: kim dài chỉ số 12 -> đồng hồ chỉ giờ đúng.\nCách nghĩ: nhìn kim ngắn. Kim ngắn chỉ vào số nào thì đó là số giờ.\nTự kiểm tra: đừng đọc nhầm kim dài thành số giờ."
+    },
+    {
+     "id": "t6-q2",
+     "q": "Đồng hồ chỉ mấy giờ?",
+     "figure": {
+      "type": "clock",
+      "hour": 7,
+      "minute": 0
+     },
+     "options": [
+      "7 giờ",
+      "12 giờ",
+      "6 giờ",
+      "8 giờ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đọc giờ đúng trên đồng hồ.\nDấu hiệu nhận biết: kim dài chỉ số 12 -> đồng hồ chỉ giờ đúng.\nCách nghĩ: nhìn kim ngắn. Kim ngắn chỉ vào số nào thì đó là số giờ.\nTự kiểm tra: đừng đọc nhầm kim dài thành số giờ."
+    },
+    {
+     "id": "t6-q3",
+     "q": "Đồng hồ chỉ mấy giờ?",
+     "figure": {
+      "type": "clock",
+      "hour": 9,
+      "minute": 0
+     },
+     "options": [
+      "12 giờ",
+      "3 giờ",
+      "10 giờ",
+      "9 giờ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đọc giờ đúng trên đồng hồ.\nDấu hiệu nhận biết: kim dài chỉ số 12 -> đồng hồ chỉ giờ đúng.\nCách nghĩ: nhìn kim ngắn. Kim ngắn chỉ vào số nào thì đó là số giờ.\nTự kiểm tra: đừng đọc nhầm kim dài thành số giờ."
+    },
+    {
+     "id": "t6-q4",
+     "q": "Đồng hồ chỉ mấy giờ?",
+     "figure": {
+      "type": "clock",
+      "hour": 11,
+      "minute": 0
+     },
+     "options": [
+      "12 giờ",
+      "11 giờ",
+      "1 giờ",
+      "10 giờ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đọc giờ đúng trên đồng hồ.\nDấu hiệu nhận biết: kim dài chỉ số 12 -> đồng hồ chỉ giờ đúng.\nCách nghĩ: nhìn kim ngắn. Kim ngắn chỉ vào số nào thì đó là số giờ.\nTự kiểm tra: đừng đọc nhầm kim dài thành số giờ."
+    },
+    {
+     "id": "t6-q5",
+     "q": "Đồng hồ chỉ mấy giờ?",
+     "figure": {
+      "type": "clock",
+      "hour": 5,
+      "minute": 0
+     },
+     "options": [
+      "12 giờ",
+      "5 giờ",
+      "6 giờ",
+      "4 giờ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đọc giờ đúng trên đồng hồ.\nDấu hiệu nhận biết: kim dài chỉ số 12 -> đồng hồ chỉ giờ đúng.\nCách nghĩ: nhìn kim ngắn. Kim ngắn chỉ vào số nào thì đó là số giờ.\nTự kiểm tra: đừng đọc nhầm kim dài thành số giờ."
+    },
+    {
+     "id": "t6-q6",
+     "q": "Đồng hồ chỉ mấy giờ?",
+     "figure": {
+      "type": "clock",
+      "hour": 12,
+      "minute": 0
+     },
+     "options": [
+      "6 giờ",
+      "1 giờ",
+      "11 giờ",
+      "12 giờ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đọc giờ đúng trên đồng hồ.\nDấu hiệu nhận biết: kim dài chỉ số 12 -> đồng hồ chỉ giờ đúng.\nCách nghĩ: nhìn kim ngắn. Kim ngắn chỉ vào số nào thì đó là số giờ.\nTự kiểm tra: khi hai kim trùng nhau, con nhìn xem cả hai cùng chỉ vào số nào."
+    },
+    {
+     "id": "t6-q7",
+     "q": "Đồng hồ chỉ mấy giờ?",
+     "figure": {
+      "type": "clock",
+      "hour": 6,
+      "minute": 0
+     },
+     "options": [
+      "6 giờ",
+      "12 giờ",
+      "7 giờ",
+      "5 giờ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đọc giờ đúng trên đồng hồ.\nDấu hiệu nhận biết: kim dài chỉ số 12 -> đồng hồ chỉ giờ đúng.\nCách nghĩ: nhìn kim ngắn. Kim ngắn chỉ vào số nào thì đó là số giờ.\nTự kiểm tra: đừng đọc nhầm kim dài thành số giờ."
+    },
+    {
+     "id": "t6-q8",
+     "q": "Đồng hồ chỉ mấy giờ?",
+     "figure": {
+      "type": "clock",
+      "hour": 10,
+      "minute": 0
+     },
+     "options": [
+      "12 giờ",
+      "2 giờ",
+      "10 giờ",
+      "11 giờ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đọc giờ đúng trên đồng hồ.\nDấu hiệu nhận biết: kim dài chỉ số 12 -> đồng hồ chỉ giờ đúng.\nCách nghĩ: nhìn kim ngắn. Kim ngắn chỉ vào số nào thì đó là số giờ.\nTự kiểm tra: đừng đọc nhầm kim dài thành số giờ."
+    },
+    {
+     "id": "t6-q9",
+     "q": "Đồng hồ chỉ mấy giờ?",
+     "figure": {
+      "type": "clock",
+      "hour": 2,
+      "minute": 0
+     },
+     "options": [
+      "12 giờ",
+      "10 giờ",
+      "3 giờ",
+      "2 giờ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đọc giờ đúng trên đồng hồ.\nDấu hiệu nhận biết: kim dài chỉ số 12 -> đồng hồ chỉ giờ đúng.\nCách nghĩ: nhìn kim ngắn. Kim ngắn chỉ vào số nào thì đó là số giờ.\nTự kiểm tra: đừng đọc nhầm kim dài thành số giờ."
+    },
+    {
+     "id": "t6-q10",
+     "q": "Đồng hồ chỉ mấy giờ?",
+     "figure": {
+      "type": "clock",
+      "hour": 8,
+      "minute": 0
+     },
+     "options": [
+      "12 giờ",
+      "8 giờ",
+      "4 giờ",
+      "9 giờ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đọc giờ đúng trên đồng hồ.\nDấu hiệu nhận biết: kim dài chỉ số 12 -> đồng hồ chỉ giờ đúng.\nCách nghĩ: nhìn kim ngắn. Kim ngắn chỉ vào số nào thì đó là số giờ.\nTự kiểm tra: đừng đọc nhầm kim dài thành số giờ."
+    },
+    {
+     "id": "t6-q11",
+     "q": "Đồng hồ chỉ mấy giờ?",
+     "figure": {
+      "type": "clock",
+      "hour": 4,
+      "minute": 0
+     },
+     "options": [
+      "12 giờ",
+      "8 giờ",
+      "4 giờ",
+      "5 giờ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đọc giờ đúng trên đồng hồ.\nDấu hiệu nhận biết: kim dài chỉ số 12 -> đồng hồ chỉ giờ đúng.\nCách nghĩ: nhìn kim ngắn. Kim ngắn chỉ vào số nào thì đó là số giờ.\nTự kiểm tra: đừng đọc nhầm kim dài thành số giờ."
+    },
+    {
+     "id": "t6-q12",
+     "q": "Đồng hồ chỉ mấy giờ?",
+     "figure": {
+      "type": "clock",
+      "hour": 1,
+      "minute": 0
+     },
+     "options": [
+      "1 giờ",
+      "12 giờ",
+      "11 giờ",
+      "2 giờ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đọc giờ đúng trên đồng hồ.\nDấu hiệu nhận biết: kim dài chỉ số 12 -> đồng hồ chỉ giờ đúng.\nCách nghĩ: nhìn kim ngắn. Kim ngắn chỉ vào số nào thì đó là số giờ.\nTự kiểm tra: đừng đọc nhầm kim dài thành số giờ."
+    },
+    {
+     "id": "t6-q13",
+     "q": "Trên đồng hồ, kim ngắn chỉ gì?",
+     "options": [
+      "Chỉ phút",
+      "Chỉ ngày",
+      "Chỉ giờ",
+      "Chỉ tháng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Kim ngắn cho con biết điều gì.\nDấu hiệu nhận biết: đồng hồ có hai kim: kim ngắn và kim dài.\nCách nghĩ: khi đọc \"3 giờ\", con nhìn vào kim nào để biết số 3?\nTự kiểm tra: đồng hồ không cho biết ngày hay tháng."
+    },
+    {
+     "id": "t6-q14",
+     "q": "Đồng hồ chỉ giờ đúng khi kim dài chỉ vào số mấy?",
+     "options": [
+      "Số 12",
+      "Số 6",
+      "Số 3",
+      "Số 1"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vị trí kim dài khi giờ đúng.\nDấu hiệu nhận biết: giờ đúng là \"tròn giờ\", không có phút lẻ.\nCách nghĩ: con nhìn lại các đồng hồ chỉ giờ đúng trong bài. Kim dài luôn hướng thẳng lên trên, vào số ở đỉnh mặt đồng hồ.\nTự kiểm tra: số ở đỉnh mặt đồng hồ là số lớn nhất trên mặt đồng hồ."
+    },
+    {
+     "id": "t6-q15",
+     "q": "Kim dài chỉ số 12, kim ngắn chỉ số 4. Đồng hồ chỉ mấy giờ?",
+     "options": [
+      "12 giờ",
+      "16 giờ",
+      "8 giờ",
+      "4 giờ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đọc giờ khi biết vị trí hai kim.\nDấu hiệu nhận biết: kim dài chỉ 12 -> giờ đúng.\nCách nghĩ: số giờ là số mà kim ngắn chỉ vào.\nTự kiểm tra: không cộng hai số lại với nhau."
+    },
+    {
+     "id": "t6-q16",
+     "q": "Rô-bốt nói: \"Hai kim cùng chỉ vào số 12 là 12 giờ.\" Rô-bốt nói đúng hay sai?",
+     "options": [
+      "Sai",
+      "Đúng",
+      "Chỉ đúng buổi sáng",
+      "Không biết được"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Kiểm tra lời Rô-bốt.\nDấu hiệu nhận biết: kim dài chỉ 12 -> giờ đúng; kim ngắn chỉ số giờ.\nCách nghĩ: kim dài chỉ 12 thì là giờ đúng. Kim ngắn cũng chỉ 12 thì là mấy giờ?\nTự kiểm tra: so sánh với câu Rô-bốt nói."
+    },
+    {
+     "id": "t6-q17",
+     "q": "Rùa và Thỏ xuất phát lúc 6 giờ, Rùa về đích lúc 10 giờ. Rùa về đích muộn hơn hay sớm hơn lúc xuất phát?",
+     "options": [
+      "Sớm hơn",
+      "Muộn hơn",
+      "Cùng lúc",
+      "Không biết được"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? So sánh hai giờ.\nDấu hiệu nhận biết: cùng một buổi, giờ số lớn hơn là muộn hơn.\nCách nghĩ: so sánh 6 và 10. Về đích là sau khi chạy nên giờ sẽ thế nào?\nTự kiểm tra: phải chạy xong mới về đích."
+    },
+    {
+     "id": "t6-q18",
+     "q": "Trong câu chuyện, Thỏ bắt bướm lúc 7 giờ, ngủ quên lúc 9 giờ. Việc nào xảy ra trước?",
+     "options": [
+      "Ngủ quên",
+      "Cùng lúc",
+      "Không biết được",
+      "Bắt bướm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Việc nào xảy ra trước.\nDấu hiệu nhận biết: giờ có số bé hơn thì xảy ra trước (cùng buổi).\nCách nghĩ: so sánh 7 và 9.\nTự kiểm tra: đọc lại câu chuyện theo thứ tự giờ."
+    },
+    {
+     "id": "t6-q19",
+     "q": "Ở công viên: ảo thuật lúc 3 giờ, phim hoạt hình 5D lúc 4 giờ, xiếc cá heo lúc 5 giờ chiều. Tiết mục nào bắt đầu sớm nhất?",
+     "options": [
+      "Ảo thuật",
+      "Phim hoạt hình 5D",
+      "Xiếc cá heo",
+      "Cùng lúc"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tiết mục bắt đầu sớm nhất.\nDấu hiệu nhận biết: \"sớm nhất\" -> giờ có số bé nhất.\nCách nghĩ: so sánh 3, 4, 5.\nTự kiểm tra: tiết mục sớm nhất có giờ bé hơn hai tiết mục kia."
+    },
+    {
+     "id": "t6-q20",
+     "q": "Lễ hội hoá trang lúc 10 giờ, nhạc nước lúc 11 giờ sáng. Mi đến công viên lúc 2 giờ chiều. Mi có xem kịp nhạc nước không?",
+     "options": [
+      "Kịp",
+      "Kịp xem một nửa",
+      "Không kịp",
+      "Không biết được"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Mi có đến kịp giờ không.\nDấu hiệu nhận biết: nhạc nước buổi sáng, Mi đến buổi chiều.\nCách nghĩ: buổi sáng đến trước buổi chiều. Lúc Mi đến, tiết mục đó đã diễn ra chưa?\nTự kiểm tra: muốn xem được thì phải đến trước giờ bắt đầu."
+    },
+    {
+     "id": "t6-q21",
+     "q": "Con thường thức dậy đi học vào lúc nào thì hợp lí?",
+     "options": [
+      "10 giờ sáng",
+      "12 giờ trưa",
+      "10 giờ tối",
+      "6 giờ sáng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Giờ thức dậy hợp lí để đi học.\nDấu hiệu nhận biết: đi học vào buổi sáng sớm.\nCách nghĩ: con phải dậy, vệ sinh, ăn sáng rồi mới đến lớp. Giờ nào là buổi sáng sớm?\nTự kiểm tra: giờ buổi tối và buổi trưa không phải lúc thức dậy."
+    },
+    {
+     "id": "t6-q22",
+     "q": "Bạn Việt chơi điện tử lúc 10 giờ tối. Việc đó có nên không?",
+     "options": [
+      "Nên, vì chơi càng khuya càng tốt",
+      "Không nên, vì đó là giờ đi ngủ",
+      "Nên, vì buổi tối rảnh",
+      "Không sao cả"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhận xét việc làm của Việt.\nDấu hiệu nhận biết: 10 giờ tối là đã khuya.\nCách nghĩ: buổi tối muộn, trẻ em cần làm gì để sáng hôm sau khoẻ?\nTự kiểm tra: nghĩ xem bố mẹ, thầy cô thường khuyên gì."
+    },
+    {
+     "id": "t6-q23",
+     "q": "Đồng hồ chỉ 8 giờ. Kim ngắn chỉ vào số mấy?",
+     "options": [
+      "Số 12",
+      "Số 4",
+      "Số 8",
+      "Số 9"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Vị trí kim ngắn khi biết giờ.\nDấu hiệu nhận biết: giờ đúng, kim ngắn chỉ số giờ.\nCách nghĩ: kim ngắn chỉ số giờ. Số giờ là bao nhiêu?\nTự kiểm tra: kim dài mới chỉ số 12."
+    },
+    {
+     "id": "t6-q24",
+     "q": "Đồng hồ chỉ 5 giờ. Kim dài chỉ vào số mấy?",
+     "options": [
+      "Số 12",
+      "Số 5",
+      "Số 6",
+      "Số 1"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vị trí kim dài lúc giờ đúng.\nDấu hiệu nhận biết: giờ đúng, không có phút lẻ.\nCách nghĩ: lúc giờ đúng, kim dài luôn chỉ vào số ở trên cùng của mặt đồng hồ.\nTự kiểm tra: kim ngắn mới chỉ số giờ."
+    },
+    {
+     "id": "t6-q25",
+     "q": "Mặt đồng hồ có các số từ mấy đến mấy?",
+     "options": [
+      "Từ 0 đến 10",
+      "Từ 1 đến 10",
+      "Từ 1 đến 12",
+      "Từ 1 đến 100"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Các số trên mặt đồng hồ.\nDấu hiệu nhận biết: nhìn đồng hồ treo tường ở nhà hoặc ở lớp.\nCách nghĩ: số nhỏ nhất trên mặt đồng hồ là số mấy? Số ở trên cùng là số mấy?\nTự kiểm tra: số ở trên cùng cũng là số kim dài chỉ khi giờ đúng."
+    },
+    {
+     "id": "t6-q26",
+     "q": "Chuyến bay Hà Nội – Đà Nẵng cất cánh lúc 7 giờ, chuyến Hà Nội – TP. Hồ Chí Minh lúc 8 giờ. Chuyến nào bay sớm hơn?",
+     "options": [
+      "Hà Nội – Đà Nẵng",
+      "Hà Nội – TP. Hồ Chí Minh",
+      "Hai chuyến cùng lúc",
+      "Không biết được"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chuyến bay cất cánh sớm hơn.\nDấu hiệu nhận biết: \"sớm hơn\" -> giờ có số bé hơn.\nCách nghĩ: so sánh 7 và 8.\nTự kiểm tra: chuyến sớm hơn có giờ bé hơn."
+    },
+    {
+     "id": "t6-q27",
+     "q": "Bạn nào cầm đồng hồ chỉ 7 giờ? Mai cầm đồng hồ có kim ngắn chỉ 9, Nam cầm đồng hồ có kim ngắn chỉ 7, Mi cầm đồng hồ có kim ngắn chỉ 12 (kim dài đều chỉ 12).",
+     "options": [
+      "Mai",
+      "Mi",
+      "Không bạn nào",
+      "Nam"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm đồng hồ chỉ 7 giờ.\nDấu hiệu nhận biết: kim dài đều chỉ 12 -> giờ đúng.\nCách nghĩ: xem kim ngắn của từng bạn chỉ vào số nào.\nTự kiểm tra: kim ngắn chỉ đúng số giờ cần tìm."
+    },
+    {
+     "id": "t6-q28",
+     "q": "Lúc 11 giờ trưa, các bạn thường làm gì?",
+     "options": [
+      "Đi ngủ buổi tối",
+      "Đi ăn trưa",
+      "Thức dậy buổi sáng",
+      "Ăn tối"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc làm hợp với giờ trong đề.\nDấu hiệu nhận biết: \"trưa\".\nCách nghĩ: buổi trưa mọi người thường làm gì? Trong sách các bạn làm gì lúc 11 giờ?\nTự kiểm tra: loại những việc của buổi tối."
+    },
+    {
+     "id": "t6-q29",
+     "q": "Đồng hồ chỉ 3 giờ. Hai kim chỉ vào đâu?",
+     "options": [
+      "Kim ngắn chỉ số 12, kim dài chỉ số 3",
+      "Kim ngắn chỉ số 3, kim dài chỉ số 12",
+      "Hai kim cùng chỉ số 3",
+      "Kim ngắn chỉ số 3, kim dài chỉ số 6"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Vị trí hai kim khi đồng hồ chỉ giờ đúng.\nDấu hiệu nhận biết: giờ đúng.\nCách nghĩ: kim nào chỉ số giờ? Lúc giờ đúng, kim còn lại luôn chỉ vào số ở trên cùng mặt đồng hồ.\nTự kiểm tra: đừng đổi chỗ vai trò của kim ngắn và kim dài."
+    },
+    {
+     "id": "t6-q30",
+     "q": "Bây giờ là 9 giờ. Một giờ nữa là mấy giờ?",
+     "figure": {
+      "type": "clock",
+      "hour": 9,
+      "minute": 0
+     },
+     "options": [
+      "8 giờ",
+      "9 giờ",
+      "11 giờ",
+      "10 giờ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Giờ sau một tiếng nữa.\nDấu hiệu nhận biết: \"một giờ nữa\" -> thêm 1.\nCách nghĩ: kim ngắn sẽ dịch sang số tiếp theo trên mặt đồng hồ.\nTự kiểm tra: giờ sau phải muộn hơn giờ bây giờ."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Bài 35–37. Các ngày trong tuần. Thực hành xem lịch",
+   "theory": {
+    "intro": "Bài này giúp con nhớ 7 ngày trong tuần theo thứ tự, biết hôm qua – hôm nay – ngày mai, và xem lịch để biết một ngày là thứ mấy.",
+    "sections": [
+     {
+      "heading": "1. Một tuần lễ có 7 ngày",
+      "content": "Các ngày trong tuần theo thứ tự: thứ Hai, thứ Ba, thứ Tư, thứ Năm, thứ Sáu, thứ Bảy, Chủ nhật.\nHết Chủ nhật lại đến thứ Hai của tuần sau.",
+      "examples": [
+       "Ngày liền sau thứ Ba là thứ Tư.",
+       "Ngày liền trước thứ Hai là Chủ nhật."
+      ]
+     },
+     {
+      "heading": "2. Hôm qua, hôm nay, ngày mai",
+      "content": "Hôm qua là ngày liền trước hôm nay. Ngày mai là ngày liền sau hôm nay.\nMuốn tìm ngày mai khi biết hôm qua: tìm hôm nay trước, rồi đếm thêm một ngày.",
+      "examples": [
+       "Hôm nay là thứ Tư thì hôm qua là thứ Ba, ngày mai là thứ Năm.",
+       "Nếu hôm qua là thứ Ba thì hôm nay là thứ Tư, ngày mai là thứ Năm."
+      ]
+     },
+     {
+      "heading": "3. Xem lịch",
+      "content": "Tờ lịch cho biết ngày (số) và thứ. Trong một tuần, mỗi ngày đi qua thì số ngày tăng thêm 1 và thứ cũng chuyển sang thứ tiếp theo.",
+      "examples": [
+       "Thứ Ba là ngày 22 thì thứ Tư là ngày 23, thứ Năm là ngày 24, thứ Sáu là ngày 25.",
+       "Nếu ngày 20 là thứ Hai thì ngày 22 là thứ Tư."
+      ]
+     },
+     {
+      "heading": "4. Đọc thời khoá biểu, lịch trình",
+      "content": "Trong sách, Rô-bốt đi du lịch mỗi ngày một nơi: thứ Hai ở Cao Bằng, thứ Ba ở Hà Nội, thứ Tư ở Ninh Bình, thứ Năm ở Đà Nẵng, thứ Sáu ở Nha Trang, thứ Bảy ở TP. Hồ Chí Minh, Chủ nhật ở Cà Mau.\nCây đậu thần của Rô-bốt nảy mầm vào thứ Hai và ra hoa vào thứ Sáu.",
+      "examples": [
+       "Rô-bốt học Tiếng Việt vào thứ Hai, thứ Tư và thứ Sáu."
+      ]
+     }
+    ],
+    "memorize": [
+     "Một tuần có 7 ngày.",
+     "Thứ tự: thứ Hai, thứ Ba, thứ Tư, thứ Năm, thứ Sáu, thứ Bảy, Chủ nhật.",
+     "Hôm qua là ngày liền trước, ngày mai là ngày liền sau hôm nay.",
+     "Sau Chủ nhật là thứ Hai.",
+     "Trong một tuần: sang ngày sau thì số ngày trên lịch thêm 1."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t7-q1",
+     "q": "Một tuần lễ có mấy ngày?",
+     "options": [
+      "5 ngày",
+      "6 ngày",
+      "7 ngày",
+      "10 ngày"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số ngày trong một tuần.\nDấu hiệu nhận biết: đếm các ngày từ thứ Hai đến Chủ nhật.\nCách nghĩ: con vừa đọc tên các ngày vừa xoè ngón tay đếm: thứ Hai, thứ Ba, ...\nTự kiểm tra: nhớ tính cả thứ Bảy và Chủ nhật."
+    },
+    {
+     "id": "t7-q2",
+     "q": "Ngày liền sau thứ Hai là:",
+     "options": [
+      "Thứ Ba",
+      "Chủ nhật",
+      "Thứ Tư",
+      "Thứ Hai"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Ngày đứng ngay sau thứ Hai.\nDấu hiệu nhận biết: \"liền sau\" -> ngày tiếp theo.\nCách nghĩ: đọc các ngày trong tuần theo thứ tự, bắt đầu từ thứ Hai.\nTự kiểm tra: ngày liền sau không phải ngày liền trước."
+    },
+    {
+     "id": "t7-q3",
+     "q": "Ngày liền trước thứ Hai là:",
+     "options": [
+      "Thứ Ba",
+      "Thứ Bảy",
+      "Thứ Sáu",
+      "Chủ nhật"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ngày đứng ngay trước thứ Hai.\nDấu hiệu nhận biết: thứ Hai là ngày đầu tuần.\nCách nghĩ: ngày cuối cùng của tuần trước là ngày nào?\nTự kiểm tra: sau ngày con chọn phải đến ngay thứ Hai."
+    },
+    {
+     "id": "t7-q4",
+     "q": "Ngày liền sau thứ Bảy là:",
+     "options": [
+      "Thứ Tám",
+      "Chủ nhật",
+      "Thứ Hai",
+      "Thứ Sáu"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ngày đứng ngay sau thứ Bảy.\nDấu hiệu nhận biết: không có ngày nào tên \"thứ Tám\".\nCách nghĩ: đọc thứ tự các ngày đến cuối tuần.\nTự kiểm tra: ngày con chọn phải là ngày cuối tuần."
+    },
+    {
+     "id": "t7-q5",
+     "q": "Ngày liền trước thứ Năm là:",
+     "options": [
+      "Thứ Sáu",
+      "Thứ Tư",
+      "Thứ Ba",
+      "Thứ Năm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ngày đứng ngay trước thứ Năm.\nDấu hiệu nhận biết: \"liền trước\" -> lùi một ngày.\nCách nghĩ: đếm lùi từ thứ Năm một ngày.\nTự kiểm tra: sau ngày con chọn phải là thứ Năm."
+    },
+    {
+     "id": "t7-q6",
+     "q": "Hôm nay là thứ Tư. Ngày mai là:",
+     "options": [
+      "Thứ Ba",
+      "Thứ Sáu",
+      "Thứ Tư",
+      "Thứ Năm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ngày mai là thứ mấy.\nDấu hiệu nhận biết: \"ngày mai\" -> ngày liền sau hôm nay.\nCách nghĩ: từ hôm nay, đếm thêm một ngày.\nTự kiểm tra: ngày mai không phải hôm qua."
+    },
+    {
+     "id": "t7-q7",
+     "q": "Hôm nay là thứ Tư. Hôm qua là:",
+     "options": [
+      "Thứ Ba",
+      "Thứ Năm",
+      "Thứ Hai",
+      "Thứ Sáu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hôm qua là thứ mấy.\nDấu hiệu nhận biết: \"hôm qua\" -> ngày liền trước hôm nay.\nCách nghĩ: từ hôm nay, đếm lùi một ngày.\nTự kiểm tra: hôm qua phải đứng trước hôm nay."
+    },
+    {
+     "id": "t7-q8",
+     "q": "Nếu hôm qua là thứ Ba thì ngày mai là thứ mấy?",
+     "options": [
+      "Thứ Tư",
+      "Thứ Hai",
+      "Thứ Năm",
+      "Thứ Sáu"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ngày mai là thứ mấy.\nDấu hiệu nhận biết: đề cho hôm qua, hỏi ngày mai -> cách nhau 2 ngày.\nCách nghĩ: bước 1: tìm hôm nay (sau hôm qua 1 ngày). Bước 2: tìm ngày mai (sau hôm nay 1 ngày).\nTự kiểm tra: đừng dừng ở hôm nay."
+    },
+    {
+     "id": "t7-q9",
+     "q": "Hôm nay là Chủ nhật. Ngày mai là:",
+     "options": [
+      "Thứ Bảy",
+      "Thứ Tám",
+      "Chủ nhật",
+      "Thứ Hai"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ngày liền sau Chủ nhật.\nDấu hiệu nhận biết: Chủ nhật là ngày cuối tuần.\nCách nghĩ: hết tuần này thì bắt đầu tuần mới. Tuần mới bắt đầu bằng ngày nào?\nTự kiểm tra: không có ngày nào tên \"thứ Tám\"."
+    },
+    {
+     "id": "t7-q10",
+     "q": "Các ngày còn thiếu: thứ Hai, ..., thứ Tư, ..., thứ Sáu.",
+     "options": [
+      "Thứ Năm và thứ Ba",
+      "Thứ Ba và thứ Năm",
+      "Thứ Bảy và Chủ nhật",
+      "Thứ Ba và thứ Bảy"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điền các ngày còn thiếu theo thứ tự.\nDấu hiệu nhận biết: các ngày xếp theo thứ tự trong tuần.\nCách nghĩ: đọc to thứ tự các ngày, chỗ trống đầu tiên là ngày sau thứ Hai, chỗ trống thứ hai là ngày sau thứ Tư.\nTự kiểm tra: đọc lại cả dãy sau khi điền, phải đúng thứ tự."
+    },
+    {
+     "id": "t7-q11",
+     "q": "Cây đậu thần của Rô-bốt nảy mầm vào thứ Hai, ra hoa vào thứ Sáu. Việc nào xảy ra trước?",
+     "options": [
+      "Ra hoa",
+      "Cùng một ngày",
+      "Nảy mầm",
+      "Không biết được"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Việc nào xảy ra trước.\nDấu hiệu nhận biết: trong một tuần, ngày đứng trước thì đến trước.\nCách nghĩ: thứ Hai và thứ Sáu, ngày nào đứng trước trong tuần?\nTự kiểm tra: cây phải mọc lên rồi mới ra hoa."
+    },
+    {
+     "id": "t7-q12",
+     "q": "Rô-bốt ở Cao Bằng vào thứ Hai, Hà Nội thứ Ba, Ninh Bình thứ Tư, Đà Nẵng thứ Năm. Thứ Ba Rô-bốt ở đâu?",
+     "options": [
+      "Hà Nội",
+      "Cao Bằng",
+      "Ninh Bình",
+      "Đà Nẵng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nơi Rô-bốt ở vào thứ Ba.\nDấu hiệu nhận biết: mỗi ngày Rô-bốt ở một nơi.\nCách nghĩ: dò trong đề, tìm tên nơi đi cùng với \"thứ Ba\".\nTự kiểm tra: đọc lại cặp ngày – nơi con chọn."
+    },
+    {
+     "id": "t7-q13",
+     "q": "Rô-bốt ở Cao Bằng vào thứ Hai, Hà Nội thứ Ba, Ninh Bình thứ Tư, Đà Nẵng thứ Năm. Rô-bốt ở Đà Nẵng vào thứ mấy?",
+     "options": [
+      "Thứ Hai",
+      "Thứ Ba",
+      "Thứ Năm",
+      "Thứ Tư"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ngày Rô-bốt ở Đà Nẵng.\nDấu hiệu nhận biết: mỗi nơi đi cùng một ngày.\nCách nghĩ: tìm chữ \"Đà Nẵng\" trong đề, xem ngày đi cùng.\nTự kiểm tra: đọc lại cặp ngày – nơi."
+    },
+    {
+     "id": "t7-q14",
+     "q": "Chuyến du lịch của Rô-bốt bắt đầu thứ Hai, mỗi ngày một nơi, đi 7 nơi. Chuyến đi kết thúc vào ngày nào?",
+     "options": [
+      "Chủ nhật",
+      "Thứ Bảy",
+      "Thứ Hai",
+      "Thứ Sáu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Ngày thứ bảy của chuyến đi là thứ mấy.\nDấu hiệu nhận biết: 7 nơi = 7 ngày liên tiếp, bắt đầu từ thứ Hai.\nCách nghĩ: xoè 7 ngón tay, đếm từ thứ Hai, mỗi ngón một ngày. Ngón cuối là ngày nào?\nTự kiểm tra: một tuần đủ 7 ngày bắt đầu từ thứ Hai."
+    },
+    {
+     "id": "t7-q15",
+     "q": "Rô-bốt học Tiếng Việt vào thứ Hai, thứ Tư và thứ Sáu. Mỗi tuần Rô-bốt học Tiếng Việt mấy ngày?",
+     "options": [
+      "2 ngày",
+      "4 ngày",
+      "7 ngày",
+      "3 ngày"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số ngày học Tiếng Việt trong tuần.\nDấu hiệu nhận biết: đề kể tên các ngày.\nCách nghĩ: đếm số ngày được kể tên trong đề.\nTự kiểm tra: đếm lại một lần nữa."
+    },
+    {
+     "id": "t7-q16",
+     "q": "Biết thứ Ba là ngày 22. Thứ Tư là ngày bao nhiêu?",
+     "options": [
+      "Ngày 21",
+      "Ngày 23",
+      "Ngày 24",
+      "Ngày 22"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ngày (số) của thứ Tư.\nDấu hiệu nhận biết: thứ Tư là ngày liền sau thứ Ba.\nCách nghĩ: sang ngày liền sau thì số ngày thêm 1.\nTự kiểm tra: ngày của thứ Tư phải lớn hơn ngày của thứ Ba."
+    },
+    {
+     "id": "t7-q17",
+     "q": "Biết thứ Ba là ngày 22. Thứ Sáu là ngày bao nhiêu?",
+     "options": [
+      "Ngày 24",
+      "Ngày 25",
+      "Ngày 26",
+      "Ngày 23"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ngày (số) của thứ Sáu.\nDấu hiệu nhận biết: từ thứ Ba đến thứ Sáu đi qua thứ Tư, thứ Năm.\nCách nghĩ: đếm tiếp: thứ Tư là ngày tiếp theo, thứ Năm tiếp nữa... mỗi ngày thêm 1.\nTự kiểm tra: đếm lại từng ngày bằng ngón tay."
+    },
+    {
+     "id": "t7-q18",
+     "q": "Nếu ngày 20 là thứ Hai thì ngày 22 là thứ mấy?",
+     "options": [
+      "Thứ Ba",
+      "Thứ Năm",
+      "Thứ Hai",
+      "Thứ Tư"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ngày 22 là thứ mấy.\nDấu hiệu nhận biết: từ ngày 20 đến ngày 22 là thêm 2 ngày.\nCách nghĩ: ngày 21 là thứ mấy? Rồi ngày 22 là thứ mấy?\nTự kiểm tra: đếm từng ngày, mỗi ngày chuyển sang thứ tiếp theo."
+    },
+    {
+     "id": "t7-q19",
+     "q": "Nếu thứ Ba là ngày 11 thì thứ Sáu tuần đó là ngày bao nhiêu?",
+     "options": [
+      "Ngày 14",
+      "Ngày 13",
+      "Ngày 15",
+      "Ngày 12"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Ngày của thứ Sáu.\nDấu hiệu nhận biết: thứ Ba và thứ Sáu cách nhau mấy ngày?\nCách nghĩ: đếm: thứ Tư là ngày tiếp theo của ngày 11, rồi thứ Năm, thứ Sáu... mỗi ngày thêm 1.\nTự kiểm tra: thử đếm ngược từ kết quả về thứ Ba."
+    },
+    {
+     "id": "t7-q20",
+     "q": "Mai đã xé tờ lịch ngày 16, 17, 18. Mai đã xé mấy tờ lịch?",
+     "options": [
+      "2 tờ",
+      "18 tờ",
+      "3 tờ",
+      "16 tờ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số tờ lịch đã xé.\nDấu hiệu nhận biết: mỗi ngày là một tờ lịch.\nCách nghĩ: đếm số ngày được kể trong đề.\nTự kiểm tra: không lấy số ghi trên tờ lịch làm số tờ."
+    },
+    {
+     "id": "t7-q21",
+     "q": "Ngày 16 là thứ Tư, ngày 17 là thứ Năm, ngày 18 là thứ Sáu. Ngày 19 là thứ mấy?",
+     "options": [
+      "Thứ Năm",
+      "Chủ nhật",
+      "Thứ Sáu",
+      "Thứ Bảy"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ngày 19 là thứ mấy.\nDấu hiệu nhận biết: ngày 19 liền sau ngày 18.\nCách nghĩ: ngày 18 là thứ mấy? Ngày liền sau thứ đó là thứ mấy?\nTự kiểm tra: đọc thứ tự các ngày trong tuần."
+    },
+    {
+     "id": "t7-q22",
+     "q": "Thứ Hai Rô-bốt chơi bóng chuyền và tennis. Thứ Sáu Rô-bốt cũng chơi bóng chuyền và tennis. Câu nào đúng?",
+     "options": [
+      "Thứ Hai chơi nhiều môn hơn",
+      "Thứ Hai và thứ Sáu chơi giống nhau",
+      "Thứ Sáu không chơi thể thao",
+      "Thứ Hai không chơi tennis"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? So sánh các môn chơi của hai ngày.\nDấu hiệu nhận biết: đề kể tên môn chơi của từng ngày.\nCách nghĩ: viết ra các môn của thứ Hai, các môn của thứ Sáu rồi so sánh.\nTự kiểm tra: đọc lại đề, kiểm tra câu con chọn."
+    },
+    {
+     "id": "t7-q23",
+     "q": "Rô-bốt chơi bóng bàn vào thứ Năm và thứ Bảy. Tuần đó Rô-bốt chơi bóng bàn mấy ngày?",
+     "options": [
+      "1 ngày",
+      "3 ngày",
+      "2 ngày",
+      "7 ngày"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số ngày chơi bóng bàn.\nDấu hiệu nhận biết: đề kể tên các ngày chơi.\nCách nghĩ: đếm số ngày được kể.\nTự kiểm tra: đếm lại bằng ngón tay."
+    },
+    {
+     "id": "t7-q24",
+     "q": "Ngày nào là ngày cuối cùng của tuần?",
+     "options": [
+      "Chủ nhật",
+      "Thứ Hai",
+      "Thứ Bảy",
+      "Thứ Sáu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Ngày cuối tuần.\nDấu hiệu nhận biết: đọc các ngày theo thứ tự trong tuần.\nCách nghĩ: đọc từ thứ Hai đến hết, ngày đọc sau cùng là ngày nào?\nTự kiểm tra: sau ngày đó là đến tuần mới."
+    },
+    {
+     "id": "t7-q25",
+     "q": "Ngày nào là ngày đầu tuần?",
+     "options": [
+      "Chủ nhật",
+      "Thứ Ba",
+      "Thứ Hai",
+      "Thứ Bảy"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ngày bắt đầu một tuần.\nDấu hiệu nhận biết: trên lịch, tuần bắt đầu sau Chủ nhật.\nCách nghĩ: ngày đầu tiên con đi học trong tuần là ngày nào?\nTự kiểm tra: ngày đó liền sau Chủ nhật."
+    },
+    {
+     "id": "t7-q26",
+     "q": "Hôm nay là thứ Sáu. Hôm qua là:",
+     "options": [
+      "Thứ Năm",
+      "Thứ Bảy",
+      "Thứ Tư",
+      "Thứ Sáu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hôm qua là thứ mấy.\nDấu hiệu nhận biết: \"hôm qua\" -> lùi một ngày.\nCách nghĩ: đếm lùi từ hôm nay một ngày.\nTự kiểm tra: hôm qua đứng trước hôm nay."
+    },
+    {
+     "id": "t7-q27",
+     "q": "Hôm nay là thứ Bảy. Ngày mai là:",
+     "options": [
+      "Thứ Sáu",
+      "Thứ Hai",
+      "Thứ Tám",
+      "Chủ nhật"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ngày mai là thứ mấy.\nDấu hiệu nhận biết: \"ngày mai\" -> thêm một ngày.\nCách nghĩ: đọc thứ tự các ngày, ngày nào đứng ngay sau hôm nay?\nTự kiểm tra: không có ngày nào tên \"thứ Tám\"."
+    },
+    {
+     "id": "t7-q28",
+     "q": "Đàn thỏ ăn 25 củ cà rốt vào thứ Ba và 25 củ vào thứ Bảy. Câu nào đúng?",
+     "options": [
+      "Thứ Ba ăn nhiều hơn",
+      "Hai ngày ăn bằng nhau",
+      "Thứ Bảy ăn nhiều hơn",
+      "Thứ Bảy không ăn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? So sánh số cà rốt hai ngày.\nDấu hiệu nhận biết: so sánh hai số.\nCách nghĩ: số cà rốt thứ Ba và thứ Bảy là bao nhiêu? So sánh hai số đó.\nTự kiểm tra: đọc kĩ các con số trong đề."
+    },
+    {
+     "id": "t7-q29",
+     "q": "Nếu hôm nay là thứ Hai thì ngày kia (sau ngày mai) là:",
+     "options": [
+      "Thứ Ba",
+      "Thứ Tư",
+      "Thứ Năm",
+      "Chủ nhật"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ngày sau ngày mai.\nDấu hiệu nhận biết: \"ngày kia\" là sau hôm nay 2 ngày.\nCách nghĩ: ngày mai là thứ mấy? Thêm một ngày nữa là thứ mấy?\nTự kiểm tra: đếm đủ 2 bước từ hôm nay."
+    },
+    {
+     "id": "t7-q30",
+     "q": "Con đi học từ thứ Hai đến thứ Sáu. Mỗi tuần con đi học mấy ngày?",
+     "options": [
+      "6 ngày",
+      "7 ngày",
+      "4 ngày",
+      "5 ngày"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số ngày đi học trong tuần.\nDấu hiệu nhận biết: đếm từ thứ Hai đến thứ Sáu, tính cả hai ngày đầu và cuối.\nCách nghĩ: đọc lần lượt các ngày từ thứ Hai đến thứ Sáu, mỗi ngày gập một ngón tay.\nTự kiểm tra: không tính thứ Bảy và Chủ nhật."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "title": "Bài 38–41. Ôn tập cuối năm",
+   "theory": {
+    "intro": "Bài ôn tập giúp con nhớ lại cả năm học: các số và phép tính trong phạm vi 10 và 100, hình học (hình phẳng, khối hình), đo độ dài, xem giờ và xem lịch.",
+    "sections": [
+     {
+      "heading": "1. Số và phép tính trong phạm vi 10",
+      "content": "Thuộc các phép cộng, trừ trong phạm vi 10. Có thể dùng các cặp số cộng lại bằng 10: 1 và 9, 2 và 8, 3 và 7, 4 và 6, 5 và 5.\nCộng một số với 0 thì bằng chính số đó.",
+      "examples": [
+       "6 + 2 = 8; 9 − 1 = 8; 4 + 4 = 8.",
+       "10 − 3 = 7 và 5 + 2 = 7.",
+       "Thỏ qua hai cổng có tổng bằng 10: 3 + 7 hoặc 2 + 8."
+      ]
+     },
+     {
+      "heading": "2. Số và phép tính trong phạm vi 100",
+      "content": "Đọc, viết, so sánh số có hai chữ số. Cộng, trừ không nhớ: đặt tính thẳng cột, tính từ phải sang trái.\nTừ các thẻ số 3, 0, 7 có thể ghép được các số có hai chữ số: 30, 37, 70, 73 (chữ số 0 không đứng ở hàng chục).",
+      "examples": [
+       "35 + 12 = 47 và 40 + 7 = 47.",
+       "67 − 41 = 26.",
+       "Lớp 1A có 32 bạn, lớp 1B có 35 bạn: cả hai lớp có 32 + 35 = 67 (bạn)."
+      ]
+     },
+     {
+      "heading": "3. Hình học",
+      "content": "Hình phẳng: hình vuông, hình tròn, hình tam giác, hình chữ nhật.\nKhối hình: khối lập phương (các mặt đều là hình vuông, như con xúc xắc), khối hộp chữ nhật (như hộp sữa, viên gạch).\nĐếm hình: đếm cả hình nhỏ và hình lớn ghép lại. Ví dụ: một hình vuông lớn chia thành 4 hình vuông nhỏ thì có tất cả 5 hình vuông.",
+      "examples": [
+       "Con xúc xắc có dạng khối lập phương.",
+       "Hộp bút có dạng khối hộp chữ nhật."
+      ]
+     },
+     {
+      "heading": "4. Đo lường: độ dài, giờ, lịch",
+      "content": "Đo độ dài bằng xăng-ti-mét (cm): gang tay khoảng 12 cm; bàn học khoảng 6 gang tay; bảng lớp khoảng 3 sải tay.\nGiờ đúng: kim dài chỉ số 12, kim ngắn chỉ số giờ.\nLịch: tuần có 7 ngày; nếu thứ Ba là ngày 11 thì thứ Sáu là ngày 14.",
+      "examples": [
+       "Bàn chải đánh răng dài 13 cm, dập ghim dài 8 cm.",
+       "Nếu ngày 20 là thứ Hai thì ngày 22 là thứ Tư."
+      ]
+     }
+    ],
+    "memorize": [
+     "Các cặp số có tổng bằng 10: 1 và 9, 2 và 8, 3 và 7, 4 và 6, 5 và 5.",
+     "Đặt tính thẳng cột, tính từ phải sang trái.",
+     "Khối lập phương: mọi mặt là hình vuông.",
+     "Đếm hình: tính cả hình nhỏ và hình lớn.",
+     "Kim dài chỉ 12 là giờ đúng.",
+     "Một tuần có 7 ngày; sang ngày sau, số ngày thêm 1."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t8-q1",
+     "q": "Phép tính nào có kết quả bằng 8?",
+     "options": [
+      "10 − 3",
+      "5 + 2",
+      "6 + 2",
+      "8 − 4"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phép tính có kết quả bằng 8.\nDấu hiệu nhận biết: các phép cộng, trừ trong phạm vi 10.\nCách nghĩ: tính kết quả từng phép rồi so với 8.\nTự kiểm tra: tính lại phép con chọn bằng que tính."
+    },
+    {
+     "id": "t8-q2",
+     "q": "Phép tính nào có kết quả bằng 7?",
+     "options": [
+      "10 − 3",
+      "6 + 3",
+      "8 − 4",
+      "4 + 4"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phép tính có kết quả bằng 7.\nDấu hiệu nhận biết: các phép tính trong phạm vi 10.\nCách nghĩ: tính từng phép. Có thể đếm lùi hoặc đếm thêm.\nTự kiểm tra: tính lại phép con chọn."
+    },
+    {
+     "id": "t8-q3",
+     "q": "4 + 0 = ?",
+     "options": [
+      "0",
+      "40",
+      "5",
+      "4"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Kết quả của phép cộng với 0.\nDấu hiệu nhận biết: cộng với 0.\nCách nghĩ: thêm 0 nghĩa là không thêm gì. Ví dụ: 7 + 0 = 7.\nTự kiểm tra: kết quả không phải là 0."
+    },
+    {
+     "id": "t8-q4",
+     "q": "8 − 6 = ?",
+     "options": [
+      "14",
+      "2",
+      "3",
+      "1"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Kết quả phép trừ.\nDấu hiệu nhận biết: phép trừ trong phạm vi 10.\nCách nghĩ: có 8 que tính, bớt 6 que, còn mấy que?\nTự kiểm tra: cộng kết quả với 6 phải ra 8."
+    },
+    {
+     "id": "t8-q5",
+     "q": "3 + ... = 10",
+     "options": [
+      "6",
+      "7",
+      "13",
+      "8"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số cộng với 3 để được 10.\nDấu hiệu nhận biết: cặp số có tổng bằng 10.\nCách nghĩ: đếm tiếp từ 3 đến 10, đếm được mấy bước? Ví dụ: 4 cần thêm 6 để được 10.\nTự kiểm tra: thay số vào, tính lại."
+    },
+    {
+     "id": "t8-q6",
+     "q": "Hàng trên có 8 xe, hàng dưới có 6 xe. Việt chuyển 1 xe từ hàng trên xuống hàng dưới. Bây giờ thế nào?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "⬆️",
+        "items": [
+         {
+          "icon": "🚗",
+          "count": 8
+         }
+        ],
+        "caption": "Hàng trên: 8 xe"
+       },
+       {
+        "who": "⬇️",
+        "items": [
+         {
+          "icon": "🚗",
+          "count": 6
+         }
+        ],
+        "caption": "Hàng dưới: 6 xe"
+       },
+       {
+        "who": "⬆️",
+        "to": "⬇️",
+        "items": [
+         {
+          "icon": "🚗",
+          "count": 1
+         }
+        ],
+        "caption": "Chuyển 1 xe xuống"
+       }
+      ]
+     },
+     "options": [
+      "Hàng trên nhiều hơn",
+      "Hàng dưới nhiều hơn",
+      "Hàng trên hết xe",
+      "Hai hàng bằng nhau"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? So sánh hai hàng sau khi chuyển xe.\nDấu hiệu nhận biết: hàng trên bớt 1, hàng dưới thêm 1.\nCách nghĩ: tính số xe hàng trên còn lại, số xe hàng dưới lúc sau, rồi so sánh.\nTự kiểm tra: tổng số xe không đổi."
+    },
+    {
+     "id": "t8-q7",
+     "q": "Thỏ đi qua hai cổng có số cộng lại bằng 10. Cặp cổng nào đúng?",
+     "options": [
+      "3 và 7",
+      "3 và 6",
+      "2 và 7",
+      "4 và 5"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cặp số có tổng bằng 10.\nDấu hiệu nhận biết: cộng hai số phải ra đúng 10.\nCách nghĩ: cộng từng cặp, cặp nào ra 10?\nTự kiểm tra: nhớ lại các cặp số có tổng bằng 10 trong bài."
+    },
+    {
+     "id": "t8-q8",
+     "q": "Từ ba thẻ số 3, 0, 7, ghép hai thẻ được bao nhiêu số có hai chữ số?",
+     "options": [
+      "6 số",
+      "3 số",
+      "4 số",
+      "2 số"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đếm các số có hai chữ số ghép được.\nDấu hiệu nhận biết: chữ số 0 không đứng ở hàng chục.\nCách nghĩ: lần lượt chọn chữ số hàng chục là 3, rồi là 7. Với mỗi chữ số chục, ghép được mấy số?\nTự kiểm tra: số như 03 không phải số có hai chữ số."
+    },
+    {
+     "id": "t8-q9",
+     "q": "80 + 10 = ?",
+     "options": [
+      "81",
+      "70",
+      "18",
+      "90"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cộng nhẩm số tròn chục.\nDấu hiệu nhận biết: hai số tròn chục.\nCách nghĩ: 8 chục thêm 1 chục là mấy chục?\nTự kiểm tra: kết quả là số tròn chục lớn hơn 80."
+    },
+    {
+     "id": "t8-q10",
+     "q": "70 − 40 = ?",
+     "options": [
+      "20",
+      "30",
+      "3",
+      "40"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Trừ nhẩm số tròn chục.\nDấu hiệu nhận biết: hai số tròn chục.\nCách nghĩ: 7 chục bớt 4 chục còn mấy chục?\nTự kiểm tra: cộng kết quả với 40 phải ra 70."
+    },
+    {
+     "id": "t8-q11",
+     "q": "76 − 42 = ?",
+     "options": [
+      "44",
+      "32",
+      "34",
+      "24"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Kết quả phép trừ.\nDấu hiệu nhận biết: trừ hai số có hai chữ số.\nCách nghĩ: đặt tính: trừ đơn vị trước, rồi trừ chục.\nTự kiểm tra: cộng kết quả với 42 phải ra 76."
+    },
+    {
+     "id": "t8-q12",
+     "q": "36 − 21 = ?",
+     "options": [
+      "15",
+      "57",
+      "25",
+      "14"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Kết quả phép trừ.\nDấu hiệu nhận biết: trừ hai số có hai chữ số.\nCách nghĩ: trừ đơn vị: 6 − 1; trừ chục: 3 − 2.\nTự kiểm tra: thử lại bằng phép cộng."
+    },
+    {
+     "id": "t8-q13",
+     "q": "40 + 39 = ?",
+     "options": [
+      "43",
+      "89",
+      "79",
+      "80"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Kết quả phép cộng.\nDấu hiệu nhận biết: 40 là số tròn chục.\nCách nghĩ: cộng đơn vị: 0 + 9; cộng chục: 4 + 3.\nTự kiểm tra: kết quả bé hơn 100."
+    },
+    {
+     "id": "t8-q14",
+     "q": "Phép tính nào có cùng kết quả với 35 + 12?",
+     "options": [
+      "40 + 7",
+      "53 + 6",
+      "60 + 20",
+      "40 + 19"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm phép tính có kết quả bằng 35 + 12.\nDấu hiệu nhận biết: cần tính kết quả của cả hai bên.\nCách nghĩ: tính 35 + 12 trước. Rồi tính từng phép trong các lựa chọn.\nTự kiểm tra: hai kết quả phải giống hệt nhau."
+    },
+    {
+     "id": "t8-q15",
+     "q": "Ngôi sao nào ghi phép tính có kết quả lớn hơn 26?",
+     "options": [
+      "67 − 41",
+      "76 − 50",
+      "23 + 3",
+      "47 − 7"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Phép tính có kết quả lớn hơn 26.\nDấu hiệu nhận biết: \"lớn hơn 26\" -> bằng 26 thì không được.\nCách nghĩ: tính từng phép rồi so với 26.\nTự kiểm tra: có nhiều phép ra đúng 26, con tính cẩn thận."
+    },
+    {
+     "id": "t8-q16",
+     "q": "Lớp 1A có 32 bạn, lớp 1B có 35 bạn tham gia cắm trại. Hỏi cả hai lớp có bao nhiêu bạn?",
+     "options": [
+      "3 bạn",
+      "67 bạn",
+      "57 bạn",
+      "77 bạn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số bạn của cả hai lớp.\nDấu hiệu nhận biết: \"cả hai lớp\" -> gộp lại.\nCách nghĩ: làm phép cộng: đơn vị cộng đơn vị, chục cộng chục.\nTự kiểm tra: kết quả lớn hơn số bạn mỗi lớp."
+    },
+    {
+     "id": "t8-q17",
+     "q": "Nam có 25 viên bi, Nam cho Việt 10 viên. Hỏi Nam còn lại bao nhiêu viên bi?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👦",
+        "items": [
+         {
+          "icon": "🔵",
+          "count": 25
+         }
+        ],
+        "caption": "Nam có 25 viên"
+       },
+       {
+        "who": "👦",
+        "to": "🧒",
+        "items": [
+         {
+          "icon": "🔵",
+          "count": 10
+         }
+        ],
+        "caption": "Cho Việt 10 viên"
+       },
+       {
+        "who": "👦",
+        "items": [
+         {
+          "icon": "🔵",
+          "count": "?"
+         }
+        ],
+        "caption": "Nam còn ? viên"
+       }
+      ]
+     },
+     "options": [
+      "35 viên",
+      "15 viên",
+      "24 viên",
+      "5 viên"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số bi Nam còn lại.\nDấu hiệu nhận biết: \"cho\", \"còn lại\" -> bớt đi.\nCách nghĩ: bớt 1 chục: chữ số đơn vị giữ nguyên, chữ số chục bớt 1.\nTự kiểm tra: số bi còn lại phải ít hơn lúc đầu."
+    },
+    {
+     "id": "t8-q18",
+     "q": "Mai hái 23 bông hoa, Mi hái 14 bông hoa. Hỏi hai chị em hái được bao nhiêu bông hoa?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "🌸",
+          "count": 23
+         }
+        ],
+        "caption": "Mai: 23 bông"
+       },
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "🌸",
+          "count": 14
+         }
+        ],
+        "caption": "Mi: 14 bông"
+       },
+       {
+        "who": "👭",
+        "items": [
+         {
+          "icon": "🌸",
+          "count": "?"
+         }
+        ],
+        "caption": "Cả hai: ? bông"
+       }
+      ]
+     },
+     "options": [
+      "9 bông",
+      "27 bông",
+      "36 bông",
+      "37 bông"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số hoa cả hai chị em hái.\nDấu hiệu nhận biết: gộp lại -> phép cộng.\nCách nghĩ: đặt tính: cộng đơn vị, rồi cộng chục.\nTự kiểm tra: kết quả lớn hơn 23."
+    },
+    {
+     "id": "t8-q19",
+     "q": "Con xúc xắc có dạng hình gì?",
+     "options": [
+      "Khối lập phương",
+      "Khối hộp chữ nhật",
+      "Hình tròn",
+      "Hình tam giác"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Dạng hình của con xúc xắc.\nDấu hiệu nhận biết: con xúc xắc có các mặt đều là hình vuông bằng nhau.\nCách nghĩ: khối nào có tất cả các mặt là hình vuông?\nTự kiểm tra: xúc xắc là vật khối, không phải hình phẳng."
+    },
+    {
+     "id": "t8-q20",
+     "q": "Viên gạch có dạng hình gì?",
+     "options": [
+      "Khối lập phương",
+      "Hình tròn",
+      "Khối hộp chữ nhật",
+      "Hình vuông"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Dạng hình của viên gạch.\nDấu hiệu nhận biết: viên gạch dài hơn rộng, có các mặt là hình chữ nhật.\nCách nghĩ: khối có mặt là hình chữ nhật gọi là khối gì?\nTự kiểm tra: viên gạch là vật khối, không phải hình phẳng."
+    },
+    {
+     "id": "t8-q21",
+     "q": "Tìm hình thích hợp: hình vuông, hình tam giác, hình tròn, hình chữ nhật, hình vuông, hình tam giác, hình tròn, ...?",
+     "options": [
+      "Hình vuông",
+      "Hình tam giác",
+      "Hình tròn",
+      "Hình chữ nhật"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hình tiếp theo trong dãy.\nDấu hiệu nhận biết: dãy hình lặp lại theo một nhóm.\nCách nghĩ: tìm nhóm 4 hình lặp lại. Sau hình tròn thì đến hình nào?\nTự kiểm tra: đọc lại cả dãy sau khi điền, phải lặp đúng."
+    },
+    {
+     "id": "t8-q22",
+     "q": "Một hình vuông lớn được chia thành 4 hình vuông nhỏ bằng nhau. Có tất cả bao nhiêu hình vuông?",
+     "options": [
+      "4 hình vuông",
+      "5 hình vuông",
+      "1 hình vuông",
+      "8 hình vuông"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đếm tất cả hình vuông.\nDấu hiệu nhận biết: có hình vuông nhỏ và hình vuông lớn.\nCách nghĩ: đếm các hình vuông nhỏ trước, rồi đừng quên hình vuông lớn bao ngoài.\nTự kiểm tra: con đã đếm cả hình to chưa?"
+    },
+    {
+     "id": "t8-q23",
+     "q": "Gang tay của con dài khoảng:",
+     "options": [
+      "1 cm",
+      "10 gang tay",
+      "12 cm",
+      "50 cm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ước lượng gang tay.\nDấu hiệu nhận biết: gang tay là từ ngón cái đến ngón giữa khi xoè tay.\nCách nghĩ: con đặt gang tay lên thước và xem. 1 cm chỉ bằng bề ngang móng tay.\nTự kiểm tra: gang tay ngắn hơn chiếc thước kẻ của con."
+    },
+    {
+     "id": "t8-q24",
+     "q": "Bàn chải đánh răng dài 13 cm, dập ghim dài 8 cm, lọ keo dài 7 cm. Vật nào dài nhất?",
+     "options": [
+      "Bàn chải đánh răng",
+      "Dập ghim",
+      "Lọ keo",
+      "Ba vật bằng nhau"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vật dài nhất.\nDấu hiệu nhận biết: so sánh ba số đo cùng đơn vị cm.\nCách nghĩ: số có hai chữ số lớn hơn số có một chữ số.\nTự kiểm tra: vật dài nhất có số đo lớn nhất."
+    },
+    {
+     "id": "t8-q25",
+     "q": "Bút bi dài khoảng bao nhiêu? (đặt thước đúng, đầu bút chỉ vạch 14)",
+     "options": [
+      "15 cm",
+      "16 cm",
+      "14 cm",
+      "13 cm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Độ dài của bút bi.\nDấu hiệu nhận biết: một đầu bút ở vạch 0.\nCách nghĩ: đầu kia của bút chỉ vạch số mấy thì bút dài bấy nhiêu xăng-ti-mét.\nTự kiểm tra: đọc kĩ số vạch trong đề."
+    },
+    {
+     "id": "t8-q26",
+     "q": "Đồng hồ chỉ mấy giờ?",
+     "figure": {
+      "type": "clock",
+      "hour": 6,
+      "minute": 0
+     },
+     "options": [
+      "6 giờ",
+      "12 giờ",
+      "7 giờ",
+      "5 giờ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đọc giờ đúng.\nDấu hiệu nhận biết: kim dài chỉ số 12.\nCách nghĩ: kim ngắn chỉ vào số nào thì là bấy nhiêu giờ.\nTự kiểm tra: đừng đọc nhầm kim dài thành giờ."
+    },
+    {
+     "id": "t8-q27",
+     "q": "Đồng hồ chỉ mấy giờ?",
+     "figure": {
+      "type": "clock",
+      "hour": 10,
+      "minute": 0
+     },
+     "options": [
+      "12 giờ",
+      "2 giờ",
+      "11 giờ",
+      "10 giờ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đọc giờ đúng.\nDấu hiệu nhận biết: kim dài chỉ số 12.\nCách nghĩ: nhìn kim ngắn: kim chỉ vào số nào?\nTự kiểm tra: kim ngắn chỉ giờ, kim dài chỉ phút."
+    },
+    {
+     "id": "t8-q28",
+     "q": "Nếu thứ Ba là ngày 11 thì thứ Sáu tuần đó là:",
+     "options": [
+      "Ngày 13",
+      "Ngày 14",
+      "Ngày 15",
+      "Ngày 12"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ngày (số) của thứ Sáu.\nDấu hiệu nhận biết: mỗi ngày sau, số ngày thêm 1.\nCách nghĩ: đếm từ thứ Ba ngày 11: thứ Tư, thứ Năm, thứ Sáu, mỗi ngày thêm 1.\nTự kiểm tra: đếm ngược lại phải về ngày 11."
+    },
+    {
+     "id": "t8-q29",
+     "q": "Nếu hôm qua là thứ Ba thì ngày mai là:",
+     "options": [
+      "Thứ Tư",
+      "Thứ Năm",
+      "Thứ Sáu",
+      "Thứ Hai"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ngày mai là thứ mấy.\nDấu hiệu nhận biết: từ hôm qua đến ngày mai cách nhau 2 ngày.\nCách nghĩ: tìm hôm nay trước, rồi thêm một ngày nữa.\nTự kiểm tra: đừng dừng ở hôm nay."
+    },
+    {
+     "id": "t8-q30",
+     "q": "Sắp xếp các số 48, 25, 42, 74 theo thứ tự từ lớn đến bé:",
+     "options": [
+      "25, 42, 48, 74",
+      "74, 42, 48, 25",
+      "48, 74, 42, 25",
+      "74, 48, 42, 25"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Xếp số từ lớn đến bé.\nDấu hiệu nhận biết: \"từ lớn đến bé\" -> số lớn nhất đứng đầu.\nCách nghĩ: so chữ số chục trước. Hai số cùng 4 chục thì so đơn vị.\nTự kiểm tra: mỗi số sau phải bé hơn số trước."
+    },
+    {
+     "id": "t8-q31",
+     "q": "Mai được 10 điểm, Nam được 9 điểm, Việt được 10 điểm. Bạn nào được điểm thấp nhất?",
+     "options": [
+      "Nam",
+      "Mai",
+      "Việt",
+      "Ba bạn bằng nhau"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bạn có điểm thấp nhất.\nDấu hiệu nhận biết: \"thấp nhất\" -> số bé nhất.\nCách nghĩ: so sánh ba số điểm.\nTự kiểm tra: số có một chữ số bé hơn số có hai chữ số."
+    }
+   ]
+  }
+ ]
+}

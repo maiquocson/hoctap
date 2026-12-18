@@ -1,0 +1,3282 @@
+{
+ "title": "Tự nhiên và Xã hội lớp 1 – Học kỳ 2",
+ "lessons": [
+  {
+   "id": "t1",
+   "title": "Bài 15. Cây xung quanh em",
+   "theory": {
+    "intro": "Quanh con có rất nhiều cây: ở sân trường, ở nhà, ngoài đồng ruộng. Bài này giúp con gọi tên một số cây, biết các bộ phận của cây và biết cây có ích lợi gì.",
+    "sections": [
+     {
+      "heading": "1. Cây ở sân trường, ở nhà",
+      "content": "Mỗi cây có tên, hình dạng, màu sắc và kích thước khác nhau.\nCó cây rất to, cao như cây phượng, cây bàng, cây xà cừ.\nCó cây nhỏ, thấp như cây cải, cây hoa mười giờ, cây hoa hồng.",
+      "examples": [
+       "Cây bàng to, cao, tán lá rộng nên cho bóng mát ở sân trường.",
+       "Cây hoa mười giờ nhỏ, thấp, hoa nở nhiều màu rất đẹp."
+      ]
+     },
+     {
+      "heading": "2. Các bộ phận của cây",
+      "content": "Cây thường có các bộ phận: rễ, thân, lá, hoa, quả.\n- Rễ ở dưới đất.\n- Thân mọc lên từ gốc, mang cành và lá.\n- Lá thường có màu xanh.\n- Hoa nở ra rồi kết thành quả.",
+      "examples": [
+       "Con gieo hạt đậu xanh vào chậu đất, tưới nước. Vài ngày sau hạt nảy mầm, mọc ra rễ, thân và lá non."
+      ]
+     },
+     {
+      "heading": "3. Có cây hình dạng đặc biệt",
+      "content": "Có cây có thân phình to thành củ: su hào, khoai tây.\nCó cây có rễ phình to thành củ: khoai lang, sắn, củ cải, cà rốt.\nCây thanh long có lá biến thành gai, quả mọc trên thân, cành.",
+      "examples": [
+       "Củ cà rốt con ăn chính là rễ của cây cà rốt."
+      ]
+     },
+     {
+      "heading": "4. Cây có ích lợi gì?",
+      "content": "Cây cho bóng mát, làm đẹp nhà cửa, trường học.\nCây cho rau, quả làm thức ăn cho người; làm thức ăn cho gia súc.\nCây cho gỗ làm bàn ghế, giường tủ, tàu thuyền; làm giấy để làm sách vở; làm thuốc.\nCây là nơi ở của nhiều con vật (chim làm tổ trên cây).\nCây làm không khí trong lành, chắn gió, chắn cát, giữ đất.",
+      "examples": [
+       "Quyển vở con viết hằng ngày được làm từ giấy, giấy làm từ cây.",
+       "Ăn nhiều rau, quả giúp cơ thể con khoẻ mạnh."
+      ]
+     },
+     {
+      "heading": "5. Xếp cây thành nhóm",
+      "content": "Theo ích lợi, có thể xếp cây thành các nhóm:\n- Cây bóng mát: bàng, phượng, xà cừ.\n- Cây ăn quả: cam, xoài, chuối...\n- Cây rau: rau cải, rau muống...\n- Cây hoa: hoa hồng, hoa mười giờ...",
+      "examples": [
+       "Cây cam thuộc nhóm cây ăn quả vì người ta trồng cam để lấy quả ăn."
+      ]
+     }
+    ],
+    "memorize": [
+     "Cây thường có: rễ, thân, lá, hoa, quả.",
+     "Su hào, khoai tây: thân phình thành củ. Khoai lang, sắn, cà rốt, củ cải: rễ phình thành củ.",
+     "Cây bóng mát: bàng, phượng, xà cừ.",
+     "Cây cho bóng mát, thức ăn, gỗ, giấy, thuốc và làm không khí trong lành.",
+     "Con ăn đủ rau, quả để khoẻ mạnh."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t1-q1",
+     "q": "Bộ phận nào của cây thường nằm dưới đất?",
+     "options": [
+      "Lá",
+      "Rễ",
+      "Hoa",
+      "Quả"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Bộ phận nào của cây con không nhìn thấy vì nó ở trong đất.\nCách nghĩ: khi nhổ một cây cỏ lên, phần nào dính đất ở dưới cùng?\nTự kiểm tra: hoa và quả thường ở trên cành, con nhìn thấy được."
+    },
+    {
+     "id": "t1-q2",
+     "q": "Cây thường có những bộ phận nào?",
+     "options": [
+      "Rễ, thân, lá, hoa, quả",
+      "Đầu, mình, chân",
+      "Rễ, cánh, lông",
+      "Thân, vây, đuôi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tên các bộ phận của một cái cây.\nCách nghĩ: nhìn cây đậu con gieo: dưới đất có gì, phần mọc thẳng lên là gì, phần màu xanh là gì?\nTự kiểm tra: \"đầu, mình, chân\" hay \"vây, đuôi\" là bộ phận của con vật."
+    },
+    {
+     "id": "t1-q3",
+     "q": "Cây nào là cây bóng mát thường trồng ở sân trường?",
+     "options": [
+      "Cây rau cải",
+      "Cây hoa mười giờ",
+      "Cây cà rốt",
+      "Cây bàng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cây nào to, có tán lá rộng che nắng cho con.\nCách nghĩ: giờ ra chơi con hay đứng dưới gốc cây nào cho mát?\nTự kiểm tra: cây rau, cây hoa nhỏ và thấp, không che nắng được."
+    },
+    {
+     "id": "t1-q4",
+     "q": "Cây nào thấp và nhỏ?",
+     "options": [
+      "Cây phượng",
+      "Cây xà cừ",
+      "Cây hoa mười giờ",
+      "Cây bàng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm cây có kích thước nhỏ, thấp.\nCách nghĩ: cây nào trồng được trong chậu nhỏ trên bậu cửa?\nTự kiểm tra: phượng, bàng, xà cừ là cây to, cao ở sân trường."
+    },
+    {
+     "id": "t1-q5",
+     "q": "Củ khoai tây là bộ phận nào của cây phình to ra?",
+     "options": [
+      "Rễ",
+      "Thân",
+      "Lá",
+      "Hoa"
+     ],
+     "answer": 1,
+     "recall": true
+    },
+    {
+     "id": "t1-q6",
+     "q": "Củ cà rốt là bộ phận nào của cây phình to ra?",
+     "options": [
+      "Rễ",
+      "Thân",
+      "Lá",
+      "Quả"
+     ],
+     "answer": 0,
+     "recall": true
+    },
+    {
+     "id": "t1-q7",
+     "q": "Cây nào có rễ phình to thành củ?",
+     "options": [
+      "Cây su hào",
+      "Cây khoai tây",
+      "Cây hoa hồng",
+      "Cây khoai lang"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cây nào có củ chính là rễ.\nCách nghĩ: nhớ lại hai nhóm trong bài: nhóm \"thân phình thành củ\" và nhóm \"rễ phình thành củ\". Củ cần tìm do rễ phình to, nằm sâu dưới đất.\nTự kiểm tra: cây hoa hồng trồng để lấy hoa, không có củ."
+    },
+    {
+     "id": "t1-q8",
+     "q": "Cây nào có thân phình to thành củ?",
+     "options": [
+      "Cây sắn",
+      "Cây củ cải",
+      "Cây su hào",
+      "Cây cà rốt"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cây nào có củ chính là thân cây.\nCách nghĩ: nhớ lại hai nhóm trong bài: nhóm \"thân phình thành củ\" và nhóm \"rễ phình thành củ\". Củ do thân phình to thường nằm trên mặt đất, lá mọc ra từ củ.\nTự kiểm tra: đọc lại phần \"Có cây hình dạng đặc biệt\"."
+    },
+    {
+     "id": "t1-q9",
+     "q": "Lá của cây thanh long có gì đặc biệt?",
+     "options": [
+      "Lá rất to như cái ô",
+      "Lá biến thành gai",
+      "Lá màu đỏ",
+      "Lá mọc dưới đất"
+     ],
+     "answer": 1,
+     "recall": true
+    },
+    {
+     "id": "t1-q10",
+     "q": "Con gieo hạt đậu vào chậu đất và tưới nước. Vài ngày sau sẽ thấy gì?",
+     "options": [
+      "Hạt nảy mầm, mọc rễ và lá non",
+      "Hạt biến mất",
+      "Hạt thành quả ngay",
+      "Hạt nở ra hoa"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hạt đậu được gieo và tưới nước sẽ thay đổi thế nào.\nCách nghĩ: cây con mọc lên từ đâu? Lúc đầu cây con có những bộ phận nhỏ nào?\nTự kiểm tra: cây phải lớn lên rất lâu mới ra hoa, ra quả."
+    },
+    {
+     "id": "t1-q11",
+     "q": "Vì sao người ta trồng cây bàng, cây phượng ở sân trường?",
+     "options": [
+      "Để lấy củ ăn",
+      "Để lấy rau nấu canh",
+      "Để làm thức ăn cho gà",
+      "Để cho bóng mát"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ích lợi chính của cây to ở sân trường.\nCách nghĩ: trời nắng to, đứng dưới tán cây bàng con thấy thế nào?\nTự kiểm tra: cây bàng, cây phượng không cho củ hay rau ăn."
+    },
+    {
+     "id": "t1-q12",
+     "q": "Bàn ghế bằng gỗ được làm từ đâu?",
+     "options": [
+      "Từ đất sét",
+      "Từ lông con vật",
+      "Từ thân cây",
+      "Từ nước"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Gỗ lấy từ đâu.\nCách nghĩ: bộ phận nào của cây to, cứng, người ta cưa ra để đóng bàn ghế?\nTự kiểm tra: đất sét dùng nặn gạch, nồi; gỗ thì phải lấy từ cây."
+    },
+    {
+     "id": "t1-q13",
+     "q": "Giấy làm sách vở được làm từ đâu?",
+     "options": [
+      "Từ đá",
+      "Từ cây",
+      "Từ sắt",
+      "Từ nước biển"
+     ],
+     "answer": 1,
+     "recall": true
+    },
+    {
+     "id": "t1-q14",
+     "q": "Con chim thường làm tổ ở đâu?",
+     "options": [
+      "Trên cành cây",
+      "Dưới đáy ao",
+      "Trong bếp lửa",
+      "Trên mặt đường"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nơi chim hay làm tổ.\nCách nghĩ: bài học nói cây là nơi ở của nhiều con vật. Con đã thấy tổ chim ở đâu?\nTự kiểm tra: tổ chim không thể ở dưới nước hay chỗ nóng."
+    },
+    {
+     "id": "t1-q15",
+     "q": "Cây nào thuộc nhóm cây ăn quả?",
+     "options": [
+      "Cây xà cừ",
+      "Cây rau muống",
+      "Cây hoa mười giờ",
+      "Cây cam"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cây được trồng để lấy quả ăn.\nCách nghĩ: con hay ăn quả của cây nào trong các cây này?\nTự kiểm tra: rau muống thuộc nhóm cây rau, xà cừ thuộc nhóm cây bóng mát."
+    },
+    {
+     "id": "t1-q16",
+     "q": "Cây nào thuộc nhóm cây rau?",
+     "options": [
+      "Cây phượng",
+      "Cây xoài",
+      "Cây cải",
+      "Cây hoa hồng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cây con ăn lá, nấu canh hay xào.\nCách nghĩ: trong bữa cơm, mẹ hay nấu món rau gì?\nTự kiểm tra: xoài là cây ăn quả, hoa hồng là cây hoa."
+    },
+    {
+     "id": "t1-q17",
+     "q": "Cây nào thuộc nhóm cây hoa?",
+     "options": [
+      "Cây bàng",
+      "Cây hoa hồng",
+      "Cây cà rốt",
+      "Cây chuối"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cây trồng để lấy hoa làm đẹp.\nCách nghĩ: cây nào người ta hay cắm vào bình, tặng cô giáo?\nTự kiểm tra: chuối là cây ăn quả, cà rốt lấy củ ăn."
+    },
+    {
+     "id": "t1-q18",
+     "q": "Cây xà cừ thuộc nhóm cây nào?",
+     "options": [
+      "Cây bóng mát",
+      "Cây rau",
+      "Cây hoa",
+      "Cây ăn quả"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Xếp cây xà cừ vào đúng nhóm.\nCách nghĩ: cây xà cừ to, cao hay nhỏ, thấp? Người ta trồng nó ở đường phố, sân trường để làm gì?\nTự kiểm tra: con không ăn lá hay quả của cây xà cừ."
+    },
+    {
+     "id": "t1-q19",
+     "q": "Việc nào cho thấy cây giúp làm không khí trong lành?",
+     "options": [
+      "Cây làm đường nhiều bụi",
+      "Cây làm trời tối",
+      "Cây làm nước sông bẩn",
+      "Nơi có nhiều cây xanh, không khí mát mẻ, dễ chịu"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cây giúp ích gì cho không khí.\nCách nghĩ: con đi vào công viên nhiều cây xanh, con thấy dễ chịu hay ngột ngạt?\nTự kiểm tra: cây không làm bẩn nước hay tạo ra bụi."
+    },
+    {
+     "id": "t1-q20",
+     "q": "Ăn nhiều rau, quả có ích lợi gì cho con?",
+     "options": [
+      "Làm con bị đau bụng",
+      "Làm con lười học",
+      "Giúp cơ thể khoẻ mạnh",
+      "Làm con buồn ngủ cả ngày"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Rau, quả tốt cho cơ thể thế nào.\nCách nghĩ: mẹ hay dặn con ăn rau, quả để làm gì?\nTự kiểm tra: rau quả sạch, đã rửa kĩ không làm con bị ốm."
+    },
+    {
+     "id": "t1-q21",
+     "q": "Bộ phận nào của cây thường có màu xanh?",
+     "options": [
+      "Rễ",
+      "Lá",
+      "Củ",
+      "Hạt"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Bộ phận màu xanh con hay thấy trên cây.\nCách nghĩ: nhìn ra cây bàng: phần nào xanh mướt khắp cành?\nTự kiểm tra: rễ và củ thường ở dưới đất, có màu nâu, trắng hay cam."
+    },
+    {
+     "id": "t1-q22",
+     "q": "Quả của cây thường được tạo thành từ bộ phận nào?",
+     "options": [
+      "Từ hoa",
+      "Từ rễ",
+      "Từ củ",
+      "Từ gai"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Quả có từ đâu.\nCách nghĩ: cây bưởi, cây cam: trước khi có quả, trên cành nở ra cái gì?\nTự kiểm tra: rễ ở dưới đất nên không kết thành quả trên cành."
+    },
+    {
+     "id": "t1-q23",
+     "q": "Thân cây có nhiệm vụ gì dễ thấy nhất?",
+     "options": [
+      "Hút nước ở dưới đất sâu",
+      "Bay đi khắp nơi",
+      "Phát ra tiếng kêu",
+      "Mang cành, lá, hoa, quả"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thân cây làm gì.\nCách nghĩ: thân cây mọc lên từ gốc. Cành, lá, hoa mọc ra từ đâu?\nTự kiểm tra: cây không bay được và không kêu được."
+    },
+    {
+     "id": "t1-q24",
+     "q": "Bạn Nam muốn giới thiệu một cây với lớp. Câu nào nói đúng về cây bàng?",
+     "options": [
+      "Cây bàng nhỏ xíu, trồng trong chậu",
+      "Cây bàng có củ ăn được",
+      "Cây bàng to, cao, lá rộng, cho bóng mát",
+      "Cây bàng mọc dưới nước"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Câu tả đúng hình dạng và ích lợi của cây bàng.\nCách nghĩ: nhớ cây bàng ở sân trường: to hay nhỏ, lá to hay bé?\nTự kiểm tra: cây bàng mọc trên đất ở sân trường, không có củ."
+    },
+    {
+     "id": "t1-q25",
+     "q": "Cây nào thường dùng làm thuốc?",
+     "options": [
+      "Cây phượng",
+      "Cây sả, cây gừng",
+      "Cây xà cừ",
+      "Cây hoa mười giờ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cây được dùng để chữa bệnh, giữ sức khoẻ.\nCách nghĩ: khi con bị cảm, bà hay nấu nước xông hay nước uống bằng cây gì có mùi thơm, cay?\nTự kiểm tra: phượng, xà cừ là cây bóng mát."
+    },
+    {
+     "id": "t1-q26",
+     "q": "Cây có ích gì cho trâu, bò, dê?",
+     "options": [
+      "Làm thức ăn cho chúng",
+      "Làm nhà cho chúng ở dưới nước",
+      "Làm đồ chơi",
+      "Làm chúng sợ hãi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Trâu, bò, dê nhờ cây để làm gì.\nCách nghĩ: trâu bò thả ngoài đồng thường ăn gì?\nTự kiểm tra: trâu bò không sống dưới nước."
+    },
+    {
+     "id": "t1-q27",
+     "q": "Câu nào đúng?",
+     "options": [
+      "Mọi cây đều cao bằng nhau",
+      "Mọi cây đều có lá màu đỏ",
+      "Cây không có rễ",
+      "Mỗi cây có hình dạng, màu sắc, kích thước khác nhau"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm câu nói đúng về các loại cây.\nCách nghĩ: so cây phượng với cây hoa mười giờ: chúng có giống hệt nhau không?\nTự kiểm tra: cây cần rễ để đứng vững và hút nước."
+    },
+    {
+     "id": "t1-q28",
+     "q": "Quả thanh long mọc ở đâu trên cây?",
+     "options": [
+      "Dưới rễ",
+      "Trong đất",
+      "Trên thân, cành",
+      "Trên gai"
+     ],
+     "answer": 2,
+     "recall": true
+    },
+    {
+     "id": "t1-q29",
+     "q": "Ở nhà, bạn Lan trồng một chậu hoa hồng. Cây hoa hồng giúp ích gì cho nhà bạn Lan?",
+     "options": [
+      "Cho bóng mát cả sân lớn",
+      "Làm đẹp nhà cửa",
+      "Cho gỗ làm bàn",
+      "Cho củ ăn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ích lợi của cây hoa trồng trong chậu.\nCách nghĩ: người ta trồng hoa hồng để ngắm hay để ăn?\nTự kiểm tra: cây hoa hồng nhỏ, không cho bóng mát cả sân và không cho gỗ."
+    },
+    {
+     "id": "t1-q30",
+     "q": "Khi ăn món củ cải luộc, con đang ăn bộ phận nào của cây củ cải?",
+     "options": [
+      "Rễ",
+      "Hoa",
+      "Lá",
+      "Quả"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Củ cải là phần nào của cây.\nCách nghĩ: trong bài, củ cải được xếp cùng nhóm với cà rốt, khoai lang hay cùng nhóm với su hào, khoai tây? Nhóm đó là bộ phận nào phình to?\nTự kiểm tra: củ cải mọc trong đất, không mọc trên cành."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Bài 16. Chăm sóc và bảo vệ cây trồng",
+   "theory": {
+    "intro": "Cây mang lại nhiều ích lợi nên con cần chăm sóc và bảo vệ cây. Bài này giúp con biết việc nên làm, việc không nên làm với cây và cách giữ an toàn khi tiếp xúc với cây.",
+    "sections": [
+     {
+      "heading": "1. Những việc chăm sóc cây",
+      "content": "Trong sách, thầy giáo và các bạn chăm sóc cây ở vườn trường.\nCác việc chăm sóc cây:\n- Tưới nước: giúp cây không bị khô héo.\n- Nhổ cỏ: để cỏ dại không tranh chất bổ của cây.\n- Bắt sâu: để sâu không ăn lá, ăn hoa.\n- Vun gốc: giúp cây đứng vững.\n- Bón phân: giúp cây lớn nhanh, tốt tươi.",
+      "examples": [
+       "Mỗi buổi chiều, bạn Hà tưới nước cho chậu cây trên bàn học. Cây xanh tốt hơn hẳn."
+      ]
+     },
+     {
+      "heading": "2. Những việc làm hại cây (không nên làm)",
+      "content": "Không bẻ cành, không hái hoa ở nơi công cộng.\nKhông giẫm lên gốc cây, bồn cây.\nKhông khắc, viết lên thân cây.\nKhông đốt lửa dưới gốc cây.\nKhi thấy bạn làm hại cây, con nhắc bạn không làm như vậy.",
+      "examples": [
+       "Bạn Tùng định leo lên bẻ cành phượng. Con khuyên: \"Bạn đừng bẻ cành, cây sẽ đau và xấu đi, bạn còn có thể bị ngã.\""
+      ]
+     },
+     {
+      "heading": "3. Tiết kiệm giấy, giữ gìn đồ gỗ cũng là bảo vệ cây",
+      "content": "Giấy và đồ gỗ (bàn, ghế, tủ) đều làm từ cây.\nNếu con tiết kiệm giấy, giữ gìn bàn ghế, thì người ta không phải chặt thêm nhiều cây.",
+      "examples": [
+       "Viết hết trang vở rồi mới sang trang mới, không xé vở gấp đồ chơi lung tung là con đang bảo vệ cây."
+      ]
+     },
+     {
+      "heading": "4. Giữ an toàn khi tiếp xúc với cây",
+      "content": "Có cây có gai (như hoa hồng, xương rồng) dễ làm con bị đâm vào tay.\nCó cây có độc, ăn phải hoặc để nhựa dính vào mắt sẽ rất nguy hiểm.\nVì vậy:\n- Không tự ý hái, ăn lá, quả lạ.\n- Cẩn thận với cây có gai; đeo găng tay khi làm vườn nếu có thể.\n- Rửa tay sạch bằng xà phòng sau khi chăm sóc cây.",
+      "examples": [
+       "Thấy quả lạ màu đỏ trong vườn, con không hái ăn mà hỏi người lớn trước."
+      ]
+     }
+    ],
+    "memorize": [
+     "Chăm sóc cây: tưới nước, nhổ cỏ, bắt sâu, vun gốc, bón phân.",
+     "Không bẻ cành, hái hoa, giẫm lên cây, khắc lên thân cây.",
+     "Tiết kiệm giấy, giữ gìn đồ gỗ là bảo vệ cây.",
+     "Không ăn lá, quả lạ; cẩn thận với cây có gai.",
+     "Rửa tay sạch sau khi làm vườn."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t2-q1",
+     "q": "Việc nào là chăm sóc cây?",
+     "options": [
+      "Bẻ cành cây",
+      "Khắc tên lên thân cây",
+      "Tưới nước cho cây",
+      "Giẫm lên gốc cây"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Việc tốt giúp cây lớn lên.\nCách nghĩ: con hãy tự hỏi với từng việc: cây sẽ tươi tốt hơn hay bị đau, bị hỏng?\nTự kiểm tra: bẻ cành làm cây bị gãy, đó là việc làm hại cây."
+    },
+    {
+     "id": "t2-q2",
+     "q": "Việc nào làm hại cây?",
+     "options": [
+      "Nhổ cỏ quanh gốc",
+      "Bẻ cành, hái hoa ở công viên",
+      "Bắt sâu cho cây",
+      "Vun gốc cho cây"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc không nên làm với cây.\nCách nghĩ: việc nào làm cây bị mất cành, mất hoa, xấu đi?\nTự kiểm tra: nhổ cỏ, bắt sâu là đang giúp cây."
+    },
+    {
+     "id": "t2-q3",
+     "q": "Vì sao cần nhổ cỏ quanh gốc cây?",
+     "options": [
+      "Để cỏ dại không tranh chất bổ của cây",
+      "Để cây bị khô héo",
+      "Để sâu đến ăn lá",
+      "Để gốc cây bị lung lay"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lợi ích của việc nhổ cỏ.\nCách nghĩ: cỏ mọc sát gốc cũng hút nước và chất bổ trong đất. Như vậy cây có bị thiếu không?\nTự kiểm tra: việc chăm sóc không bao giờ làm cây khô héo."
+    },
+    {
+     "id": "t2-q4",
+     "q": "Vì sao cần bắt sâu cho cây?",
+     "options": [
+      "Để cây có thêm bạn chơi",
+      "Để cây cao nhanh hơn ngay",
+      "Để cây ra củ",
+      "Để sâu không ăn lá, ăn hoa của cây"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Sâu làm gì với cây.\nCách nghĩ: con đã thấy chiếc lá bị sâu ăn chưa? Lá đó trông thế nào?\nTự kiểm tra: sâu là con vật có hại cho cây trồng."
+    },
+    {
+     "id": "t2-q5",
+     "q": "Vun gốc giúp cây thế nào?",
+     "options": [
+      "Làm cây bị đổ",
+      "Làm lá rụng hết",
+      "Giúp cây đứng vững",
+      "Làm cây hết nước"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tác dụng của việc vun đất vào gốc cây.\nCách nghĩ: đắp thêm đất ôm lấy gốc thì cây chắc chắn hơn hay dễ đổ hơn?\nTự kiểm tra: việc chăm sóc không làm hại cây."
+    },
+    {
+     "id": "t2-q6",
+     "q": "Tưới nước cho cây để làm gì?",
+     "options": [
+      "Để cây bị úng chết",
+      "Để cây không bị khô héo",
+      "Để đuổi chim đi",
+      "Để rửa sạch lá cho đẹp mà thôi"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cây cần nước để làm gì.\nCách nghĩ: một chậu cây lâu ngày không được tưới thì lá sẽ ra sao?\nTự kiểm tra: tưới vừa đủ, không phải tưới thật nhiều cho úng."
+    },
+    {
+     "id": "t2-q7",
+     "q": "Bón phân cho cây giúp cây thế nào?",
+     "options": [
+      "Lớn nhanh, tốt tươi",
+      "Bị héo lá",
+      "Bị sâu ăn",
+      "Bị gãy cành"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phân bón giúp gì cho cây.\nCách nghĩ: con ăn đủ bữa thì lớn nhanh. Cây được bón phân thì sao?\nTự kiểm tra: bón phân là việc chăm sóc, không làm hại cây."
+    },
+    {
+     "id": "t2-q8",
+     "q": "Bạn Tùng khắc tên mình lên thân cây bàng. Con nên làm gì?",
+     "options": [
+      "Khắc cùng bạn cho vui",
+      "Đứng xem và vỗ tay",
+      "Bẻ thêm cành cây",
+      "Nhắc bạn không làm vậy vì làm cây bị thương"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách cư xử khi thấy bạn làm hại cây.\nCách nghĩ: thân cây bị khắc sẽ bị đau, bị thương như da con bị xước. Con nên giúp cây hay làm theo bạn?\nTự kiểm tra: việc tốt là nhắc nhở nhẹ nhàng, không cùng làm hại cây."
+    },
+    {
+     "id": "t2-q9",
+     "q": "Việc nào là không nên làm ở công viên?",
+     "options": [
+      "Đi trên lối đi",
+      "Bỏ rác vào thùng",
+      "Giẫm lên bồn cây, thảm cỏ",
+      "Ngắm hoa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Việc làm hại cây ở nơi công cộng.\nCách nghĩ: giẫm chân lên cỏ, lên cây non thì cây sẽ ra sao?\nTự kiểm tra: đi đúng lối đi và bỏ rác đúng chỗ là việc tốt."
+    },
+    {
+     "id": "t2-q10",
+     "q": "Đốt lửa dưới gốc cây sẽ thế nào?",
+     "options": [
+      "Làm cây ra hoa",
+      "Làm cây bị cháy, bị chết",
+      "Giúp cây lớn nhanh",
+      "Làm cây có thêm quả"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lửa làm gì với cây.\nCách nghĩ: lửa nóng làm cháy lá khô, cành khô. Gốc cây bị lửa hơ thì sao?\nTự kiểm tra: lửa không bao giờ giúp cây ra hoa, ra quả."
+    },
+    {
+     "id": "t2-q11",
+     "q": "Vì sao tiết kiệm giấy cũng là bảo vệ cây?",
+     "options": [
+      "Vì giấy được làm từ cây",
+      "Vì giấy làm từ đá",
+      "Vì giấy làm cây ra hoa",
+      "Vì cây thích ăn giấy"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Giấy và cây có liên quan gì với nhau.\nCách nghĩ: ở bài trước con học giấy được làm từ đâu? Dùng ít giấy thì phải chặt ít hay nhiều cây?\nTự kiểm tra: cây không ăn giấy."
+    },
+    {
+     "id": "t2-q12",
+     "q": "Việc nào giúp tiết kiệm giấy?",
+     "options": [
+      "Xé vở gấp máy bay",
+      "Viết một dòng rồi bỏ trang",
+      "Vứt giấy còn trắng vào thùng rác",
+      "Viết hết trang vở rồi mới sang trang mới"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách dùng giấy không lãng phí.\nCách nghĩ: việc nào làm quyển vở dùng được lâu nhất?\nTự kiểm tra: xé vở, bỏ trang trắng là phí giấy."
+    },
+    {
+     "id": "t2-q13",
+     "q": "Giữ gìn bàn ghế bằng gỗ là bảo vệ cây vì sao?",
+     "options": [
+      "Vì bàn ghế biết nói",
+      "Vì bàn ghế làm từ nhựa",
+      "Vì gỗ làm bàn ghế lấy từ cây",
+      "Vì cây mọc ra bàn ghế"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Bàn ghế gỗ có liên quan gì đến cây.\nCách nghĩ: bàn ghế gỗ hỏng phải đóng cái mới. Muốn có gỗ mới người ta phải làm gì với cây?\nTự kiểm tra: đề nói bàn ghế bằng gỗ, không phải bằng nhựa."
+    },
+    {
+     "id": "t2-q14",
+     "q": "Thấy một quả lạ, màu rất đẹp trong vườn, con nên làm gì?",
+     "options": [
+      "Hái ăn ngay",
+      "Không hái ăn, hỏi người lớn trước",
+      "Hái cho em bé ăn",
+      "Bóp nát rồi dụi vào mắt"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách giữ an toàn với quả lạ.\nCách nghĩ: có cây có độc. Nếu không biết quả đó là gì mà ăn vào thì có thể bị làm sao?\nTự kiểm tra: không đưa nhựa cây, quả lạ vào miệng hay mắt."
+    },
+    {
+     "id": "t2-q15",
+     "q": "Khi chơi gần cây xương rồng, con cần chú ý gì?",
+     "options": [
+      "Cẩn thận kẻo bị gai đâm",
+      "Ôm cây thật chặt",
+      "Ngồi lên cây",
+      "Lấy tay bứt gai"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nguy hiểm của cây xương rồng.\nCách nghĩ: thân cây xương rồng có gì nhọn? Chạm mạnh vào thì tay ra sao?\nTự kiểm tra: việc an toàn là tránh chạm mạnh vào chỗ nhọn."
+    },
+    {
+     "id": "t2-q16",
+     "q": "Sau khi chăm sóc cây, con cần làm gì?",
+     "options": [
+      "Đi ăn ngay không rửa tay",
+      "Lau tay vào áo",
+      "Mút ngón tay",
+      "Rửa tay sạch bằng xà phòng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Việc giữ vệ sinh sau khi làm vườn.\nCách nghĩ: tay vừa chạm đất, phân bón, sâu bọ. Muốn tay sạch thì phải làm gì?\nTự kiểm tra: lau vào áo không làm tay sạch hết vi trùng."
+    },
+    {
+     "id": "t2-q17",
+     "q": "Cây hoa hồng có bộ phận nào dễ làm đau tay?",
+     "options": [
+      "Cánh hoa",
+      "Lá non",
+      "Gai trên cành",
+      "Mùi thơm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phần nào của cây hoa hồng có thể làm xước tay.\nCách nghĩ: khi cắm hoa hồng, mẹ hay cẩn thận cầm vào đâu? Vì sao?\nTự kiểm tra: cánh hoa mềm, không làm đau tay."
+    },
+    {
+     "id": "t2-q18",
+     "q": "Bạn Mai thấy cây con trong vườn trường bị gió làm nghiêng. Mai nên làm gì?",
+     "options": [
+      "Nhổ cây đi",
+      "Nhờ thầy cô dựng lại và vun gốc",
+      "Bẻ ngọn cây",
+      "Kệ cây"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách giúp cây bị nghiêng.\nCách nghĩ: làm thế nào để gốc cây chắc chắn, cây đứng thẳng trở lại?\nTự kiểm tra: nhổ hay bẻ cây là làm hại cây."
+    },
+    {
+     "id": "t2-q19",
+     "q": "Việc nào con có thể làm ở nhà để chăm sóc cây?",
+     "options": [
+      "Tưới nước cho chậu cây hằng ngày",
+      "Ngắt hết lá cây",
+      "Đổ nước xà phòng vào chậu",
+      "Để cây trong tủ tối"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Việc nhỏ con tự làm được để chăm sóc cây ở nhà.\nCách nghĩ: cây cần nước và ánh sáng. Việc nào giúp cây có đủ những thứ đó?\nTự kiểm tra: để cây trong tủ tối, cây sẽ thiếu ánh sáng."
+    },
+    {
+     "id": "t2-q20",
+     "q": "Câu nào đúng?",
+     "options": [
+      "Cây tự lớn, không cần ai chăm sóc",
+      "Bẻ cành cây không sao cả",
+      "Cây có gai không nguy hiểm",
+      "Cây cũng cần được chăm sóc như con người"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm câu nói đúng về việc chăm sóc, bảo vệ cây.\nCách nghĩ: cây trong vườn trường được thầy cô và các bạn tưới, nhổ cỏ, bắt sâu. Vì sao phải làm vậy?\nTự kiểm tra: gai cây có thể đâm vào tay."
+    },
+    {
+     "id": "t2-q21",
+     "q": "Các bạn ở vườn trường đang dùng tay nhặt những con vật nhỏ trên lá rau. Các bạn đang làm việc gì?",
+     "options": [
+      "Bón phân",
+      "Vun gốc",
+      "Bắt sâu",
+      "Tưới nước"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Gọi tên việc chăm sóc cây.\nCách nghĩ: những con vật nhỏ trên lá hay ăn lá rau là con gì? Nhặt chúng đi gọi là gì?\nTự kiểm tra: tưới nước thì phải cầm bình tưới."
+    },
+    {
+     "id": "t2-q22",
+     "q": "Bạn nhỏ cầm bình có vòi hoa sen đi trong vườn. Bạn đang làm việc gì?",
+     "options": [
+      "Bắt sâu",
+      "Tưới nước cho cây",
+      "Nhổ cỏ",
+      "Hái hoa"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc làm với bình có vòi hoa sen.\nCách nghĩ: bình đó đựng gì? Đem đi trong vườn để làm gì cho cây?\nTự kiểm tra: nhổ cỏ thì dùng tay kéo cỏ lên."
+    },
+    {
+     "id": "t2-q23",
+     "q": "Bạn nhỏ dùng tay kéo những cây cỏ dại mọc quanh luống rau. Bạn đang làm việc gì?",
+     "options": [
+      "Nhổ cỏ",
+      "Bón phân",
+      "Tưới nước",
+      "Bắt sâu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Gọi tên việc chăm sóc cây trong tình huống.\nCách nghĩ: đọc kĩ: bạn kéo cái gì lên khỏi đất?\nTự kiểm tra: bắt sâu là nhặt con vật nhỏ trên lá."
+    },
+    {
+     "id": "t2-q24",
+     "q": "Ở công viên có biển \"Không hái hoa\". Con nên làm gì?",
+     "options": [
+      "Hái một bông nhỏ thôi",
+      "Hái khi không ai thấy",
+      "Hái rồi vứt đi",
+      "Chỉ ngắm hoa, không hái"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách cư xử đúng khi thấy biển báo.\nCách nghĩ: hoa ở công viên là để mọi người cùng ngắm. Nếu ai cũng hái một bông thì sao?\nTự kiểm tra: dù nhỏ hay không ai thấy, hái hoa vẫn là làm hại cây."
+    },
+    {
+     "id": "t2-q25",
+     "q": "Vì sao không nên leo trèo, đu lên cành cây?",
+     "options": [
+      "Vì cành cây sẽ to ra",
+      "Vì cây sẽ ra quả",
+      "Vì dễ gãy cành và con có thể bị ngã",
+      "Vì cây thích được đu"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tác hại của việc đu, trèo cây.\nCách nghĩ: cành cây nhỏ có chịu nổi sức nặng của con không? Nếu cành gãy thì cả cây và con sẽ ra sao?\nTự kiểm tra: đây vừa là chuyện bảo vệ cây vừa là chuyện an toàn cho con."
+    },
+    {
+     "id": "t2-q26",
+     "q": "Việc nào vừa bảo vệ cây, vừa giữ vệ sinh trường lớp?",
+     "options": [
+      "Vứt rác vào gốc cây",
+      "Không vẽ bậy lên thân cây, bỏ rác đúng chỗ",
+      "Đổ nước bẩn vào bồn cây",
+      "Dán giấy lên thân cây"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc tốt cho cả cây và trường lớp.\nCách nghĩ: rác và nước bẩn ở gốc cây làm cây và sân trường trông thế nào?\nTự kiểm tra: dán giấy, vứt rác đều làm bẩn cây."
+    },
+    {
+     "id": "t2-q27",
+     "q": "Khi làm vườn, đeo găng tay có ích gì?",
+     "options": [
+      "Bảo vệ tay khỏi gai, đất bẩn",
+      "Làm cây lớn nhanh",
+      "Để tay ấm cho đẹp",
+      "Để đuổi sâu đi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tác dụng của găng tay khi làm vườn.\nCách nghĩ: khi làm vườn, tay con có thể gặp những gì không an toàn?\nTự kiểm tra: găng tay không giúp cây lớn."
+    },
+    {
+     "id": "t2-q28",
+     "q": "Nhựa của một số cây lạ dính vào mắt có thể làm sao?",
+     "options": [
+      "Làm mắt sáng hơn",
+      "Không sao cả",
+      "Làm mắt to ra",
+      "Làm đau, hại mắt"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nguy hiểm của nhựa cây lạ.\nCách nghĩ: có cây có độc. Thứ có độc chạm vào mắt thì mắt có khoẻ không?\nTự kiểm tra: khi chơi với cây, con không dụi tay lên mắt."
+    },
+    {
+     "id": "t2-q29",
+     "q": "Lớp con được giao chăm sóc một bồn hoa. Việc nào nên làm hằng ngày?",
+     "options": [
+      "Hái hoa mang về nhà",
+      "Giẫm lên đất cho phẳng",
+      "Tưới nước, nhặt cỏ, nhặt lá úa",
+      "Đổ rác vào bồn hoa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Việc chăm sóc bồn hoa.\nCách nghĩ: điểm lại các việc chăm sóc cây đã học: việc nào giúp bồn hoa xanh tốt, sạch đẹp?\nTự kiểm tra: hái hoa làm bồn hoa mất đẹp."
+    },
+    {
+     "id": "t2-q30",
+     "q": "Gió to làm gãy một cành cây lớn trên sân trường. Con nên làm gì?",
+     "options": [
+      "Chạy lại kéo cành cây",
+      "Tránh xa và báo cho thầy cô",
+      "Trèo lên cây xem",
+      "Ngồi dưới gốc cây đó"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Giữ an toàn khi cây bị gãy.\nCách nghĩ: cành gãy có thể rơi tiếp. Ai là người lớn có thể giúp xử lí?\nTự kiểm tra: lại gần hay trèo lên đều có thể bị thương."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Bài 17. Con vật quanh em",
+   "theory": {
+    "intro": "Quanh con có rất nhiều con vật: chó, mèo, gà, vịt, chim, cá... Bài này giúp con gọi tên, nhận ra các bộ phận của con vật và biết con vật nào có ích, con vật nào có hại.",
+    "sections": [
+     {
+      "heading": "1. Con vật quanh em rất đa dạng",
+      "content": "Mỗi con vật có hình dạng, màu sắc, kích thước khác nhau.\nCó con rất to như con voi, con trâu, con bò.\nCó con rất nhỏ như con kiến, con ong.\nCó con sống trên cạn (chó, mèo, gà), có con sống dưới nước (cá, tôm), có con biết bay (chim).",
+      "examples": [
+       "Con voi to lớn, có cái vòi dài. Con kiến bé xíu, phải nhìn kĩ mới thấy."
+      ]
+     },
+     {
+      "heading": "2. Các bộ phận chính của con vật",
+      "content": "Cơ thể con vật thường có 3 phần: đầu, mình và cơ quan di chuyển.\nCơ quan di chuyển giúp con vật đi lại:\n- Chân: để đi, chạy, nhảy (chó, mèo, gà).\n- Cánh: để bay (chim, ong).\n- Vây, đuôi: để bơi (cá).",
+      "examples": [
+       "Con gà có đầu, mình, hai chân để đi và hai cánh.",
+       "Con cá có đầu, mình, vây và đuôi để bơi."
+      ]
+     },
+     {
+      "heading": "3. Con vật có ích",
+      "content": "Nhiều con vật có ích cho con người:\n- Gà, vịt cho thịt, trứng.\n- Bò cho sữa, thịt.\n- Trâu kéo cày giúp nhà nông.\n- Chó trông nhà, mèo bắt chuột.\n- Ong cho mật.",
+      "examples": [
+       "Mỗi sáng, bạn Minh uống một cốc sữa bò. Sữa đó có được nhờ con bò."
+      ]
+     },
+     {
+      "heading": "4. Con vật có hại và cách phòng tránh",
+      "content": "Có con vật gây hại cho con người:\n- Chuột cắn phá đồ đạc, ăn lúa, mang bệnh.\n- Ruồi, gián bò lên thức ăn, mang vi trùng.\n- Muỗi đốt gây ngứa và có thể truyền bệnh.\nCách phòng tránh: đậy kín thức ăn, giữ nhà cửa sạch sẽ, ngủ phải mắc màn.",
+      "examples": [
+       "Nhà bạn Hoa luôn đậy lồng bàn lên mâm cơm để ruồi không đậu vào thức ăn."
+      ]
+     }
+    ],
+    "memorize": [
+     "Con vật thường có: đầu, mình, cơ quan di chuyển.",
+     "Chân để đi, chạy; cánh để bay; vây, đuôi để bơi.",
+     "Con vật có ích: gà, vịt, bò, trâu, chó, mèo, ong...",
+     "Con vật có hại: chuột, ruồi, muỗi, gián...",
+     "Ngủ mắc màn, đậy kín thức ăn để tránh muỗi, ruồi.",
+     "Yêu quý, bảo vệ các con vật có ích."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t3-q1",
+     "q": "Cơ thể con vật thường có mấy phần chính?",
+     "options": [
+      "Rễ, thân và lá",
+      "Hoa, quả và hạt",
+      "Chỉ có đầu",
+      "Đầu, mình và cơ quan di chuyển"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Các phần chính của cơ thể con vật.\nCách nghĩ: nhìn con mèo: phía trước là phần gì, ở giữa to nhất là phần gì, phần nào giúp nó đi?\nTự kiểm tra: rễ, thân, lá là bộ phận của cây."
+    },
+    {
+     "id": "t3-q2",
+     "q": "Con chim dùng bộ phận nào để bay?",
+     "options": [
+      "Vây",
+      "Sừng",
+      "Cánh",
+      "Vòi"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cơ quan giúp chim bay.\nCách nghĩ: khi chim bay lên trời, bộ phận nào của nó dang ra và vỗ vỗ?\nTự kiểm tra: vây là của con cá, dùng để bơi."
+    },
+    {
+     "id": "t3-q3",
+     "q": "Con cá dùng bộ phận nào để bơi?",
+     "options": [
+      "Cánh",
+      "Vây và đuôi",
+      "Bốn chân",
+      "Mỏ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cơ quan giúp cá di chuyển dưới nước.\nCách nghĩ: quan sát con cá trong bể: phần nào ngoe nguẩy giúp cá lao đi?\nTự kiểm tra: mỏ là của chim, gà, dùng để ăn."
+    },
+    {
+     "id": "t3-q4",
+     "q": "Con chó di chuyển bằng gì?",
+     "options": [
+      "Bốn chân",
+      "Hai cánh",
+      "Vây",
+      "Bụng trườn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Con chó đi lại bằng bộ phận nào.\nCách nghĩ: con chó chạy trên sân, con đếm xem nó có mấy chân?\nTự kiểm tra: chó không bay và không bơi bằng vây."
+    },
+    {
+     "id": "t3-q5",
+     "q": "Con vật nào có kích thước rất to?",
+     "options": [
+      "Con kiến",
+      "Con ong",
+      "Con muỗi",
+      "Con voi"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Con vật to lớn nhất trong các con vật đã cho.\nCách nghĩ: con hãy so sánh: con nào to bằng cả ngôi nhà nhỏ?\nTự kiểm tra: kiến, ong, muỗi đều là con vật bé xíu."
+    },
+    {
+     "id": "t3-q6",
+     "q": "Con vật nào rất nhỏ?",
+     "options": [
+      "Con trâu",
+      "Con bò",
+      "Con kiến",
+      "Con ngựa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Con vật có kích thước bé.\nCách nghĩ: con vật nào bò trên bàn mà con phải cúi sát mới nhìn thấy?\nTự kiểm tra: trâu, bò, ngựa đều to hơn con rất nhiều."
+    },
+    {
+     "id": "t3-q7",
+     "q": "Con gà cho con người những gì?",
+     "options": [
+      "Sữa và mật",
+      "Thịt và trứng",
+      "Len và lông cừu",
+      "Mật ong"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ích lợi của con gà.\nCách nghĩ: trong bữa ăn, nhà con có món gì lấy từ con gà?\nTự kiểm tra: mật là do con ong làm ra."
+    },
+    {
+     "id": "t3-q8",
+     "q": "Con vật nào cho sữa để uống?",
+     "options": [
+      "Con bò",
+      "Con gà",
+      "Con vịt",
+      "Con chó"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Con vật được nuôi để lấy sữa.\nCách nghĩ: hộp sữa con uống hay có in hình con vật gì?\nTự kiểm tra: gà, vịt đẻ trứng, không cho sữa."
+    },
+    {
+     "id": "t3-q9",
+     "q": "Con vật nào giúp nhà nông kéo cày?",
+     "options": [
+      "Con mèo",
+      "Con gà",
+      "Con ong",
+      "Con trâu"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Con vật làm việc nặng trên đồng ruộng.\nCách nghĩ: con vật nào to khoẻ, ngày xưa hay kéo cày trên ruộng lúa?\nTự kiểm tra: mèo, gà, ong nhỏ, không kéo được cày."
+    },
+    {
+     "id": "t3-q10",
+     "q": "Con mèo có ích gì?",
+     "options": [
+      "Kéo cày",
+      "Cho mật",
+      "Bắt chuột",
+      "Cho sữa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Việc có ích mà con mèo làm.\nCách nghĩ: con vật nào phá đồ đạc trong nhà mà mèo hay rình bắt?\nTự kiểm tra: kéo cày là việc của trâu."
+    },
+    {
+     "id": "t3-q11",
+     "q": "Con ong cho con người thứ gì?",
+     "options": [
+      "Trứng",
+      "Mật",
+      "Sữa",
+      "Thịt bò"
+     ],
+     "answer": 1,
+     "recall": true
+    },
+    {
+     "id": "t3-q12",
+     "q": "Con vật nào là con vật có hại?",
+     "options": [
+      "Con chuột",
+      "Con bò",
+      "Con gà",
+      "Con trâu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Con vật gây hại cho con người.\nCách nghĩ: con vật nào hay cắn phá quần áo, ăn trộm thóc lúa?\nTự kiểm tra: bò, gà, trâu đều được nuôi vì có ích."
+    },
+    {
+     "id": "t3-q13",
+     "q": "Vì sao con ruồi là con vật có hại?",
+     "options": [
+      "Vì ruồi cho mật",
+      "Vì ruồi bắt chuột",
+      "Vì ruồi kéo cày",
+      "Vì ruồi đậu vào thức ăn, mang vi trùng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tác hại của con ruồi.\nCách nghĩ: ruồi hay bay đến đâu? Sau đó lại đậu lên đâu?\nTự kiểm tra: ruồi không làm ra mật và không bắt chuột."
+    },
+    {
+     "id": "t3-q14",
+     "q": "Muỗi có hại thế nào?",
+     "options": [
+      "Ăn hết lúa ngoài đồng",
+      "Cắn rách quần áo",
+      "Đốt người gây ngứa, có thể truyền bệnh",
+      "Làm đổ cây"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tác hại của con muỗi.\nCách nghĩ: buổi tối bị muỗi bay đến, da con bị làm sao?\nTự kiểm tra: muỗi rất nhỏ, không làm đổ cây được."
+    },
+    {
+     "id": "t3-q15",
+     "q": "Để không bị muỗi đốt khi ngủ, con nên làm gì?",
+     "options": [
+      "Mở toang cửa",
+      "Ngủ phải mắc màn",
+      "Ngủ ngoài vườn",
+      "Để nước đọng quanh nhà"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách phòng muỗi đốt ban đêm.\nCách nghĩ: thứ gì che kín giường để muỗi không bay vào được?\nTự kiểm tra: nước đọng là nơi muỗi đẻ trứng, làm có thêm muỗi."
+    },
+    {
+     "id": "t3-q16",
+     "q": "Để ruồi không đậu vào thức ăn, nhà con nên làm gì?",
+     "options": [
+      "Đậy kín thức ăn",
+      "Để thức ăn ngoài sân",
+      "Mở nắp nồi cả ngày",
+      "Vứt rác cạnh mâm cơm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách giữ thức ăn không bị ruồi đậu.\nCách nghĩ: nếu thức ăn được che lại thì ruồi có đậu vào được không?\nTự kiểm tra: rác gần mâm cơm làm ruồi kéo đến nhiều hơn."
+    },
+    {
+     "id": "t3-q17",
+     "q": "Con vật nào sống dưới nước?",
+     "options": [
+      "Con mèo",
+      "Con gà",
+      "Con chó",
+      "Con cá"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Con vật có nhà là ao, hồ, sông, biển.\nCách nghĩ: con vật nào ra khỏi nước một lúc là không thở được?\nTự kiểm tra: mèo, gà, chó sống trên cạn."
+    },
+    {
+     "id": "t3-q18",
+     "q": "Con vật nào vừa có cánh vừa có hai chân?",
+     "options": [
+      "Con chó",
+      "Con cá",
+      "Con gà",
+      "Con rắn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Con vật có cả cánh và hai chân.\nCách nghĩ: con vật nào ở nhà con hay đi bới đất bằng chân, đôi khi vỗ cánh bay lên hàng rào?\nTự kiểm tra: chó có bốn chân, cá không có chân."
+    },
+    {
+     "id": "t3-q19",
+     "q": "Con chó có ích gì cho gia đình?",
+     "options": [
+      "Cho mật",
+      "Trông nhà",
+      "Cho sữa uống hằng ngày",
+      "Kéo cày"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc có ích của con chó nuôi trong nhà.\nCách nghĩ: khi có người lạ đến cổng, con chó làm gì?\nTự kiểm tra: kéo cày là việc của trâu, mật là của ong."
+    },
+    {
+     "id": "t3-q20",
+     "q": "Phần nào của con vật có mắt, mũi, miệng?",
+     "options": [
+      "Đầu",
+      "Mình",
+      "Chân",
+      "Đuôi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Mắt, mũi, miệng nằm ở phần nào của con vật.\nCách nghĩ: ở người, mắt mũi miệng ở trên đâu? Con vật cũng tương tự.\nTự kiểm tra: chân và đuôi dùng để đi, giữ thăng bằng."
+    },
+    {
+     "id": "t3-q21",
+     "q": "Con vịt có thể làm được việc nào sau đây?",
+     "options": [
+      "Chỉ sống trong nhà",
+      "Bay rất cao như đại bàng",
+      "Leo cây như con khỉ",
+      "Vừa đi trên cạn vừa bơi dưới nước"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách di chuyển của con vịt.\nCách nghĩ: con hay thấy đàn vịt ở đâu? Trên bờ chúng làm gì, xuống ao chúng làm gì?\nTự kiểm tra: vịt không leo cây."
+    },
+    {
+     "id": "t3-q22",
+     "q": "Câu nào đúng?",
+     "options": [
+      "Mọi con vật đều to bằng nhau",
+      "Mọi con vật đều biết bay",
+      "Mỗi con vật có hình dạng, màu sắc, kích thước khác nhau",
+      "Mọi con vật đều sống dưới nước"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Câu nói đúng về thế giới con vật.\nCách nghĩ: so con voi với con kiến, con cá với con chim, chúng có giống nhau không?\nTự kiểm tra: con chó không biết bay, con mèo không sống dưới nước."
+    },
+    {
+     "id": "t3-q23",
+     "q": "Việc nào giúp nhà cửa ít chuột, gián?",
+     "options": [
+      "Để thức ăn thừa khắp nơi",
+      "Giữ nhà cửa sạch sẽ, gọn gàng",
+      "Vứt rác trong góc nhà",
+      "Không bao giờ quét nhà"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách phòng tránh con vật có hại trong nhà.\nCách nghĩ: chuột, gián thích những chỗ bẩn, có đồ ăn thừa. Muốn chúng ít đến thì phải làm gì?\nTự kiểm tra: thức ăn thừa và rác thu hút chuột, gián."
+    },
+    {
+     "id": "t3-q24",
+     "q": "Nhóm nào gồm toàn con vật có ích?",
+     "options": [
+      "Gà, bò, ong",
+      "Chuột, ruồi, gián",
+      "Muỗi, gà, chuột",
+      "Ruồi, bò, muỗi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhóm chỉ có con vật có ích.\nCách nghĩ: xét từng nhóm, nếu có một con có hại là nhóm đó sai.\nTự kiểm tra: chuột, ruồi, gián, muỗi là những con có hại."
+    },
+    {
+     "id": "t3-q25",
+     "q": "Nhóm nào gồm toàn con vật có hại?",
+     "options": [
+      "Trâu, bò, gà",
+      "Ong, mèo, chó",
+      "Vịt, chuột, gà",
+      "Chuột, ruồi, muỗi"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhóm chỉ có con vật gây hại.\nCách nghĩ: con vật nào cắn phá, đốt người, mang bệnh?\nTự kiểm tra: nếu nhóm có con vật nhà nuôi để lấy thịt, trứng thì nhóm đó chưa đúng."
+    },
+    {
+     "id": "t3-q26",
+     "q": "Con vật nào biết bay?",
+     "options": [
+      "Con trâu",
+      "Con cá",
+      "Con chim",
+      "Con mèo"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Con vật di chuyển trên không.\nCách nghĩ: con vật nào có cánh và hay đậu trên cành cây, rồi vụt bay lên trời?\nTự kiểm tra: cá bơi, trâu và mèo đi bằng bốn chân."
+    },
+    {
+     "id": "t3-q27",
+     "q": "Bạn Nam đố: \"Con gì có vòi dài, tai to như cái quạt?\"",
+     "options": [
+      "Con chuột",
+      "Con voi",
+      "Con gà",
+      "Con cá"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đoán con vật theo đặc điểm.\nCách nghĩ: vòi dài và tai to là đặc điểm riêng của một con vật rất to lớn. Đó là con nào?\nTự kiểm tra: chuột, gà, cá không có vòi."
+    },
+    {
+     "id": "t3-q28",
+     "q": "Đặc điểm nào giúp con nhận ra con mèo?",
+     "options": [
+      "Có ria mép, tiếng kêu \"meo meo\"",
+      "Có vòi dài",
+      "Có vây và vảy",
+      "Có cánh và mỏ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Dấu hiệu riêng của con mèo.\nCách nghĩ: con nhớ lại con mèo: nó kêu thế nào? Trên mép có gì dài dài?\nTự kiểm tra: vây, vảy là của cá; mỏ, cánh là của chim, gà."
+    },
+    {
+     "id": "t3-q29",
+     "q": "Con nên đối xử thế nào với con vật có ích?",
+     "options": [
+      "Ném đá trêu chọc",
+      "Bắt nhốt rồi bỏ đói",
+      "Đuổi đánh chúng",
+      "Yêu quý và bảo vệ chúng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thái độ đúng với con vật có ích.\nCách nghĩ: con vật giúp con người nhiều việc. Con đáp lại chúng thế nào cho đúng?\nTự kiểm tra: ném đá, bỏ đói là làm hại con vật."
+    },
+    {
+     "id": "t3-q30",
+     "q": "Nước đọng trong lốp xe cũ, chum vại không đậy có thể sinh ra con gì?",
+     "options": [
+      "Con cá",
+      "Con gà",
+      "Bọ gậy rồi thành muỗi",
+      "Con ong"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Con vật có hại sinh ra từ chỗ nước đọng.\nCách nghĩ: con vật nào đốt người vào buổi tối và đẻ trứng ở chỗ nước đọng?\nTự kiểm tra: cá cần ao hồ lớn, không phải lốp xe cũ."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Bài 18–19. Chăm sóc và bảo vệ vật nuôi. Ôn tập chủ đề Thực vật và động vật",
+   "theory": {
+    "intro": "Vật nuôi trong nhà như chó, mèo, gà, lợn... cần được chăm sóc và bảo vệ. Bài này giúp con biết việc nên làm với vật nuôi, cách giữ an toàn khi chơi với con vật và ôn lại cả chủ đề Thực vật và động vật.",
+    "sections": [
+     {
+      "heading": "1. Chăm sóc vật nuôi",
+      "content": "Những việc chăm sóc vật nuôi:\n- Cho ăn, cho uống đủ, đúng bữa.\n- Giữ ấm cho vật nuôi vào mùa đông (che chắn chuồng).\n- Dọn chuồng sạch sẽ, tắm cho chó mèo.\n- Đưa vật nuôi đi tiêm phòng, khám bệnh khi bị ốm.",
+      "examples": [
+       "Mùa đông, bố bạn Minh che kín chuồng gà bằng bạt để đàn gà không bị lạnh."
+      ]
+     },
+     {
+      "heading": "2. Đối xử tốt với vật nuôi",
+      "content": "Nên: vuốt ve nhẹ nhàng, chơi đùa vui vẻ, quan tâm khi vật nuôi bị ốm.\nKhông nên: đánh đập, trêu chọc, kéo đuôi, bỏ đói, bỏ rơi vật nuôi.",
+      "examples": [
+       "Bạn Lan thấy em trai kéo đuôi con mèo. Lan bảo em: \"Em đừng kéo, mèo đau đấy!\""
+      ]
+     },
+     {
+      "heading": "3. Giữ an toàn khi tiếp xúc với con vật",
+      "content": "Không trêu chọc chó, mèo, nhất là khi chúng đang ăn, đang ngủ hoặc đang nuôi con.\nKhông lại gần, vuốt ve chó lạ.\nRửa tay bằng xà phòng sau khi chơi với vật nuôi, sau khi cho con vật ăn.\nNếu bị chó, mèo cắn hoặc cào, phải báo ngay cho bố mẹ, thầy cô để rửa vết thương và đi khám.",
+      "examples": [
+       "Con chó nhà hàng xóm đang gặm xương, con không lại gần trêu nó."
+      ]
+     },
+     {
+      "heading": "4. Ôn tập chủ đề Thực vật và động vật",
+      "content": "Cây có: rễ, thân, lá, hoa, quả. Chăm sóc cây: tưới nước, nhổ cỏ, bắt sâu, vun gốc, bón phân.\nCon vật có: đầu, mình, cơ quan di chuyển. Có con vật có ích, có con vật có hại.\nCon cần yêu quý, chăm sóc, bảo vệ cây và con vật có ích; giữ an toàn cho mình khi tiếp xúc với cây và con vật."
+     }
+    ],
+    "memorize": [
+     "Chăm sóc vật nuôi: cho ăn, uống; giữ ấm mùa đông; dọn chuồng sạch; tiêm phòng.",
+     "Không đánh đập, trêu chọc, bỏ đói vật nuôi.",
+     "Không trêu chó mèo khi chúng đang ăn; không lại gần chó lạ.",
+     "Rửa tay bằng xà phòng sau khi chơi với con vật.",
+     "Bị chó, mèo cắn hoặc cào: báo ngay người lớn."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t4-q1",
+     "q": "Việc nào là chăm sóc vật nuôi?",
+     "options": [
+      "Cho chó, mèo ăn uống đủ bữa",
+      "Kéo đuôi con mèo",
+      "Ném đá vào con chó",
+      "Bỏ đói con gà"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Việc tốt dành cho vật nuôi.\nCách nghĩ: con vật nuôi cũng cần ăn uống như con. Việc nào giúp chúng khoẻ mạnh?\nTự kiểm tra: kéo đuôi, ném đá làm con vật đau."
+    },
+    {
+     "id": "t4-q2",
+     "q": "Mùa đông, cần làm gì cho vật nuôi?",
+     "options": [
+      "Tắm nước lạnh nhiều lần",
+      "Để chúng ngủ ngoài mưa",
+      "Bỏ chúng ra đường",
+      "Giữ ấm, che chắn chuồng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách chăm sóc vật nuôi khi trời lạnh.\nCách nghĩ: trời lạnh con mặc áo ấm, đắp chăn. Con vật cũng cần được làm gì?\nTự kiểm tra: nước lạnh, mưa gió làm con vật bị ốm."
+    },
+    {
+     "id": "t4-q3",
+     "q": "Vì sao phải dọn chuồng vật nuôi sạch sẽ?",
+     "options": [
+      "Để vật nuôi đói",
+      "Để chuồng có nhiều ruồi",
+      "Để vật nuôi khoẻ, không bị bệnh",
+      "Để vật nuôi bỏ đi"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ích lợi của chuồng trại sạch.\nCách nghĩ: chỗ ở bẩn có nhiều ruồi, vi trùng. Con vật sống ở đó dễ bị làm sao?\nTự kiểm tra: chuồng sạch thì ít ruồi."
+    },
+    {
+     "id": "t4-q4",
+     "q": "Khi con mèo nhà bị ốm, con nên làm gì?",
+     "options": [
+      "Mặc kệ mèo",
+      "Báo bố mẹ để đưa mèo đi khám",
+      "Đuổi mèo ra ngoài",
+      "Cho mèo ăn thật nhiều kẹo"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách giúp vật nuôi bị ốm.\nCách nghĩ: khi con bị ốm, bố mẹ đưa con đi đâu? Con vật ốm cần ai chữa?\nTự kiểm tra: kẹo không phải là thuốc cho mèo."
+    },
+    {
+     "id": "t4-q5",
+     "q": "Đưa chó, mèo đi tiêm phòng để làm gì?",
+     "options": [
+      "Để phòng bệnh cho chúng và cho người",
+      "Để chúng chạy nhanh hơn",
+      "Để chúng to ra ngay",
+      "Để chúng biết nói"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Mục đích của việc tiêm phòng cho vật nuôi.\nCách nghĩ: con cũng được tiêm phòng. Tiêm phòng giúp tránh điều gì?\nTự kiểm tra: tiêm không làm con vật biết nói hay to ra ngay."
+    },
+    {
+     "id": "t4-q6",
+     "q": "Việc nào không nên làm với vật nuôi?",
+     "options": [
+      "Vuốt ve nhẹ nhàng",
+      "Cho uống nước sạch",
+      "Tắm cho chó",
+      "Trêu chọc, đánh đập"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Việc làm con vật đau, sợ.\nCách nghĩ: việc nào nếu ai làm với con, con sẽ thấy đau hoặc sợ?\nTự kiểm tra: vuốt ve, cho uống nước là việc tốt."
+    },
+    {
+     "id": "t4-q7",
+     "q": "Con chó đang ăn, bạn Tí định giật bát của nó. Việc đó có thể dẫn đến điều gì?",
+     "options": [
+      "Chó sẽ cảm ơn bạn Tí",
+      "Chó sẽ ăn nhanh hơn",
+      "Chó có thể cắn bạn Tí",
+      "Không có chuyện gì"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nguy hiểm khi trêu chó lúc nó đang ăn.\nCách nghĩ: nếu đang ăn mà ai giật bát của con vật, nó sẽ tức giận hay vui?\nTự kiểm tra: con vật không biết nói cảm ơn."
+    },
+    {
+     "id": "t4-q8",
+     "q": "Gặp một con chó lạ ngoài đường, con nên làm gì?",
+     "options": [
+      "Chạy lại ôm nó",
+      "Không lại gần, không trêu chọc",
+      "Ném đá vào nó",
+      "Giật đuôi nó"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Giữ an toàn với chó lạ.\nCách nghĩ: con chó lạ không quen con. Nếu con lại gần hoặc trêu, nó có thể làm gì?\nTự kiểm tra: ném đá, giật đuôi làm chó giận dữ."
+    },
+    {
+     "id": "t4-q9",
+     "q": "Sau khi chơi với chó, mèo, con cần làm gì?",
+     "options": [
+      "Rửa tay bằng xà phòng",
+      "Ăn bánh ngay",
+      "Mút ngón tay",
+      "Dụi tay lên mắt"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Việc giữ vệ sinh sau khi chơi với con vật.\nCách nghĩ: lông, nước bọt của con vật có thể dính vi trùng lên tay con. Tay bẩn thì phải làm gì trước?\nTự kiểm tra: ăn ngay hay mút tay sẽ đưa vi trùng vào miệng."
+    },
+    {
+     "id": "t4-q10",
+     "q": "Bị mèo cào chảy máu, con nên làm gì?",
+     "options": [
+      "Giấu đi không nói",
+      "Đánh con mèo",
+      "Lấy đất bôi lên",
+      "Báo ngay cho bố mẹ hoặc thầy cô"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách xử lí khi bị con vật làm bị thương.\nCách nghĩ: vết cào cần được rửa sạch và có thể phải đi khám. Ai giúp con làm việc đó?\nTự kiểm tra: đất bẩn làm vết thương nhiễm trùng."
+    },
+    {
+     "id": "t4-q11",
+     "q": "Bạn Lan thấy em trai kéo đuôi con mèo. Lan nên nói gì?",
+     "options": [
+      "\"Kéo mạnh nữa đi em!\"",
+      "\"Chị kéo cùng em nhé!\"",
+      "\"Em đừng kéo đuôi, mèo đau đấy!\"",
+      "\"Em đánh mèo đi!\""
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lời nói đúng để bảo vệ con mèo.\nCách nghĩ: Lan cần khuyên em không làm điều gì? Lời nào thể hiện thương con mèo?\nTự kiểm tra: lời cổ vũ em làm hại mèo là sai."
+    },
+    {
+     "id": "t4-q12",
+     "q": "Con có thể làm việc nhỏ nào để chăm sóc vật nuôi ở nhà?",
+     "options": [
+      "Khoá chuồng gà cả tuần không mở",
+      "Thay nước sạch cho chó, mèo uống",
+      "Cho mèo ăn đồ ôi thiu",
+      "Buộc chặt chân con gà"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc nhỏ vừa sức con để chăm sóc vật nuôi.\nCách nghĩ: con vật cần ăn sạch, uống sạch. Việc nào con làm được hằng ngày?\nTự kiểm tra: đồ ôi thiu làm con vật đau bụng."
+    },
+    {
+     "id": "t4-q13",
+     "q": "Vì sao không nên bỏ rơi vật nuôi?",
+     "options": [
+      "Vì chúng sẽ đói, rét, dễ chết",
+      "Vì chúng sẽ tự xây nhà",
+      "Vì chúng thích ở ngoài đường",
+      "Vì chúng sẽ biết đi học"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hậu quả khi vật nuôi bị bỏ rơi.\nCách nghĩ: vật nuôi quen được người cho ăn, che chở. Không ai nuôi thì chúng sẽ ra sao?\nTự kiểm tra: con vật không tự xây nhà được."
+    },
+    {
+     "id": "t4-q14",
+     "q": "Mèo mẹ đang nằm cho mèo con bú. Con nên làm gì?",
+     "options": [
+      "Bế mèo con ra chỗ khác",
+      "Đánh thức mèo mẹ",
+      "Kéo mèo mẹ ra",
+      "Không làm phiền, không bế mèo con đi"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách cư xử khi con vật đang nuôi con.\nCách nghĩ: khi có con nhỏ, mèo mẹ rất muốn bảo vệ con. Nếu bị làm phiền, mèo mẹ có thể làm gì?\nTự kiểm tra: kéo hay đánh thức đều là làm phiền."
+    },
+    {
+     "id": "t4-q15",
+     "q": "Câu nào đúng về vật nuôi?",
+     "options": [
+      "Vật nuôi không cần ăn",
+      "Vật nuôi thích bị đánh",
+      "Vật nuôi cần được ăn uống, giữ ấm, giữ sạch",
+      "Vật nuôi không bao giờ bị ốm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Câu nói đúng về nhu cầu của vật nuôi.\nCách nghĩ: vật nuôi cũng là con vật sống, cũng cần những gì để khoẻ?\nTự kiểm tra: vật nuôi có thể bị ốm như người."
+    },
+    {
+     "id": "t4-q16",
+     "q": "Ôn tập: Bộ phận nào của cây nằm dưới đất, giúp cây đứng vững?",
+     "options": [
+      "Hoa",
+      "Rễ",
+      "Lá",
+      "Quả"
+     ],
+     "answer": 1,
+     "recall": true
+    },
+    {
+     "id": "t4-q17",
+     "q": "Ôn tập: Việc nào là chăm sóc cây?",
+     "options": [
+      "Bắt sâu cho cây",
+      "Hái trộm hoa",
+      "Bẻ cành chơi",
+      "Khắc lên thân cây"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Việc giúp cây tốt lên.\nCách nghĩ: nhớ năm việc chăm sóc cây ở bài 16.\nTự kiểm tra: hái hoa, bẻ cành làm hại cây."
+    },
+    {
+     "id": "t4-q18",
+     "q": "Ôn tập: Con vật dùng cơ quan nào để đi lại?",
+     "options": [
+      "Mắt và tai",
+      "Mũi và miệng",
+      "Lông và da",
+      "Cơ quan di chuyển (chân, cánh, vây)"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Bộ phận giúp con vật di chuyển.\nCách nghĩ: con chó đi bằng gì, con chim bay bằng gì, con cá bơi bằng gì? Gộp chúng lại gọi là gì?\nTự kiểm tra: mắt, tai giúp nhìn, nghe chứ không giúp đi."
+    },
+    {
+     "id": "t4-q19",
+     "q": "Ôn tập: Nhóm nào gồm toàn cây bóng mát?",
+     "options": [
+      "Cải, muống, rau ngót",
+      "Cam, xoài, chuối",
+      "Bàng, phượng, xà cừ",
+      "Hoa hồng, hoa mười giờ, hoa cúc"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhóm cây to cho bóng mát.\nCách nghĩ: các cây to ở sân trường, đường phố tên là gì?\nTự kiểm tra: cam, xoài là cây ăn quả; cải, muống là cây rau."
+    },
+    {
+     "id": "t4-q20",
+     "q": "Ôn tập: Con vật nào có hại?",
+     "options": [
+      "Con bò",
+      "Con gián",
+      "Con ong",
+      "Con mèo"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Con vật gây hại trong nhà.\nCách nghĩ: con vật nào bò lên thức ăn, mang vi trùng?\nTự kiểm tra: ong cho mật, mèo bắt chuột, bò cho sữa."
+    },
+    {
+     "id": "t4-q21",
+     "q": "Ôn tập: Củ su hào là bộ phận nào của cây phình to ra?",
+     "options": [
+      "Thân",
+      "Rễ",
+      "Hoa",
+      "Lá"
+     ],
+     "answer": 0,
+     "recall": true
+    },
+    {
+     "id": "t4-q22",
+     "q": "Con chó nhà con vẫy đuôi khi con đi học về. Con nên làm gì?",
+     "options": [
+      "Đá nó ra xa",
+      "Hét to doạ nó",
+      "Kéo tai nó",
+      "Vuốt ve nó nhẹ nhàng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách đối xử với vật nuôi khi nó mừng con.\nCách nghĩ: vẫy đuôi là chó đang vui mừng. Con đáp lại thế nào cho nó cũng vui?\nTự kiểm tra: đá, hét, kéo tai làm chó sợ và đau."
+    },
+    {
+     "id": "t4-q23",
+     "q": "Việc nào giúp gà nhà khoẻ mạnh?",
+     "options": [
+      "Nhốt gà trong túi ni lông",
+      "Cho gà uống nước bẩn",
+      "Cho gà ăn thóc, uống nước sạch, chuồng khô ráo",
+      "Đuổi gà chạy cả ngày"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách nuôi gà khoẻ mạnh.\nCách nghĩ: gà cần ăn gì, uống gì, ở chỗ như thế nào?\nTự kiểm tra: nước bẩn làm gà dễ bị bệnh."
+    },
+    {
+     "id": "t4-q24",
+     "q": "Vì sao không nên để chó, mèo liếm vào miệng, mặt con?",
+     "options": [
+      "Vì chó mèo sẽ buồn",
+      "Vì có thể lây vi trùng, bệnh",
+      "Vì mặt con sẽ đẹp hơn",
+      "Vì chó mèo sẽ đói"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lí do giữ vệ sinh khi chơi với vật nuôi.\nCách nghĩ: lưỡi chó mèo đã liếm nhiều nơi bẩn. Nếu liếm vào miệng con thì sao?\nTự kiểm tra: đây là chuyện giữ vệ sinh cho con, không phải chuyện chó mèo buồn hay đói."
+    },
+    {
+     "id": "t4-q25",
+     "q": "Bạn Hùng thấy mấy bạn ném đá vào con mèo hoang. Hùng nên làm gì?",
+     "options": [
+      "Khuyên các bạn dừng lại, nếu cần thì báo người lớn",
+      "Ném đá cùng các bạn",
+      "Đứng cười",
+      "Đuổi con mèo cho các bạn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách bảo vệ con vật bị trêu chọc.\nCách nghĩ: con mèo hoang cũng biết đau. Hùng làm gì để giúp nó mà vẫn an toàn?\nTự kiểm tra: ném cùng hay cười là đồng tình với việc xấu."
+    },
+    {
+     "id": "t4-q26",
+     "q": "Con vật nào là vật nuôi trong nhà?",
+     "options": [
+      "Con hổ",
+      "Con sư tử",
+      "Con cá mập",
+      "Con chó"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Con vật được nuôi ở gia đình.\nCách nghĩ: nhà con hoặc nhà hàng xóm nuôi con vật nào?\nTự kiểm tra: hổ, sư tử, cá mập là con vật hoang dã, rất nguy hiểm."
+    },
+    {
+     "id": "t4-q27",
+     "q": "Ôn tập: Vì sao tiết kiệm giấy là bảo vệ cây?",
+     "options": [
+      "Vì giấy làm từ sắt",
+      "Vì cây sợ giấy",
+      "Vì giấy làm từ cây, dùng ít giấy thì ít phải chặt cây",
+      "Vì giấy làm cây ra hoa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Mối liên quan giữa giấy và cây.\nCách nghĩ: nhớ lại lời bạn Mặt Trời ở bài 16: giấy được làm từ đâu?\nTự kiểm tra: cây không sợ giấy."
+    },
+    {
+     "id": "t4-q28",
+     "q": "Ôn tập: Để không bị muỗi đốt, buổi tối đi ngủ con cần làm gì?",
+     "options": [
+      "Mở cửa sổ thật to",
+      "Mắc màn",
+      "Tắt quạt và để nước đọng",
+      "Ngủ ngoài hiên"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách tránh muỗi khi ngủ.\nCách nghĩ: thứ gì che kín chỗ nằm, muỗi không chui vào được?\nTự kiểm tra: nước đọng làm muỗi sinh sôi."
+    },
+    {
+     "id": "t4-q29",
+     "q": "Mẹ nhờ bạn Hoa cho đàn gà ăn. Xong việc, Hoa nên làm gì?",
+     "options": [
+      "Rửa tay bằng xà phòng",
+      "Ăn bánh luôn",
+      "Lau tay vào quần",
+      "Không cần làm gì"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Việc giữ vệ sinh sau khi cho con vật ăn.\nCách nghĩ: tay Hoa vừa chạm thức ăn của gà, gần chuồng gà. Tay đó sạch hay bẩn?\nTự kiểm tra: lau vào quần không làm sạch vi trùng."
+    },
+    {
+     "id": "t4-q30",
+     "q": "Con chó nhà con đang ngủ. Con nên làm gì?",
+     "options": [
+      "Giật đuôi đánh thức nó",
+      "Hét to vào tai nó",
+      "Lấy gậy chọc nó",
+      "Để chó ngủ yên, không làm phiền"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách cư xử khi vật nuôi đang ngủ.\nCách nghĩ: đang ngủ mà bị đánh thức đột ngột, con vật có thể giật mình và làm gì?\nTự kiểm tra: giật đuôi, chọc gậy vừa làm chó đau vừa nguy hiểm cho con."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Bài 20–21. Cơ thể em. Các giác quan của cơ thể",
+   "theory": {
+    "intro": "Con sẽ tìm hiểu các bộ phận bên ngoài của cơ thể, cách giữ vệ sinh cơ thể và năm giác quan giúp con nhìn, nghe, ngửi, nếm, sờ để biết thế giới xung quanh.",
+    "sections": [
+     {
+      "heading": "1. Các bộ phận bên ngoài cơ thể",
+      "content": "Trong sách, hai \"bác sĩ\" Minh và Hoa đang khám cho các bạn.\nCơ thể người có: đầu, mình, tay, chân.\n- Trên đầu có: tóc, mắt, mũi, miệng, tai.\n- Tay có bàn tay, ngón tay; chân có bàn chân, ngón chân.\nCác bộ phận giúp con cử động: tay để cầm, viết; chân để đi, chạy, nhảy.\nNét mặt, bàn tay còn giúp con thể hiện tình cảm: mỉm cười, vẫy tay chào, ôm mẹ.",
+      "examples": [
+       "Con dùng bàn tay để cầm bút viết bài, dùng đôi chân để chạy nhảy trong giờ ra chơi."
+      ]
+     },
+     {
+      "heading": "2. Bạn trai, bạn gái và sự khác biệt",
+      "content": "Bạn trai và bạn gái có cơ thể khác nhau ở một số điểm.\nMọi người đều có các bộ phận giống nhau, nhưng mỗi người lại khác nhau: màu da, mái tóc, dáng người...\nChúng ta cần tôn trọng sự khác biệt đó, không chê bai, trêu chọc bạn.",
+      "examples": [
+       "Bạn Mai tóc xoăn, bạn Lan tóc thẳng. Mỗi bạn một vẻ, ai cũng đáng yêu."
+      ]
+     },
+     {
+      "heading": "3. Giữ vệ sinh cơ thể",
+      "content": "Để cơ thể sạch sẽ, khoẻ mạnh, con cần:\n- Tắm, gội đầu thường xuyên; thay quần áo sạch.\n- Rửa tay bằng xà phòng trước khi ăn, sau khi đi vệ sinh.\n- Đánh răng buổi sáng khi ngủ dậy và buổi tối trước khi đi ngủ.\n- Cắt móng tay, móng chân.",
+      "examples": [
+       "Đi đá bóng về người đầy mồ hôi, bạn Nam tắm và thay quần áo sạch."
+      ]
+     },
+     {
+      "heading": "4. Năm giác quan",
+      "content": "Trong sách, bạn Hoa đến nhà bạn Minh chơi và dùng các giác quan:\n- Mắt (thị giác): nhìn thấy bông hoa hồng đỏ, đẹp.\n- Mũi (khứu giác): ngửi mùi thơm của hoa.\n- Lưỡi (vị giác): cảm nhận vị ngọt của dưa hấu.\n- Tai (thính giác): nghe tiếng chim hót.\n- Da (xúc giác): cảm nhận lông mèo mượt mà.\nToàn bộ da trên cơ thể là một giác quan: da giúp con biết nóng, lạnh, mềm, cứng, trơn, nhám.",
+      "examples": [
+       "Sờ vào cốc nước, da tay cho con biết nước nóng hay lạnh."
+      ]
+     },
+     {
+      "heading": "5. Bảo vệ các giác quan",
+      "content": "Các giác quan giúp con nhận biết thế giới xung quanh nên cần được bảo vệ.\n- Mắt: đọc sách, viết bài nơi đủ ánh sáng, ngồi đúng tư thế; không xem ti vi quá gần, quá lâu; không nhìn thẳng vào Mặt Trời. Như vậy để phòng tránh cận thị.\n- Tai: không ngoáy tai bằng vật nhọn; không nghe âm thanh quá to.\n- Mũi: không cho vật lạ vào mũi; đeo khẩu trang nơi nhiều bụi.\n- Lưỡi: không ăn đồ quá nóng.\n- Da: tắm rửa sạch sẽ, tránh vật nóng, vật sắc nhọn.\nCon cần cảm thông, giúp đỡ người bị khiếm thị (mắt kém), khiếm thính (tai kém).",
+      "examples": [
+       "Ngồi viết, bạn Hà ngồi thẳng lưng, mắt không cúi sát vở, ngồi nơi đủ ánh sáng."
+      ]
+     }
+    ],
+    "memorize": [
+     "Cơ thể có: đầu, mình, tay, chân.",
+     "Năm giác quan: mắt – nhìn; tai – nghe; mũi – ngửi; lưỡi – nếm; da – cảm nhận.",
+     "Rửa tay trước khi ăn, sau khi đi vệ sinh; đánh răng sáng và tối.",
+     "Đọc sách đủ ánh sáng, không xem ti vi quá gần, quá lâu.",
+     "Không ngoáy tai bằng vật nhọn, không nghe âm thanh quá to.",
+     "Tôn trọng sự khác biệt của bạn: màu da, mái tóc..."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t5-q1",
+     "q": "Cơ thể người gồm những phần chính nào?",
+     "options": [
+      "Rễ, thân, lá",
+      "Đầu, mình, tay, chân",
+      "Đầu, mình, vây, đuôi",
+      "Cánh, mỏ, chân"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Các phần chính của cơ thể con người.\nCách nghĩ: con tự nhìn mình từ trên xuống dưới: phần trên cùng, phần giữa, phần để cầm, phần để đi là gì?\nTự kiểm tra: vây, đuôi là của cá; rễ, thân là của cây."
+    },
+    {
+     "id": "t5-q2",
+     "q": "Mắt, mũi, miệng nằm ở phần nào của cơ thể?",
+     "options": [
+      "Đầu",
+      "Mình",
+      "Tay",
+      "Chân"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vị trí của mắt, mũi, miệng.\nCách nghĩ: con soi gương: khuôn mặt con ở phần nào của cơ thể?\nTự kiểm tra: tay, chân dùng để cầm và đi."
+    },
+    {
+     "id": "t5-q3",
+     "q": "Con dùng bộ phận nào để cầm bút viết?",
+     "options": [
+      "Bàn chân",
+      "Đầu",
+      "Tai",
+      "Bàn tay"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Bộ phận giúp con cầm nắm đồ vật.\nCách nghĩ: lúc viết bài, ngón nào của con kẹp lấy cây bút?\nTự kiểm tra: chân dùng để đi, tai dùng để nghe."
+    },
+    {
+     "id": "t5-q4",
+     "q": "Đôi chân giúp con làm gì?",
+     "options": [
+      "Nhìn, đọc sách",
+      "Nghe nhạc",
+      "Đi, chạy, nhảy",
+      "Ngửi mùi hoa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Việc chân giúp con.\nCách nghĩ: giờ thể dục, con dùng bộ phận nào để chạy trên sân?\nTự kiểm tra: nhìn là việc của mắt, nghe là việc của tai."
+    },
+    {
+     "id": "t5-q5",
+     "q": "Con vẫy tay chào bạn, mỉm cười với cô. Việc đó cho thấy các bộ phận cơ thể còn giúp con làm gì?",
+     "options": [
+      "Bay lên cao",
+      "Thể hiện tình cảm",
+      "Thở dưới nước",
+      "Ngủ ngon hơn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Một việc khác ngoài cử động mà các bộ phận cơ thể làm được.\nCách nghĩ: khi con mỉm cười, cô biết con đang vui hay buồn?\nTự kiểm tra: người không bay hay thở dưới nước được."
+    },
+    {
+     "id": "t5-q6",
+     "q": "Bạn Mai tóc xoăn, bạn Lan tóc thẳng. Con nên nghĩ thế nào?",
+     "options": [
+      "Mỗi bạn một vẻ, cần tôn trọng sự khác biệt",
+      "Bạn tóc xoăn thật xấu",
+      "Phải trêu bạn tóc xoăn",
+      "Ai cũng phải giống hệt nhau"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thái độ đúng khi các bạn có ngoại hình khác nhau.\nCách nghĩ: nếu bị bạn chê tóc mình, con có buồn không?\nTự kiểm tra: chê bai, trêu chọc làm bạn buồn."
+    },
+    {
+     "id": "t5-q7",
+     "q": "Khi nào con cần rửa tay bằng xà phòng?",
+     "options": [
+      "Chỉ khi đi ngủ",
+      "Một tuần một lần",
+      "Không bao giờ",
+      "Trước khi ăn và sau khi đi vệ sinh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thời điểm cần rửa tay.\nCách nghĩ: lúc nào tay con dễ dính vi trùng? Lúc nào vi trùng dễ theo tay vào miệng?\nTự kiểm tra: một tuần một lần là quá ít."
+    },
+    {
+     "id": "t5-q8",
+     "q": "Con nên đánh răng vào lúc nào?",
+     "options": [
+      "Chỉ khi răng đau",
+      "Mỗi tháng một lần",
+      "Buổi sáng ngủ dậy và buổi tối trước khi đi ngủ",
+      "Chỉ vào ngày Tết"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thời điểm đánh răng hằng ngày.\nCách nghĩ: thức ăn dính răng cả ngày, cả đêm. Mỗi ngày con nên đánh mấy lần, vào lúc nào?\nTự kiểm tra: chờ đau răng mới đánh là quá muộn."
+    },
+    {
+     "id": "t5-q9",
+     "q": "Đi đá bóng về người đầy mồ hôi, con nên làm gì?",
+     "options": [
+      "Lên giường ngủ ngay",
+      "Tắm rửa và thay quần áo sạch",
+      "Mặc nguyên quần áo đó cả tuần",
+      "Đi ăn luôn không rửa tay"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách giữ vệ sinh khi ra nhiều mồ hôi.\nCách nghĩ: mồ hôi và bụi làm da thế nào? Muốn sạch sẽ, dễ chịu thì phải làm gì?\nTự kiểm tra: quần áo bẩn mặc lâu sẽ hôi và ngứa."
+    },
+    {
+     "id": "t5-q10",
+     "q": "Con có mấy giác quan?",
+     "options": [
+      "Năm",
+      "Hai",
+      "Ba",
+      "Mười"
+     ],
+     "answer": 0,
+     "recall": true
+    },
+    {
+     "id": "t5-q11",
+     "q": "Bộ phận nào giúp con nhìn thấy bông hoa hồng đỏ?",
+     "options": [
+      "Tai",
+      "Mũi",
+      "Lưỡi",
+      "Mắt"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Giác quan giúp con thấy màu sắc.\nCách nghĩ: khi đi ngủ, con khép bộ phận nào trên khuôn mặt lại thì không thấy gì nữa?\nTự kiểm tra: tai để nghe, mũi để ngửi."
+    },
+    {
+     "id": "t5-q12",
+     "q": "Bộ phận nào giúp con nghe tiếng chim hót?",
+     "options": [
+      "Mắt",
+      "Lưỡi",
+      "Tai",
+      "Mũi"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Giác quan giúp con nghe âm thanh.\nCách nghĩ: khi bịt hai bên đầu lại, tiếng chim nhỏ đi. Đó là bộ phận nào?\nTự kiểm tra: mắt để nhìn, lưỡi để nếm."
+    },
+    {
+     "id": "t5-q13",
+     "q": "Bộ phận nào giúp con ngửi thấy mùi thơm của hoa?",
+     "options": [
+      "Tai",
+      "Mũi",
+      "Da",
+      "Mắt"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Giác quan giúp con biết mùi.\nCách nghĩ: khi bị cảm, nghẹt thở, con có ngửi thấy mùi cơm thơm không? Bộ phận nào giữa khuôn mặt bị nghẹt?\nTự kiểm tra: tai để nghe, mắt để nhìn."
+    },
+    {
+     "id": "t5-q14",
+     "q": "Bộ phận nào giúp con biết dưa hấu có vị ngọt?",
+     "options": [
+      "Lưỡi",
+      "Tai",
+      "Mắt",
+      "Tóc"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Giác quan giúp con biết vị ngọt, mặn, chua.\nCách nghĩ: khi ăn, thức ăn chạm vào bộ phận nào trong miệng?\nTự kiểm tra: tóc không cảm nhận được gì."
+    },
+    {
+     "id": "t5-q15",
+     "q": "Nhờ đâu con biết lông mèo mềm mượt?",
+     "options": [
+      "Mũi",
+      "Lưỡi",
+      "Tai",
+      "Da"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Giác quan giúp con biết mềm hay cứng khi sờ.\nCách nghĩ: con vuốt lông mèo bằng tay. Phần nào ở bàn tay chạm vào lông mèo?\nTự kiểm tra: mũi để ngửi, lưỡi để nếm."
+    },
+    {
+     "id": "t5-q16",
+     "q": "Câu nào đúng về da?",
+     "options": [
+      "Chỉ đầu ngón tay mới cảm nhận được",
+      "Da chỉ để che cơ thể, không cảm nhận gì",
+      "Da khắp cơ thể đều giúp cảm nhận nóng, lạnh, mềm, cứng",
+      "Da giúp con nghe được âm thanh"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Câu nói đúng về giác quan da.\nCách nghĩ: khi gió lạnh thổi vào má, vào chân, con có thấy lạnh không?\nTự kiểm tra: âm thanh thì con nghe bằng tai."
+    },
+    {
+     "id": "t5-q17",
+     "q": "Muốn biết nồi canh mặn hay nhạt, con dùng giác quan nào?",
+     "options": [
+      "Mắt",
+      "Lưỡi",
+      "Tai",
+      "Da tay"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Giác quan để biết vị của thức ăn.\nCách nghĩ: chỉ nhìn bát canh, con có biết mặn hay nhạt không? Con phải làm gì?\nTự kiểm tra: tai không biết vị."
+    },
+    {
+     "id": "t5-q18",
+     "q": "Muốn biết cốc nước nóng hay lạnh, con có thể dùng giác quan nào (cẩn thận)?",
+     "options": [
+      "Da",
+      "Tai",
+      "Mũi",
+      "Mắt"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Giác quan cảm nhận nóng, lạnh.\nCách nghĩ: con khẽ chạm tay vào thành cốc thì biết được điều gì?\nTự kiểm tra: tai chỉ nghe được tiếng động."
+    },
+    {
+     "id": "t5-q19",
+     "q": "Việc nào giúp bảo vệ mắt?",
+     "options": [
+      "Xem ti vi thật gần, thật lâu",
+      "Nhìn thẳng vào Mặt Trời",
+      "Đọc sách trong bóng tối",
+      "Đọc sách nơi có đủ ánh sáng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Việc tốt cho đôi mắt.\nCách nghĩ: đọc chỗ tối hay xem ti vi sát màn hình, mắt con có bị mỏi không?\nTự kiểm tra: ánh nắng Mặt Trời quá chói làm hại mắt."
+    },
+    {
+     "id": "t5-q20",
+     "q": "Việc nào có hại cho tai?",
+     "options": [
+      "Lau tai nhẹ bằng khăn mềm",
+      "Nghe nhạc nhỏ vừa phải",
+      "Ngoáy tai bằng que nhọn",
+      "Giữ tai khô sạch sau khi tắm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Việc làm tai bị đau, bị hỏng.\nCách nghĩ: vật nhọn đưa vào tai có thể làm xước, làm thủng bên trong không?\nTự kiểm tra: lau nhẹ, nghe nhỏ là bảo vệ tai."
+    },
+    {
+     "id": "t5-q21",
+     "q": "Vì sao không nên nghe âm thanh quá to trong thời gian dài?",
+     "options": [
+      "Vì tai sẽ to ra",
+      "Vì có thể làm hại tai, nghe kém",
+      "Vì mắt sẽ sáng hơn",
+      "Vì sẽ ngửi kém"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tác hại của tiếng ồn lớn.\nCách nghĩ: âm thanh quá to làm giác quan nào bị đau, bị mệt?\nTự kiểm tra: nghe to không làm mắt sáng hơn."
+    },
+    {
+     "id": "t5-q22",
+     "q": "Xem ti vi, máy tính bảng quá gần và quá lâu dễ bị làm sao?",
+     "options": [
+      "Mỏi mắt, dễ bị cận thị",
+      "Nghe rõ hơn",
+      "Chân khoẻ hơn",
+      "Lớn nhanh hơn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tác hại cho mắt khi xem màn hình gần và lâu.\nCách nghĩ: sau khi xem lâu, mắt con thấy cay, mỏi hay dễ chịu?\nTự kiểm tra: xem ti vi không làm chân khoẻ hơn."
+    },
+    {
+     "id": "t5-q23",
+     "q": "Đi đường nhiều bụi, con nên làm gì để bảo vệ mũi?",
+     "options": [
+      "Hít thật mạnh",
+      "Nhét giấy vào mũi",
+      "Ngoáy mũi bằng que",
+      "Đeo khẩu trang"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách bảo vệ mũi khỏi bụi.\nCách nghĩ: đồ dùng nào che mũi và miệng để bụi không vào?\nTự kiểm tra: nhét vật lạ vào mũi rất nguy hiểm."
+    },
+    {
+     "id": "t5-q24",
+     "q": "Vì sao không nên ăn đồ quá nóng?",
+     "options": [
+      "Vì làm tai nghe kém",
+      "Vì làm tóc dài ra",
+      "Vì làm bỏng lưỡi, miệng",
+      "Vì làm mắt to ra"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tác hại của đồ ăn quá nóng.\nCách nghĩ: thức ăn nóng chạm vào bộ phận nào đầu tiên? Bộ phận đó bị làm sao?\nTự kiểm tra: ăn nóng không liên quan đến tai, tóc."
+    },
+    {
+     "id": "t5-q25",
+     "q": "Khi ngồi viết, con nên ngồi thế nào?",
+     "options": [
+      "Cúi sát mặt vào vở",
+      "Ngồi thẳng lưng, mắt không cúi sát vở",
+      "Nằm bò ra bàn",
+      "Nghiêng đầu sát mặt bàn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tư thế ngồi viết đúng để bảo vệ mắt.\nCách nghĩ: mắt ở quá gần trang vở sẽ phải làm việc nhiều hay ít? Có dễ cận thị không?\nTự kiểm tra: nằm bò hay cúi sát đều là tư thế sai."
+    },
+    {
+     "id": "t5-q26",
+     "q": "Trong lớp có bạn bị khiếm thị (mắt nhìn kém). Con nên làm gì?",
+     "options": [
+      "Cảm thông, giúp đỡ bạn",
+      "Trêu chọc bạn",
+      "Không chơi với bạn",
+      "Giấu đồ của bạn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách cư xử với bạn bị khuyết tật giác quan.\nCách nghĩ: nếu mắt con nhìn kém, con mong các bạn đối xử với con thế nào?\nTự kiểm tra: trêu chọc, giấu đồ làm bạn buồn và khó khăn hơn."
+    },
+    {
+     "id": "t5-q27",
+     "q": "Nhắm mắt lại, con vẫn biết có bạn gõ cửa là nhờ giác quan nào?",
+     "options": [
+      "Mắt",
+      "Lưỡi",
+      "Mũi",
+      "Tai"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Giác quan giúp biết có tiếng gõ cửa.\nCách nghĩ: tiếng \"cốc cốc\" là âm thanh. Con nhận biết âm thanh bằng gì?\nTự kiểm tra: đang nhắm mắt thì không phải nhờ mắt."
+    },
+    {
+     "id": "t5-q28",
+     "q": "Mẹ đang nấu cơm ở bếp, con ở phòng khách vẫn biết có mùi thơm nhờ giác quan nào?",
+     "options": [
+      "Tai",
+      "Lưỡi",
+      "Mũi",
+      "Da"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Giác quan giúp biết mùi từ xa.\nCách nghĩ: mùi thơm bay khắp nhà. Bộ phận nào trên mặt con hít vào và nhận ra mùi?\nTự kiểm tra: lưỡi cần chạm vào thức ăn mới biết vị."
+    },
+    {
+     "id": "t5-q29",
+     "q": "Việc nào giúp giữ vệ sinh cơ thể?",
+     "options": [
+      "Để móng tay dài, bẩn",
+      "Cắt ngắn móng tay",
+      "Cắn móng tay",
+      "Mặc quần áo bẩn đi học"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc giữ cơ thể sạch sẽ.\nCách nghĩ: móng tay dài dễ giấu gì bên dưới? Khi ăn bốc, chỗ bẩn đó đi đâu?\nTự kiểm tra: cắn móng tay đưa vi trùng vào miệng."
+    },
+    {
+     "id": "t5-q30",
+     "q": "Câu nào đúng?",
+     "options": [
+      "Các giác quan giúp con nhận biết thế giới xung quanh",
+      "Giác quan không cần bảo vệ",
+      "Chỉ mắt mới là giác quan",
+      "Da không phải là giác quan"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Câu nói đúng về các giác quan.\nCách nghĩ: nhờ mắt, tai, mũi, lưỡi, da, con biết được những gì quanh mình?\nTự kiểm tra: con đã học năm giác quan, không phải chỉ một."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Bài 22–23. Ăn, uống hằng ngày. Vận động và nghỉ ngơi",
+   "theory": {
+    "intro": "Muốn lớn nhanh, khoẻ mạnh, con cần ăn uống đầy đủ, sạch sẽ, vận động vừa sức và nghỉ ngơi hợp lí. Bài này giúp con biết nên ăn uống, vận động, nghỉ ngơi thế nào.",
+    "sections": [
+     {
+      "heading": "1. Các bữa ăn trong ngày",
+      "content": "Mỗi ngày cần ăn đủ 3 bữa chính: bữa sáng, bữa trưa, bữa tối.\nCó thể ăn thêm bữa phụ (ví dụ: sữa, hoa quả).\nKhông nên bỏ bữa sáng, vì buổi sáng con cần sức để học tập.",
+      "examples": [
+       "Sáng nay, bạn Minh ăn một bát phở và uống cốc sữa trước khi đi học."
+      ]
+     },
+     {
+      "heading": "2. Ăn uống đầy đủ, hợp lí",
+      "content": "Nên:\n- Ăn đủ chất, ăn nhiều loại thức ăn: cơm, thịt, cá, trứng, rau, quả...\n- Ăn đúng giờ, uống đủ nước.\nKhông nên:\n- Chỉ ăn một món mình thích.\n- Ăn nhiều bánh kẹo, uống nhiều nước ngọt.\nĂn uống đầy đủ giúp cơ thể lớn lên cân đối, khoẻ mạnh để học tập, vui chơi.",
+      "examples": [
+       "Bữa trưa của bạn Hoa có cơm, cá kho, canh rau và một quả chuối: có đủ nhiều loại thức ăn."
+      ]
+     },
+     {
+      "heading": "3. Ăn uống sạch sẽ, an toàn",
+      "content": "Rửa tay bằng xà phòng trước khi ăn.\nĂn chín, uống nước đã đun sôi.\nRửa sạch rau, quả trước khi ăn.\nKhông ăn thức ăn ôi thiu, có ruồi đậu.\nĂn xong thì súc miệng, đánh răng.",
+      "examples": [
+       "Mẹ rửa sạch quả táo rồi mới đưa cho con ăn."
+      ]
+     },
+     {
+      "heading": "4. Vận động có lợi cho sức khoẻ",
+      "content": "Vận động có lợi: nhảy dây, chạy nhảy, đá cầu, bơi, đi bộ đến trường, chăm sóc cây, giúp bố mẹ làm việc nhà vừa sức.\nVận động có hại: chơi đá bóng dưới trời nắng gắt, mang vác vật quá nặng, chơi quá sức.\nCần vận động vừa sức, đúng cách. Lười vận động làm cơ thể yếu.",
+      "examples": [
+       "Một cốc nước rất nhẹ, nhưng nếu con cầm giơ lên thật lâu thì tay cũng mỏi. Vì vậy làm việc gì cũng cần nghỉ."
+      ]
+     },
+     {
+      "heading": "5. Nghỉ ngơi hợp lí",
+      "content": "Sau khi học, vận động, cần nghỉ ngơi để cơ thể hồi sức.\nNgủ đủ giấc, đi ngủ sớm.\nXem ti vi, chơi trò chơi điện tử cũng cần nghỉ, không xem, chơi quá lâu.\nCon nên sắp xếp thời gian hợp lí: học tập, vui chơi, nghỉ ngơi và giúp bố mẹ.",
+      "examples": [
+       "Bạn Nam học bài xong thì ra sân chơi nhảy dây, tối đi ngủ đúng giờ."
+      ]
+     }
+    ],
+    "memorize": [
+     "Mỗi ngày ăn đủ 3 bữa chính: sáng, trưa, tối.",
+     "Ăn đủ chất, nhiều loại thức ăn, ăn đúng giờ, uống đủ nước.",
+     "Rửa tay trước khi ăn; ăn chín, uống sôi; rửa sạch rau quả.",
+     "Vận động vừa sức: nhảy dây, đi bộ, đá cầu...",
+     "Không chơi dưới nắng gắt, không mang vác quá nặng.",
+     "Ngủ đủ giấc; không xem ti vi, chơi điện tử quá lâu."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t6-q1",
+     "q": "Mỗi ngày con nên ăn mấy bữa chính?",
+     "options": [
+      "1 bữa",
+      "6 bữa",
+      "3 bữa",
+      "Không cần bữa nào"
+     ],
+     "answer": 2,
+     "recall": true
+    },
+    {
+     "id": "t6-q2",
+     "q": "Ba bữa chính trong ngày là những bữa nào?",
+     "options": [
+      "Bữa sáng, bữa phụ, bữa khuya",
+      "Bữa sáng, bữa trưa, bữa tối",
+      "Chỉ bữa trưa và bữa tối",
+      "Bữa kẹo, bữa bánh, bữa kem"
+     ],
+     "answer": 1,
+     "recall": true
+    },
+    {
+     "id": "t6-q3",
+     "q": "Vì sao không nên bỏ bữa sáng?",
+     "options": [
+      "Vì buổi sáng con cần sức để học tập",
+      "Vì bữa sáng không quan trọng",
+      "Vì ăn sáng làm con buồn ngủ cả ngày",
+      "Vì bữa sáng chỉ dành cho người lớn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lí do cần ăn sáng.\nCách nghĩ: cả đêm con không ăn gì. Sáng đến lớp mà bụng đói, con học có tập trung không?\nTự kiểm tra: bữa sáng dành cho cả trẻ em và người lớn."
+    },
+    {
+     "id": "t6-q4",
+     "q": "Bữa ăn nào có đủ nhiều loại thức ăn?",
+     "options": [
+      "Chỉ có bánh kẹo",
+      "Chỉ có nước ngọt",
+      "Chỉ có cơm trắng",
+      "Cơm, cá, canh rau, quả chuối"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Bữa ăn đủ chất.\nCách nghĩ: một bữa tốt nên có cơm, có thịt hoặc cá, có rau và quả. Bữa nào có nhiều loại nhất?\nTự kiểm tra: bữa chỉ có một món là chưa đủ chất."
+    },
+    {
+     "id": "t6-q5",
+     "q": "Việc nào không nên làm khi ăn uống?",
+     "options": [
+      "Ăn nhiều loại thức ăn",
+      "Ăn đúng giờ",
+      "Chỉ ăn món mình thích, bỏ rau",
+      "Uống đủ nước"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thói quen ăn uống chưa tốt.\nCách nghĩ: nếu ngày nào cũng chỉ ăn một món, cơ thể con có nhận đủ chất không?\nTự kiểm tra: ăn đúng giờ, uống đủ nước là thói quen tốt."
+    },
+    {
+     "id": "t6-q6",
+     "q": "Ăn uống đầy đủ có lợi gì?",
+     "options": [
+      "Cơ thể gầy yếu",
+      "Cơ thể lớn lên cân đối, khoẻ mạnh",
+      "Hay bị ốm",
+      "Lười học"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lợi ích của việc ăn uống đầy đủ.\nCách nghĩ: khi được ăn no, đủ chất, con có sức học và chơi không?\nTự kiểm tra: gầy yếu, hay ốm là hậu quả của ăn uống thiếu chất."
+    },
+    {
+     "id": "t6-q7",
+     "q": "Trước khi ăn, con cần làm gì?",
+     "options": [
+      "Rửa tay bằng xà phòng",
+      "Chơi với chó mèo",
+      "Nghịch đất cát",
+      "Không cần làm gì"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Việc giữ vệ sinh trước bữa ăn.\nCách nghĩ: tay con đã cầm nắm nhiều thứ trong ngày. Nếu bốc thức ăn bằng tay bẩn thì sao?\nTự kiểm tra: chơi với con vật, nghịch đất làm tay bẩn hơn."
+    },
+    {
+     "id": "t6-q8",
+     "q": "Con nên uống loại nước nào?",
+     "options": [
+      "Nước lã ở vòi",
+      "Nước ao hồ",
+      "Nước mưa đọng trong chậu",
+      "Nước đã đun sôi để nguội"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nước uống sạch, an toàn.\nCách nghĩ: nước chưa đun sôi có thể còn vi trùng. Làm sao cho vi trùng chết?\nTự kiểm tra: nước ao hồ, nước đọng rất bẩn."
+    },
+    {
+     "id": "t6-q9",
+     "q": "Trước khi ăn rau, quả cần làm gì?",
+     "options": [
+      "Để ngoài nắng cả ngày",
+      "Bôi đất lên",
+      "Rửa sạch",
+      "Để ruồi đậu"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách làm rau, quả sạch trước khi ăn.\nCách nghĩ: rau, quả từ vườn, chợ có thể dính đất, bụi. Mẹ làm gì trước khi đưa con ăn?\nTự kiểm tra: ruồi đậu làm thức ăn bẩn."
+    },
+    {
+     "id": "t6-q10",
+     "q": "Thức ăn nào không nên ăn?",
+     "options": [
+      "Cơm vừa nấu chín",
+      "Thức ăn ôi thiu, có mùi lạ",
+      "Rau luộc",
+      "Quả chuối chín"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thức ăn không an toàn.\nCách nghĩ: thức ăn để lâu, bốc mùi khó chịu, ăn vào dễ bị làm sao?\nTự kiểm tra: cơm vừa nấu và rau luộc là thức ăn sạch."
+    },
+    {
+     "id": "t6-q11",
+     "q": "Ăn quá nhiều bánh kẹo, nước ngọt dễ dẫn đến điều gì?",
+     "options": [
+      "Sâu răng, béo phì",
+      "Răng chắc khoẻ hơn",
+      "Mắt sáng hơn",
+      "Cao nhanh hơn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tác hại của đồ ngọt.\nCách nghĩ: đồ ngọt dính lâu trên răng sẽ làm răng thế nào? Ăn nhiều đồ ngọt thì cơ thể ra sao?\nTự kiểm tra: đồ ngọt không làm răng chắc hơn."
+    },
+    {
+     "id": "t6-q12",
+     "q": "Bữa phụ có thể là gì?",
+     "options": [
+      "Một túi kẹo to",
+      "Ba chai nước ngọt",
+      "Một gói mì tôm sống",
+      "Một cốc sữa hoặc ít hoa quả"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Món ăn thêm tốt cho sức khoẻ.\nCách nghĩ: giữa các bữa chính, con ăn món gì nhẹ, bổ, tốt cho cơ thể?\nTự kiểm tra: kẹo, nước ngọt không phải món ăn thêm tốt."
+    },
+    {
+     "id": "t6-q13",
+     "q": "Hoạt động nào có lợi cho sức khoẻ?",
+     "options": [
+      "Đá bóng dưới nắng gắt buổi trưa",
+      "Mang vác vật quá nặng",
+      "Nhảy dây",
+      "Chơi điện tử cả ngày"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Vận động tốt cho cơ thể.\nCách nghĩ: hoạt động nào giúp con khoẻ lên mà không làm con mệt quá, nóng quá?\nTự kiểm tra: nắng gắt dễ làm con bị cảm nắng."
+    },
+    {
+     "id": "t6-q14",
+     "q": "Vì sao không nên đá bóng dưới trời nắng gắt?",
+     "options": [
+      "Vì bóng sẽ bị tan",
+      "Vì dễ bị cảm nắng, mệt",
+      "Vì nắng giúp con khoẻ hơn",
+      "Vì chân sẽ dài ra"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tác hại khi vận động dưới nắng gắt.\nCách nghĩ: trời nắng to, chạy nhiều, ra nhiều mồ hôi thì cơ thể có thể bị làm sao?\nTự kiểm tra: bóng không tan dưới nắng."
+    },
+    {
+     "id": "t6-q15",
+     "q": "Việc nào là vận động có hại?",
+     "options": [
+      "Mang vác vật quá nặng so với sức mình",
+      "Đi bộ đến trường",
+      "Tưới cây",
+      "Đá cầu vừa sức"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vận động gây hại cho cơ thể.\nCách nghĩ: việc nào vượt quá sức của con, làm đau lưng, đau tay?\nTự kiểm tra: đi bộ, tưới cây, đá cầu vừa sức đều tốt."
+    },
+    {
+     "id": "t6-q16",
+     "q": "Khi vận động, con cần nhớ điều gì?",
+     "options": [
+      "Càng mệt càng tốt",
+      "Chơi liên tục không nghỉ",
+      "Chỉ vận động khi trời nắng gắt",
+      "Vận động vừa sức, đúng cách"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nguyên tắc khi vận động.\nCách nghĩ: vận động quá sức hay không đúng cách thì có thể bị gì?\nTự kiểm tra: chơi liên tục không nghỉ sẽ rất mệt."
+    },
+    {
+     "id": "t6-q17",
+     "q": "Một cốc nước rất nhẹ, nhưng cầm giơ lên thật lâu thì tay mỏi. Điều đó nhắc con điều gì?",
+     "options": [
+      "Không bao giờ được cầm cốc",
+      "Cốc nước rất nặng",
+      "Làm việc gì cũng cần nghỉ ngơi",
+      "Tay không cần nghỉ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Bài học từ ví dụ cầm cốc nước.\nCách nghĩ: việc nhẹ mà làm lâu cũng mệt. Vậy sau khi học, chơi lâu, cơ thể cần gì?\nTự kiểm tra: đề đã nói cốc nước rất nhẹ."
+    },
+    {
+     "id": "t6-q18",
+     "q": "Lười vận động thì cơ thể sẽ thế nào?",
+     "options": [
+      "Khoẻ mạnh hơn",
+      "Yếu, dễ ốm",
+      "Chạy nhanh hơn",
+      "Cao lớn nhanh hơn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tác hại của lười vận động.\nCách nghĩ: bạn chăm tập thể dục và bạn suốt ngày nằm một chỗ, bạn nào khoẻ hơn?\nTự kiểm tra: không vận động thì không chạy nhanh hơn được."
+    },
+    {
+     "id": "t6-q19",
+     "q": "Xem ti vi, chơi trò chơi điện tử thế nào là đúng?",
+     "options": [
+      "Xem, chơi ít, có nghỉ giải lao",
+      "Xem cả ngày không nghỉ",
+      "Chơi đến nửa đêm",
+      "Vừa ăn vừa chơi suốt bữa"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách xem ti vi, chơi điện tử hợp lí.\nCách nghĩ: ngồi lâu trước màn hình, mắt và lưng con thế nào?\nTự kiểm tra: chơi đến nửa đêm làm con thiếu ngủ."
+    },
+    {
+     "id": "t6-q20",
+     "q": "Vì sao cần ngủ đủ giấc?",
+     "options": [
+      "Để bỏ bữa sáng",
+      "Để xem ti vi nhiều hơn",
+      "Vì ngủ ít mới khoẻ",
+      "Để cơ thể nghỉ ngơi, khoẻ mạnh, học tốt"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lợi ích của giấc ngủ.\nCách nghĩ: hôm nào con thức khuya, sáng hôm sau con có tỉnh táo, học tốt không?\nTự kiểm tra: ngủ ít làm con mệt mỏi."
+    },
+    {
+     "id": "t6-q21",
+     "q": "Bạn Nam học bài xong rồi làm gì là hợp lí?",
+     "options": [
+      "Ngồi xem điện thoại đến khuya",
+      "Mang bao gạo nặng chạy quanh sân",
+      "Ra sân chơi nhảy dây một lúc",
+      "Đá bóng giữa trưa nắng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách nghỉ ngơi, vui chơi hợp lí sau khi học.\nCách nghĩ: học xong, cơ thể cần vận động nhẹ nhàng, vừa sức. Việc nào phù hợp?\nTự kiểm tra: thức khuya, vác nặng, chơi giữa trưa nắng đều không tốt."
+    },
+    {
+     "id": "t6-q22",
+     "q": "Việc nào vừa là vận động, vừa giúp đỡ bố mẹ?",
+     "options": [
+      "Nằm xem ti vi",
+      "Quét nhà, tưới cây",
+      "Chơi điện tử",
+      "Ngủ trưa thật lâu"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc nhà vừa sức giúp con vận động.\nCách nghĩ: việc nào con phải đi lại, cử động tay chân mà bố mẹ lại đỡ vất vả?\nTự kiểm tra: xem ti vi, chơi điện tử là ngồi một chỗ."
+    },
+    {
+     "id": "t6-q23",
+     "q": "Đi bộ đến trường (khi nhà gần) có lợi gì?",
+     "options": [
+      "Giúp cơ thể vận động, khoẻ mạnh",
+      "Làm chân yếu đi",
+      "Làm con đến lớp muộn mãi mãi",
+      "Không có lợi gì"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Ích lợi của việc đi bộ.\nCách nghĩ: khi đi bộ, chân và cả cơ thể con có được vận động không?\nTự kiểm tra: đi bộ vừa sức không làm chân yếu đi."
+    },
+    {
+     "id": "t6-q24",
+     "q": "Khi ăn, con nên làm gì?",
+     "options": [
+      "Vừa ăn vừa chạy nhảy",
+      "Nuốt vội không nhai",
+      "Vừa ăn vừa cười đùa to",
+      "Ăn chậm, nhai kĩ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thói quen ăn uống an toàn.\nCách nghĩ: nuốt vội hay vừa ăn vừa chạy dễ bị hóc, sặc không?\nTự kiểm tra: ngồi yên ăn từ tốn là an toàn nhất."
+    },
+    {
+     "id": "t6-q25",
+     "q": "Trời nóng, chơi thể thao xong ra nhiều mồ hôi, con cần làm gì?",
+     "options": [
+      "Uống thật nhiều nước đá ngay",
+      "Chạy tiếp thêm thật lâu",
+      "Nghỉ ngơi và uống đủ nước",
+      "Tắm nước lạnh ngay khi đang đẫm mồ hôi"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách chăm sóc cơ thể sau khi vận động.\nCách nghĩ: ra nhiều mồ hôi là cơ thể mất nước và mệt. Cơ thể cần gì?\nTự kiểm tra: chạy tiếp sẽ càng mệt hơn."
+    },
+    {
+     "id": "t6-q26",
+     "q": "Câu nào đúng?",
+     "options": [
+      "Chỉ cần ăn nhiều, không cần vận động",
+      "Cần ăn uống đầy đủ, vận động và nghỉ ngơi hợp lí",
+      "Chỉ cần ngủ, không cần ăn",
+      "Vận động càng nhiều càng tốt, không cần nghỉ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Câu tóm tắt đúng nội dung bài.\nCách nghĩ: ba điều giúp con khoẻ: ăn uống, vận động, nghỉ ngơi. Câu nào có đủ cả ba và đều \"hợp lí\"?\nTự kiểm tra: câu có chữ \"chỉ cần\" thường thiếu điều quan trọng khác."
+    },
+    {
+     "id": "t6-q27",
+     "q": "Nhóm nào gồm toàn thức ăn có lợi cho sức khoẻ?",
+     "options": [
+      "Cá, trứng, rau xanh, hoa quả",
+      "Kẹo, nước ngọt, bim bim",
+      "Kem, kẹo mút, nước ngọt",
+      "Bim bim, kẹo, kem"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhóm thức ăn tốt cho cơ thể.\nCách nghĩ: thức ăn nào bố mẹ hay nấu trong bữa cơm, giúp con lớn khoẻ?\nTự kiểm tra: đồ ngọt, đồ ăn vặt ăn nhiều sẽ có hại."
+    },
+    {
+     "id": "t6-q28",
+     "q": "Ăn xong, con nên làm gì để giữ răng sạch?",
+     "options": [
+      "Ăn thêm kẹo",
+      "Đi ngủ ngay không súc miệng",
+      "Uống nước ngọt",
+      "Súc miệng, đánh răng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Việc giữ răng sạch sau khi ăn.\nCách nghĩ: sau bữa ăn, thức ăn còn dính ở đâu trong miệng? Cần làm gì để sạch?\nTự kiểm tra: kẹo, nước ngọt làm răng dễ sâu."
+    },
+    {
+     "id": "t6-q29",
+     "q": "Bạn Hoa thích kẹo nên bỏ bữa cơm tối để ăn kẹo. Con khuyên bạn thế nào?",
+     "options": [
+      "Bạn cứ ăn kẹo thay cơm",
+      "Bạn ăn thêm nước ngọt",
+      "Bạn nên ăn đủ bữa cơm, ăn ít kẹo thôi",
+      "Bạn bỏ cả bữa sáng nữa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lời khuyên đúng về ăn uống.\nCách nghĩ: kẹo có thay được bữa cơm đủ chất không? Ăn nhiều kẹo thì răng sẽ ra sao?\nTự kiểm tra: lời khuyên tốt giúp bạn khoẻ hơn, không làm bạn ăn uống tệ hơn."
+    },
+    {
+     "id": "t6-q30",
+     "q": "Buổi tối, con nên đi ngủ thế nào?",
+     "options": [
+      "Thức khuya xem phim",
+      "Đi ngủ sớm, đúng giờ",
+      "Chơi điện tử đến nửa đêm",
+      "Ăn thật nhiều kẹo rồi ngủ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thói quen ngủ tốt.\nCách nghĩ: muốn sáng mai dậy sớm, tỉnh táo đi học thì tối nay con cần làm gì?\nTự kiểm tra: ăn kẹo trước khi ngủ làm hại răng."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Bài 24–25. Tự bảo vệ mình. Ôn tập chủ đề Con người và sức khoẻ",
+   "theory": {
+    "intro": "Cơ thể con là của con và cần được bảo vệ. Bài này giúp con biết những vùng riêng tư, phân biệt đụng chạm an toàn và không an toàn, biết nói \"không\", tránh xa và kể với người con tin cậy. Cuối bài, con ôn lại cả chủ đề Con người và sức khoẻ.",
+    "sections": [
+     {
+      "heading": "1. Vùng riêng tư của cơ thể",
+      "content": "Vùng riêng tư là những phần cơ thể không ai được nhìn, chạm vào (trừ khi cần giữ vệ sinh, khám bệnh và có bố mẹ ở bên).\nVùng riêng tư gồm: miệng, ngực, mông và vùng giữa hai đùi.\nCon cũng không chạm vào vùng riêng tư của người khác.",
+      "examples": [
+       "Ở bể bơi, đồ bơi che kín các vùng riêng tư như ngực, mông, vùng giữa hai đùi."
+      ]
+     },
+     {
+      "heading": "2. Đụng chạm an toàn và không an toàn",
+      "content": "Đụng chạm an toàn: làm con thấy vui, ấm áp, được yêu thương. Ví dụ: bố mẹ ôm con; bố mẹ tắm cho con nhỏ; bác sĩ khám bệnh cho con khi có bố mẹ ở bên.\nĐụng chạm không an toàn: làm con thấy sợ, khó chịu, xấu hổ; có người chạm vào vùng riêng tư của con; có người bảo con \"giữ bí mật\".\nNgoài ra, bị bắt nạt, doạ nạt, trêu chọc cũng là những điều không an toàn.",
+      "examples": [
+       "Bác sĩ khám bụng cho bạn Hoa khi mẹ Hoa ngồi bên cạnh: đó là đụng chạm an toàn."
+      ]
+     },
+     {
+      "heading": "3. Con làm gì khi gặp tình huống không an toàn?",
+      "content": "Ba bước tự bảo vệ:\n1. Nói \"KHÔNG!\" thật to, dứt khoát.\n2. Tránh xa, chạy đến chỗ đông người.\n3. Kể ngay với người con tin cậy: bố mẹ, ông bà, thầy cô.\nKhông đi theo, không nhận quà của người lạ. Đó không phải lỗi của con, con không cần giữ bí mật.",
+      "examples": [
+       "Một người lạ cho bạn Nam kẹo và rủ đi chơi. Nam nói: \"Không!\", chạy về chỗ cô giáo và kể lại cho cô."
+      ]
+     },
+     {
+      "heading": "4. Ôn tập chủ đề Con người và sức khoẻ",
+      "content": "Cơ thể có đầu, mình, tay, chân; năm giác quan: mắt, tai, mũi, lưỡi, da.\nGiữ vệ sinh cơ thể, bảo vệ các giác quan.\nĂn đủ 3 bữa chính, ăn uống sạch sẽ, an toàn.\nVận động vừa sức, nghỉ ngơi hợp lí.\nBiết tự bảo vệ mình."
+     }
+    ],
+    "memorize": [
+     "Vùng riêng tư: miệng, ngực, mông, vùng giữa hai đùi.",
+     "Không ai được chạm vào vùng riêng tư của con.",
+     "Gặp nguy hiểm: nói \"Không!\" – tránh xa – kể với người tin cậy.",
+     "Không đi theo, không nhận quà của người lạ.",
+     "Đụng chạm làm con sợ, khó chịu là không an toàn."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t7-q1",
+     "q": "Vùng riêng tư của cơ thể gồm những phần nào?",
+     "options": [
+      "Tay, chân, tóc",
+      "Mắt, tai, mũi",
+      "Đầu gối, khuỷu tay",
+      "Miệng, ngực, mông, vùng giữa hai đùi"
+     ],
+     "answer": 3,
+     "recall": true
+    },
+    {
+     "id": "t7-q2",
+     "q": "Ngực, mông và vùng giữa hai đùi thuộc vùng nào của cơ thể?",
+     "options": [
+      "Cơ quan di chuyển",
+      "Giác quan",
+      "Vùng riêng tư",
+      "Bộ phận để nhìn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tên gọi chung của những phần cơ thể đề bài kể ra.\nCách nghĩ: những phần không ai được nhìn, được chạm vào gọi là vùng gì?\nTự kiểm tra: giác quan là mắt, tai, mũi, lưỡi, da."
+    },
+    {
+     "id": "t7-q3",
+     "q": "Đụng chạm nào là an toàn?",
+     "options": [
+      "Người lạ sờ vào ngực con",
+      "Bố mẹ ôm con",
+      "Ai đó bắt con giữ bí mật khi chạm vào người con",
+      "Người lạ kéo tay con đi"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đụng chạm làm con thấy yêu thương, ấm áp.\nCách nghĩ: ai chạm vào con thì con thấy vui, không sợ hãi?\nTự kiểm tra: có người bắt giữ bí mật là dấu hiệu không an toàn."
+    },
+    {
+     "id": "t7-q4",
+     "q": "Đụng chạm nào là không an toàn?",
+     "options": [
+      "Có người chạm vào vùng riêng tư của con",
+      "Mẹ xoa đầu khen con",
+      "Bạn bắt tay chào con",
+      "Bố bế con"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đụng chạm làm con sợ, khó chịu.\nCách nghĩ: phần cơ thể nào không ai được chạm vào?\nTự kiểm tra: xoa đầu, bắt tay, bế là đụng chạm yêu thương."
+    },
+    {
+     "id": "t7-q5",
+     "q": "Bác sĩ khám bệnh cho bạn Hoa khi có mẹ Hoa ở bên. Đó là đụng chạm thế nào?",
+     "options": [
+      "Không an toàn",
+      "Nguy hiểm, phải bỏ chạy",
+      "Phải giữ bí mật",
+      "An toàn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Xếp loại đụng chạm khi đi khám bệnh.\nCách nghĩ: bác sĩ khám để chữa bệnh, có mẹ ở bên cạnh. Con có cần sợ không?\nTự kiểm tra: đi khám có mẹ đi cùng thì không cần giữ bí mật gì."
+    },
+    {
+     "id": "t7-q6",
+     "q": "Khi có người chạm vào vùng riêng tư làm con sợ, việc đầu tiên con nên làm là gì?",
+     "options": [
+      "Im lặng chịu đựng",
+      "Cười cho qua",
+      "Nói \"Không!\" thật to",
+      "Đi theo người đó"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Bước đầu tiên để tự bảo vệ.\nCách nghĩ: nhớ ba bước: nói..., tránh xa..., kể với.... Bước một là gì?\nTự kiểm tra: im lặng hay đi theo là nguy hiểm."
+    },
+    {
+     "id": "t7-q7",
+     "q": "Sau khi nói \"Không!\", con cần làm gì?",
+     "options": [
+      "Đứng yên tại chỗ",
+      "Tránh xa, chạy đến chỗ đông người",
+      "Đi vào chỗ vắng",
+      "Ngồi chờ người đó"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Bước thứ hai để tự bảo vệ.\nCách nghĩ: muốn an toàn thì con cần ở gần hay ở xa người làm con sợ? Ở chỗ vắng hay chỗ có nhiều người?\nTự kiểm tra: chỗ vắng không có ai giúp con."
+    },
+    {
+     "id": "t7-q8",
+     "q": "Gặp chuyện không an toàn, con nên kể với ai?",
+     "options": [
+      "Bố mẹ, ông bà, thầy cô",
+      "Người lạ ngoài đường",
+      "Không kể với ai",
+      "Chỉ kể với con mèo"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Người con tin cậy để kể chuyện.\nCách nghĩ: ai yêu thương con và có thể giúp đỡ, bảo vệ con?\nTự kiểm tra: giữ im lặng thì không ai giúp được con."
+    },
+    {
+     "id": "t7-q9",
+     "q": "Một người lạ cho con kẹo và rủ con đi chơi. Con nên làm gì?",
+     "options": [
+      "Nhận kẹo rồi đi theo",
+      "Đi theo nhưng không ăn kẹo",
+      "Đi theo và rủ thêm bạn",
+      "Từ chối, không đi theo và báo người lớn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách xử lí khi người lạ rủ đi.\nCách nghĩ: người lạ là người con không biết. Đi theo họ có thể gặp chuyện gì?\nTự kiểm tra: dù không ăn kẹo, đi theo người lạ vẫn nguy hiểm."
+    },
+    {
+     "id": "t7-q10",
+     "q": "Ai đó chạm vào người con rồi bảo \"Đừng nói với ai nhé!\". Con nên làm gì?",
+     "options": [
+      "Giữ bí mật mãi mãi",
+      "Tự thấy mình có lỗi",
+      "Kể ngay với bố mẹ hoặc thầy cô",
+      "Quên đi không nói"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách xử lí khi bị bảo giữ bí mật.\nCách nghĩ: người tốt có bắt con giấu bố mẹ chuyện đụng chạm vào người con không?\nTự kiểm tra: chuyện đó không phải lỗi của con."
+    },
+    {
+     "id": "t7-q11",
+     "q": "Bị các bạn lớn doạ nạt, đòi tiền ở cổng trường, con nên làm gì?",
+     "options": [
+      "Đưa tiền và không nói với ai",
+      "Tránh xa và báo thầy cô, bố mẹ",
+      "Đánh nhau với các bạn",
+      "Ngày nào cũng mang tiền đến"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách xử lí khi bị bắt nạt.\nCách nghĩ: bị doạ nạt cũng là tình huống không an toàn. Ai có thể giúp con?\nTự kiểm tra: đánh nhau có thể làm con bị thương."
+    },
+    {
+     "id": "t7-q12",
+     "q": "Câu nào đúng?",
+     "options": [
+      "Cơ thể con là của con, không ai được làm con sợ hãi",
+      "Người lớn chạm vào đâu cũng được",
+      "Con phải nghe theo mọi người lạ",
+      "Bị đụng chạm không an toàn là lỗi của con"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Câu nói đúng về quyền tự bảo vệ của con.\nCách nghĩ: con có quyền nói \"Không\" khi ai đó làm con khó chịu không?\nTự kiểm tra: khi bị làm hại, đó không phải lỗi của con."
+    },
+    {
+     "id": "t7-q13",
+     "q": "Con có được chạm vào vùng riêng tư của bạn khác không?",
+     "options": [
+      "Có, nếu đang chơi đùa",
+      "Có, nếu bạn đang ngủ",
+      "Có, nếu không ai thấy",
+      "Không, phải tôn trọng bạn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách tôn trọng cơ thể của bạn.\nCách nghĩ: con không muốn ai chạm vào vùng riêng tư của con. Bạn của con có muốn không?\nTự kiểm tra: dù không ai thấy, việc đó vẫn sai."
+    },
+    {
+     "id": "t7-q14",
+     "q": "Khi tắm cho em bé, mẹ chạm vào cơ thể em. Đó là đụng chạm thế nào?",
+     "options": [
+      "Không an toàn",
+      "Phải giữ bí mật",
+      "An toàn, vì mẹ giữ vệ sinh cho em",
+      "Phải báo công an"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Xếp loại đụng chạm khi mẹ tắm cho em nhỏ.\nCách nghĩ: em bé còn nhỏ chưa tự tắm được. Mẹ làm việc đó vì thương em hay để làm em sợ?\nTự kiểm tra: đây là việc giữ vệ sinh bình thường."
+    },
+    {
+     "id": "t7-q15",
+     "q": "Đi chơi ở chợ đông người, con bị lạc bố mẹ. Con nên làm gì?",
+     "options": [
+      "Đi theo người lạ rủ về nhà",
+      "Đứng yên chỗ an toàn, nhờ cô chú bán hàng hoặc bảo vệ giúp",
+      "Chạy lung tung khắp chợ",
+      "Ra đường lớn đứng một mình"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách giữ an toàn khi bị lạc.\nCách nghĩ: bố mẹ sẽ quay lại tìm con. Con nên ở đâu cho dễ tìm và an toàn?\nTự kiểm tra: đi theo người lạ rất nguy hiểm."
+    },
+    {
+     "id": "t7-q16",
+     "q": "Con cần thuộc điều gì để gọi bố mẹ khi cần giúp đỡ?",
+     "options": [
+      "Họ tên, số điện thoại của bố mẹ",
+      "Tên con mèo nhà hàng xóm",
+      "Tên các loại kẹo",
+      "Tên bài hát yêu thích"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thông tin quan trọng giúp con liên lạc với bố mẹ.\nCách nghĩ: khi bị lạc, người khác cần biết gì để gọi bố mẹ đến đón con?\nTự kiểm tra: tên bài hát không giúp tìm bố mẹ."
+    },
+    {
+     "id": "t7-q17",
+     "q": "Một người lạ nhắn tin hỏi địa chỉ nhà con trên mạng. Con nên làm gì?",
+     "options": [
+      "Gửi địa chỉ ngay",
+      "Gửi cả ảnh nhà",
+      "Hẹn gặp người đó",
+      "Không trả lời, báo ngay bố mẹ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách tự bảo vệ khi người lạ hỏi thông tin.\nCách nghĩ: người lạ không quen, biết nhà con ở đâu thì có an toàn không?\nTự kiểm tra: hẹn gặp người lạ là rất nguy hiểm."
+    },
+    {
+     "id": "t7-q18",
+     "q": "Thấy bạn cùng lớp bị bắt nạt, con nên làm gì?",
+     "options": [
+      "Đứng xem rồi bỏ đi",
+      "Bắt nạt cùng",
+      "Báo thầy cô để giúp bạn",
+      "Chụp ảnh trêu bạn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách giúp bạn gặp chuyện không an toàn.\nCách nghĩ: con còn nhỏ, ai là người lớn ở trường có thể giúp bạn?\nTự kiểm tra: bắt nạt cùng hay trêu bạn là việc xấu."
+    },
+    {
+     "id": "t7-q19",
+     "q": "Ôn tập: Năm giác quan của cơ thể là gì?",
+     "options": [
+      "Tay, chân, đầu, mình, cổ",
+      "Mắt, tai, mũi, lưỡi, da",
+      "Rễ, thân, lá, hoa, quả",
+      "Tóc, răng, móng, lông, da"
+     ],
+     "answer": 1,
+     "recall": true
+    },
+    {
+     "id": "t7-q20",
+     "q": "Ôn tập: Mỗi ngày nên ăn mấy bữa chính?",
+     "options": [
+      "3 bữa",
+      "1 bữa",
+      "2 bữa",
+      "5 bữa"
+     ],
+     "answer": 0,
+     "recall": true
+    },
+    {
+     "id": "t7-q21",
+     "q": "Ôn tập: Việc nào giúp bảo vệ mắt?",
+     "options": [
+      "Đọc sách trong bóng tối",
+      "Nhìn thẳng vào Mặt Trời",
+      "Dụi mắt bằng tay bẩn",
+      "Không xem ti vi quá gần, quá lâu"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Việc tốt cho đôi mắt.\nCách nghĩ: điều gì làm mắt mỏi, dễ cận thị? Việc nào tránh được điều đó?\nTự kiểm tra: tay bẩn dụi mắt làm mắt dễ đau."
+    },
+    {
+     "id": "t7-q22",
+     "q": "Ôn tập: Hoạt động nào là vận động có lợi?",
+     "options": [
+      "Chơi đá bóng giữa trưa nắng gắt",
+      "Mang vác vật quá nặng",
+      "Đá cầu vừa sức",
+      "Thức khuya chơi điện tử"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Vận động tốt cho sức khoẻ.\nCách nghĩ: nhớ hai chữ \"vừa sức\". Hoạt động nào vừa sức, an toàn?\nTự kiểm tra: nắng gắt và vác nặng đều có hại."
+    },
+    {
+     "id": "t7-q23",
+     "q": "Ôn tập: Trước khi ăn, con cần làm gì?",
+     "options": [
+      "Chơi với chó",
+      "Rửa tay bằng xà phòng",
+      "Nghịch cát",
+      "Cắn móng tay"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc giữ vệ sinh trước bữa ăn.\nCách nghĩ: tay sạch thì vi trùng không theo thức ăn vào bụng. Làm thế nào cho tay sạch?\nTự kiểm tra: chơi với chó, nghịch cát làm tay bẩn."
+    },
+    {
+     "id": "t7-q24",
+     "q": "Ôn tập: Bộ phận nào giúp con biết quả chanh có vị chua?",
+     "options": [
+      "Lưỡi",
+      "Mắt",
+      "Tai",
+      "Tóc"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Giác quan nhận biết vị.\nCách nghĩ: chỉ nhìn quả chanh, con có cảm thấy vị chua chưa? Con phải làm gì mới thấy chua?\nTự kiểm tra: tai để nghe, mắt để nhìn."
+    },
+    {
+     "id": "t7-q25",
+     "q": "Ôn tập: Khi nào cần đánh răng?",
+     "options": [
+      "Một tuần một lần",
+      "Chỉ khi đi chơi",
+      "Chỉ khi đau răng",
+      "Buổi sáng ngủ dậy và tối trước khi đi ngủ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thời điểm đánh răng.\nCách nghĩ: mỗi ngày nên đánh răng ít nhất mấy lần, vào lúc nào?\nTự kiểm tra: chờ đau răng mới đánh là quá muộn."
+    },
+    {
+     "id": "t7-q26",
+     "q": "Có người lớn quen biết ôm con làm con thấy khó chịu, sợ hãi. Con nên làm gì?",
+     "options": [
+      "Cố chịu vì đó là người quen",
+      "Không nói với ai",
+      "Nói \"Không!\", tránh ra và kể với bố mẹ",
+      "Tự trách mình"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách xử lí khi người quen làm con khó chịu.\nCách nghĩ: dù là người quen, nếu đụng chạm làm con sợ thì đó là đụng chạm an toàn hay không an toàn?\nTự kiểm tra: con không cần cố chịu và không có lỗi."
+    },
+    {
+     "id": "t7-q27",
+     "q": "Đi học về, có người lạ đứng ở cổng trường nói: \"Mẹ cháu nhờ chú đón\". Con nên làm gì?",
+     "options": [
+      "Đi theo ngay",
+      "Không đi theo, báo ngay cô giáo",
+      "Hỏi tên rồi đi theo",
+      "Lên xe người đó"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách xử lí khi người lạ nhận là được nhờ đón.\nCách nghĩ: nếu mẹ nhờ ai đón, mẹ sẽ báo trước cho con hoặc cô giáo. Con không biết người này thì sao?\nTự kiểm tra: hỏi tên xong rồi đi theo vẫn là đi theo người lạ."
+    },
+    {
+     "id": "t7-q28",
+     "q": "Vì sao con nên chơi ở nơi có người lớn trông?",
+     "options": [
+      "Để an toàn, có người giúp khi cần",
+      "Để được ăn kẹo",
+      "Vì chơi một mình mới vui",
+      "Để trốn bố mẹ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lí do chơi gần người lớn.\nCách nghĩ: nếu con gặp nguy hiểm, có ai ở gần để giúp con không?\nTự kiểm tra: trốn bố mẹ là không an toàn."
+    },
+    {
+     "id": "t7-q29",
+     "q": "Ôn tập: Bạn trai, bạn gái có màu da, mái tóc khác nhau. Con nên làm gì?",
+     "options": [
+      "Chê bạn khác mình",
+      "Không chơi với bạn",
+      "Đặt biệt danh trêu bạn",
+      "Tôn trọng sự khác biệt"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thái độ đúng với sự khác biệt.\nCách nghĩ: mỗi người một vẻ. Bị trêu vì ngoại hình, bạn sẽ thấy thế nào?\nTự kiểm tra: chê, trêu, xa lánh đều làm bạn buồn."
+    },
+    {
+     "id": "t7-q30",
+     "q": "Ba bước tự bảo vệ khi gặp tình huống không an toàn là gì?",
+     "options": [
+      "Im lặng – Đứng yên – Giữ bí mật",
+      "Khóc – Đi theo – Quên đi",
+      "Nói \"Không!\" – Tránh xa – Kể với người tin cậy",
+      "Cười – Nhận quà – Không kể"
+     ],
+     "answer": 2,
+     "recall": true
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "title": "Bài 26–28. Cùng khám phá bầu trời. Thời tiết luôn thay đổi. Ôn tập chủ đề Trái Đất và bầu trời",
+   "theory": {
+    "intro": "Con ngẩng lên nhìn bầu trời: ban ngày có Mặt Trời, mây; ban đêm có Mặt Trăng, các vì sao. Thời tiết mỗi ngày lại khác: nắng, mưa, gió, nóng, lạnh. Bài này giúp con quan sát bầu trời, nhận biết thời tiết và chọn trang phục phù hợp.",
+    "sections": [
+     {
+      "heading": "1. Bầu trời ban ngày",
+      "content": "Ban ngày, bầu trời sáng. Con thấy Mặt Trời, mây trắng hoặc mây đen, có khi bầu trời trong xanh.\nVị trí Mặt Trời thay đổi trong ngày: buổi sáng Mặt Trời mọc ở phía đằng đông, buổi trưa lên cao trên đỉnh đầu, buổi chiều lặn dần về phía tây.",
+      "examples": [
+       "Buổi trưa, bóng của con ngắn vì Mặt Trời ở trên cao."
+      ]
+     },
+     {
+      "heading": "2. Bầu trời ban đêm",
+      "content": "Ban đêm, bầu trời tối. Con có thể thấy Mặt Trăng và các vì sao lấp lánh.\nCó đêm trăng tròn sáng, có đêm trăng khuyết, có đêm không thấy trăng.\nBan ngày sáng, ban đêm tối là điểm khác nhau dễ thấy nhất của bầu trời ngày và đêm.",
+      "examples": [
+       "Đêm rằm Trung thu, Mặt Trăng tròn và rất sáng."
+      ]
+     },
+     {
+      "heading": "3. Mặt Trời có ích lợi gì? Giữ an toàn khi trời nắng",
+      "content": "Mặt Trời chiếu sáng và sưởi ấm. Nhờ Mặt Trời, cây xanh lớn lên, con người và con vật có ánh sáng, hơi ấm; người ta phơi quần áo, phơi thóc.\nAn toàn: không được nhìn trực tiếp vào Mặt Trời (hại mắt). Khi trời nắng gắt: đội mũ, đeo kính râm, che ô, mặc áo dài tay.",
+      "examples": [
+       "Bà phơi thóc ngoài sân nắng cho khô."
+      ]
+     },
+     {
+      "heading": "4. Thời tiết luôn thay đổi",
+      "content": "Thời tiết có thể: nắng, mưa, có gió hoặc lặng gió, nóng hoặc lạnh.\n- Trời nắng: bầu trời xanh, có Mặt Trời, nắng chói chang.\n- Trời sắp mưa: mây đen kéo đến, trời tối sầm, có gió.\n- Gió: có gió nhẹ, gió mạnh, lặng gió. Con có thể dùng chong chóng để biết có gió hay không: gió càng mạnh, chong chóng quay càng nhanh.\nGió có lợi (làm mát, làm khô quần áo, quay chong chóng), gió quá mạnh (giông bão) thì có hại: làm đổ cây, tốc mái nhà.",
+      "examples": [
+       "Thấy mây đen kéo đến, gió thổi mạnh, mẹ vội cất quần áo vì trời sắp mưa."
+      ]
+     },
+     {
+      "heading": "5. Trang phục và việc làm phù hợp với thời tiết",
+      "content": "Cần theo dõi thời tiết hằng ngày (xem dự báo thời tiết) để chọn trang phục, hoạt động phù hợp.\n- Trời nắng: mũ, kính râm, kem chống nắng, áo chống nắng.\n- Trời mưa: áo mưa, ô, ủng.\n- Trời lạnh: áo ấm, khăn, tất, mũ len.\nTình huống trong sách:\n- Không đuổi bắt chuồn chuồn dưới nắng gắt vì dễ bị cảm nắng.\n- Mưa to thì đợi mưa ngớt rồi mới về.\n- Không trú mưa dưới gốc cây to vì mưa có sấm sét rất nguy hiểm.\n- Mưa vừa thì mặc áo mưa.",
+      "examples": [
+       "Sáng nay dự báo trời lạnh, bạn Lan mặc áo ấm và quàng khăn đi học."
+      ]
+     }
+    ],
+    "memorize": [
+     "Ban ngày: trời sáng, có Mặt Trời, mây. Ban đêm: trời tối, có Mặt Trăng, sao.",
+     "Không được nhìn trực tiếp vào Mặt Trời.",
+     "Thời tiết: nắng, mưa, gió, nóng, lạnh – luôn thay đổi.",
+     "Mây đen, gió mạnh: trời sắp mưa.",
+     "Nắng: mũ, kính râm. Mưa: áo mưa, ô, ủng. Lạnh: áo ấm, khăn.",
+     "Không trú mưa dưới gốc cây to khi có sấm sét."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t8-q1",
+     "q": "Ban ngày, trên bầu trời con thường thấy gì?",
+     "options": [
+      "Mặt Trời và mây",
+      "Mặt Trăng và nhiều sao lấp lánh",
+      "Chỉ có các vì sao",
+      "Trời tối đen"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Những gì có trên bầu trời ban ngày.\nCách nghĩ: lúc con đi học buổi sáng, ngẩng lên trời con thấy gì sáng chói và gì trôi lững lờ?\nTự kiểm tra: trời tối đen, nhiều sao là cảnh ban đêm."
+    },
+    {
+     "id": "t8-q2",
+     "q": "Ban đêm, trên bầu trời con có thể thấy gì?",
+     "options": [
+      "Mặt Trời chói chang",
+      "Cầu vồng rực rỡ",
+      "Bầu trời xanh, sáng",
+      "Mặt Trăng và các vì sao"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Những gì có trên bầu trời ban đêm.\nCách nghĩ: tối đi ngủ, nhìn qua cửa sổ, con thấy gì sáng lấp lánh trên trời?\nTự kiểm tra: Mặt Trời chói chang là cảnh ban ngày."
+    },
+    {
+     "id": "t8-q3",
+     "q": "Bầu trời ban ngày và ban đêm khác nhau rõ nhất ở điểm nào?",
+     "options": [
+      "Ban ngày tối, ban đêm sáng",
+      "Ban đêm có Mặt Trời",
+      "Ban ngày sáng, ban đêm tối",
+      "Không khác gì nhau"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điểm khác nhau dễ thấy nhất giữa ngày và đêm.\nCách nghĩ: vì sao buổi tối nhà con phải bật đèn?\nTự kiểm tra: ban đêm không nhìn thấy Mặt Trời."
+    },
+    {
+     "id": "t8-q4",
+     "q": "Buổi sáng, Mặt Trời mọc ở phía nào?",
+     "options": [
+      "Phía tây",
+      "Phía đông",
+      "Dưới đất",
+      "Trên đỉnh đầu"
+     ],
+     "answer": 1,
+     "recall": true
+    },
+    {
+     "id": "t8-q5",
+     "q": "Buổi trưa, Mặt Trời ở đâu?",
+     "options": [
+      "Lên cao trên đỉnh đầu",
+      "Vừa mọc ở phía đông",
+      "Đã lặn hẳn",
+      "Nằm dưới mặt đất"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vị trí Mặt Trời lúc giữa trưa.\nCách nghĩ: giữa trưa nắng gắt, bóng của con ngắn lại. Mặt Trời phải ở chỗ thấp hay chỗ cao?\nTự kiểm tra: phía đông là chỗ Mặt Trời mọc buổi sáng."
+    },
+    {
+     "id": "t8-q6",
+     "q": "Vì sao không được nhìn trực tiếp vào Mặt Trời?",
+     "options": [
+      "Vì Mặt Trời sẽ tắt",
+      "Vì Mặt Trời buồn",
+      "Vì sẽ thấy sao",
+      "Vì ánh sáng quá mạnh làm hại mắt"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lí do không nhìn thẳng vào Mặt Trời.\nCách nghĩ: khi lỡ nhìn vào chỗ quá chói, mắt con thấy thế nào?\nTự kiểm tra: con nhìn hay không thì Mặt Trời vẫn sáng."
+    },
+    {
+     "id": "t8-q7",
+     "q": "Mặt Trời có ích lợi gì?",
+     "options": [
+      "Làm trời tối",
+      "Làm nước đóng băng",
+      "Chiếu sáng và sưởi ấm",
+      "Làm cây chết hết"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ích lợi của Mặt Trời.\nCách nghĩ: nhờ Mặt Trời, ban ngày trời thế nào? Đứng ngoài nắng con thấy ấm hay lạnh?\nTự kiểm tra: cây xanh cần ánh nắng để lớn."
+    },
+    {
+     "id": "t8-q8",
+     "q": "Việc nào nhờ có ánh nắng Mặt Trời?",
+     "options": [
+      "Bật đèn ban đêm",
+      "Phơi quần áo, phơi thóc cho khô",
+      "Đắp chăn khi ngủ",
+      "Cất ô vào tủ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc con người làm được nhờ nắng.\nCách nghĩ: quần áo ướt muốn mau khô thì mẹ mang ra đâu?\nTự kiểm tra: bật đèn là dùng điện, không phải nắng."
+    },
+    {
+     "id": "t8-q9",
+     "q": "Đi ra ngoài lúc trời nắng gắt, con cần làm gì?",
+     "options": [
+      "Đội mũ, đeo kính râm hoặc che ô",
+      "Để đầu trần chạy nhảy",
+      "Nhìn thẳng lên Mặt Trời",
+      "Cởi áo chơi giữa sân"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách giữ an toàn khi trời nắng gắt.\nCách nghĩ: thứ gì che đầu, che mắt cho con khỏi nắng?\nTự kiểm tra: để đầu trần dưới nắng dễ bị cảm nắng."
+    },
+    {
+     "id": "t8-q10",
+     "q": "Dấu hiệu nào cho biết trời sắp mưa?",
+     "options": [
+      "Trời trong xanh, nắng đẹp",
+      "Không một gợn mây",
+      "Mặt Trời chiếu sáng rực rỡ",
+      "Mây đen kéo đến, trời tối sầm, có gió"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Dấu hiệu báo mưa.\nCách nghĩ: trước khi mưa, bầu trời đổi màu thế nào? Gió có thổi không?\nTự kiểm tra: trời trong xanh, nắng đẹp là trời không mưa."
+    },
+    {
+     "id": "t8-q11",
+     "q": "Trời mưa, con cần mang theo gì khi đi học?",
+     "options": [
+      "Kính râm",
+      "Quạt nan",
+      "Áo mưa hoặc ô",
+      "Kem chống nắng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đồ dùng phù hợp khi trời mưa.\nCách nghĩ: đồ gì giúp con không bị ướt?\nTự kiểm tra: kính râm, kem chống nắng dùng khi trời nắng."
+    },
+    {
+     "id": "t8-q12",
+     "q": "Trời lạnh, con nên mặc gì?",
+     "options": [
+      "Áo cộc tay mỏng",
+      "Áo ấm, khăn quàng, tất",
+      "Đồ bơi",
+      "Quần đùi"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Trang phục khi trời lạnh.\nCách nghĩ: trời lạnh, con cần giữ cho cơ thể ấm. Mặc gì thì ấm?\nTự kiểm tra: áo cộc, quần đùi dành cho trời nóng."
+    },
+    {
+     "id": "t8-q13",
+     "q": "Đồ dùng nào phù hợp khi trời nắng?",
+     "options": [
+      "Mũ và kính râm",
+      "Ủng cao su",
+      "Áo len dày",
+      "Áo mưa"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đồ dùng chống nắng.\nCách nghĩ: thứ gì che đầu và bảo vệ mắt khỏi ánh nắng chói?\nTự kiểm tra: ủng, áo mưa dùng khi trời mưa; áo len dùng khi trời lạnh."
+    },
+    {
+     "id": "t8-q14",
+     "q": "Đang đi đường thì trời mưa to có sấm sét. Con có nên trú mưa dưới gốc cây to không?",
+     "options": [
+      "Có, vì gốc cây rất an toàn",
+      "Có, càng đứng sát thân cây càng tốt",
+      "Có, nên trèo lên cây",
+      "Không, vì sét có thể đánh vào cây rất nguy hiểm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Có an toàn khi trú dưới cây to lúc có sấm sét không.\nCách nghĩ: sét hay đánh vào những vật cao giữa trời. Cây to có cao không?\nTự kiểm tra: trèo lên cây khi có sét còn nguy hiểm hơn."
+    },
+    {
+     "id": "t8-q15",
+     "q": "Mưa rất to, con đang ở trường. Con nên làm gì?",
+     "options": [
+      "Chạy ngay ra về giữa mưa to",
+      "Đi lội qua chỗ nước chảy xiết",
+      "Đợi mưa ngớt rồi mới về",
+      "Ra đứng dưới gốc cây to chờ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách xử lí an toàn khi mưa to.\nCách nghĩ: ở trường có mái che, an toàn. Ra về giữa mưa to có thể gặp nguy hiểm gì?\nTự kiểm tra: gốc cây to dễ bị sét đánh, cành gãy."
+    },
+    {
+     "id": "t8-q16",
+     "q": "Vì sao không nên đuổi bắt chuồn chuồn dưới nắng gắt?",
+     "options": [
+      "Vì chuồn chuồn sẽ to ra",
+      "Vì dễ bị cảm nắng",
+      "Vì nắng làm con khoẻ hơn",
+      "Vì trời sẽ mưa ngay"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tác hại khi chơi lâu ngoài nắng gắt.\nCách nghĩ: chạy nhảy lâu dưới nắng to, đầu không đội mũ, con có thể bị nhức đầu, mệt không?\nTự kiểm tra: chơi ngoài nắng không làm trời mưa."
+    },
+    {
+     "id": "t8-q17",
+     "q": "Con có thể dùng đồ chơi nào để biết có gió hay không?",
+     "options": [
+      "Chong chóng",
+      "Quả bóng đá",
+      "Con búp bê",
+      "Hộp bút"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đồ chơi giúp nhận biết gió.\nCách nghĩ: đồ chơi nào gặp gió thì tự quay tít?\nTự kiểm tra: quả bóng, búp bê không quay khi có gió nhẹ."
+    },
+    {
+     "id": "t8-q18",
+     "q": "Chong chóng đứng yên, lá cây không lay động. Lúc đó trời thế nào?",
+     "options": [
+      "Gió rất mạnh",
+      "Có bão",
+      "Gió nhẹ",
+      "Lặng gió"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhận biết tình trạng gió.\nCách nghĩ: nếu có gió, chong chóng và lá cây sẽ làm gì? Ở đây chúng làm gì?\nTự kiểm tra: có gió dù nhẹ thì lá cây vẫn khẽ lay."
+    },
+    {
+     "id": "t8-q19",
+     "q": "Cây nghiêng ngả, chong chóng quay rất nhanh. Lúc đó có gió thế nào?",
+     "options": [
+      "Lặng gió",
+      "Không có gió",
+      "Gió mạnh",
+      "Gió rất nhẹ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhận biết sức gió qua chong chóng và cây cối.\nCách nghĩ: gió thổi càng to thì chong chóng quay nhanh hay chậm, cây lay nhẹ hay nghiêng ngả?\nTự kiểm tra: lặng gió thì chong chóng đứng yên."
+    },
+    {
+     "id": "t8-q20",
+     "q": "Gió có ích lợi gì?",
+     "options": [
+      "Làm đổ cây, tốc mái nhà",
+      "Làm mát, làm khô quần áo",
+      "Làm trời tối",
+      "Làm con bị cảm nắng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ích lợi của gió.\nCách nghĩ: trời oi bức, có làn gió thổi qua con thấy thế nào? Quần áo phơi có gió thì sao?\nTự kiểm tra: đổ cây, tốc mái là tác hại của gió quá mạnh."
+    },
+    {
+     "id": "t8-q21",
+     "q": "Gió quá mạnh (giông bão) có thể gây hại gì?",
+     "options": [
+      "Làm đổ cây, tốc mái nhà",
+      "Làm quần áo khô nhanh",
+      "Làm mát nhà cửa",
+      "Làm chong chóng quay vui"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tác hại của gió rất mạnh.\nCách nghĩ: khi có bão, con đã thấy hình ảnh gì trên ti vi: cây cối, nhà cửa ra sao?\nTự kiểm tra: làm mát, làm khô quần áo là ích lợi của gió nhẹ."
+    },
+    {
+     "id": "t8-q22",
+     "q": "Vì sao cần theo dõi dự báo thời tiết hằng ngày?",
+     "options": [
+      "Để biết hôm nay có kẹo không",
+      "Để biết bạn nào đi học muộn",
+      "Để biết giờ ăn cơm",
+      "Để chọn trang phục, hoạt động phù hợp"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ích lợi của việc biết trước thời tiết.\nCách nghĩ: nếu biết chiều nay mưa, sáng ra con sẽ mang theo gì?\nTự kiểm tra: dự báo thời tiết nói về nắng, mưa, nóng, lạnh."
+    },
+    {
+     "id": "t8-q23",
+     "q": "Câu nào đúng?",
+     "options": [
+      "Ngày nào thời tiết cũng giống hệt nhau",
+      "Trời luôn luôn mưa",
+      "Thời tiết luôn thay đổi: có ngày nắng, có ngày mưa",
+      "Trời không bao giờ lạnh"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Câu đúng về thời tiết.\nCách nghĩ: con nhớ lại tuần vừa rồi: ngày nào cũng nắng như nhau không?\nTự kiểm tra: câu có chữ \"luôn luôn\", \"không bao giờ\" thường nói quá lên, con đọc kĩ lại."
+    },
+    {
+     "id": "t8-q24",
+     "q": "Sáng nay dự báo trời lạnh. Bạn Lan nên chuẩn bị gì đi học?",
+     "options": [
+      "Mặc áo cộc, đeo kính râm",
+      "Mặc áo ấm, quàng khăn",
+      "Mang quạt",
+      "Bôi kem chống nắng thật dày"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách chuẩn bị khi dự báo trời lạnh.\nCách nghĩ: trời lạnh thì cơ thể cần gì?\nTự kiểm tra: áo cộc, quạt dành cho ngày nóng."
+    },
+    {
+     "id": "t8-q25",
+     "q": "Trời mưa vừa, con phải ra ngoài. Con nên làm gì?",
+     "options": [
+      "Mặc áo mưa",
+      "Đi đầu trần cho mát",
+      "Đội mũ lưỡi trai là đủ",
+      "Đeo kính râm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách đi ra ngoài khi mưa vừa.\nCách nghĩ: đồ gì che kín người, không cho nước mưa làm ướt?\nTự kiểm tra: mũ lưỡi trai không che được cả người."
+    },
+    {
+     "id": "t8-q26",
+     "q": "Đêm rằm Trung thu, con thấy Mặt Trăng thế nào?",
+     "options": [
+      "Không có Mặt Trăng",
+      "Mặt Trăng màu xanh lá",
+      "Mặt Trăng ở dưới đất",
+      "Tròn và rất sáng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hình dạng Mặt Trăng đêm rằm.\nCách nghĩ: đêm Trung thu con đi rước đèn, ngẩng lên trời thấy Mặt Trăng giống hình gì?\nTự kiểm tra: Mặt Trăng luôn ở trên bầu trời."
+    },
+    {
+     "id": "t8-q27",
+     "q": "Buổi chiều, Mặt Trời lặn về phía nào?",
+     "options": [
+      "Phía đông",
+      "Trên đỉnh đầu",
+      "Phía tây",
+      "Dưới chân con"
+     ],
+     "answer": 2,
+     "recall": true
+    },
+    {
+     "id": "t8-q28",
+     "q": "Ôn tập: Trời nắng gắt, việc nào không nên làm?",
+     "options": [
+      "Đội mũ khi ra đường",
+      "Chơi lâu ngoài sân không đội mũ",
+      "Uống đủ nước",
+      "Chơi trong bóng râm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc có hại khi trời nắng gắt.\nCách nghĩ: điều gì làm con dễ bị cảm nắng?\nTự kiểm tra: đội mũ, uống nước, ngồi trong bóng râm là việc tốt."
+    },
+    {
+     "id": "t8-q29",
+     "q": "Ôn tập: Ban ngày, vì sao trời sáng?",
+     "options": [
+      "Vì có Mặt Trời chiếu sáng",
+      "Vì có Mặt Trăng chiếu sáng",
+      "Vì có đèn điện trên trời",
+      "Vì có nhiều sao"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nguồn ánh sáng làm ban ngày sáng.\nCách nghĩ: ban ngày trên trời có cái gì to, chói lọi?\nTự kiểm tra: Mặt Trăng và sao thường thấy vào ban đêm."
+    },
+    {
+     "id": "t8-q30",
+     "q": "Ôn tập: Cây xanh cần gì từ Mặt Trời để lớn lên?",
+     "options": [
+      "Bóng tối",
+      "Mưa đá",
+      "Gió bão",
+      "Ánh sáng và hơi ấm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Mặt Trời giúp cây thế nào.\nCách nghĩ: chậu cây để trong tủ tối lâu ngày sẽ ra sao? Đặt ra chỗ có nắng thì sao?\nTự kiểm tra: mưa đá, gió bão làm hại cây."
+    }
+   ]
+  }
+ ]
+}

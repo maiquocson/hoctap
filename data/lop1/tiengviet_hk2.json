@@ -1,0 +1,3604 @@
+{
+ "title": "Tiếng Việt lớp 1 – Học kỳ 2",
+ "lessons": [
+  {
+   "id": "t1",
+   "title": "Chủ đề 1. Tôi và các bạn (Bài 1–5)",
+   "theory": {
+    "intro": "Chủ đề “Tôi và các bạn” có 5 bài: Tôi là học sinh lớp 1; Đôi tai xấu xí; Bạn của gió; Giải thưởng tình bạn; Sinh nhật của voi con. Con đọc hiểu bài, học thêm vần mới, luyện chính tả s/x, tr/ch và nói lời chúc mừng bạn.",
+    "sections": [
+     {
+      "heading": "1. Tôi là học sinh lớp 1",
+      "content": "Bạn Nam học lớp 1. Hồi đầu năm, Nam mới học chữ cái. Bây giờ Nam đã đọc được truyện tranh và biết làm toán, lại có thêm nhiều bạn.\nNam rất hãnh diện khi được cô giáo khen.",
+      "examples": [
+       "Câu nghe viết: “Nam đã đọc được truyện tranh. Nam còn biết làm toán nữa.”"
+      ]
+     },
+     {
+      "heading": "2. Đôi tai xấu xí",
+      "content": "Thỏ có đôi tai dài và to. Bị bạn bè chê, thỏ buồn lắm. Thỏ bố động viên: “Rồi con sẽ thấy đôi tai mình rất đẹp.”\nMột lần đi chơi xa, các bạn quên khuấy đường về. Nhờ đôi tai rất thính của thỏ, cả nhóm tìm được đường về nhà.",
+      "examples": [
+       "Vần mới: uây (khuấy), uyt (suỵt), oang.",
+       "Tìm thêm: quả quýt, xe buýt (vần uyt); bông tuyết (vần uyêt)."
+      ]
+     },
+     {
+      "heading": "3. Bạn của gió (thơ)",
+      "content": "Gió đi tìm bạn: gió bay theo cánh chim, lùa trong tán lá.\nKhi nhớ bạn, gió gõ cửa, đẩy sóng dâng cao, thổi căng buồm lớn.\nChong chóng, con diều, thuyền buồm chuyển động được là nhờ có gió.",
+      "examples": [
+       "Từ ngữ: lùa, hoài, vòm lá, biếc."
+      ]
+     },
+     {
+      "heading": "4. Giải thưởng tình bạn",
+      "content": "Nai và hoẵng cùng thi chạy. Hoẵng vấp phải hòn đá và ngã. Nai vội dừng lại, đỡ hoẵng đứng dậy.\nHai bạn về đích cuối cùng nhưng cả hai đều được tặng giải thưởng tình bạn.",
+      "examples": [
+       "Vần mới: oăng (hoẵng), oac (xoạc chân), oach (ngã oạch).",
+       "Khi học múa, em phải tập xoạc chân."
+      ]
+     },
+     {
+      "heading": "5. Sinh nhật của voi con",
+      "content": "Voi con bị ốm đúng ngày sinh nhật nên buồn. Các bạn đến chúc mừng: Thỏ mang cà rốt, Gấu mang nải chuối, Khỉ và Sóc biểu diễn trò ngúc ngoắc đuôi, Vẹt thay mặt cả nhóm chúc mừng.\nVoi con vui lắm, huơ vòi mấy vòng để cảm ơn các bạn.",
+      "examples": [
+       "Vần mới: oam (ngoạm), oăc (ngúc ngoắc), oăm (mỏ khoằm), uơ (huơ vòi).",
+       "Lời chúc: “Chúc mừng sinh nhật Mai, chúc bạn luôn khỏe mạnh và học giỏi!”"
+      ]
+     },
+     {
+      "heading": "6. Chính tả và dấu câu",
+      "content": "s hay x: học sinh, xinh đẹp, sách vở.\ntr hay ch: tranh ảnh, chữ cái, vui chơi.\nCâu hỏi (hỏi để biết điều gì) cuối câu có dấu chấm hỏi (?). Câu kể bình thường cuối câu có dấu chấm (.).",
+      "examples": [
+       "Vì sao thỏ buồn?",
+       "Thỏ có đôi tai dài và to."
+      ]
+     }
+    ],
+    "memorize": [
+     "Viết: học sinh, xinh đẹp, sách vở; tranh ảnh, chữ cái, vui chơi.",
+     "Vần khó: uây (khuấy), uyt (suỵt, quýt), oăng (hoẵng), oach (oạch), oăc (ngoắc), uơ (huơ).",
+     "Bạn bè phải biết giúp đỡ nhau như nai giúp hoẵng.",
+     "Không chê bạn: mỗi người đều có điểm đáng quý, như đôi tai thính của thỏ.",
+     "Câu hỏi kết thúc bằng dấu chấm hỏi (?)."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t1-q1",
+     "q": "Bài “Tôi là học sinh lớp 1”: hồi đầu năm, Nam học gì?",
+     "options": [
+      "Học làm thơ",
+      "Học chữ cái",
+      "Học đánh đàn",
+      "Học bơi"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lúc mới vào lớp 1, Nam học cái gì đầu tiên.\nCách nghĩ: muốn đọc được sách, trước hết con phải học thứ gì? Con nhớ lại bài đọc.\nTự kiểm tra: việc con chọn phải là việc học ở lớp, khi mới bắt đầu đi học."
+    },
+    {
+     "id": "t1-q2",
+     "q": "Bây giờ, bạn Nam đã làm được gì?",
+     "options": [
+      "Biết viết thư bằng tiếng Anh",
+      "Biết lái xe đạp điện",
+      "Biết nấu cơm cho cả nhà",
+      "Đọc được truyện tranh và biết làm toán"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Sau một thời gian đi học, Nam đã biết thêm những gì.\nCách nghĩ: con tìm trong bài câu kể về những điều Nam học được ở lớp.\nTự kiểm tra: điều đó phải là thứ học ở lớp 1, không phải việc của người lớn."
+    },
+    {
+     "id": "t1-q3",
+     "q": "Chọn từ điền vào chỗ trống: “Nam rất … khi được cô giáo khen.”",
+     "options": [
+      "hãnh diện",
+      "sợ hãi",
+      "buồn bã",
+      "lo lắng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Được cô khen thì Nam cảm thấy thế nào.\nCách nghĩ: khi con được khen, con thấy vui và tự hào hay buồn và sợ?\nTự kiểm tra: đọc lại cả câu với từ con chọn, nghe phải vui, hợp lí."
+    },
+    {
+     "id": "t1-q4",
+     "q": "Từ nào viết đúng chính tả?",
+     "options": [
+      "học xinh",
+      "hộc sinh",
+      "học sinh",
+      "học sinn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm cách viết đúng từ chỉ người đi học.\nDấu hiệu nhận biết: bài tập chính tả s hay x ở bài đọc đầu tiên của chủ đề.\nCách nghĩ: nhớ lại cách viết trên nhãn vở của con: tiếng thứ hai bắt đầu bằng s hay x?\nTự kiểm tra: tiếng thứ nhất có dấu nặng, không phải dấu nặng ở chữ “ô”."
+    },
+    {
+     "id": "t1-q5",
+     "q": "Điền s hay x: “…inh đẹp”",
+     "options": [
+      "s",
+      "ch",
+      "x",
+      "tr"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn chữ đầu đúng cho tiếng chỉ vẻ đẹp.\nCách nghĩ: con phân biệt: “sinh” trong “sinh nhật, học sinh”; còn tiếng nói về vẻ đẹp thì viết khác. Con nhớ cách viết “bé … xắn”.\nTự kiểm tra: “ch” và “tr” không dùng cho tiếng này."
+    },
+    {
+     "id": "t1-q6",
+     "q": "Điền tr hay ch: “…anh ảnh”",
+     "options": [
+      "tr",
+      "ch",
+      "s",
+      "x"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chọn chữ đầu đúng cho tiếng chỉ bức vẽ.\nCách nghĩ: “… anh” là quả có vị chua, còn “… anh” là bức vẽ treo tường. Con nhớ cách viết “bức … anh”.\nTự kiểm tra: đọc lại xem từ có đúng nghĩa là bức vẽ, bức ảnh không."
+    },
+    {
+     "id": "t1-q7",
+     "q": "Từ nào viết đúng chính tả?",
+     "options": [
+      "vui trơi",
+      "vui choi",
+      "vui chời",
+      "vui chơi"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm cách viết đúng của từ chỉ hoạt động chơi đùa.\nDấu hiệu nhận biết: bài tập tr hay ch.\nCách nghĩ: “chơi” trong “đồ chơi” viết bằng chữ gì? Tiếng này có dấu thanh không?\nTự kiểm tra: tiếng “chơi” không có dấu thanh và có chữ ơ."
+    },
+    {
+     "id": "t1-q8",
+     "q": "Bài “Đôi tai xấu xí”: vì sao thỏ buồn?",
+     "options": [
+      "Vì thỏ bị lạc đường",
+      "Vì bị bạn bè chê đôi tai dài và to",
+      "Vì thỏ làm mất đồ chơi",
+      "Vì thỏ bị ốm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lí do thỏ buồn ở đầu câu chuyện.\nCách nghĩ: tên bài là “Đôi tai xấu xí”. Các bạn đã nói gì về đôi tai của thỏ?\nTự kiểm tra: lí do phải xảy ra ở đầu truyện, trước chuyến đi chơi xa."
+    },
+    {
+     "id": "t1-q9",
+     "q": "Ai đã động viên thỏ: “Rồi con sẽ thấy đôi tai mình rất đẹp”?",
+     "options": [
+      "Bác gấu",
+      "Thỏ bố",
+      "Cô giáo",
+      "Bạn sóc"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Người nói lời động viên thỏ.\nDấu hiệu nhận biết: câu nói gọi thỏ là “con”.\nCách nghĩ: ai trong nhà thường gọi thỏ là “con”?\nTự kiểm tra: người nói phải là người thân của thỏ."
+    },
+    {
+     "id": "t1-q10",
+     "q": "Chuyện gì xảy ra khi thỏ và các bạn đi chơi xa?",
+     "options": [
+      "Các bạn bị mưa ướt",
+      "Các bạn bị ngã xuống suối",
+      "Các bạn gặp sói",
+      "Các bạn quên khuấy đường về"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Điều không may trong lần đi chơi xa.\nCách nghĩ: đi xa quá, các bạn không biết lối nào để về nhà. Con nhớ lại câu có từ “quên”.\nTự kiểm tra: chuyện đó phải giải thích được vì sao sau đó cần đến đôi tai thỏ."
+    },
+    {
+     "id": "t1-q11",
+     "q": "Nhờ đâu cả nhóm tìm được đường về nhà?",
+     "options": [
+      "Nhờ đôi tai rất thính của thỏ",
+      "Nhờ đôi mắt của cú",
+      "Nhờ cái đuôi của sóc",
+      "Nhờ tấm bản đồ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cái gì đã giúp cả nhóm về nhà.\nCách nghĩ: các bạn đi theo hướng có tiếng gọi. Bộ phận nào giúp nghe rõ tiếng gọi từ xa?\nTự kiểm tra: câu trả lời phải liên quan đến tên bài đọc."
+    },
+    {
+     "id": "t1-q12",
+     "q": "Con rút ra điều gì từ câu chuyện “Đôi tai xấu xí”?",
+     "options": [
+      "Tai to thì không đẹp",
+      "Không nên chơi với thỏ",
+      "Mỗi bạn đều có điểm đáng quý, không nên chê bạn",
+      "Không nên đi chơi"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Bài học của câu chuyện.\nCách nghĩ: đôi tai bị chê lúc đầu, về sau lại giúp được cả nhóm. Vậy chê bạn là đúng hay sai?\nTự kiểm tra: bài học phải là điều tốt, giúp con cư xử tốt với bạn."
+    },
+    {
+     "id": "t1-q13",
+     "q": "Tiếng “suỵt” có vần gì?",
+     "options": [
+      "uyêt",
+      "ut",
+      "uyt",
+      "it"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tách vần của tiếng “suỵt”.\nCách nghĩ: bỏ âm đầu “s” và dấu nặng đi, phần còn lại là vần. Con đánh vần chậm từng âm rồi tách phần vần ra.\nTự kiểm tra: ghép lại s + vần + dấu nặng phải đọc ra “suỵt”."
+    },
+    {
+     "id": "t1-q14",
+     "q": "Tiếng nào có vần uây?",
+     "options": [
+      "khuấy",
+      "quýt",
+      "tuyết",
+      "mít"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần u – â – y.\nDấu hiệu nhận biết: vần uây gồm ba chữ u, â, y.\nCách nghĩ: con đánh vần từng tiếng, bỏ âm đầu và dấu thanh để xem vần.\nTự kiểm tra: vần uây có chữ â đứng giữa."
+    },
+    {
+     "id": "t1-q15",
+     "q": "Từ nào có tiếng chứa vần uyêt?",
+     "options": [
+      "xe buýt",
+      "hít thở",
+      "hiểu biết",
+      "bông tuyết"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần u – yê – t.\nCách nghĩ: con đánh vần tiếng thứ hai của mỗi từ. Vần uyêt khác vần iêt ở chỗ có thêm chữ “u” phía trước.\nTự kiểm tra: “biết” chỉ có vần iêt, “buýt” có vần uyt."
+    },
+    {
+     "id": "t1-q16",
+     "q": "Chọn từ điền vào chỗ trống: “Chú mèo … tai nghe tiếng chít chít của lũ chuột.”",
+     "options": [
+      "đóng",
+      "dỏng",
+      "vẫy",
+      "nhắm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Mèo làm gì với đôi tai để nghe cho rõ.\nCách nghĩ: khi muốn nghe rõ, con vật dựng đôi tai lên cao. Từ nào nói về việc dựng tai lên?\nTự kiểm tra: “nhắm” chỉ dùng cho mắt, loại ngay."
+    },
+    {
+     "id": "t1-q17",
+     "q": "Bài thơ “Bạn của gió”: để tìm bạn, gió làm gì?",
+     "options": [
+      "Gió nằm ngủ trên núi",
+      "Gió bay theo cánh chim, lùa trong tán lá",
+      "Gió đứng yên một chỗ",
+      "Gió trốn sau đám mây"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Những việc gió làm khi đi tìm bạn (khổ thơ đầu).\nCách nghĩ: đi tìm bạn thì phải bay đi khắp nơi hay ngồi yên? Gió bay cùng ai, lùa vào đâu?\nTự kiểm tra: việc con chọn phải là việc gió đang di chuyển."
+    },
+    {
+     "id": "t1-q18",
+     "q": "Khi nhớ bạn, gió làm gì?",
+     "options": [
+      "Gió ngừng thổi",
+      "Gió khóc to",
+      "Gió đi ngủ sớm",
+      "Gió gõ cửa, đẩy sóng, thổi căng buồm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Việc gió làm khi nhớ bạn bè.\nCách nghĩ: nhớ bạn thì gió tìm đến chơi với các bạn: cánh cửa, con sóng, cánh buồm.\nTự kiểm tra: đáp án phải nhắc đến các bạn của gió."
+    },
+    {
+     "id": "t1-q19",
+     "q": "Vật nào chuyển động được nhờ có gió?",
+     "options": [
+      "Chong chóng",
+      "Cái ghế",
+      "Quyển sách",
+      "Cái bàn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đồ vật quay hoặc bay được khi có gió thổi.\nCách nghĩ: con nhớ tranh ở đầu bài “Bạn của gió”: có diều, thuyền buồm và một đồ chơi quay tít.\nTự kiểm tra: đồ vật đứng yên trong nhà thì không chuyển động nhờ gió."
+    },
+    {
+     "id": "t1-q20",
+     "q": "Bài “Giải thưởng tình bạn”: đôi bạn trong câu chuyện là ai?",
+     "options": [
+      "Gà và vịt",
+      "Thỏ và rùa",
+      "Nai và hoẵng",
+      "Mèo và chuột"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tên hai bạn trong cuộc chạy đua.\nCách nghĩ: con nhớ lại: bạn nào bị vấp ngã, bạn nào dừng lại giúp đỡ? Cả hai là những con vật sống trong rừng, chạy rất nhanh.\nTự kiểm tra: loại những đôi bạn của các truyện khác."
+    },
+    {
+     "id": "t1-q21",
+     "q": "Vì sao hoẵng bị ngã?",
+     "options": [
+      "Vì trời mưa trơn",
+      "Vì nai đẩy hoẵng",
+      "Vì hoẵng vấp phải một hòn đá",
+      "Vì hoẵng buồn ngủ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lí do hoẵng ngã khi đang chạy.\nCách nghĩ: trên đường chạy có vật gì khiến chân hoẵng bị vướng?\nTự kiểm tra: nai là bạn tốt, nai không làm hại hoẵng."
+    },
+    {
+     "id": "t1-q22",
+     "q": "Khi hoẵng ngã, nai đã làm gì?",
+     "options": [
+      "Nai vội dừng lại, đỡ hoẵng đứng dậy",
+      "Nai đứng cười",
+      "Nai chạy tiếp để về nhất",
+      "Nai gọi trọng tài"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Việc nai làm lúc bạn bị ngã.\nCách nghĩ: câu chuyện có tên “Giải thưởng tình bạn”. Một người bạn tốt sẽ làm gì khi bạn mình ngã?\nTự kiểm tra: việc đó phải cho thấy nai thương bạn."
+    },
+    {
+     "id": "t1-q23",
+     "q": "Vì sao nai và hoẵng được tặng giải thưởng tình bạn?",
+     "options": [
+      "Vì hai bạn về đích đầu tiên",
+      "Vì hai bạn chạy nhanh nhất",
+      "Vì hai bạn mặc áo đẹp",
+      "Vì nai đã dừng lại giúp bạn, hai bạn cùng về đích"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lí do hai bạn được giải.\nCách nghĩ: hai bạn về đích cuối cùng, vậy giải này không thưởng cho người chạy nhanh. Nó thưởng cho điều gì?\nTự kiểm tra: tên giải thưởng có chữ “tình bạn”, đáp án phải nói về việc giúp bạn."
+    },
+    {
+     "id": "t1-q24",
+     "q": "Tiếng “hoẵng” có vần gì?",
+     "options": [
+      "oang",
+      "oăng",
+      "ăng",
+      "ong"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tách vần của tiếng “hoẵng”.\nCách nghĩ: bỏ âm đầu “h” và dấu ngã, phần còn lại là vần. Để ý chữ cái thứ hai là a hay ă.\nTự kiểm tra: đánh vần lại: h – vần – … – ngã – hoẵng, nghe phải đúng."
+    },
+    {
+     "id": "t1-q25",
+     "q": "Chọn từ điền vào chỗ trống: “Khi học múa, em phải tập … chân.”",
+     "options": [
+      "khoác",
+      "xoạc",
+      "ngoắc",
+      "huơ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Động tác dang rộng hai chân khi học múa.\nCách nghĩ: con ghép thử từng từ vào câu: từ nào đi được với “chân” và là động tác múa?\nTự kiểm tra: “huơ” đi với “vòi”, “khoác” đi với “áo”."
+    },
+    {
+     "id": "t1-q26",
+     "q": "Từ “ngã oạch” có tiếng chứa vần gì?",
+     "options": [
+      "oac",
+      "ach",
+      "oanh",
+      "oach"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Vần của tiếng “oạch”.\nCách nghĩ: tiếng “oạch” không có âm đầu, cả tiếng (bỏ dấu nặng) chính là vần. Con đếm xem có những chữ cái nào.\nTự kiểm tra: vần cần tìm kết thúc bằng “ch”."
+    },
+    {
+     "id": "t1-q27",
+     "q": "Bài “Sinh nhật của voi con”: vì sao lúc đầu voi con buồn?",
+     "options": [
+      "Vì voi con bị ốm đúng ngày sinh nhật",
+      "Vì không có ai chơi",
+      "Vì voi con bị mắng",
+      "Vì voi con bị mất quà"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lí do voi con buồn ở đầu bài.\nCách nghĩ: hôm đó là sinh nhật nhưng voi con lại gặp chuyện gì về sức khỏe?\nTự kiểm tra: sau đó các bạn đến chúc mừng, nên lí do không phải là “không có ai”."
+    },
+    {
+     "id": "t1-q28",
+     "q": "Bạn nào mang đến một nải chuối mừng sinh nhật voi con?",
+     "options": [
+      "Thỏ",
+      "Vẹt",
+      "Gấu",
+      "Sóc"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ai tặng nải chuối.\nCách nghĩ: con nhớ lại món quà của từng bạn: một bạn mang cà rốt, một bạn mang chuối, hai bạn biểu diễn ngúc ngoắc đuôi.\nTự kiểm tra: bạn mang cà rốt là bạn tai dài, không phải bạn mang chuối."
+    },
+    {
+     "id": "t1-q29",
+     "q": "Để cảm ơn các bạn, voi con đã làm gì?",
+     "options": [
+      "Tặng quà các bạn",
+      "Hát một bài",
+      "Huơ vòi mấy vòng",
+      "Nhảy múa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách voi con cảm ơn.\nCách nghĩ: voi có bộ phận rất dài ở mũi. Voi con dùng nó làm gì để cảm ơn?\nTự kiểm tra: cách cảm ơn phải dùng bộ phận đặc biệt của con voi."
+    },
+    {
+     "id": "t1-q30",
+     "q": "Tiếng nào có vần oăc?",
+     "options": [
+      "ngoắc",
+      "khoác",
+      "xoạc",
+      "oạch"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần o – ă – c.\nDấu hiệu nhận biết: vần oăc gồm ba chữ o, ă, c.\nCách nghĩ: con đánh vần từng tiếng, để ý chữ cái thứ hai là a hay ă.\nTự kiểm tra: vần oac có chữ a, vần oăc có chữ ă."
+    },
+    {
+     "id": "t1-q31",
+     "q": "Câu nào là lời chúc mừng sinh nhật bạn?",
+     "options": [
+      "Bạn đi đâu đấy?",
+      "Bạn ơi, cho tớ mượn bút nhé.",
+      "Tớ xin lỗi bạn nhé.",
+      "Chúc mừng sinh nhật bạn, chúc bạn luôn khỏe mạnh!"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Câu nói dùng trong ngày sinh nhật của bạn.\nCách nghĩ: lời chúc mừng thường có từ “chúc”, nói mong điều tốt đẹp cho bạn.\nTự kiểm tra: câu hỏi, câu mượn đồ, câu xin lỗi đều không phải lời chúc."
+    },
+    {
+     "id": "t1-q32",
+     "q": "Câu “Vì sao thỏ buồn” cần đặt dấu gì ở cuối câu?",
+     "options": [
+      "Dấu phẩy (,)",
+      "Dấu chấm hỏi (?)",
+      "Dấu hai chấm (:)",
+      "Dấu chấm (.)"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Dấu câu đặt ở cuối câu này.\nDấu hiệu nhận biết: câu có từ “vì sao” – đây là câu dùng để hỏi.\nCách nghĩ: câu hỏi thì cuối câu đặt dấu gì?\nTự kiểm tra: dấu phẩy và dấu hai chấm không đặt ở cuối câu."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Chủ đề 2. Mái ấm gia đình (Bài 1–6)",
+   "theory": {
+    "intro": "Chủ đề “Mái ấm gia đình” có 6 bài: Nụ hôn trên bàn tay; Làm anh; Cả nhà đi chơi núi; Quạt cho bà ngủ; Bữa cơm gia đình; Ngôi nhà. Con đọc hiểu bài, tìm tiếng cùng vần, luyện chính tả n/l, c/k, gi/d, ng/ngh.",
+    "sections": [
+     {
+      "heading": "1. Nụ hôn trên bàn tay",
+      "content": "Ngày đầu đi học, Nam hồi hộp lắm. Mẹ nhẹ nhàng đặt một nụ hôn vào lòng bàn tay Nam và dặn: “Mỗi khi lo lắng, con hãy áp bàn tay này lên má.”\nNam hôn lên tay mẹ, rồi tung tăng bước vào lớp.",
+      "examples": [
+       "Từ ngữ: hồi hộp, nhẹ nhàng, thủ thỉ, tung tăng.",
+       "Nghe viết: “Mẹ nhẹ nhàng đặt nụ hôn vào bàn tay Nam. Nam thấy thật ấm áp.”"
+      ]
+     },
+     {
+      "heading": "2. Làm anh (thơ – Phan Thị Thanh Nhàn)",
+      "content": "Làm anh phải biết chăm em: em khóc thì dỗ dành, em ngã thì nâng dịu dàng, có bánh thì chia em phần hơn, có đồ chơi đẹp thì nhường em.\nBài thơ kết lại: làm anh thật khó nhưng mà thật vui.",
+      "examples": [
+       "Tiếng cùng vần: bánh – cánh, chanh; đẹp – dép, kẹp; vui – núi, túi."
+      ]
+     },
+     {
+      "heading": "3. Cả nhà đi chơi núi",
+      "content": "Bố mẹ cho Nam và Đức đi chơi núi. Mẹ thức khuya chuẩn bị quần áo, đồ ăn, nước uống và tuýp thuốc chống côn trùng.\nĐoạn đường dốc, bố phải cõng Đức. Lên tới đỉnh núi, hai anh em vui sướng hét vang.",
+      "examples": [
+       "Vần mới: uya, uyp (tuýp), uynh (huỳnh huỵch, phụ huynh), uych (huých), uyu (khúc khuỷu).",
+       "Đường lên núi quanh co, khúc khuỷu."
+      ]
+     },
+     {
+      "heading": "4. Quạt cho bà ngủ (thơ – Thạch Quỳ)",
+      "content": "Bà bị ốm, bạn nhỏ ngồi quạt cho bà ngủ. Bạn bảo chích chòe đừng hót nữa để bà ngủ yên.\nBạn nhỏ rất ngoan, hiếu thảo, biết yêu thương và chăm sóc bà.",
+      "examples": [
+       "Từ ngữ: ngấn nắng, thiu thiu, lim dim.",
+       "Tiếng cùng vần: trắng – nắng; vườn – lươn; thơm – cơm."
+      ]
+     },
+     {
+      "heading": "5. Bữa cơm gia đình",
+      "content": "Ngày 28 tháng 6 là Ngày Gia đình Việt Nam. Hôm đó gia đình Chi liên hoan: Chi nhặt rau, bố dọn nhà và rửa bát, ông bà trông em bé.\nChi vui vì cả nhà quây quần bên nhau và mong ngày nào cũng như vậy.",
+      "examples": [
+       "Vần mới: oong.",
+       "Chính tả: đôi giày, nuôi dưỡng, tờ giấy; ngày lễ, nghe nhạc, nghỉ ngơi."
+      ]
+     },
+     {
+      "heading": "6. Ngôi nhà (thơ – Tô Hà) và quy tắc chính tả",
+      "content": "Trước ngõ nhà bạn nhỏ có hàng xoan, hoa nở từng chùm. Tiếng chim ở đầu hồi hót lảnh lót. Mái nhà vàng thơm phức rơm rạ.\nQuy tắc: viết k trước e, ê, i (kỉ niệm, kì diệu); viết c trước các chữ còn lại (mẹ con). Viết ngh trước e, ê, i (nghe, nghỉ); viết ng trước các chữ còn lại (ngày lễ).",
+      "examples": [
+       "Từ ngữ: xao xuyến, đầu hồi, lảnh lót, mái vàng, rạ, mộc mạc.",
+       "n hay l: niềm vui, lo lắng, lòng mẹ."
+      ]
+     }
+    ],
+    "memorize": [
+     "Ngày Gia đình Việt Nam: 28 tháng 6.",
+     "k, gh, ngh đứng trước e, ê, i; c, g, ng đứng trước các chữ còn lại.",
+     "Viết đúng: niềm vui, lo lắng; kỉ niệm, kì diệu; đôi giày, tờ giấy, nuôi dưỡng.",
+     "Vần khó: uyp (tuýp), uynh (phụ huynh), uych (huých), uyu (khúc khuỷu), oong.",
+     "Làm anh: dỗ dành, nhường nhịn, chăm sóc em.",
+     "Con cháu ngoan biết chăm sóc ông bà, cha mẹ khi ốm."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t2-q1",
+     "q": "Bài “Nụ hôn trên bàn tay”: ngày đầu đi học, Nam thế nào?",
+     "options": [
+      "Nam khóc to",
+      "Nam hồi hộp lắm",
+      "Nam ngủ quên",
+      "Nam không muốn đi"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cảm xúc của Nam trong ngày đầu tiên đi học.\nCách nghĩ: ngày đầu đến chỗ mới, gặp bạn mới, tim con thường đập nhanh, hơi lo. Từ nào tả cảm giác đó?\nTự kiểm tra: trong bài, Nam không khóc và vẫn đi học."
+    },
+    {
+     "id": "t2-q2",
+     "q": "Mẹ đặt nụ hôn vào đâu?",
+     "options": [
+      "Lên trán Nam",
+      "Vào cặp sách",
+      "Lên má Nam",
+      "Vào lòng bàn tay Nam"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chỗ mẹ đặt nụ hôn.\nDấu hiệu nhận biết: nhìn vào tên bài đọc.\nCách nghĩ: con đọc lại tên bài: nụ hôn ở trên cái gì?\nTự kiểm tra: mẹ dặn Nam áp chỗ đó lên má, nên chỗ đó không phải là má."
+    },
+    {
+     "id": "t2-q3",
+     "q": "Mẹ dặn Nam làm gì mỗi khi lo lắng?",
+     "options": [
+      "Áp bàn tay có nụ hôn lên má",
+      "Chạy về nhà",
+      "Gọi điện cho mẹ",
+      "Hát thật to"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lời dặn của mẹ.\nCách nghĩ: mẹ đã đặt nụ hôn vào tay Nam. Khi lo, Nam dùng bàn tay đó làm gì để thấy mẹ luôn ở bên?\nTự kiểm tra: lời dặn phải gắn với nụ hôn mẹ trao."
+    },
+    {
+     "id": "t2-q4",
+     "q": "Sau khi chào mẹ, Nam làm gì?",
+     "options": [
+      "Nam đứng khóc",
+      "Nam đi về nhà",
+      "Nam tung tăng bước vào lớp",
+      "Nam ngồi ở cổng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Việc Nam làm sau khi chia tay mẹ.\nCách nghĩ: có nụ hôn của mẹ, Nam thấy yên tâm, vui vẻ. Vậy Nam vào lớp với dáng đi thế nào?\nTự kiểm tra: Nam đã hết lo, nên không khóc."
+    },
+    {
+     "id": "t2-q5",
+     "q": "Điền n hay l: “… o lắng”",
+     "options": [
+      "n",
+      "đ",
+      "l",
+      "r"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chữ đầu của tiếng thứ nhất trong từ chỉ cảm giác lo.\nCách nghĩ: con đọc to cả từ “… o lắng” thật chậm, chú ý âm đầu của tiếng thứ nhất.\nTự kiểm tra: đọc to lại, nghe âm đầu là “lờ” hay “nờ”."
+    },
+    {
+     "id": "t2-q6",
+     "q": "Từ nào viết đúng chính tả?",
+     "options": [
+      "kỉ niệm",
+      "cỉ niệm",
+      "kỉ liệm",
+      "cỉ liệm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách viết đúng của từ chỉ điều đáng nhớ.\nDấu hiệu nhận biết: bài tập c hay k, n hay l.\nCách nghĩ: trước chữ i, con viết c hay k? Tiếng thứ hai bắt đầu bằng n hay l (con nhớ “niềm vui”)?\nTự kiểm tra: quy tắc: k đứng trước e, ê, i."
+    },
+    {
+     "id": "t2-q7",
+     "q": "Điền c hay k: “mẹ … on”",
+     "options": [
+      "k",
+      "q",
+      "g",
+      "c"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chữ đầu đúng của tiếng đứng sau “mẹ”.\nCách nghĩ: sau chữ đầu là chữ “o”. Quy tắc: k chỉ đứng trước e, ê, i. Vậy trước “o” ta dùng chữ nào?\nTự kiểm tra: đọc lại thành từ “mẹ …on”, nghe phải là tiếng chỉ người con."
+    },
+    {
+     "id": "t2-q8",
+     "q": "Bài thơ “Làm anh”: khi em bé khóc, anh phải làm gì?",
+     "options": [
+      "Mắng em",
+      "Dỗ dành em",
+      "Bỏ đi chơi",
+      "Khóc theo em"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc anh làm khi em khóc.\nCách nghĩ: người anh tốt sẽ làm gì cho em nín khóc? Con nhớ từ mới của bài có hai tiếng cùng âm “d”.\nTự kiểm tra: việc đó phải là việc yêu thương em."
+    },
+    {
+     "id": "t2-q9",
+     "q": "Khi em bé ngã, người anh làm gì?",
+     "options": [
+      "Cười em",
+      "Nâng em dịu dàng",
+      "Gọi mẹ rồi chạy đi",
+      "Đứng nhìn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc anh làm lúc em ngã.\nCách nghĩ: em ngã thì cần được đỡ dậy. Anh đỡ em mạnh tay hay nhẹ nhàng?\nTự kiểm tra: việc con chọn phải giúp được em."
+    },
+    {
+     "id": "t2-q10",
+     "q": "Có bánh, người anh chia cho em thế nào?",
+     "options": [
+      "Ăn hết một mình",
+      "Chia em phần ít hơn",
+      "Cất đi không cho",
+      "Chia em phần hơn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách anh chia bánh cho em.\nCách nghĩ: làm anh là phải nhường em. Vậy phần của em nhiều hơn hay ít hơn?\nTự kiểm tra: đáp án phải cho thấy anh biết nhường nhịn."
+    },
+    {
+     "id": "t2-q11",
+     "q": "Bài thơ “Làm anh” cho biết làm anh thế nào?",
+     "options": [
+      "Thật khó nhưng mà thật vui",
+      "Thật buồn",
+      "Rất dễ, không phải làm gì",
+      "Chỉ để được chơi đồ chơi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cảm nhận của bạn nhỏ về việc làm anh ở cuối bài thơ.\nCách nghĩ: làm anh phải dỗ em, nhường em – có dễ không? Nhưng được yêu thương em thì thấy thế nào?\nTự kiểm tra: câu trả lời có cả hai ý: khó và vui."
+    },
+    {
+     "id": "t2-q12",
+     "q": "Tiếng nào cùng vần với tiếng “vui”?",
+     "options": [
+      "vai",
+      "với",
+      "núi",
+      "vội"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tiếng có cùng vần “ui” với “vui”.\nCách nghĩ: bỏ âm đầu và dấu thanh của từng tiếng, xem phần vần có phải “ui” không.\nTự kiểm tra: tiếng cùng âm đầu v chưa chắc đã cùng vần."
+    },
+    {
+     "id": "t2-q13",
+     "q": "Tiếng nào cùng vần với tiếng “bánh”?",
+     "options": [
+      "bàn",
+      "bông",
+      "chanh",
+      "bóng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần “anh” giống “bánh”.\nCách nghĩ: con đánh vần “bánh”: b – anh – banh – sắc – bánh. Tiếng nào cũng có phần “anh”?\nTự kiểm tra: “bàn” có vần an, thiếu chữ h."
+    },
+    {
+     "id": "t2-q14",
+     "q": "Bài “Cả nhà đi chơi núi”: ai được bố mẹ cho đi chơi núi?",
+     "options": [
+      "Nam và Đức",
+      "Chi và em bé",
+      "Nai và hoẵng",
+      "Hà và Tuệ An"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tên hai anh em trong bài đọc.\nCách nghĩ: con nhớ lại: bạn nào được bố cõng khi đường dốc, bạn đó là em. Còn người anh tên là gì?\nTự kiểm tra: loại tên các nhân vật của bài khác."
+    },
+    {
+     "id": "t2-q15",
+     "q": "Mẹ chuẩn bị gì cho chuyến đi?",
+     "options": [
+      "Chỉ có một quả bóng",
+      "Sách vở để học bài",
+      "Một chiếc diều",
+      "Quần áo, đồ ăn, nước uống và tuýp thuốc chống côn trùng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Những thứ mẹ sắp xếp mang theo.\nCách nghĩ: đi núi cả ngày thì cần mặc gì, ăn uống gì, và cần gì để không bị côn trùng đốt?\nTự kiểm tra: đáp án phải là đồ cần cho chuyến đi núi."
+    },
+    {
+     "id": "t2-q16",
+     "q": "Đoạn đường dốc, bố phải làm gì?",
+     "options": [
+      "Bố quay về nhà",
+      "Bố cõng Đức",
+      "Bố ngồi nghỉ",
+      "Bố đi xe máy"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc bố làm khi đường dốc.\nCách nghĩ: em nhỏ leo dốc sẽ mệt. Bố giúp em bằng cách nào?\nTự kiểm tra: cả nhà vẫn tiếp tục lên đỉnh, không quay về."
+    },
+    {
+     "id": "t2-q17",
+     "q": "Chọn từ điền vào chỗ trống: “Đường lên núi quanh co, …”",
+     "options": [
+      "huỳnh huỵch",
+      "khúc khuỷu",
+      "tung tăng",
+      "lim dim"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Từ tả con đường uốn lượn nhiều chỗ gấp khúc.\nCách nghĩ: con ghép từng từ vào câu. Từ nào dùng để tả đường đi, chứ không tả tiếng chạy hay đôi mắt?\nTự kiểm tra: từ này phải đi được với “quanh co”."
+    },
+    {
+     "id": "t2-q18",
+     "q": "Từ nào có tiếng chứa vần uynh?",
+     "options": [
+      "tuýp thuốc",
+      "khuỷu tay",
+      "huých tay",
+      "phụ huynh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần u – y – nh.\nCách nghĩ: con đánh vần các tiếng có chữ “uy”. Để ý chữ cuối: p, u, nh hay ch?\nTự kiểm tra: vần cần tìm kết thúc bằng “nh”."
+    },
+    {
+     "id": "t2-q19",
+     "q": "Tiếng “tuýp” (đèn tuýp) có vần gì?",
+     "options": [
+      "uyp",
+      "up",
+      "iêp",
+      "uyt"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tách vần của tiếng “tuýp”.\nCách nghĩ: bỏ âm đầu t và dấu sắc, con đọc phần còn lại. Đếm xem có mấy chữ cái.\nTự kiểm tra: chữ cuối của vần là p, không phải t."
+    },
+    {
+     "id": "t2-q20",
+     "q": "Bài thơ “Quạt cho bà ngủ”: vì sao bạn nhỏ không muốn chích chòe hót nữa?",
+     "options": [
+      "Vì chim hót dở",
+      "Vì bạn nhỏ muốn ngủ",
+      "Vì cần yên lặng cho bà ngủ",
+      "Vì bạn nhỏ sợ chim"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lí do bạn nhỏ bảo chim đừng hót.\nCách nghĩ: bà đang ốm và đang nằm nghỉ. Tiếng hót to sẽ làm bà thế nào?\nTự kiểm tra: lí do phải liên quan đến bà."
+    },
+    {
+     "id": "t2-q21",
+     "q": "Trong lúc bà ngủ, bạn nhỏ làm gì?",
+     "options": [
+      "Xem ti vi",
+      "Đi chơi với bạn",
+      "Quạt cho bà",
+      "Ra vườn hái hoa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Việc bạn nhỏ làm khi bà ngủ.\nDấu hiệu nhận biết: nhìn vào tên bài thơ.\nCách nghĩ: tên bài nói bạn nhỏ làm gì cho bà?\nTự kiểm tra: việc đó phải giúp bà ngủ ngon."
+    },
+    {
+     "id": "t2-q22",
+     "q": "Con nghĩ gì về bạn nhỏ trong bài “Quạt cho bà ngủ”?",
+     "options": [
+      "Bạn hiếu thảo, biết chăm sóc bà",
+      "Bạn lười biếng",
+      "Bạn nghịch ngợm",
+      "Bạn hay cáu giận"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhận xét về tính nết bạn nhỏ.\nCách nghĩ: bà ốm, bạn quạt cho bà, giữ yên lặng cho bà ngủ. Bạn là người thế nào?\nTự kiểm tra: lời nhận xét phải là lời khen."
+    },
+    {
+     "id": "t2-q23",
+     "q": "Tiếng nào cùng vần với tiếng “nắng”?",
+     "options": [
+      "nằm",
+      "nóng",
+      "nảy",
+      "trắng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần “ăng” giống “nắng”.\nCách nghĩ: tiếng có cùng âm đầu n chưa chắc cùng vần. Con bỏ âm đầu và dấu thanh của từng tiếng rồi so.\nTự kiểm tra: hai tiếng cùng vần thì đọc lên có phần cuối giống nhau, chỉ khác âm đầu."
+    },
+    {
+     "id": "t2-q24",
+     "q": "Bài “Bữa cơm gia đình”: Ngày Gia đình Việt Nam là ngày nào?",
+     "options": [
+      "Ngày 1 tháng 6",
+      "Ngày 28 tháng 6",
+      "Ngày 20 tháng 11",
+      "Ngày 8 tháng 3"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ngày Gia đình Việt Nam trong năm.\nCách nghĩ: Chi xem lịch và biết hôm đó là Ngày Gia đình Việt Nam. Con nhớ lại ngày ghi trong bài đọc.\nTự kiểm tra: đọc lại câu trong bài có ghi Ngày Gia đình Việt Nam để chắc chắn."
+    },
+    {
+     "id": "t2-q25",
+     "q": "Vào Ngày Gia đình Việt Nam, gia đình Chi làm gì?",
+     "options": [
+      "Đi du lịch",
+      "Liên hoan",
+      "Đi xem phim",
+      "Về quê"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hoạt động của nhà Chi trong ngày đó.\nCách nghĩ: mẹ đi chợ về, Chi nhặt rau, cả nhà cùng chuẩn bị một bữa ăn vui. Từ nào chỉ bữa ăn vui như thế?\nTự kiểm tra: cả nhà ở nhà quây quần, không đi đâu xa."
+    },
+    {
+     "id": "t2-q26",
+     "q": "Vì sao Chi vui?",
+     "options": [
+      "Vì Chi được đi chơi",
+      "Vì Chi được nghỉ học",
+      "Vì Chi được quà to",
+      "Vì cả gia đình quây quần bên nhau"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lí do Chi thấy vui.\nCách nghĩ: Chi mong ngày nào cũng là Ngày Gia đình. Điều gì trong ngày đó làm Chi thích nhất?\nTự kiểm tra: lí do phải nói đến cả nhà."
+    },
+    {
+     "id": "t2-q27",
+     "q": "Điền gi hay d: “đôi …ày”",
+     "options": [
+      "gi",
+      "d",
+      "r",
+      "z"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chữ đầu của tiếng chỉ đồ đi ở chân.\nCách nghĩ: con đọc thầm cả từ “đôi … ày” và nhớ cách viết từ này trong bài tập chính tả của sách.\nTự kiểm tra: “r” và “z” không dùng cho tiếng này."
+    },
+    {
+     "id": "t2-q28",
+     "q": "Từ nào viết đúng chính tả?",
+     "options": [
+      "ngỉ ngơi",
+      "nghỉ nghơi",
+      "nghỉ ngơi",
+      "ngỉ nghơi"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách viết đúng của từ chỉ việc thư giãn.\nCách nghĩ: quy tắc: ngh đứng trước e, ê, i; ng đứng trước các chữ còn lại. Tiếng đầu có chữ i, tiếng sau có chữ ơ.\nTự kiểm tra: con kiểm tra từng tiếng theo quy tắc trên."
+    },
+    {
+     "id": "t2-q29",
+     "q": "Từ nào viết sai chính tả?",
+     "options": [
+      "nghe nhạc",
+      "ngày lễ",
+      "nghôi nhà",
+      "ngôi nhà"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm từ viết sai.\nCách nghĩ: ngh chỉ đứng trước e, ê, i. Con xem chữ đứng sau ngh hoặc ng trong từng từ.\nTự kiểm tra: từ nào dùng ngh trước chữ khác e, ê, i là sai."
+    },
+    {
+     "id": "t2-q30",
+     "q": "Bài thơ “Ngôi nhà”: trước ngõ nhà bạn nhỏ có cây gì?",
+     "options": [
+      "Hàng xoan",
+      "Cây bàng",
+      "Cây phượng",
+      "Cây dừa"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cây mọc trước ngõ nhà bạn nhỏ.\nCách nghĩ: con nhớ câu thơ đầu: hàng cây đó có hoa “xao xuyến nở như mây từng chùm”.\nTự kiểm tra: cây bàng là cây ở sân trường trong bài khác."
+    },
+    {
+     "id": "t2-q31",
+     "q": "Tiếng chim ở đầu hồi được tả bằng từ nào?",
+     "options": [
+      "ầm ầm",
+      "thiu thiu",
+      "khúc khuỷu",
+      "lảnh lót"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Từ tả tiếng chim hót trong bài “Ngôi nhà”.\nCách nghĩ: tiếng chim hót thường trong, cao, vang. Từ nào tả âm thanh đó?\nTự kiểm tra: “ầm ầm” là tiếng to như sấm, không hợp với chim."
+    },
+    {
+     "id": "t2-q32",
+     "q": "“Mỗi khi lo lắng, con hãy áp bàn tay này lên má” – cuối câu này có dấu gì?",
+     "options": [
+      "Dấu chấm hỏi",
+      "Dấu chấm",
+      "Dấu hai chấm",
+      "Dấu phẩy"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Dấu đặt ở cuối lời dặn của mẹ.\nCách nghĩ: câu này không hỏi điều gì, mẹ chỉ nói một lời dặn bình thường. Câu như vậy kết thúc bằng dấu gì?\nTự kiểm tra: dấu phẩy, dấu hai chấm nằm giữa câu, không kết thúc câu."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Chủ đề 3. Mái trường mến yêu (Bài 1–6)",
+   "theory": {
+    "intro": "Chủ đề “Mái trường mến yêu” có 6 bài: Tôi đi học; Đi học; Hoa yêu thương; Cây bàng và lớp học; Bác trống trường; Giờ ra chơi. Con đọc hiểu bài, tìm tiếng cùng vần, luyện chính tả n/l, g/gh.",
+    "sections": [
+     {
+      "heading": "1. Tôi đi học (Thanh Tịnh)",
+      "content": "Buổi mai đầu tiên, mẹ âu yếm nắm tay bạn nhỏ dẫn đến trường. Con đường làng quen thuộc bỗng thấy lạ, cảnh vật xung quanh đều thay đổi.\nHọc trò mới bỡ ngỡ đứng nép bên người thân. Vào lớp, bạn nhỏ thấy người bạn ngồi bên không xa lạ chút nào.",
+      "examples": [
+       "Vần mới: yêm (âu yếm).",
+       "Cô giáo âu yếm nhìn các bạn chơi ở sân trường."
+      ]
+     },
+     {
+      "heading": "2. Đi học (thơ – Hoàng Minh Chính)",
+      "content": "Hôm nay bạn nhỏ đi học một mình vì mẹ bận lên nương. Trường của bạn be bé, nằm lặng giữa rừng cây.\nTrên đường đến trường có hương rừng thơm, đồi vắng, nước suối trong và lá cọ.",
+      "examples": [
+       "Tiếng cùng vần: trường – nương; bé – trẻ; vắng – nắng."
+      ]
+     },
+     {
+      "heading": "3. Hoa yêu thương (Phạm Thủy)",
+      "content": "Giờ vẽ, Tuệ An vẽ siêu nhân, Gia Huy vẽ mèo máy. Hà vẽ một bông hoa bốn cánh, mỗi cánh ghi tên một tổ (lớp có 4 tổ), giữa nhụy hoa là cô giáo đang cười. Dưới tranh có dòng chữ “Hoa yêu thương”.\nCả lớp treo bức tranh ở góc sáng tạo.",
+      "examples": [
+       "Vần mới: oay (hí hoáy).",
+       "Chính tả: nắn nót, ánh nắng, im lặng; ghi chép, gần gũi, gọn gàng."
+      ]
+     },
+     {
+      "heading": "4. Cây bàng và lớp học (thơ – Minh Tâm)",
+      "content": "Cây bàng ở sân trường đã già nhưng lá vẫn xanh mướt. Cây ghé cửa lớp để lắng nghe cô giáo giảng bài. Lớp học ngày thứ Hai rất tưng bừng, sôi nổi.",
+      "examples": [
+       "Tiếng cùng vần: bài – mai; nắng – vắng; bừng – mừng."
+      ]
+     },
+     {
+      "heading": "5. Bác trống trường (Huy Bình)",
+      "content": "Trống trường có thân hình đẫy đà, nước da nâu bóng. Hằng ngày, trống giúp học sinh ra vào lớp đúng giờ. Ngày khai trường, tiếng trống báo hiệu một năm học mới.\nBây giờ có thêm chuông điện, nhưng trống vẫn là người bạn thân thiết của học sinh.",
+      "examples": [
+       "Vần mới: eng (reng reng – tiếng chuông điện)."
+      ]
+     },
+     {
+      "heading": "6. Giờ ra chơi (thơ – Nguyễn Lãm Thắng) và chính tả",
+      "content": "Giờ ra chơi, các bạn gái nhảy dây nhịp nhàng, các bạn trai đá cầu bay vun vút. Tiếng cười vang rộn ràng.\nQuy tắc: gh đứng trước e, ê, i (ghi chép, ghế); g đứng trước các chữ còn lại (gần gũi, gọn gàng).",
+      "examples": [
+       "Tiếng cùng vần cuối dòng thơ: gái – ái; nhàng – vang; trai – tài; vàng – trang."
+      ]
+     }
+    ],
+    "memorize": [
+     "gh đứng trước e, ê, i; g đứng trước các chữ còn lại.",
+     "Viết đúng: nắn nót, ánh nắng, im lặng; ghi chép, gần gũi, gọn gàng.",
+     "Vần mới: yêm (âu yếm), oay (hí hoáy), eng (reng reng).",
+     "Trống trường giúp học sinh ra vào lớp đúng giờ, báo hiệu năm học mới.",
+     "Hai tiếng cùng vần thì phần vần giống nhau, chỉ khác âm đầu hoặc dấu thanh: nắng – vắng."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t3-q1",
+     "q": "Bài “Tôi đi học”: ai dẫn bạn nhỏ đến trường buổi đầu tiên?",
+     "options": [
+      "Bố",
+      "Mẹ",
+      "Bà",
+      "Anh trai"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Người dắt tay bạn nhỏ đến trường.\nCách nghĩ: con nhớ câu đầu bài: người ấy “âu yếm nắm tay” bạn nhỏ trên con đường làng.\nTự kiểm tra: con đọc lại câu mở đầu bài đọc để chắc chắn."
+    },
+    {
+     "id": "t3-q2",
+     "q": "Ngày đầu đi học, bạn nhỏ thấy cảnh vật xung quanh thế nào?",
+     "options": [
+      "Rất buồn",
+      "Vẫn như cũ",
+      "Tối om",
+      "Đều thay đổi"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cảm nhận của bạn nhỏ về cảnh vật trên đường đến trường.\nCách nghĩ: con đường làng đã đi nhiều lần, nhưng hôm nay đi học nên bạn thấy lạ. Thấy lạ tức là cảnh vật như thế nào?\nTự kiểm tra: đáp án phải giải thích được vì sao bạn thấy lạ."
+    },
+    {
+     "id": "t3-q3",
+     "q": "Học trò mới đứng ở đâu?",
+     "options": [
+      "Đứng nép bên người thân",
+      "Đứng trên bục giảng",
+      "Đứng giữa sân hát",
+      "Đứng chơi đá cầu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chỗ đứng của các học trò mới khi còn bỡ ngỡ.\nCách nghĩ: khi còn rụt rè, bỡ ngỡ, con thường đứng sát vào ai?\nTự kiểm tra: học trò mới chưa quen nên chưa chạy nhảy vui chơi."
+    },
+    {
+     "id": "t3-q4",
+     "q": "Chọn từ điền vào chỗ trống: “Cô giáo … nhìn các bạn chơi ở sân trường.”",
+     "options": [
+      "bỡ ngỡ",
+      "nép",
+      "âu yếm",
+      "buổi mai"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Từ tả cái nhìn yêu thương của cô giáo.\nCách nghĩ: con ghép thử từng từ vào câu. Cô nhìn học trò bằng ánh mắt dịu dàng, trìu mến – từ nào nói ý đó?\nTự kiểm tra: “bỡ ngỡ” là cảm giác của học trò mới, không phải của cô."
+    },
+    {
+     "id": "t3-q5",
+     "q": "Tiếng “yếm” (âu yếm) có vần gì?",
+     "options": [
+      "iêm",
+      "êm",
+      "yêm",
+      "yên"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Vần của tiếng “yếm”.\nCách nghĩ: tiếng này không có âm đầu; bỏ dấu sắc đi, phần còn lại là vần. Để ý chữ đầu tiên là “i” hay “y”.\nTự kiểm tra: vần kết thúc bằng m, không phải n."
+    },
+    {
+     "id": "t3-q6",
+     "q": "Tiếng nào có vần ương?",
+     "options": [
+      "đường",
+      "người",
+      "vườn",
+      "hươu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ư – ơ – ng.\nCách nghĩ: con đánh vần từng tiếng, xem chữ cuối của vần là ng, n, i hay u.\nTự kiểm tra: vần ương kết thúc bằng “ng”."
+    },
+    {
+     "id": "t3-q7",
+     "q": "Bài thơ “Đi học”: vì sao hôm nay bạn nhỏ đi học một mình?",
+     "options": [
+      "Vì trường ở gần",
+      "Vì mẹ bị ốm",
+      "Vì bạn không thích mẹ đưa",
+      "Vì mẹ bận lên nương"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lí do bạn nhỏ không có mẹ đưa đi học.\nCách nghĩ: mẹ bận làm việc ở đâu? Con nhớ từ mới “nương” trong bài.\nTự kiểm tra: lí do phải là việc của mẹ, không phải ý thích của bạn nhỏ."
+    },
+    {
+     "id": "t3-q8",
+     "q": "Trường của bạn nhỏ trong bài “Đi học” nằm ở đâu?",
+     "options": [
+      "Giữa thành phố",
+      "Lặng giữa rừng cây",
+      "Bên bờ biển",
+      "Trên ngọn núi tuyết"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Vị trí ngôi trường.\nCách nghĩ: trên đường đi có hương rừng, đồi vắng, suối trong, lá cọ. Vậy trường ở vùng nào?\nTự kiểm tra: con đường có nhiều cây rừng, không có nhà cao tầng."
+    },
+    {
+     "id": "t3-q9",
+     "q": "Trên đường đến trường, bạn nhỏ thấy gì?",
+     "options": [
+      "Xe cộ đông đúc",
+      "Hương rừng thơm, nước suối trong, lá cọ",
+      "Cát trắng và sóng biển",
+      "Nhà cao tầng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cảnh vật trên đường bạn nhỏ đi học.\nCách nghĩ: trường nằm giữa rừng cây. Cảnh trên đường cũng là cảnh của vùng rừng núi.\nTự kiểm tra: loại cảnh thành phố và cảnh biển."
+    },
+    {
+     "id": "t3-q10",
+     "q": "Tiếng nào cùng vần với “nắng”?",
+     "options": [
+      "nóng",
+      "năm",
+      "nặn",
+      "vắng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tiếng có vần “ăng”.\nCách nghĩ: con bỏ âm đầu và dấu thanh, chỉ so phần vần. Tiếng cùng âm đầu n chưa chắc cùng vần.\nTự kiểm tra: đọc hai tiếng liền nhau, phần cuối phải nghe giống nhau."
+    },
+    {
+     "id": "t3-q11",
+     "q": "Bài “Hoa yêu thương”: Hà vẽ gì?",
+     "options": [
+      "Bông hoa bốn cánh",
+      "Mèo máy",
+      "Ngôi nhà",
+      "Siêu nhân"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bức tranh của bạn Hà.\nCách nghĩ: Tuệ An và Gia Huy vẽ những nhân vật hoạt hình. Còn Hà vẽ thứ gì gắn với tên bài?\nTự kiểm tra: tên bài là “Hoa yêu thương”."
+    },
+    {
+     "id": "t3-q12",
+     "q": "Lớp của Hà có mấy tổ?",
+     "options": [
+      "2 tổ",
+      "3 tổ",
+      "4 tổ",
+      "5 tổ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số tổ trong lớp.\nCách nghĩ: mỗi cánh hoa ghi tên một tổ. Bông hoa Hà vẽ có mấy cánh?\nTự kiểm tra: số tổ bằng số cánh hoa."
+    },
+    {
+     "id": "t3-q13",
+     "q": "Ở giữa nhụy bông hoa, Hà vẽ gì?",
+     "options": [
+      "Con mèo",
+      "Mặt trời",
+      "Cô giáo đang cười",
+      "Ngôi trường"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hình vẽ ở nhụy hoa.\nCách nghĩ: các cánh hoa là các tổ trong lớp. Ai là người ở giữa, gắn bó với tất cả các tổ?\nTự kiểm tra: người ấy phải là người trong lớp học."
+    },
+    {
+     "id": "t3-q14",
+     "q": "Từ nào có tiếng chứa vần oay?",
+     "options": [
+      "hí hoáy",
+      "quả xoài",
+      "bên ngoài",
+      "củ khoai"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần o – a – y.\nCách nghĩ: con đánh vần tiếng thứ hai của mỗi từ. Vần oay kết thúc bằng y, vần oai kết thúc bằng i.\nTự kiểm tra: “xoài”, “ngoài” có vần oai."
+    },
+    {
+     "id": "t3-q15",
+     "q": "Điền g hay gh: “… i chép”",
+     "options": [
+      "g",
+      "ngh",
+      "ng",
+      "gh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chữ đầu của tiếng đứng trước “chép”.\nCách nghĩ: sau chữ đầu là chữ “i”. Quy tắc: trước e, ê, i con dùng chữ nào?\nTự kiểm tra: tiếng này đọc là “gờ”, không phải “ngờ”."
+    },
+    {
+     "id": "t3-q16",
+     "q": "Từ nào viết đúng chính tả?",
+     "options": [
+      "ghần gũi",
+      "gần gũi",
+      "gần ghũi",
+      "ghần ghũi"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách viết đúng của từ chỉ sự thân thiết.\nCách nghĩ: gh chỉ đứng trước e, ê, i. Con xem chữ đứng sau âm “gờ” trong mỗi tiếng là gì.\nTự kiểm tra: cả hai tiếng đều không có e, ê, i ngay sau âm đầu."
+    },
+    {
+     "id": "t3-q17",
+     "q": "Điền n hay l: “im …ặng”",
+     "options": [
+      "n",
+      "l",
+      "nh",
+      "đ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chữ đầu của tiếng chỉ sự không có tiếng động.\nCách nghĩ: con đọc to “im …ặng”, chú ý âm đầu đọc là “lờ” hay “nờ”.\nTự kiểm tra: “nặng” là chỉ vật nặng, nghĩa khác hẳn."
+    },
+    {
+     "id": "t3-q18",
+     "q": "Chọn từ điền vào chỗ trống: “Phương ngắm nhìn … nắn nót trên bảng.”",
+     "options": [
+      "tán lá",
+      "bông hoa",
+      "tiếng trống",
+      "dòng chữ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thứ được viết “nắn nót” trên bảng.\nCách nghĩ: “nắn nót” là viết cẩn thận, đẹp. Trên bảng, thứ gì được viết?\nTự kiểm tra: tiếng trống, tán lá không viết lên bảng được."
+    },
+    {
+     "id": "t3-q19",
+     "q": "Bài thơ “Cây bàng và lớp học”: cây bàng già nhưng lá thế nào?",
+     "options": [
+      "Vẫn xanh mướt",
+      "Rụng hết",
+      "Vàng úa",
+      "Khô héo"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lá của cây bàng già.\nCách nghĩ: chữ “nhưng” cho biết điều trái ngược: cây đã già nhưng lá vẫn còn tươi tốt. Từ mới của bài tả lá tươi tốt là gì?\nTự kiểm tra: đáp án phải trái nghĩa với “già cỗi”."
+    },
+    {
+     "id": "t3-q20",
+     "q": "Cây bàng ghé cửa lớp để làm gì?",
+     "options": [
+      "Để tránh mưa",
+      "Để ngủ trưa",
+      "Để lắng nghe cô giáo giảng bài",
+      "Để chơi với chim"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Mục đích cây bàng ghé vào cửa lớp.\nCách nghĩ: trong lớp học đang có hoạt động gì? Cây bàng muốn được cùng tham gia.\nTự kiểm tra: việc đó phải diễn ra trong lớp học."
+    },
+    {
+     "id": "t3-q21",
+     "q": "Lớp học ngày thứ Hai trong bài thơ thế nào?",
+     "options": [
+      "Im lặng, buồn tẻ",
+      "Vắng tanh",
+      "Tưng bừng, sôi nổi",
+      "Tối om"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Không khí lớp học ngày đầu tuần.\nCách nghĩ: con nhớ từ mới của bài tả sự vui vẻ, rộn ràng (cùng vần với “mừng”).\nTự kiểm tra: đáp án phải là không khí vui."
+    },
+    {
+     "id": "t3-q22",
+     "q": "Tiếng nào cùng vần với “bừng”?",
+     "options": [
+      "mừng",
+      "bùng",
+      "bằng",
+      "bông"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tiếng có vần “ưng”.\nCách nghĩ: con so phần vần, không so âm đầu. Chú ý chữ ư khác u, ă, ô.\nTự kiểm tra: hai tiếng cùng vần thì chỉ khác âm đầu hoặc dấu thanh."
+    },
+    {
+     "id": "t3-q23",
+     "q": "Bài “Bác trống trường”: trống có vẻ ngoài thế nào?",
+     "options": [
+      "Cao, màu đỏ",
+      "Nhỏ xíu, màu trắng",
+      "Gầy gò, màu xanh",
+      "Thân hình đẫy đà, nước da nâu bóng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hình dáng và màu sắc của trống.\nCách nghĩ: con nhớ từ mới của bài: một từ tả thân hình to tròn, một từ tả màu da.\nTự kiểm tra: trống trường thường to, tròn, làm bằng gỗ màu nâu."
+    },
+    {
+     "id": "t3-q24",
+     "q": "Hằng ngày, trống trường giúp học sinh việc gì?",
+     "options": [
+      "Học thuộc bài",
+      "Ra vào lớp đúng giờ",
+      "Quét sân trường",
+      "Vẽ tranh đẹp"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Công việc hằng ngày của trống trường.\nCách nghĩ: khi nghe tiếng trống, học sinh biết đã đến giờ vào học hay ra chơi.\nTự kiểm tra: trống chỉ phát ra tiếng, không làm được việc quét sân hay vẽ."
+    },
+    {
+     "id": "t3-q25",
+     "q": "Ngày khai trường, tiếng trống báo hiệu điều gì?",
+     "options": [
+      "Giờ ăn trưa",
+      "Một năm học mới",
+      "Trời sắp mưa",
+      "Giờ tan học"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ý nghĩa tiếng trống ngày khai trường.\nCách nghĩ: ngày khai trường là ngày bắt đầu điều gì của học sinh?\nTự kiểm tra: ngày khai trường chỉ có một lần mỗi năm."
+    },
+    {
+     "id": "t3-q26",
+     "q": "“Mặc áo đen, xanh, dùng phấn trắng” là đồ vật nào trong lớp?",
+     "options": [
+      "Cái cặp",
+      "Cái trống",
+      "Cái bàn",
+      "Cái bảng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Câu đố về đồ vật trong lớp học.\nCách nghĩ: cô giáo viết bằng phấn trắng lên đâu?\nTự kiểm tra: đồ vật đó có màu đen hoặc xanh."
+    },
+    {
+     "id": "t3-q27",
+     "q": "Đồ vật nào kêu “reng reng” báo giờ vào học?",
+     "options": [
+      "Cái chuông điện",
+      "Cái quạt",
+      "Cái đồng hồ treo tường",
+      "Cái trống"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Câu đố về đồ vật kêu “reng reng”.\nCách nghĩ: trống kêu “tùng tùng”. Bài đọc nói bây giờ trường có thêm đồ vật gì báo giờ?\nTự kiểm tra: đồ vật đó dùng điện."
+    },
+    {
+     "id": "t3-q28",
+     "q": "Bài thơ “Giờ ra chơi”: các bạn chơi những trò gì?",
+     "options": [
+      "Thả diều và kéo co",
+      "Đá bóng và bơi",
+      "Nhảy dây và đá cầu",
+      "Cờ vua và vẽ tranh"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Các trò chơi trong bài thơ.\nCách nghĩ: bạn gái chơi trò gì có “vòng quay đều”? Bạn trai chơi trò gì có quả cầu “bay vun vút”?\nTự kiểm tra: hai trò đó chơi được ở sân trường."
+    },
+    {
+     "id": "t3-q29",
+     "q": "Từ nào trong bài thơ cho thấy các bạn chơi giỏi?",
+     "options": [
+      "Buồn bã",
+      "Chậm chạp",
+      "Nhịp nhàng",
+      "Lo lắng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Từ khen các bạn chơi khéo.\nCách nghĩ: khi nhảy dây giỏi, động tác đều, đẹp, đúng nhịp. Từ nào tả điều đó?\nTự kiểm tra: từ con chọn phải là lời khen."
+    },
+    {
+     "id": "t3-q30",
+     "q": "Tiếng nào cùng vần với “trai”?",
+     "options": [
+      "tài",
+      "trời",
+      "trao",
+      "tay"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tiếng có vần “ai”.\nCách nghĩ: đánh vần “trai”: tr – ai – trai. Tiếng nào cũng có phần “ai”?\nTự kiểm tra: “tay” có vần ay, đọc khác “ai”."
+    },
+    {
+     "id": "t3-q31",
+     "q": "Giờ ra chơi trong bài thơ thế nào?",
+     "options": [
+      "Rất buồn",
+      "Ai cũng mệt",
+      "Rất yên lặng",
+      "Rất vui, tiếng cười rộn ràng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Không khí giờ ra chơi.\nCách nghĩ: các bạn nhảy dây, đá cầu, tiếng cười vang lên. Không khí ấy là vui hay buồn?\nTự kiểm tra: đáp án phải hợp với tiếng cười."
+    },
+    {
+     "id": "t3-q32",
+     "q": "Câu nào viết đúng dấu câu?",
+     "options": [
+      "Giờ ra chơi, các bạn chơi gì.",
+      "Giờ ra chơi, các bạn chơi gì?",
+      "Giờ ra chơi các bạn chơi, gì",
+      "Giờ ra chơi? các bạn chơi gì"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Câu đặt dấu câu đúng.\nDấu hiệu nhận biết: câu có từ “gì” – đây là câu hỏi.\nCách nghĩ: câu hỏi kết thúc bằng dấu gì? Dấu đó phải nằm ở cuối câu.\nTự kiểm tra: không đặt dấu phẩy ngay trước từ cuối câu."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Chủ đề 4. Điều em cần biết (Bài 1–5)",
+   "theory": {
+    "intro": "Chủ đề “Điều em cần biết” có 5 bài: Rửa tay trước khi ăn; Lời chào đi trước; Khi mẹ vắng nhà; Nếu không may bị lạc; Đèn giao thông. Con học những điều cần biết để giữ an toàn, sức khỏe và lễ phép; luyện chính tả tr/ch, g/gh, r/d/gi, c/k, v/d và dấu hỏi/dấu ngã.",
+    "sections": [
+     {
+      "heading": "1. Rửa tay trước khi ăn",
+      "content": "Vi trùng có ở khắp nơi, mắt thường không nhìn thấy. Tay tiếp xúc với đồ vật thì vi trùng bám vào tay, rồi theo thức ăn vào cơ thể, có thể làm ta mắc bệnh.\nĐể phòng bệnh, chúng ta phải rửa tay trước khi ăn. Cần rửa tay bằng xà phòng với nước sạch.",
+      "examples": [
+       "Ăn chín, uống sôi để phòng bệnh.",
+       "Các bước: làm ướt tay, xoa xà phòng, chà xát hai tay, rửa sạch bằng nước, lau khô bằng khăn sạch."
+      ]
+     },
+     {
+      "heading": "2. Lời chào đi trước (thơ – Nguyễn Hoàng Sơn)",
+      "content": "Lời chào giúp ta đi đường thấy gần hơn, giúp ta có thêm bạn. Bài thơ so sánh lời chào như làn gió mát buổi sáng, như bông hoa, như bàn tay chân thành, cởi mở.\nGặp người lớn, con khoanh tay, cúi đầu chào; gặp bạn, con vẫy tay chào.",
+      "examples": [
+       "Tiếng cùng vần: trước – bước; ngày – tay; nào – bao; nhà – xa."
+      ]
+     },
+     {
+      "heading": "3. Khi mẹ vắng nhà",
+      "content": "Dê mẹ dặn đàn con chỉ mở cửa khi nghe tiếng mẹ. Dê mẹ vừa đi xa, sói liền gõ cửa và giả giọng dê mẹ. Đàn dê con nhận ra giọng giả nên không mở cửa.\nDê mẹ về, khen: “Các con ngoan lắm!”",
+      "examples": [
+       "Khi ở nhà một mình, em không được mở cửa cho người lạ.",
+       "Chính tả: kì lạ, cỏ non, kể chuyện; về nhà, dê con, vội vã."
+      ]
+     },
+     {
+      "heading": "4. Nếu không may bị lạc",
+      "content": "Chủ nhật, bố cho Nam và em đi chơi công viên. Bố dặn: nếu bị lạc, nhớ đi ra cổng có lá cờ lớn. Nam mải xem cảnh đẹp nên bị lạc, Nam hoảng hốt. Nhớ lời bố dặn, Nam đi theo tấm biển chỉ lối ra cổng và gặp lại bố và em.\nNếu bị lạc: không đi theo người lạ, nhờ chú bảo vệ gọi điện cho bố mẹ.",
+      "examples": [
+       "Vần mới: oanh (hoảng hốt có vần oang; ngoảnh lại có vần oanh).",
+       "Tìm vần: tìm, chim (im); kiếm (iêm); đẹp, dép (ep); bếp, xếp (êp)."
+      ]
+     },
+     {
+      "heading": "5. Đèn giao thông",
+      "content": "Đèn giao thông có ba màu, đặt ở ngã ba, ngã tư. Đèn đỏ: dừng lại. Đèn xanh: được đi. Đèn vàng: đi chậm lại rồi dừng hẳn.\nKhông có đèn giao thông, việc đi lại sẽ lộn xộn và nguy hiểm. Mọi người phải tuân thủ đèn giao thông.",
+      "examples": [
+       "Xe cộ cần phải dừng lại khi có đèn đỏ.",
+       "Dấu hỏi hay dấu ngã: ngã ba, ngõ nhỏ, điều khiển, bút vẽ."
+      ]
+     }
+    ],
+    "memorize": [
+     "Rửa tay bằng xà phòng với nước sạch trước khi ăn để phòng bệnh.",
+     "Ở nhà một mình: không mở cửa cho người lạ.",
+     "Bị lạc: đứng ở chỗ đã hẹn, nhờ chú bảo vệ, không đi theo người lạ.",
+     "Đèn đỏ dừng lại, đèn vàng đi chậm lại, đèn xanh được đi.",
+     "Viết đúng: vi trùng, chà xát; ghi nhớ, cố gắng; rửa tay, da dẻ, giữ gìn; ngã ba, ngõ nhỏ, điều khiển.",
+     "Lời chào là hoa: gặp ai cũng chào hỏi lễ phép."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t4-q1",
+     "q": "Bài “Rửa tay trước khi ăn”: vi trùng vào cơ thể bằng cách nào?",
+     "options": [
+      "Bay qua tai",
+      "Theo thức ăn từ tay vào cơ thể",
+      "Chui qua tóc",
+      "Theo tiếng hát"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Con đường vi trùng đi vào người.\nCách nghĩ: tay chạm đồ vật thì vi trùng bám vào tay. Rồi tay cầm cái gì đưa lên miệng?\nTự kiểm tra: đáp án phải nhắc tới bàn tay."
+    },
+    {
+     "id": "t4-q2",
+     "q": "Để phòng bệnh, chúng ta phải làm gì?",
+     "options": [
+      "Ăn thật nhanh",
+      "Ăn kẹo trước bữa cơm",
+      "Không cần tắm",
+      "Rửa tay trước khi ăn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Việc cần làm để không bị bệnh.\nDấu hiệu nhận biết: nhìn vào tên bài đọc.\nCách nghĩ: vi trùng bám ở tay, vậy trước bữa ăn con phải làm gì với đôi tay?\nTự kiểm tra: việc đó phải giúp làm sạch vi trùng."
+    },
+    {
+     "id": "t4-q3",
+     "q": "Cần rửa tay bằng gì?",
+     "options": [
+      "Xà phòng với nước sạch",
+      "Nước bùn",
+      "Chỉ lau vào áo",
+      "Cát"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thứ dùng để rửa tay cho sạch vi trùng.\nCách nghĩ: thứ gì tạo bọt, làm trôi vết bẩn? Nước rửa tay phải như thế nào?\nTự kiểm tra: lau vào áo không làm tay sạch."
+    },
+    {
+     "id": "t4-q4",
+     "q": "Có thể nhìn thấy vi trùng bằng mắt thường không?",
+     "options": [
+      "Có, vi trùng rất to",
+      "Chỉ thấy vào ban đêm",
+      "Không, mắt thường không nhìn thấy",
+      "Chỉ thấy khi trời mưa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ta có nhìn thấy vi trùng hay không.\nCách nghĩ: tay trông sạch mà vẫn có vi trùng. Vì sao ta không biết? Vì vi trùng rất nhỏ hay rất to?\nTự kiểm tra: bài đọc nói vi trùng có ở khắp nơi mà ta không để ý."
+    },
+    {
+     "id": "t4-q5",
+     "q": "Chọn từ điền vào chỗ trống: “Ăn chín, uống sôi để …”",
+     "options": [
+      "đi chơi",
+      "mắc bệnh",
+      "phòng bệnh",
+      "đau bụng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lợi ích của việc ăn chín, uống sôi.\nCách nghĩ: thức ăn nấu chín, nước đun sôi thì vi trùng bị diệt. Như vậy ta sẽ bị bệnh hay tránh được bệnh?\nTự kiểm tra: đáp án phải là điều tốt cho sức khỏe."
+    },
+    {
+     "id": "t4-q6",
+     "q": "Điền tr hay ch: “vi …ùng”",
+     "options": [
+      "tr",
+      "ch",
+      "s",
+      "x"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chữ đầu đúng của tiếng sau “vi”.\nCách nghĩ: con nhớ lại từ mới của bài “Rửa tay trước khi ăn”, đọc to và nghe âm đầu là “trờ” hay “chờ”.\nTự kiểm tra: đọc lại cả từ, nghe phải chỉ những con vật rất nhỏ gây bệnh."
+    },
+    {
+     "id": "t4-q7",
+     "q": "Từ nào viết đúng chính tả?",
+     "options": [
+      "rữa tay",
+      "dửa tay",
+      "giửa tay",
+      "rửa tay"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách viết đúng việc làm sạch tay.\nCách nghĩ: tiếng này bắt đầu bằng r (rung lưỡi) và mang dấu hỏi. Con đọc to “rửa” và nghe kĩ dấu thanh.\nTự kiểm tra: dấu ngã đọc cao và gãy, khác dấu hỏi."
+    },
+    {
+     "id": "t4-q8",
+     "q": "Từ nào viết đúng chính tả?",
+     "options": [
+      "cố ghắng",
+      "ghi nhớ",
+      "gọn gẽ",
+      "gi nhớ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm từ viết đúng g/gh.\nCách nghĩ: gh đứng trước e, ê, i; g đứng trước các chữ còn lại. Con xét từng tiếng có âm “gờ”.\nTự kiểm tra: từ viết đúng phải đúng quy tắc ở tất cả các tiếng."
+    },
+    {
+     "id": "t4-q9",
+     "q": "Bài thơ “Lời chào đi trước”: lời chào được so sánh với gì?",
+     "options": [
+      "Hòn đá",
+      "Bông hoa",
+      "Con dao",
+      "Cơn bão"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hình ảnh so sánh với lời chào.\nCách nghĩ: lời chào làm ai cũng vui, đẹp như thứ gì? Con nhớ câu thơ “Lời chào là …”.\nTự kiểm tra: hình ảnh so sánh phải đẹp, dễ chịu."
+    },
+    {
+     "id": "t4-q10",
+     "q": "Gặp thầy cô, ông bà, con nên chào thế nào?",
+     "options": [
+      "Vẫy tay rồi chạy đi",
+      "Không chào",
+      "Gật đầu không nói",
+      "Khoanh tay, cúi đầu chào"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách chào người lớn cho lễ phép.\nCách nghĩ: với người lớn, con cần lễ phép hơn khi chào bạn. Tay để thế nào, đầu làm gì?\nTự kiểm tra: vẫy tay là cách chào bạn bè."
+    },
+    {
+     "id": "t4-q11",
+     "q": "Tiếng nào cùng vần với “tay”?",
+     "options": [
+      "ngày",
+      "tai",
+      "táo",
+      "tây"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tiếng có vần “ay”.\nCách nghĩ: bỏ âm đầu và dấu, so phần vần. Vần ay khác vần ai và vần ây.\nTự kiểm tra: tiếng cùng âm đầu t chưa chắc đã cùng vần."
+    },
+    {
+     "id": "t4-q12",
+     "q": "Tiếng nào cùng vần với “trước”?",
+     "options": [
+      "trúc",
+      "trên",
+      "bước",
+      "trưa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tiếng có vần “ươc”.\nCách nghĩ: đánh vần “trước”: tr – ươc – trươc – sắc – trước. Tiếng nào có phần “ươc”?\nTự kiểm tra: ghép lại âm đầu + vần + dấu thanh, đọc lên phải đúng tiếng con chọn."
+    },
+    {
+     "id": "t4-q13",
+     "q": "Bài “Khi mẹ vắng nhà”: dê con chỉ mở cửa khi nào?",
+     "options": [
+      "Khi có ai gõ cửa",
+      "Khi trời tối",
+      "Khi nghe tiếng mẹ",
+      "Khi đói bụng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lời dặn về việc mở cửa.\nCách nghĩ: mẹ đi vắng, ai gõ cửa cũng có thể là kẻ xấu. Vậy chỉ được mở cửa khi chắc chắn là ai?\nTự kiểm tra: sói cũng gõ cửa, nên “có ai gõ” là không an toàn."
+    },
+    {
+     "id": "t4-q14",
+     "q": "Khi dê mẹ vừa đi xa, sói làm gì?",
+     "options": [
+      "Sói gõ cửa và giả giọng dê mẹ",
+      "Sói mang quà đến",
+      "Sói đi ngủ",
+      "Sói đi xa"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Mưu của sói.\nCách nghĩ: sói biết dê con chỉ mở cửa cho mẹ. Sói làm cách nào để lừa?\nTự kiểm tra: con nhớ từ mới “giả giọng”."
+    },
+    {
+     "id": "t4-q15",
+     "q": "Vì sao đàn dê con không mở cửa cho sói?",
+     "options": [
+      "Vì cửa bị hỏng",
+      "Vì dê con đang ngủ",
+      "Vì dê con đi chơi",
+      "Vì nhận ra giọng giả, không phải giọng mẹ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lí do dê con không bị lừa.\nCách nghĩ: dê con nghe kĩ tiếng gọi ngoài cửa. Giọng đó có giống giọng mẹ thật không?\nTự kiểm tra: dê con ở nhà và đang nghe tiếng gọi."
+    },
+    {
+     "id": "t4-q16",
+     "q": "Dê mẹ về đã nói gì với đàn con?",
+     "options": [
+      "“Các con hư quá!”",
+      "“Các con ngoan lắm!”",
+      "“Mở cửa nhanh lên!”",
+      "“Mẹ đi chợ đây!”"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lời dê mẹ khi về nhà.\nCách nghĩ: đàn con nghe lời mẹ, không mở cửa cho sói. Mẹ sẽ khen hay mắng?\nTự kiểm tra: lời đó phải là lời khen."
+    },
+    {
+     "id": "t4-q17",
+     "q": "Khi ở nhà một mình, có người lạ gọi cửa, con nên làm gì?",
+     "options": [
+      "Mở cửa ngay",
+      "Không mở cửa, gọi điện cho bố mẹ",
+      "Đi theo người lạ",
+      "Ra cổng nói chuyện"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách giữ an toàn khi ở nhà một mình.\nCách nghĩ: đàn dê con đã làm gì nên được an toàn? Con nên làm giống thế và báo cho ai biết?\nTự kiểm tra: việc con chọn không được để người lạ vào nhà."
+    },
+    {
+     "id": "t4-q18",
+     "q": "Điền c hay k: “…ể chuyện”",
+     "options": [
+      "c",
+      "g",
+      "q",
+      "k"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chữ đầu của tiếng chỉ việc nói lại câu chuyện.\nCách nghĩ: sau chữ đầu là chữ “ê”. Quy tắc: trước e, ê, i viết chữ gì?\nTự kiểm tra: “c” chỉ đứng trước a, o, ô, ơ, u, ư..."
+    },
+    {
+     "id": "t4-q19",
+     "q": "Từ nào viết đúng chính tả?",
+     "options": [
+      "dê con",
+      "vê con",
+      "giê con",
+      "rê con"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách viết tên con vật trong bài “Khi mẹ vắng nhà”.\nDấu hiệu nhận biết: bài tập v hay d.\nCách nghĩ: con đọc to “… ê con”, nghe âm đầu, rồi nhớ cách viết tên con vật này trong bài đọc.\nTự kiểm tra: “về nhà” mới viết bằng v."
+    },
+    {
+     "id": "t4-q20",
+     "q": "Bài “Nếu không may bị lạc”: bố cho Nam và em đi chơi ở đâu?",
+     "options": [
+      "Siêu thị",
+      "Bãi biển",
+      "Công viên",
+      "Vườn nhà bà"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nơi Nam và em đi chơi.\nCách nghĩ: nơi đó có cổng, có lá cờ lớn, có tấm biển chỉ lối ra cổng, rất đông như hội.\nTự kiểm tra: đó là nơi công cộng có nhiều cảnh đẹp, cây xanh."
+    },
+    {
+     "id": "t4-q21",
+     "q": "Bố dặn: nếu bị lạc thì phải làm gì?",
+     "options": [
+      "Ngồi khóc chờ bố",
+      "Đi theo người lạ",
+      "Đi ra cổng có lá cờ lớn",
+      "Chạy về nhà"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lời dặn của bố.\nCách nghĩ: bố hẹn một chỗ dễ nhận ra để cả nhà gặp lại nhau. Chỗ đó có dấu hiệu gì?\nTự kiểm tra: đi theo người lạ là rất nguy hiểm."
+    },
+    {
+     "id": "t4-q22",
+     "q": "Vì sao Nam bị lạc?",
+     "options": [
+      "Vì Nam mải xem cảnh đẹp",
+      "Vì bố bỏ Nam lại",
+      "Vì Nam đi mua kem",
+      "Vì Nam ngủ quên"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lí do Nam lạc bố và em.\nCách nghĩ: con nhớ từ mới “mải mê”. Nam mải mê nhìn gì nên không đi theo bố?\nTự kiểm tra: bố không bỏ Nam, bố đã dặn Nam rất kĩ."
+    },
+    {
+     "id": "t4-q23",
+     "q": "Nam đã làm gì để tìm được bố và em?",
+     "options": [
+      "Nhờ người lạ dắt về",
+      "Đứng khóc mãi",
+      "Trèo lên cây",
+      "Đi theo tấm biển chỉ lối ra cổng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách Nam tìm lại được gia đình.\nCách nghĩ: Nam nhớ lời bố dặn và nhìn thấy một vật chỉ đường. Vật đó là gì?\nTự kiểm tra: Nam tự tìm đường an toàn, không đi theo người lạ."
+    },
+    {
+     "id": "t4-q24",
+     "q": "Nếu bị lạc ở nơi đông người, con nên nhờ ai giúp?",
+     "options": [
+      "Một người lạ mời kẹo",
+      "Chú bảo vệ hoặc công an",
+      "Một bạn nhỏ khác",
+      "Không nhờ ai cả"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Người đáng tin để nhờ giúp khi bị lạc.\nCách nghĩ: ai là người làm nhiệm vụ giữ trật tự, có thể gọi điện cho bố mẹ con?\nTự kiểm tra: người lạ mời kẹo có thể là kẻ xấu."
+    },
+    {
+     "id": "t4-q25",
+     "q": "Tiếng nào có vần êp?",
+     "options": [
+      "đẹp",
+      "bếp",
+      "kẹp",
+      "dép"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ê – p.\nCách nghĩ: con đánh vần từng tiếng, để ý chữ ở giữa là e hay ê.\nTự kiểm tra: vần êp có dấu mũ trên chữ e."
+    },
+    {
+     "id": "t4-q26",
+     "q": "Tiếng nào có vần im?",
+     "options": [
+      "têm",
+      "tiêm",
+      "tem",
+      "tìm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chọn tiếng có vần i – m.\nCách nghĩ: con đánh vần từng tiếng, bỏ âm đầu t và dấu thanh để xem vần.\nTự kiểm tra: ghép lại t + vần + dấu thanh, đọc lên phải đúng tiếng con chọn."
+    },
+    {
+     "id": "t4-q27",
+     "q": "Bài “Đèn giao thông”: đèn giao thông có mấy màu?",
+     "options": [
+      "Ba màu",
+      "Bốn màu",
+      "Hai màu",
+      "Năm màu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số màu của đèn giao thông.\nCách nghĩ: con kể tên các màu đèn: màu bảo dừng, màu bảo đi, màu bảo đi chậm lại. Đếm xem có mấy màu.\nTự kiểm tra: mỗi màu báo một điều khác nhau."
+    },
+    {
+     "id": "t4-q28",
+     "q": "Đèn đỏ báo hiệu điều gì?",
+     "options": [
+      "Được đi",
+      "Đi nhanh lên",
+      "Dừng lại",
+      "Đi chậm lại"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ý nghĩa của đèn đỏ.\nCách nghĩ: màu đỏ thường là màu cảnh báo nguy hiểm. Khi gặp nguy hiểm, xe cộ phải làm gì?\nTự kiểm tra: đèn xanh mới cho phép đi."
+    },
+    {
+     "id": "t4-q29",
+     "q": "Đèn vàng báo hiệu điều gì?",
+     "options": [
+      "Quay đầu xe",
+      "Đi nhanh hơn",
+      "Đi chậm lại trước khi dừng hẳn",
+      "Bấm còi"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ý nghĩa của đèn vàng.\nCách nghĩ: đèn vàng sáng giữa lúc đèn xanh tắt và đèn đỏ bật. Lúc ấy xe phải chuẩn bị làm gì?\nTự kiểm tra: đèn vàng không cho phép tăng tốc."
+    },
+    {
+     "id": "t4-q30",
+     "q": "Nếu không có đèn giao thông, việc đi lại sẽ thế nào?",
+     "options": [
+      "Lộn xộn và nguy hiểm",
+      "Nhanh hơn",
+      "Vui hơn",
+      "Không thay đổi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điều xảy ra khi thiếu đèn giao thông.\nCách nghĩ: ở ngã tư, nếu ai cũng muốn đi trước mà không có đèn điều khiển thì sao?\nTự kiểm tra: đáp án phải nói lên lí do cần có đèn giao thông."
+    },
+    {
+     "id": "t4-q31",
+     "q": "Từ nào viết đúng dấu thanh?",
+     "options": [
+      "ngả ba",
+      "ngà ba",
+      "ngạ ba",
+      "ngã ba"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách viết đúng chỗ ba con đường gặp nhau.\nDấu hiệu nhận biết: bài tập dấu hỏi hay dấu ngã.\nCách nghĩ: con đọc to tiếng đầu tiên, nghe giọng đi lên cao rồi gãy hay đi xuống rồi lên nhẹ?\nTự kiểm tra: đọc to, giọng lên cao rồi gãy là dấu ngã; giọng xuống rồi lên nhẹ là dấu hỏi."
+    },
+    {
+     "id": "t4-q32",
+     "q": "Từ nào viết đúng dấu thanh?",
+     "options": [
+      "điều khiễn",
+      "điều khiển",
+      "điều khiện",
+      "điều khiến"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách viết đúng từ chỉ việc làm cho xe cộ đi đúng.\nCách nghĩ: con đọc chậm tiếng thứ hai, nghe giọng xuống rồi lên nhẹ hay lên cao rồi gãy?\nTự kiểm tra: dấu nặng và dấu sắc đọc khác hẳn, con loại ngay hai cách viết đó."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Chủ đề 5. Bài học từ cuộc sống (Bài 1–5)",
+   "theory": {
+    "intro": "Chủ đề “Bài học từ cuộc sống” có 5 bài: Kiến và chim bồ câu; Câu chuyện của rễ; Câu hỏi của sói; Chú bé chăn cừu; Tiếng vọng của núi. Mỗi câu chuyện cho con một bài học hay. Con còn luyện vần ăn/ăng, oat/oăt, ai/ay, iêc/iêt, ưc/uc và dấu hỏi/dấu ngã.",
+    "sections": [
+     {
+      "heading": "1. Kiến và chim bồ câu",
+      "content": "Kiến rơi xuống nước, vùng vẫy kêu cứu. Bồ câu nhanh trí nhặt một chiếc lá thả xuống nước, kiến bám vào lá leo lên bờ.\nHôm sau, kiến thấy người thợ săn định bắn bồ câu, liền bò đến cắn vào chân anh ta. Bồ câu bay thoát. Hai bạn vui vì đã giúp đỡ nhau.",
+      "examples": [
+       "Bài học: cần giúp đỡ người khác khi họ gặp khó khăn, hoạn nạn.",
+       "Vần: ăn (săn, cắn); oat (thoát); oăt (loắt choắt)."
+      ]
+     },
+     {
+      "heading": "2. Câu chuyện của rễ (thơ – Phương Dung)",
+      "content": "Nhờ có rễ, hoa nở đẹp, quả sai trĩu cành, lá xanh tươi. Không có rễ, cây không đâm chồi, không ra hoa, không có quả.\nRễ nằm sâu dưới đất, khiêm nhường và lặng lẽ làm việc – đó là điều đáng quý.",
+      "examples": [
+       "Tiếng cùng vần: cành – xanh; lời – đời; bé – lẽ."
+      ]
+     },
+     {
+      "heading": "3. Câu hỏi của sói",
+      "content": "Sóc đang chuyền trên cành, trượt chân rơi trúng đầu lão sói. Sói hỏi vì sao nhà sóc nhảy nhót vui đùa suốt ngày, còn sói lúc nào cũng buồn bực.\nSói buồn bực vì sói không có bạn bè. Người hay gây gổ thì sẽ không có bạn bè.",
+      "examples": [
+       "Dấu hỏi/dấu ngã: sợ hãi, xấu hổ, gây gổ, buồn bã, bay nhảy, cỏ cây."
+      ]
+     },
+     {
+      "heading": "4. Chú bé chăn cừu",
+      "content": "Chú bé chăn cừu nói dối, kêu “Sói! Sói!” để trêu các bác nông dân. Lần đầu, các bác tức tốc chạy tới.\nĐến khi sói đến thật, chú kêu cứu nhưng không ai tin, các bác vẫn thản nhiên làm việc. Sói ăn thịt cả đàn cừu.",
+      "examples": [
+       "Bài học: không được nói dối để làm trò đùa.",
+       "ai/ay: bày trò, bài học, chạy trốn; iêc/iêt: việc làm, tạm biệt, rạp xiếc."
+      ]
+     },
+     {
+      "heading": "5. Tiếng vọng của núi",
+      "content": "Gấu con đi chơi trong núi, reo “A!” thì núi cũng vọng lại “A!”. Gấu con hỏi “Bạn là ai?”, núi cũng hỏi lại y như thế. Gấu con bực tức nói ghét núi, rồi tủi thân òa khóc.\nGấu mẹ khuyên con quay lại nói với núi “Tôi yêu bạn”. Quả nhiên núi đáp lại lời yêu thương, gấu con vui vẻ bật cười.",
+      "examples": [
+       "Bài học: mình đối xử tốt với người khác thì người khác cũng đối xử tốt với mình.",
+       "Vần: iêt (biết); ưc (bực tức); uc (cúc áo, thể dục)."
+      ]
+     }
+    ],
+    "memorize": [
+     "Giúp đỡ nhau khi gặp khó khăn, như kiến và bồ câu.",
+     "Không nói dối, không đùa dai như chú bé chăn cừu.",
+     "Hay gây gổ thì không có bạn bè.",
+     "Nói lời yêu thương thì nhận lại yêu thương (Tiếng vọng của núi).",
+     "Viết đúng: sợ hãi, xấu hổ, gây gổ, buồn bã; bày trò, bài học, chạy trốn; việc làm, tạm biệt, rạp xiếc."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t5-q1",
+     "q": "Bài “Kiến và chim bồ câu”: chuyện gì xảy ra với kiến lúc đầu?",
+     "options": [
+      "Kiến bị lạc đường",
+      "Kiến bị rơi xuống nước",
+      "Kiến bị mưa ướt",
+      "Kiến bị ốm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điều không may xảy đến với kiến.\nCách nghĩ: kiến vùng vẫy, kêu cứu. Kiến đang ở chỗ nào mà phải vùng vẫy?\nTự kiểm tra: bồ câu cứu kiến bằng một chiếc lá thả xuống – vậy kiến đang ở đâu?"
+    },
+    {
+     "id": "t5-q2",
+     "q": "Bồ câu đã cứu kiến bằng cách nào?",
+     "options": [
+      "Ném hòn đá xuống",
+      "Ngậm kiến bay đi",
+      "Gọi người đến cứu",
+      "Thả một chiếc lá xuống nước"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách bồ câu giúp kiến lên bờ.\nCách nghĩ: kiến cần một vật nổi trên mặt nước để bám vào. Vật nhẹ nào bồ câu dễ nhặt được?\nTự kiểm tra: con nhớ từ “nhanh trí” – bồ câu nghĩ ra một cách hay."
+    },
+    {
+     "id": "t5-q3",
+     "q": "Thấy người thợ săn định bắn bồ câu, kiến đã làm gì?",
+     "options": [
+      "Cắn vào chân người thợ săn",
+      "Kêu to",
+      "Chạy trốn",
+      "Đứng xem"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Việc kiến làm để cứu bồ câu.\nCách nghĩ: kiến rất nhỏ, kiến làm được gì để người thợ săn giật mình, bắn trượt?\nTự kiểm tra: việc đó phải giúp bồ câu bay thoát."
+    },
+    {
+     "id": "t5-q4",
+     "q": "Câu chuyện “Kiến và chim bồ câu” khuyên con điều gì?",
+     "options": [
+      "Không nên chơi gần nước",
+      "Phải chạy thật nhanh",
+      "Cần giúp đỡ nhau khi gặp khó khăn",
+      "Không nên đi săn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Bài học của câu chuyện.\nCách nghĩ: bồ câu giúp kiến, sau đó kiến lại giúp bồ câu. Hai bạn đã làm gì cho nhau?\nTự kiểm tra: bài học phải nói về cả hai nhân vật."
+    },
+    {
+     "id": "t5-q5",
+     "q": "Chọn từ điền vào chỗ trống: “Nam … nghĩ ngay ra lời giải cho câu đố.”",
+     "options": [
+      "thợ săn",
+      "vùng vẫy",
+      "nhanh trí",
+      "lặng lẽ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Từ khen người nghĩ ra cách giải nhanh.\nCách nghĩ: bồ câu nghĩ ngay ra cách cứu kiến, bài đọc khen bồ câu thế nào?\nTự kiểm tra: ghép từ vào câu, đọc lại phải hợp nghĩa."
+    },
+    {
+     "id": "t5-q6",
+     "q": "Tiếng “thoát” có vần gì?",
+     "options": [
+      "oat",
+      "oăt",
+      "at",
+      "oang"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vần của tiếng “thoát”.\nCách nghĩ: bỏ âm đầu “th” và dấu sắc, phần còn lại là vần. Để ý chữ ở giữa là a hay ă.\nTự kiểm tra: đánh vần lại cả tiếng xem có khớp không."
+    },
+    {
+     "id": "t5-q7",
+     "q": "Tiếng nào có vần ăng?",
+     "options": [
+      "săn",
+      "cắn",
+      "khăn",
+      "trăng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ă – ng.\nCách nghĩ: con nhìn chữ cuối của mỗi tiếng: n hay ng?\nTự kiểm tra: vần ăn kết thúc bằng n, vần ăng kết thúc bằng ng."
+    },
+    {
+     "id": "t5-q8",
+     "q": "Bài thơ “Câu chuyện của rễ”: bộ phận nào của cây khó nhìn thấy nhất?",
+     "options": [
+      "Lá",
+      "Rễ",
+      "Quả",
+      "Hoa"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Bộ phận của cây mà mắt khó nhìn thấy.\nCách nghĩ: bộ phận nào nằm dưới lớp đất dày?\nTự kiểm tra: hoa, lá, quả đều mọc trên cao, dễ nhìn thấy."
+    },
+    {
+     "id": "t5-q9",
+     "q": "Nhờ có rễ, cây thế nào?",
+     "options": [
+      "Cây bị héo",
+      "Hoa nở đẹp, quả sai trĩu cành, lá xanh tươi",
+      "Cây không ra hoa",
+      "Cây bị đổ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điều tốt mà rễ mang lại cho cây.\nCách nghĩ: rễ hút nước, giữ cây đứng vững. Có rễ khỏe thì hoa, quả, lá thế nào?\nTự kiểm tra: đáp án phải là điều tốt."
+    },
+    {
+     "id": "t5-q10",
+     "q": "Từ nào trong bài thơ cho thấy rễ đáng quý?",
+     "options": [
+      "Ồn ào",
+      "Lười biếng",
+      "Kiêu căng",
+      "Khiêm nhường"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Từ khen rễ.\nCách nghĩ: rễ làm việc âm thầm dưới đất, không khoe khoang. Từ nào nói về người không khoe mình?\nTự kiểm tra: từ con chọn phải là lời khen."
+    },
+    {
+     "id": "t5-q11",
+     "q": "Tiếng nào cùng vần với “cành”?",
+     "options": [
+      "xanh",
+      "cơm",
+      "bàn",
+      "con"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tiếng có vần “anh”.\nCách nghĩ: so phần vần, không so âm đầu và dấu thanh. Tiếng nào có phần “anh”?\nTự kiểm tra: “con” có vần on, “bàn” có vần an."
+    },
+    {
+     "id": "t5-q12",
+     "q": "Bài “Câu hỏi của sói”: chuyện gì xảy ra khi sóc đang chuyền trên cành?",
+     "options": [
+      "Sóc bị mưa ướt",
+      "Sóc tìm được hạt dẻ",
+      "Sóc trượt chân rơi trúng đầu lão sói",
+      "Sóc ngủ quên"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Sự việc mở đầu câu chuyện.\nCách nghĩ: chuyền cành thì có thể trượt chân. Sóc rơi xuống trúng ai?\nTự kiểm tra: sự việc này làm sóc gặp sói."
+    },
+    {
+     "id": "t5-q13",
+     "q": "Sói hỏi sóc điều gì?",
+     "options": [
+      "Nhà sóc ở đâu",
+      "Sóc ăn gì",
+      "Vì sao nhà sóc vui đùa suốt ngày còn sói lúc nào cũng buồn bực",
+      "Sóc bao nhiêu tuổi"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Câu hỏi của sói (tên bài đọc).\nCách nghĩ: sói thấy nhà sóc thế nào, còn mình thì thế nào? Sói thắc mắc về điều đó.\nTự kiểm tra: câu hỏi phải so sánh sói với sóc."
+    },
+    {
+     "id": "t5-q14",
+     "q": "Vì sao sói lúc nào cũng buồn bực?",
+     "options": [
+      "Vì sói không có bạn bè",
+      "Vì sói bị ốm",
+      "Vì sói bị lạc",
+      "Vì sói bị đói"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lí do sói buồn.\nCách nghĩ: nhà sóc vui vì có nhiều bạn tốt. Sói hay gây gổ, vậy sói thiếu điều gì?\nTự kiểm tra: lí do phải trái ngược với điều làm nhà sóc vui."
+    },
+    {
+     "id": "t5-q15",
+     "q": "Chọn từ điền vào chỗ trống: “Người nào hay … thì sẽ không có bạn bè.”",
+     "options": [
+      "giúp đỡ",
+      "nhường nhịn",
+      "chia sẻ",
+      "gây gổ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thói xấu làm mất bạn.\nCách nghĩ: ba từ là việc tốt, một từ là việc xấu. Việc xấu nào làm bạn bè xa lánh?\nTự kiểm tra: đọc lại câu, phải hợp với ý “không có bạn bè”."
+    },
+    {
+     "id": "t5-q16",
+     "q": "Từ nào viết đúng dấu thanh?",
+     "options": [
+      "xấu hỗ",
+      "xấu hổ",
+      "xấu họ",
+      "xẩu hổ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách viết đúng từ chỉ cảm giác ngượng ngùng.\nDấu hiệu nhận biết: bài tập dấu hỏi hay dấu ngã.\nCách nghĩ: con đọc to từng tiếng: tiếng đầu mang dấu sắc; tiếng sau giọng đi xuống rồi lên nhẹ hay lên cao rồi gãy?\nTự kiểm tra: tiếng đầu phải là dấu sắc."
+    },
+    {
+     "id": "t5-q17",
+     "q": "Từ nào viết đúng dấu thanh?",
+     "options": [
+      "buồn bả",
+      "buồn bã",
+      "buồn bạ",
+      "buồn bá"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách viết đúng từ chỉ nỗi buồn.\nCách nghĩ: tiếng thứ hai đọc giọng lên cao rồi gãy. Đó là dấu hỏi hay dấu ngã?\nTự kiểm tra: dấu sắc, dấu nặng đọc khác hẳn, loại trước."
+    },
+    {
+     "id": "t5-q18",
+     "q": "Bài “Chú bé chăn cừu”: lần đầu nghe tiếng kêu cứu, các bác nông dân làm gì?",
+     "options": [
+      "Cười to",
+      "Vẫn làm việc",
+      "Đi về nhà",
+      "Chạy tới ngay chỗ chú bé"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Việc các bác làm khi nghe kêu cứu lần đầu.\nCách nghĩ: các bác tưởng sói đến thật nên rất lo cho chú bé. Con nhớ từ “tức tốc” (rất nhanh).\nTự kiểm tra: thản nhiên làm việc là chuyện về sau."
+    },
+    {
+     "id": "t5-q19",
+     "q": "Vì sao chú bé kêu “Sói! Sói!” lúc đầu?",
+     "options": [
+      "Vì chú bé muốn trêu các bác nông dân",
+      "Vì chú bé bị ngã",
+      "Vì sói đến thật",
+      "Vì cừu bị lạc"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lí do chú bé kêu lần đầu.\nCách nghĩ: lúc đầu sói chưa đến. Chú bé kêu để làm gì?\nTự kiểm tra: đó là một lời nói dối."
+    },
+    {
+     "id": "t5-q20",
+     "q": "Khi sói đến thật, vì sao không ai đến cứu chú bé?",
+     "options": [
+      "Vì các bác đi vắng",
+      "Vì các bác không nghe thấy",
+      "Vì các bác tưởng chú lại nói dối",
+      "Vì các bác sợ sói"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lí do không ai đến giúp.\nCách nghĩ: chú bé đã nói dối mấy lần. Khi chú nói thật, mọi người còn tin chú không?\nTự kiểm tra: các bác vẫn thản nhiên làm việc gần đó."
+    },
+    {
+     "id": "t5-q21",
+     "q": "Câu chuyện “Chú bé chăn cừu” khuyên con điều gì?",
+     "options": [
+      "Phải sợ sói",
+      "Phải chăn cừu giỏi",
+      "Không được nói dối",
+      "Không nên làm nông dân"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Bài học của câu chuyện.\nCách nghĩ: vì sao chú bé bị mất cả đàn cừu? Vì chú đã làm điều gì sai lúc đầu?\nTự kiểm tra: bài học phải giúp con trở thành người đáng tin."
+    },
+    {
+     "id": "t5-q22",
+     "q": "Điền ai hay ay: “ch… trốn”",
+     "options": [
+      "ay",
+      "ai",
+      "ây",
+      "oai"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vần đúng của tiếng chỉ việc chạy đi thật nhanh.\nCách nghĩ: con đọc to tiếng “chạy”, rồi ghép thử từng vần sau “ch” xem cách viết nào đúng.\nTự kiểm tra: “chai” là cái chai đựng nước, nghĩa khác."
+    },
+    {
+     "id": "t5-q23",
+     "q": "Từ nào viết đúng chính tả?",
+     "options": [
+      "rạp xiết",
+      "việt làm",
+      "tạm biệc",
+      "rạp xiếc"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm từ viết đúng vần iêc/iêt.\nCách nghĩ: con đọc to từng từ, chú ý chữ cuối của vần là c hay t, rồi nhớ cách viết trong bài tập.\nTự kiểm tra: đọc lại từ con chọn, xem đã đúng nghĩa và đúng vần cuối chưa."
+    },
+    {
+     "id": "t5-q24",
+     "q": "Bài “Tiếng vọng của núi”: khi gấu con reo “A!”, núi đáp lại thế nào?",
+     "options": [
+      "“Ơ!”",
+      "“A!”",
+      "“Bạn là ai?”",
+      "Núi im lặng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tiếng núi vọng lại.\nCách nghĩ: “tiếng vọng” là tiếng của mình dội lại y như thế. Gấu con nói gì thì núi nói lại gì?\nTự kiểm tra: tiếng vọng không im lặng và không nói khác đi."
+    },
+    {
+     "id": "t5-q25",
+     "q": "Vì sao gấu con tủi thân òa khóc?",
+     "options": [
+      "Vì gấu con bị ngã",
+      "Vì gấu con nói ghét núi và núi cũng nói lại như vậy",
+      "Vì mẹ mắng",
+      "Vì gấu con làm mất hạt dẻ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lí do gấu con khóc.\nCách nghĩ: gấu con bực tức nói một câu không hay với núi. Núi vọng lại thì gấu con nghe được câu gì?\nTự kiểm tra: lí do phải liên quan đến tiếng vọng."
+    },
+    {
+     "id": "t5-q26",
+     "q": "Gấu mẹ khuyên gấu con nói gì với núi?",
+     "options": [
+      "“Tôi ghét bạn”",
+      "“Bạn là ai?”",
+      "“A!”",
+      "“Tôi yêu bạn”"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lời khuyên của gấu mẹ.\nCách nghĩ: muốn núi nói lời dễ thương với mình, gấu con phải nói lời gì trước?\nTự kiểm tra: lời đó phải là lời yêu thương."
+    },
+    {
+     "id": "t5-q27",
+     "q": "Sau khi làm theo lời mẹ, gấu con cảm thấy thế nào?",
+     "options": [
+      "Vui vẻ bật cười",
+      "Buồn hơn",
+      "Sợ hãi",
+      "Bực tức"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cảm xúc của gấu con ở cuối truyện.\nCách nghĩ: núi vọng lại lời yêu thương. Nghe như thế, gấu con thấy thế nào?\nTự kiểm tra: cảm xúc phải ngược với lúc gấu con khóc."
+    },
+    {
+     "id": "t5-q28",
+     "q": "Chọn từ điền vào chỗ trống: “Hà luôn giúp đỡ bạn nên được cả lớp …”",
+     "options": [
+      "bực tức",
+      "tủi thân",
+      "yêu mến",
+      "ghét bỏ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Kết quả của việc hay giúp đỡ bạn.\nCách nghĩ: như tiếng vọng của núi, mình tốt với bạn thì bạn đối với mình thế nào?\nTự kiểm tra: đáp án phải là điều tốt đẹp."
+    },
+    {
+     "id": "t5-q29",
+     "q": "Tiếng “bực” có vần gì?",
+     "options": [
+      "uc",
+      "ưt",
+      "ưc",
+      "ưng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Vần của tiếng “bực”.\nCách nghĩ: bỏ âm đầu b và dấu nặng, phần còn lại là vần. Chú ý chữ có râu (ư) hay không râu (u).\nTự kiểm tra: chữ cuối của vần là c."
+    },
+    {
+     "id": "t5-q30",
+     "q": "Từ nào có tiếng chứa vần uc?",
+     "options": [
+      "cúc áo",
+      "sức khỏe",
+      "bực tức",
+      "thơm phức"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần u – c.\nCách nghĩ: con đánh vần các tiếng có chữ “c” ở cuối. Để ý chữ u có râu hay không.\nTự kiểm tra: tiếng có chữ ư là vần ưc, không phải uc."
+    },
+    {
+     "id": "t5-q31",
+     "q": "Ghép cho hợp: “Chăm học thì …”",
+     "options": [
+      "tối",
+      "đường ướt",
+      "khỏe mạnh vì tập thể dục",
+      "được khen"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Kết quả của việc chăm học.\nCách nghĩ: con nghĩ: chăm học thì cô giáo và bố mẹ sẽ làm gì với con?\nTự kiểm tra: “tối” đi với tắt đèn, “đường ướt” đi với mưa."
+    },
+    {
+     "id": "t5-q32",
+     "q": "Câu “Bạn là ai” cần dấu gì ở cuối?",
+     "options": [
+      "Dấu chấm",
+      "Dấu chấm hỏi",
+      "Dấu phẩy",
+      "Dấu chấm than"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Dấu ở cuối câu gấu con hỏi núi.\nDấu hiệu nhận biết: câu có từ “ai” dùng để hỏi.\nCách nghĩ: câu dùng để hỏi thì kết thúc bằng dấu gì?\nTự kiểm tra: dấu phẩy không đứng cuối câu."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Chủ đề 6. Thiên nhiên kì thú (Bài 1–5)",
+   "theory": {
+    "intro": "Chủ đề “Thiên nhiên kì thú” có 5 bài: Loài chim của biển cả; Bảy sắc cầu vồng; Chúa tể rừng xanh; Cuộc thi tài năng của rừng xanh; Cây liễu dẻo dai. Con tìm hiểu các con vật, cây cối, hiện tượng thiên nhiên; học vần khó yêt, yêng, oet, ooc, oai/oay, ăt/ăc; luyện chính tả tr/ch, r/d.",
+    "sections": [
+     {
+      "heading": "1. Loài chim của biển cả",
+      "content": "Hải âu là loài chim biển. Nhờ sải cánh lớn, hải âu bay rất xa, vượt qua những đại dương mênh mông. Chân hải âu có màng nên bơi rất giỏi.\nKhi trời sắp có bão, hải âu bay thành đàn tìm nơi trú ẩn, vì thế được gọi là “chim báo bão”. Hải âu là bạn của người đi biển.",
+      "examples": [
+       "Ít có loài chim nào có thể bay xa như hải âu.",
+       "Điền vần: đôi chân, gần gũi, huấn luyện; lim dim, quý hiếm, trái tim."
+      ]
+     },
+     {
+      "heading": "2. Bảy sắc cầu vồng (thơ – Ngọc Hà)",
+      "content": "Cầu vồng thường xuất hiện khi trời vừa mưa vừa nắng. Cầu vồng có bảy màu: đỏ – cam – vàng – lục – lam – chàm – tím.\nCầu vồng ẩn hiện rồi tan rất nhanh: “Cầu vồng ẩn hiện / Rồi lại tan mau.”",
+      "examples": [
+       "Tiếng cùng vần: vồng – trông; trời – bơi; vừa – mưa."
+      ]
+     },
+     {
+      "heading": "3. Chúa tể rừng xanh",
+      "content": "Hổ là loài thú dữ ăn thịt, sống trong rừng. Hổ có bộ lông vàng pha vằn đen, răng nhọn, mắt nhìn rõ trong đêm, bốn chân khỏe với vuốt sắc, đuôi dài và cứng như roi sắt.\nHổ chạy nhanh, nhảy xa, săn mồi giỏi. Các loài vật khác đều sợ hổ nên hổ được gọi là “chúa tể rừng xanh”.",
+      "examples": [
+       "Vần: ăt (sắt, mắt); ăc (sắc, chắc); oai (loài); oay (xoáy).",
+       "Hổ sống trong rừng, mèo sống trong nhà; mèo leo trèo giỏi."
+      ]
+     },
+     {
+      "heading": "4. Cuộc thi tài năng của rừng xanh",
+      "content": "Mùa xuân, các con vật trong rừng tổ chức cuộc thi tài năng. Chim yểng mở màn, bắt chước tiếng nhiều loài vật. Mèo rừng ca hát, gõ kiến khoét tổ rất nhanh, chim công múa xòe đuôi, voọc xám đu cây điêu luyện.\nCuối cùng, tất cả các con vật đều được nhận phần thưởng.",
+      "examples": [
+       "Vần mới: yêt (niêm yết), yêng (yểng), oen (nhoẻn), oet (lòe loẹt), ooc (voọc), uênh (chuếnh choáng).",
+       "Cô bé nhoẻn miệng cười khi thấy anh đi học về."
+      ]
+     },
+     {
+      "heading": "5. Cây liễu dẻo dai",
+      "content": "Trời nổi gió to, cây liễu lắc lư. Nam lo cây gãy. Mẹ giải thích: thân liễu không to nhưng dẻo dai; cành liễu mềm mại, chuyển động theo chiều gió nên khó gãy.\nLiễu dễ trồng: chỉ cần cắm cành xuống đất là mọc thành cây non.",
+      "examples": [
+       "Tập thể dục hằng ngày giúp cơ thể dẻo dai.",
+       "Chính tả: chồi non, đũa tre, trồng trọt; rễ cây, dễ dàng, mềm dẻo."
+      ]
+     }
+    ],
+    "memorize": [
+     "Hải âu: sải cánh lớn bay xa, chân có màng bơi giỏi, là “chim báo bão”.",
+     "Cầu vồng có 7 màu: đỏ, cam, vàng, lục, lam, chàm, tím.",
+     "Hổ được gọi là “chúa tể rừng xanh”.",
+     "Cây liễu thân dẻo dai, cành mềm mại nên khó gãy.",
+     "Viết đúng: con yểng, niêm yết, tiết mục; chồi non, đũa tre, trồng trọt; rễ cây, dễ dàng, mềm dẻo."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t6-q1",
+     "q": "Bài “Loài chim của biển cả” nói về loài chim nào?",
+     "options": [
+      "Chim sẻ",
+      "Hải âu",
+      "Chim công",
+      "Bồ câu"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tên loài chim sống ở biển trong bài đọc.\nCách nghĩ: loài chim này được gọi là “chim báo bão”, là bạn của người đi biển. Tên của nó có tiếng chỉ biển (hải).\nTự kiểm tra: chim sẻ, bồ câu sống gần nhà, không bay qua đại dương."
+    },
+    {
+     "id": "t6-q2",
+     "q": "Nhờ đâu hải âu bay được rất xa?",
+     "options": [
+      "Nhờ đôi chân có màng",
+      "Nhờ cái mỏ dài",
+      "Nhờ bộ lông trắng",
+      "Nhờ sải cánh lớn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Bộ phận giúp hải âu bay xa.\nCách nghĩ: muốn bay thì chim dùng bộ phận nào? Bài đọc nói bộ phận ấy thế nào?\nTự kiểm tra: đôi chân có màng giúp hải âu làm việc khác, không phải bay."
+    },
+    {
+     "id": "t6-q3",
+     "q": "Chân hải âu có màng giúp hải âu làm gì?",
+     "options": [
+      "Bơi rất giỏi",
+      "Bay cao",
+      "Đậu trên cây",
+      "Bắt sâu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tác dụng của màng ở chân hải âu.\nCách nghĩ: con vịt cũng có chân màng. Chân màng giúp vịt làm gì dưới nước?\nTự kiểm tra: đáp án phải là việc làm ở dưới nước."
+    },
+    {
+     "id": "t6-q4",
+     "q": "Vì sao hải âu được gọi là “chim báo bão”?",
+     "options": [
+      "Vì hải âu kêu rất to",
+      "Vì hải âu thích bão",
+      "Vì sắp có bão, hải âu bay thành đàn tìm nơi trú ẩn",
+      "Vì hải âu sống trong mây"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lí do có tên “chim báo bão”.\nCách nghĩ: “báo” là cho biết trước. Hải âu làm gì khi trời sắp có bão để người đi biển biết?\nTự kiểm tra: lí do phải xảy ra trước khi bão đến."
+    },
+    {
+     "id": "t6-q5",
+     "q": "Chọn từ điền vào chỗ trống: “Những con tàu lớn có thể đi qua các …”",
+     "options": [
+      "màng",
+      "sải cánh",
+      "đại dương",
+      "tổ chim"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nơi tàu lớn đi qua.\nCách nghĩ: tàu lớn đi trên mặt nước rộng mênh mông. Từ mới nào chỉ vùng biển lớn?\nTự kiểm tra: “sải cánh”, “màng” là bộ phận của chim."
+    },
+    {
+     "id": "t6-q6",
+     "q": "Điền vần im hay iêm: “quý h…”",
+     "options": [
+      "iêm",
+      "im",
+      "iên",
+      "êm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vần đúng của tiếng đứng sau “quý”.\nCách nghĩ: con đọc to “quý h…” nghĩa là rất ít, khó tìm. Miệng con đọc có tiếng “ia” ở giữa không?\nTự kiểm tra: “him” không phải là tiếng có nghĩa."
+    },
+    {
+     "id": "t6-q7",
+     "q": "Để bảo vệ các loài chim, con không nên làm gì?",
+     "options": [
+      "Ngắm chim hót",
+      "Trồng thêm cây",
+      "Vẽ tranh về chim",
+      "Phá tổ, bắt chim"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Việc làm có hại cho chim.\nCách nghĩ: trong bốn việc, việc nào làm chim mất nhà, mất trứng, bị nhốt?\nTự kiểm tra: ba việc còn lại không làm hại chim."
+    },
+    {
+     "id": "t6-q8",
+     "q": "Bài thơ “Bảy sắc cầu vồng”: cầu vồng thường xuất hiện khi nào?",
+     "options": [
+      "Vào ban đêm",
+      "Khi trời vừa mưa vừa nắng",
+      "Khi có tuyết rơi",
+      "Khi trời có sương mù"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lúc ta hay thấy cầu vồng.\nCách nghĩ: cầu vồng có nhiều màu nhờ ánh nắng chiếu qua các giọt nước mưa. Vậy cần có cả hai thứ nào?\nTự kiểm tra: ban đêm không có nắng."
+    },
+    {
+     "id": "t6-q9",
+     "q": "Cầu vồng có mấy màu?",
+     "options": [
+      "Ba màu",
+      "Bảy màu",
+      "Năm màu",
+      "Mười màu"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số màu của cầu vồng.\nDấu hiệu nhận biết: nhìn vào tên bài thơ.\nCách nghĩ: đếm các màu: đỏ, cam, vàng, lục, lam, chàm, tím.\nTự kiểm tra: con đếm lại trên đầu ngón tay."
+    },
+    {
+     "id": "t6-q10",
+     "q": "Màu nào đứng đầu tiên trong bảy màu cầu vồng?",
+     "options": [
+      "Lam",
+      "Tím",
+      "Vàng",
+      "Đỏ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Màu thứ nhất khi kể bảy màu cầu vồng.\nCách nghĩ: con thuộc thứ tự: “… – cam – vàng – lục – lam – chàm – tím”. Màu nào đứng ngay trước cam?\nTự kiểm tra: tím là màu đứng cuối cùng."
+    },
+    {
+     "id": "t6-q11",
+     "q": "Hai dòng thơ nào cho thấy cầu vồng xuất hiện rồi biến mất rất nhanh?",
+     "options": [
+      "“Cầu vồng ẩn hiện / Rồi lại tan mau.”",
+      "“Đường lên núi quanh co, khúc khuỷu.”",
+      "“Mẹ nhẹ nhàng đặt nụ hôn vào bàn tay Nam.”",
+      "“Hổ là loài thú dữ ăn thịt, sống trong rừng.”"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Câu thơ tả cầu vồng hiện ra rồi mất ngay.\nCách nghĩ: con tìm câu có nói tới cầu vồng và có từ chỉ “biến mất nhanh”.\nTự kiểm tra: các câu khác là của bài “Cả nhà đi chơi núi”, “Nụ hôn trên bàn tay”, “Chúa tể rừng xanh”."
+    },
+    {
+     "id": "t6-q12",
+     "q": "Tiếng nào cùng vần với “mưa”?",
+     "options": [
+      "múa",
+      "mây",
+      "vừa",
+      "mua"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tiếng có vần “ưa”.\nCách nghĩ: so phần vần, không so âm đầu. Chú ý chữ ư có râu và chữ u không râu.\nTự kiểm tra: “mua”, “múa” có vần ua."
+    },
+    {
+     "id": "t6-q13",
+     "q": "Bài “Chúa tể rừng xanh” nói về con vật nào?",
+     "options": [
+      "Con voi",
+      "Con gấu",
+      "Con hổ",
+      "Con khỉ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Con vật được gọi là “chúa tể rừng xanh”.\nCách nghĩ: con vật ăn thịt, lông vàng có vằn đen, chân có vuốt sắc, rất hung dữ là con gì?\nTự kiểm tra: voi, khỉ không có bộ lông vằn."
+    },
+    {
+     "id": "t6-q14",
+     "q": "Đuôi hổ thế nào?",
+     "options": [
+      "Dài và cứng như roi sắt",
+      "Ngắn và mềm",
+      "Xù như đuôi sóc",
+      "Không có đuôi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đặc điểm cái đuôi của hổ.\nCách nghĩ: bài đọc so sánh đuôi hổ với một vật bằng kim loại dùng để quất. Vật đó cứng hay mềm?\nTự kiểm tra: đáp án phải có hình ảnh so sánh trong bài."
+    },
+    {
+     "id": "t6-q15",
+     "q": "Vì sao hổ được gọi là “chúa tể rừng xanh”?",
+     "options": [
+      "Vì hổ hiền lành",
+      "Vì hổ hát hay",
+      "Vì hổ nhỏ bé",
+      "Vì các loài vật khác đều sợ hổ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lí do hổ có tên gọi “chúa tể”.\nCách nghĩ: “chúa tể” là kẻ đứng đầu, cai quản. Hổ hung dữ, săn mồi giỏi thì các con vật khác thấy thế nào?\nTự kiểm tra: lí do phải nói về sức mạnh của hổ."
+    },
+    {
+     "id": "t6-q16",
+     "q": "Chọn từ điền vào chỗ trống: “Trong đêm tối, hổ vẫn có thể … mọi vật.”",
+     "options": [
+      "ăn hết",
+      "nhìn rõ",
+      "nghe hát",
+      "leo lên"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Khả năng của mắt hổ vào ban đêm.\nCách nghĩ: câu nói về “đêm tối” và “mọi vật”. Bộ phận nào làm việc ở đây? Mắt hổ ban đêm thế nào?\nTự kiểm tra: ghép vào câu phải hợp nghĩa."
+    },
+    {
+     "id": "t6-q17",
+     "q": "Tiếng nào có vần ăc?",
+     "options": [
+      "sắt",
+      "chắc",
+      "mắt",
+      "mặt"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ă – c.\nCách nghĩ: các tiếng đều có chữ ă. Con nhìn chữ cuối: c hay t?\nTự kiểm tra: vần ăt kết thúc bằng t."
+    },
+    {
+     "id": "t6-q18",
+     "q": "Tiếng “loài” có vần gì?",
+     "options": [
+      "oi",
+      "oay",
+      "ai",
+      "oai"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Vần của tiếng “loài”.\nCách nghĩ: bỏ âm đầu l và dấu huyền, phần còn lại là vần. Chữ cuối là i hay y?\nTự kiểm tra: đánh vần lại: l – vần – … – huyền – loài."
+    },
+    {
+     "id": "t6-q19",
+     "q": "Điểm nào khác nhau giữa hổ và mèo?",
+     "options": [
+      "Hổ sống trong rừng, mèo sống trong nhà",
+      "Cả hai đều sống trong nhà",
+      "Hổ leo trèo giỏi hơn mèo",
+      "Mèo to hơn hổ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh hổ với mèo.\nCách nghĩ: con nghĩ: con vật nào nuôi trong nhà bắt chuột? Con vật nào sống ở rừng sâu?\nTự kiểm tra: mèo nhỏ bé, leo trèo giỏi."
+    },
+    {
+     "id": "t6-q20",
+     "q": "Bài “Cuộc thi tài năng của rừng xanh”: cuộc thi được tổ chức vào mùa nào?",
+     "options": [
+      "Mùa hè",
+      "Mùa thu",
+      "Mùa xuân",
+      "Mùa đông"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thời gian tổ chức cuộc thi.\nCách nghĩ: con nhớ câu mở đầu bài đọc: cuộc thi được tổ chức vào mùa cây cối đâm chồi, nảy lộc, có Tết.\nTự kiểm tra: mùa đó là mùa đầu tiên trong năm."
+    },
+    {
+     "id": "t6-q21",
+     "q": "Chim yểng biểu diễn tiết mục gì?",
+     "options": [
+      "Khoét tổ",
+      "Múa xòe đuôi",
+      "Bắt chước tiếng nhiều loài vật",
+      "Đu cây"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tài năng của chim yểng.\nCách nghĩ: yểng là loài chim biết “nói”, nghe gì cũng nói lại được. Vậy yểng biểu diễn gì?\nTự kiểm tra: múa xòe đuôi là tài của chim công."
+    },
+    {
+     "id": "t6-q22",
+     "q": "Con vật nào múa xòe đuôi rất đẹp?",
+     "options": [
+      "Chim công",
+      "Voọc xám",
+      "Chim gõ kiến",
+      "Mèo rừng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Con vật biểu diễn múa.\nCách nghĩ: loài chim nào có bộ đuôi to, nhiều màu, xòe ra như cái quạt?\nTự kiểm tra: voọc xám và mèo rừng không có đuôi lông xòe được."
+    },
+    {
+     "id": "t6-q23",
+     "q": "Voọc xám biểu diễn tiết mục gì?",
+     "options": [
+      "Ca hát",
+      "Khoét tổ",
+      "Bắt chước tiếng kêu",
+      "Đu cây điêu luyện"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tài năng của voọc xám.\nCách nghĩ: voọc giống loài khỉ, rất giỏi leo trèo trên cành cao. Voọc làm gì trên cây?\nTự kiểm tra: khoét tổ là tài của gõ kiến."
+    },
+    {
+     "id": "t6-q24",
+     "q": "Kết thúc cuộc thi, những con vật nào được nhận phần thưởng?",
+     "options": [
+      "Chỉ có chim công",
+      "Tất cả các con vật",
+      "Không con nào",
+      "Chỉ có chim yểng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ai nhận thưởng ở cuối cuộc thi.\nCách nghĩ: mỗi con vật có một tài năng riêng, con nào cũng biểu diễn giỏi. Vậy phần thưởng dành cho ai?\nTự kiểm tra: bài đọc khen tài năng của mọi con vật."
+    },
+    {
+     "id": "t6-q25",
+     "q": "Chọn từ điền vào chỗ trống: “Cô bé … miệng cười khi thấy anh đi học về.”",
+     "options": [
+      "niêm yết",
+      "nhoẻn",
+      "trầm trồ",
+      "khoét"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Từ tả nụ cười tươi, hé miệng.\nCách nghĩ: con ghép thử từng từ vào trước “miệng cười”. Từ nào nghe hợp lí?\nTự kiểm tra: “niêm yết” là dán thông báo lên bảng tin."
+    },
+    {
+     "id": "t6-q26",
+     "q": "Tiếng “yểng” (con yểng) có vần gì?",
+     "options": [
+      "iêng",
+      "yên",
+      "uyên",
+      "yêng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Vần của tên chim biết bắt chước tiếng kêu.\nCách nghĩ: tiếng này không có âm đầu, bỏ dấu hỏi đi là còn vần. Quy tắc: khi không có âm đầu, vần “iê” viết bằng chữ gì đứng đầu? (ví dụ: yên vui, yêu thương)\nTự kiểm tra: “bay liệng”, “tiếng gọi” có âm đầu nên viết bằng i."
+    },
+    {
+     "id": "t6-q27",
+     "q": "Tiếng “voọc” có vần gì?",
+     "options": [
+      "ooc",
+      "oc",
+      "ôc",
+      "oong"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vần của tiếng “voọc”.\nCách nghĩ: bỏ âm đầu v và dấu nặng. Đếm xem có mấy chữ o.\nTự kiểm tra: đánh vần lại: v – vần – nặng – voọc, nghe phải đúng."
+    },
+    {
+     "id": "t6-q28",
+     "q": "Bài “Cây liễu dẻo dai”: thân cây liễu có đặc điểm gì?",
+     "options": [
+      "To và cứng",
+      "Rất cao, mọc thẳng",
+      "Không to nhưng dẻo dai",
+      "Có gai nhọn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đặc điểm thân cây liễu.\nDấu hiệu nhận biết: nhìn vào tên bài đọc.\nCách nghĩ: tên bài khen cây liễu thế nào? Mẹ nói thân liễu to hay không to?\nTự kiểm tra: đọc lại tên bài để thấy cây liễu được khen thế nào."
+    },
+    {
+     "id": "t6-q29",
+     "q": "Vì sao cây liễu khó bị gãy khi có gió to?",
+     "options": [
+      "Vì cây không có lá",
+      "Vì cây rất to",
+      "Vì cành mềm, chuyển động theo chiều gió",
+      "Vì cây mọc trong nhà"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lí do liễu không gãy khi gió to.\nCách nghĩ: cành liễu cứng hay mềm? Gió thổi thì cành liễu chống lại hay đung đưa theo gió?\nTự kiểm tra: thân liễu không to, nên lí do không phải “cây rất to”."
+    },
+    {
+     "id": "t6-q30",
+     "q": "Vì sao cây liễu dễ trồng?",
+     "options": [
+      "Vì chỉ cần cắm cành xuống đất là mọc thành cây non",
+      "Vì chỉ trồng được ở bờ sông",
+      "Vì phải tưới nhiều nước",
+      "Vì cần nhiều phân bón"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lí do trồng liễu dễ dàng.\nCách nghĩ: trồng liễu không cần hạt. Mẹ nói chỉ cần lấy cái gì cắm xuống đất?\nTự kiểm tra: “dễ trồng” nghĩa là ít tốn công."
+    },
+    {
+     "id": "t6-q31",
+     "q": "Chọn từ điền vào chỗ trống: “Tập thể dục hằng ngày giúp cơ thể …”",
+     "options": [
+      "lắc lư",
+      "mềm mại",
+      "đẫy đà",
+      "dẻo dai"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lợi ích của việc tập thể dục.\nCách nghĩ: tập thể dục giúp người khỏe, bền, làm việc lâu không mệt. Từ nào trong bài cây liễu có nghĩa đó?\nTự kiểm tra: “lắc lư” là đung đưa qua lại."
+    },
+    {
+     "id": "t6-q32",
+     "q": "Từ nào viết đúng chính tả?",
+     "options": [
+      "rễ dàng",
+      "dễ dàng",
+      "giễ dàng",
+      "dễ ràng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách viết đúng của từ có nghĩa “không khó”.\nDấu hiệu nhận biết: bài tập r hay d.\nCách nghĩ: “rễ” là bộ phận của cây, nghĩa khác. Con đọc to từ có nghĩa “không khó” và chú ý chữ đầu của từng tiếng.\nTự kiểm tra: “rễ cây” mới viết bằng r."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Chủ đề 7. Thế giới trong mắt em (Bài 1–7)",
+   "theory": {
+    "intro": "Chủ đề “Thế giới trong mắt em” có 7 bài: Tia nắng đi đâu; Trong giấc mơ buổi sáng; Ngày mới bắt đầu; Hỏi mẹ; Những cánh cò; Buổi trưa hè; Hoa phượng. Con nhìn thế giới quanh mình qua đôi mắt trẻ thơ, tìm tiếng cùng vần, học vần iêu/iu, uông/uôn, ong/ông, anh/ênh.",
+    "sections": [
+     {
+      "heading": "1. Tia nắng đi đâu (thơ – Thụy Anh)",
+      "content": "Buổi sáng, bé thấy tia nắng ở trong lòng bàn tay, trên bàn học, trên tán cây. Buổi tối, tia nắng đi ngủ ở nhà của nắng. Nhà nắng ở cạnh bác mặt trời.",
+      "examples": [
+       "Từ ngữ: sực nhớ, ngẫm nghĩ.",
+       "Tiếng cùng vần: dậy – thấy; sáng – đang."
+      ]
+     },
+     {
+      "heading": "2. Trong giấc mơ buổi sáng (thơ – Nguyễn Lãm Thắng)",
+      "content": "Trong giấc mơ, bạn nhỏ thấy ông mặt trời mang túi hoa nắng, rải hoa vàng khắp nơi; thấy trên thảo nguyên nhiều loài hoa lạ mang tên các bạn trong lớp; nghe tiếng gà trống gọi dậy đi học bài.",
+      "examples": [
+       "Từ ngữ: thảo nguyên (đồng cỏ rộng), ban mai (sáng sớm).",
+       "Tiếng cùng vần: trời – nơi; tai – bài."
+      ]
+     },
+     {
+      "heading": "3. Ngày mới bắt đầu",
+      "content": "Buổi sáng, tia nắng đánh thức mọi vật. Chim bay ra khỏi tổ và hót, ong đi kiếm mật, đàn gà ra khỏi chuồng đi kiếm mồi. Bé thức dậy, chuẩn bị đến trường. Một ngày mới bắt đầu.",
+      "examples": [
+       "Từ ngữ: tinh mơ, lục tục.",
+       "Vần: iêu (chiếu, hạt tiêu); iu (cái rìu, bé xíu); uông (chuồng, cái chuông); uôn (muộn, bánh cuốn)."
+      ]
+     },
+     {
+      "heading": "4. Hỏi mẹ (thơ)",
+      "content": "Bạn nhỏ ngồi cùng mẹ ngắm trời đêm và hỏi: ai quạt thành gió để mây bay? Ai nhuộm bầu trời xanh? Chú Cuội trên cung trăng chăn trâu một mình có buồn không, để chú phi công bay lên thăm?",
+      "examples": [
+       "Từ ngữ: nhuộm, trăng rằm, Cuội.",
+       "Tiếng cùng vần cuối dòng thơ: không – công; trời – ơi."
+      ]
+     },
+     {
+      "heading": "5. Những cánh cò",
+      "content": "Ngày xưa, quê bé có rất nhiều cò trắng, cò mò tôm, bắt cá ở ao, hồ, đầm. Nay ao, hồ, đầm nhường chỗ cho nhà cao tầng, đường cao tốc, nhà máy khói bụi. Cò không còn chỗ kiếm ăn, lại sợ tiếng ồn nên bay đi. Bé ước được thấy lại những cánh cò.\nBài nhắc con bảo vệ môi trường: tưới cây, bỏ rác vào thùng, không vứt rác xuống sông.",
+      "examples": [
+       "Đàn chim đậu trên những ngọn cây cao vút.",
+       "Chọn vần: cánh đồng, trong suốt, ước mong; cánh chim, con kênh, âm thanh."
+      ]
+     },
+     {
+      "heading": "6. Buổi trưa hè (Huy Cận) và 7. Hoa phượng (Lê Huy Hòa)",
+      "content": "Buổi trưa hè: cảnh trưa hè yên tĩnh, có bò, có bướm; các từ “vắng”, “âm thầm”, “êm ả” cho thấy sự yên tĩnh.\nHoa phượng: hoa phượng đỏ rực, nở thành chùm vào mùa hè. Cây phượng được trồng ở cả dãy phố bạn nhỏ sống. Bạn nhỏ nghĩ chị gió quạt cho cây, mặt trời ủ lửa cho hoa nở.",
+      "examples": [
+       "Tiếng cùng vần (Buổi trưa hè): vắng – nắng; nghe – hè.",
+       "Tiếng cùng vần (Hoa phượng): xanh – chanh; lửa – mưa; cây – mây."
+      ]
+     }
+    ],
+    "memorize": [
+     "Tia nắng đánh thức mọi vật, một ngày mới bắt đầu.",
+     "Nhà nắng ở cạnh bác mặt trời.",
+     "Cò bay đi vì mất chỗ kiếm ăn và sợ tiếng ồn – phải bảo vệ môi trường.",
+     "Hoa phượng đỏ rực, nở vào mùa hè.",
+     "Vần dễ nhầm: iêu/iu (chiếu – rìu), uông/uôn (chuông – cuốn), ong/ông (trong – đồng), anh/ênh (thanh – kênh)."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t7-q1",
+     "q": "Bài thơ “Tia nắng đi đâu”: buổi sáng, bé thấy tia nắng ở đâu?",
+     "options": [
+      "Dưới gầm giường",
+      "Trong lòng bàn tay, trên bàn học, trên tán cây",
+      "Trong tủ lạnh",
+      "Dưới đáy giếng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Những chỗ bé thấy tia nắng buổi sáng.\nCách nghĩ: nắng chiếu qua cửa sổ thì rơi xuống những chỗ sáng sủa nào? Con nhớ lại khổ thơ đầu.\nTự kiểm tra: nắng không chiếu được vào chỗ tối, kín."
+    },
+    {
+     "id": "t7-q2",
+     "q": "Nhà của tia nắng ở đâu?",
+     "options": [
+      "Ở trên núi",
+      "Ở trong rừng",
+      "Ở dưới biển",
+      "Ở cạnh bác mặt trời"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nơi tia nắng về nghỉ vào buổi tối.\nCách nghĩ: tia nắng từ đâu chiếu xuống? Vậy “nhà” của nắng gần ai?\nTự kiểm tra: đáp án phải ở trên bầu trời."
+    },
+    {
+     "id": "t7-q3",
+     "q": "Tiếng nào cùng vần với “sáng”?",
+     "options": [
+      "đang",
+      "sống",
+      "sông",
+      "xanh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tiếng có vần “ang”.\nCách nghĩ: bỏ âm đầu và dấu thanh, so phần vần. Chỉ chọn một tiếng.\nTự kiểm tra: “xanh” có vần anh, “sống” có vần ông."
+    },
+    {
+     "id": "t7-q4",
+     "q": "Bài thơ “Trong giấc mơ buổi sáng”: ông mặt trời làm gì?",
+     "options": [
+      "Ông đi ngủ",
+      "Ông trốn sau mây",
+      "Ông mang túi hoa nắng, rải hoa vàng khắp nơi",
+      "Ông tưới cây"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Việc ông mặt trời làm trong giấc mơ.\nCách nghĩ: mặt trời tỏa nắng vàng khắp nơi. Nhà thơ tả những tia nắng như những bông hoa màu gì?\nTự kiểm tra: trong giấc mơ buổi sáng, mặt trời đang chiếu sáng, không đi ngủ."
+    },
+    {
+     "id": "t7-q5",
+     "q": "Trên thảo nguyên, bạn nhỏ thấy gì?",
+     "options": [
+      "Đàn trâu",
+      "Những ngôi nhà cao",
+      "Nhiều loài hoa lạ mang tên các bạn trong lớp",
+      "Cầu vồng bảy sắc"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thứ bạn nhỏ thấy trên đồng cỏ rộng trong mơ.\nCách nghĩ: các bông hoa trong mơ rất đặc biệt, mỗi bông mang tên một người. Đó là tên của ai?\nTự kiểm tra: đáp án phải là loài hoa."
+    },
+    {
+     "id": "t7-q6",
+     "q": "Trong giấc mơ, ai gọi bạn nhỏ dậy học bài?",
+     "options": [
+      "Chú gà trống",
+      "Cô giáo",
+      "Chú chim sẻ",
+      "Mẹ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tiếng gọi bạn nhỏ thức dậy.\nCách nghĩ: con vật nào sáng nào cũng gáy “ò ó o” đánh thức mọi người?\nTự kiểm tra: tiếng gọi này là tiếng của một con vật."
+    },
+    {
+     "id": "t7-q7",
+     "q": "“Thảo nguyên” là gì?",
+     "options": [
+      "Một khu chợ",
+      "Một dòng sông",
+      "Một ngọn núi",
+      "Đồng cỏ rộng lớn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nghĩa của từ mới “thảo nguyên”.\nCách nghĩ: “thảo” nghĩa là cỏ. Trên thảo nguyên có rất nhiều hoa lạ mọc lên. Vậy đó là vùng đất có gì?\nTự kiểm tra: hoa và cỏ không mọc ở dưới sông hay giữa chợ."
+    },
+    {
+     "id": "t7-q8",
+     "q": "Bài “Ngày mới bắt đầu”: cái gì đánh thức mọi vật vào buổi sáng?",
+     "options": [
+      "Tiếng còi xe",
+      "Tia nắng",
+      "Tiếng chuông",
+      "Cơn mưa"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thứ làm mọi vật thức dậy.\nCách nghĩ: buổi sáng mặt trời mọc, cái gì chiếu vào khắp nơi?\nTự kiểm tra: bài đọc nói về mặt trời và nắng, không nói về mưa."
+    },
+    {
+     "id": "t7-q9",
+     "q": "Sau khi thức giấc, đàn gà làm gì?",
+     "options": [
+      "Bay lên trời",
+      "Ra khỏi chuồng đi kiếm mồi",
+      "Đi kiếm mật",
+      "Ngủ tiếp"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc của đàn gà buổi sáng.\nCách nghĩ: con nhớ: chim làm gì, ong làm gì, gà làm gì. Gà ngủ ở đâu và sáng ra đi tìm gì để ăn?\nTự kiểm tra: kiếm mật là việc của ong."
+    },
+    {
+     "id": "t7-q10",
+     "q": "Sau khi thức dậy, bé làm gì?",
+     "options": [
+      "Bé đi chăn trâu",
+      "Bé ngủ tiếp",
+      "Bé đi câu cá",
+      "Bé chuẩn bị đến trường"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Việc bé làm buổi sáng.\nCách nghĩ: nắng gọi bé thức dậy để đi đâu? Buổi sáng các bạn nhỏ thường làm gì?\nTự kiểm tra: một ngày mới của bé bắt đầu bằng việc đi học."
+    },
+    {
+     "id": "t7-q11",
+     "q": "Chọn từ điền vào chỗ trống: “Mấy chú chim chích chòe đang … trên cành cây.”",
+     "options": [
+      "hót vang",
+      "kiếm mồi dưới đất",
+      "bơi lội",
+      "ngủ say dưới nước"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Việc chim chích chòe làm trên cành.\nCách nghĩ: chim đậu trên cành thì thường làm gì cho vui tai? Chú ý chữ “trên cành cây” ở cuối câu.\nTự kiểm tra: chim không bơi, không ngủ dưới nước."
+    },
+    {
+     "id": "t7-q12",
+     "q": "Tiếng “chuồng” có vần gì?",
+     "options": [
+      "uôn",
+      "ương",
+      "uông",
+      "ông"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Vần của tiếng “chuồng”.\nCách nghĩ: bỏ âm đầu ch và dấu huyền. Phần còn lại có chữ “uô” ở giữa, kết thúc bằng n hay ng?\nTự kiểm tra: đánh vần lại: ch – vần – … – huyền – chuồng."
+    },
+    {
+     "id": "t7-q13",
+     "q": "Tiếng nào có vần iu?",
+     "options": [
+      "chiếu",
+      "tiêu",
+      "rìu",
+      "liễu"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần i – u.\nCách nghĩ: vần iêu có chữ ê ở giữa; vần iu chỉ có hai chữ i và u. Con đánh vần từng tiếng.\nTự kiểm tra: loại những tiếng có chữ ê."
+    },
+    {
+     "id": "t7-q14",
+     "q": "Từ nào có tiếng chứa vần uôn?",
+     "options": [
+      "bánh cuốn",
+      "rau muống",
+      "cái chuông",
+      "chèo xuồng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần u – ô – n.\nCách nghĩ: con nhìn tiếng thứ hai: kết thúc bằng n hay ng?\nTự kiểm tra: vần uông kết thúc bằng ng."
+    },
+    {
+     "id": "t7-q15",
+     "q": "Bài thơ “Hỏi mẹ”: bạn nhỏ ngồi cùng mẹ ngắm gì?",
+     "options": [
+      "Đàn gà",
+      "Dòng sông",
+      "Vườn rau",
+      "Bầu trời đêm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cảnh bạn nhỏ và mẹ cùng ngắm.\nCách nghĩ: bạn nhỏ hỏi mẹ về gió, mây, trăng, chú Cuội. Những thứ đó ở đâu?\nTự kiểm tra: muốn thấy trăng thì phải nhìn vào lúc nào?"
+    },
+    {
+     "id": "t7-q16",
+     "q": "Ai ở trên cung trăng chăn trâu một mình?",
+     "options": [
+      "Chú phi công",
+      "Chú Cuội",
+      "Ông mặt trời",
+      "Bác nông dân"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhân vật sống trên cung trăng.\nCách nghĩ: con nhớ truyện cổ: nhìn lên mặt trăng thấy một người ngồi dưới gốc cây đa. Người đó tên là gì?\nTự kiểm tra: chú phi công là người bay lên thăm, không sống ở đó."
+    },
+    {
+     "id": "t7-q17",
+     "q": "Vì sao chú phi công bay lên thăm Cuội?",
+     "options": [
+      "Vì Cuội mời ăn cỗ",
+      "Vì Cuội chăn trâu một mình nên buồn",
+      "Vì Cuội bị ốm",
+      "Vì chú lạc đường"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lí do chú phi công lên cung trăng.\nCách nghĩ: Cuội ở trên trăng có ai chơi cùng không? Một mình thì cảm thấy thế nào?\nTự kiểm tra: lí do phải xuất phát từ việc Cuội ở một mình."
+    },
+    {
+     "id": "t7-q18",
+     "q": "Câu thơ hỏi “Ai nhuộm bầu trời xanh” – từ “nhuộm” nghĩa là gì?",
+     "options": [
+      "Làm cho sáng",
+      "Làm cho sạch",
+      "Làm cho ấm",
+      "Làm cho có màu"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nghĩa của từ “nhuộm”.\nCách nghĩ: người ta “nhuộm vải”, “nhuộm tóc” để làm gì? Câu thơ nói bầu trời có màu xanh.\nTự kiểm tra: ghép nghĩa con chọn vào câu thơ phải hợp lí."
+    },
+    {
+     "id": "t7-q19",
+     "q": "Tiếng nào cùng vần với “không”?",
+     "options": [
+      "công",
+      "khung",
+      "khăng",
+      "cung"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tiếng có vần “ông” giống “không”.\nCách nghĩ: so phần vần, không so âm đầu. Chỉ chọn một tiếng có nghĩa.\nTự kiểm tra: tiếng có chữ u hoặc ă ở giữa thì không cùng vần."
+    },
+    {
+     "id": "t7-q20",
+     "q": "Bài “Những cánh cò”: ngày xưa, cò đi kiếm ăn ở đâu?",
+     "options": [
+      "Ở trong thành phố",
+      "Ở trong rừng sâu",
+      "Ở các ao, hồ, đầm",
+      "Ở trên núi cao"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nơi cò mò tôm, bắt cá ngày xưa.\nCách nghĩ: tôm, cá sống ở đâu? Cò kiếm ăn ở những chỗ có nước.\nTự kiểm tra: thành phố là nơi cò phải bỏ đi."
+    },
+    {
+     "id": "t7-q21",
+     "q": "Cái gì đã thay thế ao, hồ, đầm ở quê bé?",
+     "options": [
+      "Những cánh đồng lúa",
+      "Những khu rừng",
+      "Nhà cao tầng, đường cao tốc, nhà máy",
+      "Những vườn hoa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thứ được xây lên ở chỗ ao, hồ, đầm cũ.\nCách nghĩ: nơi cò ở bị lấp đi để xây gì? Những thứ đó làm cò không còn chỗ kiếm ăn.\nTự kiểm tra: cánh đồng, rừng, vườn hoa không làm cò sợ hãi."
+    },
+    {
+     "id": "t7-q22",
+     "q": "Vì sao đàn cò bay đi?",
+     "options": [
+      "Vì không còn chỗ kiếm ăn và sợ tiếng ồn",
+      "Vì cò thích đi du lịch",
+      "Vì trời quá lạnh",
+      "Vì bé đuổi cò"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lí do cò rời bỏ quê bé.\nCách nghĩ: ao hồ mất đi thì cò ăn ở đâu? Nhà máy, xe cộ phát ra âm thanh thế nào?\nTự kiểm tra: bé rất yêu cò và mong cò trở về."
+    },
+    {
+     "id": "t7-q23",
+     "q": "Việc nào là việc tốt để bảo vệ môi trường?",
+     "options": [
+      "Vứt rác xuống sông",
+      "Xả rác ở sân trường",
+      "Bẻ cành cây",
+      "Bỏ rác vào thùng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm việc làm tốt cho môi trường.\nCách nghĩ: rác phải được để đúng chỗ nào thì sông, sân trường mới sạch?\nTự kiểm tra: ba việc kia đều làm bẩn hoặc làm hại cây cối."
+    },
+    {
+     "id": "t7-q24",
+     "q": "Điền ong hay ông: “cánh đ…”",
+     "options": [
+      "ong",
+      "ông",
+      "ăng",
+      "ung"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Vần đúng của tiếng chỉ nơi trồng lúa.\nCách nghĩ: con ghép thử từng vần vào sau chữ “đ” rồi thêm dấu huyền, đọc lên xem tiếng nào là nơi bác nông dân cấy lúa.\nTự kiểm tra: “đòng” (đòng đòng) là bông lúa non, không phải nơi cấy lúa."
+    },
+    {
+     "id": "t7-q25",
+     "q": "Điền anh hay ênh: “con k…”",
+     "options": [
+      "anh",
+      "ênh",
+      "ông",
+      "ang"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Vần đúng của tiếng chỉ dòng nước đào để dẫn nước.\nCách nghĩ: con ghép thử từng vần sau chữ k rồi đọc lên: tiếng nào chỉ dòng nước đào để dẫn nước vào ruộng?\nTự kiểm tra: quy tắc c/k giúp con loại vần bắt đầu bằng a."
+    },
+    {
+     "id": "t7-q26",
+     "q": "Chọn từ điền vào chỗ trống: “Đàn chim đậu trên những ngọn cây …”",
+     "options": [
+      "cao tốc",
+      "mịt mù",
+      "lũy tre",
+      "cao vút"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Từ tả ngọn cây rất cao.\nCách nghĩ: con ghép thử: “ngọn cây …”. Từ nào tả độ cao?\nTự kiểm tra: “cao tốc” là đường cho xe chạy nhanh, không tả cây."
+    },
+    {
+     "id": "t7-q27",
+     "q": "Bài thơ “Buổi trưa hè”: con vật nào được nhắc đến?",
+     "options": [
+      "Bò và bướm",
+      "Hổ và voi",
+      "Gà và vịt",
+      "Cò và cá"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Các con vật xuất hiện trong bài thơ.\nCách nghĩ: con nhớ tranh: một con vật lớn nằm dưới bóng cây và một con vật nhỏ bay chập chờn.\nTự kiểm tra: hai con vật đó sống ở đồng quê."
+    },
+    {
+     "id": "t7-q28",
+     "q": "Từ nào cho thấy buổi trưa hè rất yên tĩnh?",
+     "options": [
+      "Ầm ĩ",
+      "Ồn ào",
+      "Êm ả",
+      "Náo nhiệt"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Từ tả sự yên tĩnh.\nCách nghĩ: ba từ chỉ nhiều tiếng động; một từ chỉ sự nhẹ nhàng, lặng lẽ. Đó là từ nào?\nTự kiểm tra: từ con chọn phải hợp với cảnh trưa hè vắng lặng."
+    },
+    {
+     "id": "t7-q29",
+     "q": "Tiếng nào cùng vần với “vắng”?",
+     "options": [
+      "vâng",
+      "vàng",
+      "nắng",
+      "vững"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tiếng có vần “ăng”.\nCách nghĩ: so phần vần, không so âm đầu. Chữ ở giữa là ă, â hay a?\nTự kiểm tra: tiếng cùng âm đầu v chưa chắc cùng vần."
+    },
+    {
+     "id": "t7-q30",
+     "q": "Bài thơ “Hoa phượng”: hoa phượng có màu gì?",
+     "options": [
+      "Đỏ rực",
+      "Tím nhạt",
+      "Xanh lam",
+      "Trắng tinh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Màu của hoa phượng.\nCách nghĩ: bài thơ nói mặt trời ủ lửa cho hoa nở, cây “rừng rực cháy”. Lửa có màu gì?\nTự kiểm tra: màu con chọn phải giống màu của lửa."
+    },
+    {
+     "id": "t7-q31",
+     "q": "Hoa phượng thường nở vào mùa nào?",
+     "options": [
+      "Mùa xuân",
+      "Mùa đông",
+      "Mùa thu",
+      "Mùa hè"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Mùa hoa phượng nở.\nCách nghĩ: hoa phượng nở là lúc học sinh sắp được nghỉ hè. Đó là mùa nào?\nTự kiểm tra: mùa đó trời nắng nóng nhất trong năm."
+    },
+    {
+     "id": "t7-q32",
+     "q": "Theo bạn nhỏ, ai ủ lửa cho cây phượng nở hoa?",
+     "options": [
+      "Chị gió",
+      "Mặt trời",
+      "Bà mẹ",
+      "Cô mây"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Người “ủ lửa” cho hoa phượng.\nCách nghĩ: chị gió làm việc khác (quạt cho cây). Ai trên trời nóng như lửa?\nTự kiểm tra: đáp án phải là vật nóng, chiếu sáng."
+    },
+    {
+     "id": "t7-q33",
+     "q": "Tiếng nào cùng vần với “lửa”?",
+     "options": [
+      "lúa",
+      "mưa",
+      "lời",
+      "lá"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tiếng có vần “ưa”.\nCách nghĩ: so phần vần, không so âm đầu. Chữ ư có râu khác chữ u.\nTự kiểm tra: “lúa” có vần ua."
+    },
+    {
+     "id": "t7-q34",
+     "q": "Câu nào là câu hỏi?",
+     "options": [
+      "Nhà nắng ở cạnh bác mặt trời.",
+      "Hoa phượng đỏ rực.",
+      "Một ngày mới bắt đầu.",
+      "Tia nắng đi đâu?"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm câu dùng để hỏi.\nDấu hiệu nhận biết: câu hỏi có từ để hỏi (ai, gì, đâu, nào, sao...) và kết thúc bằng dấu chấm hỏi.\nCách nghĩ: con đọc từng câu, câu nào cần người khác trả lời?\nTự kiểm tra: câu kể kết thúc bằng dấu chấm."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "title": "Chủ đề 8. Đất nước và con người (Bài 1–6)",
+   "theory": {
+    "intro": "Chủ đề “Đất nước và con người” có 6 bài: Cậu bé thông minh; Lính cứu hỏa; Lớn lên bạn làm gì?; Ruộng bậc thang ở Sa Pa; Nhớ ơn; Du lịch biển Việt Nam. Con biết thêm về người tài, các nghề nghiệp, cảnh đẹp đất nước và lòng biết ơn; ôn vần inh/oan/oăn, oa/uê, ưu/iu, ich/it, ach/êch, anh/ach, ươt/ươp.",
+    "sections": [
+     {
+      "heading": "1. Cậu bé thông minh",
+      "content": "Vinh lấy quả bưởi làm bóng để chơi cùng các bạn. Quả bóng lăn xuống một cái hố hẹp và rất sâu, không thể với tay lấy lên. Vinh rủ bạn đi mượn nón, múc nước đổ đầy hố, quả bóng nổi lên. Các bạn thán phục Vinh.\nCậu bé ấy về sau là Lương Thế Vinh, nhà toán học xuất sắc của nước ta.",
+      "examples": [
+       "Hoa vẽ rất đẹp, cả lớp ai cũng thán phục bạn ấy.",
+       "Vần: inh (thông minh), oan (hân hoan), oăn (băn khoăn)."
+      ]
+     },
+     {
+      "heading": "2. Lính cứu hỏa",
+      "content": "Khi có báo cháy, các chú lính cứu hỏa nhanh chóng mặc quần áo chữa cháy, đi ủng, đeo găng, đội mũ rồi lên xe. Xe màu đỏ chở đầy nước lao tới đám cháy. Các chú dập lửa bằng vòi phun nước, bảo vệ tính mạng và tài sản của người dân.\nCông việc nguy hiểm nhưng các chú luôn sẵn sàng, rất nhanh nhẹn và dũng cảm.",
+      "examples": [
+       "Điền vần: tòa nhà, trí tuệ, khóa cửa; cứu giúp, nặng trĩu, lưu ý."
+      ]
+     },
+     {
+      "heading": "3. Lớn lên bạn làm gì? (thơ – Thái Dương)",
+      "content": "Bạn nhỏ mơ ước: làm thủy thủ lái tàu vượt sóng dữ qua các đại dương; làm đầu bếp làm bánh ngọt thật đẹp, nấu món mì ngon; làm nông dân gieo hạt, trồng lúa.",
+      "examples": [
+       "Vần: at (hạt), ep (đẹp), êp (bếp)."
+      ]
+     },
+     {
+      "heading": "4. Ruộng bậc thang ở Sa Pa",
+      "content": "Mùa lúa chín, ruộng bậc thang ở Sa Pa rực rỡ, trải dài như những bậc thang khổng lồ: “Từng bậc, từng bậc như nối mặt đất với bầu trời.” Cả vùng thơm ngạt ngào hương lúa.\nRuộng bậc thang có từ hàng trăm năm, do bàn tay cần mẫn của người H’mông, Dao, Hà Nhì tạo nên.",
+      "examples": [
+       "Điền vần: tờ lịch, tối mịt; cách xa, túi xách, chênh chếch."
+      ]
+     },
+     {
+      "heading": "5. Nhớ ơn (đồng dao)",
+      "content": "“Ăn quả nhớ kẻ trồng cây”: được hưởng điều gì thì phải biết ơn người làm ra nó. Bài đồng dao nhắc nhớ ơn người cày ruộng, đào ao, vun gốc, mò ốc, chèo đò, mắc dây, trồng cây.\nCon thể hiện lòng biết ơn bằng cách học tập, rèn luyện thật tốt.",
+      "examples": [
+       "Tiếng cùng vần: ao – đào; gốc – ốc; mò – đò; dây – cây."
+      ]
+     },
+     {
+      "heading": "6. Du lịch biển Việt Nam",
+      "content": "Biển nước ta đẹp ở nhiều nơi: Thanh Hóa, Đà Nẵng, Khánh Hòa có những bãi biển nổi tiếng. Đi biển, ta được bơi lội, nô đùa trên sóng, nhặt vỏ sò, xây lâu đài cát.\nỞ Mũi Né có những đồi cát mênh mông; cát bay làm hình dạng đồi cát luôn thay đổi; trượt cát rất thú vị. Biển là món quà kì diệu thiên nhiên ban tặng cho nước ta.",
+      "examples": [
+       "Vần: anh (Thanh, Khánh); ach (khách, quyển sách); ươt (trượt, vượt qua); ươp (quả mướp)."
+      ]
+     }
+    ],
+    "memorize": [
+     "Lương Thế Vinh là nhà toán học xuất sắc của nước ta.",
+     "Có cháy: rời khỏi đám cháy, gọi lính cứu hỏa (số 114).",
+     "Ruộng bậc thang Sa Pa do người H’mông, Dao, Hà Nhì tạo nên.",
+     "“Ăn quả nhớ kẻ trồng cây.”",
+     "Bãi biển nổi tiếng: Thanh Hóa, Đà Nẵng, Khánh Hòa; đồi cát ở Mũi Né.",
+     "Viết đúng: tòa nhà, trí tuệ, cứu giúp, lưu ý, tờ lịch, túi xách, chênh chếch."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t8-q1",
+     "q": "Bài “Cậu bé thông minh”: Vinh lấy gì làm bóng để chơi?",
+     "options": [
+      "Quả dừa",
+      "Quả bưởi",
+      "Cuộn len",
+      "Quả cam"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thứ Vinh dùng làm quả bóng.\nCách nghĩ: ngày xưa chưa có bóng da, trẻ em dùng một loại quả to, tròn trong vườn. Quả đó nổi được trên nước.\nTự kiểm tra: con nhớ lại câu đầu bài đọc."
+    },
+    {
+     "id": "t8-q2",
+     "q": "Quả bóng lăn đi đâu?",
+     "options": [
+      "Xuống ao",
+      "Vào bụi tre",
+      "Lên mái nhà",
+      "Xuống một cái hố hẹp và rất sâu"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nơi quả bóng bị rơi vào.\nCách nghĩ: vì sao không ai với tay lấy được? Chỗ đó phải hẹp và sâu thế nào?\nTự kiểm tra: Vinh phải đổ nước vào chỗ đó, nên chỗ đó lúc đầu không có nước."
+    },
+    {
+     "id": "t8-q3",
+     "q": "Vinh lấy quả bóng lên bằng cách nào?",
+     "options": [
+      "Đổ nước đầy hố cho bóng nổi lên",
+      "Dùng gậy khều",
+      "Trèo xuống hố",
+      "Nhờ người lớn đào hố"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách thông minh của Vinh.\nCách nghĩ: quả bưởi nhẹ, thả vào nước thì nổi hay chìm? Muốn bóng lên tới miệng hố thì phải làm gì với hố?\nTự kiểm tra: Vinh rủ các bạn đi mượn nón để múc nước."
+    },
+    {
+     "id": "t8-q4",
+     "q": "Vì sao các bạn thán phục Vinh?",
+     "options": [
+      "Vì Vinh chạy nhanh",
+      "Vì Vinh có nhiều đồ chơi",
+      "Vì Vinh nghĩ ra cách lấy bóng rất thông minh",
+      "Vì Vinh hát hay"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lí do các bạn khen Vinh.\nCách nghĩ: “thán phục” là rất khâm phục. Vinh đã làm được việc gì mà các bạn không nghĩ ra?\nTự kiểm tra: lí do phải gắn với tên bài đọc."
+    },
+    {
+     "id": "t8-q5",
+     "q": "Lớn lên, cậu bé Vinh trở thành ai?",
+     "options": [
+      "Một đầu bếp",
+      "Một thủy thủ",
+      "Nhà toán học xuất sắc Lương Thế Vinh",
+      "Một lính cứu hỏa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nghề nghiệp của Vinh khi lớn lên.\nCách nghĩ: Vinh rất giỏi suy nghĩ, tính toán. Ô chữ của bài có hàng dọc là tên một môn học – môn đó gắn với Vinh.\nTự kiểm tra: các nghề kia thuộc bài “Lớn lên bạn làm gì?” và “Lính cứu hỏa”."
+    },
+    {
+     "id": "t8-q6",
+     "q": "Chọn từ điền vào chỗ trống: “Chúng tôi rất … vì đội bóng yêu thích đã thua.”",
+     "options": [
+      "nuối tiếc",
+      "thán phục",
+      "hân hoan",
+      "xuất sắc"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cảm xúc khi đội mình thích bị thua.\nCách nghĩ: đội thua thì con thấy vui hay buồn, tiếc? Từ nào chỉ cảm giác tiếc điều đã mất?\nTự kiểm tra: “hân hoan” là rất vui, không hợp."
+    },
+    {
+     "id": "t8-q7",
+     "q": "Từ nào có tiếng chứa vần oăn?",
+     "options": [
+      "hân hoan",
+      "hoàn thành",
+      "bình tĩnh",
+      "băn khoăn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần o – ă – n.\nCách nghĩ: con đánh vần tiếng thứ hai của mỗi từ, để ý chữ giữa là a hay ă.\nTự kiểm tra: vần oan có chữ a, vần oăn có chữ ă."
+    },
+    {
+     "id": "t8-q8",
+     "q": "Bài “Lính cứu hỏa”: trang phục của lính cứu hỏa gồm những gì?",
+     "options": [
+      "Áo dài, nón lá",
+      "Quần áo chữa cháy, ủng, găng, mũ",
+      "Áo phao, kính bơi",
+      "Áo blouse trắng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đồ các chú mặc khi đi chữa cháy.\nCách nghĩ: vào đám cháy rất nóng, các chú cần đồ bảo vệ từ đầu đến chân và tay. Con nhớ từ mới: ủng, găng.\nTự kiểm tra: áo blouse trắng là của bác sĩ."
+    },
+    {
+     "id": "t8-q9",
+     "q": "Lính cứu hỏa dập lửa bằng gì?",
+     "options": [
+      "Bằng quạt",
+      "Bằng vòi phun nước",
+      "Bằng cát trong túi",
+      "Bằng chổi"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Dụng cụ dập lửa.\nCách nghĩ: xe cứu hỏa chở đầy thứ gì? Các chú đưa thứ đó vào đám cháy bằng dụng cụ nào?\nTự kiểm tra: quạt làm lửa cháy to hơn."
+    },
+    {
+     "id": "t8-q10",
+     "q": "Con thấy lính cứu hỏa là người thế nào?",
+     "options": [
+      "Lười biếng",
+      "Chậm chạp",
+      "Nhút nhát",
+      "Nhanh nhẹn và dũng cảm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhận xét về lính cứu hỏa.\nCách nghĩ: có cháy là các chú lên xe ngay, lao vào nơi nguy hiểm. Vậy các chú thế nào?\nTự kiểm tra: lời nhận xét phải là lời khen."
+    },
+    {
+     "id": "t8-q11",
+     "q": "Khi thấy có cháy, con nên làm gì?",
+     "options": [
+      "Rời khỏi đám cháy và báo người lớn, gọi lính cứu hỏa",
+      "Trốn vào gầm giường",
+      "Chạy lại gần xem",
+      "Lấy đồ chơi trước"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách giữ an toàn khi có cháy.\nCách nghĩ: lửa và khói rất nguy hiểm. Việc đầu tiên là phải tránh xa hay lại gần? Sau đó cần gọi ai đến giúp?\nTự kiểm tra: trốn trong nhà đang cháy là rất nguy hiểm."
+    },
+    {
+     "id": "t8-q12",
+     "q": "Điền vần oa hay uê: “trí t…”",
+     "options": [
+      "oa",
+      "ua",
+      "uê",
+      "ê"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Vần đúng của tiếng chỉ sự hiểu biết, thông minh.\nCách nghĩ: con ghép thử từng vần sau chữ t, thêm dấu ngã, rồi đọc to “trí t…”. Tiếng nào nghe đúng?\nTự kiểm tra: “tòa nhà”, “khóa cửa” mới dùng vần oa."
+    },
+    {
+     "id": "t8-q13",
+     "q": "Từ nào viết đúng chính tả?",
+     "options": [
+      "cứu dúp",
+      "cíu giúp",
+      "cứu giúp",
+      "cứu giụp"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách viết đúng của từ chỉ việc giúp người gặp nạn.\nCách nghĩ: tiếng đầu có vần ưu (giống tiếng trong tên bài “Lính … hỏa”). Tiếng sau viết bằng gi hay d?\nTự kiểm tra: kiểm tra cả dấu thanh của tiếng thứ hai."
+    },
+    {
+     "id": "t8-q14",
+     "q": "Bài thơ “Lớn lên bạn làm gì?”: bạn nhỏ muốn làm thủy thủ để làm gì?",
+     "options": [
+      "Để lái tàu vượt sóng dữ qua các đại dương",
+      "Để trồng lúa",
+      "Để nấu mì",
+      "Để chữa bệnh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Ước mơ khi làm thủy thủ.\nCách nghĩ: thủy thủ làm việc ở đâu? Trên biển, thủy thủ điều khiển cái gì?\nTự kiểm tra: nấu mì là việc của đầu bếp."
+    },
+    {
+     "id": "t8-q15",
+     "q": "Bạn nhỏ muốn làm đầu bếp để làm gì?",
+     "options": [
+      "Dập lửa",
+      "Lái tàu",
+      "Gieo hạt",
+      "Làm bánh ngọt thật đẹp, nấu món mì ngon"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ước mơ khi làm đầu bếp.\nCách nghĩ: đầu bếp làm việc trong bếp. Ở đó người ta làm ra món gì?\nTự kiểm tra: đáp án phải là món ăn."
+    },
+    {
+     "id": "t8-q16",
+     "q": "Tiếng “bếp” có vần gì?",
+     "options": [
+      "ep",
+      "êp",
+      "êt",
+      "ip"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Vần của tiếng “bếp”.\nCách nghĩ: bỏ âm đầu b và dấu sắc, xem phần còn lại. Chữ giữa có dấu mũ không?\nTự kiểm tra: chữ cuối của vần là p."
+    },
+    {
+     "id": "t8-q17",
+     "q": "Tiếng nào có vần at?",
+     "options": [
+      "hắt",
+      "hạt",
+      "đẹp",
+      "bếp"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần a – t.\nCách nghĩ: con đánh vần từng tiếng, xem chữ ở giữa là a hay ă, chữ cuối là t hay p.\nTự kiểm tra: “đẹp”, “bếp” kết thúc bằng p; vần at có chữ a, không phải ă."
+    },
+    {
+     "id": "t8-q18",
+     "q": "Bài “Ruộng bậc thang ở Sa Pa”: ruộng bậc thang đẹp rực rỡ vào mùa nào?",
+     "options": [
+      "Mùa mưa bão",
+      "Mùa cấy lúa",
+      "Mùa tuyết rơi",
+      "Mùa lúa chín"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lúc ruộng bậc thang đẹp nhất.\nCách nghĩ: bài đọc nói cả vùng thơm ngạt ngào hương lúa, ruộng rực rỡ màu vàng. Đó là lúc lúa thế nào?\nTự kiểm tra: lúc mới cấy, lúa còn non xanh, chưa có hương thơm."
+    },
+    {
+     "id": "t8-q19",
+     "q": "Ruộng bậc thang đã có từ bao giờ?",
+     "options": [
+      "Từ hàng trăm năm",
+      "Từ năm ngoái",
+      "Từ hôm qua",
+      "Từ tháng trước"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Ruộng bậc thang có từ lúc nào.\nCách nghĩ: làm ra cả một quả đồi ruộng bậc thang phải mất rất, rất lâu. Bài đọc nói bao nhiêu năm?\nTự kiểm tra: đáp án phải chỉ thời gian rất dài."
+    },
+    {
+     "id": "t8-q20",
+     "q": "Ai đã tạo nên ruộng bậc thang ở Sa Pa?",
+     "options": [
+      "Du khách",
+      "Các chú lính cứu hỏa",
+      "Người H’mông, Dao, Hà Nhì",
+      "Các bạn học sinh"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Những người làm ra ruộng bậc thang.\nCách nghĩ: ruộng do bàn tay cần mẫn của người dân sống ở vùng núi Sa Pa tạo nên. Họ là những dân tộc nào?\nTự kiểm tra: du khách chỉ đến ngắm cảnh."
+    },
+    {
+     "id": "t8-q21",
+     "q": "Câu “Từng bậc, từng bậc như nối mặt đất với bầu trời” tả cái gì?",
+     "options": [
+      "Cầu thang trong nhà",
+      "Ngọn núi tuyết",
+      "Ruộng bậc thang",
+      "Con đường làng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Sự vật được tả trong câu.\nCách nghĩ: câu này có trong bài đọc về Sa Pa. Cái gì xếp thành từng bậc từ chân đồi lên tận đỉnh cao?\nTự kiểm tra: đáp án phải là cảnh trong bài đọc."
+    },
+    {
+     "id": "t8-q22",
+     "q": "Điền ich hay it: “tờ l…”",
+     "options": [
+      "ich",
+      "it",
+      "ach",
+      "êch"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vần đúng của tiếng chỉ tờ giấy ghi ngày tháng.\nCách nghĩ: con ghép thử từng vần sau chữ l, thêm dấu nặng, đọc to “tờ l…”. Tiếng nào đúng là tờ ghi ngày tháng treo tường?\nTự kiểm tra: “tối mịt” mới dùng vần it."
+    },
+    {
+     "id": "t8-q23",
+     "q": "Từ nào viết đúng chính tả?",
+     "options": [
+      "túi sách",
+      "túi xếch",
+      "túi xạch",
+      "túi xách"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách viết đúng đồ dùng để đựng đồ, xách đi.\nCách nghĩ: tiếng thứ hai có nghĩa là “cầm treo ở tay”. Con chú ý chữ đầu s hay x, vần và dấu thanh.\nTự kiểm tra: “sách” (viết bằng s) là quyển sách để đọc, nghĩa khác."
+    },
+    {
+     "id": "t8-q24",
+     "q": "Bài “Nhớ ơn”: câu “Ăn quả nhớ kẻ trồng cây” khuyên con điều gì?",
+     "options": [
+      "Phải ăn nhiều quả",
+      "Được hưởng điều gì thì nhớ ơn người làm ra nó",
+      "Không được ăn quả",
+      "Phải trồng nhiều cây"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ý nghĩa câu tục ngữ.\nCách nghĩ: khi ăn quả ngọt, con nghĩ tới ai đã vất vả trồng cây? Nghĩ tới người ấy là thể hiện điều gì?\nTự kiểm tra: câu tục ngữ nói về lòng biết ơn, không chỉ nói chuyện ăn quả."
+    },
+    {
+     "id": "t8-q25",
+     "q": "Bài đồng dao “Nhớ ơn” nhắc nhớ ơn những ai?",
+     "options": [
+      "Chỉ nhớ ơn ông mặt trời",
+      "Người cày ruộng, đào ao, mò ốc, chèo đò…",
+      "Chỉ nhớ ơn các con vật",
+      "Không nhớ ơn ai"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Những người được nhắc trong bài đồng dao.\nCách nghĩ: bát cơm, con ốc, chuyến đò… do ai làm ra? Bài đồng dao kể tên công việc của họ.\nTự kiểm tra: đáp án phải là những người lao động."
+    },
+    {
+     "id": "t8-q26",
+     "q": "Tiếng nào cùng vần với “mò”?",
+     "options": [
+      "mồ",
+      "mía",
+      "mờ",
+      "đò"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tiếng có vần “o”.\nCách nghĩ: so phần vần, không so âm đầu. Chữ o khác ô và ơ.\nTự kiểm tra: “mồ”, “mờ” cùng âm đầu nhưng khác vần."
+    },
+    {
+     "id": "t8-q27",
+     "q": "Con cần làm gì để thể hiện lòng biết ơn bố mẹ, thầy cô?",
+     "options": [
+      "Học tập, rèn luyện thật tốt, ngoan ngoãn",
+      "Đòi mua nhiều đồ chơi",
+      "Hay cãi lời",
+      "Bỏ học đi chơi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Việc làm thể hiện lòng biết ơn.\nCách nghĩ: điều gì làm bố mẹ, thầy cô vui lòng nhất?\nTự kiểm tra: ba việc còn lại làm người lớn buồn."
+    },
+    {
+     "id": "t8-q28",
+     "q": "Bài “Du lịch biển Việt Nam”: những bãi biển nổi tiếng ở đâu?",
+     "options": [
+      "Hà Giang, Cao Bằng, Lào Cai",
+      "Sa Pa, Đà Lạt",
+      "Thanh Hóa, Đà Nẵng, Khánh Hòa",
+      "Hà Nội, Bắc Ninh"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Những nơi có bãi biển nổi tiếng trong bài đọc.\nCách nghĩ: bãi biển phải ở các tỉnh giáp biển. Con nhớ lại ba tên tỉnh, thành phố trong bài.\nTự kiểm tra: Sa Pa, Hà Giang là vùng núi, không có biển."
+    },
+    {
+     "id": "t8-q29",
+     "q": "Khi đi biển, ta có thể làm gì?",
+     "options": [
+      "Trượt tuyết",
+      "Hái chè",
+      "Bơi lội, nhặt vỏ sò, xây lâu đài cát",
+      "Cấy lúa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Các hoạt động vui chơi ở biển.\nCách nghĩ: ở biển có sóng, có cát, có vỏ sò. Con chơi được những trò gì với những thứ đó?\nTự kiểm tra: nước ta không có tuyết ở biển."
+    },
+    {
+     "id": "t8-q30",
+     "q": "Vì sao hình dạng đồi cát ở Mũi Né luôn thay đổi?",
+     "options": [
+      "Vì cát bay",
+      "Vì có người xúc cát đi",
+      "Vì trời mưa",
+      "Vì có sóng biển"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lí do đồi cát đổi hình dạng.\nCách nghĩ: cát rất nhẹ, khi gió thổi thì cát làm sao?\nTự kiểm tra: lí do phải liên quan đến gió và cát."
+    },
+    {
+     "id": "t8-q31",
+     "q": "Tiếng “trượt” có vần gì?",
+     "options": [
+      "ưt",
+      "ươc",
+      "ướt",
+      "ươt"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Vần của tiếng “trượt” (trượt cát).\nCách nghĩ: bỏ âm đầu tr và dấu nặng, con đọc phần còn lại. Chữ cuối là t hay c?\nTự kiểm tra: khi tách vần, ta không giữ dấu thanh."
+    },
+    {
+     "id": "t8-q32",
+     "q": "Từ nào có tiếng chứa vần ach?",
+     "options": [
+      "bức tranh",
+      "quyển sách",
+      "màu xanh",
+      "cái bánh"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần a – ch.\nCách nghĩ: con xem chữ cuối của tiếng thứ hai: nh hay ch?\nTự kiểm tra: vần anh kết thúc bằng nh."
+    },
+    {
+     "id": "t8-q33",
+     "q": "Câu nào viết đúng?",
+     "options": [
+      "biển nước ta rất đẹp.",
+      "Biển nước ta rất đẹp.",
+      "Biển nước ta rất đẹp",
+      "biển nước ta rất đẹp"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Câu viết đúng quy tắc.\nCách nghĩ: chữ đầu câu phải viết thế nào? Cuối câu kể phải có dấu gì?\nTự kiểm tra: câu đúng phải đủ cả hai điều: đầu câu và cuối câu."
+    }
+   ]
+  }
+ ]
+}

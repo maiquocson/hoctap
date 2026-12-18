@@ -1,0 +1,4346 @@
+{
+ "title": "Tiếng Việt lớp 1 – Học kỳ 1",
+ "lessons": [
+  {
+   "id": "t1",
+   "title": "Bài 1–5. Làm quen chữ a, b, c, e, ê; dấu huyền, dấu sắc",
+   "theory": {
+    "intro": "Bài 1–5 sách Tiếng Việt 1 (tập một): con làm quen với chữ a, b, c, e, ê và hai dấu thanh: dấu huyền ( ` ), dấu sắc ( ´ ). Con tập ghép âm thành tiếng như ba, bà, cá, bé, bế.",
+    "sections": [
+     {
+      "heading": "1. Chữ a (Bài 1)",
+      "content": "Chữ a có chữ thường a và chữ hoa A.\nTranh trong sách: Nam và Hà ca hát.\nCon đọc to, rõ: a.",
+      "examples": [
+       "Tiếng ca, hát đều có âm a.",
+       "Chữ hoa A dùng để viết đầu câu, viết tên riêng."
+      ]
+     },
+     {
+      "heading": "2. Chữ b và dấu huyền (Bài 2)",
+      "content": "Âm b ghép với a thành tiếng ba.\nThêm dấu huyền ( ` ) lên trên a thành tiếng bà.\nĐánh vần: bờ – a – ba; bờ – a – ba – huyền – bà.\nTranh trong sách: Bà cho bé búp bê.",
+      "examples": [
+       "ba → thêm dấu huyền → bà",
+       "Dấu huyền là nét xiên trái, đặt trên âm a."
+      ]
+     },
+     {
+      "heading": "3. Chữ c và dấu sắc (Bài 3)",
+      "content": "Âm c ghép với a thành tiếng ca.\nThêm dấu sắc ( ´ ) thành tiếng cá.\nĐánh vần: cờ – a – ca – sắc – cá.\nTranh trong sách: Nam và bố đi câu cá.",
+      "examples": [
+       "ca → thêm dấu sắc → cá",
+       "Dấu sắc là nét xiên phải."
+      ]
+     },
+     {
+      "heading": "4. Chữ e, ê (Bài 4)",
+      "content": "Chữ e và chữ ê giống nhau, nhưng ê có thêm cái mũ ở trên đầu.\nGhép: b + e → be; b + ê → bê; thêm dấu: bé, bè, bế, bề.\nTranh trong sách: Bé kể mẹ nghe về bạn bè.",
+      "examples": [
+       "bé (dấu sắc) – bè (dấu huyền)",
+       "bê (con bê) – bế (bế em)"
+      ]
+     },
+     {
+      "heading": "5. Ôn tập và kể chuyện (Bài 5)",
+      "content": "Ôn lại: a, b, c, e, ê, dấu huyền, dấu sắc.\nĐọc các từ: ba bà, be bé, cá bé, bè cá, bế bé.\nĐọc câu: Bà bế bé.\nKể chuyện: Búp bê và dế mèn – câu chuyện nhắc con chăm chỉ làm việc nhà.",
+      "examples": [
+       "bè cá: bè + cá",
+       "Bà bế bé: câu có 3 tiếng."
+      ]
+     }
+    ],
+    "memorize": [
+     "Chữ đã học: a, b, c, e, ê.",
+     "Dấu huyền ( ` ) nghiêng sang trái: ba → bà.",
+     "Dấu sắc ( ´ ) nghiêng sang phải: ca → cá.",
+     "Chữ ê có mũ, chữ e không có mũ.",
+     "Đánh vần: âm đầu – âm sau – (dấu thanh) → tiếng.",
+     "Câu trong sách: Bà bế bé."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t1-q1",
+     "q": "Chữ hoa của chữ a là chữ nào?",
+     "options": [
+      "A",
+      "Ă",
+      "Â",
+      "E"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm chữ hoa (chữ to) của chữ a.\nDấu hiệu nhận biết: chữ hoa và chữ thường có cùng tên gọi.\nCách nghĩ: con nhìn chữ nào không có dấu gì ở trên đầu, đọc lên cũng là \"a\".\nTự kiểm tra: chữ có mũ hoặc có dấu móc trên đầu là chữ khác."
+    },
+    {
+     "id": "t1-q2",
+     "q": "Tiếng \"ca\" có âm nào ở sau âm c?",
+     "options": [
+      "e",
+      "ê",
+      "b",
+      "a"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm âm đứng sau âm c trong tiếng ca.\nDấu hiệu nhận biết: tiếng gồm âm đầu và âm đứng sau.\nCách nghĩ: con đánh vần chậm: cờ – ... – ca. Âm con vừa đọc ở giữa là âm gì?\nTự kiểm tra: ghép lại c với âm con chọn, phải đọc được tiếng ca."
+    },
+    {
+     "id": "t1-q3",
+     "q": "b ghép với a, thêm dấu huyền thì được tiếng nào?",
+     "options": [
+      "ba",
+      "bá",
+      "bà",
+      "bé"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ghép âm b với âm a rồi thêm dấu huyền.\nDấu hiệu nhận biết: dấu huyền là nét nghiêng sang trái ( ` ).\nCách nghĩ: con đánh vần: bờ – a – ba – huyền – ...\nTự kiểm tra: tiếng không có dấu hay có dấu sắc đều không đúng yêu cầu."
+    },
+    {
+     "id": "t1-q4",
+     "q": "c ghép với a, thêm dấu sắc thì được tiếng nào?",
+     "options": [
+      "ca",
+      "cá",
+      "cà",
+      "bá"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ghép c với a rồi thêm dấu sắc.\nDấu hiệu nhận biết: dấu sắc là nét nghiêng sang phải ( ´ ).\nCách nghĩ: con đánh vần: cờ – a – ca – sắc – ...\nTự kiểm tra: âm đầu phải là c, không phải b."
+    },
+    {
+     "id": "t1-q5",
+     "q": "🐟 là con gì?",
+     "options": [
+      "ca",
+      "cá",
+      "bà",
+      "cà"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Gọi tên con vật trong hình.\nDấu hiệu nhận biết: con vật này sống dưới nước, có vây, có đuôi.\nCách nghĩ: con nói tên con vật, nghe xem tiếng đó có dấu thanh gì: huyền, sắc hay không dấu?\nTự kiểm tra: đọc to tiếng con chọn, phải đúng tên con vật bơi dưới nước."
+    },
+    {
+     "id": "t1-q6",
+     "q": "Tiếng nào có dấu huyền?",
+     "options": [
+      "bè",
+      "bé",
+      "be",
+      "bế"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm tiếng có dấu huyền.\nDấu hiệu nhận biết: dấu huyền là nét nghiêng trái ( ` ) đặt trên chữ.\nCách nghĩ: con nhìn kĩ dấu trên đầu mỗi tiếng: nghiêng trái hay nghiêng phải?\nTự kiểm tra: tiếng không có dấu ở trên thì không phải."
+    },
+    {
+     "id": "t1-q7",
+     "q": "Tiếng nào có dấu sắc?",
+     "options": [
+      "cà",
+      "ca",
+      "bà",
+      "cá"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm tiếng có dấu sắc.\nDấu hiệu nhận biết: dấu sắc nghiêng sang phải ( ´ ).\nCách nghĩ: con nhìn kĩ dấu trên đầu chữ a của từng tiếng.\nTự kiểm tra: dấu nghiêng trái là dấu huyền, không phải dấu sắc."
+    },
+    {
+     "id": "t1-q8",
+     "q": "Chữ nào có \"mũ\" ở trên đầu?",
+     "options": [
+      "e",
+      "a",
+      "ê",
+      "c"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm chữ có cái mũ ( ^ ) ở trên.\nDấu hiệu nhận biết: chữ e và chữ ê giống nhau, chỉ khác cái mũ.\nCách nghĩ: con nhìn từng chữ, chữ nào đội mũ?\nTự kiểm tra: chữ đội mũ đọc khác với chữ e."
+    },
+    {
+     "id": "t1-q9",
+     "q": "Trong câu \"Bà bế bé\", tiếng nào có chữ ê?",
+     "options": [
+      "bà",
+      "bé",
+      "bế",
+      "Bà"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tiếng có chữ ê (chữ e đội mũ).\nDấu hiệu nhận biết: chữ ê có mũ ở trên, chữ e thì không.\nCách nghĩ: con đọc từng tiếng trong câu, nhìn chữ nào có cái mũ và thêm dấu sắc.\nTự kiểm tra: tiếng có chữ a hoặc chữ e không mũ thì loại."
+    },
+    {
+     "id": "t1-q10",
+     "q": "Câu \"Bà bế bé\" có mấy tiếng?",
+     "options": [
+      "2 tiếng",
+      "3 tiếng",
+      "4 tiếng",
+      "1 tiếng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đếm số tiếng trong câu.\nDấu hiệu nhận biết: mỗi lần con mở miệng đọc là một tiếng.\nCách nghĩ: con vừa đọc chậm vừa giơ ngón tay đếm từng tiếng.\nTự kiểm tra: đếm lại một lần nữa, chỉ tay vào từng chữ."
+    },
+    {
+     "id": "t1-q11",
+     "q": "Tranh Bài 1 trong sách: Nam và Hà đang làm gì?",
+     "options": [
+      "ca hát",
+      "câu cá",
+      "đá bóng",
+      "vẽ tranh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 1 (chữ a).\nDấu hiệu nhận biết: bài học chữ a, nên câu dưới tranh có nhiều tiếng chứa âm a.\nCách nghĩ: hoạt động nào có hai tiếng đều chứa âm a?\nTự kiểm tra: câu cá là tranh của bài chữ c."
+    },
+    {
+     "id": "t1-q12",
+     "q": "Tranh Bài 3 (chữ c): Nam và bố đi đâu?",
+     "options": [
+      "đi chợ",
+      "đi học",
+      "đi bơi",
+      "đi câu cá"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 3, bài học chữ c.\nDấu hiệu nhận biết: bài học chữ c nên câu có nhiều tiếng bắt đầu bằng c.\nCách nghĩ: con tìm việc làm có tiếng bắt đầu bằng chữ c.\nTự kiểm tra: đọc lại câu, đếm xem có mấy chữ c."
+    },
+    {
+     "id": "t1-q13",
+     "q": "Tranh Bài 2 (chữ b): Bà cho bé cái gì?",
+     "options": [
+      "quả cam",
+      "cái bánh",
+      "quyển vở",
+      "búp bê"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 2: \"Bà cho bé ...\".\nDấu hiệu nhận biết: bài học chữ b, nên đồ vật cũng bắt đầu bằng chữ b.\nCách nghĩ: đồ chơi nào có hai tiếng đều bắt đầu bằng b?\nTự kiểm tra: đọc lại cả câu, nghe xem có nhiều âm b không."
+    },
+    {
+     "id": "t1-q14",
+     "q": "Điền dấu cho đúng: con b… (con bò con, ăn cỏ) 🐄",
+     "options": [
+      "be",
+      "bé",
+      "bê",
+      "bè"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Viết đúng tên con vật là con bò con.\nDấu hiệu nhận biết: chú ý cả chữ e hay ê và dấu thanh của tiếng.\nCách nghĩ: con đọc tên con vật, nghe giọng đọc đều (không lên, không xuống).\nTự kiểm tra: đọc to tiếng con chọn, phải đúng tên con bò con."
+    },
+    {
+     "id": "t1-q15",
+     "q": "Từ nào chỉ cái bè thả cá?",
+     "options": [
+      "bé cá",
+      "bè cá",
+      "be cá",
+      "bê cá"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm từ chỉ chỗ nuôi cá trên sông.\nDấu hiệu nhận biết: \"bè\" có dấu huyền, \"bé\" có dấu sắc – hai tiếng nghĩa khác nhau.\nCách nghĩ: con đọc từng từ, từ nào nói về nơi nuôi cá?\nTự kiểm tra: \"bé\" là nhỏ, \"bê\" là con bê – không phải chỗ nuôi cá."
+    },
+    {
+     "id": "t1-q16",
+     "q": "Tiếng \"bé\" có âm đầu là gì?",
+     "options": [
+      "b",
+      "e",
+      "c",
+      "a"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm âm đứng đầu tiếng bé.\nDấu hiệu nhận biết: âm đầu là âm con đọc đầu tiên khi đánh vần.\nCách nghĩ: con đánh vần: ... – e – be – sắc – bé. Âm đầu tiên là gì?\nTự kiểm tra: âm đầu đứng trước, âm e đứng sau."
+    },
+    {
+     "id": "t1-q17",
+     "q": "Tiếng nào bắt đầu bằng chữ c?",
+     "options": [
+      "cá",
+      "bà",
+      "bé",
+      "a"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm tiếng có chữ c đứng đầu.\nDấu hiệu nhận biết: nhìn chữ cái đầu tiên của mỗi tiếng.\nCách nghĩ: con chỉ tay vào chữ đầu của từng tiếng và đọc tên chữ đó.\nTự kiểm tra: chữ b khác chữ c ở cái nét thẳng đứng."
+    },
+    {
+     "id": "t1-q18",
+     "q": "Tiếng nào KHÔNG có dấu thanh?",
+     "options": [
+      "cá",
+      "bà",
+      "bé",
+      "ca"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm tiếng không có dấu huyền, không có dấu sắc.\nDấu hiệu nhận biết: tiếng không dấu đọc giọng đều, trên đầu chữ không có nét nhỏ nào.\nCách nghĩ: con nhìn trên đầu mỗi tiếng xem có dấu không.\nTự kiểm tra: đọc to, tiếng không dấu đọc bằng phẳng."
+    },
+    {
+     "id": "t1-q19",
+     "q": "\"ba\" thêm dấu sắc thành tiếng nào?",
+     "options": [
+      "bà",
+      "be",
+      "bá",
+      "cá"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thêm dấu sắc vào tiếng ba.\nDấu hiệu nhận biết: dấu sắc nghiêng phải, đặt trên chữ a.\nCách nghĩ: con đánh vần: bờ – a – ba – sắc – ...\nTự kiểm tra: âm đầu vẫn là b, chỉ thêm dấu."
+    },
+    {
+     "id": "t1-q20",
+     "q": "Ghép b với ê, thêm dấu sắc thì được tiếng nào?",
+     "options": [
+      "bé",
+      "bế",
+      "bê",
+      "bề"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ghép b + ê rồi thêm dấu sắc.\nDấu hiệu nhận biết: chữ ê có mũ; dấu sắc nghiêng phải.\nCách nghĩ: con đánh vần: bờ – ê – bê – sắc – ...\nTự kiểm tra: tiếng con chọn phải có cả mũ lẫn dấu sắc."
+    },
+    {
+     "id": "t1-q21",
+     "q": "Từ nào có hai tiếng giống nhau âm đầu b?",
+     "options": [
+      "cá bé",
+      "ba bà",
+      "bè cá",
+      "bế cá"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm từ mà cả hai tiếng đều bắt đầu bằng b.\nDấu hiệu nhận biết: nhìn chữ đầu của tiếng thứ nhất và tiếng thứ hai.\nCách nghĩ: con kiểm tra từng từ: tiếng đầu bắt đầu bằng gì? tiếng sau bắt đầu bằng gì?\nTự kiểm tra: từ nào có chữ c là chưa đúng."
+    },
+    {
+     "id": "t1-q22",
+     "q": "\"cá bé\" là gì?",
+     "options": [
+      "con cá nhỏ",
+      "con cá to",
+      "bà bế cá",
+      "cái bè cá"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hiểu nghĩa của từ cá bé.\nDấu hiệu nhận biết: \"bé\" có dấu sắc nghĩa là nhỏ.\nCách nghĩ: \"bé\" đứng sau \"cá\" để nói con cá như thế nào?\nTự kiểm tra: \"bè\" (dấu huyền) và \"bế\" là những tiếng khác, nghĩa khác."
+    },
+    {
+     "id": "t1-q23",
+     "q": "Câu chuyện ở Bài 5 tên là gì?",
+     "options": [
+      "Thỏ và rùa",
+      "Con quạ thông minh",
+      "Kiến và dế mèn",
+      "Búp bê và dế mèn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhớ tên câu chuyện kể ở Bài 5.\nDấu hiệu nhận biết: Bài 5 vừa học chữ b, nên tên truyện có đồ chơi bắt đầu bằng b.\nCách nghĩ: con nhớ lại hai nhân vật: một đồ chơi và một con vật nhỏ.\nTự kiểm tra: truyện có con quạ hay con kiến được kể ở các bài sau."
+    },
+    {
+     "id": "t1-q24",
+     "q": "Câu chuyện \"Búp bê và dế mèn\" nhắc con điều gì?",
+     "options": [
+      "đi học đúng giờ",
+      "không ăn kẹo",
+      "chăm chỉ làm việc nhà",
+      "đi bộ bên phải"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Bài học rút ra từ câu chuyện Bài 5.\nDấu hiệu nhận biết: con nhớ lại búp bê đã làm những việc gì trong truyện.\nCách nghĩ: con có thể học theo búp bê điều gì khi ở nhà?\nTự kiểm tra: bài học phải liên quan đến việc búp bê làm trong truyện."
+    },
+    {
+     "id": "t1-q25",
+     "q": "Chọn tiếng đúng với hình: 👵",
+     "options": [
+      "ba",
+      "bá",
+      "bà",
+      "bé"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Gọi tên người trong hình (người già, tóc bạc).\nDấu hiệu nhận biết: tiếng này có âm b, âm a và một dấu thanh.\nCách nghĩ: con gọi người sinh ra bố hoặc mẹ con là gì? Nghe giọng đọc đi xuống hay đi lên?\nTự kiểm tra: giọng đi xuống là dấu huyền, giọng đi lên là dấu sắc."
+    },
+    {
+     "id": "t1-q26",
+     "q": "Tiếng \"bè\" và tiếng \"bé\" khác nhau ở đâu?",
+     "options": [
+      "âm đầu",
+      "dấu thanh",
+      "chữ e",
+      "số chữ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm chỗ khác nhau giữa hai tiếng.\nDấu hiệu nhận biết: cả hai tiếng đều có chữ b và chữ e.\nCách nghĩ: con nhìn trên đầu chữ e của mỗi tiếng: nét nghiêng về bên nào?\nTự kiểm tra: phần giống nhau thì không phải là chỗ khác nhau."
+    },
+    {
+     "id": "t1-q27",
+     "q": "Tiếng \"cà\" có dấu gì?",
+     "options": [
+      "dấu huyền",
+      "dấu sắc",
+      "không có dấu",
+      "dấu mũ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Gọi tên dấu thanh trong tiếng cà.\nDấu hiệu nhận biết: nhìn nét nhỏ trên đầu chữ a.\nCách nghĩ: nét đó nghiêng sang trái hay sang phải? Nghiêng trái là dấu gì con đã học?\nTự kiểm tra: mũ không phải dấu thanh, mũ là một phần của chữ."
+    },
+    {
+     "id": "t1-q28",
+     "q": "Bài 4 có câu: \"Bé kể mẹ nghe về …\"",
+     "options": [
+      "bà",
+      "cá",
+      "búp bê",
+      "bạn bè"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 4 (chữ e, ê).\nDấu hiệu nhận biết: bài học chữ e, ê nên câu có tiếng chứa e/ê.\nCách nghĩ: bé ở trường về, bé kể mẹ nghe về ai ở lớp?\nTự kiểm tra: đọc lại cả câu xem có hợp nghĩa không."
+    },
+    {
+     "id": "t1-q29",
+     "q": "Từ nào viết đúng?",
+     "options": [
+      "bê bé",
+      "bế be",
+      "be bế",
+      "bế bé"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm từ chỉ việc bà ôm em bé lên tay.\nDấu hiệu nhận biết: hai tiếng đều có dấu sắc.\nCách nghĩ: con đọc từng từ, chú ý dấu của cả hai tiếng.\nTự kiểm tra: tiếng thiếu dấu đọc lên nghe sai nghĩa."
+    },
+    {
+     "id": "t1-q30",
+     "q": "Chữ nào KHÔNG phải chữ đã học ở Bài 1–4?",
+     "options": [
+      "a",
+      "b",
+      "d",
+      "c"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm chữ con chưa học trong Bài 1–4.\nDấu hiệu nhận biết: Bài 1–4 học: a; b; c; e, ê.\nCách nghĩ: con đọc từng chữ và nhớ xem đã học ở bài nào.\nTự kiểm tra: chữ nào không nằm trong danh sách bài 1–4 thì đó là chữ mới."
+    },
+    {
+     "id": "t1-q31",
+     "q": "Ghép âm: c + a + dấu huyền = ?",
+     "options": [
+      "cá",
+      "cà",
+      "ca",
+      "bà"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ghép c với a rồi thêm dấu huyền.\nDấu hiệu nhận biết: dấu huyền nghiêng trái, đọc giọng đi xuống.\nCách nghĩ: cờ – a – ca – huyền – ...\nTự kiểm tra: âm đầu phải là c."
+    },
+    {
+     "id": "t1-q32",
+     "q": "Tiếng \"bê\" có mấy âm?",
+     "options": [
+      "2 âm",
+      "1 âm",
+      "3 âm",
+      "4 âm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm số âm trong tiếng bê.\nDấu hiệu nhận biết: khi đánh vần, mỗi âm đọc riêng một lần.\nCách nghĩ: con đánh vần: bờ – ê – bê. Con đã đọc riêng mấy âm trước khi ghép?\nTự kiểm tra: không đếm tiếng cuối cùng (bê) vì đó là tiếng đã ghép."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Bài 6–10. Chữ o, ô, ơ, d, đ; dấu hỏi, dấu nặng, dấu ngã",
+   "theory": {
+    "intro": "Bài 6–10 sách Tiếng Việt 1 (tập một): con học chữ o, ô, ơ, d, đ và ba dấu thanh: dấu hỏi ( ̉ ), dấu nặng ( . ), dấu ngã ( ~ ). Cuối tuần con ôn tập và nghe kể chuyện \"Đàn kiến con ngoan ngoãn\".",
+    "sections": [
+     {
+      "heading": "1. Chữ o và dấu hỏi (Bài 6)",
+      "content": "Chữ o tròn như quả trứng.\nGhép: b + o → bo; thêm dấu huyền → bò; c + o → co, cò, có.\nDấu hỏi giống cái móc câu, đặt trên chữ: co → cỏ.\nĐọc câu trong sách: Bê có cỏ.",
+      "examples": [
+       "cỏ: cờ – o – co – hỏi – cỏ",
+       "bò, cò, cỏ, bỏ, bó, có"
+      ]
+     },
+     {
+      "heading": "2. Chữ ô và dấu nặng (Bài 7)",
+      "content": "Chữ ô là chữ o đội mũ.\nDấu nặng là một chấm nhỏ đặt ở DƯỚI chữ: bô → bộ.\nTranh trong sách: Bố và Hà đi bộ trên hè phố.",
+      "examples": [
+       "bố (dấu sắc) – bộ (dấu nặng)",
+       "cô, cổ, cộ"
+      ]
+     },
+     {
+      "heading": "3. Chữ d, đ (Bài 8)",
+      "content": "Chữ d và chữ đ gần giống nhau, chữ đ có thêm một nét gạch ngang.\nd đọc là \"dờ\", đ đọc là \"đờ\".\nTranh trong sách: Dưới gốc đa, các bạn chơi dung dăng dung dẻ.",
+      "examples": [
+       "đa đa, đá dế, ô đỏ",
+       "dê, dễ, đò, đổ"
+      ]
+     },
+     {
+      "heading": "4. Chữ ơ và dấu ngã (Bài 9)",
+      "content": "Chữ ơ là chữ o có thêm cái râu bên phải.\nDấu ngã giống làn sóng nhỏ ( ~ ) đặt trên chữ: đo → đỗ, dơ → dỡ.\nTranh trong sách: Tàu dỡ hàng ở cảng.",
+      "examples": [
+       "cờ, bờ, đỡ",
+       "đỗ đỏ: tiếng đỗ có dấu ngã"
+      ]
+     },
+     {
+      "heading": "5. Ôn tập và kể chuyện (Bài 10)",
+      "content": "Đọc từ: cá cờ, bó cỏ, cờ đỏ, dỗ bé, bờ đê, đỡ bà, đỗ đỏ.\nĐọc câu: Bờ đê có dế. Bà có đỗ đỏ.\nKể chuyện: Đàn kiến con ngoan ngoãn – nhắc con biết quan tâm, giúp đỡ người khác.",
+      "examples": [
+       "bờ đê: tiếng bờ có chữ ơ, tiếng đê có chữ ê",
+       "đỡ bà: tiếng đỡ có dấu ngã"
+      ]
+     }
+    ],
+    "memorize": [
+     "o tròn; ô đội mũ; ơ có râu.",
+     "d không có gạch ngang; đ có gạch ngang.",
+     "Dấu hỏi giống móc câu: co → cỏ.",
+     "Dấu nặng là dấu chấm, đặt dưới chữ: bô → bộ.",
+     "Dấu ngã giống làn sóng: đô → đỗ.",
+     "Đã học 5 dấu thanh: huyền, sắc, hỏi, ngã, nặng."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t2-q1",
+     "q": "Chữ nào có \"râu\" ở bên phải?",
+     "options": [
+      "ơ",
+      "o",
+      "ô",
+      "a"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm chữ o có thêm cái râu nhỏ.\nDấu hiệu nhận biết: o, ô, ơ giống nhau ở vòng tròn, khác nhau ở phần thêm vào.\nCách nghĩ: chữ nào đội mũ? chữ nào có râu? chữ nào không có gì?\nTự kiểm tra: chữ đội mũ đọc là \"ô\", không phải chữ có râu."
+    },
+    {
+     "id": "t2-q2",
+     "q": "Chữ nào đội mũ?",
+     "options": [
+      "o",
+      "ơ",
+      "d",
+      "ô"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm chữ o có cái mũ ( ^ ) trên đầu.\nDấu hiệu nhận biết: o, ô, ơ cùng là vòng tròn.\nCách nghĩ: con nhìn phía trên mỗi chữ, chữ nào có cái mũ nhọn?\nTự kiểm tra: cái râu nằm bên phải, không nằm trên đầu."
+    },
+    {
+     "id": "t2-q3",
+     "q": "Chữ đ khác chữ d ở chỗ nào?",
+     "options": [
+      "có cái mũ",
+      "có cái râu",
+      "có nét gạch ngang",
+      "có dấu chấm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? So sánh chữ d và chữ đ.\nDấu hiệu nhận biết: hai chữ có cùng vòng tròn và nét thẳng đứng.\nCách nghĩ: con nhìn vào nét thẳng của chữ đ, có gì cắt ngang qua không?\nTự kiểm tra: mũ và râu là của chữ ô, ơ."
+    },
+    {
+     "id": "t2-q4",
+     "q": "Tiếng \"cỏ\" có dấu gì?",
+     "options": [
+      "dấu ngã",
+      "dấu hỏi",
+      "dấu nặng",
+      "dấu sắc"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Gọi tên dấu thanh trong tiếng cỏ.\nDấu hiệu nhận biết: dấu nằm trên chữ o, trông giống cái móc câu.\nCách nghĩ: dấu giống móc câu là dấu gì? Dấu giống làn sóng là dấu gì?\nTự kiểm tra: dấu nặng nằm dưới chữ, không nằm trên."
+    },
+    {
+     "id": "t2-q5",
+     "q": "Dấu thanh nào nằm DƯỚI chữ?",
+     "options": [
+      "dấu hỏi",
+      "dấu nặng",
+      "dấu ngã",
+      "dấu huyền"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm dấu thanh viết ở bên dưới chữ.\nDấu hiệu nhận biết: 4 dấu thanh viết trên chữ, chỉ 1 dấu viết dưới chữ.\nCách nghĩ: con nhớ tiếng \"bộ\" trong \"đi bộ\": dấu nằm ở đâu? Dấu đó tên là gì?\nTự kiểm tra: dấu chấm nhỏ là dấu viết dưới chữ."
+    },
+    {
+     "id": "t2-q6",
+     "q": "Tiếng \"đỗ\" có dấu gì?",
+     "options": [
+      "dấu ngã",
+      "dấu hỏi",
+      "dấu nặng",
+      "dấu huyền"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Gọi tên dấu thanh trong tiếng đỗ (đỗ đỏ).\nDấu hiệu nhận biết: dấu nằm trên chữ ô, trông như làn sóng nhỏ.\nCách nghĩ: con so sánh với tiếng \"đỏ\": dấu của tiếng đỏ giống móc câu. Còn dấu giống làn sóng tên là gì?\nTự kiểm tra: đọc to: đỏ – đỗ, hai giọng khác nhau."
+    },
+    {
+     "id": "t2-q7",
+     "q": "🐄 là con gì?",
+     "options": [
+      "bó",
+      "bọ",
+      "bỏ",
+      "bò"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Gọi tên con vật trong hình.\nDấu hiệu nhận biết: tiếng này gồm b, o và một dấu thanh.\nCách nghĩ: con nói tên con vật kêu \"ò ò\", nghe giọng đi xuống – đó là dấu gì?\nTự kiểm tra: \"bó\" là bó rau, \"bọ\" là con bọ – không phải con vật này."
+    },
+    {
+     "id": "t2-q8",
+     "q": "Bài 6 có câu: \"Bê có …\"",
+     "options": [
+      "cò",
+      "cá",
+      "cỏ",
+      "cờ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhớ câu đọc ở bài chữ o: Bê có ...\nDấu hiệu nhận biết: con bê ăn gì ngoài đồng?\nCách nghĩ: bê thích ăn thứ màu xanh mọc trên đất. Tiếng đó có dấu hỏi.\nTự kiểm tra: đọc lại cả câu, phải hợp nghĩa."
+    },
+    {
+     "id": "t2-q9",
+     "q": "Tranh Bài 7: Bố và Hà đi … trên hè phố.",
+     "options": [
+      "bò",
+      "bơi",
+      "bộ",
+      "câu cá"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 7 (chữ ô, dấu nặng).\nDấu hiệu nhận biết: bài học dấu nặng, nên tiếng cần điền có dấu nặng.\nCách nghĩ: trên hè phố, hai bố con đi bằng chân thì gọi là đi gì?\nTự kiểm tra: tiếng con chọn phải có chữ ô và dấu chấm dưới chữ."
+    },
+    {
+     "id": "t2-q10",
+     "q": "Tranh Bài 8: Dưới gốc …, các bạn chơi dung dăng dung dẻ.",
+     "options": [
+      "da",
+      "đa",
+      "cờ",
+      "đỏ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 8 (chữ d, đ).\nDấu hiệu nhận biết: \"gốc ...\" là gốc của một cái cây to ở sân đình.\nCách nghĩ: cây to, rễ dài, thường trồng ở đầu làng, bắt đầu bằng chữ có gạch ngang.\nTự kiểm tra: \"da\" (không gạch ngang) là da người, không phải cây."
+    },
+    {
+     "id": "t2-q11",
+     "q": "Tranh Bài 9: Tàu … hàng ở cảng.",
+     "options": [
+      "dỡ",
+      "đỡ",
+      "dở",
+      "đỏ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 9 (chữ ơ, dấu ngã).\nDấu hiệu nhận biết: bài học dấu ngã, tiếng cần điền có dấu ngã.\nCách nghĩ: đưa hàng từ trên tàu xuống gọi là \"... hàng\". Chữ đầu không có gạch ngang.\nTự kiểm tra: \"đỡ\" là đỡ bà, đỡ em – nghĩa khác."
+    },
+    {
+     "id": "t2-q12",
+     "q": "Tiếng nào có chữ ơ?",
+     "options": [
+      "cỏ",
+      "cô",
+      "cá",
+      "cờ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm tiếng có chữ ơ (o có râu).\nDấu hiệu nhận biết: nhìn bên phải chữ o có cái râu nhỏ không.\nCách nghĩ: con nhìn từng tiếng, tìm chữ o có râu.\nTự kiểm tra: chữ ô có mũ, chữ o tròn trơn – đều không phải."
+    },
+    {
+     "id": "t2-q13",
+     "q": "Tiếng nào có chữ đ?",
+     "options": [
+      "dê",
+      "bò",
+      "cỏ",
+      "đỏ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm tiếng bắt đầu bằng chữ đ (có gạch ngang).\nDấu hiệu nhận biết: chữ đ có nét gạch ngang trên nét thẳng.\nCách nghĩ: con nhìn chữ đầu mỗi tiếng, chữ nào có gạch ngang?\nTự kiểm tra: chữ d không có gạch ngang."
+    },
+    {
+     "id": "t2-q14",
+     "q": "Từ nào có tiếng mang dấu ngã?",
+     "options": [
+      "cờ đỏ",
+      "bó cỏ",
+      "đỗ đỏ",
+      "cá cờ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm từ có một tiếng mang dấu ngã ( ~ ).\nDấu hiệu nhận biết: dấu ngã giống làn sóng, dấu hỏi giống móc câu.\nCách nghĩ: con nhìn kĩ từng dấu trên đầu chữ, đừng nhầm dấu hỏi với dấu ngã.\nTự kiểm tra: đọc to, dấu ngã đọc giọng lên cao, ngắt quãng."
+    },
+    {
+     "id": "t2-q15",
+     "q": "Câu ở Bài 10: \"Bờ đê có …\"",
+     "options": [
+      "dê",
+      "dế",
+      "đỗ",
+      "cá"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhớ câu đọc ở Bài 10: Bờ đê có ...\nDấu hiệu nhận biết: con vật nhỏ, hay kêu \"re re\" trong đám cỏ.\nCách nghĩ: tên con vật này bắt đầu bằng chữ d (không gạch) và có dấu sắc.\nTự kiểm tra: \"dê\" không dấu là con vật to hơn, có râu."
+    },
+    {
+     "id": "t2-q16",
+     "q": "Câu ở Bài 10: \"Bà có … đỏ.\"",
+     "options": [
+      "đỗ",
+      "đố",
+      "đổ",
+      "đồ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhớ câu đọc ở Bài 10: Bà có ... đỏ.\nDấu hiệu nhận biết: đây là một loại hạt nhỏ màu đỏ để nấu chè.\nCách nghĩ: tên hạt này có chữ ô và dấu thanh giống làn sóng.\nTự kiểm tra: chú ý dấu thanh: hỏi, ngã, sắc, huyền đọc khác nhau."
+    },
+    {
+     "id": "t2-q17",
+     "q": "Câu chuyện ở Bài 10 tên là gì?",
+     "options": [
+      "Đàn kiến con ngoan ngoãn",
+      "Búp bê và dế mèn",
+      "Con quạ thông minh",
+      "Gà nâu và vịt xám"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhớ tên câu chuyện kể ở Bài 10.\nDấu hiệu nhận biết: nhân vật là những con vật rất nhỏ, đi thành đàn.\nCách nghĩ: con vật nhỏ nào hay đi thành hàng dài, chăm chỉ tha mồi?\nTự kiểm tra: truyện có búp bê đã kể ở Bài 5."
+    },
+    {
+     "id": "t2-q18",
+     "q": "Truyện \"Đàn kiến con ngoan ngoãn\" khuyên con điều gì?",
+     "options": [
+      "đi ngủ sớm",
+      "không chơi đùa",
+      "ăn thật nhiều",
+      "quan tâm, giúp đỡ người khác"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Bài học của câu chuyện Bài 10.\nDấu hiệu nhận biết: \"ngoan ngoãn\" – đàn kiến con đã làm việc tốt.\nCách nghĩ: đàn kiến con ngoan vì đã làm gì cho người khác?\nTự kiểm tra: bài học phải là một việc tốt với người khác."
+    },
+    {
+     "id": "t2-q19",
+     "q": "Ghép: c + ơ + dấu huyền = ?",
+     "options": [
+      "cở",
+      "cớ",
+      "cờ",
+      "cô"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ghép âm c với ơ rồi thêm dấu huyền.\nDấu hiệu nhận biết: dấu huyền nghiêng trái, đọc giọng đi xuống.\nCách nghĩ: ghép âm c với ơ được tiếng \"cơ\"; thêm dấu huyền thì giọng đọc đi xuống, con đọc thử xem.\nTự kiểm tra: tiếng con chọn phải có chữ ơ (có râu)."
+    },
+    {
+     "id": "t2-q20",
+     "q": "Ghép: đ + o + dấu hỏi = ?",
+     "options": [
+      "đó",
+      "đỏ",
+      "đò",
+      "đọ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ghép đ với o rồi thêm dấu hỏi.\nDấu hiệu nhận biết: dấu hỏi giống móc câu.\nCách nghĩ: đờ – o – đo – hỏi – ...\nTự kiểm tra: đọc lên phải ra tên một màu sắc."
+    },
+    {
+     "id": "t2-q21",
+     "q": "🚩 Lá cờ này màu gì? Chọn từ đúng.",
+     "options": [
+      "cờ đổ",
+      "cờ đỏ",
+      "cớ đỏ",
+      "cờ đò"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết đúng từ chỉ lá cờ màu đỏ.\nDấu hiệu nhận biết: cờ (dấu huyền), đỏ (dấu hỏi).\nCách nghĩ: con đọc từng từ, chú ý dấu của cả hai tiếng.\nTự kiểm tra: \"đổ\" là làm rơi, \"đò\" là con thuyền – nghĩa khác."
+    },
+    {
+     "id": "t2-q22",
+     "q": "Từ \"bó cỏ\" có mấy tiếng?",
+     "options": [
+      "2 tiếng",
+      "1 tiếng",
+      "3 tiếng",
+      "4 tiếng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm số tiếng trong từ bó cỏ.\nDấu hiệu nhận biết: mỗi tiếng viết cách nhau một khoảng trắng.\nCách nghĩ: con đọc chậm và giơ ngón tay đếm.\nTự kiểm tra: đếm lại bằng cách chỉ tay vào từng chữ."
+    },
+    {
+     "id": "t2-q23",
+     "q": "Tiếng nào có dấu nặng?",
+     "options": [
+      "bố",
+      "bổ",
+      "bỗ",
+      "bộ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm tiếng có dấu nặng.\nDấu hiệu nhận biết: dấu nặng là chấm nhỏ dưới chữ.\nCách nghĩ: con nhìn bên dưới chữ ô của mỗi tiếng.\nTự kiểm tra: các dấu khác đều nằm trên chữ."
+    },
+    {
+     "id": "t2-q24",
+     "q": "\"dỗ bé\" nghĩa là gì?",
+     "options": [
+      "bế bé đi chơi",
+      "cho bé ăn",
+      "dỗ cho bé nín khóc",
+      "tắm cho bé"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hiểu nghĩa từ dỗ bé (Bài 10).\nDấu hiệu nhận biết: khi em bé khóc, mẹ thường làm gì?\nCách nghĩ: mẹ nói lời nhẹ nhàng để em bé vui lên, việc đó gọi là gì?\nTự kiểm tra: \"bế\" và \"tắm\" là việc khác, có tiếng khác."
+    },
+    {
+     "id": "t2-q25",
+     "q": "Trong \"đỡ bà\", tiếng \"đỡ\" có chữ gì?",
+     "options": [
+      "o",
+      "ô",
+      "ơ",
+      "a"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm chữ đứng sau đ trong tiếng đỡ.\nDấu hiệu nhận biết: nhìn kĩ vòng tròn: có mũ, có râu hay không có gì?\nCách nghĩ: đánh vần: đờ – ... – đơ – ngã – đỡ.\nTự kiểm tra: chữ có mũ đọc là \"ô\"."
+    },
+    {
+     "id": "t2-q26",
+     "q": "Tiếng \"dê\" bắt đầu bằng chữ gì?",
+     "options": [
+      "đ",
+      "d",
+      "b",
+      "c"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm chữ đầu của tiếng dê.\nDấu hiệu nhận biết: d và đ dễ nhầm; nhìn xem có gạch ngang không.\nCách nghĩ: đánh vần: ... – ê – dê. Chữ đầu đọc là \"dờ\" hay \"đờ\"?\nTự kiểm tra: đọc to: dê – đê, hai tiếng khác nhau."
+    },
+    {
+     "id": "t2-q27",
+     "q": "Chọn từ đúng: bờ …",
+     "options": [
+      "đê",
+      "dê",
+      "đế",
+      "để"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Viết đúng từ chỉ con đường đắp đất cao bên sông (Bài 10).\nDấu hiệu nhận biết: tiếng cần điền bắt đầu bằng chữ có gạch ngang, không có dấu thanh.\nCách nghĩ: con đọc \"bờ ...\" với từng tiếng, tiếng nào chỉ chỗ đất cao ven sông?\nTự kiểm tra: \"dê\" là con vật."
+    },
+    {
+     "id": "t2-q28",
+     "q": "Ghép: b + ô + dấu sắc = ?",
+     "options": [
+      "bộ",
+      "bổ",
+      "bò",
+      "bố"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ghép b với ô, thêm dấu sắc.\nDấu hiệu nhận biết: dấu sắc nghiêng phải, đọc giọng đi lên.\nCách nghĩ: bờ – ô – bô – sắc – ...\nTự kiểm tra: tiếng này dùng để gọi người cha trong nhà."
+    },
+    {
+     "id": "t2-q29",
+     "q": "Bài 6–9 đã học thêm những dấu thanh nào?",
+     "options": [
+      "huyền, sắc",
+      "mũ, râu",
+      "chấm, phẩy",
+      "hỏi, nặng, ngã"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Kể các dấu thanh mới ở Bài 6, 7, 9.\nDấu hiệu nhận biết: dấu huyền và dấu sắc đã học từ Bài 2, 3.\nCách nghĩ: con nhớ lại các tiếng cỏ, bộ, đỗ: mỗi tiếng có dấu gì?\nTự kiểm tra: mũ và râu là phần của chữ, không phải dấu thanh."
+    },
+    {
+     "id": "t2-q30",
+     "q": "Tiếng nào KHÁC với các tiếng còn lại (không có chữ o)?",
+     "options": [
+      "đò",
+      "cỏ",
+      "đê",
+      "bó"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tiếng không chứa chữ o.\nDấu hiệu nhận biết: nhìn chữ đứng sau âm đầu của từng tiếng.\nCách nghĩ: ba tiếng có chữ o tròn, một tiếng có chữ khác.\nTự kiểm tra: đánh vần từng tiếng để kiểm tra."
+    },
+    {
+     "id": "t2-q31",
+     "q": "Chọn tiếng hợp với hình: 🛶 (con … chở khách qua sông)",
+     "options": [
+      "đỏ",
+      "đò",
+      "đố",
+      "dò"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Gọi tên chiếc thuyền nhỏ chở khách qua sông.\nDấu hiệu nhận biết: tiếng có chữ đ, chữ o và dấu huyền.\nCách nghĩ: con nói \"đi ... qua sông\", nghe giọng đi xuống.\nTự kiểm tra: \"đỏ\" là màu sắc, không phải thuyền."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Bài 11–15. Chữ i, k, h, l, u, ư, ch, kh",
+   "theory": {
+    "intro": "Bài 11–15 sách Tiếng Việt 1 (tập một): con học chữ i, k, h, l, u, ư, ch, kh. Con biết chữ k đi với i, e, ê. Cuối tuần ôn tập và nghe kể chuyện \"Con quạ thông minh\".",
+    "sections": [
+     {
+      "heading": "1. Chữ i, k (Bài 11)",
+      "content": "Chữ i có một dấu chấm trên đầu. Chữ k đọc là \"ca\".\nk chỉ đứng trước i, e, ê: kì, kẻ, kệ, kí.\nTranh trong sách: Nam vẽ kì đà.",
+      "examples": [
+       "kẻ ô, kì đà, bí đỏ",
+       "kẻ (k + e), kệ (k + ê)"
+      ]
+     },
+     {
+      "heading": "2. Chữ h, l (Bài 12)",
+      "content": "h đọc là \"hờ\", l đọc là \"lờ\".\nTiếng có h: ho, hé, hổ, hồ. Tiếng có l: li, lọ, lá, le.\nTranh trong sách: Le le bơi ở bờ hồ.",
+      "examples": [
+       "lá đỏ, cá hố, bờ hồ, le le",
+       "hổ: h + ô + dấu hỏi"
+      ]
+     },
+     {
+      "heading": "3. Chữ u, ư (Bài 13)",
+      "content": "Chữ u giống cái móc mở lên trên. Chữ ư là chữ u có thêm râu.\nTranh trong sách: Đu đủ chín ngọt lừ.",
+      "examples": [
+       "đu đủ, hổ dữ",
+       "dù, cử, lữ"
+      ]
+     },
+     {
+      "heading": "4. Chữ ch, kh (Bài 14)",
+      "content": "ch và kh là chữ ghép từ hai chữ cái.\nch: chợ, che, chú. kh: khỉ, kho, khô.\nTranh trong sách: Có 3 chú khỉ đang ăn chuối.",
+      "examples": [
+       "khỉ: kh + i + dấu hỏi",
+       "cá kho, lá khô"
+      ]
+     },
+     {
+      "heading": "5. Ôn tập và kể chuyện (Bài 15)",
+      "content": "Đọc từ: chú hề, chợ cá, che ô, lá khô, bờ hồ, cá dữ, lá hẹ.\nĐọc câu: Chị cho bé cá cờ. Dì Kha cho Hà đi chợ.\nKể chuyện: Con quạ thông minh – quạ biết nghĩ cách giải quyết khó khăn.",
+      "examples": [
+       "che ô: tiếng che có ch",
+       "lá khô: tiếng khô có kh"
+      ]
+     }
+    ],
+    "memorize": [
+     "Chữ mới: i, k, h, l, u, ư, ch, kh.",
+     "k đứng trước i, e, ê (kì, kẻ, kệ); c đứng trước a, o, ô, ơ, u, ư (cá, cỏ, cũ).",
+     "u không râu; ư có râu.",
+     "ch = c + h; kh = k + h.",
+     "Câu trong sách: Le le bơi ở bờ hồ.",
+     "Câu trong sách: Dì Kha cho Hà đi chợ."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t3-q1",
+     "q": "Tranh Bài 11: Nam vẽ … đà.",
+     "options": [
+      "kì",
+      "kí",
+      "kỉ",
+      "cì"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 11: Nam vẽ ... đà.\nDấu hiệu nhận biết: con vật này giống con thằn lằn to; tiếng đầu có chữ k đi với i.\nCách nghĩ: k đứng trước i; nghe giọng đọc đi xuống là dấu gì?\nTự kiểm tra: không viết c trước i."
+    },
+    {
+     "id": "t3-q2",
+     "q": "Chữ k đứng được trước những chữ nào?",
+     "options": [
+      "a, o, ô",
+      "u, ư, ơ",
+      "a, u, ư",
+      "i, e, ê"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nhớ luật viết chữ k.\nDấu hiệu nhận biết: kì, kẻ, kệ – nhìn chữ đứng sau k trong ba tiếng này.\nCách nghĩ: con gạch chân chữ đứng sau k ở từng tiếng.\nTự kiểm tra: cá, cỏ, cô viết bằng c, nên các chữ a, o, ô không đi với k."
+    },
+    {
+     "id": "t3-q3",
+     "q": "Từ nào viết đúng?",
+     "options": [
+      "cẻ ô",
+      "kẻ ồ",
+      "kẻ ô",
+      "kẽ ô"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm từ viết đúng chính tả (kẻ thành các ô vuông).\nDấu hiệu nhận biết: trước chữ e phải viết k.\nCách nghĩ: con kiểm tra chữ đầu và dấu thanh của tiếng đầu: dấu hỏi hay dấu ngã?\nTự kiểm tra: đọc to từng từ, nghe xem đúng giọng chưa."
+    },
+    {
+     "id": "t3-q4",
+     "q": "Từ nào viết đúng?",
+     "options": [
+      "ká kho",
+      "cá kho",
+      "cá ko",
+      "ká ko"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm cách viết đúng món cá nấu mặn.\nDấu hiệu nhận biết: trước chữ a viết c; tiếng \"kho\" có chữ ghép kh.\nCách nghĩ: con kiểm tra từng tiếng theo luật c/k và chữ ghép kh.\nTự kiểm tra: \"ko\" thiếu chữ h nên sai."
+    },
+    {
+     "id": "t3-q5",
+     "q": "🐒 là con gì?",
+     "options": [
+      "kỉ",
+      "khỉ",
+      "chỉ",
+      "khi"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Gọi tên con vật thích leo trèo, ăn chuối.\nDấu hiệu nhận biết: tên con vật bắt đầu bằng chữ ghép (hai chữ cái).\nCách nghĩ: con nói tên con vật, nghe âm đầu là \"khờ\" hay \"chờ\"? Dấu thanh là dấu gì?\nTự kiểm tra: \"chỉ\" là sợi chỉ khâu áo."
+    },
+    {
+     "id": "t3-q6",
+     "q": "Tranh Bài 14: Có 3 chú khỉ đang ăn …",
+     "options": [
+      "chuối",
+      "cá",
+      "cỏ",
+      "đỗ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 14 (ch, kh).\nDấu hiệu nhận biết: bài học ch, kh, nên tiếng cần điền có ch hoặc kh.\nCách nghĩ: khỉ thích ăn loại quả dài, vỏ vàng. Tên quả bắt đầu bằng gì?\nTự kiểm tra: đọc lại cả câu, phải đúng với tranh."
+    },
+    {
+     "id": "t3-q7",
+     "q": "Tranh Bài 12: Le le bơi ở …",
+     "options": [
+      "bờ đê",
+      "chợ cá",
+      "bè cá",
+      "bờ hồ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 12 (h, l).\nDấu hiệu nhận biết: bài học chữ h, l, nên chỗ le le bơi có tiếng chứa h.\nCách nghĩ: le le bơi dưới nước. Chỗ nước rộng có tiếng bắt đầu bằng h là gì?\nTự kiểm tra: chợ cá không có nước để bơi."
+    },
+    {
+     "id": "t3-q8",
+     "q": "Tranh Bài 13: … chín ngọt lừ.",
+     "options": [
+      "Đỗ đỏ",
+      "Lá hẹ",
+      "Đu đủ",
+      "Bí đỏ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 13 (u, ư).\nDấu hiệu nhận biết: bài học chữ u, ư; tên quả có hai tiếng đều chứa u.\nCách nghĩ: quả nào chín vàng, ruột đỏ, ăn ngọt, tên có chữ u?\nTự kiểm tra: đỗ đỏ là hạt, không \"chín ngọt\"."
+    },
+    {
+     "id": "t3-q9",
+     "q": "Chữ ư khác chữ u ở chỗ nào?",
+     "options": [
+      "có mũ",
+      "có chấm",
+      "có râu",
+      "có gạch ngang"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? So sánh u và ư.\nDấu hiệu nhận biết: giống như o và ơ.\nCách nghĩ: chữ ơ khác chữ o ở đâu thì chữ ư khác chữ u cũng như thế.\nTự kiểm tra: gạch ngang là của chữ đ."
+    },
+    {
+     "id": "t3-q10",
+     "q": "Tiếng nào có chữ ư?",
+     "options": [
+      "đủ",
+      "dữ",
+      "dù",
+      "hổ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm tiếng có chữ ư (u có râu).\nDấu hiệu nhận biết: nhìn bên phải chữ u có râu không.\nCách nghĩ: con xem kĩ chữ u trong từng tiếng.\nTự kiểm tra: \"hổ\" có chữ ô, không có chữ u."
+    },
+    {
+     "id": "t3-q11",
+     "q": "Tiếng nào bắt đầu bằng ch?",
+     "options": [
+      "chợ",
+      "khô",
+      "hồ",
+      "cờ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm tiếng có âm đầu ch.\nDấu hiệu nhận biết: ch gồm chữ c và chữ h đứng liền nhau.\nCách nghĩ: con nhìn hai chữ đầu của mỗi tiếng.\nTự kiểm tra: kh gồm k và h – khác ch."
+    },
+    {
+     "id": "t3-q12",
+     "q": "Tiếng nào bắt đầu bằng kh?",
+     "options": [
+      "chú",
+      "kì",
+      "hề",
+      "khô"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm tiếng có âm đầu kh.\nDấu hiệu nhận biết: kh gồm chữ k và chữ h đứng liền nhau.\nCách nghĩ: con nhìn hai chữ đầu của mỗi tiếng.\nTự kiểm tra: chỉ có chữ k mà không có h thì chưa phải kh."
+    },
+    {
+     "id": "t3-q13",
+     "q": "Bài 15: Chị cho bé cá …",
+     "options": [
+      "kho",
+      "hố",
+      "dữ",
+      "cờ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhớ câu đọc Bài 15: Chị cho bé cá ...\nDấu hiệu nhận biết: đây là loại cá nhỏ, nhiều màu, nuôi để ngắm.\nCách nghĩ: con nhớ từ đã học ở Bài 10: cá ...\nTự kiểm tra: cá kho là món ăn, không phải cá để chơi."
+    },
+    {
+     "id": "t3-q14",
+     "q": "Bài 15: Dì Kha cho Hà đi …",
+     "options": [
+      "chơi",
+      "học",
+      "chợ",
+      "hồ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhớ câu đọc Bài 15.\nDấu hiệu nhận biết: nơi mua bán; tiếng có ch và dấu nặng.\nCách nghĩ: Dì đưa Hà đến nơi bán cá, bán rau. Nơi đó gọi là gì?\nTự kiểm tra: tiếng con chọn phải có dấu chấm dưới chữ."
+    },
+    {
+     "id": "t3-q15",
+     "q": "Trong câu \"Dì Kha cho Hà đi chợ\", tên người nào viết hoa?",
+     "options": [
+      "Dì, chợ",
+      "Kha, Hà",
+      "cho, đi",
+      "Hà, chợ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm tên riêng của người trong câu.\nDấu hiệu nhận biết: tên riêng của người phải viết hoa chữ cái đầu.\nCách nghĩ: trong câu có hai bạn/người có tên riêng. Đó là ai?\nTự kiểm tra: \"Dì\" viết hoa vì đứng đầu câu, không phải tên riêng."
+    },
+    {
+     "id": "t3-q16",
+     "q": "Câu chuyện ở Bài 15 tên là gì?",
+     "options": [
+      "Con quạ thông minh",
+      "Đàn kiến con ngoan ngoãn",
+      "Kiến và dế mèn",
+      "Thỏ và rùa"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhớ tên câu chuyện kể ở Bài 15.\nDấu hiệu nhận biết: nhân vật là một con chim lông đen.\nCách nghĩ: tên truyện khen nhân vật biết suy nghĩ giỏi.\nTự kiểm tra: truyện đàn kiến đã kể ở Bài 10."
+    },
+    {
+     "id": "t3-q17",
+     "q": "Truyện \"Con quạ thông minh\" khen quạ điều gì?",
+     "options": [
+      "biết nghĩ cách giải quyết khó khăn",
+      "hót rất hay",
+      "bay rất nhanh",
+      "có bộ lông đẹp"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vì sao quạ được gọi là thông minh?\nDấu hiệu nhận biết: \"thông minh\" là biết suy nghĩ, tìm ra cách làm.\nCách nghĩ: khi gặp khó, quạ có bỏ cuộc không hay tự nghĩ ra cách?\nTự kiểm tra: hót hay, bay nhanh không phải là thông minh."
+    },
+    {
+     "id": "t3-q18",
+     "q": "Ghép: h + ô + dấu hỏi = ?",
+     "options": [
+      "hồ",
+      "hộ",
+      "hố",
+      "hổ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ghép h với ô rồi thêm dấu hỏi.\nDấu hiệu nhận biết: dấu hỏi giống móc câu.\nCách nghĩ: hờ – ô – hô – hỏi – ...\nTự kiểm tra: tiếng con chọn là tên một con thú dữ có vằn."
+    },
+    {
+     "id": "t3-q19",
+     "q": "Ghép: l + a + dấu sắc = ?",
+     "options": [
+      "là",
+      "la",
+      "lá",
+      "lả"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ghép l với a rồi thêm dấu sắc.\nDấu hiệu nhận biết: dấu sắc nghiêng phải, giọng đi lên.\nCách nghĩ: lờ – a – la – sắc – ...\nTự kiểm tra: tiếng này chỉ bộ phận màu xanh của cây."
+    },
+    {
+     "id": "t3-q20",
+     "q": "🐯 là con gì?",
+     "options": [
+      "hồ",
+      "hổ",
+      "hố",
+      "hè"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Gọi tên con thú trong hình.\nDấu hiệu nhận biết: tên con vật có h, ô và dấu hỏi.\nCách nghĩ: con nói tên con thú to, có vằn, được gọi là chúa sơn lâm.\nTự kiểm tra: \"hồ\" là hồ nước."
+    },
+    {
+     "id": "t3-q21",
+     "q": "Từ nào viết đúng?",
+     "options": [
+      "cì đà",
+      "kì đà",
+      "kì da",
+      "kỳ đá"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết đúng tên con vật trong tranh Bài 11.\nDấu hiệu nhận biết: trước chữ i dùng k; chữ đà có gạch ngang.\nCách nghĩ: con kiểm tra luật c/k, rồi kiểm tra chữ d/đ và dấu thanh.\nTự kiểm tra: đọc to từng từ để nghe đúng tên."
+    },
+    {
+     "id": "t3-q22",
+     "q": "Điền c hay k: … ẻ ô",
+     "options": [
+      "k",
+      "c",
+      "kh",
+      "ch"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chọn chữ đầu cho tiếng \"...ẻ\".\nDấu hiệu nhận biết: chữ đứng sau là e.\nCách nghĩ: trước i, e, ê con viết chữ gì?\nTự kiểm tra: đọc lại \"... ẻ ô\" nghĩa là kẻ các ô vuông."
+    },
+    {
+     "id": "t3-q23",
+     "q": "Điền c hay k: … á cờ",
+     "options": [
+      "k",
+      "ch",
+      "kh",
+      "c"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chọn chữ đầu cho tiếng \"...á\".\nDấu hiệu nhận biết: chữ đứng sau là a.\nCách nghĩ: k chỉ đứng trước i, e, ê. Trước a thì viết chữ nào?\nTự kiểm tra: đọc lại cả từ, đó là tên loại cá nhỏ đẹp."
+    },
+    {
+     "id": "t3-q24",
+     "q": "Từ nào có hai tiếng giống nhau?",
+     "options": [
+      "lá hẹ",
+      "bờ hồ",
+      "le le",
+      "chú hề"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm từ có hai tiếng y hệt nhau.\nDấu hiệu nhận biết: hai tiếng viết giống nhau, đọc giống nhau.\nCách nghĩ: con so sánh tiếng thứ nhất và tiếng thứ hai của từng từ.\nTự kiểm tra: con vật trong tranh Bài 12 có tên như vậy."
+    },
+    {
+     "id": "t3-q25",
+     "q": "\"che ô\" là làm gì?",
+     "options": [
+      "cất ô vào tủ",
+      "mua cái ô mới",
+      "giương ô lên để che nắng, che mưa",
+      "vẽ cái ô"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hiểu nghĩa từ che ô (Bài 15).\nDấu hiệu nhận biết: \"che\" là che chắn, \"ô\" là cái dù.\nCách nghĩ: trời mưa, con dùng cái ô để làm gì?\nTự kiểm tra: cất ô hay mua ô không phải là che."
+    },
+    {
+     "id": "t3-q26",
+     "q": "Tiếng nào có chữ h đứng đầu?",
+     "options": [
+      "che",
+      "hẹ",
+      "khô",
+      "le"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm tiếng có âm đầu chỉ là h.\nDấu hiệu nhận biết: ch, kh cũng có chữ h nhưng h đứng thứ hai.\nCách nghĩ: chữ cái ĐẦU TIÊN của tiếng phải là h.\nTự kiểm tra: nhìn chữ cái đầu của từng tiếng."
+    },
+    {
+     "id": "t3-q27",
+     "q": "Tiếng \"chú\" gồm những gì?",
+     "options": [
+      "ch, u, dấu sắc",
+      "c, u, dấu sắc",
+      "kh, u, dấu sắc",
+      "ch, ư, dấu sắc"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tách tiếng chú thành âm đầu, âm sau và dấu thanh.\nDấu hiệu nhận biết: âm đầu là chữ ghép hai chữ cái.\nCách nghĩ: đánh vần: chờ – u – chu – sắc – chú.\nTự kiểm tra: chữ u ở đây không có râu."
+    },
+    {
+     "id": "t3-q28",
+     "q": "Chọn tiếng đúng: lá … (lá khô rơi)",
+     "options": [
+      "kho",
+      "khổ",
+      "chô",
+      "khô"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Viết đúng từ lá khô (Bài 15).\nDấu hiệu nhận biết: lá khô là lá không còn nước, giòn; tiếng có kh, ô, không dấu.\nCách nghĩ: con chú ý chữ ô có mũ và không có dấu thanh.\nTự kiểm tra: \"kho\" là kho cá – nghĩa khác."
+    },
+    {
+     "id": "t3-q29",
+     "q": "Bài 11–14 học những chữ nào?",
+     "options": [
+      "a, b, c, e, ê",
+      "o, ô, ơ, d, đ",
+      "m, n, g, gi",
+      "i, k, h, l, u, ư, ch, kh"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nhớ các chữ học ở Bài 11–14.\nDấu hiệu nhận biết: a, b, c... học ở Bài 1–4; o, ô, ơ, d, đ học ở Bài 6–9.\nCách nghĩ: con nhớ lại các tranh: kì đà, le le, đu đủ, chú khỉ.\nTự kiểm tra: m, n học ở bài sau."
+    },
+    {
+     "id": "t3-q30",
+     "q": "Tiếng nào có dấu nặng?",
+     "options": [
+      "hè",
+      "hề",
+      "hẹ",
+      "hé"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tiếng có dấu nặng.\nDấu hiệu nhận biết: dấu nặng là chấm nhỏ dưới chữ.\nCách nghĩ: con nhìn phía dưới chữ e của từng tiếng.\nTự kiểm tra: các dấu khác nằm trên chữ."
+    },
+    {
+     "id": "t3-q31",
+     "q": "\"chú hề\" là ai?",
+     "options": [
+      "người bán cá",
+      "người làm trò vui ở rạp xiếc",
+      "người lái đò",
+      "người dạy học"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hiểu nghĩa từ chú hề (Bài 15).\nDấu hiệu nhận biết: chú hề thường có mũi đỏ, áo nhiều màu.\nCách nghĩ: ở rạp xiếc, ai làm cho mọi người cười?\nTự kiểm tra: người bán cá ở chợ, không phải chú hề."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Bài 16–20. Chữ m, n, g, gi, gh, nh, ng, ngh",
+   "theory": {
+    "intro": "Bài 16–20 sách Tiếng Việt 1 (tập một): con học chữ m, n, g, gi, gh, nh, ng, ngh. Con biết khi nào viết g – gh, ng – ngh. Cuối tuần ôn tập và nghe kể chuyện \"Cô chủ không biết quý tình bạn\".",
+    "sections": [
+     {
+      "heading": "1. Chữ m, n (Bài 16)",
+      "content": "m đọc là \"mờ\", n đọc là \"nờ\".\nChữ m có ba nét móc, chữ n có hai nét móc.\nTranh trong sách: Mẹ mua nơ cho Hà.",
+      "examples": [
+       "mẹ, mua (m)",
+       "nơ, no (n)"
+      ]
+     },
+     {
+      "heading": "2. Chữ g, gi (Bài 17)",
+      "content": "g đọc là \"gờ\"; gi đọc là \"di\".\nTiếng có g: ga, gỗ, gà. Tiếng có gi: giá, giò, giỗ, gió.\nTranh trong sách: Hà có giỏ trứng gà.\nĐọc: Bà che gió cho ba chú gà.",
+      "examples": [
+       "gà gô, đồ gỗ",
+       "giá đỗ, cụ già"
+      ]
+     },
+     {
+      "heading": "3. Chữ gh, nh (Bài 18)",
+      "content": "gh đọc là \"gờ\" (gờ kép); nh đọc là \"nhờ\".\nTranh trong sách: Hà ghé nhà bà. Nhà bà ở ngõ nhỏ.",
+      "examples": [
+       "ghế gỗ, ghé (gh)",
+       "nhà, nhỏ, lá nho (nh)"
+      ]
+     },
+     {
+      "heading": "4. Chữ ng, ngh (Bài 19)",
+      "content": "ng và ngh đều đọc là \"ngờ\"; ngh gọi là \"ngờ kép\".\nTranh trong sách: Nghé theo mẹ ra ngõ.\nĐọc: Nghé đã no cỏ. Nghé ngủ ở bờ đê.",
+      "examples": [
+       "ngõ, ngủ (ng)",
+       "nghé, nghỉ hè (ngh)"
+      ]
+     },
+     {
+      "heading": "5. Luật viết g/gh, ng/ngh",
+      "content": "Trước i, e, ê: viết gh, ngh (ghế, ghi, nghé, nghỉ).\nTrước a, o, ô, ơ, u, ư: viết g, ng (gà, gỗ, ngõ, ngủ).",
+      "examples": [
+       "ghế gỗ: ghế (gh + ê), gỗ (g + ô)",
+       "nghỉ hè: nghỉ (ngh + i)"
+      ]
+     },
+     {
+      "heading": "6. Ôn tập và kể chuyện (Bài 20)",
+      "content": "Đọc từ: nụ cà, nhà ga, nghỉ hè, ngủ mơ, bỡ ngỡ, giá đỗ, nho nhỏ, ghế gỗ.\nĐọc câu: Mẹ ghé nhà bà. Nhà bà ở ngõ nhỏ.\nKể chuyện: Cô chủ không biết quý tình bạn – nhắc con biết yêu quý, trân trọng những gì mình đang có.",
+      "examples": [
+       "nho nhỏ: hai tiếng đều có nh",
+       "bỡ ngỡ: tiếng ngỡ có ng"
+      ]
+     }
+    ],
+    "memorize": [
+     "gh, ngh viết trước i, e, ê.",
+     "g, ng viết trước a, o, ô, ơ, u, ư.",
+     "gi đọc là \"di\": giá, gió, giỏ.",
+     "m có 3 nét móc, n có 2 nét móc.",
+     "Câu trong sách: Nghé theo mẹ ra ngõ.",
+     "Câu trong sách: Hà ghé nhà bà. Nhà bà ở ngõ nhỏ."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t4-q1",
+     "q": "Tranh Bài 16: Mẹ mua … cho Hà.",
+     "options": [
+      "nơ",
+      "no",
+      "nở",
+      "mơ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 16 (m, n).\nDấu hiệu nhận biết: món đồ buộc trên tóc bạn gái; tiếng có n và ơ.\nCách nghĩ: con nghĩ đồ cài tóc hình con bướm tên là gì? Tiếng đó có dấu thanh không?\nTự kiểm tra: \"no\" là no bụng – nghĩa khác."
+    },
+    {
+     "id": "t4-q2",
+     "q": "Tranh Bài 17: Hà có giỏ trứng …",
+     "options": [
+      "ga",
+      "gỗ",
+      "giá",
+      "gà"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 17 (g, gi).\nDấu hiệu nhận biết: con vật đẻ trứng, gáy \"ò ó o\".\nCách nghĩ: tên con vật có g, a và dấu huyền.\nTự kiểm tra: \"ga\" là nhà ga xe lửa."
+    },
+    {
+     "id": "t4-q3",
+     "q": "Bài 17: Bà che … cho ba chú gà.",
+     "options": [
+      "giỏ",
+      "giá",
+      "gió",
+      "giò"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhớ câu đọc Bài 17.\nDấu hiệu nhận biết: thứ thổi làm gà con bị lạnh; tiếng bắt đầu bằng gi.\nCách nghĩ: bà che để gà con không bị lạnh vì cái gì thổi tới?\nTự kiểm tra: \"giỏ\" là cái để đựng trứng."
+    },
+    {
+     "id": "t4-q4",
+     "q": "Tranh Bài 18: Hà ghé nhà bà. Nhà bà ở ngõ …",
+     "options": [
+      "nho",
+      "nhỏ",
+      "nhớ",
+      "no"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 18 (gh, nh).\nDấu hiệu nhận biết: bài học nh, tiếng cần điền có nh.\nCách nghĩ: ngõ hẹp, không to, gọi là ngõ gì? Tiếng có dấu hỏi.\nTự kiểm tra: \"nho\" là quả nho."
+    },
+    {
+     "id": "t4-q5",
+     "q": "Tranh Bài 19: … theo mẹ ra ngõ.",
+     "options": [
+      "Ngé",
+      "Nghé",
+      "Nghẹ",
+      "Nhé"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 19: con trâu con đi theo mẹ.\nDấu hiệu nhận biết: trước chữ e phải viết ngh.\nCách nghĩ: con trâu con gọi là con gì? Viết bằng ng hay ngh?\nTự kiểm tra: \"ngé\" viết sai luật vì ng không đứng trước e."
+    },
+    {
+     "id": "t4-q6",
+     "q": "Bài 19: Nghé ngủ ở …",
+     "options": [
+      "bờ đê",
+      "bờ hồ",
+      "nhà ga",
+      "chợ cá"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhớ câu đọc Bài 19.\nDấu hiệu nhận biết: nơi có cỏ, đắp cao ven sông.\nCách nghĩ: nghé đã no cỏ rồi nằm ngủ ở đâu? Con nhớ từ đã học ở Bài 10.\nTự kiểm tra: nhà ga, chợ cá là chỗ đông người."
+    },
+    {
+     "id": "t4-q7",
+     "q": "Từ nào viết đúng?",
+     "options": [
+      "gế gỗ",
+      "ghế ghỗ",
+      "gế ghỗ",
+      "ghế gỗ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Viết đúng từ chỉ cái ghế làm bằng gỗ.\nDấu hiệu nhận biết: trước ê viết gh; trước ô viết g.\nCách nghĩ: con kiểm tra từng tiếng: ghế có chữ ê, gỗ có chữ ô.\nTự kiểm tra: không viết gh trước ô."
+    },
+    {
+     "id": "t4-q8",
+     "q": "Từ nào viết đúng?",
+     "options": [
+      "ngỉ hè",
+      "nghỉ hẻ",
+      "nghỉ hè",
+      "ngĩ hè"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Viết đúng từ chỉ kì nghỉ mùa hè.\nDấu hiệu nhận biết: trước i phải viết ngh.\nCách nghĩ: con kiểm tra chữ đầu và dấu hỏi của tiếng đầu.\nTự kiểm tra: dấu hỏi giống móc câu, dấu ngã giống làn sóng."
+    },
+    {
+     "id": "t4-q9",
+     "q": "Điền g hay gh: … à con",
+     "options": [
+      "gh",
+      "gi",
+      "g",
+      "ng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn chữ đầu cho tiếng \"...à\" (con gà).\nDấu hiệu nhận biết: chữ đứng sau là a.\nCách nghĩ: gh chỉ đứng trước i, e, ê. Trước a thì viết gì?\nTự kiểm tra: đọc lại thành \"con ...à\"."
+    },
+    {
+     "id": "t4-q10",
+     "q": "Điền g hay gh: … é nhà bà",
+     "options": [
+      "g",
+      "gh",
+      "gi",
+      "ngh"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn chữ đầu cho tiếng \"...é\" (ghé thăm).\nDấu hiệu nhận biết: chữ đứng sau là e.\nCách nghĩ: trước i, e, ê con viết chữ ghép nào?\nTự kiểm tra: ngh đọc là \"ngờ\", không đọc là \"gờ\"."
+    },
+    {
+     "id": "t4-q11",
+     "q": "Điền ng hay ngh: … õ nhỏ",
+     "options": [
+      "ng",
+      "ngh",
+      "nh",
+      "gh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chọn chữ đầu cho tiếng \"...õ\" (ngõ nhỏ).\nDấu hiệu nhận biết: chữ đứng sau là o.\nCách nghĩ: ngh chỉ đứng trước i, e, ê. Trước o thì viết gì?\nTự kiểm tra: đọc lại \"... õ nhỏ\" là con đường hẹp vào nhà."
+    },
+    {
+     "id": "t4-q12",
+     "q": "Điền ng hay ngh: … ỉ hè",
+     "options": [
+      "ng",
+      "nh",
+      "gh",
+      "ngh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chọn chữ đầu cho tiếng \"...ỉ\".\nDấu hiệu nhận biết: chữ đứng sau là i.\nCách nghĩ: trước i, e, ê, âm \"ngờ\" phải viết thế nào?\nTự kiểm tra: gh đọc là \"gờ\", không phải \"ngờ\"."
+    },
+    {
+     "id": "t4-q13",
+     "q": "gh và ngh đứng trước những chữ nào?",
+     "options": [
+      "a, o, ô",
+      "u, ư, ơ",
+      "a, e, i",
+      "i, e, ê"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nhớ luật viết gh và ngh.\nDấu hiệu nhận biết: ghế, ghé, nghỉ, nghé – nhìn chữ đứng sau.\nCách nghĩ: con gạch chân chữ đứng sau gh, ngh trong các tiếng trên.\nTự kiểm tra: gà, ngõ viết g, ng nên a, o không đi với gh, ngh."
+    },
+    {
+     "id": "t4-q14",
+     "q": "🍇 là quả gì?",
+     "options": [
+      "nhỏ",
+      "no",
+      "nho",
+      "nhờ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Gọi tên chùm quả trong hình.\nDấu hiệu nhận biết: tên quả có nh và o, không dấu.\nCách nghĩ: con nói tên quả, nghe giọng đọc đều.\nTự kiểm tra: \"nhỏ\" là bé, không phải tên quả."
+    },
+    {
+     "id": "t4-q15",
+     "q": "🪑 là cái gì?",
+     "options": [
+      "gế",
+      "ghế",
+      "ghé",
+      "ghẹ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Gọi tên đồ vật để ngồi.\nDấu hiệu nhận biết: tên đồ vật có chữ ê, nên chữ đầu viết theo luật gh.\nCách nghĩ: con nói tên đồ vật, chú ý dấu sắc.\nTự kiểm tra: \"ghé\" là ghé thăm – nghĩa khác."
+    },
+    {
+     "id": "t4-q16",
+     "q": "Tiếng \"giỏ\" bắt đầu bằng gì?",
+     "options": [
+      "gi",
+      "g",
+      "gh",
+      "d"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm âm đầu của tiếng giỏ.\nDấu hiệu nhận biết: âm đầu này viết bằng hai chữ cái, đọc là \"di\".\nCách nghĩ: con che phần \"ỏ\" lại, còn lại phần đầu là gì?\nTự kiểm tra: d là chữ khác, \"dỏ\" không có nghĩa."
+    },
+    {
+     "id": "t4-q17",
+     "q": "Tiếng nào có nh?",
+     "options": [
+      "nhà",
+      "ngà",
+      "gà",
+      "mà"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm tiếng có âm đầu nh.\nDấu hiệu nhận biết: nh gồm n và h liền nhau.\nCách nghĩ: con nhìn hai chữ đầu của mỗi tiếng.\nTự kiểm tra: ng gồm n và g, khác nh."
+    },
+    {
+     "id": "t4-q18",
+     "q": "Chữ m có mấy nét móc?",
+     "options": [
+      "2 nét",
+      "1 nét",
+      "4 nét",
+      "3 nét"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đếm nét móc của chữ m.\nDấu hiệu nhận biết: chữ n có 2 nét móc, chữ m nhiều hơn chữ n.\nCách nghĩ: con viết chữ m lên không trung và đếm số \"chân\".\nTự kiểm tra: chữ m giống chữ n thêm một nét."
+    },
+    {
+     "id": "t4-q19",
+     "q": "Câu chuyện ở Bài 20 tên là gì?",
+     "options": [
+      "Con quạ thông minh",
+      "Chó sói và cừu non",
+      "Cô chủ không biết quý tình bạn",
+      "Đàn kiến con ngoan ngoãn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhớ tên câu chuyện kể ở Bài 20.\nDấu hiệu nhận biết: tên truyện nói về một cô bé và tình bạn.\nCách nghĩ: trong tên truyện có chữ \"tình bạn\".\nTự kiểm tra: truyện con quạ kể ở Bài 15."
+    },
+    {
+     "id": "t4-q20",
+     "q": "Truyện \"Cô chủ không biết quý tình bạn\" khuyên con điều gì?",
+     "options": [
+      "phải có thật nhiều đồ chơi",
+      "yêu quý, trân trọng những gì mình đang có",
+      "nên đổi bạn thường xuyên",
+      "không cần chơi với ai"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Bài học của câu chuyện Bài 20.\nDấu hiệu nhận biết: cô chủ \"không biết quý\" – đó là điều không tốt.\nCách nghĩ: nếu không biết quý những người bạn đang có thì cuối cùng sẽ ra sao?\nTự kiểm tra: bài học phải ngược với việc làm chưa tốt của cô chủ."
+    },
+    {
+     "id": "t4-q21",
+     "q": "Bài 20: Mẹ ghé nhà bà. Nhà bà ở …",
+     "options": [
+      "bờ hồ",
+      "ngõ nhỏ",
+      "nhà ga",
+      "bờ đê"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhớ câu đọc Bài 20.\nDấu hiệu nhận biết: câu này giống câu dưới tranh Bài 18.\nCách nghĩ: con nhớ lại: nhà bà ở con đường hẹp nào?\nTự kiểm tra: nhà ga là nơi đón tàu."
+    },
+    {
+     "id": "t4-q22",
+     "q": "Tiếng nào có dấu hỏi?",
+     "options": [
+      "nhỏ",
+      "nho",
+      "nhớ",
+      "nhọ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm tiếng mang dấu hỏi trong các tiếng đã cho.\nDấu hiệu nhận biết: dấu hỏi giống móc câu đặt trên chữ o.\nCách nghĩ: con nhìn dấu trên chữ o: móc câu, nét nghiêng, hay chấm dưới chữ?\nTự kiểm tra: đọc to, giọng của tiếng có dấu hỏi đi xuống rồi lên."
+    },
+    {
+     "id": "t4-q23",
+     "q": "\"bỡ ngỡ\" là cảm giác thế nào?",
+     "options": [
+      "rất vui",
+      "rất buồn",
+      "rất đói",
+      "lạ lẫm, chưa quen"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hiểu nghĩa từ bỡ ngỡ (Bài 20).\nDấu hiệu nhận biết: ngày đầu tiên đến lớp mới, con thấy thế nào?\nCách nghĩ: khi gặp chỗ mới, người mới, con chưa biết gì, đó là cảm giác gì?\nTự kiểm tra: cảm giác này không phải đói hay buồn khóc."
+    },
+    {
+     "id": "t4-q24",
+     "q": "Tiếng \"ngủ\" gồm những gì?",
+     "options": [
+      "ngh, u, dấu hỏi",
+      "nh, u, dấu hỏi",
+      "ng, u, dấu hỏi",
+      "ng, ư, dấu hỏi"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tách tiếng ngủ.\nDấu hiệu nhận biết: trước u không viết ngh.\nCách nghĩ: đánh vần: ngờ – u – ngu – hỏi – ngủ.\nTự kiểm tra: chữ u không có râu."
+    },
+    {
+     "id": "t4-q25",
+     "q": "Tiếng nào viết SAI?",
+     "options": [
+      "nghé",
+      "ngõ",
+      "ngé",
+      "nghỉ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tiếng viết sai luật ng/ngh.\nDấu hiệu nhận biết: trước i, e, ê phải viết ngh.\nCách nghĩ: con nhìn chữ đứng sau ng/ngh trong từng tiếng, kiểm tra luật.\nTự kiểm tra: ngõ viết ng vì đứng trước o là đúng."
+    },
+    {
+     "id": "t4-q26",
+     "q": "Tiếng nào viết SAI?",
+     "options": [
+      "gà",
+      "ghà",
+      "ghế",
+      "gỗ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm tiếng viết sai luật g/gh.\nDấu hiệu nhận biết: gh chỉ đứng trước i, e, ê.\nCách nghĩ: tiếng nào có gh mà chữ sau không phải i, e, ê?\nTự kiểm tra: ghế có ê nên viết gh là đúng."
+    },
+    {
+     "id": "t4-q27",
+     "q": "\"giá đỗ\" là gì?",
+     "options": [
+      "mầm của hạt đỗ, dùng làm rau",
+      "giá tiền của hạt đỗ",
+      "cái giá để sách",
+      "hạt đỗ đỏ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hiểu nghĩa từ giá đỗ (Bài 17, Bài 20).\nDấu hiệu nhận biết: đây là một món rau trắng, có rễ nhỏ.\nCách nghĩ: hạt đỗ ngâm nước thì nảy ra cái gì?\nTự kiểm tra: đây là món ăn, không phải đồ vật."
+    },
+    {
+     "id": "t4-q28",
+     "q": "Ghép: m + e + dấu nặng = ?",
+     "options": [
+      "mè",
+      "mé",
+      "me",
+      "mẹ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ghép m với e rồi thêm dấu nặng.\nDấu hiệu nhận biết: dấu nặng là chấm dưới chữ.\nCách nghĩ: mờ – e – me – nặng – ...\nTự kiểm tra: tiếng này dùng gọi người sinh ra con."
+    },
+    {
+     "id": "t4-q29",
+     "q": "Từ nào có cả g và gh?",
+     "options": [
+      "gà gô",
+      "nhà ga",
+      "giá đỗ",
+      "ghế gỗ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm từ có một tiếng viết g, một tiếng viết gh.\nDấu hiệu nhận biết: gh có chữ h đứng sau g.\nCách nghĩ: con xem từng tiếng: tiếng nào có gh? tiếng nào có g?\nTự kiểm tra: gi không phải là g đơn."
+    },
+    {
+     "id": "t4-q30",
+     "q": "\"nhà ga\" là nơi nào?",
+     "options": [
+      "nhà của bà",
+      "chợ bán gà",
+      "nơi tàu hỏa dừng đón khách",
+      "trường học"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hiểu nghĩa từ nhà ga (Bài 20).\nDấu hiệu nhận biết: \"ga\" khác \"gà\": ga không có dấu.\nCách nghĩ: mọi người đến đâu để lên tàu hỏa?\nTự kiểm tra: chợ bán gà có tiếng gà (dấu huyền), không phải ga."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Bài 21–30. Chữ r, s, t, tr, th, ph, qu, v, x, y; vần ia, ua, ưa; luyện tập chính tả",
+   "theory": {
+    "intro": "Bài 21–30 sách Tiếng Việt 1 (tập một): con học nốt các chữ r, s, t, tr, th, ph, qu, v, x, y và hai vần ia, ua, ưa. Bài 29 luyện chính tả c/k, g/gh, ng/ngh. Hai bài ôn tập có truyện \"Chó sói và cừu non\" và \"Kiến và dế mèn\".",
+    "sections": [
+     {
+      "heading": "1. Chữ r, s – t, tr (Bài 21, 22)",
+      "content": "r đọc \"rờ\", s đọc \"sờ\", t đọc \"tờ\", tr đọc \"trờ\".\nTranh Bài 21: Bầy sẻ non ríu ra ríu rít bên mẹ.\nTranh Bài 22: Nam tô bức tranh cây tre.",
+      "examples": [
+       "gà ri, cá rô, su su, rổ rá",
+       "ô tô, sư tử, cá trê, tre ngà"
+      ]
+     },
+     {
+      "heading": "2. Chữ th, vần ia – ua, ưa (Bài 23, 24)",
+      "content": "th đọc \"thờ\". Vần ia: chia, thìa, mía.\nTranh Bài 23: Trung thu bé được chia quà.\nĐọc: Bé chia thìa, chia dĩa cho cả nhà.\nVần ua, ưa: mua, cua, chua; đưa, múa, sữa.\nTranh Bài 24: Mẹ đưa Hà đến lớp học múa.\nĐọc: Mẹ đi chợ mua cá, mua cua. Mẹ mua cả sữa chua.",
+      "examples": [
+       "thìa: th + ia + dấu huyền",
+       "cua: c + ua; đưa: đ + ưa"
+      ]
+     },
+     {
+      "heading": "3. Ôn tập Bài 25",
+      "content": "Đọc từ: củ sả, lưa thưa, mùa thu, cửa sổ, rễ tre, lá mía, khế chua, tổ cò.\nĐọc câu: Mùa hè, nhà bà có dừa, có lê. Mùa thu, nhà bà có na, có thị.\nKể chuyện: Chó sói và cừu non.",
+      "examples": [
+       "mùa thu: tiếng mùa có vần ua",
+       "cửa sổ: tiếng cửa có vần ưa"
+      ]
+     },
+     {
+      "heading": "4. Chữ ph, qu, v, x, y (Bài 26–28)",
+      "content": "ph đọc \"phờ\"; qu đọc \"quờ\" (luôn viết q đi với u); v đọc \"vờ\"; x đọc \"xờ\"; y gọi là \"i dài\".\nTranh Bài 26: Cả nhà từ phố về thăm quê.\nTranh Bài 27: Hà vẽ xe đạp.\nTranh Bài 28: Thời gian quý hơn vàng bạc.\nĐọc: Mẹ và Hà ghé nhà dì Kha. Dì kể cho Hà nghe về bà.",
+      "examples": [
+       "phố cổ, quà quê",
+       "vẽ, xe, xứ sở; y tá, chú ý"
+      ]
+     },
+     {
+      "heading": "5. Luyện tập chính tả (Bài 29)",
+      "content": "k, gh, ngh viết trước i, e, ê.\nc, g, ng viết trước a, o, ô, ơ, u, ư.",
+      "examples": [
+       "cá cờ – chữ kí",
+       "gà gô – ghế gỗ; ngõ nhỏ – nghỉ hè"
+      ]
+     },
+     {
+      "heading": "6. Ôn tập Bài 30",
+      "content": "Đọc từ: phố cổ, qua phà, vỉa hè, đá quý, xa xa, xứ sở, cổ vũ.\nĐọc: Nhà bé ở Thủ đô, Thủ đô có Bờ Hồ. Quê bé ở Phú Thọ.\nKể chuyện: Kiến và dế mèn – nhắc con chăm chỉ như đàn kiến.",
+      "examples": [
+       "qua phà: qu + a; ph + a",
+       "Thủ đô, Bờ Hồ, Phú Thọ là tên riêng nên viết hoa"
+      ]
+     }
+    ],
+    "memorize": [
+     "Chữ q luôn đi với u thành qu: quà, quê, quý.",
+     "tr đọc \"trờ\" (tre, trê); ch đọc \"chờ\" (che, chợ).",
+     "s đọc \"sờ\" (sẻ, su su); x đọc \"xờ\" (xe, xa).",
+     "Vần ia, ua, ưa: chia, mua, đưa.",
+     "k, gh, ngh đứng trước i, e, ê.",
+     "Tên riêng viết hoa: Hà, Thủ đô, Phú Thọ."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t5-q1",
+     "q": "Tranh Bài 21: Bầy … non ríu ra ríu rít bên mẹ.",
+     "options": [
+      "sẻ",
+      "xẻ",
+      "sè",
+      "rẻ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 21 (r, s).\nDấu hiệu nhận biết: tên loài chim nhỏ, lông nâu, hay ở mái nhà.\nCách nghĩ: tên chim bắt đầu bằng s hay x? Bài 21 học chữ s.\nTự kiểm tra: \"xẻ\" là xẻ gỗ – nghĩa khác."
+    },
+    {
+     "id": "t5-q2",
+     "q": "Tranh Bài 22: Nam tô bức tranh cây …",
+     "options": [
+      "che",
+      "tè",
+      "trê",
+      "tre"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 22 (t, tr).\nDấu hiệu nhận biết: cây thân thẳng, có đốt, mọc thành lũy quanh làng.\nCách nghĩ: tên cây bắt đầu bằng tr hay ch?\nTự kiểm tra: \"trê\" là tên loài cá (cá trê)."
+    },
+    {
+     "id": "t5-q3",
+     "q": "Tranh Bài 23: Trung thu bé được … quà.",
+     "options": [
+      "chìa",
+      "tria",
+      "chia",
+      "thìa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 23 (th, ia).\nDấu hiệu nhận biết: tiếng cần điền có vần ia.\nCách nghĩ: mọi người được nhận phần quà, gọi là được ... quà. Tiếng này không có dấu thanh.\nTự kiểm tra: \"thìa\" là cái để xúc cơm."
+    },
+    {
+     "id": "t5-q4",
+     "q": "Tranh Bài 24: Mẹ đưa Hà đến lớp học …",
+     "options": [
+      "mua",
+      "múa",
+      "mưa",
+      "mùa"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 24 (ua, ưa).\nDấu hiệu nhận biết: lớp học nhảy theo nhạc; tiếng có vần ua và dấu sắc.\nCách nghĩ: các bạn nhảy theo nhạc gọi là gì? Con đọc từng tiếng và chú ý dấu thanh.\nTự kiểm tra: đọc lại cả câu, phải đúng nghĩa là lớp học nhảy theo nhạc."
+    },
+    {
+     "id": "t5-q5",
+     "q": "Bài 24: Mẹ đi chợ mua cá, mua … ",
+     "options": [
+      "của",
+      "cua",
+      "cưa",
+      "khua"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhớ câu đọc Bài 24.\nDấu hiệu nhận biết: con vật có càng, bò ngang; tiếng có vần ua.\nCách nghĩ: con vật này sống ở ruộng, ở biển, có 8 chân và 2 càng.\nTự kiểm tra: \"cưa\" là cái để cắt gỗ."
+    },
+    {
+     "id": "t5-q6",
+     "q": "🦀 là con gì?",
+     "options": [
+      "cua",
+      "cưa",
+      "của",
+      "cùa"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Gọi tên con vật trong hình.\nDấu hiệu nhận biết: tên có c và vần ua, không dấu.\nCách nghĩ: con nói tên con vật bò ngang, giọng đọc đều.\nTự kiểm tra: vần ưa (có râu) đọc khác vần ua."
+    },
+    {
+     "id": "t5-q7",
+     "q": "Tiếng nào có vần ia?",
+     "options": [
+      "mua",
+      "mưa",
+      "mẹ",
+      "mía"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ia.\nDấu hiệu nhận biết: vần ia gồm chữ i và chữ a.\nCách nghĩ: con che âm đầu m, nhìn phần còn lại của mỗi tiếng.\nTự kiểm tra: vần ua có u, vần ưa có ư."
+    },
+    {
+     "id": "t5-q8",
+     "q": "Tiếng nào có vần ưa?",
+     "options": [
+      "của",
+      "cua",
+      "cửa",
+      "chia"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ưa (ư có râu).\nDấu hiệu nhận biết: nhìn chữ u có râu không.\nCách nghĩ: con che âm đầu, xem phần vần còn lại.\nTự kiểm tra: \"của\" có vần ua (u không râu)."
+    },
+    {
+     "id": "t5-q9",
+     "q": "🚗 là gì? Chọn từ đúng.",
+     "options": [
+      "ô to",
+      "ổ tô",
+      "ô tô",
+      "ô thô"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Viết đúng tên chiếc xe trong hình.\nDấu hiệu nhận biết: hai tiếng đều có chữ ô, không có dấu thanh.\nCách nghĩ: con đọc to tên xe, nghe giọng đều, chữ t đọc \"tờ\".\nTự kiểm tra: chú ý chữ ô có mũ ở cả hai tiếng."
+    },
+    {
+     "id": "t5-q10",
+     "q": "Từ nào viết đúng?",
+     "options": [
+      "cá chê",
+      "cá trê",
+      "cá tre",
+      "ká trê"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết đúng tên loài cá da trơn, có râu.\nDấu hiệu nhận biết: tên cá viết bằng tr và ê.\nCách nghĩ: con kiểm tra c/k, tr/ch và chữ e/ê.\nTự kiểm tra: \"tre\" là cây tre."
+    },
+    {
+     "id": "t5-q11",
+     "q": "Chữ q luôn đi cùng chữ nào?",
+     "options": [
+      "u",
+      "a",
+      "i",
+      "h"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nhớ cách viết âm \"quờ\".\nDấu hiệu nhận biết: quà, quê, quý – nhìn chữ đứng ngay sau q.\nCách nghĩ: con gạch chân chữ đứng ngay sau q trong cả ba tiếng.\nTự kiểm tra: ph mới là chữ có h đi kèm."
+    },
+    {
+     "id": "t5-q12",
+     "q": "Tranh Bài 26: Cả nhà từ phố về thăm …",
+     "options": [
+      "quà",
+      "phố",
+      "quý",
+      "quê"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 26 (ph, qu).\nDấu hiệu nhận biết: nơi ông bà ở, có đồng ruộng; tiếng bắt đầu bằng qu.\nCách nghĩ: từ thành phố, cả nhà về đâu?\nTự kiểm tra: \"quà\" là món quà."
+    },
+    {
+     "id": "t5-q13",
+     "q": "Bài 26: Bà cho bé quà … ",
+     "options": [
+      "phố",
+      "quý",
+      "xa",
+      "quê"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhớ câu đọc Bài 26.\nDấu hiệu nhận biết: món quà bà mang từ nơi bà ở; tiếng có qu và ê.\nCách nghĩ: bà ở nông thôn mang quà lên cho bé, gọi là quà gì?\nTự kiểm tra: đọc lại cả câu cho hợp nghĩa."
+    },
+    {
+     "id": "t5-q14",
+     "q": "Tranh Bài 27: Hà vẽ …",
+     "options": [
+      "sẻ non",
+      "cây tre",
+      "xe đạp",
+      "lá mía"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 27 (v, x).\nDấu hiệu nhận biết: bài học chữ v, x; thứ Hà vẽ có chữ x.\nCách nghĩ: phương tiện có hai bánh, con đạp chân cho đi, tên bắt đầu bằng x.\nTự kiểm tra: cây tre là tranh của Nam ở Bài 22."
+    },
+    {
+     "id": "t5-q15",
+     "q": "Bài 27: Quê Hà là xứ sở của …",
+     "options": [
+      "mía",
+      "dừa",
+      "na",
+      "chè"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhớ câu đọc Bài 27.\nDấu hiệu nhận biết: loại cây cao, quả to có nước ngọt; tiếng có vần ưa.\nCách nghĩ: tên cây có d và vần ưa, dấu huyền.\nTự kiểm tra: \"mía\" có vần ia, không phải ưa."
+    },
+    {
+     "id": "t5-q16",
+     "q": "Tranh Bài 28: Thời gian quý hơn …",
+     "options": [
+      "vàng bạc",
+      "quà quê",
+      "xe đạp",
+      "sữa chua"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 28 (chữ y).\nDấu hiệu nhận biết: câu nói nhắc con thời gian rất đáng giá.\nCách nghĩ: thứ gì quý giá, đắt tiền, sáng lấp lánh?\nTự kiểm tra: đọc lại cả câu xem có phải lời khuyên quý thời gian không."
+    },
+    {
+     "id": "t5-q17",
+     "q": "Bài 28: Hà chú … nghe dì kể.",
+     "options": [
+      "ý",
+      "í",
+      "ỳ",
+      "y"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhớ câu đọc Bài 28 (chữ y).\nDấu hiệu nhận biết: \"chú ...\" là tập trung lắng nghe; tiếng viết bằng y dài.\nCách nghĩ: tiếng này viết bằng chữ y và có dấu sắc.\nTự kiểm tra: chữ i ngắn không dùng trong từ này."
+    },
+    {
+     "id": "t5-q18",
+     "q": "Điền s hay x: … e đạp",
+     "options": [
+      "s",
+      "ch",
+      "tr",
+      "x"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chọn chữ đầu cho tiếng \"...e\" trong xe đạp.\nDấu hiệu nhận biết: tranh Bài 27 học chữ v, x.\nCách nghĩ: con nhớ lại câu \"Hà vẽ ... e đạp\" trong sách.\nTự kiểm tra: \"se\" không có nghĩa trong từ này."
+    },
+    {
+     "id": "t5-q19",
+     "q": "Điền tr hay ch: … ợ cá",
+     "options": [
+      "tr",
+      "th",
+      "ch",
+      "kh"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn chữ đầu cho tiếng chỉ nơi mua bán.\nDấu hiệu nhận biết: từ đã học ở Bài 15: \"... ợ cá\".\nCách nghĩ: con nhớ câu \"Dì Kha cho Hà đi ...\".\nTự kiểm tra: \"trợ\" là giúp đỡ – nghĩa khác."
+    },
+    {
+     "id": "t5-q20",
+     "q": "Bài 29: k viết trước những chữ nào?",
+     "options": [
+      "a, o, ô",
+      "i, e, ê",
+      "o, u, ư",
+      "a, ơ, u"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nhớ luật chính tả c/k ở Bài 29.\nDấu hiệu nhận biết: chữ kí, kẻ, kệ – nhìn chữ đứng sau k.\nCách nghĩ: con gạch chân chữ đứng sau k.\nTự kiểm tra: cá, cỏ, cô viết c."
+    },
+    {
+     "id": "t5-q21",
+     "q": "Tiếng nào viết đúng chính tả?",
+     "options": [
+      "cí",
+      "kí",
+      "cé",
+      "kô"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm tiếng viết đúng luật c/k.\nDấu hiệu nhận biết: k đi với i, e, ê; c đi với a, o, ô...\nCách nghĩ: con đọc từng tiếng, kiểm tra chữ đứng sau c/k có đúng luật không.\nTự kiểm tra: \"kô\" sai vì k không đứng trước ô."
+    },
+    {
+     "id": "t5-q22",
+     "q": "Từ nào viết SAI chính tả?",
+     "options": [
+      "ngỉ hè",
+      "ghế gỗ",
+      "cá cờ",
+      "kẻ ô"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm từ viết sai luật chính tả.\nDấu hiệu nhận biết: trước i, e, ê phải viết k, gh, ngh.\nCách nghĩ: con kiểm tra từng tiếng: chữ đầu là gì, chữ đứng sau là gì, có đúng luật không?\nTự kiểm tra: \"ghế\" đứng trước ê viết gh là đúng."
+    },
+    {
+     "id": "t5-q23",
+     "q": "Bài 30: Nhà bé ở Thủ đô, Thủ đô có …",
+     "options": [
+      "Phú Thọ",
+      "phố cổ",
+      "bờ đê",
+      "Bờ Hồ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhớ đoạn đọc Bài 30.\nDấu hiệu nhận biết: một cái hồ nổi tiếng ở Thủ đô, viết hoa.\nCách nghĩ: con nhớ câu Bài 26: \"Bố đưa bà đi ..., đi phố cổ\".\nTự kiểm tra: Phú Thọ là quê của bé."
+    },
+    {
+     "id": "t5-q24",
+     "q": "Bài 30: Quê bé ở đâu?",
+     "options": [
+      "Thủ đô",
+      "Bờ Hồ",
+      "Phú Thọ",
+      "phố cổ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhớ đoạn đọc Bài 30.\nDấu hiệu nhận biết: tên một tỉnh, có ph và th.\nCách nghĩ: nhà bé ở Thủ đô, còn quê bé ở tỉnh nào?\nTự kiểm tra: Bờ Hồ là nơi ở Thủ đô."
+    },
+    {
+     "id": "t5-q25",
+     "q": "Câu chuyện ở Bài 30 tên là gì?",
+     "options": [
+      "Chó sói và cừu non",
+      "Búp bê và dế mèn",
+      "Kiến và dế mèn",
+      "Con quạ thông minh"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhớ tên truyện kể ở Bài 30.\nDấu hiệu nhận biết: hai nhân vật là hai con vật nhỏ: một con chăm chỉ, một con hay chơi.\nCách nghĩ: con vật nào chăm tha mồi? con vật nào hay kêu re re?\nTự kiểm tra: truyện búp bê ở Bài 5."
+    },
+    {
+     "id": "t5-q26",
+     "q": "Câu chuyện ở Bài 25 tên là gì?",
+     "options": [
+      "Kiến và dế mèn",
+      "Chó sói và cừu non",
+      "Cô chủ không biết quý tình bạn",
+      "Gà nâu và vịt xám"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhớ tên truyện kể ở Bài 25.\nDấu hiệu nhận biết: một con vật hung dữ và một con vật nhỏ hiền lành có bộ lông xoăn.\nCách nghĩ: con thú dữ hay rình bắt cừu là con gì?\nTự kiểm tra: truyện kiến và dế mèn ở Bài 30."
+    },
+    {
+     "id": "t5-q27",
+     "q": "Truyện \"Kiến và dế mèn\" khuyên con điều gì?",
+     "options": [
+      "chăm chỉ như đàn kiến",
+      "ham chơi như dế mèn",
+      "ngủ thật nhiều",
+      "không cần làm việc"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bài học của truyện Bài 30.\nDấu hiệu nhận biết: kiến chăm làm, dế mèn chỉ mải chơi.\nCách nghĩ: con nên học theo con vật nào? Vì sao?\nTự kiểm tra: lời khuyên phải là việc tốt."
+    },
+    {
+     "id": "t5-q28",
+     "q": "Bài 25: Mùa thu, nhà bà có na, có …",
+     "options": [
+      "thìa",
+      "lê",
+      "dừa",
+      "thị"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhớ câu đọc Bài 25.\nDấu hiệu nhận biết: câu có hai phần: mùa hè có dừa, có lê; mùa thu có na, có ...\nCách nghĩ: quả màu vàng, thơm, có trong truyện cổ tích Tấm Cám; tiếng có th.\nTự kiểm tra: dừa và lê là quả của mùa hè trong câu."
+    },
+    {
+     "id": "t5-q29",
+     "q": "Tiếng nào có chữ ph?",
+     "options": [
+      "quê",
+      "vẽ",
+      "xa",
+      "phố"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm tiếng có âm đầu ph.\nDấu hiệu nhận biết: ph gồm chữ p và chữ h.\nCách nghĩ: con nhìn hai chữ đầu của mỗi tiếng.\nTự kiểm tra: qu gồm q và u, khác ph."
+    },
+    {
+     "id": "t5-q30",
+     "q": "Từ nào có vần ua?",
+     "options": [
+      "lưa thưa",
+      "lá mía",
+      "khế chua",
+      "cửa sổ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm từ có tiếng mang vần ua (Bài 25).\nDấu hiệu nhận biết: vần ua có chữ u KHÔNG có râu.\nCách nghĩ: con tìm trong từng từ tiếng có u và a đứng liền nhau.\nTự kiểm tra: \"lưa thưa\", \"cửa\" có vần ưa (có râu)."
+    },
+    {
+     "id": "t5-q31",
+     "q": "\"lưa thưa\" nghĩa là gì?",
+     "options": [
+      "rất đông",
+      "thưa thớt, không dày",
+      "rất to",
+      "màu xanh"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hiểu nghĩa từ lưa thưa (Bài 25).\nDấu hiệu nhận biết: \"cây cối lưa thưa\" – cây mọc cách xa nhau.\nCách nghĩ: nếu chỉ có vài cây đứng cách xa nhau thì trông thế nào?\nTự kiểm tra: nghĩa phải trái với \"dày, đông\"."
+    },
+    {
+     "id": "t5-q32",
+     "q": "Ghép: th + ia + dấu huyền = ?",
+     "options": [
+      "thìa",
+      "thía",
+      "chìa",
+      "thừa"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Ghép th với vần ia, thêm dấu huyền.\nDấu hiệu nhận biết: dấu huyền đặt trên chữ i của vần ia.\nCách nghĩ: thờ – ia – thia – huyền – ...\nTự kiểm tra: tiếng này là đồ dùng để xúc cơm, xúc canh."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Bài 31–40. Vần an, ăn, ân ... oi, ôi, ơi (vần có n, m, i/y ở cuối)",
+   "theory": {
+    "intro": "Bài 31–40 sách Tiếng Việt 1 (tập một): con học các vần kết thúc bằng n, m, i/y: an, ăn, ân, on, ôn, ơn, en, ên, in, un, am, ăm, âm, om, ôm, ơm, em, êm, im, um, ai, ay, ây, oi, ôi, ơi. Hai bài ôn tập có truyện \"Gà nâu và vịt xám\", \"Hai người bạn và con gấu\".",
+    "sections": [
+     {
+      "heading": "1. Vần có n ở cuối (Bài 31–33)",
+      "content": "an, ăn, ân: các vần có chữ n ở cuối, khác nhau ở chữ đứng trước (a, ă, â).\nTranh Bài 31: Ngựa vằn và hươu cao cổ là đôi bạn thân.\non, ôn, ơn – Tranh Bài 32: Sơn ca véo von: Mẹ ơi, con đã lớn khôn.\nen, ên, in, un – Tranh Bài 33: Cún con nhìn thấy dế mèn trên tàu lá.",
+      "examples": [
+       "bạn thân, khăn rằn (an, ăn, ân)",
+       "véo von, lớn khôn (on, ôn, ơn)",
+       "dế mèn, nhìn, cún (en, in, un)"
+      ]
+     },
+     {
+      "heading": "2. Vần có m ở cuối (Bài 34, 36, 37)",
+      "content": "am, ăm, âm – Tranh Bài 34: Nhện ngắm nghía tấm lưới vừa làm xong.\nom, ôm, ơm – Tranh Bài 36: Hương cốm thơm thôn xóm.\nem, êm, im, um – Bài 37: Chim ri cần cù tìm cỏ khô về làm tổ. Đêm qua, nó bị ốm.",
+      "examples": [
+       "làm, ngắm, tấm (am, ăm, âm)",
+       "xóm, cốm, thơm (om, ôm, ơm)",
+       "đêm, chim, tìm, túm (êm, im, um)"
+      ]
+     },
+     {
+      "heading": "3. Vần ai, ay, ây – oi, ôi, ơi (Bài 38, 39)",
+      "content": "ai, ay, ây: vần có a ở đầu, khác nhau ở chữ cuối (i hoặc y) và chữ a/â.\nTranh Bài 38: Hai bạn thi nhảy dây.\noi, ôi, ơi: cùng có i ở cuối.\nTranh Bài 39: Voi con mời bạn đi xem hội.",
+      "examples": [
+       "hai (ai), nhảy (ay), dây (ây)",
+       "voi (oi), hội (ôi), mời (ơi)"
+      ]
+     },
+     {
+      "heading": "4. Ôn tập Bài 35",
+      "content": "Đọc từ: củ sắn, tấm gỗ, khôn lớn, bàn chân, bến đò, đèn pin, mưa phùn, ngọn cỏ, trạm y tế, chăm chỉ.\nĐọc câu: Mùa hè, ve râm ran, sen nở thắm. Lũ trẻ nô đùa trên thảm cỏ ven hồ.\nKể chuyện: Gà nâu và vịt xám – biết trân trọng tình bạn.",
+      "examples": [
+       "ve râm ran: tiếng ran có vần an",
+       "sen nở thắm: sen (en), thắm (ăm)"
+      ]
+     },
+     {
+      "heading": "5. Ôn tập Bài 40",
+      "content": "Ôn các vần om, ôm, ơm, em, êm, im, um, ai, ay, ây, oi, ôi, ơi.\nĐọc: xóm, nồm, rơm, kém, nêm, sim, chùm, tai, hãy, đấy, hỏi, hội, khơi.\nKể chuyện: Hai người bạn và con gấu.",
+      "examples": [
+       "chùm (um), khơi (ơi)",
+       "hãy (ay), đấy (ây)"
+      ]
+     }
+    ],
+    "memorize": [
+     "Tách tiếng = âm đầu + vần + dấu thanh: bạn = b + an + dấu nặng.",
+     "ă, â luôn có chữ cuối đi kèm: ăn, ân, ăm, âm, ay, ây.",
+     "ai và ay đọc khác nhau: hai – hay.",
+     "Câu Bài 31: Ngựa vằn và hươu cao cổ là đôi bạn thân.",
+     "Câu Bài 38: Hai bạn thi nhảy dây.",
+     "Câu Bài 39: Voi con mời bạn đi xem hội."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t6-q1",
+     "q": "Tiếng \"bạn\" có vần gì?",
+     "options": [
+      "an",
+      "ăn",
+      "ân",
+      "am"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm vần trong tiếng bạn.\nDấu hiệu nhận biết: vần là phần đứng sau âm đầu (bỏ dấu thanh).\nCách nghĩ: con che chữ b và dấu nặng, phần còn lại là gì?\nTự kiểm tra: ghép lại b + vần + dấu nặng phải đọc ra \"bạn\"."
+    },
+    {
+     "id": "t6-q2",
+     "q": "Tranh Bài 31: Ngựa vằn và hươu cao cổ là đôi bạn …",
+     "options": [
+      "thăn",
+      "than",
+      "thơn",
+      "thân"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 31 (an, ăn, ân).\nDấu hiệu nhận biết: \"bạn ...\" là bạn rất gần gũi, quý nhau.\nCách nghĩ: tiếng cần điền có vần ân (â có mũ).\nTự kiểm tra: \"than\" là than củi – nghĩa khác."
+    },
+    {
+     "id": "t6-q3",
+     "q": "Tranh Bài 32: Sơn ca véo von: Mẹ ơi, con đã lớn …",
+     "options": [
+      "khơn",
+      "khon",
+      "khôn",
+      "khân"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 32 (on, ôn, ơn).\nDấu hiệu nhận biết: \"lớn ...\" là đã lớn và biết nghĩ, biết làm.\nCách nghĩ: tiếng cần điền có kh và vần ôn.\nTự kiểm tra: đọc lại \"lớn ...\" phải ra một từ quen thuộc."
+    },
+    {
+     "id": "t6-q4",
+     "q": "Tranh Bài 33: Cún con nhìn thấy dế … trên tàu lá.",
+     "options": [
+      "mền",
+      "mèn",
+      "mìn",
+      "mùn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 33 (en, ên, in, un).\nDấu hiệu nhận biết: tên con vật nhỏ, kêu re re: dế ...\nCách nghĩ: tiếng này có vần en (e không mũ) và dấu huyền.\nTự kiểm tra: \"mền\" là cái chăn – nghĩa khác."
+    },
+    {
+     "id": "t6-q5",
+     "q": "Tranh Bài 34: Nhện ngắm nghía tấm … vừa làm xong.",
+     "options": [
+      "lá",
+      "lưới",
+      "khăn",
+      "rèm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 34 (am, ăm, âm).\nDấu hiệu nhận biết: nhện giăng tơ làm ra cái gì để bắt mồi?\nCách nghĩ: con nhớ tranh: nhện nhìn ngắm thứ nó vừa giăng bằng tơ.\nTự kiểm tra: đọc lại cả câu cho hợp nghĩa."
+    },
+    {
+     "id": "t6-q6",
+     "q": "Tranh Bài 36: Hương … thơm thôn xóm.",
+     "options": [
+      "cốm",
+      "cơm",
+      "com",
+      "cám"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 36 (om, ôm, ơm).\nDấu hiệu nhận biết: món ăn làm từ lúa non, màu xanh, rất thơm, có vần ôm.\nCách nghĩ: chú ý vần ôm (ô có mũ) và dấu sắc.\nTự kiểm tra: \"cơm\" có vần ơm, không có dấu."
+    },
+    {
+     "id": "t6-q7",
+     "q": "Bài 37: Chim ri cần cù tìm cỏ khô về làm …",
+     "options": [
+      "nhà",
+      "ổ",
+      "chăn",
+      "tổ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 37.\nDấu hiệu nhận biết: chỗ ở của chim, làm bằng cỏ khô, rơm.\nCách nghĩ: chim tha cỏ về để làm gì cho mình ở?\nTự kiểm tra: đọc lại cả câu."
+    },
+    {
+     "id": "t6-q8",
+     "q": "Bài 37: Ai đến thăm chim ri bị ốm?",
+     "options": [
+      "ngựa vằn và hươu",
+      "cún con và dế mèn",
+      "chim sẻ và chim sơn ca",
+      "voi con"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhớ đoạn đọc Bài 37.\nDấu hiệu nhận biết: hai bạn cũng là loài chim, đem cho ri túm rơm.\nCách nghĩ: con nhớ câu cuối: \"Chim ri cảm ơn ... và ...\".\nTự kiểm tra: ngựa vằn và hươu ở tranh Bài 31."
+    },
+    {
+     "id": "t6-q9",
+     "q": "Bài 37: Chim sẻ và sơn ca đem cho chim ri cái gì?",
+     "options": [
+      "chùm nho",
+      "cốm thơm",
+      "túm rơm",
+      "quả sim"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhớ đoạn đọc Bài 37.\nDấu hiệu nhận biết: thứ để lót tổ cho ấm; tiếng có vần um và ơm.\nCách nghĩ: con nhớ câu: \"... đem cho nó túm ...\".\nTự kiểm tra: thứ đem cho phải dùng được để làm tổ."
+    },
+    {
+     "id": "t6-q10",
+     "q": "Tranh Bài 38: Hai bạn thi … dây.",
+     "options": [
+      "nhẩy",
+      "nhảy",
+      "nhải",
+      "nhay"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 38 (ai, ay, ây).\nDấu hiệu nhận biết: trò chơi dùng sợi dây, bật lên cao; tiếng có vần ay.\nCách nghĩ: vần ay viết a + y; dấu hỏi.\nTự kiểm tra: \"nhải\" sai vần."
+    },
+    {
+     "id": "t6-q11",
+     "q": "Tranh Bài 39: Voi con mời bạn đi xem …",
+     "options": [
+      "hội",
+      "hỏi",
+      "hơi",
+      "hai"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 39 (oi, ôi, ơi).\nDấu hiệu nhận biết: nơi đông vui có trò chơi, cờ hoa; tiếng có vần ôi.\nCách nghĩ: chú ý vần ôi (ô có mũ) và dấu nặng.\nTự kiểm tra: \"hỏi\" là hỏi bài – nghĩa khác."
+    },
+    {
+     "id": "t6-q12",
+     "q": "🐘 là con gì?",
+     "options": [
+      "vôi",
+      "với",
+      "vơi",
+      "voi"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Gọi tên con vật to, có vòi dài.\nDấu hiệu nhận biết: tên có v và vần oi, không dấu.\nCách nghĩ: chú ý chữ o không mũ, không râu.\nTự kiểm tra: \"vôi\" là vôi quét tường."
+    },
+    {
+     "id": "t6-q13",
+     "q": "Tiếng nào có vần ăn?",
+     "options": [
+      "than",
+      "thân",
+      "khôn",
+      "khăn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ăn.\nDấu hiệu nhận biết: chữ ă có dấu hình cái chén (˘) trên đầu.\nCách nghĩ: con che âm đầu, nhìn vần của từng tiếng.\nTự kiểm tra: â có mũ nhọn, khác ă."
+    },
+    {
+     "id": "t6-q14",
+     "q": "Tiếng nào có vần un?",
+     "options": [
+      "cân",
+      "con",
+      "cún",
+      "cơn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần un.\nDấu hiệu nhận biết: vần un gồm u + n.\nCách nghĩ: che âm đầu c, xem phần vần.\nTự kiểm tra: on, ôn, ơn có o, ô, ơ chứ không có u."
+    },
+    {
+     "id": "t6-q15",
+     "q": "Tiếng nào có vần âm?",
+     "options": [
+      "tám",
+      "tấm",
+      "tôm",
+      "tim"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần âm (â có mũ).\nDấu hiệu nhận biết: vần âm gồm â + m.\nCách nghĩ: con nhìn chữ đứng trước m: a, â, ô hay i?\nTự kiểm tra: \"tám\" có vần am (a không mũ)."
+    },
+    {
+     "id": "t6-q16",
+     "q": "Tiếng nào có vần ây?",
+     "options": [
+      "dây",
+      "dày",
+      "dai",
+      "dơi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ây.\nDấu hiệu nhận biết: vần ây gồm â + y.\nCách nghĩ: con nhìn chữ a có mũ không và chữ cuối là i hay y.\nTự kiểm tra: vần ay không có mũ; vần ai kết thúc bằng i."
+    },
+    {
+     "id": "t6-q17",
+     "q": "Vần ai và vần ay khác nhau ở đâu?",
+     "options": [
+      "chữ cuối i và y",
+      "chữ đầu a và â",
+      "dấu thanh",
+      "số chữ cái"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh vần ai và ay.\nDấu hiệu nhận biết: cả hai vần đều có chữ a đứng đầu.\nCách nghĩ: con viết hai vần ra, nhìn chữ thứ hai của mỗi vần.\nTự kiểm tra: cả hai vần đều có 2 chữ cái."
+    },
+    {
+     "id": "t6-q18",
+     "q": "Bài 35: Mùa hè, ve râm ran, … nở thắm.",
+     "options": [
+      "sên",
+      "sin",
+      "sơn",
+      "sen"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhớ câu đọc Bài 35.\nDấu hiệu nhận biết: loài hoa mọc ở đầm, nở vào mùa hè; tiếng có vần en.\nCách nghĩ: chú ý vần en (e không mũ).\nTự kiểm tra: \"sên\" là con ốc sên."
+    },
+    {
+     "id": "t6-q19",
+     "q": "Bài 35: Lũ trẻ nô đùa trên thảm cỏ ven …",
+     "options": [
+      "sông",
+      "đê",
+      "hồ",
+      "nhà"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhớ câu đọc Bài 35.\nDấu hiệu nhận biết: chỗ có nước rộng, con đã gặp ở \"bờ ...\" (Bài 12).\nCách nghĩ: con nhớ câu \"Le le bơi ở bờ ...\".\nTự kiểm tra: đọc lại cả câu."
+    },
+    {
+     "id": "t6-q20",
+     "q": "Câu chuyện ở Bài 35 tên là gì?",
+     "options": [
+      "Hai người bạn và con gấu",
+      "Gà nâu và vịt xám",
+      "Kiến và dế mèn",
+      "Chó sói và cừu non"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhớ tên truyện kể ở Bài 35.\nDấu hiệu nhận biết: hai con vật nuôi trong nhà, có màu lông khác nhau.\nCách nghĩ: một con gáy ò ó o, một con kêu cạp cạp.\nTự kiểm tra: truyện con gấu ở Bài 40."
+    },
+    {
+     "id": "t6-q21",
+     "q": "Câu chuyện ở Bài 40 tên là gì?",
+     "options": [
+      "Gà nâu và vịt xám",
+      "Hai người bạn và con gấu",
+      "Con quạ thông minh",
+      "Kiến và dế mèn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhớ tên truyện kể ở Bài 40.\nDấu hiệu nhận biết: nhân vật là hai người bạn và một con thú to trong rừng.\nCách nghĩ: con thú to, lông đen, thích ăn mật ong là con gì?\nTự kiểm tra: truyện gà và vịt ở Bài 35."
+    },
+    {
+     "id": "t6-q22",
+     "q": "Truyện \"Gà nâu và vịt xám\" nhắc con điều gì?",
+     "options": [
+      "biết trân trọng tình bạn",
+      "phải bơi thật giỏi",
+      "không ra khỏi nhà",
+      "ăn thật nhanh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bài học của truyện Bài 35.\nDấu hiệu nhận biết: truyện kể về hai con vật là bạn của nhau.\nCách nghĩ: câu chuyện về đôi bạn thì muốn dạy con điều gì về bạn bè?\nTự kiểm tra: lời khuyên phải nói về bạn bè."
+    },
+    {
+     "id": "t6-q23",
+     "q": "Từ nào viết đúng?",
+     "options": [
+      "đèn pinh",
+      "đền pin",
+      "đèn piên",
+      "đèn pin"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Viết đúng tên đồ vật soi sáng cầm tay (Bài 35).\nDấu hiệu nhận biết: đèn có vần en, pin có vần in.\nCách nghĩ: con đánh vần từng tiếng: đ – en – huyền; p – in.\nTự kiểm tra: \"đền\" là ngôi đền."
+    },
+    {
+     "id": "t6-q24",
+     "q": "Từ nào viết đúng?",
+     "options": [
+      "chăm trỉ",
+      "trăm chỉ",
+      "chăm chỉ",
+      "châm chỉ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Viết đúng từ chỉ người siêng năng (Bài 35).\nDấu hiệu nhận biết: cả hai tiếng đều bắt đầu bằng ch; tiếng đầu có vần ăm.\nCách nghĩ: con kiểm tra ch/tr ở cả hai tiếng và vần ăm/âm.\nTự kiểm tra: \"trăm\" là số trăm – nghĩa khác."
+    },
+    {
+     "id": "t6-q25",
+     "q": "Ghép: ch + um + dấu huyền = ?",
+     "options": [
+      "chúm",
+      "chum",
+      "chùm",
+      "trùm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ghép ch với vần um, thêm dấu huyền.\nDấu hiệu nhận biết: dấu huyền đặt trên chữ u.\nCách nghĩ: chờ – um – chum – huyền – ...\nTự kiểm tra: âm đầu phải là ch."
+    },
+    {
+     "id": "t6-q26",
+     "q": "Ghép: m + ơi + dấu huyền = ?",
+     "options": [
+      "mới",
+      "mời",
+      "mồi",
+      "mài"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ghép m với vần ơi, thêm dấu huyền.\nDấu hiệu nhận biết: vần ơi có chữ ơ (có râu).\nCách nghĩ: mờ – ơi – mơi – huyền – ...\nTự kiểm tra: \"mồi\" có vần ôi, không phải ơi."
+    },
+    {
+     "id": "t6-q27",
+     "q": "🍚 Bát … trắng thơm.",
+     "options": [
+      "cơm",
+      "cốm",
+      "com",
+      "căm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Gọi tên thức ăn nấu từ gạo.\nDấu hiệu nhận biết: tiếng có c và vần ơm, không dấu.\nCách nghĩ: con ăn món này hằng ngày; chú ý chữ ơ có râu.\nTự kiểm tra: \"cốm\" là món làm từ lúa non."
+    },
+    {
+     "id": "t6-q28",
+     "q": "Vần nào KHÔNG có chữ m ở cuối?",
+     "options": [
+      "om",
+      "êm",
+      "ăm",
+      "ơn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm vần kết thúc bằng chữ khác m.\nDấu hiệu nhận biết: nhìn chữ cuối cùng của mỗi vần.\nCách nghĩ: con đọc từng vần và chỉ vào chữ cuối.\nTự kiểm tra: có 3 vần cùng kết thúc giống nhau."
+    },
+    {
+     "id": "t6-q29",
+     "q": "\"trạm y tế\" là nơi nào?",
+     "options": [
+      "nơi bán rau",
+      "nơi học bài",
+      "nơi đỗ tàu",
+      "nơi khám chữa bệnh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hiểu nghĩa từ trạm y tế (Bài 35).\nDấu hiệu nhận biết: \"y tế\" là việc chăm sóc sức khỏe.\nCách nghĩ: khi bị ốm ở xã, người ta đến đâu?\nTự kiểm tra: nơi đỗ tàu là nhà ga."
+    },
+    {
+     "id": "t6-q30",
+     "q": "Tiếng \"hỏi\" có vần gì?",
+     "options": [
+      "ôi",
+      "ơi",
+      "oi",
+      "ai"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm vần trong tiếng hỏi (Bài 40).\nDấu hiệu nhận biết: dấu hỏi không phải là một phần của vần.\nCách nghĩ: che chữ h và dấu thanh, nhìn chữ o có mũ hay râu không.\nTự kiểm tra: \"hội\" mới có vần ôi."
+    },
+    {
+     "id": "t6-q31",
+     "q": "Tiếng nào có vần ay?",
+     "options": [
+      "đấy",
+      "hãy",
+      "tai",
+      "hội"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ay (Bài 40).\nDấu hiệu nhận biết: vần ay gồm a + y, a không có mũ.\nCách nghĩ: che âm đầu và dấu thanh, xem phần vần.\nTự kiểm tra: \"đấy\" có â có mũ nên là vần ây."
+    },
+    {
+     "id": "t6-q32",
+     "q": "Câu \"Hai bạn thi nhảy dây\" có những vần nào trong bài 38?",
+     "options": [
+      "ai, ay, ây",
+      "an, ăn, ân",
+      "oi, ôi, ơi",
+      "am, ăm, âm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm ba vần có trong câu dưới tranh Bài 38.\nDấu hiệu nhận biết: nhìn vần của các tiếng hai, nhảy, dây.\nCách nghĩ: con tách vần từng tiếng: h – ?, nh – ?, d – ?\nTự kiểm tra: đọc lại tên bài 38 để đối chiếu."
+    },
+    {
+     "id": "t6-q33",
+     "q": "\"mưa phùn\" là mưa thế nào?",
+     "options": [
+      "mưa nhỏ, hạt rất mịn",
+      "mưa rất to",
+      "mưa có sấm sét",
+      "mưa đá"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hiểu nghĩa từ mưa phùn (Bài 35).\nDấu hiệu nhận biết: mưa phùn hay có vào mùa xuân, bay lất phất.\nCách nghĩ: hạt mưa phùn to hay nhỏ? Có ào ào không?\nTự kiểm tra: mưa to ào ào gọi là mưa rào."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Bài 41–50. Vần ui, ưi, ao, eo, au, âu, êu, iu, ưu; vần có c, t ở cuối",
+   "theory": {
+    "intro": "Bài 41–50 sách Tiếng Việt 1 (tập một): con học vần có u, o ở cuối (ui, ưi, ao, eo, au, âu, êu, iu, ưu) và vần có c, t ở cuối (ac, ăc, âc, oc, ôc, uc, ưc, at, ăt, ât, ot, ôt, ơt). Hai bài ôn tập có truyện \"Sự tích bông hoa cúc trắng\" và \"Bài học đầu tiên của thỏ con\".",
+    "sections": [
+     {
+      "heading": "1. Vần ui, ưi – ao, eo (Bài 41, 42)",
+      "content": "ui, ưi: có i ở cuối.\nTranh Bài 41: Bà gửi cho Hà túi kẹo.\nao, eo: có o ở cuối.\nTranh Bài 42: Ao thu lạnh lẽo nước trong veo.",
+      "examples": [
+       "túi (ui), gửi (ưi)",
+       "ao (ao), lẽo, veo, kẹo (eo)"
+      ]
+     },
+     {
+      "heading": "2. Vần au, âu, êu – iu, ưu (Bài 43, 44)",
+      "content": "Các vần này đều có u ở cuối.\nTranh Bài 43: Đàn sẻ nâu kêu ríu rít ở sau nhà.\nTranh Bài 44: Bà đã nghỉ hưu mà luôn bận bịu.",
+      "examples": [
+       "sau (au), nâu (âu), kêu (êu)",
+       "ríu, bịu (iu), hưu (ưu)"
+      ]
+     },
+     {
+      "heading": "3. Ôn tập Bài 45",
+      "content": "Đọc: củi, cửi, chào, đẽo, rau, cau, rêu, dịu, sưu.\nTừ: khâu vá, gửi quà, ngôi sao, vui vẻ, kêu gọi, chịu khó, cây cau, kéo co, mưu trí.\nKể chuyện: Sự tích bông hoa cúc trắng.",
+      "examples": [
+       "kéo co: tiếng kéo có vần eo",
+       "chịu khó: tiếng chịu có vần iu"
+      ]
+     },
+     {
+      "heading": "4. Vần có c ở cuối (Bài 46, 47)",
+      "content": "ac, ăc, âc – Tranh Bài 46: Tây Bắc có ruộng bậc thang, có thác nước.\noc, ôc, uc, ưc – Tranh Bài 47: Ở góc vườn, cạnh gốc cau, khóm cúc nở hoa vàng rực.\nVần có c ở cuối chỉ đi với dấu sắc hoặc dấu nặng.",
+      "examples": [
+       "thác (ac), Bắc (ăc), bậc (âc)",
+       "góc (oc), gốc (ôc), cúc (uc), rực (ưc)"
+      ]
+     },
+     {
+      "heading": "5. Vần có t ở cuối (Bài 48, 49)",
+      "content": "at, ăt, ât – Tranh Bài 48: Nam bắt nhịp cho tất cả các bạn hát.\not, ôt, ơt – Tranh Bài 49: Vườn nhà bà có ớt, rau ngót và cà rốt.\nVần có t ở cuối cũng chỉ đi với dấu sắc hoặc dấu nặng.",
+      "examples": [
+       "hát (at), bắt (ăt), tất (ât)",
+       "ngót (ot), rốt (ôt), ớt (ơt)"
+      ]
+     },
+     {
+      "heading": "6. Ôn tập Bài 50",
+      "content": "Đọc từ: bật lửa, cột mốc, đôi mắt, lọ mực, hạt thóc, lác đác, giấc mơ, xúc xắc, quả ớt, gót chân.\nĐọc: Gà mẹ dẫn đàn con đi ăn. Gà mẹ ủ ấm cho các con.\nKể chuyện: Bài học đầu tiên của thỏ con – biết nói lời cảm ơn, xin lỗi.",
+      "examples": [
+       "hạt thóc: hạt (at), thóc (oc)",
+       "lọ mực: mực (ưc)"
+      ]
+     }
+    ],
+    "memorize": [
+     "Vần có c, t ở cuối chỉ có dấu sắc hoặc dấu nặng: bắc, bậc, hát, hạt.",
+     "ă, â luôn có chữ cuối đi kèm: ăc, âc, ăt, ât, âu.",
+     "Câu Bài 41: Bà gửi cho Hà túi kẹo.",
+     "Câu Bài 42: Ao thu lạnh lẽo nước trong veo.",
+     "Câu Bài 43: Đàn sẻ nâu kêu ríu rít ở sau nhà.",
+     "Câu Bài 49: Vườn nhà bà có ớt, rau ngót và cà rốt."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t7-q1",
+     "q": "Tranh Bài 41: Bà gửi cho Hà … kẹo.",
+     "options": [
+      "túi",
+      "tủi",
+      "tui",
+      "tưi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 41 (ui, ưi).\nDấu hiệu nhận biết: đồ dùng để đựng kẹo; tiếng có vần ui, dấu sắc.\nCách nghĩ: chú ý chữ u không có râu.\nTự kiểm tra: \"tủi\" là tủi thân – nghĩa khác."
+    },
+    {
+     "id": "t7-q2",
+     "q": "Trong câu \"Bà gửi cho Hà túi kẹo\", tiếng nào có vần ưi?",
+     "options": [
+      "túi",
+      "kẹo",
+      "cho",
+      "gửi"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ưi trong câu.\nDấu hiệu nhận biết: vần ưi có chữ ư (có râu) + i.\nCách nghĩ: con tách vần của từng tiếng trong câu.\nTự kiểm tra: tiếng có chữ u không râu là vần ui."
+    },
+    {
+     "id": "t7-q3",
+     "q": "Tranh Bài 42: Ao thu lạnh lẽo nước trong …",
+     "options": [
+      "vèo",
+      "vao",
+      "veo",
+      "véo"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 42 (ao, eo).\nDấu hiệu nhận biết: \"trong ...\" là nước rất trong, nhìn thấy đáy.\nCách nghĩ: tiếng cần điền có vần eo và không có dấu thanh.\nTự kiểm tra: \"vèo\" là bay vèo – nghĩa khác."
+    },
+    {
+     "id": "t7-q4",
+     "q": "Tranh Bài 43: Đàn sẻ nâu … ríu rít ở sau nhà.",
+     "options": [
+      "keo",
+      "kêu",
+      "kiêu",
+      "cêu"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 43 (au, âu, êu).\nDấu hiệu nhận biết: chim phát ra tiếng gọi là gì? Tiếng có vần êu.\nCách nghĩ: trước ê viết k; vần êu có ê có mũ.\nTự kiểm tra: \"cêu\" sai luật c/k."
+    },
+    {
+     "id": "t7-q5",
+     "q": "Tranh Bài 44: Bà đã nghỉ … mà luôn bận bịu.",
+     "options": [
+      "hươu",
+      "hưu",
+      "hiu",
+      "hư"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 44 (iu, ưu).\nDấu hiệu nhận biết: người già thôi không đi làm nữa gọi là nghỉ ...; vần ưu.\nCách nghĩ: tiếng có h và vần ưu, không dấu.\nTự kiểm tra: \"hươu\" là con hươu."
+    },
+    {
+     "id": "t7-q6",
+     "q": "Tiếng nào có vần ao?",
+     "options": [
+      "sao",
+      "sau",
+      "sâu",
+      "seo"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ao.\nDấu hiệu nhận biết: vần ao gồm a + o.\nCách nghĩ: con che chữ s, nhìn phần vần còn lại.\nTự kiểm tra: vần au kết thúc bằng u, không phải o."
+    },
+    {
+     "id": "t7-q7",
+     "q": "Tiếng nào có vần âu?",
+     "options": [
+      "nau",
+      "neo",
+      "nêu",
+      "nâu"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần âu.\nDấu hiệu nhận biết: vần âu gồm â (có mũ) + u.\nCách nghĩ: che chữ n, xem chữ đầu của vần có mũ không, là a hay e.\nTự kiểm tra: \"nêu\" có ê, là vần êu."
+    },
+    {
+     "id": "t7-q8",
+     "q": "Vần au và âu khác nhau ở đâu?",
+     "options": [
+      "chữ cuối u và o",
+      "dấu thanh",
+      "chữ a và chữ â",
+      "số chữ cái"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? So sánh vần au và âu.\nDấu hiệu nhận biết: cả hai vần đều có u ở cuối.\nCách nghĩ: con nhìn chữ đầu của mỗi vần, có mũ hay không?\nTự kiểm tra: số chữ cái của hai vần bằng nhau."
+    },
+    {
+     "id": "t7-q9",
+     "q": "Câu chuyện ở Bài 45 tên là gì?",
+     "options": [
+      "Gà nâu và vịt xám",
+      "Bài học đầu tiên của thỏ con",
+      "Sự tích bông hoa cúc trắng",
+      "Con quạ thông minh"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhớ tên truyện kể ở Bài 45.\nDấu hiệu nhận biết: truyện kể về một loài hoa có nhiều cánh trắng.\nCách nghĩ: \"sự tích\" là truyện kể vì sao có một vật nào đó.\nTự kiểm tra: truyện thỏ con ở Bài 50."
+    },
+    {
+     "id": "t7-q10",
+     "q": "Câu chuyện ở Bài 50 tên là gì?",
+     "options": [
+      "Sự tích bông hoa cúc trắng",
+      "Bài học đầu tiên của thỏ con",
+      "Hai người bạn và con gấu",
+      "Chó sói và cừu non"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhớ tên truyện kể ở Bài 50.\nDấu hiệu nhận biết: nhân vật là một con vật nhỏ, tai dài.\nCách nghĩ: con vật tai dài, thích ăn cà rốt là con gì?\nTự kiểm tra: truyện hoa cúc ở Bài 45."
+    },
+    {
+     "id": "t7-q11",
+     "q": "Truyện ở Bài 50 dạy con biết nói những lời nào?",
+     "options": [
+      "cảm ơn và xin lỗi",
+      "chào buổi sáng",
+      "tạm biệt",
+      "chúc mừng sinh nhật"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bài học của truyện Bài 50.\nDấu hiệu nhận biết: đây là hai lời nói lịch sự cô dạy con dùng hằng ngày.\nCách nghĩ: khi được giúp đỡ con nói gì? Khi làm sai con nói gì?\nTự kiểm tra: chào hỏi là bài học ở đầu năm (Bài 1)."
+    },
+    {
+     "id": "t7-q12",
+     "q": "Tranh Bài 46: Tây Bắc có ruộng … thang, có thác nước.",
+     "options": [
+      "bắc",
+      "bác",
+      "bạc",
+      "bậc"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 46 (ac, ăc, âc).\nDấu hiệu nhận biết: ruộng trên đồi, xếp từng tầng như cái cầu thang; vần âc.\nCách nghĩ: chú ý chữ â có mũ và dấu nặng.\nTự kiểm tra: \"Bắc\" (ăc) đã có trong \"Tây Bắc\"."
+    },
+    {
+     "id": "t7-q13",
+     "q": "Tranh Bài 47: Ở góc vườn, cạnh gốc cau, khóm … nở hoa vàng rực.",
+     "options": [
+      "cốc",
+      "cóc",
+      "cực",
+      "cúc"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 47 (oc, ôc, uc, ưc).\nDấu hiệu nhận biết: tên loài hoa vàng, nở vào mùa thu; vần uc.\nCách nghĩ: con nhớ tên truyện Bài 45: \"Sự tích bông hoa ... trắng\".\nTự kiểm tra: \"cóc\" là con cóc."
+    },
+    {
+     "id": "t7-q14",
+     "q": "Tranh Bài 48: Nam … nhịp cho tất cả các bạn hát.",
+     "options": [
+      "bát",
+      "bất",
+      "bắt",
+      "bặt"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 48 (at, ăt, ât).\nDấu hiệu nhận biết: \"... nhịp\" là ra hiệu cho cả lớp cùng hát đều; vần ăt.\nCách nghĩ: chú ý chữ ă (có dấu chén) và dấu sắc.\nTự kiểm tra: \"bát\" là cái bát ăn cơm."
+    },
+    {
+     "id": "t7-q15",
+     "q": "Tranh Bài 49: Vườn nhà bà có ớt, rau ngót và cà …",
+     "options": [
+      "rót",
+      "rốt",
+      "rớt",
+      "rột"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 49 (ot, ôt, ơt).\nDấu hiệu nhận biết: củ màu cam, thỏ rất thích ăn; vần ôt.\nCách nghĩ: chú ý chữ ô có mũ và dấu sắc.\nTự kiểm tra: \"rót\" là rót nước."
+    },
+    {
+     "id": "t7-q16",
+     "q": "🌶️ là quả gì?",
+     "options": [
+      "ớt",
+      "ốt",
+      "ót",
+      "ạt"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Gọi tên quả cay, màu đỏ.\nDấu hiệu nhận biết: tiếng này chỉ có vần ơt và dấu sắc, không có âm đầu.\nCách nghĩ: chú ý chữ ơ có râu.\nTự kiểm tra: đọc to tên quả để nghe đúng."
+    },
+    {
+     "id": "t7-q17",
+     "q": "Tiếng nào có vần ưc?",
+     "options": [
+      "mực",
+      "mặc",
+      "mốc",
+      "mác"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ưc.\nDấu hiệu nhận biết: vần ưc gồm ư (có râu) + c.\nCách nghĩ: che chữ m và dấu thanh, nhìn vần.\nTự kiểm tra: vần ăc có chữ ă, khác ư."
+    },
+    {
+     "id": "t7-q18",
+     "q": "Tiếng nào có vần ât?",
+     "options": [
+      "tát",
+      "tốt",
+      "tắt",
+      "tất"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ât (â có mũ).\nDấu hiệu nhận biết: vần ât gồm â + t.\nCách nghĩ: che chữ t đầu, nhìn chữ đứng trước t cuối.\nTự kiểm tra: ă có dấu chén, â có mũ nhọn."
+    },
+    {
+     "id": "t7-q19",
+     "q": "Vần có c hoặc t ở cuối đi với những dấu thanh nào?",
+     "options": [
+      "dấu huyền, dấu hỏi",
+      "dấu ngã, dấu hỏi",
+      "dấu sắc, dấu nặng",
+      "dấu huyền, dấu ngã"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhớ luật dấu thanh của vần có c, t ở cuối.\nDấu hiệu nhận biết: bắt, bậc, hát, hạt, cúc, mực.\nCách nghĩ: con nhìn dấu thanh của các tiếng ví dụ trên.\nTự kiểm tra: không có tiếng \"bàc\" hay \"hảt\"."
+    },
+    {
+     "id": "t7-q20",
+     "q": "Bài 50: Gà mẹ dẫn đàn con đi …",
+     "options": [
+      "học",
+      "ăn",
+      "chơi",
+      "ngủ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhớ câu đọc Bài 50.\nDấu hiệu nhận biết: gà mẹ đưa đàn con đi tìm thóc, tìm sâu.\nCách nghĩ: gà mẹ dẫn con đi tìm mồi để làm gì?\nTự kiểm tra: đọc lại cả câu cho hợp."
+    },
+    {
+     "id": "t7-q21",
+     "q": "Từ nào viết đúng?",
+     "options": [
+      "kéo ko",
+      "kéo co",
+      "céo co",
+      "kéo cô"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết đúng tên trò chơi hai đội kéo sợi dây (Bài 45).\nDấu hiệu nhận biết: luật c/k: k trước e, c trước o.\nCách nghĩ: con kiểm tra chữ đầu của từng tiếng.\nTự kiểm tra: \"ko\" sai vì k không đứng trước o."
+    },
+    {
+     "id": "t7-q22",
+     "q": "Từ nào viết đúng?",
+     "options": [
+      "hạt thóc",
+      "hạc thóc",
+      "hạt thót",
+      "hạt thốc"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Viết đúng từ chỉ hạt lúa còn vỏ (Bài 50).\nDấu hiệu nhận biết: hạt có vần at; thóc có vần oc.\nCách nghĩ: con nghe chữ cuối của từng tiếng là t hay c.\nTự kiểm tra: đọc to từng tiếng, chú ý phần cuối."
+    },
+    {
+     "id": "t7-q23",
+     "q": "\"chịu khó\" nghĩa là gì?",
+     "options": [
+      "lười biếng",
+      "ngại khó",
+      "rất vui",
+      "chăm chỉ, không ngại vất vả"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hiểu nghĩa từ chịu khó (Bài 45).\nDấu hiệu nhận biết: \"chịu\" làm cả việc \"khó\".\nCách nghĩ: bạn nào gặp bài khó vẫn cố gắng làm thì gọi là bạn thế nào?\nTự kiểm tra: nghĩa phải trái với \"lười biếng\"."
+    },
+    {
+     "id": "t7-q24",
+     "q": "Tiếng \"vui\" (vui vẻ) có dấu thanh gì?",
+     "options": [
+      "dấu huyền",
+      "dấu sắc",
+      "không có dấu",
+      "dấu hỏi"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tiếng vui (trong vui vẻ) mang dấu thanh nào?\nDấu hiệu nhận biết: nhìn trên và dưới chữ u, i của tiếng vui.\nCách nghĩ: con đọc \"vui\" – giọng đi xuống, đi lên hay đều?\nTự kiểm tra: so với tiếng \"vẻ\" bên cạnh: tiếng vẻ có dấu hỏi, còn tiếng vui thì sao?"
+    },
+    {
+     "id": "t7-q25",
+     "q": "Tiếng \"kẹo\" có vần gì?",
+     "options": [
+      "ao",
+      "êu",
+      "eo",
+      "ưu"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm vần của tiếng kẹo.\nDấu hiệu nhận biết: âm đầu là k, nên vần bắt đầu bằng i, e hoặc ê.\nCách nghĩ: che chữ k và dấu nặng, phần còn lại là gì?\nTự kiểm tra: ghép lại k + vần + dấu nặng phải đọc là kẹo."
+    },
+    {
+     "id": "t7-q26",
+     "q": "Tiếng \"ríu rít\" có những vần nào?",
+     "options": [
+      "iu và ưt",
+      "iu và it",
+      "ưu và it",
+      "êu và it"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tách vần hai tiếng ríu, rít (Bài 43).\nDấu hiệu nhận biết: cả hai tiếng bắt đầu bằng r và có chữ i.\nCách nghĩ: con che r và dấu sắc ở từng tiếng.\nTự kiểm tra: không có chữ ư hay ê trong hai tiếng này."
+    },
+    {
+     "id": "t7-q27",
+     "q": "\"mưu trí\" nghĩa là gì?",
+     "options": [
+      "thông minh, có nhiều cách hay",
+      "rất khỏe",
+      "chạy rất nhanh",
+      "hay ngủ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hiểu nghĩa từ mưu trí (Bài 45).\nDấu hiệu nhận biết: người mưu trí giỏi nghĩ ra cách giải quyết khó khăn.\nCách nghĩ: con nhớ con quạ thông minh (Bài 15) – quạ là con vật thế nào?\nTự kiểm tra: khỏe hay nhanh là nói về sức lực, không phải trí óc."
+    },
+    {
+     "id": "t7-q28",
+     "q": "Từ nào có vần oc?",
+     "options": [
+      "cột mốc",
+      "lọ mực",
+      "giấc mơ",
+      "hạt thóc"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm từ có tiếng mang vần oc (o không mũ).\nDấu hiệu nhận biết: vần oc gồm o + c.\nCách nghĩ: tách vần từng tiếng trong các từ.\nTự kiểm tra: \"mốc\" có ô có mũ nên là vần ôc."
+    },
+    {
+     "id": "t7-q29",
+     "q": "Tiếng \"gót\" (gót chân) có vần gì?",
+     "options": [
+      "ôt",
+      "ơt",
+      "oc",
+      "ot"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm vần của tiếng gót.\nDấu hiệu nhận biết: nhìn chữ o có mũ hay râu không, chữ cuối là t hay c.\nCách nghĩ: che chữ g và dấu sắc, phần còn lại là gì?\nTự kiểm tra: ghép lại phải đọc đúng \"gót\"."
+    },
+    {
+     "id": "t7-q30",
+     "q": "Ghép: c + au = ? (cây … cao vút)",
+     "options": [
+      "câu",
+      "cao",
+      "cau",
+      "kêu"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ghép c với vần au.\nDấu hiệu nhận biết: không có dấu thanh; vần au (a không mũ, u ở cuối).\nCách nghĩ: cờ – au – ...; đó là cây thân cao, có buồng quả nhỏ.\nTự kiểm tra: \"cao\" có vần ao, kết thúc bằng o."
+    },
+    {
+     "id": "t7-q31",
+     "q": "Tiếng nào có vần ưu?",
+     "options": [
+      "sau",
+      "sưu",
+      "siu",
+      "sâu"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ưu (Bài 45).\nDấu hiệu nhận biết: vần ưu gồm ư (có râu) + u.\nCách nghĩ: che chữ s, nhìn chữ đầu của vần.\nTự kiểm tra: vần âu có â có mũ."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "title": "Bài 51–60. Vần có t, p ở cuối; vần anh, ênh, inh, ach, êch, ich, ang, ăng, âng",
+   "theory": {
+    "intro": "Bài 51–60 sách Tiếng Việt 1 (tập một): con học vần có t, p ở cuối (et, êt, it, ut, ưt, ap, ăp, âp, op, ôp, ơp, ep, êp, ip, up) và vần có nh, ch, ng ở cuối (anh, ênh, inh, ach, êch, ich, ang, ăng, âng). Bài 55 có truyện \"Mật ong của gấu con\".",
+    "sections": [
+     {
+      "heading": "1. Vần et, êt, it – ut, ưt (Bài 51, 52)",
+      "content": "Tranh Bài 51: Đôi vẹt ríu rít mãi không hết chuyện.\nĐoạn đọc Bài 51 bắt đầu: Tết đến thật gần...\nTranh Bài 52: Cầu thủ số 7 thu hút khán giả bằng một cú sút dứt điểm.",
+      "examples": [
+       "vẹt (et), hết, Tết (êt), rít (it)",
+       "hút, sút (ut), dứt (ưt)"
+      ]
+     },
+     {
+      "heading": "2. Vần ap, ăp, âp – op, ôp, ơp (Bài 53, 54)",
+      "content": "Tranh Bài 53: Mẹ đạp xe đưa Hà đến lớp. Khắp phố tấp nập.\nTranh Bài 54: Mưa rào lộp độp, ếch nhái tập hợp thi hát, cá cờ há miệng đớp mưa.",
+      "examples": [
+       "đạp (ap), khắp (ăp), tấp nập (âp)",
+       "lộp độp (ôp), hợp, đớp, lớp (ơp)"
+      ]
+     },
+     {
+      "heading": "3. Ôn tập Bài 55",
+      "content": "Ôn các vần et, êt, it, ut, ưt, ap, ăp, âp, op, ôp, ơp.\nKể chuyện: Mật ong của gấu con – nhắc con biết đoàn kết, quan tâm, chia sẻ cùng bạn.",
+      "examples": [
+       "Vần có p ở cuối cũng chỉ đi với dấu sắc hoặc dấu nặng: đạp, đớp."
+      ]
+     },
+     {
+      "heading": "4. Vần ep, êp, ip, up (Bài 56)",
+      "content": "Các vần đều có p ở cuối.\nVí dụ: đôi dép (ep), bếp lửa (êp), kịp giờ (ip), búp sen (up).",
+      "examples": [
+       "dép: d + ep + dấu sắc",
+       "búp: b + up + dấu sắc"
+      ]
+     },
+     {
+      "heading": "5. Vần anh, ênh, inh – ach, êch, ich – ang, ăng, âng (Bài 57–59)",
+      "content": "anh, ênh, inh có nh ở cuối: quả chanh, bập bênh, xinh xắn.\nach, êch, ich có ch ở cuối: quyển sách, con ếch, tờ lịch.\nang, ăng, âng có ng ở cuối: cây bàng, măng tre, nhà tầng.\nBài 60: Ôn tập và kể chuyện.",
+      "examples": [
+       "chanh (anh) – ếch (êch) – bàng (ang)",
+       "Vần có ch ở cuối chỉ đi với dấu sắc hoặc dấu nặng: sách, lịch."
+      ]
+     }
+    ],
+    "memorize": [
+     "Vần có t, p, ch, c ở cuối chỉ đi với dấu sắc hoặc dấu nặng.",
+     "ăp, âp, ăng, âng: chữ ă, â luôn có chữ cuối đi kèm.",
+     "nh, ch, ng ở cuối vần là chữ ghép: chanh, sách, bàng.",
+     "Câu Bài 51: Đôi vẹt ríu rít mãi không hết chuyện.",
+     "Câu Bài 53: Mẹ đạp xe đưa Hà đến lớp. Khắp phố tấp nập.",
+     "Truyện Bài 55: Mật ong của gấu con."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t8-q1",
+     "q": "Tranh Bài 51: Đôi … ríu rít mãi không hết chuyện.",
+     "options": [
+      "vẹt",
+      "vét",
+      "vệt",
+      "vịt"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 51 (et, êt, it).\nDấu hiệu nhận biết: loài chim có mỏ khoằm, biết bắt chước tiếng người; vần et.\nCách nghĩ: chú ý chữ e không mũ và dấu nặng.\nTự kiểm tra: \"vịt\" là con vật kêu cạp cạp."
+    },
+    {
+     "id": "t8-q2",
+     "q": "Bài 51: Đôi vẹt ríu rít mãi không … chuyện.",
+     "options": [
+      "hét",
+      "hít",
+      "hút",
+      "hết"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 51.\nDấu hiệu nhận biết: \"không ... chuyện\" là nói mãi không xong; tiếng có vần êt.\nCách nghĩ: chú ý ê có mũ.\nTự kiểm tra: \"hét\" là kêu to – nghĩa khác."
+    },
+    {
+     "id": "t8-q3",
+     "q": "Tranh Bài 52: Cầu thủ số 7 thu hút khán giả bằng một cú … dứt điểm.",
+     "options": [
+      "xút",
+      "sứt",
+      "sút",
+      "sít"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 52 (ut, ưt).\nDấu hiệu nhận biết: đá mạnh quả bóng vào khung thành; tiếng có s và vần ut.\nCách nghĩ: chú ý s (không phải x) và u không có râu.\nTự kiểm tra: \"sứt\" là bị sứt mẻ."
+    },
+    {
+     "id": "t8-q4",
+     "q": "Tranh Bài 53: Mẹ … xe đưa Hà đến lớp.",
+     "options": [
+      "đập",
+      "đạp",
+      "đắp",
+      "đáp"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 53 (ap, ăp, âp).\nDấu hiệu nhận biết: dùng chân làm cho xe hai bánh chạy; vần ap, dấu nặng.\nCách nghĩ: con nhớ \"xe ...\" ở Bài 27: Hà vẽ xe ...\nTự kiểm tra: \"đập\" là đập vỡ – nghĩa khác."
+    },
+    {
+     "id": "t8-q5",
+     "q": "Bài 53: Khắp phố … nập.",
+     "options": [
+      "táp",
+      "tấp",
+      "tắp",
+      "tập"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 53.\nDấu hiệu nhận biết: \"... nập\" là rất đông người qua lại; tiếng có vần âp.\nCách nghĩ: hai tiếng trong từ này có cùng vần âp; tiếng đầu có dấu sắc.\nTự kiểm tra: \"tập\" là tập viết – nghĩa khác."
+    },
+    {
+     "id": "t8-q6",
+     "q": "Tranh Bài 54: Mưa rào … độp.",
+     "options": [
+      "lộp",
+      "lốp",
+      "lớp",
+      "lọp"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 54 (op, ôp, ơp).\nDấu hiệu nhận biết: tiếng mưa rơi trên mái; hai tiếng cùng vần ôp, dấu nặng.\nCách nghĩ: tiếng thứ hai là \"độp\" – tiếng đầu có cùng vần và dấu.\nTự kiểm tra: \"lớp\" là lớp học."
+    },
+    {
+     "id": "t8-q7",
+     "q": "Bài 54: Cá cờ há miệng … mưa.",
+     "options": [
+      "đốp",
+      "đóp",
+      "đạp",
+      "đớp"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhớ câu dưới tranh Bài 54.\nDấu hiệu nhận biết: cá ngoi lên, há miệng ngậm lấy hạt mưa; tiếng có vần ơp.\nCách nghĩ: chú ý chữ ơ có râu và dấu sắc.\nTự kiểm tra: \"đạp\" là đạp xe."
+    },
+    {
+     "id": "t8-q8",
+     "q": "Tiếng nào có vần êt?",
+     "options": [
+      "tét",
+      "tít",
+      "Tết",
+      "tốt"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần êt.\nDấu hiệu nhận biết: vần êt gồm ê (có mũ) + t.\nCách nghĩ: che chữ t đầu và dấu sắc, xem vần còn lại.\nTự kiểm tra: \"tốt\" có ô, là vần ôt."
+    },
+    {
+     "id": "t8-q9",
+     "q": "Tiếng nào có vần ưt?",
+     "options": [
+      "dút",
+      "dít",
+      "dứt",
+      "dét"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ưt.\nDấu hiệu nhận biết: vần ưt gồm ư (có râu) + t.\nCách nghĩ: nhìn chữ u có râu không.\nTự kiểm tra: tiếng có u không râu là vần ut, không phải vần cần tìm."
+    },
+    {
+     "id": "t8-q10",
+     "q": "Tiếng nào có vần ăp?",
+     "options": [
+      "kháp",
+      "khắp",
+      "khấp",
+      "khép"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ăp.\nDấu hiệu nhận biết: chữ ă có dấu hình cái chén.\nCách nghĩ: che kh và dấu thanh, nhìn chữ a có dấu gì trên đầu.\nTự kiểm tra: â có mũ nhọn, khác ă."
+    },
+    {
+     "id": "t8-q11",
+     "q": "Câu chuyện ở Bài 55 tên là gì?",
+     "options": [
+      "Mật ong của gấu con",
+      "Hai người bạn và con gấu",
+      "Bài học đầu tiên của thỏ con",
+      "Gà nâu và vịt xám"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhớ tên truyện kể ở Bài 55.\nDấu hiệu nhận biết: nhân vật là một chú gấu nhỏ và món ăn ngọt từ con ong.\nCách nghĩ: gấu thích ăn món gì do ong làm ra?\nTự kiểm tra: truyện \"Hai người bạn và con gấu\" ở Bài 40."
+    },
+    {
+     "id": "t8-q12",
+     "q": "Truyện \"Mật ong của gấu con\" nhắc con điều gì?",
+     "options": [
+      "ăn thật nhiều mật ong",
+      "không chơi với ai",
+      "ngủ thật lâu",
+      "đoàn kết, quan tâm, chia sẻ cùng bạn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Bài học của truyện Bài 55.\nDấu hiệu nhận biết: có đồ ngon, gấu con nên làm gì với các bạn?\nCách nghĩ: một người bạn tốt sẽ giữ hết cho mình hay biết san sẻ?\nTự kiểm tra: lời khuyên phải nói về cách đối xử với bạn."
+    },
+    {
+     "id": "t8-q13",
+     "q": "🩴 Đôi … (đi ở chân)",
+     "options": [
+      "đép",
+      "dếp",
+      "dẹp",
+      "dép"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Gọi tên đồ đi ở chân.\nDấu hiệu nhận biết: tiếng có vần ep, dấu sắc.\nCách nghĩ: chú ý chữ đầu là d (không gạch ngang) và e không mũ.\nTự kiểm tra: \"dẹp\" là dẹp gọn – nghĩa khác."
+    },
+    {
+     "id": "t8-q14",
+     "q": "Tiếng nào có vần êp?",
+     "options": [
+      "bép",
+      "bíp",
+      "bếp",
+      "búp"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần êp.\nDấu hiệu nhận biết: vần êp gồm ê (có mũ) + p.\nCách nghĩ: che chữ b và dấu sắc, nhìn vần.\nTự kiểm tra: vần ep có e không mũ."
+    },
+    {
+     "id": "t8-q15",
+     "q": "Tiếng \"búp\" (búp sen) có vần gì?",
+     "options": [
+      "ip",
+      "up",
+      "ưp",
+      "ap"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm vần của tiếng búp.\nDấu hiệu nhận biết: vần đứng sau b, trước có dấu sắc.\nCách nghĩ: che b và dấu sắc, phần còn lại là gì?\nTự kiểm tra: ghép lại b + vần + dấu sắc phải đọc là búp."
+    },
+    {
+     "id": "t8-q16",
+     "q": "🍋 Quả … (vị chua)",
+     "options": [
+      "chanh",
+      "tranh",
+      "chênh",
+      "chinh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Gọi tên quả chua, màu xanh, vắt làm nước uống.\nDấu hiệu nhận biết: tiếng có ch và vần anh.\nCách nghĩ: chú ý ch (không phải tr) và vần anh.\nTự kiểm tra: \"tranh\" là bức tranh."
+    },
+    {
+     "id": "t8-q17",
+     "q": "🐸 là con gì?",
+     "options": [
+      "ếch",
+      "éch",
+      "ích",
+      "ấch"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Gọi tên con vật kêu \"ộp ộp\".\nDấu hiệu nhận biết: tiếng chỉ có vần êch và dấu sắc.\nCách nghĩ: chú ý chữ ê có mũ.\nTự kiểm tra: con vật này có trong tranh Bài 54: \"... nhái tập hợp thi hát\"."
+    },
+    {
+     "id": "t8-q18",
+     "q": "📖 Quyển … ",
+     "options": [
+      "xách",
+      "séch",
+      "sạch",
+      "sách"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Gọi tên vật con dùng để đọc, học.\nDấu hiệu nhận biết: tiếng có s và vần ach, dấu sắc.\nCách nghĩ: chú ý s hay x, dấu sắc hay dấu nặng.\nTự kiểm tra: \"sạch\" là sạch sẽ; \"xách\" là xách túi."
+    },
+    {
+     "id": "t8-q19",
+     "q": "Tiếng nào có vần ênh?",
+     "options": [
+      "banh",
+      "binh",
+      "bênh",
+      "bách"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ênh.\nDấu hiệu nhận biết: vần ênh gồm ê (có mũ) + nh.\nCách nghĩ: che chữ b, nhìn chữ đầu vần và chữ cuối vần.\nTự kiểm tra: vần anh có a, vần inh có i."
+    },
+    {
+     "id": "t8-q20",
+     "q": "Tiếng nào có vần ich?",
+     "options": [
+      "lạch",
+      "lịch",
+      "lệch",
+      "lình"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ich.\nDấu hiệu nhận biết: vần ich gồm i + ch.\nCách nghĩ: che l và dấu thanh, xem vần còn lại.\nTự kiểm tra: \"lình\" có vần inh (nh ở cuối)."
+    },
+    {
+     "id": "t8-q21",
+     "q": "Tiếng nào có vần ăng?",
+     "options": [
+      "mang",
+      "măng",
+      "mầng",
+      "manh"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ăng.\nDấu hiệu nhận biết: vần ăng gồm ă (dấu chén) + ng.\nCách nghĩ: che chữ m, nhìn chữ a có dấu gì và chữ cuối là ng hay nh.\nTự kiểm tra: \"manh\" kết thúc bằng nh."
+    },
+    {
+     "id": "t8-q22",
+     "q": "Vần ang và vần anh khác nhau ở đâu?",
+     "options": [
+      "chữ cuối ng và nh",
+      "chữ đầu a và ă",
+      "dấu thanh",
+      "số chữ cái"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh vần ang và anh.\nDấu hiệu nhận biết: cả hai vần đều bắt đầu bằng a.\nCách nghĩ: con viết hai vần ra, nhìn hai chữ cuối của mỗi vần.\nTự kiểm tra: đọc to: bàng – bành, nghe khác nhau ở phần cuối."
+    },
+    {
+     "id": "t8-q23",
+     "q": "Từ nào viết đúng?",
+     "options": [
+      "bập bềnh",
+      "bập bên",
+      "bấp bênh",
+      "bập bênh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Viết đúng tên đồ chơi hai bạn ngồi hai đầu, lên xuống.\nDấu hiệu nhận biết: tiếng đầu vần âp dấu nặng; tiếng sau vần ênh.\nCách nghĩ: con kiểm tra dấu thanh tiếng đầu và chữ cuối tiếng sau.\nTự kiểm tra: \"bên\" (vần ên) là bên cạnh – nghĩa khác."
+    },
+    {
+     "id": "t8-q24",
+     "q": "Vần nào có ch ở cuối?",
+     "options": [
+      "ênh",
+      "êt",
+      "êch",
+      "êp"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm vần kết thúc bằng ch.\nDấu hiệu nhận biết: nhìn chữ cuối của mỗi vần.\nCách nghĩ: con đọc từng vần và chỉ vào hai chữ cuối.\nTự kiểm tra: nh, t, p khác ch."
+    },
+    {
+     "id": "t8-q25",
+     "q": "Tiếng nào viết SAI? (vần có t, p, ch chỉ có dấu sắc, nặng)",
+     "options": [
+      "bắp",
+      "bập",
+      "bàp",
+      "bếp"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tiếng viết sai dấu thanh.\nDấu hiệu nhận biết: vần có p ở cuối chỉ đi với dấu sắc hoặc dấu nặng.\nCách nghĩ: con nhìn dấu của từng tiếng: có dấu nào không phải sắc, nặng không?\nTự kiểm tra: đọc thử từng tiếng, tiếng nào nghe không có nghĩa?"
+    },
+    {
+     "id": "t8-q26",
+     "q": "\"tấp nập\" là thế nào?",
+     "options": [
+      "vắng vẻ",
+      "đông vui, nhiều người qua lại",
+      "yên lặng",
+      "tối om"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hiểu nghĩa từ tấp nập (Bài 53).\nDấu hiệu nhận biết: \"Khắp phố tấp nập\" – buổi sáng mọi người đi làm, đi học.\nCách nghĩ: phố buổi sáng có nhiều xe, nhiều người hay ít?\nTự kiểm tra: nghĩa trái với \"vắng vẻ\"."
+    },
+    {
+     "id": "t8-q27",
+     "q": "Trong câu \"Mẹ đạp xe đưa Hà đến lớp\", tiếng \"lớp\" có vần gì?",
+     "options": [
+      "ơp",
+      "op",
+      "ôp",
+      "ap"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm vần của tiếng lớp.\nDấu hiệu nhận biết: nhìn chữ o: có mũ, có râu hay không có gì?\nCách nghĩ: che chữ l và dấu sắc, phần còn lại là gì?\nTự kiểm tra: ghép lại phải đọc đúng \"lớp\"."
+    },
+    {
+     "id": "t8-q28",
+     "q": "Ghép: b + ang + dấu huyền = ?",
+     "options": [
+      "bảng",
+      "bằng",
+      "bành",
+      "bàng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ghép b với vần ang, thêm dấu huyền.\nDấu hiệu nhận biết: dấu huyền nghiêng trái, đặt trên chữ a.\nCách nghĩ: bờ – ang – bang – huyền – ...\nTự kiểm tra: tiếng này là tên một loại cây lá to, hay trồng ở sân trường."
+    },
+    {
+     "id": "t8-q29",
+     "q": "Ghép: x + inh = ? (bạn Hà rất … xắn)",
+     "options": [
+      "sinh",
+      "xênh",
+      "xanh",
+      "xinh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ghép x với vần inh.\nDấu hiệu nhận biết: không có dấu thanh; vần inh.\nCách nghĩ: xờ – inh – ...; từ này khen bạn đẹp, dễ thương.\nTự kiểm tra: \"xanh\" có vần anh."
+    },
+    {
+     "id": "t8-q30",
+     "q": "\"cú sút dứt điểm\" có tiếng nào mang vần ut?",
+     "options": [
+      "dứt",
+      "cú",
+      "sút",
+      "điểm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ut (u không râu).\nDấu hiệu nhận biết: vần ut gồm u + t.\nCách nghĩ: tách vần từng tiếng, chú ý chữ u có râu hay không.\nTự kiểm tra: tiếng có ư (có râu) là vần ưt."
+    }
+   ]
+  },
+  {
+   "id": "t9",
+   "title": "Bài 61–70. Vần ong, ông, ung, ưng; vần có iê, yê, uô, ươ",
+   "theory": {
+    "intro": "Bài 61–70 sách Tiếng Việt 1 (tập một): con học vần ong, ông, ung, ưng và các vần có nguyên âm đôi iê, yê, uô, ươ: iêc, iên, iêp, iêng, iêm, yên, iêt, iêu, yêu, uôi, uôm, uôc, uôt, uôn, uông, ươi, ươu. Bài 65 và Bài 70 là ôn tập và kể chuyện.",
+    "sections": [
+     {
+      "heading": "1. Vần ong, ông, ung, ưng (Bài 61)",
+      "content": "Các vần đều có ng ở cuối.\nVí dụ: con ong, cái chong chóng (ong); dòng sông, bông hoa (ông); cái thúng (ung); bánh chưng (ưng).",
+      "examples": [
+       "sông: s + ông",
+       "chưng: ch + ưng"
+      ]
+     },
+     {
+      "heading": "2. Vần có iê, yê (Bài 62–64)",
+      "content": "iêc, iên, iêp: xem xiếc, cô tiên, tấm thiếp.\niêng, iêm, yên: cái kiềng, quả hồng xiêm, yên xe.\niêt, iêu, yêu: viết bài, diều sáo, yêu thương.\nChú ý: khi KHÔNG có âm đầu thì viết yê: yên, yêu. Khi có âm đầu thì viết iê: tiên, tiêu, kiềng.",
+      "examples": [
+       "yêu (không có âm đầu) – diều (có âm đầu d)",
+       "yên (không có âm đầu) – tiên (có âm đầu t)"
+      ]
+     },
+     {
+      "heading": "3. Vần có uô (Bài 66–68)",
+      "content": "uôi, uôm: nải chuối, buổi sáng; quả muỗm, buồm.\nuôc, uôt: ngọn đuốc, bắt buộc; chuột, tuốt lúa.\nuôn, uông: cuộn len, chuồn chuồn; chuông, luống rau.",
+      "examples": [
+       "chuối: ch + uôi + dấu sắc",
+       "chuông: ch + uông"
+      ]
+     },
+     {
+      "heading": "4. Vần có ươ (Bài 69)",
+      "content": "ươi, ươu: con người, quả bưởi, tươi cười; con hươu, bướu.",
+      "examples": [
+       "bưởi: b + ươi + dấu hỏi",
+       "hươu: h + ươu"
+      ]
+     },
+     {
+      "heading": "5. Ôn tập và kể chuyện (Bài 65, 70)",
+      "content": "Ôn lại các vần đã học, đọc từ và đoạn ngắn có các vần đó, nghe cô kể chuyện và trả lời câu hỏi theo tranh.\nMẹo: khi đọc vần có iê, uô, ươ con đọc liền, không tách rời từng chữ.",
+      "examples": [
+       "đánh vần: chờ – uông – chuông",
+       "đánh vần: d – iêu – diêu – huyền – diều"
+      ]
+     }
+    ],
+    "memorize": [
+     "Vần ong, ông, ung, ưng có ng ở cuối.",
+     "Không có âm đầu viết yê (yên, yêu); có âm đầu viết iê (tiên, diều).",
+     "Vần có c, t, p ở cuối chỉ đi với dấu sắc, dấu nặng: xiếc, viết, thiếp, chuột.",
+     "uô: chuối, chuông; ươ: bưởi, hươu.",
+     "Dấu thanh đặt trên chữ thứ hai của iê, uô, ươ: tiên → tiến, chuôi → chuối.",
+     "Đánh vần: âm đầu – vần – dấu thanh → tiếng."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t9-q1",
+     "q": "🐝 là con gì?",
+     "options": [
+      "ong",
+      "ông",
+      "ung",
+      "ưng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Gọi tên con vật biết làm mật.\nDấu hiệu nhận biết: tên con vật chỉ có một vần, không có âm đầu.\nCách nghĩ: chú ý chữ o không mũ, không râu.\nTự kiểm tra: \"ông\" là ông bà – nghĩa khác."
+    },
+    {
+     "id": "t9-q2",
+     "q": "Tiếng \"sông\" có vần gì?",
+     "options": [
+      "ong",
+      "ung",
+      "ơng",
+      "ông"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm vần của tiếng sông.\nDấu hiệu nhận biết: nhìn chữ o có mũ hay không.\nCách nghĩ: che chữ s, phần còn lại là gì?\nTự kiểm tra: ghép lại s + vần phải đọc là sông."
+    },
+    {
+     "id": "t9-q3",
+     "q": "Tiếng nào có vần ưng?",
+     "options": [
+      "chung",
+      "chong",
+      "chưng",
+      "chông"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ưng.\nDấu hiệu nhận biết: vần ưng gồm ư (có râu) + ng.\nCách nghĩ: che ch, nhìn chữ u có râu không.\nTự kiểm tra: ghép lại ch + vần con chọn, đọc lên phải ra vần ưng."
+    },
+    {
+     "id": "t9-q4",
+     "q": "Tiếng nào có vần ung?",
+     "options": [
+      "thưng",
+      "thúng",
+      "thông",
+      "thong"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ung.\nDấu hiệu nhận biết: vần ung gồm u (không râu) + ng.\nCách nghĩ: che th và dấu thanh, nhìn phần vần.\nTự kiểm tra: vần ưng có ư có râu."
+    },
+    {
+     "id": "t9-q5",
+     "q": "Dòng … chảy qua làng.",
+     "options": [
+      "song",
+      "sông",
+      "sung",
+      "xông"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điền tiếng chỉ dòng nước lớn chảy qua làng.\nDấu hiệu nhận biết: tiếng có s (không phải x) và vần ông.\nCách nghĩ: chú ý chữ o có mũ.\nTự kiểm tra: \"xông\" là xông vào – nghĩa khác."
+    },
+    {
+     "id": "t9-q6",
+     "q": "Khi KHÔNG có âm đầu, vần /iên/ viết thế nào?",
+     "options": [
+      "yên",
+      "iên",
+      "yen",
+      "ien"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhớ cách viết vần iên khi đứng một mình.\nDấu hiệu nhận biết: \"cái ... xe\", \"bình ...\" – tiếng không có âm đầu.\nCách nghĩ: không có âm đầu thì iê đổi thành chữ gì?\nTự kiểm tra: có âm đầu mới viết iê: tiên, tiền."
+    },
+    {
+     "id": "t9-q7",
+     "q": "Từ nào viết đúng?",
+     "options": [
+      "iêu thương",
+      "yu thương",
+      "yêu thươn",
+      "yêu thương"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Viết đúng từ chỉ tình cảm quý mến.\nDấu hiệu nhận biết: tiếng đầu không có âm đầu.\nCách nghĩ: không có âm đầu thì viết iê hay yê? Tiếng sau có vần ương.\nTự kiểm tra: \"thươn\" thiếu chữ g."
+    },
+    {
+     "id": "t9-q8",
+     "q": "Từ nào viết đúng?",
+     "options": [
+      "cánh dyều",
+      "cánh diêu",
+      "cánh diều",
+      "cánh dìu"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Viết đúng tên đồ chơi thả lên trời.\nDấu hiệu nhận biết: tiếng sau có âm đầu d, vần iêu, dấu huyền.\nCách nghĩ: có âm đầu thì viết iê hay yê?\nTự kiểm tra: \"dìu\" là dìu bạn đi – nghĩa khác."
+    },
+    {
+     "id": "t9-q9",
+     "q": "Tiếng nào có vần iêc?",
+     "options": [
+      "xiết",
+      "xích",
+      "xiếc",
+      "xiếp"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần iêc.\nDấu hiệu nhận biết: vần iêc kết thúc bằng c.\nCách nghĩ: che x và dấu sắc, nhìn chữ cuối là c, t hay p.\nTự kiểm tra: tiếng con chọn phải có đủ i, ê và chữ c ở cuối."
+    },
+    {
+     "id": "t9-q10",
+     "q": "Tiếng nào có vần iêp?",
+     "options": [
+      "thiết",
+      "thiếp",
+      "thiếc",
+      "thịt"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần iêp.\nDấu hiệu nhận biết: vần iêp kết thúc bằng p.\nCách nghĩ: con nhìn chữ cuối của mỗi tiếng.\nTự kiểm tra: \"thịt\" có vần it, không có ê."
+    },
+    {
+     "id": "t9-q11",
+     "q": "Tiếng nào có vần iêng?",
+     "options": [
+      "kiềng",
+      "kiềm",
+      "kèng",
+      "kìm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần iêng.\nDấu hiệu nhận biết: vần iêng = iê + ng.\nCách nghĩ: con nhìn có iê không, rồi nhìn chữ cuối ng hay m.\nTự kiểm tra: vần iêm kết thúc bằng m."
+    },
+    {
+     "id": "t9-q12",
+     "q": "Tiếng \"viết\" có vần gì?",
+     "options": [
+      "iêc",
+      "it",
+      "êt",
+      "iêt"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm vần của tiếng viết (viết bài).\nDấu hiệu nhận biết: tiếng có ba chữ sau v.\nCách nghĩ: che v và dấu sắc, đọc phần vần còn lại.\nTự kiểm tra: ghép lại v + vần + dấu sắc phải đọc là viết."
+    },
+    {
+     "id": "t9-q13",
+     "q": "🍌 Nải …",
+     "options": [
+      "chuổi",
+      "chúi",
+      "chuôi",
+      "chuối"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Gọi tên quả dài, vỏ vàng.\nDấu hiệu nhận biết: tiếng có ch, vần uôi và dấu sắc.\nCách nghĩ: con nói to \"nải ...\", nghe giọng đi lên.\nTự kiểm tra: \"chuôi\" là chuôi dao (không dấu)."
+    },
+    {
+     "id": "t9-q14",
+     "q": "🐭 Con …",
+     "options": [
+      "chuốt",
+      "chuộc",
+      "chuột",
+      "chụt"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Gọi tên con vật nhỏ, sợ mèo.\nDấu hiệu nhận biết: tiếng có vần uôt và dấu nặng.\nCách nghĩ: chú ý chữ cuối là t, dấu chấm dưới chữ.\nTự kiểm tra: \"chuộc\" kết thúc bằng c."
+    },
+    {
+     "id": "t9-q15",
+     "q": "🔔 Cái …",
+     "options": [
+      "chuôn",
+      "chuông",
+      "chương",
+      "chong"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Gọi tên vật kêu \"reng reng\" báo giờ vào lớp.\nDấu hiệu nhận biết: tiếng có ch và vần uông.\nCách nghĩ: vần uông = uô + ng. Con đánh vần chờ – uông – ...\nTự kiểm tra: \"chương\" có vần ương."
+    },
+    {
+     "id": "t9-q16",
+     "q": "Tiếng nào có vần uôn?",
+     "options": [
+      "cuộn",
+      "cuộc",
+      "cuống",
+      "cuốc"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần uôn.\nDấu hiệu nhận biết: vần uôn kết thúc bằng n.\nCách nghĩ: con nhìn chữ cuối của mỗi tiếng: n, c hay ng?\nTự kiểm tra: \"cuống\" kết thúc bằng ng là vần uông."
+    },
+    {
+     "id": "t9-q17",
+     "q": "Tiếng nào có vần uôm?",
+     "options": [
+      "buồm",
+      "buồn",
+      "buồng",
+      "bườm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần uôm.\nDấu hiệu nhận biết: vần uôm kết thúc bằng m.\nCách nghĩ: nhìn chữ cuối: m, n hay ng? Nhìn cả chữ ô hay ơ.\nTự kiểm tra: tiếng con chọn phải có đủ u, ô và chữ m ở cuối."
+    },
+    {
+     "id": "t9-q18",
+     "q": "Quả gì to, vỏ xanh, múi ngọt? Quả …",
+     "options": [
+      "buổi",
+      "bưỡi",
+      "bươi",
+      "bưởi"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Gọi tên quả to, có múi, ăn dịp Trung thu.\nDấu hiệu nhận biết: tiếng có vần ươi và dấu hỏi.\nCách nghĩ: vần ươi có ư và ơ đều có râu.\nTự kiểm tra: \"buổi\" là buổi sáng (vần uôi)."
+    },
+    {
+     "id": "t9-q19",
+     "q": "🦌 Con …",
+     "options": [
+      "hưu",
+      "hiêu",
+      "hươu",
+      "hươi"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Gọi tên con vật có sừng, cổ dài.\nDấu hiệu nhận biết: tiếng có h và vần ươu.\nCách nghĩ: con nhớ \"... cao cổ\" trong tranh Bài 31.\nTự kiểm tra: \"hưu\" là nghỉ hưu (Bài 44)."
+    },
+    {
+     "id": "t9-q20",
+     "q": "Vần ươi và vần uôi khác nhau ở đâu?",
+     "options": [
+      "chữ cuối khác nhau",
+      "ươ có râu, uô có mũ",
+      "dấu thanh khác nhau",
+      "số chữ cái khác nhau"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? So sánh vần ươi và uôi.\nDấu hiệu nhận biết: cả hai vần đều kết thúc bằng i.\nCách nghĩ: con viết hai vần, nhìn hai chữ đầu: có mũ hay có râu?\nTự kiểm tra: số chữ cái hai vần bằng nhau."
+    },
+    {
+     "id": "t9-q21",
+     "q": "Tiếng nào viết SAI?",
+     "options": [
+      "tiền",
+      "tyên",
+      "yên",
+      "kiến"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm tiếng viết sai luật iê/yê.\nDấu hiệu nhận biết: có âm đầu thì viết iê; không có âm đầu thì viết yê.\nCách nghĩ: con nhìn từng tiếng: có âm đầu không? Tiếng đó đang viết iê hay yê?\nTự kiểm tra: soát lại từng tiếng theo luật iê/yê."
+    },
+    {
+     "id": "t9-q22",
+     "q": "Ghép: t + iên = ? (cô … trong truyện cổ tích)",
+     "options": [
+      "tiên",
+      "tiến",
+      "tên",
+      "tin"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Ghép t với vần iên, không thêm dấu.\nDấu hiệu nhận biết: không có dấu thanh.\nCách nghĩ: tờ – iên – ...; nhân vật hiền, hay giúp người tốt.\nTự kiểm tra: \"tiến\" có dấu sắc."
+    },
+    {
+     "id": "t9-q23",
+     "q": "Ghép: ch + uôi + dấu sắc = ?",
+     "options": [
+      "chuồi",
+      "chối",
+      "chúi",
+      "chuối"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ghép ch với vần uôi, thêm dấu sắc.\nDấu hiệu nhận biết: dấu sắc đặt trên chữ ô của vần uôi.\nCách nghĩ: chờ – uôi – chuôi – sắc – ...\nTự kiểm tra: phải còn đủ ba chữ u, ô, i trong vần."
+    },
+    {
+     "id": "t9-q24",
+     "q": "Dấu thanh của tiếng \"tiếng\" đặt ở chữ nào?",
+     "options": [
+      "i",
+      "n",
+      "ê",
+      "g"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm chữ mang dấu sắc trong tiếng \"tiếng\".\nDấu hiệu nhận biết: với vần có iê, dấu thanh đặt ở chữ thứ hai của iê.\nCách nghĩ: viết vần iêng ra, chữ thứ hai là chữ nào?\nTự kiểm tra: dấu không bao giờ đặt trên chữ cuối n, g."
+    },
+    {
+     "id": "t9-q25",
+     "q": "Từ nào có vần ương?",
+     "options": [
+      "buồng chuối",
+      "chuồn chuồn",
+      "con đường",
+      "luống rau"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm từ có tiếng mang vần ương.\nDấu hiệu nhận biết: ươ có râu ở cả hai chữ u, o.\nCách nghĩ: con tách vần từng tiếng, chú ý râu và mũ.\nTự kiểm tra: buồng, luống, chuồn có uô (có mũ)."
+    },
+    {
+     "id": "t9-q26",
+     "q": "\"tươi cười\" có hai tiếng cùng vần gì?",
+     "options": [
+      "uôi",
+      "ươi",
+      "ơi",
+      "ưi"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm vần chung của tươi và cười.\nDấu hiệu nhận biết: hai tiếng khác âm đầu và dấu thanh, giống nhau phần vần.\nCách nghĩ: che âm đầu và dấu thanh của cả hai tiếng.\nTự kiểm tra: vần này có ba chữ cái."
+    },
+    {
+     "id": "t9-q27",
+     "q": "Vần nào có ng ở cuối?",
+     "options": [
+      "uông",
+      "uôn",
+      "uôc",
+      "uôm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm vần kết thúc bằng ng.\nDấu hiệu nhận biết: nhìn hai chữ cuối của mỗi vần.\nCách nghĩ: vần nào có chữ g đứng sau n?\nTự kiểm tra: n, c, m đứng riêng không phải ng."
+    },
+    {
+     "id": "t9-q28",
+     "q": "Tiếng nào có vần iêu?",
+     "options": [
+      "dìu",
+      "điều",
+      "dều",
+      "diều"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm tiếng (bắt đầu bằng d không gạch) có vần iêu.\nDấu hiệu nhận biết: vần iêu = iê + u.\nCách nghĩ: con nhìn có đủ i, ê, u không, rồi nhìn chữ đầu d hay đ.\nTự kiểm tra: \"dìu\" thiếu chữ ê."
+    },
+    {
+     "id": "t9-q29",
+     "q": "🦋 Con …",
+     "options": [
+      "buớm",
+      "bướn",
+      "bóm",
+      "bướm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Gọi tên con vật có cánh nhiều màu, hay bay quanh hoa.\nDấu hiệu nhận biết: tiếng có vần ươm và dấu sắc.\nCách nghĩ: vần ươm có ư, ơ đều có râu, m ở cuối.\nTự kiểm tra: \"bướn\" sai chữ cuối."
+    },
+    {
+     "id": "t9-q30",
+     "q": "Tiếng nào có vần uôc?",
+     "options": [
+      "đuốt",
+      "đuống",
+      "đuốc",
+      "đúc"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần uôc.\nDấu hiệu nhận biết: vần uôc kết thúc bằng c.\nCách nghĩ: con nhìn có uô không và chữ cuối có phải c không.\nTự kiểm tra: \"đúc\" có vần uc, thiếu ô."
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "title": "Bài 71–83. Vần ươc ... ương; oa, oe, oan, oăn, oat, oăt, oai, uê, uy, uân, uât, uyên, uyêt; ôn tập cuối kì",
+   "theory": {
+    "intro": "Bài 71–80 sách Tiếng Việt 1 (tập một): con học vần có ươ (ươc, ươt, ươm, ươp, ươn, ương) và vần có âm đệm o, u (oa, oe, oan, oăn, oat, oăt, oai, uê, uy, uân, uât, uyên, uyêt). Bài 75, 80 ôn tập và kể chuyện; Bài 81–83 ôn tập cuối học kì 1.",
+    "sections": [
+     {
+      "heading": "1. Vần ươc, ươt – ươm, ươp – ươn, ương (Bài 71–73)",
+      "content": "Các vần đều bắt đầu bằng ươ (ư và ơ đều có râu).\nVí dụ: thước kẻ, rước đèn (ươc); lướt ván, ướt áo (ươt); bươm bướm, lượm lúa (ươm); giàn mướp (ươp); vườn rau (ươn); con đường, cái giường (ương).",
+      "examples": [
+       "thước: th + ươc + dấu sắc",
+       "vườn: v + ươn + dấu huyền"
+      ]
+     },
+     {
+      "heading": "2. Vần oa, oe (Bài 74)",
+      "content": "oa, oe: chữ o đứng trước a hoặc e.\nVí dụ: bông hoa, tòa nhà (oa); chích chòe, khỏe mạnh, múa xòe (oe).",
+      "examples": [
+       "hoa: h + oa",
+       "khỏe: kh + oe + dấu hỏi"
+      ]
+     },
+     {
+      "heading": "3. Vần oan, oăn, oat, oăt (Bài 76)",
+      "content": "Ví dụ: khoan, ngoan ngoãn (oan); tóc xoăn (oăn); hoạt hình (oat); nhọn hoắt, loắt choắt (oăt).",
+      "examples": [
+       "ngoan: ng + oan",
+       "xoăn: x + oăn"
+      ]
+     },
+     {
+      "heading": "4. Vần oai, uê, uy – uân, uât – uyên, uyêt (Bài 77–79)",
+      "content": "oai: củ khoai, quả xoài. uê: hoa huệ, vạn tuế. uy: tàu thủy, khuy áo.\nuân: mùa xuân. uât: sản xuất.\nuyên: thuyền, truyện, chuyên cần. uyêt: trăng khuyết, tuyết rơi.",
+      "examples": [
+       "xuân: x + uân",
+       "thuyền: th + uyên + dấu huyền"
+      ]
+     },
+     {
+      "heading": "5. Ôn tập (Bài 75, 80, 81–83)",
+      "content": "Ôn lại tất cả các âm, vần đã học ở học kì 1, đọc trơn từ và đoạn văn ngắn, nghe kể chuyện.\nMẹo đặt dấu: dấu thanh đặt trên chữ chính của vần: hoà/hòa, thuyền (trên ê), khoẻ/khỏe.",
+      "examples": [
+       "Chuẩn bị đánh giá cuối học kì 1",
+       "Đọc to, rõ, ngắt nghỉ đúng dấu chấm, dấu phẩy"
+      ]
+     }
+    ],
+    "memorize": [
+     "ươ: hai chữ đều có râu – thước, vườn, đường.",
+     "oa, oe: hoa, khỏe; oan, oăn: ngoan, xoăn.",
+     "uyên, uyêt: thuyền, tuyết – có chữ y.",
+     "Vần có c, t ở cuối chỉ có dấu sắc, dấu nặng: thước, lướt, hoạt.",
+     "Tên riêng và chữ đầu câu viết hoa.",
+     "Học kì 1 đã học đủ các âm và vần cơ bản của tiếng Việt."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t10-q1",
+     "q": "📏 Cái … kẻ",
+     "options": [
+      "thước",
+      "thướt",
+      "thuớc",
+      "thức"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Gọi tên đồ dùng để kẻ đường thẳng.\nDấu hiệu nhận biết: tiếng có th và vần ươc, dấu sắc.\nCách nghĩ: chú ý chữ cuối là c và cả ư, ơ đều có râu.\nTự kiểm tra: \"thức\" là thức dậy – thiếu chữ ơ."
+    },
+    {
+     "id": "t10-q2",
+     "q": "Tiếng nào có vần ươt?",
+     "options": [
+      "lước",
+      "lượm",
+      "lốt",
+      "lướt"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ươt.\nDấu hiệu nhận biết: vần ươt kết thúc bằng t.\nCách nghĩ: con nhìn có ươ không và chữ cuối là t hay c, m.\nTự kiểm tra: \"lốt\" có ô, không có ươ."
+    },
+    {
+     "id": "t10-q3",
+     "q": "Tiếng nào có vần ươp?",
+     "options": [
+      "mướt",
+      "múp",
+      "mướp",
+      "mọp"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ươp.\nDấu hiệu nhận biết: vần ươp kết thúc bằng p.\nCách nghĩ: con nhìn có ươ không, rồi nhìn chữ cuối.\nTự kiểm tra: tiếng con chọn phải có ươ và chữ p ở cuối."
+    },
+    {
+     "id": "t10-q4",
+     "q": "🏡 Bà trồng rau ở …",
+     "options": [
+      "vường",
+      "vườn",
+      "vờn",
+      "vuờn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Gọi tên khoảng đất sau nhà để trồng rau, cây.\nDấu hiệu nhận biết: tiếng có v và vần ươn, dấu huyền.\nCách nghĩ: chú ý chữ cuối là n (không phải ng).\nTự kiểm tra: \"vờn\" là mèo vờn chuột."
+    },
+    {
+     "id": "t10-q5",
+     "q": "Tiếng nào có vần ương?",
+     "options": [
+      "đườn",
+      "đường",
+      "đuống",
+      "đừng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần ương.\nDấu hiệu nhận biết: vần ương = ươ + ng.\nCách nghĩ: con nhìn có ươ không, rồi nhìn hai chữ cuối.\nTự kiểm tra: \"đừng\" thiếu chữ ơ."
+    },
+    {
+     "id": "t10-q6",
+     "q": "🌺 Bông …",
+     "options": [
+      "hoa",
+      "hao",
+      "hoe",
+      "khoa"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Gọi tên thứ đẹp, có cánh, nở trên cành.\nDấu hiệu nhận biết: tiếng có h và vần oa.\nCách nghĩ: vần oa: o đứng trước, a đứng sau.\nTự kiểm tra: \"hao\" có vần ao – thứ tự ngược lại."
+    },
+    {
+     "id": "t10-q7",
+     "q": "Tiếng nào có vần oe?",
+     "options": [
+      "khỏa",
+      "khẻo",
+      "khó",
+      "khỏe"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần oe.\nDấu hiệu nhận biết: vần oe: o đứng trước, e đứng sau.\nCách nghĩ: che kh và dấu thanh, xem hai chữ còn lại theo thứ tự nào.\nTự kiểm tra: vần eo có e đứng trước o."
+    },
+    {
+     "id": "t10-q8",
+     "q": "Vần oa và vần ao khác nhau ở đâu?",
+     "options": [
+      "dấu thanh",
+      "số chữ cái",
+      "thứ tự hai chữ o và a",
+      "chữ o có mũ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? So sánh vần oa và ao.\nDấu hiệu nhận biết: cả hai vần đều có chữ o và chữ a.\nCách nghĩ: con xem trong mỗi vần, chữ nào đứng trước?\nTự kiểm tra: cả hai đều có 2 chữ cái, không có mũ."
+    },
+    {
+     "id": "t10-q9",
+     "q": "Bé chào cô, rất … ngoãn.",
+     "options": [
+      "ngoăn",
+      "ngoang",
+      "ngoan",
+      "ngan"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điền tiếng khen bé biết vâng lời.\nDấu hiệu nhận biết: tiếng có ng và vần oan.\nCách nghĩ: con nói \"... ngoãn\", tiếng đầu không có dấu.\nTự kiểm tra: \"ngan\" là con ngan (thiếu chữ o)."
+    },
+    {
+     "id": "t10-q10",
+     "q": "Bạn Hà có mái tóc …",
+     "options": [
+      "xoan",
+      "xoăn",
+      "xăn",
+      "soăn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điền tiếng tả mái tóc quăn tít.\nDấu hiệu nhận biết: tiếng có x và vần oăn (ă có dấu chén).\nCách nghĩ: chú ý chữ x (không phải s) và chữ ă.\nTự kiểm tra: \"xoan\" là cây xoan – nghĩa khác."
+    },
+    {
+     "id": "t10-q11",
+     "q": "Tiếng nào có vần oat?",
+     "options": [
+      "hoạt",
+      "hoắt",
+      "hạt",
+      "hoạch"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần oat.\nDấu hiệu nhận biết: vần oat = o + a + t.\nCách nghĩ: che h và dấu nặng, đọc phần vần.\nTự kiểm tra: \"hoắt\" có ă, là vần oăt."
+    },
+    {
+     "id": "t10-q12",
+     "q": "🥔 Củ …",
+     "options": [
+      "khoái",
+      "khai",
+      "khoay",
+      "khoai"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Gọi tên củ luộc lên ăn bùi.\nDấu hiệu nhận biết: tiếng có kh và vần oai, không dấu.\nCách nghĩ: vần oai có ba chữ o, a, i.\nTự kiểm tra: \"khai\" thiếu chữ o."
+    },
+    {
+     "id": "t10-q13",
+     "q": "🥭 Quả …",
+     "options": [
+      "xoái",
+      "xài",
+      "soài",
+      "xoài"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Gọi tên quả chín vàng, thơm ngọt.\nDấu hiệu nhận biết: tiếng có x, vần oai và dấu huyền.\nCách nghĩ: chú ý x (không phải s) và dấu huyền.\nTự kiểm tra: \"xài\" thiếu chữ o."
+    },
+    {
+     "id": "t10-q14",
+     "q": "⛴️ Tàu …",
+     "options": [
+      "thủi",
+      "thỉu",
+      "thủy",
+      "thũy"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Gọi tên tàu chạy trên mặt nước.\nDấu hiệu nhận biết: tiếng có th, vần uy và dấu hỏi.\nCách nghĩ: vần uy viết u + y dài.\nTự kiểm tra: phân biệt dấu hỏi (móc câu) và dấu ngã (làn sóng)."
+    },
+    {
+     "id": "t10-q15",
+     "q": "Tiếng nào có vần uê?",
+     "options": [
+      "hệ",
+      "huệ",
+      "huy",
+      "hoe"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần uê (Bài 77).\nDấu hiệu nhận biết: vần uê = u + ê.\nCách nghĩ: con che âm đầu h và dấu thanh, xem phần vần còn lại.\nTự kiểm tra: \"hệ\" thiếu chữ u."
+    },
+    {
+     "id": "t10-q16",
+     "q": "Mùa …, cây cối đâm chồi nảy lộc.",
+     "options": [
+      "xuân",
+      "xuâng",
+      "xân",
+      "suân"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điền tên mùa đầu tiên trong năm.\nDấu hiệu nhận biết: tiếng có x và vần uân.\nCách nghĩ: vần uân = u + â + n. Chú ý x hay s.\nTự kiểm tra: \"xân\" thiếu chữ u."
+    },
+    {
+     "id": "t10-q17",
+     "q": "Tiếng nào có vần uât?",
+     "options": [
+      "xuất",
+      "xuân",
+      "xuyết",
+      "xốt"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần uât.\nDấu hiệu nhận biết: vần uât kết thúc bằng t, có u và â.\nCách nghĩ: con nhìn chữ cuối và hai chữ đứng giữa.\nTự kiểm tra: \"xuân\" kết thúc bằng n."
+    },
+    {
+     "id": "t10-q18",
+     "q": "⛵ Con …",
+     "options": [
+      "thiền",
+      "thuền",
+      "thuyếng",
+      "thuyền"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Gọi tên phương tiện có buồm, đi trên sông.\nDấu hiệu nhận biết: tiếng có th, vần uyên và dấu huyền.\nCách nghĩ: vần uyên có chữ y: u – y – ê – n.\nTự kiểm tra: \"thiền\" thiếu chữ u."
+    },
+    {
+     "id": "t10-q19",
+     "q": "Trăng … (trăng chưa tròn)",
+     "options": [
+      "khuyến",
+      "khiết",
+      "khuyết",
+      "khuết"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điền tiếng tả mặt trăng bị thiếu một phần.\nDấu hiệu nhận biết: tiếng có kh và vần uyêt, dấu sắc.\nCách nghĩ: vần uyêt kết thúc bằng t, có chữ y.\nTự kiểm tra: \"khuyến\" kết thúc bằng n."
+    },
+    {
+     "id": "t10-q20",
+     "q": "Từ nào viết đúng?",
+     "options": [
+      "kể chiện",
+      "kể chuyện",
+      "kể truyện",
+      "kể chuyệng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết đúng từ chỉ việc kể lại một câu chuyện (tên phần học ở bài ôn tập).\nDấu hiệu nhận biết: tiếng sau có ch và vần uyên.\nCách nghĩ: con nhớ tên các bài \"Ôn tập và ... ...\".\nTự kiểm tra: tiếng \"chiện\" thiếu u, y."
+    },
+    {
+     "id": "t10-q21",
+     "q": "Từ nào viết đúng?",
+     "options": [
+      "tàu thũy",
+      "tàu thủy",
+      "tàu thuỷy",
+      "tầu thủi"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết đúng từ chỉ tàu đi trên biển.\nDấu hiệu nhận biết: vần uy viết u + y; dấu hỏi.\nCách nghĩ: con kiểm tra dấu thanh và vần của tiếng thứ hai.\nTự kiểm tra: dấu ngã giống làn sóng, không đúng ở đây."
+    },
+    {
+     "id": "t10-q22",
+     "q": "Vần nào có chữ y?",
+     "options": [
+      "uyên",
+      "uân",
+      "oan",
+      "uôn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm vần viết có chữ y.\nDấu hiệu nhận biết: chữ y dài có nét kéo xuống dưới dòng kẻ.\nCách nghĩ: con đọc và nhìn từng chữ của mỗi vần.\nTự kiểm tra: các vần còn lại không có y."
+    },
+    {
+     "id": "t10-q23",
+     "q": "Tiếng \"hoa\" gồm những gì?",
+     "options": [
+      "ho, a",
+      "h, ao",
+      "o, ha",
+      "h, oa"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tách tiếng hoa thành âm đầu và vần.\nDấu hiệu nhận biết: âm đầu là chữ đứng trước vần.\nCách nghĩ: con đánh vần: hờ – ... – hoa. Phần con đọc ở giữa là vần.\nTự kiểm tra: ghép lại phải đúng thứ tự chữ trong tiếng hoa."
+    },
+    {
+     "id": "t10-q24",
+     "q": "Ghép: ng + oan = ?",
+     "options": [
+      "ngan",
+      "ngoăn",
+      "ngoan",
+      "nghoan"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ghép âm ng với vần oan.\nDấu hiệu nhận biết: không có dấu thanh; trước o viết ng (không viết ngh).\nCách nghĩ: ngờ – oan – ...\nTự kiểm tra: \"nghoan\" sai luật ngh."
+    },
+    {
+     "id": "t10-q25",
+     "q": "Ghép: th + ươc + dấu sắc = ?",
+     "options": [
+      "thược",
+      "thướt",
+      "thước",
+      "thức"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ghép th với vần ươc, thêm dấu sắc.\nDấu hiệu nhận biết: dấu sắc đặt trên chữ ơ.\nCách nghĩ: thờ – ươc – thươc – sắc – ...\nTự kiểm tra: chữ cuối phải là c."
+    },
+    {
+     "id": "t10-q26",
+     "q": "Đi mưa không mang áo mưa, áo bị …",
+     "options": [
+      "ước",
+      "ướt",
+      "uốt",
+      "ứt"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điền tiếng tả áo bị dính nước mưa.\nDấu hiệu nhận biết: tiếng chỉ có vần ươt và dấu sắc, không có âm đầu.\nCách nghĩ: chú ý chữ cuối là t và cả hai chữ u, o đều có râu.\nTự kiểm tra: \"ước\" là ước mơ – nghĩa khác."
+    },
+    {
+     "id": "t10-q27",
+     "q": "Tiếng nào có vần oăt?",
+     "options": [
+      "hoắt",
+      "hoạt",
+      "hắt",
+      "hoét"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm tiếng có vần oăt (nhọn ...).\nDấu hiệu nhận biết: vần oăt có chữ ă (dấu chén).\nCách nghĩ: con nhìn chữ a có dấu chén không và có o đứng trước không.\nTự kiểm tra: \"hắt\" thiếu chữ o."
+    },
+    {
+     "id": "t10-q28",
+     "q": "Chữ nào đúng để đặt dấu huyền trong tiếng \"thuyền\"?",
+     "options": [
+      "u",
+      "y",
+      "n",
+      "ê"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Dấu huyền của tiếng thuyền nằm trên chữ nào?\nDấu hiệu nhận biết: vần uyên có chữ ê; giống như tiên → tiền.\nCách nghĩ: con nhớ tiếng \"tiền\": dấu nằm trên chữ nào? Vần uyên cũng như vậy.\nTự kiểm tra: dấu không đặt trên chữ cuối n."
+    },
+    {
+     "id": "t10-q29",
+     "q": "Bài 81–83 là bài gì?",
+     "options": [
+      "Học vần mới",
+      "Kể chuyện mới",
+      "Học chữ hoa",
+      "Ôn tập cuối học kì 1"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nhớ nội dung Bài 81, 82, 83 cuối tập một.\nDấu hiệu nhận biết: đây là các bài cuối cùng của sách tập một.\nCách nghĩ: học hết các vần rồi thì cuối học kì con làm gì?\nTự kiểm tra: Bài 80 là bài vần cuối cùng có kể chuyện."
+    },
+    {
+     "id": "t10-q30",
+     "q": "Từ nào KHÔNG có tiếng chứa ươ?",
+     "options": [
+      "con đường",
+      "thước kẻ",
+      "mùa xuân",
+      "giàn mướp"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm từ không có tiếng nào chứa ươ.\nDấu hiệu nhận biết: ươ có râu ở cả u và o.\nCách nghĩ: con tách vần từng tiếng trong mỗi từ.\nTự kiểm tra: ba từ có ươ, một từ có uâ."
+    }
+   ]
+  }
+ ]
+}

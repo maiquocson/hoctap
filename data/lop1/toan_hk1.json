@@ -1,0 +1,6207 @@
+{
+ "title": "Toán lớp 1 – Học kỳ 1",
+ "lessons": [
+  {
+   "id": "t1",
+   "title": "Bài 1–2. Các số 0, 1, 2, 3, 4, 5 và các số 6, 7, 8, 9, 10",
+   "theory": {
+    "intro": "Bài này con học đếm, đọc và viết các số từ 0 đến 10 (Bài 1 và Bài 2, Chủ đề 1 \"Các số từ 0 đến 10\" – Toán 1 tập một). Con đếm đồ vật trong tranh rồi chọn số đúng.",
+    "sections": [
+     {
+      "heading": "1. Đếm đồ vật",
+      "content": "Muốn biết có mấy đồ vật, con chỉ tay vào từng cái và đếm: một, hai, ba...\nMỗi đồ vật chỉ đếm một lần, không bỏ sót.\nSố cuối cùng con đếm được chính là số đồ vật.",
+      "figure": {
+       "type": "story",
+       "scenes": [
+        {
+         "items": [
+          {
+           "icon": "🍎",
+           "count": 4
+          }
+         ],
+         "caption": "Đếm: một, hai, ba, bốn. Có 4 quả táo."
+        }
+       ]
+      },
+      "examples": [
+       "Có 4 quả táo: con đếm một, hai, ba, bốn và viết số 4."
+      ]
+     },
+     {
+      "heading": "2. Các số 0, 1, 2, 3, 4, 5",
+      "content": "Đọc: 0 – không; 1 – một; 2 – hai; 3 – ba; 4 – bốn; 5 – năm.\nSố 0 dùng khi không có đồ vật nào. Ví dụ: đĩa trống, không có quả nào, ta viết 0.",
+      "examples": [
+       "Bể không có con cá nào: viết số 0.",
+       "Một bàn tay có 5 ngón: viết số 5."
+      ]
+     },
+     {
+      "heading": "3. Các số 6, 7, 8, 9, 10",
+      "content": "Đọc: 6 – sáu; 7 – bảy; 8 – tám; 9 – chín; 10 – mười.\nSố 10 có hai chữ số: chữ số 1 đứng trước, chữ số 0 đứng sau.\nHai bàn tay có tất cả 10 ngón tay.",
+      "examples": [
+       "Có 7 bông hoa: đọc là \"bảy\", viết là 7.",
+       "Số 10 đọc là \"mười\"."
+      ]
+     },
+     {
+      "heading": "4. Thứ tự các số từ 0 đến 10",
+      "content": "Đếm xuôi: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.\nĐếm ngược: 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0.\nKhi đếm xuôi, số đứng sau nhiều hơn số đứng trước 1 đơn vị.",
+      "examples": [
+       "Số đứng ngay sau 4 là 5.",
+       "Số đứng ngay trước 8 là 7."
+      ]
+     }
+    ],
+    "memorize": [
+     "Đếm từng đồ vật, mỗi cái đếm một lần; số cuối cùng là số đồ vật.",
+     "Số 0 nghĩa là không có đồ vật nào.",
+     "Đọc: không, một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười.",
+     "Đếm xuôi: 0, 1, 2, ..., 10. Đếm ngược: 10, 9, 8, ..., 0.",
+     "Hai bàn tay có 10 ngón tay."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t1-q1",
+     "q": "Có mấy quả táo?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🍎",
+          "count": 3
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm xem có mấy quả táo trong hình.\nDấu hiệu nhận biết: câu hỏi \"có mấy\" -> con phải đếm.\nCách nghĩ: chỉ tay vào từng quả táo, đếm \"một, hai, ba...\" mỗi cái chỉ đếm một lần. Số cuối cùng con đọc là số quả táo.\nTự kiểm tra: đếm lại một lần nữa từ phía bên kia, phải ra cùng một số."
+    },
+    {
+     "id": "t1-q2",
+     "q": "Có mấy ngôi sao?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "⭐",
+          "count": 5
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "4",
+      "6",
+      "5",
+      "7"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đếm xem có mấy ngôi sao trong hình.\nDấu hiệu nhận biết: câu hỏi \"có mấy\" -> con phải đếm.\nCách nghĩ: chỉ tay vào từng ngôi sao, đếm \"một, hai, ba...\" mỗi cái chỉ đếm một lần. Số cuối cùng con đọc là số ngôi sao.\nTự kiểm tra: đếm lại một lần nữa từ phía bên kia, phải ra cùng một số."
+    },
+    {
+     "id": "t1-q3",
+     "q": "Có mấy con cá?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🐟",
+          "count": 2
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đếm xem có mấy con cá trong hình.\nDấu hiệu nhận biết: câu hỏi \"có mấy\" -> con phải đếm.\nCách nghĩ: chỉ tay vào từng con cá, đếm \"một, hai, ba...\" mỗi cái chỉ đếm một lần. Số cuối cùng con đọc là số con cá.\nTự kiểm tra: đếm lại một lần nữa từ phía bên kia, phải ra cùng một số."
+    },
+    {
+     "id": "t1-q4",
+     "q": "Có mấy bông hoa?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🌸",
+          "count": 6
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "5",
+      "7",
+      "8",
+      "6"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đếm xem có mấy bông hoa trong hình.\nDấu hiệu nhận biết: câu hỏi \"có mấy\" -> con phải đếm.\nCách nghĩ: chỉ tay vào từng bông hoa, đếm \"một, hai, ba...\" mỗi cái chỉ đếm một lần. Số cuối cùng con đọc là số bông hoa.\nTự kiểm tra: đếm lại một lần nữa từ phía bên kia, phải ra cùng một số."
+    },
+    {
+     "id": "t1-q5",
+     "q": "Có mấy quả bóng bay?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🎈",
+          "count": 8
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "7",
+      "9",
+      "8",
+      "10"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đếm xem có mấy quả bóng bay trong hình.\nDấu hiệu nhận biết: câu hỏi \"có mấy\" -> con phải đếm.\nCách nghĩ: chỉ tay vào từng quả bóng bay, đếm \"một, hai, ba...\" mỗi cái chỉ đếm một lần. Số cuối cùng con đọc là số quả bóng bay.\nTự kiểm tra: đếm lại một lần nữa từ phía bên kia, phải ra cùng một số."
+    },
+    {
+     "id": "t1-q6",
+     "q": "Có mấy con gà?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🐔",
+          "count": 7
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "7",
+      "6",
+      "8",
+      "9"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm xem có mấy con gà trong hình.\nDấu hiệu nhận biết: câu hỏi \"có mấy\" -> con phải đếm.\nCách nghĩ: chỉ tay vào từng con gà, đếm \"một, hai, ba...\" mỗi cái chỉ đếm một lần. Số cuối cùng con đọc là số con gà.\nTự kiểm tra: đếm lại một lần nữa từ phía bên kia, phải ra cùng một số."
+    },
+    {
+     "id": "t1-q7",
+     "q": "Có mấy cái bút chì?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "✏️",
+          "count": 9
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "8",
+      "10",
+      "7",
+      "9"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đếm xem có mấy cái bút chì trong hình.\nDấu hiệu nhận biết: câu hỏi \"có mấy\" -> con phải đếm.\nCách nghĩ: chỉ tay vào từng cái bút chì, đếm \"một, hai, ba...\" mỗi cái chỉ đếm một lần. Số cuối cùng con đọc là số cái bút chì.\nTự kiểm tra: đếm lại một lần nữa từ phía bên kia, phải ra cùng một số."
+    },
+    {
+     "id": "t1-q8",
+     "q": "Có mấy quả cam?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🍊",
+          "count": 10
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "9",
+      "10",
+      "8",
+      "7"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đếm xem có mấy quả cam trong hình.\nDấu hiệu nhận biết: câu hỏi \"có mấy\" -> con phải đếm.\nCách nghĩ: chỉ tay vào từng quả cam, đếm \"một, hai, ba...\" mỗi cái chỉ đếm một lần. Số cuối cùng con đọc là số quả cam.\nTự kiểm tra: đếm lại một lần nữa từ phía bên kia, phải ra cùng một số."
+    },
+    {
+     "id": "t1-q9",
+     "q": "Có mấy con mèo?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🐱",
+          "count": 4
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đếm xem có mấy con mèo trong hình.\nDấu hiệu nhận biết: câu hỏi \"có mấy\" -> con phải đếm.\nCách nghĩ: chỉ tay vào từng con mèo, đếm \"một, hai, ba...\" mỗi cái chỉ đếm một lần. Số cuối cùng con đọc là số con mèo.\nTự kiểm tra: đếm lại một lần nữa từ phía bên kia, phải ra cùng một số."
+    },
+    {
+     "id": "t1-q10",
+     "q": "Đĩa không có quả nào. Số quả trên đĩa là mấy?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "🍽️",
+        "items": [
+         {
+          "icon": "🍎",
+          "count": 0
+         }
+        ],
+        "caption": "Đĩa trống"
+       }
+      ]
+     },
+     "options": [
+      "1",
+      "2",
+      "10",
+      "0"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Viết số chỉ số quả trên đĩa.\nDấu hiệu nhận biết: chữ \"không có quả nào\".\nCách nghĩ: khi không có đồ vật nào thì ta dùng số nào? Con nhớ lại số đứng đầu tiên khi đếm xuôi.\nTự kiểm tra: số 1 là có một quả, số 10 là có mười quả – đĩa trống thì không thể là các số đó."
+    },
+    {
+     "id": "t1-q11",
+     "q": "Số 7 đọc là:",
+     "options": [
+      "bảy",
+      "sáu",
+      "tám",
+      "một"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chọn cách đọc đúng của số 7.\nDấu hiệu nhận biết: đề cho chữ số, hỏi cách đọc.\nCách nghĩ: con đếm xuôi từ đầu, vừa đếm vừa xoè ngón tay, đến số trong đề thì dừng lại và đọc to tên số đó.\nTự kiểm tra: cách đọc phải đúng chính tả và đúng dấu thanh."
+    },
+    {
+     "id": "t1-q12",
+     "q": "Số 4 đọc là:",
+     "options": [
+      "năm",
+      "ba",
+      "bốn",
+      "bốn mươi"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn cách đọc đúng của số 4.\nDấu hiệu nhận biết: đề cho chữ số, hỏi cách đọc.\nCách nghĩ: con đếm xuôi từ đầu, vừa đếm vừa xoè ngón tay, đến số trong đề thì dừng lại và đọc to tên số đó.\nTự kiểm tra: cách đọc phải đúng chính tả và đúng dấu thanh."
+    },
+    {
+     "id": "t1-q13",
+     "q": "Số 9 đọc là:",
+     "options": [
+      "chín",
+      "sáu",
+      "tám",
+      "mười"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chọn cách đọc đúng của số 9.\nDấu hiệu nhận biết: đề cho chữ số, hỏi cách đọc.\nCách nghĩ: con đếm xuôi từ đầu, vừa đếm vừa xoè ngón tay, đến số trong đề thì dừng lại và đọc to tên số đó.\nTự kiểm tra: cách đọc phải đúng chính tả và đúng dấu thanh."
+    },
+    {
+     "id": "t1-q14",
+     "q": "Số 5 đọc là:",
+     "options": [
+      "bốn",
+      "sáu",
+      "năm",
+      "nằm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn cách đọc đúng của số 5.\nDấu hiệu nhận biết: đề cho chữ số, hỏi cách đọc.\nCách nghĩ: con đếm xuôi từ đầu, vừa đếm vừa xoè ngón tay, đến số trong đề thì dừng lại và đọc to tên số đó.\nTự kiểm tra: cách đọc phải đúng chính tả và đúng dấu thanh."
+    },
+    {
+     "id": "t1-q15",
+     "q": "Số 10 đọc là:",
+     "options": [
+      "một",
+      "mười",
+      "không",
+      "mười một"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn cách đọc đúng của số 10.\nDấu hiệu nhận biết: đề cho chữ số, hỏi cách đọc.\nCách nghĩ: con đếm xuôi từ đầu, vừa đếm vừa xoè ngón tay, đến số trong đề thì dừng lại và đọc to tên số đó.\nTự kiểm tra: cách đọc phải đúng chính tả và đúng dấu thanh."
+    },
+    {
+     "id": "t1-q16",
+     "q": "Số \"tám\" viết là:",
+     "options": [
+      "3",
+      "6",
+      "9",
+      "8"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Viết chữ số của số \"tám\".\nDấu hiệu nhận biết: đề cho cách đọc, hỏi chữ số.\nCách nghĩ: con đếm \"không, một, hai, ba...\" và chỉ tay vào dãy số đã học; khi đọc tới tên số trong đề, con nhìn chữ số tương ứng.\nTự kiểm tra: chú ý các chữ số dễ nhầm hình dạng như số sáu (vòng tròn ở dưới) và số chín (vòng tròn ở trên)."
+    },
+    {
+     "id": "t1-q17",
+     "q": "Số \"sáu\" viết là:",
+     "options": [
+      "9",
+      "8",
+      "6",
+      "5"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Viết chữ số của số \"sáu\".\nDấu hiệu nhận biết: đề cho cách đọc, hỏi chữ số.\nCách nghĩ: con đếm \"không, một, hai, ba...\" và chỉ tay vào dãy số đã học; khi đọc tới tên số trong đề, con nhìn chữ số tương ứng.\nTự kiểm tra: chú ý các chữ số dễ nhầm hình dạng như số sáu (vòng tròn ở dưới) và số chín (vòng tròn ở trên)."
+    },
+    {
+     "id": "t1-q18",
+     "q": "Số \"ba\" viết là:",
+     "options": [
+      "3",
+      "8",
+      "2",
+      "5"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Viết chữ số của số \"ba\".\nDấu hiệu nhận biết: đề cho cách đọc, hỏi chữ số.\nCách nghĩ: con đếm \"không, một, hai, ba...\" và chỉ tay vào dãy số đã học; khi đọc tới tên số trong đề, con nhìn chữ số tương ứng.\nTự kiểm tra: chú ý các chữ số dễ nhầm hình dạng như số sáu (vòng tròn ở dưới) và số chín (vòng tròn ở trên)."
+    },
+    {
+     "id": "t1-q19",
+     "q": "Số \"không\" viết là:",
+     "options": [
+      "10",
+      "6",
+      "8",
+      "0"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Viết chữ số của số \"không\".\nDấu hiệu nhận biết: đề cho cách đọc, hỏi chữ số.\nCách nghĩ: con đếm \"không, một, hai, ba...\" và chỉ tay vào dãy số đã học; khi đọc tới tên số trong đề, con nhìn chữ số tương ứng.\nTự kiểm tra: chú ý các chữ số dễ nhầm hình dạng như số sáu (vòng tròn ở dưới) và số chín (vòng tròn ở trên)."
+    },
+    {
+     "id": "t1-q20",
+     "q": "Số còn thiếu: 3, 4, ?, 6",
+     "options": [
+      "7",
+      "5",
+      "2",
+      "8"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm số còn thiếu trong dãy đếm xuôi.\nDấu hiệu nhận biết: các số tăng dần từng 1: 3 rồi 4...\nCách nghĩ: đếm tiếp sau 4 là số nào? Số đó phải đứng ngay trước 6.\nTự kiểm tra: đọc lại cả dãy, phải nghe liền mạch như khi con đếm."
+    },
+    {
+     "id": "t1-q21",
+     "q": "Số còn thiếu: 10, 9, 8, ?",
+     "options": [
+      "9",
+      "7",
+      "6",
+      "10"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm số tiếp theo khi đếm ngược.\nDấu hiệu nhận biết: các số giảm dần: mười, chín, tám...\nCách nghĩ: đếm ngược thì mỗi lần bớt đi 1. Sau tám là số nào?\nTự kiểm tra: số con chọn phải bé hơn 8."
+    },
+    {
+     "id": "t1-q22",
+     "q": "Số còn thiếu: 0, 1, 2, ?, 4",
+     "options": [
+      "5",
+      "1",
+      "6",
+      "3"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm số còn thiếu khi đếm xuôi từ 0.\nDấu hiệu nhận biết: dãy số bắt đầu từ 0 và tăng dần.\nCách nghĩ: con đếm thành tiếng: không, một, hai... số tiếp theo là gì?\nTự kiểm tra: số đó phải đứng giữa 2 và 4."
+    },
+    {
+     "id": "t1-q23",
+     "q": "Khi đếm xuôi, số đứng ngay sau số 6 là:",
+     "options": [
+      "7",
+      "5",
+      "8",
+      "4"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm số đứng liền sau số 6.\nDấu hiệu nhận biết: chữ \"ngay sau\" khi đếm xuôi -> nhiều hơn 1.\nCách nghĩ: con đếm: ..., năm, sáu, ... rồi đến số nào?\nTự kiểm tra: số đứng sau khi đếm xuôi luôn lớn hơn số đứng trước."
+    },
+    {
+     "id": "t1-q24",
+     "q": "Khi đếm xuôi, số đứng ngay trước số 9 là:",
+     "options": [
+      "10",
+      "7",
+      "8",
+      "6"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số đứng liền trước số 9.\nDấu hiệu nhận biết: chữ \"ngay trước\" -> ít hơn 1.\nCách nghĩ: con đếm xuôi đến chín và nhớ xem mình vừa đếm số nào trước đó.\nTự kiểm tra: số đứng trước phải bé hơn 9."
+    },
+    {
+     "id": "t1-q25",
+     "q": "Hai bàn tay của con có tất cả mấy ngón tay?",
+     "options": [
+      "10",
+      "5",
+      "8",
+      "9"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm tất cả ngón tay trên hai bàn tay.\nDấu hiệu nhận biết: chữ \"hai bàn tay\", \"tất cả\".\nCách nghĩ: con xoè cả hai bàn tay ra và đếm từng ngón, từ ngón cái bên này sang ngón út bên kia.\nTự kiểm tra: một bàn tay có năm ngón; hai bàn tay phải nhiều hơn thế."
+    },
+    {
+     "id": "t1-q26",
+     "q": "Một bàn tay có mấy ngón tay?",
+     "options": [
+      "4",
+      "10",
+      "5",
+      "6"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đếm số ngón tay trên một bàn tay.\nDấu hiệu nhận biết: chỉ hỏi \"một bàn tay\".\nCách nghĩ: con xoè một bàn tay và đếm từ ngón cái đến ngón út.\nTự kiểm tra: đừng đếm cả hai tay nhé."
+    },
+    {
+     "id": "t1-q27",
+     "q": "Số nào bé nhất trong các số từ 0 đến 10?",
+     "options": [
+      "1",
+      "0",
+      "10",
+      "5"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm số đứng đầu tiên khi đếm xuôi.\nDấu hiệu nhận biết: chữ \"bé nhất\".\nCách nghĩ: khi đếm xuôi, con bắt đầu từ số nào? Số đó ứng với lúc không có đồ vật nào.\nTự kiểm tra: số 1 là có một đồ vật – còn có số nào bé hơn nữa không?"
+    },
+    {
+     "id": "t1-q28",
+     "q": "Số nào lớn nhất trong các số từ 0 đến 10?",
+     "options": [
+      "9",
+      "0",
+      "8",
+      "10"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm số đứng cuối cùng khi đếm xuôi.\nDấu hiệu nhận biết: chữ \"lớn nhất\".\nCách nghĩ: con đếm xuôi đến hết dãy và xem số cuối cùng là số nào.\nTự kiểm tra: số cuối có hai chữ số."
+    },
+    {
+     "id": "t1-q29",
+     "q": "Số 10 gồm mấy chữ số?",
+     "options": [
+      "1",
+      "10",
+      "2",
+      "3"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đếm số chữ số dùng để viết số 10.\nDấu hiệu nhận biết: chữ \"mấy chữ số\" – không phải hỏi giá trị của số.\nCách nghĩ: con nhìn số 10: có chữ số 1 và chữ số nào đứng sau? Đếm xem có mấy chữ số.\nTự kiểm tra: các số từ 0 đến 9 chỉ có một chữ số; số 10 thì khác."
+    },
+    {
+     "id": "t1-q30",
+     "q": "Có 1 cái mũ. Số 1 đọc là:",
+     "options": [
+      "một",
+      "mười",
+      "mốt",
+      "hai"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chọn cách đọc của số 1.\nDấu hiệu nhận biết: đề cho chữ số, hỏi cách đọc.\nCách nghĩ: khi con đếm đồ vật, tiếng đếm đầu tiên con đọc lên là gì? Đó là cách đọc số 1.\nTự kiểm tra: đừng nhầm với số 10 – số đó có thêm chữ số 0."
+    },
+    {
+     "id": "t1-q31",
+     "q": "Bé có 2 cái kẹo, bé ăn hết cả 2 cái. Bé còn lại mấy cái kẹo?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "🍬",
+          "count": 2
+         }
+        ],
+        "caption": "Bé có 2 cái kẹo"
+       },
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "🍬",
+          "count": "?"
+         }
+        ],
+        "caption": "Bé ăn hết. Còn mấy cái?"
+       }
+      ]
+     },
+     "options": [
+      "2",
+      "1",
+      "4",
+      "0"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Sau khi ăn hết, bé còn lại bao nhiêu cái kẹo.\nDấu hiệu nhận biết: chữ \"ăn hết\".\nCách nghĩ: ăn hết nghĩa là trong tay bé không còn cái nào. Khi không có đồ vật nào, ta dùng số nào?\nTự kiểm tra: thử nhìn vào tay bé sau khi ăn: có thấy cái kẹo nào không?"
+    },
+    {
+     "id": "t1-q32",
+     "q": "Dãy số nào được xếp đúng thứ tự đếm xuôi?",
+     "options": [
+      "5, 7, 6, 8",
+      "5, 6, 7, 8",
+      "8, 7, 6, 5",
+      "5, 6, 8, 7"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm dãy số đếm xuôi đúng.\nDấu hiệu nhận biết: đếm xuôi -> số sau nhiều hơn số trước 1.\nCách nghĩ: con đọc từng dãy thành tiếng như khi đếm. Dãy nào đọc lên liền mạch, không nhảy, không quay lại?\nTự kiểm tra: dãy đi từ lớn xuống bé là đếm ngược, không phải đếm xuôi."
+    },
+    {
+     "id": "t1-q33",
+     "q": "Có mấy chú vịt?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🦆",
+          "count": 1
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "2",
+      "1",
+      "0",
+      "10"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đếm xem có mấy chú vịt trong hình.\nDấu hiệu nhận biết: câu hỏi \"có mấy\" -> con phải đếm.\nCách nghĩ: chỉ tay vào từng chú vịt, đếm \"một, hai, ba...\" mỗi cái chỉ đếm một lần. Số cuối cùng con đọc là số chú vịt.\nTự kiểm tra: đếm lại một lần nữa từ phía bên kia, phải ra cùng một số."
+    },
+    {
+     "id": "t1-q34",
+     "q": "Có mấy chiếc ô tô?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🚗",
+          "count": 6
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "5",
+      "7",
+      "9",
+      "6"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đếm xem có mấy chiếc ô tô trong hình.\nDấu hiệu nhận biết: câu hỏi \"có mấy\" -> con phải đếm.\nCách nghĩ: chỉ tay vào từng chiếc ô tô, đếm \"một, hai, ba...\" mỗi cái chỉ đếm một lần. Số cuối cùng con đọc là số chiếc ô tô.\nTự kiểm tra: đếm lại một lần nữa từ phía bên kia, phải ra cùng một số."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Bài 3–4. Nhiều hơn, ít hơn, bằng nhau. So sánh số",
+   "theory": {
+    "intro": "Bài 3 dạy con so sánh hai nhóm đồ vật: nhóm nào nhiều hơn, ít hơn hay bằng nhau. Bài 4 dạy con so sánh hai số và dùng dấu >, <, =.",
+    "sections": [
+     {
+      "heading": "1. Ghép đôi để so sánh hai nhóm",
+      "content": "Muốn biết nhóm nào nhiều hơn, con ghép mỗi đồ vật của nhóm này với một đồ vật của nhóm kia (nối từng cặp).\nNhóm còn thừa ra đồ vật là nhóm nhiều hơn.\nNhóm bị thiếu là nhóm ít hơn.\nNếu ghép vừa hết, không thừa, không thiếu thì hai nhóm bằng nhau.",
+      "figure": {
+       "type": "story",
+       "scenes": [
+        {
+         "items": [
+          {
+           "icon": "🥛",
+           "count": 4
+          }
+         ],
+         "caption": "4 cái cốc"
+        },
+        {
+         "items": [
+          {
+           "icon": "🥄",
+           "count": 3
+          }
+         ],
+         "caption": "3 cái thìa"
+        }
+       ]
+      },
+      "examples": [
+       "4 cái cốc và 3 cái thìa: ghép xong còn thừa 1 cái cốc. Số cốc nhiều hơn số thìa, số thìa ít hơn số cốc."
+      ]
+     },
+     {
+      "heading": "2. Lớn hơn – dấu >",
+      "content": "Nhóm nhiều đồ vật hơn ứng với số lớn hơn.\nViết: 5 > 3, đọc là \"năm lớn hơn ba\".\nMẹo nhớ: miệng dấu (phía mở rộng) luôn quay về số lớn hơn.",
+      "examples": [
+       "6 > 4 (sáu lớn hơn bốn)."
+      ]
+     },
+     {
+      "heading": "3. Bé hơn – dấu <",
+      "content": "Nhóm ít đồ vật hơn ứng với số bé hơn.\nViết: 2 < 7, đọc là \"hai bé hơn bảy\".\nĐầu nhọn của dấu chỉ vào số bé hơn.",
+      "examples": [
+       "3 < 8 (ba bé hơn tám)."
+      ]
+     },
+     {
+      "heading": "4. Bằng nhau – dấu =",
+      "content": "Hai nhóm có số đồ vật như nhau thì hai số bằng nhau.\nViết: 4 = 4, đọc là \"bốn bằng bốn\".",
+      "examples": [
+       "Có 3 con thỏ và 3 củ cà rốt: 3 = 3."
+      ]
+     },
+     {
+      "heading": "5. So sánh nhiều số",
+      "content": "Khi đếm xuôi 0, 1, 2, ..., 10: số nào đếm sau thì lớn hơn, số nào đếm trước thì bé hơn.\nMuốn xếp từ bé đến lớn, con tìm số bé nhất trước, rồi lần lượt các số tiếp theo.",
+      "examples": [
+       "Xếp 5, 1, 7, 2 từ bé đến lớn: 1, 2, 5, 7."
+      ]
+     }
+    ],
+    "memorize": [
+     "Ghép đôi: nhóm thừa ra là nhóm nhiều hơn, nhóm thiếu là nhóm ít hơn.",
+     "Ghép vừa hết là hai nhóm bằng nhau.",
+     "Dấu > đọc là \"lớn hơn\", dấu < đọc là \"bé hơn\", dấu = đọc là \"bằng\".",
+     "Miệng dấu quay về số lớn, đầu nhọn chỉ vào số bé.",
+     "Đếm xuôi: số đứng sau lớn hơn số đứng trước."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t2-q1",
+     "q": "So sánh số cốc và số thìa:",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🥛",
+          "count": 4
+         }
+        ],
+        "caption": "cốc"
+       },
+       {
+        "items": [
+         {
+          "icon": "🥄",
+          "count": 3
+         }
+        ],
+        "caption": "thìa"
+       }
+      ]
+     },
+     "options": [
+      "Số cốc nhiều hơn số thìa",
+      "Số cốc ít hơn số thìa",
+      "Số cốc bằng số thìa",
+      "Không so sánh được"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh số cốc với số thìa.\nDấu hiệu nhận biết: hai nhóm đồ vật đặt cạnh nhau.\nCách nghĩ: con ghép mỗi cốc với một thìa (nối từng cặp). Ghép xong, nhóm nào còn thừa ra, nhóm nào bị thiếu?\nTự kiểm tra: con có thể đếm từng nhóm rồi so sánh hai số để kiểm tra lại."
+    },
+    {
+     "id": "t2-q2",
+     "q": "So sánh số con thỏ và số củ cà rốt:",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🐰",
+          "count": 3
+         }
+        ],
+        "caption": "con thỏ"
+       },
+       {
+        "items": [
+         {
+          "icon": "🥕",
+          "count": 5
+         }
+        ],
+        "caption": "củ cà rốt"
+       }
+      ]
+     },
+     "options": [
+      "Số con thỏ nhiều hơn số củ cà rốt",
+      "Số con thỏ bằng số củ cà rốt",
+      "Số con thỏ ít hơn số củ cà rốt",
+      "Không so sánh được"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? So sánh số con thỏ với số củ cà rốt.\nDấu hiệu nhận biết: hai nhóm đồ vật đặt cạnh nhau.\nCách nghĩ: con ghép mỗi con thỏ với một củ cà rốt (nối từng cặp). Ghép xong, nhóm nào còn thừa ra, nhóm nào bị thiếu?\nTự kiểm tra: con có thể đếm từng nhóm rồi so sánh hai số để kiểm tra lại."
+    },
+    {
+     "id": "t2-q3",
+     "q": "So sánh số con chó và số khúc xương:",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🐶",
+          "count": 4
+         }
+        ],
+        "caption": "con chó"
+       },
+       {
+        "items": [
+         {
+          "icon": "🦴",
+          "count": 4
+         }
+        ],
+        "caption": "khúc xương"
+       }
+      ]
+     },
+     "options": [
+      "Số con chó nhiều hơn số khúc xương",
+      "Số con chó bằng số khúc xương",
+      "Số con chó ít hơn số khúc xương",
+      "Không so sánh được"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? So sánh số con chó với số khúc xương.\nDấu hiệu nhận biết: hai nhóm đồ vật đặt cạnh nhau.\nCách nghĩ: con ghép mỗi con chó với một khúc xương (nối từng cặp). Ghép xong, nhóm nào còn thừa ra, nhóm nào bị thiếu?\nTự kiểm tra: con có thể đếm từng nhóm rồi so sánh hai số để kiểm tra lại."
+    },
+    {
+     "id": "t2-q4",
+     "q": "So sánh số bạn gái và số quả bóng:",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "👧",
+          "count": 5
+         }
+        ],
+        "caption": "bạn gái"
+       },
+       {
+        "items": [
+         {
+          "icon": "🎈",
+          "count": 3
+         }
+        ],
+        "caption": "quả bóng"
+       }
+      ]
+     },
+     "options": [
+      "Số bạn gái ít hơn số quả bóng",
+      "Số bạn gái bằng số quả bóng",
+      "Không so sánh được",
+      "Số bạn gái nhiều hơn số quả bóng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? So sánh số bạn gái với số quả bóng.\nDấu hiệu nhận biết: hai nhóm đồ vật đặt cạnh nhau.\nCách nghĩ: con ghép mỗi bạn gái với một quả bóng (nối từng cặp). Ghép xong, nhóm nào còn thừa ra, nhóm nào bị thiếu?\nTự kiểm tra: con có thể đếm từng nhóm rồi so sánh hai số để kiểm tra lại."
+    },
+    {
+     "id": "t2-q5",
+     "q": "So sánh số con mèo và số con cá:",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🐱",
+          "count": 2
+         }
+        ],
+        "caption": "con mèo"
+       },
+       {
+        "items": [
+         {
+          "icon": "🐟",
+          "count": 6
+         }
+        ],
+        "caption": "con cá"
+       }
+      ]
+     },
+     "options": [
+      "Số con mèo nhiều hơn số con cá",
+      "Số con mèo bằng số con cá",
+      "Số con mèo ít hơn số con cá",
+      "Không so sánh được"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? So sánh số con mèo với số con cá.\nDấu hiệu nhận biết: hai nhóm đồ vật đặt cạnh nhau.\nCách nghĩ: con ghép mỗi con mèo với một con cá (nối từng cặp). Ghép xong, nhóm nào còn thừa ra, nhóm nào bị thiếu?\nTự kiểm tra: con có thể đếm từng nhóm rồi so sánh hai số để kiểm tra lại."
+    },
+    {
+     "id": "t2-q6",
+     "q": "So sánh số con bò và số bó cỏ:",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🐄",
+          "count": 3
+         }
+        ],
+        "caption": "con bò"
+       },
+       {
+        "items": [
+         {
+          "icon": "🌾",
+          "count": 3
+         }
+        ],
+        "caption": "bó cỏ"
+       }
+      ]
+     },
+     "options": [
+      "Số con bò bằng số bó cỏ",
+      "Số con bò nhiều hơn số bó cỏ",
+      "Số con bò ít hơn số bó cỏ",
+      "Không so sánh được"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh số con bò với số bó cỏ.\nDấu hiệu nhận biết: hai nhóm đồ vật đặt cạnh nhau.\nCách nghĩ: con ghép mỗi con bò với một bó cỏ (nối từng cặp). Ghép xong, nhóm nào còn thừa ra, nhóm nào bị thiếu?\nTự kiểm tra: con có thể đếm từng nhóm rồi so sánh hai số để kiểm tra lại."
+    },
+    {
+     "id": "t2-q7",
+     "q": "3 ? 5",
+     "options": [
+      ">",
+      "=",
+      "+",
+      "<"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Điền dấu thích hợp vào chỗ \"?\" giữa 3 và 5.\nDấu hiệu nhận biết: so sánh hai số -> dùng một trong ba dấu >, <, =.\nCách nghĩ: khi đếm xuôi, con đếm tới 3 trước hay tới 5 trước? Số đếm sau là số lớn hơn. Miệng dấu quay về số lớn hơn.\nTự kiểm tra: đọc lại cả câu thành lời, ví dụ \"hai bé hơn bảy\" – nghe có đúng không?"
+    },
+    {
+     "id": "t2-q8",
+     "q": "8 ? 6",
+     "options": [
+      "<",
+      ">",
+      "=",
+      "+"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điền dấu thích hợp vào chỗ \"?\" giữa 8 và 6.\nDấu hiệu nhận biết: so sánh hai số -> dùng một trong ba dấu >, <, =.\nCách nghĩ: khi đếm xuôi, con đếm tới 8 trước hay tới 6 trước? Số đếm sau là số lớn hơn. Miệng dấu quay về số lớn hơn.\nTự kiểm tra: đọc lại cả câu thành lời, ví dụ \"hai bé hơn bảy\" – nghe có đúng không?"
+    },
+    {
+     "id": "t2-q9",
+     "q": "4 ? 4",
+     "options": [
+      ">",
+      "=",
+      "<",
+      "+"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điền dấu thích hợp vào chỗ \"?\" giữa 4 và 4.\nDấu hiệu nhận biết: so sánh hai số -> dùng một trong ba dấu >, <, =.\nCách nghĩ: con nhìn kĩ hai số ở hai bên dấu \"?\": hai số này khác nhau hay giống hệt nhau? Nếu khác nhau thì số nào lớn hơn; nếu giống nhau thì con nhớ lại dấu dùng cho hai số bằng nhau.\nTự kiểm tra: đọc lại cả câu thành lời, ví dụ \"hai bé hơn bảy\" – nghe có đúng không?"
+    },
+    {
+     "id": "t2-q10",
+     "q": "9 ? 10",
+     "options": [
+      ">",
+      "=",
+      "+",
+      "<"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Điền dấu thích hợp vào chỗ \"?\" giữa 9 và 10.\nDấu hiệu nhận biết: so sánh hai số -> dùng một trong ba dấu >, <, =.\nCách nghĩ: khi đếm xuôi, con đếm tới 9 trước hay tới 10 trước? Số đếm sau là số lớn hơn. Miệng dấu quay về số lớn hơn.\nTự kiểm tra: đọc lại cả câu thành lời, ví dụ \"hai bé hơn bảy\" – nghe có đúng không?"
+    },
+    {
+     "id": "t2-q11",
+     "q": "7 ? 2",
+     "options": [
+      ">",
+      "<",
+      "=",
+      "+"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điền dấu thích hợp vào chỗ \"?\" giữa 7 và 2.\nDấu hiệu nhận biết: so sánh hai số -> dùng một trong ba dấu >, <, =.\nCách nghĩ: khi đếm xuôi, con đếm tới 7 trước hay tới 2 trước? Số đếm sau là số lớn hơn. Miệng dấu quay về số lớn hơn.\nTự kiểm tra: đọc lại cả câu thành lời, ví dụ \"hai bé hơn bảy\" – nghe có đúng không?"
+    },
+    {
+     "id": "t2-q12",
+     "q": "0 ? 1",
+     "options": [
+      ">",
+      "=",
+      "<",
+      "+"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điền dấu thích hợp vào chỗ \"?\" giữa 0 và 1.\nDấu hiệu nhận biết: so sánh hai số -> dùng một trong ba dấu >, <, =.\nCách nghĩ: khi đếm xuôi, con đếm tới 0 trước hay tới 1 trước? Số đếm sau là số lớn hơn. Miệng dấu quay về số lớn hơn.\nTự kiểm tra: đọc lại cả câu thành lời, ví dụ \"hai bé hơn bảy\" – nghe có đúng không?"
+    },
+    {
+     "id": "t2-q13",
+     "q": "6 ? 6",
+     "options": [
+      "=",
+      ">",
+      "<",
+      "+"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điền dấu thích hợp vào chỗ \"?\" giữa 6 và 6.\nDấu hiệu nhận biết: so sánh hai số -> dùng một trong ba dấu >, <, =.\nCách nghĩ: con nhìn kĩ hai số ở hai bên dấu \"?\": hai số này khác nhau hay giống hệt nhau? Nếu khác nhau thì số nào lớn hơn; nếu giống nhau thì con nhớ lại dấu dùng cho hai số bằng nhau.\nTự kiểm tra: đọc lại cả câu thành lời, ví dụ \"hai bé hơn bảy\" – nghe có đúng không?"
+    },
+    {
+     "id": "t2-q14",
+     "q": "10 ? 8",
+     "options": [
+      "<",
+      "=",
+      ">",
+      "+"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điền dấu thích hợp vào chỗ \"?\" giữa 10 và 8.\nDấu hiệu nhận biết: so sánh hai số -> dùng một trong ba dấu >, <, =.\nCách nghĩ: khi đếm xuôi, con đếm tới 10 trước hay tới 8 trước? Số đếm sau là số lớn hơn. Miệng dấu quay về số lớn hơn.\nTự kiểm tra: đọc lại cả câu thành lời, ví dụ \"hai bé hơn bảy\" – nghe có đúng không?"
+    },
+    {
+     "id": "t2-q15",
+     "q": "Số nào lớn hơn 6?",
+     "options": [
+      "5",
+      "8",
+      "3",
+      "1"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm một số lớn hơn 6.\nDấu hiệu nhận biết: chữ \"lớn hơn\".\nCách nghĩ: con đếm xuôi đến sáu rồi đếm tiếp: các số con đếm sau đó đều lớn hơn 6. Số nào trong các lựa chọn nằm ở phía sau?\nTự kiểm tra: số lớn hơn 6 thì khi đếm xuôi phải đứng sau số 6."
+    },
+    {
+     "id": "t2-q16",
+     "q": "Số nào bé hơn 4?",
+     "options": [
+      "5",
+      "9",
+      "7",
+      "2"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm một số bé hơn 4.\nDấu hiệu nhận biết: chữ \"bé hơn\".\nCách nghĩ: con đếm xuôi từ đầu đến bốn: các số con đọc trước bốn đều bé hơn 4.\nTự kiểm tra: số bé hơn 4 phải được đếm trước số 4."
+    },
+    {
+     "id": "t2-q17",
+     "q": "Trong các số 2, 8, 5, 6, số lớn nhất là:",
+     "options": [
+      "2",
+      "5",
+      "8",
+      "6"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số lớn nhất trong bốn số.\nDấu hiệu nhận biết: chữ \"lớn nhất\".\nCách nghĩ: con so sánh từng cặp số, giữ lại số lớn hơn, rồi so tiếp với số còn lại.\nTự kiểm tra: số con chọn phải lớn hơn tất cả các số còn lại."
+    },
+    {
+     "id": "t2-q18",
+     "q": "Trong các số 7, 3, 9, 4, số bé nhất là:",
+     "options": [
+      "3",
+      "7",
+      "9",
+      "4"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm số bé nhất trong bốn số.\nDấu hiệu nhận biết: chữ \"bé nhất\".\nCách nghĩ: khi đếm xuôi, số nào trong bốn số được đếm đến đầu tiên?\nTự kiểm tra: số con chọn phải bé hơn tất cả các số còn lại."
+    },
+    {
+     "id": "t2-q19",
+     "q": "Xếp các số 5, 1, 7, 2 theo thứ tự từ bé đến lớn:",
+     "options": [
+      "7, 5, 2, 1",
+      "1, 5, 2, 7",
+      "2, 1, 5, 7",
+      "1, 2, 5, 7"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Sắp xếp bốn số từ bé đến lớn.\nDấu hiệu nhận biết: chữ \"từ bé đến lớn\" -> số bé nhất đứng đầu.\nCách nghĩ: con tìm số bé nhất, viết trước; gạch nó đi rồi tìm số bé nhất trong các số còn lại; cứ thế đến hết.\nTự kiểm tra: đọc lại dãy, số sau phải lớn hơn số trước."
+    },
+    {
+     "id": "t2-q20",
+     "q": "Xếp các số 4, 9, 0, 6 theo thứ tự từ lớn đến bé:",
+     "options": [
+      "0, 4, 6, 9",
+      "9, 6, 4, 0",
+      "9, 4, 6, 0",
+      "6, 9, 4, 0"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Sắp xếp bốn số từ lớn đến bé.\nDấu hiệu nhận biết: chữ \"từ lớn đến bé\" -> số lớn nhất đứng đầu.\nCách nghĩ: con tìm số lớn nhất viết trước, rồi số lớn nhất trong các số còn lại, cứ thế đến hết.\nTự kiểm tra: đọc lại dãy, số sau phải bé hơn số trước."
+    },
+    {
+     "id": "t2-q21",
+     "q": "\"Năm lớn hơn ba\" viết là:",
+     "options": [
+      "5 < 3",
+      "5 > 3",
+      "3 > 5",
+      "5 = 3"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết câu \"năm lớn hơn ba\" bằng số và dấu.\nDấu hiệu nhận biết: chữ \"lớn hơn\" ứng với một dấu.\nCách nghĩ: viết số năm trước, rồi dấu \"lớn hơn\", rồi số ba. Dấu \"lớn hơn\" có miệng quay về phía số nào?\nTự kiểm tra: đọc lại từ trái sang phải phải nghe đúng câu đề cho."
+    },
+    {
+     "id": "t2-q22",
+     "q": "\"Hai bé hơn tám\" viết là:",
+     "options": [
+      "2 > 8",
+      "8 < 2",
+      "2 = 8",
+      "2 < 8"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Viết câu \"hai bé hơn tám\" bằng số và dấu.\nDấu hiệu nhận biết: chữ \"bé hơn\" ứng với một dấu.\nCách nghĩ: viết số hai trước, rồi dấu \"bé hơn\", rồi số tám. Đầu nhọn của dấu chỉ vào số bé.\nTự kiểm tra: đọc lại từ trái sang phải phải nghe đúng câu đề cho."
+    },
+    {
+     "id": "t2-q23",
+     "q": "Có 3 con thỏ và 3 củ cà rốt. Phép so sánh nào đúng?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🐰",
+          "count": 3
+         }
+        ],
+        "caption": "3 con thỏ"
+       },
+       {
+        "items": [
+         {
+          "icon": "🥕",
+          "count": 3
+         }
+        ],
+        "caption": "3 củ cà rốt"
+       }
+      ]
+     },
+     "options": [
+      "3 = 3",
+      "3 > 3",
+      "3 < 3",
+      "2 = 3"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chọn cách viết đúng khi so sánh số thỏ và số cà rốt.\nDấu hiệu nhận biết: hai nhóm có số lượng như nhau.\nCách nghĩ: mỗi con thỏ ghép với một củ cà rốt: có thừa con nào hay củ nào không? Khi không thừa, không thiếu thì dùng dấu gì?\nTự kiểm tra: phép so sánh phải dùng đúng hai số của đề."
+    },
+    {
+     "id": "t2-q24",
+     "q": "Lan có 5 bông hoa, Hà có 7 bông hoa. Bạn nào có ít hoa hơn?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "🌸",
+          "count": 5
+         }
+        ],
+        "caption": "Lan"
+       },
+       {
+        "who": "👩",
+        "items": [
+         {
+          "icon": "🌸",
+          "count": 7
+         }
+        ],
+        "caption": "Hà"
+       }
+      ]
+     },
+     "options": [
+      "Hà",
+      "Hai bạn bằng nhau",
+      "Lan",
+      "Không biết được"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm bạn có ít bông hoa hơn.\nDấu hiệu nhận biết: chữ \"ít hơn\" -> tìm số bé hơn.\nCách nghĩ: so sánh số hoa của hai bạn: số nào bé hơn? Bạn có số hoa đó là bạn có ít hoa hơn.\nTự kiểm tra: đếm hoa trong hình để kiểm tra lại."
+    },
+    {
+     "id": "t2-q25",
+     "q": "Nam có 6 viên bi, Minh có 4 viên bi. Câu nào đúng?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👦",
+        "items": [
+         {
+          "icon": "🔵",
+          "count": 6
+         }
+        ],
+        "caption": "Nam"
+       },
+       {
+        "who": "🧒",
+        "items": [
+         {
+          "icon": "🔵",
+          "count": 4
+         }
+        ],
+        "caption": "Minh"
+       }
+      ]
+     },
+     "options": [
+      "Nam có nhiều bi hơn Minh",
+      "Minh có nhiều bi hơn Nam",
+      "Hai bạn có số bi bằng nhau",
+      "Nam có ít bi hơn Minh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chọn câu so sánh đúng số bi của hai bạn.\nDấu hiệu nhận biết: so sánh hai số trong đề.\nCách nghĩ: con so sánh số bi của Nam với số bi của Minh bằng dấu >, < hoặc =, rồi đọc thành lời.\nTự kiểm tra: đếm bi trong hình để kiểm tra."
+    },
+    {
+     "id": "t2-q26",
+     "q": "Số nào vừa lớn hơn 5 vừa bé hơn 7?",
+     "options": [
+      "4",
+      "8",
+      "6",
+      "9"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số nằm giữa 5 và 7.\nDấu hiệu nhận biết: hai điều kiện: lớn hơn 5 và bé hơn 7.\nCách nghĩ: con đếm xuôi: năm, ..., bảy. Số ở giữa là số nào?\nTự kiểm tra: thử so sánh số con chọn với 5 và với 7, phải đúng cả hai."
+    },
+    {
+     "id": "t2-q27",
+     "q": "Dấu \"<\" đọc là:",
+     "options": [
+      "lớn hơn",
+      "bé hơn",
+      "bằng",
+      "cộng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách đọc của dấu trong ngoặc kép.\nDấu hiệu nhận biết: nhìn đầu nhọn của dấu quay về phía nào.\nCách nghĩ: đầu nhọn của dấu so sánh chỉ vào số bé, miệng dấu quay về số lớn. Dấu này có đầu nhọn quay về bên trái hay bên phải? Vậy số bên trái là số bé hay số lớn?\nTự kiểm tra: thử với 2 ? 7: hai so với bảy thế nào? Viết dấu đó ra và so hình dạng."
+    },
+    {
+     "id": "t2-q28",
+     "q": "Dấu \">\" đọc là:",
+     "options": [
+      "bé hơn",
+      "bằng",
+      "trừ",
+      "lớn hơn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách đọc của dấu trong ngoặc kép.\nDấu hiệu nhận biết: nhìn miệng dấu (phía mở rộng) quay về phía nào.\nCách nghĩ: số đứng bên trái của dấu nằm ở phía miệng dấu. Miệng dấu quay về số lớn hay số bé? Từ đó con đọc thành lời.\nTự kiểm tra: thử với 9 ? 1: chín so với một thế nào? Viết dấu đó ra và so hình dạng."
+    },
+    {
+     "id": "t2-q29",
+     "q": "Số nào điền vào chỗ ? để có 7 > ? đúng?",
+     "options": [
+      "8",
+      "9",
+      "5",
+      "7"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số để \"bảy lớn hơn số đó\" là đúng.\nDấu hiệu nhận biết: dấu > -> số cần tìm phải bé hơn 7.\nCách nghĩ: con đếm xuôi đến bảy: các số đếm trước bảy đều bé hơn 7. Lựa chọn nào nằm trong các số đó?\nTự kiểm tra: thay số con chọn vào rồi đọc to câu so sánh."
+    },
+    {
+     "id": "t2-q30",
+     "q": "Số nào điền vào chỗ ? để có 3 < ? đúng?",
+     "options": [
+      "9",
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm số để \"ba bé hơn số đó\" là đúng.\nDấu hiệu nhận biết: dấu < -> số cần tìm phải lớn hơn 3.\nCách nghĩ: con đếm xuôi đến ba rồi đếm tiếp: các số đếm sau đều lớn hơn 3.\nTự kiểm tra: thay số con chọn vào rồi đọc to câu so sánh."
+    },
+    {
+     "id": "t2-q31",
+     "q": "Có 4 bạn và 6 cái ghế. Mỗi bạn ngồi một ghế. Câu nào đúng?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🧒",
+          "count": 4
+         }
+        ],
+        "caption": "Các bạn"
+       },
+       {
+        "items": [
+         {
+          "icon": "🪑",
+          "count": 6
+         }
+        ],
+        "caption": "Những cái ghế"
+       }
+      ]
+     },
+     "options": [
+      "Số bạn nhiều hơn số ghế",
+      "Số bạn bằng số ghế",
+      "Số ghế ít hơn số bạn",
+      "Số ghế nhiều hơn số bạn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? So sánh số bạn và số ghế.\nDấu hiệu nhận biết: mỗi bạn ngồi một ghế -> ghép đôi mỗi bạn với một ghế.\nCách nghĩ: ghép xong, còn thừa ghế trống hay còn bạn phải đứng? Bên nào thừa ra thì bên đó có số lượng lớn hơn.\nTự kiểm tra: so sánh hai số 4 và 6 bằng dấu để kiểm tra."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Bài 5–6. Mấy và mấy. Luyện tập chung",
+   "theory": {
+    "intro": "Bài 5 \"Mấy và mấy\" dạy con tách một số thành hai phần và gộp hai phần thành một số (trong phạm vi 10). Bài 6 là luyện tập chung về đếm, so sánh và tách – gộp số.",
+    "sections": [
+     {
+      "heading": "1. Tách một số thành hai phần",
+      "content": "Có một nhóm đồ vật, ta chia thành hai phần. Ví dụ có 5 bông hoa: 2 bông đỏ và 3 bông vàng.\nTa nói: \"5 gồm 2 và 3\" (hoặc \"5 gồm 3 và 2\").",
+      "figure": {
+       "type": "story",
+       "scenes": [
+        {
+         "items": [
+          {
+           "icon": "🌹",
+           "count": 2
+          }
+         ],
+         "caption": "2 bông đỏ"
+        },
+        {
+         "items": [
+          {
+           "icon": "🌼",
+           "count": 3
+          }
+         ],
+         "caption": "3 bông vàng"
+        }
+       ]
+      },
+      "examples": [
+       "5 gồm 2 và 3.",
+       "5 gồm 1 và 4.",
+       "5 gồm 5 và 0."
+      ]
+     },
+     {
+      "heading": "2. Gộp hai phần thành một số",
+      "content": "Gộp hai phần lại, con đếm tất cả để biết được mấy.\nVí dụ: 4 quả cam và 2 quả cam gộp lại được 6 quả cam. Ta nói \"6 gồm 4 và 2\".",
+      "examples": [
+       "3 và 4 gộp lại được 7.",
+       "6 và 4 gộp lại được 10."
+      ]
+     },
+     {
+      "heading": "3. Một số có nhiều cách tách",
+      "content": "Một số có thể tách theo nhiều cách khác nhau.\nVí dụ số 6: 6 gồm 1 và 5; 6 gồm 2 và 4; 6 gồm 3 và 3; 6 gồm 4 và 2; 6 gồm 5 và 1.\nCon có thể dùng que tính hoặc ngón tay để tách thử.",
+      "examples": [
+       "10 gồm 1 và 9, 2 và 8, 3 và 7, 4 và 6, 5 và 5."
+      ]
+     },
+     {
+      "heading": "4. Luyện tập chung",
+      "content": "Ôn lại: đếm đồ vật, đọc – viết số đến 10, so sánh số bằng dấu >, <, = và tách – gộp số.\nKhi làm bài, con đọc kĩ đề: đề hỏi \"có mấy\", \"nhiều hơn hay ít hơn\", hay \"gồm mấy và mấy\"."
+     }
+    ],
+    "memorize": [
+     "Tách: 5 gồm 2 và 3; gộp: 2 và 3 được 5.",
+     "Đổi chỗ hai phần, số vẫn không đổi: 5 gồm 2 và 3, 5 gồm 3 và 2.",
+     "Một số có nhiều cách tách khác nhau.",
+     "10 gồm 1 và 9, 2 và 8, 3 và 7, 4 và 6, 5 và 5.",
+     "Dùng que tính hoặc ngón tay để tách – gộp cho dễ."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t3-q1",
+     "q": "5 gồm 2 và mấy?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🌸",
+          "count": 5
+         }
+        ],
+        "caption": "Có 5"
+       },
+       {
+        "items": [
+         {
+          "icon": "🌸",
+          "count": 2
+         }
+        ],
+        "caption": "Tách ra 2"
+       },
+       {
+        "items": [
+         {
+          "icon": "🌸",
+          "count": "?"
+         }
+        ],
+        "caption": "Còn lại mấy?"
+       }
+      ]
+     },
+     "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tách 5 thành hai phần, một phần là 2, tìm phần còn lại.\nDấu hiệu nhận biết: chữ \"gồm ... và mấy\" -> tách số.\nCách nghĩ: con lấy 5 que tính (hoặc xoè 5 ngón tay), để riêng 2 que sang một bên. Đếm số que còn lại.\nTự kiểm tra: gộp phần con tìm được với 2, phải được đúng 5."
+    },
+    {
+     "id": "t3-q2",
+     "q": "6 gồm 4 và mấy?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🍎",
+          "count": 6
+         }
+        ],
+        "caption": "Có 6"
+       },
+       {
+        "items": [
+         {
+          "icon": "🍎",
+          "count": 4
+         }
+        ],
+        "caption": "Tách ra 4"
+       },
+       {
+        "items": [
+         {
+          "icon": "🍎",
+          "count": "?"
+         }
+        ],
+        "caption": "Còn lại mấy?"
+       }
+      ]
+     },
+     "options": [
+      "3",
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tách 6 thành hai phần, một phần là 4, tìm phần còn lại.\nDấu hiệu nhận biết: chữ \"gồm ... và mấy\" -> tách số.\nCách nghĩ: con lấy 6 que tính (hoặc xoè 6 ngón tay), để riêng 4 que sang một bên. Đếm số que còn lại.\nTự kiểm tra: gộp phần con tìm được với 4, phải được đúng 6."
+    },
+    {
+     "id": "t3-q3",
+     "q": "7 gồm 3 và mấy?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "⭐",
+          "count": 7
+         }
+        ],
+        "caption": "Có 7"
+       },
+       {
+        "items": [
+         {
+          "icon": "⭐",
+          "count": 3
+         }
+        ],
+        "caption": "Tách ra 3"
+       },
+       {
+        "items": [
+         {
+          "icon": "⭐",
+          "count": "?"
+         }
+        ],
+        "caption": "Còn lại mấy?"
+       }
+      ]
+     },
+     "options": [
+      "5",
+      "4",
+      "3",
+      "6"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tách 7 thành hai phần, một phần là 3, tìm phần còn lại.\nDấu hiệu nhận biết: chữ \"gồm ... và mấy\" -> tách số.\nCách nghĩ: con lấy 7 que tính (hoặc xoè 7 ngón tay), để riêng 3 que sang một bên. Đếm số que còn lại.\nTự kiểm tra: gộp phần con tìm được với 3, phải được đúng 7."
+    },
+    {
+     "id": "t3-q4",
+     "q": "8 gồm 5 và mấy?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🐟",
+          "count": 8
+         }
+        ],
+        "caption": "Có 8"
+       },
+       {
+        "items": [
+         {
+          "icon": "🐟",
+          "count": 5
+         }
+        ],
+        "caption": "Tách ra 5"
+       },
+       {
+        "items": [
+         {
+          "icon": "🐟",
+          "count": "?"
+         }
+        ],
+        "caption": "Còn lại mấy?"
+       }
+      ]
+     },
+     "options": [
+      "4",
+      "2",
+      "5",
+      "3"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tách 8 thành hai phần, một phần là 5, tìm phần còn lại.\nDấu hiệu nhận biết: chữ \"gồm ... và mấy\" -> tách số.\nCách nghĩ: con lấy 8 que tính (hoặc xoè 8 ngón tay), để riêng 5 que sang một bên. Đếm số que còn lại.\nTự kiểm tra: gộp phần con tìm được với 5, phải được đúng 8."
+    },
+    {
+     "id": "t3-q5",
+     "q": "9 gồm 6 và mấy?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🎈",
+          "count": 9
+         }
+        ],
+        "caption": "Có 9"
+       },
+       {
+        "items": [
+         {
+          "icon": "🎈",
+          "count": 6
+         }
+        ],
+        "caption": "Tách ra 6"
+       },
+       {
+        "items": [
+         {
+          "icon": "🎈",
+          "count": "?"
+         }
+        ],
+        "caption": "Còn lại mấy?"
+       }
+      ]
+     },
+     "options": [
+      "4",
+      "2",
+      "3",
+      "5"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tách 9 thành hai phần, một phần là 6, tìm phần còn lại.\nDấu hiệu nhận biết: chữ \"gồm ... và mấy\" -> tách số.\nCách nghĩ: con lấy 9 que tính (hoặc xoè 9 ngón tay), để riêng 6 que sang một bên. Đếm số que còn lại.\nTự kiểm tra: gộp phần con tìm được với 6, phải được đúng 9."
+    },
+    {
+     "id": "t3-q6",
+     "q": "10 gồm 7 và mấy?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🍬",
+          "count": 10
+         }
+        ],
+        "caption": "Có 10"
+       },
+       {
+        "items": [
+         {
+          "icon": "🍬",
+          "count": 7
+         }
+        ],
+        "caption": "Tách ra 7"
+       },
+       {
+        "items": [
+         {
+          "icon": "🍬",
+          "count": "?"
+         }
+        ],
+        "caption": "Còn lại mấy?"
+       }
+      ]
+     },
+     "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tách 10 thành hai phần, một phần là 7, tìm phần còn lại.\nDấu hiệu nhận biết: chữ \"gồm ... và mấy\" -> tách số.\nCách nghĩ: con lấy 10 que tính (hoặc xoè 10 ngón tay), để riêng 7 que sang một bên. Đếm số que còn lại.\nTự kiểm tra: gộp phần con tìm được với 7, phải được đúng 10."
+    },
+    {
+     "id": "t3-q7",
+     "q": "4 gồm 1 và mấy?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🐔",
+          "count": 4
+         }
+        ],
+        "caption": "Có 4"
+       },
+       {
+        "items": [
+         {
+          "icon": "🐔",
+          "count": 1
+         }
+        ],
+        "caption": "Tách ra 1"
+       },
+       {
+        "items": [
+         {
+          "icon": "🐔",
+          "count": "?"
+         }
+        ],
+        "caption": "Còn lại mấy?"
+       }
+      ]
+     },
+     "options": [
+      "4",
+      "2",
+      "5",
+      "3"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tách 4 thành hai phần, một phần là 1, tìm phần còn lại.\nDấu hiệu nhận biết: chữ \"gồm ... và mấy\" -> tách số.\nCách nghĩ: con lấy 4 que tính (hoặc xoè 4 ngón tay), để riêng 1 que sang một bên. Đếm số que còn lại.\nTự kiểm tra: gộp phần con tìm được với 1, phải được đúng 4."
+    },
+    {
+     "id": "t3-q8",
+     "q": "10 gồm 4 và mấy?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "✏️",
+          "count": 10
+         }
+        ],
+        "caption": "Có 10"
+       },
+       {
+        "items": [
+         {
+          "icon": "✏️",
+          "count": 4
+         }
+        ],
+        "caption": "Tách ra 4"
+       },
+       {
+        "items": [
+         {
+          "icon": "✏️",
+          "count": "?"
+         }
+        ],
+        "caption": "Còn lại mấy?"
+       }
+      ]
+     },
+     "options": [
+      "7",
+      "6",
+      "5",
+      "8"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tách 10 thành hai phần, một phần là 4, tìm phần còn lại.\nDấu hiệu nhận biết: chữ \"gồm ... và mấy\" -> tách số.\nCách nghĩ: con lấy 10 que tính (hoặc xoè 10 ngón tay), để riêng 4 que sang một bên. Đếm số que còn lại.\nTự kiểm tra: gộp phần con tìm được với 4, phải được đúng 10."
+    },
+    {
+     "id": "t3-q9",
+     "q": "8 gồm 2 và mấy?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🍊",
+          "count": 8
+         }
+        ],
+        "caption": "Có 8"
+       },
+       {
+        "items": [
+         {
+          "icon": "🍊",
+          "count": 2
+         }
+        ],
+        "caption": "Tách ra 2"
+       },
+       {
+        "items": [
+         {
+          "icon": "🍊",
+          "count": "?"
+         }
+        ],
+        "caption": "Còn lại mấy?"
+       }
+      ]
+     },
+     "options": [
+      "7",
+      "6",
+      "5",
+      "8"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tách 8 thành hai phần, một phần là 2, tìm phần còn lại.\nDấu hiệu nhận biết: chữ \"gồm ... và mấy\" -> tách số.\nCách nghĩ: con lấy 8 que tính (hoặc xoè 8 ngón tay), để riêng 2 que sang một bên. Đếm số que còn lại.\nTự kiểm tra: gộp phần con tìm được với 2, phải được đúng 8."
+    },
+    {
+     "id": "t3-q10",
+     "q": "7 gồm 7 và mấy?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🦆",
+          "count": 7
+         }
+        ],
+        "caption": "Có 7"
+       },
+       {
+        "items": [
+         {
+          "icon": "🦆",
+          "count": 7
+         }
+        ],
+        "caption": "Tách ra 7"
+       },
+       {
+        "items": [
+         {
+          "icon": "🦆",
+          "count": "?"
+         }
+        ],
+        "caption": "Còn lại mấy?"
+       }
+      ]
+     },
+     "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tách 7 thành hai phần, một phần là 7, tìm phần còn lại.\nDấu hiệu nhận biết: chữ \"gồm ... và mấy\" -> tách số.\nCách nghĩ: con lấy 7 que tính (hoặc xoè 7 ngón tay), để riêng 7 que sang một bên. Đếm số que còn lại.\nTự kiểm tra: gộp phần con tìm được với 7, phải được đúng 7."
+    },
+    {
+     "id": "t3-q11",
+     "q": "3 và 4 gộp lại được mấy?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🍎",
+          "count": 3
+         }
+        ],
+        "caption": "3"
+       },
+       {
+        "items": [
+         {
+          "icon": "🍎",
+          "count": 4
+         }
+        ],
+        "caption": "4"
+       },
+       {
+        "items": [
+         {
+          "icon": "🍎",
+          "count": "?"
+         }
+        ],
+        "caption": "Gộp lại được mấy?"
+       }
+      ]
+     },
+     "options": [
+      "7",
+      "8",
+      "6",
+      "9"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Gộp hai phần 3 và 4 lại, xem được tất cả bao nhiêu.\nDấu hiệu nhận biết: chữ \"gộp lại\" -> đếm tất cả.\nCách nghĩ: con đếm nhóm thứ nhất, rồi đếm tiếp sang nhóm thứ hai. Không đếm lại từ đầu cũng được: bắt đầu từ số của nhóm thứ nhất rồi đếm thêm.\nTự kiểm tra: đếm lại tất cả đồ vật trong hình để kiểm tra."
+    },
+    {
+     "id": "t3-q12",
+     "q": "2 và 6 gộp lại được mấy?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🌸",
+          "count": 2
+         }
+        ],
+        "caption": "2"
+       },
+       {
+        "items": [
+         {
+          "icon": "🌸",
+          "count": 6
+         }
+        ],
+        "caption": "6"
+       },
+       {
+        "items": [
+         {
+          "icon": "🌸",
+          "count": "?"
+         }
+        ],
+        "caption": "Gộp lại được mấy?"
+       }
+      ]
+     },
+     "options": [
+      "9",
+      "7",
+      "8",
+      "10"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Gộp hai phần 2 và 6 lại, xem được tất cả bao nhiêu.\nDấu hiệu nhận biết: chữ \"gộp lại\" -> đếm tất cả.\nCách nghĩ: con đếm nhóm thứ nhất, rồi đếm tiếp sang nhóm thứ hai. Không đếm lại từ đầu cũng được: bắt đầu từ số của nhóm thứ nhất rồi đếm thêm.\nTự kiểm tra: đếm lại tất cả đồ vật trong hình để kiểm tra."
+    },
+    {
+     "id": "t3-q13",
+     "q": "5 và 5 gộp lại được mấy?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "⭐",
+          "count": 5
+         }
+        ],
+        "caption": "5"
+       },
+       {
+        "items": [
+         {
+          "icon": "⭐",
+          "count": 5
+         }
+        ],
+        "caption": "5"
+       },
+       {
+        "items": [
+         {
+          "icon": "⭐",
+          "count": "?"
+         }
+        ],
+        "caption": "Gộp lại được mấy?"
+       }
+      ]
+     },
+     "options": [
+      "10",
+      "9",
+      "8",
+      "7"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Gộp hai phần 5 và 5 lại, xem được tất cả bao nhiêu.\nDấu hiệu nhận biết: chữ \"gộp lại\" -> đếm tất cả.\nCách nghĩ: con đếm nhóm thứ nhất, rồi đếm tiếp sang nhóm thứ hai. Không đếm lại từ đầu cũng được: bắt đầu từ số của nhóm thứ nhất rồi đếm thêm.\nTự kiểm tra: đếm lại tất cả đồ vật trong hình để kiểm tra."
+    },
+    {
+     "id": "t3-q14",
+     "q": "1 và 8 gộp lại được mấy?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🐟",
+          "count": 1
+         }
+        ],
+        "caption": "1"
+       },
+       {
+        "items": [
+         {
+          "icon": "🐟",
+          "count": 8
+         }
+        ],
+        "caption": "8"
+       },
+       {
+        "items": [
+         {
+          "icon": "🐟",
+          "count": "?"
+         }
+        ],
+        "caption": "Gộp lại được mấy?"
+       }
+      ]
+     },
+     "options": [
+      "10",
+      "8",
+      "9",
+      "7"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Gộp hai phần 1 và 8 lại, xem được tất cả bao nhiêu.\nDấu hiệu nhận biết: chữ \"gộp lại\" -> đếm tất cả.\nCách nghĩ: con đếm nhóm thứ nhất, rồi đếm tiếp sang nhóm thứ hai. Không đếm lại từ đầu cũng được: bắt đầu từ số của nhóm thứ nhất rồi đếm thêm.\nTự kiểm tra: đếm lại tất cả đồ vật trong hình để kiểm tra."
+    },
+    {
+     "id": "t3-q15",
+     "q": "4 và 2 gộp lại được mấy?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🎈",
+          "count": 4
+         }
+        ],
+        "caption": "4"
+       },
+       {
+        "items": [
+         {
+          "icon": "🎈",
+          "count": 2
+         }
+        ],
+        "caption": "2"
+       },
+       {
+        "items": [
+         {
+          "icon": "🎈",
+          "count": "?"
+         }
+        ],
+        "caption": "Gộp lại được mấy?"
+       }
+      ]
+     },
+     "options": [
+      "7",
+      "6",
+      "5",
+      "8"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Gộp hai phần 4 và 2 lại, xem được tất cả bao nhiêu.\nDấu hiệu nhận biết: chữ \"gộp lại\" -> đếm tất cả.\nCách nghĩ: con đếm nhóm thứ nhất, rồi đếm tiếp sang nhóm thứ hai. Không đếm lại từ đầu cũng được: bắt đầu từ số của nhóm thứ nhất rồi đếm thêm.\nTự kiểm tra: đếm lại tất cả đồ vật trong hình để kiểm tra."
+    },
+    {
+     "id": "t3-q16",
+     "q": "0 và 6 gộp lại được mấy?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🍬",
+          "count": 0
+         }
+        ],
+        "caption": "0"
+       },
+       {
+        "items": [
+         {
+          "icon": "🍬",
+          "count": 6
+         }
+        ],
+        "caption": "6"
+       },
+       {
+        "items": [
+         {
+          "icon": "🍬",
+          "count": "?"
+         }
+        ],
+        "caption": "Gộp lại được mấy?"
+       }
+      ]
+     },
+     "options": [
+      "7",
+      "5",
+      "8",
+      "6"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Gộp hai phần 0 và 6 lại, xem được tất cả bao nhiêu.\nDấu hiệu nhận biết: chữ \"gộp lại\" -> đếm tất cả.\nCách nghĩ: con đếm nhóm thứ nhất, rồi đếm tiếp sang nhóm thứ hai. Nhóm thứ nhất không có gì thì gộp lại bằng chính nhóm thứ hai.\nTự kiểm tra: đếm lại tất cả đồ vật trong hình để kiểm tra."
+    },
+    {
+     "id": "t3-q17",
+     "q": "Cách tách nào của số 6 là SAI?",
+     "options": [
+      "6 gồm 1 và 5",
+      "6 gồm 3 và 3",
+      "6 gồm 2 và 3",
+      "6 gồm 4 và 2"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm cách tách số 6 không đúng.\nDấu hiệu nhận biết: chữ \"SAI\".\nCách nghĩ: với mỗi cách, con gộp hai phần lại xem có được đúng 6 không. Cách nào gộp lại không ra 6 là cách sai.\nTự kiểm tra: con dùng sáu que tính để thử từng cách."
+    },
+    {
+     "id": "t3-q18",
+     "q": "Cách tách nào của số 10 là đúng?",
+     "options": [
+      "10 gồm 3 và 7",
+      "10 gồm 3 và 6",
+      "10 gồm 4 và 5",
+      "10 gồm 2 và 9"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm cách tách số 10 đúng.\nDấu hiệu nhận biết: chữ \"đúng\".\nCách nghĩ: với mỗi cách, con gộp hai phần lại xem có được 10 không. Xoè hai bàn tay ra để thử.\nTự kiểm tra: cách đúng khi gộp hai phần phải vừa đủ mười ngón tay."
+    },
+    {
+     "id": "t3-q19",
+     "q": "Có 7 bạn, trong đó có 4 bạn nam. Có mấy bạn nữ?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🧒",
+          "count": 7
+         }
+        ],
+        "caption": "Có 7 bạn"
+       },
+       {
+        "items": [
+         {
+          "icon": "👦",
+          "count": 4
+         }
+        ],
+        "caption": "4 bạn nam"
+       },
+       {
+        "items": [
+         {
+          "icon": "👧",
+          "count": "?"
+         }
+        ],
+        "caption": "Mấy bạn nữ?"
+       }
+      ]
+     },
+     "options": [
+      "4",
+      "2",
+      "5",
+      "3"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm số bạn nữ trong nhóm.\nDấu hiệu nhận biết: các bạn gồm hai phần: bạn nam và bạn nữ.\nCách nghĩ: tất cả có mấy bạn? Trong đó bạn nam có mấy? Con tách số bạn thành hai phần và đếm phần còn lại.\nTự kiểm tra: gộp số bạn nam với số bạn nữ con tìm được, phải bằng số bạn của cả nhóm."
+    },
+    {
+     "id": "t3-q20",
+     "q": "Trong hộp có 9 cái bút: 5 bút đỏ, còn lại là bút xanh. Có mấy bút xanh?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "✏️",
+          "count": 9
+         }
+        ],
+        "caption": "9 cái bút"
+       },
+       {
+        "items": [
+         {
+          "icon": "🖍️",
+          "count": 5
+         }
+        ],
+        "caption": "5 bút đỏ"
+       },
+       {
+        "items": [
+         {
+          "icon": "✏️",
+          "count": "?"
+         }
+        ],
+        "caption": "Mấy bút xanh?"
+       }
+      ]
+     },
+     "options": [
+      "5",
+      "4",
+      "3",
+      "6"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm số bút xanh.\nDấu hiệu nhận biết: chữ \"còn lại\" -> tách số.\nCách nghĩ: chín cái bút gồm hai phần: bút đỏ và bút xanh. Biết phần bút đỏ, con đếm phần còn lại.\nTự kiểm tra: gộp số bút đỏ với số bút xanh phải được đúng 9."
+    },
+    {
+     "id": "t3-q21",
+     "q": "Số nào điền vào chỗ ?: 8 gồm ? và 8",
+     "options": [
+      "8",
+      "0",
+      "1",
+      "4"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm phần còn lại khi một phần đã bằng cả số 8.\nDấu hiệu nhận biết: một phần đã bằng chính số cần tách.\nCách nghĩ: nếu tám que tính đều đã nằm ở một phần, thì phần kia còn mấy que?\nTự kiểm tra: gộp hai phần lại phải được đúng 8."
+    },
+    {
+     "id": "t3-q22",
+     "q": "Có mấy cách tách số 3 thành hai phần, mỗi phần có ít nhất 1 đồ vật?",
+     "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đếm số cách tách 3 thành hai phần khác 0.\nDấu hiệu nhận biết: mỗi phần ít nhất 1 đồ vật.\nCách nghĩ: con lấy ba que tính, thử tách: phần thứ nhất là mấy, phần thứ hai là mấy? Ghi lại từng cách rồi đếm (đổi chỗ hai phần cũng tính là một cách khác).\nTự kiểm tra: kiểm tra mỗi cách: gộp lại phải được 3 và không phần nào bằng 0."
+    },
+    {
+     "id": "t3-q23",
+     "q": "Số còn thiếu: 2, 4, ?, 8, 10",
+     "options": [
+      "6",
+      "5",
+      "7",
+      "9"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm số còn thiếu trong dãy.\nDấu hiệu nhận biết: các số trong dãy cách đều nhau.\nCách nghĩ: từ 2 đến 4 con đếm thêm mấy? Từ 8 đến 10 cũng đếm thêm như vậy. Vậy sau 4 là số nào?\nTự kiểm tra: số con tìm được phải đứng giữa 4 và 8 và cách đều hai số đó."
+    },
+    {
+     "id": "t3-q24",
+     "q": "Bé có 4 quả bóng xanh và 3 quả bóng đỏ. Bé có tất cả mấy quả bóng?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🔵",
+          "count": 4
+         }
+        ],
+        "caption": "4 bóng xanh"
+       },
+       {
+        "items": [
+         {
+          "icon": "🔴",
+          "count": 3
+         }
+        ],
+        "caption": "3 bóng đỏ"
+       },
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "🎈",
+          "count": "?"
+         }
+        ],
+        "caption": "Tất cả mấy quả?"
+       }
+      ]
+     },
+     "options": [
+      "6",
+      "8",
+      "7",
+      "1"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đếm tất cả số bóng của bé.\nDấu hiệu nhận biết: chữ \"tất cả\" -> gộp hai nhóm.\nCách nghĩ: con đếm số bóng xanh, rồi đếm tiếp số bóng đỏ.\nTự kiểm tra: đếm lại tất cả bóng trong hình."
+    },
+    {
+     "id": "t3-q25",
+     "q": "Số 5 gồm 1 và mấy?",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "3"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tách 5 thành hai phần, một phần là 1.\nDấu hiệu nhận biết: chữ \"gồm ... và mấy\".\nCách nghĩ: con xoè một bàn tay (năm ngón), gập 1 ngón lại. Còn lại mấy ngón đang xoè?\nTự kiểm tra: gộp lại phải đủ năm ngón."
+    },
+    {
+     "id": "t3-q26",
+     "q": "Gộp 2 con gà và 2 con vịt được mấy con?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🐔",
+          "count": 2
+         }
+        ],
+        "caption": "2 con gà"
+       },
+       {
+        "items": [
+         {
+          "icon": "🦆",
+          "count": 2
+         }
+        ],
+        "caption": "2 con vịt"
+       }
+      ]
+     },
+     "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đếm tất cả số con gà và con vịt.\nDấu hiệu nhận biết: chữ \"gộp\" -> đếm tất cả.\nCách nghĩ: con đếm số gà, rồi đếm tiếp số vịt.\nTự kiểm tra: đếm lại các con vật trong hình."
+    },
+    {
+     "id": "t3-q27",
+     "q": "Có mấy con bướm?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🦋",
+          "count": 8
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "7",
+      "8",
+      "9",
+      "6"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đếm số con bướm trong hình.\nDấu hiệu nhận biết: câu hỏi \"có mấy\" -> đếm.\nCách nghĩ: chỉ tay vào từng con bướm, đếm lần lượt, mỗi con chỉ đếm một lần.\nTự kiểm tra: đếm lại từ phía bên kia, phải ra cùng một số."
+    },
+    {
+     "id": "t3-q28",
+     "q": "Số nào bé hơn 3?",
+     "options": [
+      "3",
+      "4",
+      "6",
+      "1"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm số bé hơn 3.\nDấu hiệu nhận biết: chữ \"bé hơn\".\nCách nghĩ: khi đếm xuôi, các số đứng trước ba là những số bé hơn 3. Lựa chọn nào đứng trước?\nTự kiểm tra: thay số con chọn vào \"? < 3\" và đọc lại."
+    },
+    {
+     "id": "t3-q29",
+     "q": "Có 6 quả trứng, gà mẹ ấp được 2 quả nở ra gà con. Còn mấy quả trứng chưa nở?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "🐔",
+        "items": [
+         {
+          "icon": "🥚",
+          "count": 6
+         }
+        ],
+        "caption": "Có 6 quả trứng"
+       },
+       {
+        "items": [
+         {
+          "icon": "🐣",
+          "count": 2
+         }
+        ],
+        "caption": "2 quả đã nở"
+       },
+       {
+        "items": [
+         {
+          "icon": "🥚",
+          "count": "?"
+         }
+        ],
+        "caption": "Mấy quả chưa nở?"
+       }
+      ]
+     },
+     "options": [
+      "3",
+      "5",
+      "4",
+      "8"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số trứng chưa nở.\nDấu hiệu nhận biết: tất cả trứng gồm hai phần: quả đã nở và quả chưa nở.\nCách nghĩ: tách sáu quả trứng thành hai phần: phần đã nở có mấy quả? Đếm phần còn lại.\nTự kiểm tra: gộp số trứng đã nở và chưa nở phải được đúng 6."
+    },
+    {
+     "id": "t3-q30",
+     "q": "Số nào điền vào chỗ ?: 9 gồm 4 và ?",
+     "options": [
+      "5",
+      "4",
+      "6",
+      "3"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tách 9 thành hai phần, một phần là 4.\nDấu hiệu nhận biết: chữ \"gồm ... và\".\nCách nghĩ: con lấy chín que tính, để riêng bốn que. Đếm số que còn lại.\nTự kiểm tra: gộp số con tìm với 4, phải được 9."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Bài 7–9. Hình vuông, hình tròn, hình tam giác, hình chữ nhật. Lắp ghép, xếp hình",
+   "theory": {
+    "intro": "Chủ đề 2 \"Làm quen với một số hình phẳng\": con nhận biết hình vuông, hình tròn, hình tam giác, hình chữ nhật (Bài 7), thực hành lắp ghép, xếp hình (Bài 8) và luyện tập chung (Bài 9).",
+    "sections": [
+     {
+      "heading": "1. Hình vuông",
+      "content": "Hình vuông có 4 cạnh dài bằng nhau và 4 góc vuông.\nĐồ vật có dạng hình vuông: viên gạch lát nền, khăn mùi soa, mặt chiếc bánh chưng.",
+      "figure": {
+       "type": "shape",
+       "shape": "square",
+       "caption": "Hình vuông"
+      }
+     },
+     {
+      "heading": "2. Hình chữ nhật",
+      "content": "Hình chữ nhật có 4 cạnh: 2 cạnh dài bằng nhau, 2 cạnh ngắn bằng nhau; có 4 góc vuông.\nĐồ vật có dạng hình chữ nhật: cái bảng lớp, mặt bàn học, quyển vở, cánh cửa.",
+      "figure": {
+       "type": "shape",
+       "shape": "rect",
+       "caption": "Hình chữ nhật"
+      }
+     },
+     {
+      "heading": "3. Hình tam giác",
+      "content": "Hình tam giác có 3 cạnh và 3 góc.\nĐồ vật có dạng hình tam giác: biển báo giao thông \"nguy hiểm\", miếng bánh sandwich cắt chéo, cái thước ê-ke.",
+      "figure": {
+       "type": "shape",
+       "shape": "triangle",
+       "caption": "Hình tam giác"
+      }
+     },
+     {
+      "heading": "4. Hình tròn",
+      "content": "Hình tròn không có cạnh thẳng, không có góc; đường bao quanh cong đều.\nĐồ vật có dạng hình tròn: mặt đồng hồ treo tường, đồng xu, bánh xe, cái đĩa.",
+      "figure": {
+       "type": "shape",
+       "shape": "circle",
+       "caption": "Hình tròn"
+      }
+     },
+     {
+      "heading": "5. Lắp ghép, xếp hình",
+      "content": "Con có thể dùng que tính để xếp hình: 3 que xếp được hình tam giác, 4 que dài bằng nhau xếp được hình vuông.\nGhép các hình nhỏ thành hình mới: hai hình tam giác giống nhau ghép cạnh dài nhất vào nhau có thể được một hình vuông hoặc hình chữ nhật; hai hình vuông bằng nhau đặt cạnh nhau được một hình chữ nhật.",
+      "examples": [
+       "Xếp hình vuông cần 4 que tính.",
+       "Xếp hình tam giác cần 3 que tính."
+      ]
+     }
+    ],
+    "memorize": [
+     "Hình vuông: 4 cạnh bằng nhau.",
+     "Hình chữ nhật: 2 cạnh dài bằng nhau, 2 cạnh ngắn bằng nhau.",
+     "Hình tam giác: 3 cạnh, 3 góc.",
+     "Hình tròn: không có cạnh thẳng, không có góc.",
+     "Hai hình vuông bằng nhau đặt cạnh nhau được hình chữ nhật."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t4-q1",
+     "q": "Đây là hình gì?",
+     "figure": {
+      "type": "shape",
+      "shape": "square"
+     },
+     "options": [
+      "Hình vuông",
+      "Hình tròn",
+      "Hình tam giác",
+      "Hình chữ nhật"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Gọi tên hình trong tranh.\nDấu hiệu nhận biết: nhìn số cạnh, số góc và độ dài các cạnh.\nCách nghĩ: đếm số cạnh và nhìn xem các cạnh có dài bằng nhau không. Hình có bốn cạnh dài bằng nhau tên là gì?\nTự kiểm tra: so hình với một đồ vật quen thuộc có cùng dạng (cái bảng, viên gạch, đồng xu, biển báo)."
+    },
+    {
+     "id": "t4-q2",
+     "q": "Hình trong tranh tên là gì?",
+     "figure": {
+      "type": "shape",
+      "shape": "circle"
+     },
+     "options": [
+      "Hình vuông",
+      "Hình tam giác",
+      "Hình tròn",
+      "Hình chữ nhật"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Gọi tên hình trong tranh.\nDấu hiệu nhận biết: nhìn số cạnh, số góc và độ dài các cạnh.\nCách nghĩ: hình này có cạnh thẳng không, có góc nhọn không? Hình chỉ có một đường cong bao quanh tên là gì?\nTự kiểm tra: so hình với một đồ vật quen thuộc có cùng dạng (cái bảng, viên gạch, đồng xu, biển báo)."
+    },
+    {
+     "id": "t4-q3",
+     "q": "Con hãy gọi tên hình này:",
+     "figure": {
+      "type": "shape",
+      "shape": "triangle"
+     },
+     "options": [
+      "Hình vuông",
+      "Hình tam giác",
+      "Hình tròn",
+      "Hình chữ nhật"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Gọi tên hình trong tranh.\nDấu hiệu nhận biết: nhìn số cạnh, số góc và độ dài các cạnh.\nCách nghĩ: con đếm số cạnh và số góc của hình. Hình có ba cạnh tên là gì?\nTự kiểm tra: so hình với một đồ vật quen thuộc có cùng dạng (cái bảng, viên gạch, đồng xu, biển báo)."
+    },
+    {
+     "id": "t4-q4",
+     "q": "Hình vẽ bên là hình nào?",
+     "figure": {
+      "type": "shape",
+      "shape": "rect"
+     },
+     "options": [
+      "Hình vuông",
+      "Hình tròn",
+      "Hình tam giác",
+      "Hình chữ nhật"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Gọi tên hình trong tranh.\nDấu hiệu nhận biết: nhìn số cạnh, số góc và độ dài các cạnh.\nCách nghĩ: hình có bốn cạnh, nhưng hai cạnh dài và hai cạnh ngắn. Hình như vậy tên là gì?\nTự kiểm tra: so hình với một đồ vật quen thuộc có cùng dạng (cái bảng, viên gạch, đồng xu, biển báo)."
+    },
+    {
+     "id": "t4-q5",
+     "q": "Mặt đồng hồ treo tường thường có dạng hình gì?",
+     "options": [
+      "Hình vuông",
+      "Hình tam giác",
+      "Hình tròn",
+      "Hình chữ nhật"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đồ vật trong đề giống hình nào đã học.\nDấu hiệu nhận biết: nghĩ tới hình dạng mặt ngoài của đồ vật.\nCách nghĩ: con tưởng tượng đồ vật đó: viền ngoài cong tròn hay có cạnh thẳng? Nếu có cạnh thẳng thì có mấy cạnh, các cạnh dài bằng nhau hay có cạnh dài cạnh ngắn?\nTự kiểm tra: nhớ lại đặc điểm của bốn hình: số cạnh và độ dài các cạnh."
+    },
+    {
+     "id": "t4-q6",
+     "q": "Cái bảng lớp em có dạng hình gì?",
+     "options": [
+      "Hình chữ nhật",
+      "Hình vuông",
+      "Hình tròn",
+      "Hình tam giác"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đồ vật trong đề giống hình nào đã học.\nDấu hiệu nhận biết: nghĩ tới hình dạng mặt ngoài của đồ vật.\nCách nghĩ: con tưởng tượng đồ vật đó: viền ngoài cong tròn hay có cạnh thẳng? Nếu có cạnh thẳng thì có mấy cạnh, các cạnh dài bằng nhau hay có cạnh dài cạnh ngắn?\nTự kiểm tra: nhớ lại đặc điểm của bốn hình: số cạnh và độ dài các cạnh."
+    },
+    {
+     "id": "t4-q7",
+     "q": "Viên gạch lát nền (các cạnh dài bằng nhau) có dạng hình gì?",
+     "options": [
+      "Hình tròn",
+      "Hình tam giác",
+      "Hình chữ nhật",
+      "Hình vuông"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đồ vật trong đề giống hình nào đã học.\nDấu hiệu nhận biết: nghĩ tới hình dạng mặt ngoài của đồ vật.\nCách nghĩ: con tưởng tượng đồ vật đó: viền ngoài cong tròn hay có cạnh thẳng? Nếu có cạnh thẳng thì có mấy cạnh, các cạnh dài bằng nhau hay có cạnh dài cạnh ngắn?\nTự kiểm tra: nhớ lại đặc điểm của bốn hình: số cạnh và độ dài các cạnh."
+    },
+    {
+     "id": "t4-q8",
+     "q": "Biển báo \"nguy hiểm\" có dạng hình gì?",
+     "options": [
+      "Hình vuông",
+      "Hình tam giác",
+      "Hình tròn",
+      "Hình chữ nhật"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đồ vật trong đề giống hình nào đã học.\nDấu hiệu nhận biết: nghĩ tới hình dạng mặt ngoài của đồ vật.\nCách nghĩ: con tưởng tượng đồ vật đó: viền ngoài cong tròn hay có cạnh thẳng? Nếu có cạnh thẳng thì có mấy cạnh, các cạnh dài bằng nhau hay có cạnh dài cạnh ngắn?\nTự kiểm tra: nhớ lại đặc điểm của bốn hình: số cạnh và độ dài các cạnh."
+    },
+    {
+     "id": "t4-q9",
+     "q": "Đồng xu có dạng hình gì?",
+     "options": [
+      "Hình vuông",
+      "Hình tròn",
+      "Hình tam giác",
+      "Hình chữ nhật"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đồ vật trong đề giống hình nào đã học.\nDấu hiệu nhận biết: nghĩ tới hình dạng mặt ngoài của đồ vật.\nCách nghĩ: con tưởng tượng đồ vật đó: viền ngoài cong tròn hay có cạnh thẳng? Nếu có cạnh thẳng thì có mấy cạnh, các cạnh dài bằng nhau hay có cạnh dài cạnh ngắn?\nTự kiểm tra: nhớ lại đặc điểm của bốn hình: số cạnh và độ dài các cạnh."
+    },
+    {
+     "id": "t4-q10",
+     "q": "Mặt chiếc bánh chưng có dạng hình gì?",
+     "options": [
+      "Hình tròn",
+      "Hình tam giác",
+      "Hình chữ nhật",
+      "Hình vuông"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đồ vật trong đề giống hình nào đã học.\nDấu hiệu nhận biết: nghĩ tới hình dạng mặt ngoài của đồ vật.\nCách nghĩ: con tưởng tượng đồ vật đó: viền ngoài cong tròn hay có cạnh thẳng? Nếu có cạnh thẳng thì có mấy cạnh, các cạnh dài bằng nhau hay có cạnh dài cạnh ngắn?\nTự kiểm tra: nhớ lại đặc điểm của bốn hình: số cạnh và độ dài các cạnh."
+    },
+    {
+     "id": "t4-q11",
+     "q": "Quyển vở của con có dạng hình gì?",
+     "options": [
+      "Hình chữ nhật",
+      "Hình vuông",
+      "Hình tròn",
+      "Hình tam giác"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đồ vật trong đề giống hình nào đã học.\nDấu hiệu nhận biết: nghĩ tới hình dạng mặt ngoài của đồ vật.\nCách nghĩ: con tưởng tượng đồ vật đó: viền ngoài cong tròn hay có cạnh thẳng? Nếu có cạnh thẳng thì có mấy cạnh, các cạnh dài bằng nhau hay có cạnh dài cạnh ngắn?\nTự kiểm tra: nhớ lại đặc điểm của bốn hình: số cạnh và độ dài các cạnh."
+    },
+    {
+     "id": "t4-q12",
+     "q": "Bánh xe đạp có dạng hình gì?",
+     "options": [
+      "Hình vuông",
+      "Hình tam giác",
+      "Hình tròn",
+      "Hình chữ nhật"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đồ vật trong đề giống hình nào đã học.\nDấu hiệu nhận biết: nghĩ tới hình dạng mặt ngoài của đồ vật.\nCách nghĩ: con tưởng tượng đồ vật đó: viền ngoài cong tròn hay có cạnh thẳng? Nếu có cạnh thẳng thì có mấy cạnh, các cạnh dài bằng nhau hay có cạnh dài cạnh ngắn?\nTự kiểm tra: nhớ lại đặc điểm của bốn hình: số cạnh và độ dài các cạnh."
+    },
+    {
+     "id": "t4-q13",
+     "q": "Trong hình có mấy hình tam giác?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🔺",
+          "count": 3
+         },
+         {
+          "icon": "🟦",
+          "count": 2
+         },
+         {
+          "icon": "🔵",
+          "count": 4
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "3",
+      "2",
+      "4",
+      "9"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm các hình tam giác trong tranh.\nDấu hiệu nhận biết: hình tam giác là hình có ba cạnh.\nCách nghĩ: con chỉ đếm những hình có ba cạnh, bỏ qua hình vuông và hình tròn.\nTự kiểm tra: đếm lại một lần nữa, chỉ đếm đúng loại hình đề hỏi."
+    },
+    {
+     "id": "t4-q14",
+     "q": "Trong hình có mấy hình tròn?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🔺",
+          "count": 3
+         },
+         {
+          "icon": "🟦",
+          "count": 2
+         },
+         {
+          "icon": "🔵",
+          "count": 4
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đếm các hình tròn trong tranh.\nDấu hiệu nhận biết: hình tròn không có cạnh thẳng.\nCách nghĩ: con chỉ đếm những hình có viền cong, bỏ qua các hình có cạnh thẳng.\nTự kiểm tra: đếm lại một lần nữa, chỉ đếm đúng loại hình đề hỏi."
+    },
+    {
+     "id": "t4-q15",
+     "q": "Trong hình có mấy hình vuông?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🔺",
+          "count": 3
+         },
+         {
+          "icon": "🟦",
+          "count": 2
+         },
+         {
+          "icon": "🔵",
+          "count": 4
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đếm các hình vuông trong tranh.\nDấu hiệu nhận biết: hình vuông có bốn cạnh bằng nhau.\nCách nghĩ: con chỉ đếm những hình có bốn cạnh bằng nhau, bỏ qua hình tam giác và hình tròn.\nTự kiểm tra: đếm lại một lần nữa, chỉ đếm đúng loại hình đề hỏi."
+    },
+    {
+     "id": "t4-q16",
+     "q": "Hình tam giác có mấy cạnh?",
+     "figure": {
+      "type": "shape",
+      "shape": "triangle"
+     },
+     "options": [
+      "4",
+      "2",
+      "5",
+      "3"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đếm số cạnh của hình tam giác.\nDấu hiệu nhận biết: cạnh là các đoạn thẳng bao quanh hình.\nCách nghĩ: con vẽ một hình tam giác (hoặc nhìn biển báo hình tam giác) rồi đếm từng đoạn thẳng bao quanh.\nTự kiểm tra: số cạnh bằng số góc của hình."
+    },
+    {
+     "id": "t4-q17",
+     "q": "Hình vuông có mấy cạnh?",
+     "figure": {
+      "type": "shape",
+      "shape": "square"
+     },
+     "options": [
+      "3",
+      "5",
+      "4",
+      "2"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đếm số cạnh của hình vuông.\nDấu hiệu nhận biết: cạnh là các đoạn thẳng bao quanh hình.\nCách nghĩ: con nhìn hình, đếm cạnh trên, cạnh dưới, cạnh trái, cạnh phải.\nTự kiểm tra: số cạnh bằng số góc của hình."
+    },
+    {
+     "id": "t4-q18",
+     "q": "Hình nào KHÔNG có cạnh thẳng?",
+     "options": [
+      "Hình tròn",
+      "Hình vuông",
+      "Hình tam giác",
+      "Hình chữ nhật"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm hình chỉ có đường cong.\nDấu hiệu nhận biết: chữ \"KHÔNG có cạnh thẳng\".\nCách nghĩ: con nghĩ về từng hình: hình nào có các đoạn thẳng bao quanh? Hình còn lại là hình cần tìm.\nTự kiểm tra: nghĩ tới đồng xu, bánh xe – viền của chúng thế nào?"
+    },
+    {
+     "id": "t4-q19",
+     "q": "Hình nào có 4 cạnh dài bằng nhau?",
+     "options": [
+      "Hình chữ nhật",
+      "Hình tam giác",
+      "Hình tròn",
+      "Hình vuông"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm hình có bốn cạnh và các cạnh đều dài như nhau.\nDấu hiệu nhận biết: hai điều kiện: có bốn cạnh, các cạnh dài bằng nhau.\nCách nghĩ: có hai hình đã học có bốn cạnh. Hình nào trong hai hình đó có cạnh dài và cạnh ngắn khác nhau? Loại hình đó đi.\nTự kiểm tra: nhớ lại viên gạch lát nền và cái bảng lớp."
+    },
+    {
+     "id": "t4-q20",
+     "q": "Cần ít nhất mấy que tính để xếp một hình tam giác?",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đếm số que tính để xếp hình tam giác.\nDấu hiệu nhận biết: mỗi cạnh của hình là một que tính.\nCách nghĩ: hình tam giác có mấy cạnh? Mỗi cạnh dùng một que, vậy cần mấy que?\nTự kiểm tra: xếp thử bằng que tính thật."
+    },
+    {
+     "id": "t4-q21",
+     "q": "Cần mấy que tính dài bằng nhau để xếp một hình vuông (mỗi cạnh 1 que)?",
+     "options": [
+      "3",
+      "4",
+      "5",
+      "8"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đếm số que tính để xếp hình vuông.\nDấu hiệu nhận biết: mỗi cạnh là một que tính.\nCách nghĩ: hình vuông có mấy cạnh? Mỗi cạnh một que, vậy cần mấy que?\nTự kiểm tra: xếp thử bằng que tính thật."
+    },
+    {
+     "id": "t4-q22",
+     "q": "Đặt hai hình vuông bằng nhau sát cạnh nhau, ta được hình gì?",
+     "options": [
+      "Hình tròn",
+      "Hình tam giác",
+      "Hình vuông",
+      "Hình chữ nhật"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Gọi tên hình mới ghép được.\nDấu hiệu nhận biết: ghép hai hình vuông giống nhau theo một cạnh.\nCách nghĩ: con lấy hai tờ giấy hình vuông đặt cạnh nhau: hình mới có cạnh nào dài hơn cạnh nào không? Hình có hai cạnh dài, hai cạnh ngắn tên là gì?\nTự kiểm tra: đếm số cạnh của hình mới và so độ dài các cạnh."
+    },
+    {
+     "id": "t4-q23",
+     "q": "Gấp đôi một tờ giấy hình vuông theo đường chéo (nối hai góc đối nhau), mỗi nửa là hình gì?",
+     "options": [
+      "Hình tam giác",
+      "Hình vuông",
+      "Hình tròn",
+      "Hình chữ nhật"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Gọi tên hình mỗi nửa sau khi gấp.\nDấu hiệu nhận biết: gấp theo đường nối hai góc đối nhau.\nCách nghĩ: con thử gấp một tờ giấy vuông như vậy, rồi đếm số cạnh của mỗi nửa.\nTự kiểm tra: hình có mấy cạnh thì tên là gì – nhớ lại đặc điểm các hình đã học."
+    },
+    {
+     "id": "t4-q24",
+     "q": "Hình nào có 2 cạnh dài bằng nhau và 2 cạnh ngắn bằng nhau?",
+     "options": [
+      "Hình vuông",
+      "Hình tam giác",
+      "Hình chữ nhật",
+      "Hình tròn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm hình có cạnh dài, cạnh ngắn.\nDấu hiệu nhận biết: hình có bốn cạnh nhưng không đều nhau.\nCách nghĩ: nghĩ về cái bảng lớp, quyển vở: viền ngoài có mấy cạnh, cạnh nào dài, cạnh nào ngắn?\nTự kiểm tra: loại hình có bốn cạnh đều bằng nhau."
+    },
+    {
+     "id": "t4-q25",
+     "q": "Có 9 que tính. Xếp một hình vuông (mỗi cạnh 1 que) thì còn thừa mấy que?",
+     "options": [
+      "5",
+      "4",
+      "6",
+      "3"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm số que tính còn lại sau khi xếp hình vuông.\nDấu hiệu nhận biết: xếp hình vuông cần một số que nhất định, phần còn lại là số que thừa.\nCách nghĩ: hình vuông cần mấy que? Từ chín que, con tách ra số que đó và đếm số que còn lại.\nTự kiểm tra: gộp số que đã dùng với số que thừa phải được 9."
+    },
+    {
+     "id": "t4-q26",
+     "q": "Hình nào có số cạnh ít nhất?",
+     "options": [
+      "Hình vuông",
+      "Hình chữ nhật",
+      "Hình tam giác",
+      "Hình tròn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm hình có ít cạnh thẳng nhất (trong các hình có cạnh).\nDấu hiệu nhận biết: so sánh số cạnh của các hình có cạnh thẳng.\nCách nghĩ: con đếm cạnh từng hình: hình vuông mấy cạnh, hình chữ nhật mấy cạnh, hình còn lại có cạnh thẳng mấy cạnh? Hình tròn không có cạnh thẳng nên không xét.\nTự kiểm tra: so sánh các số con đếm được."
+    },
+    {
+     "id": "t4-q27",
+     "q": "Cái đĩa ăn cơm thường có dạng hình gì?",
+     "options": [
+      "Hình vuông",
+      "Hình tròn",
+      "Hình tam giác",
+      "Hình chữ nhật"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đĩa ăn cơm giống hình nào đã học.\nDấu hiệu nhận biết: nhìn viền ngoài của cái đĩa.\nCách nghĩ: viền đĩa cong đều hay có các đoạn thẳng? Hình nào chỉ có viền cong?\nTự kiểm tra: nhớ lại mặt đồng hồ, đồng xu."
+    },
+    {
+     "id": "t4-q28",
+     "q": "Mặt bàn học của con có dạng hình gì (mặt bàn dài hơn rộng)?",
+     "options": [
+      "Hình vuông",
+      "Hình tam giác",
+      "Hình tròn",
+      "Hình chữ nhật"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Mặt bàn giống hình nào đã học.\nDấu hiệu nhận biết: mặt bàn có cạnh thẳng, dài hơn rộng.\nCách nghĩ: mặt bàn có mấy cạnh? Các cạnh dài bằng nhau hay có cạnh dài, cạnh ngắn?\nTự kiểm tra: so với quyển vở, cái bảng lớp."
+    },
+    {
+     "id": "t4-q29",
+     "q": "Trong hình có tất cả bao nhiêu hình (cả tam giác, vuông và tròn)?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🔺",
+          "count": 3
+         },
+         {
+          "icon": "🟦",
+          "count": 2
+         },
+         {
+          "icon": "🔵",
+          "count": 4
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "8",
+      "7",
+      "9",
+      "10"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đếm tất cả các hình trong tranh.\nDấu hiệu nhận biết: chữ \"tất cả\".\nCách nghĩ: con đếm số hình tam giác, đếm tiếp số hình vuông, rồi đếm tiếp số hình tròn – không đếm lại từ đầu.\nTự kiểm tra: đánh dấu từng hình đã đếm để không đếm sót hay đếm hai lần."
+    },
+    {
+     "id": "t4-q30",
+     "q": "Xếp 2 hình tam giác riêng (không chung cạnh) bằng que tính cần mấy que?",
+     "options": [
+      "6",
+      "3",
+      "5",
+      "4"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm số que để xếp hai hình tam giác tách rời.\nDấu hiệu nhận biết: mỗi hình tam giác cần số que bằng số cạnh của nó.\nCách nghĩ: một hình tam giác cần mấy que? Hai hình tách rời thì con gộp số que của hai hình lại.\nTự kiểm tra: xếp thử bằng que tính thật rồi đếm."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Bài 10. Phép cộng trong phạm vi 10",
+   "theory": {
+    "intro": "Chủ đề 3 \"Phép cộng, phép trừ trong phạm vi 10\" – Bài 10: con học phép cộng qua hai tình huống \"gộp lại\" và \"thêm vào\", biết dấu +, cộng với số 0 và giải bài toán bằng tranh.",
+    "sections": [
+     {
+      "heading": "1. Gộp lại thì bằng mấy?",
+      "content": "Có hai nhóm đồ vật, gộp lại thì được tất cả bao nhiêu? Ta làm phép cộng.\nVí dụ: 3 quả bóng vàng và 2 quả bóng đỏ, gộp lại được 5 quả bóng.\nViết: 3 + 2 = 5. Đọc: \"ba cộng hai bằng năm\".\nDấu + đọc là \"cộng\", dấu = đọc là \"bằng\".",
+      "figure": {
+       "type": "story",
+       "scenes": [
+        {
+         "items": [
+          {
+           "icon": "🟡",
+           "count": 3
+          }
+         ],
+         "caption": "3 bóng vàng"
+        },
+        {
+         "items": [
+          {
+           "icon": "🔴",
+           "count": 2
+          }
+         ],
+         "caption": "2 bóng đỏ"
+        }
+       ]
+      },
+      "examples": [
+       "3 + 2 = 5 (ba cộng hai bằng năm)."
+      ]
+     },
+     {
+      "heading": "2. Thêm vào thì bằng mấy?",
+      "content": "Đang có một số đồ vật, thêm vào một số nữa thì có tất cả bao nhiêu? Cũng làm phép cộng.\nVí dụ: Trên cành có 4 con chim, bay đến thêm 2 con. Có tất cả 4 + 2 = 6 con chim.\nCách tính nhanh: bắt đầu từ số lớn rồi đếm thêm. 4 + 2: đếm \"năm, sáu\".",
+      "figure": {
+       "type": "story",
+       "scenes": [
+        {
+         "who": "🌳",
+         "items": [
+          {
+           "icon": "🐦",
+           "count": 4
+          }
+         ],
+         "caption": "Có 4 con chim"
+        },
+        {
+         "items": [
+          {
+           "icon": "🐦",
+           "count": 2
+          }
+         ],
+         "caption": "Bay đến 2 con"
+        }
+       ]
+      },
+      "examples": [
+       "5 + 3: bắt đầu từ 5, đếm thêm 3: sáu, bảy, tám -> 8."
+      ]
+     },
+     {
+      "heading": "3. Cộng với số 0",
+      "content": "Một số cộng với 0 thì bằng chính số đó. 0 cộng với một số cũng bằng chính số đó.\nVí dụ: 6 + 0 = 6; 0 + 4 = 4.",
+      "examples": [
+       "Đĩa có 3 cái bánh, không thêm cái nào: 3 + 0 = 3."
+      ]
+     },
+     {
+      "heading": "4. Đổi chỗ các số trong phép cộng",
+      "content": "Khi đổi chỗ hai số trong phép cộng, kết quả không thay đổi.\nVí dụ: 2 + 5 = 7 và 5 + 2 = 7.\nMẹo: nếu thấy số bé đứng trước, con đổi chỗ để đếm thêm từ số lớn cho nhanh."
+     },
+     {
+      "heading": "5. Bài toán bằng tranh",
+      "content": "Nhìn tranh, con nêu bài toán: \"Có ... , thêm (gộp) ... . Hỏi có tất cả bao nhiêu?\"\nRồi viết phép cộng phù hợp và tính.",
+      "examples": [
+       "Có 5 bạn đang chơi, thêm 2 bạn đến chơi. Có tất cả 5 + 2 = 7 bạn."
+      ]
+     }
+    ],
+    "memorize": [
+     "Gộp lại hoặc thêm vào -> làm phép cộng.",
+     "Dấu + đọc là \"cộng\", dấu = đọc là \"bằng\".",
+     "Số nào cộng với 0 cũng bằng chính số đó.",
+     "Đổi chỗ hai số trong phép cộng, kết quả không đổi.",
+     "Tính nhanh: bắt đầu từ số lớn rồi đếm thêm."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t5-q1",
+     "q": "3 + 2 = ?",
+     "options": [
+      "5",
+      "6",
+      "4",
+      "7"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính 3 + 2.\nDấu hiệu nhận biết: dấu + -> gộp lại, thêm vào.\nCách nghĩ: bắt đầu từ số lớn hơn trong hai số, rồi đếm thêm số bé (mỗi tiếng đếm gập một ngón tay) cho đến khi gập đủ số ngón.\nTự kiểm tra: đổi chỗ hai số rồi tính lại, kết quả phải giống nhau."
+    },
+    {
+     "id": "t5-q2",
+     "q": "4 + 1 = ?",
+     "options": [
+      "6",
+      "4",
+      "5",
+      "7"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 4 + 1.\nDấu hiệu nhận biết: dấu + -> gộp lại, thêm vào.\nCách nghĩ: bắt đầu từ số lớn hơn trong hai số, rồi đếm thêm số bé (mỗi tiếng đếm gập một ngón tay) cho đến khi gập đủ số ngón.\nTự kiểm tra: đổi chỗ hai số rồi tính lại, kết quả phải giống nhau."
+    },
+    {
+     "id": "t5-q3",
+     "q": "2 + 6 = ?",
+     "options": [
+      "9",
+      "8",
+      "7",
+      "10"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính 2 + 6.\nDấu hiệu nhận biết: dấu + -> gộp lại, thêm vào.\nCách nghĩ: bắt đầu từ số lớn hơn trong hai số, rồi đếm thêm số bé (mỗi tiếng đếm gập một ngón tay) cho đến khi gập đủ số ngón.\nTự kiểm tra: đổi chỗ hai số rồi tính lại, kết quả phải giống nhau."
+    },
+    {
+     "id": "t5-q4",
+     "q": "5 + 4 = ?",
+     "options": [
+      "10",
+      "8",
+      "7",
+      "9"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 5 + 4.\nDấu hiệu nhận biết: dấu + -> gộp lại, thêm vào.\nCách nghĩ: bắt đầu từ số lớn hơn trong hai số, rồi đếm thêm số bé (mỗi tiếng đếm gập một ngón tay) cho đến khi gập đủ số ngón.\nTự kiểm tra: đổi chỗ hai số rồi tính lại, kết quả phải giống nhau."
+    },
+    {
+     "id": "t5-q5",
+     "q": "7 + 3 = ?",
+     "options": [
+      "9",
+      "8",
+      "10",
+      "7"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 7 + 3.\nDấu hiệu nhận biết: dấu + -> gộp lại, thêm vào.\nCách nghĩ: bắt đầu từ số lớn hơn trong hai số, rồi đếm thêm số bé (mỗi tiếng đếm gập một ngón tay) cho đến khi gập đủ số ngón.\nTự kiểm tra: đổi chỗ hai số rồi tính lại, kết quả phải giống nhau."
+    },
+    {
+     "id": "t5-q6",
+     "q": "1 + 8 = ?",
+     "options": [
+      "9",
+      "10",
+      "8",
+      "7"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính 1 + 8.\nDấu hiệu nhận biết: dấu + -> gộp lại, thêm vào.\nCách nghĩ: bắt đầu từ số lớn hơn trong hai số, rồi đếm thêm số bé (mỗi tiếng đếm gập một ngón tay) cho đến khi gập đủ số ngón.\nTự kiểm tra: đổi chỗ hai số rồi tính lại, kết quả phải giống nhau."
+    },
+    {
+     "id": "t5-q7",
+     "q": "6 + 0 = ?",
+     "options": [
+      "7",
+      "5",
+      "8",
+      "6"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 6 + 0.\nDấu hiệu nhận biết: dấu + -> gộp lại, thêm vào.\nCách nghĩ: cộng với số 0 nghĩa là không thêm gì cả. Vậy kết quả bằng số nào trong phép tính?\nTự kiểm tra: đổi chỗ hai số rồi tính lại, kết quả phải giống nhau."
+    },
+    {
+     "id": "t5-q8",
+     "q": "0 + 9 = ?",
+     "options": [
+      "10",
+      "9",
+      "8",
+      "7"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính 0 + 9.\nDấu hiệu nhận biết: dấu + -> gộp lại, thêm vào.\nCách nghĩ: cộng với số 0 nghĩa là không thêm gì cả. Vậy kết quả bằng số nào trong phép tính?\nTự kiểm tra: đổi chỗ hai số rồi tính lại, kết quả phải giống nhau."
+    },
+    {
+     "id": "t5-q9",
+     "q": "3 + 4 = ?",
+     "options": [
+      "8",
+      "7",
+      "6",
+      "9"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính 3 + 4.\nDấu hiệu nhận biết: dấu + -> gộp lại, thêm vào.\nCách nghĩ: bắt đầu từ số lớn hơn trong hai số, rồi đếm thêm số bé (mỗi tiếng đếm gập một ngón tay) cho đến khi gập đủ số ngón.\nTự kiểm tra: đổi chỗ hai số rồi tính lại, kết quả phải giống nhau."
+    },
+    {
+     "id": "t5-q10",
+     "q": "2 + 5 = ?",
+     "options": [
+      "8",
+      "6",
+      "9",
+      "7"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 2 + 5.\nDấu hiệu nhận biết: dấu + -> gộp lại, thêm vào.\nCách nghĩ: bắt đầu từ số lớn hơn trong hai số, rồi đếm thêm số bé (mỗi tiếng đếm gập một ngón tay) cho đến khi gập đủ số ngón.\nTự kiểm tra: đổi chỗ hai số rồi tính lại, kết quả phải giống nhau."
+    },
+    {
+     "id": "t5-q11",
+     "q": "6 + 2 = ?",
+     "options": [
+      "8",
+      "9",
+      "7",
+      "10"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính 6 + 2.\nDấu hiệu nhận biết: dấu + -> gộp lại, thêm vào.\nCách nghĩ: bắt đầu từ số lớn hơn trong hai số, rồi đếm thêm số bé (mỗi tiếng đếm gập một ngón tay) cho đến khi gập đủ số ngón.\nTự kiểm tra: đổi chỗ hai số rồi tính lại, kết quả phải giống nhau."
+    },
+    {
+     "id": "t5-q12",
+     "q": "4 + 4 = ?",
+     "options": [
+      "9",
+      "7",
+      "8",
+      "10"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 4 + 4.\nDấu hiệu nhận biết: dấu + -> gộp lại, thêm vào.\nCách nghĩ: bắt đầu từ số lớn hơn trong hai số, rồi đếm thêm số bé (mỗi tiếng đếm gập một ngón tay) cho đến khi gập đủ số ngón.\nTự kiểm tra: đổi chỗ hai số rồi tính lại, kết quả phải giống nhau."
+    },
+    {
+     "id": "t5-q13",
+     "q": "Có 4 con chim đậu trên cành, 2 con chim nữa bay đến. Có tất cả mấy con chim?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "🌳",
+        "items": [
+         {
+          "icon": "🐦",
+          "count": 4
+         }
+        ],
+        "caption": "Có 4 con"
+       },
+       {
+        "items": [
+         {
+          "icon": "🐦",
+          "count": 2
+         }
+        ],
+        "caption": "Bay đến 2 con"
+       },
+       {
+        "who": "🌳",
+        "items": [
+         {
+          "icon": "🐦",
+          "count": "?"
+         }
+        ],
+        "caption": "Tất cả mấy con?"
+       }
+      ]
+     },
+     "options": [
+      "6",
+      "5",
+      "2",
+      "7"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm số chim có tất cả.\nDấu hiệu nhận biết: chữ \"bay đến\" -> làm phép cộng.\nCách nghĩ: lúc đầu có mấy? Thêm (gộp) mấy? Con viết phép cộng rồi tính bằng cách đếm thêm.\nTự kiểm tra: đếm tất cả đồ vật trong tranh để kiểm tra."
+    },
+    {
+     "id": "t5-q14",
+     "q": "Mai có 3 quả bóng vàng và 4 quả bóng đỏ. Mai có tất cả mấy quả bóng?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🟡",
+          "count": 3
+         }
+        ],
+        "caption": "3 bóng vàng"
+       },
+       {
+        "items": [
+         {
+          "icon": "🔴",
+          "count": 4
+         }
+        ],
+        "caption": "4 bóng đỏ"
+       },
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "🎈",
+          "count": "?"
+         }
+        ],
+        "caption": "Tất cả mấy quả?"
+       }
+      ]
+     },
+     "options": [
+      "6",
+      "8",
+      "7",
+      "1"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số bóng có tất cả.\nDấu hiệu nhận biết: chữ \"tất cả\" -> làm phép cộng.\nCách nghĩ: lúc đầu có mấy? Thêm (gộp) mấy? Con viết phép cộng rồi tính bằng cách đếm thêm.\nTự kiểm tra: đếm tất cả đồ vật trong tranh để kiểm tra."
+    },
+    {
+     "id": "t5-q15",
+     "q": "Trong ao có 5 con vịt, thêm 3 con vịt xuống ao. Trong ao có tất cả mấy con vịt?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🦆",
+          "count": 5
+         }
+        ],
+        "caption": "Có 5 con"
+       },
+       {
+        "items": [
+         {
+          "icon": "🦆",
+          "count": 3
+         }
+        ],
+        "caption": "Thêm 3 con"
+       },
+       {
+        "items": [
+         {
+          "icon": "🦆",
+          "count": "?"
+         }
+        ],
+        "caption": "Tất cả mấy con?"
+       }
+      ]
+     },
+     "options": [
+      "7",
+      "8",
+      "9",
+      "2"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm số vịt có tất cả.\nDấu hiệu nhận biết: chữ \"thêm\" -> làm phép cộng.\nCách nghĩ: lúc đầu có mấy? Thêm (gộp) mấy? Con viết phép cộng rồi tính bằng cách đếm thêm.\nTự kiểm tra: đếm tất cả đồ vật trong tranh để kiểm tra."
+    },
+    {
+     "id": "t5-q16",
+     "q": "Mẹ mua 6 quả cam và 4 quả táo. Mẹ mua tất cả mấy quả?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🍊",
+          "count": 6
+         }
+        ],
+        "caption": "6 quả cam"
+       },
+       {
+        "items": [
+         {
+          "icon": "🍎",
+          "count": 4
+         }
+        ],
+        "caption": "4 quả táo"
+       },
+       {
+        "who": "👩",
+        "items": [
+         {
+          "icon": "🧺",
+          "count": "?"
+         }
+        ],
+        "caption": "Tất cả mấy quả?"
+       }
+      ]
+     },
+     "options": [
+      "9",
+      "8",
+      "2",
+      "10"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm số quả có tất cả.\nDấu hiệu nhận biết: chữ \"tất cả\" -> làm phép cộng.\nCách nghĩ: lúc đầu có mấy? Thêm (gộp) mấy? Con viết phép cộng rồi tính bằng cách đếm thêm.\nTự kiểm tra: đếm tất cả đồ vật trong tranh để kiểm tra."
+    },
+    {
+     "id": "t5-q17",
+     "q": "Có 2 bạn đang chơi bóng, 7 bạn nữa đến chơi cùng. Có tất cả mấy bạn chơi bóng?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🧒",
+          "count": 2
+         }
+        ],
+        "caption": "Có 2 bạn"
+       },
+       {
+        "items": [
+         {
+          "icon": "🧒",
+          "count": 7
+         }
+        ],
+        "caption": "Thêm 7 bạn"
+       },
+       {
+        "who": "⚽",
+        "items": [
+         {
+          "icon": "🧒",
+          "count": "?"
+         }
+        ],
+        "caption": "Tất cả mấy bạn?"
+       }
+      ]
+     },
+     "options": [
+      "8",
+      "5",
+      "9",
+      "10"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số bạn có tất cả.\nDấu hiệu nhận biết: chữ \"đến chơi cùng\" -> làm phép cộng.\nCách nghĩ: lúc đầu có mấy? Thêm (gộp) mấy? Con viết phép cộng rồi tính bằng cách đếm thêm.\nTự kiểm tra: đếm tất cả đồ vật trong tranh để kiểm tra."
+    },
+    {
+     "id": "t5-q18",
+     "q": "Bố có 1 cái bút, bố mua thêm 5 cái bút. Bố có tất cả mấy cái bút?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👨",
+        "items": [
+         {
+          "icon": "✏️",
+          "count": 1
+         }
+        ],
+        "caption": "Có 1 cái"
+       },
+       {
+        "who": "👨",
+        "items": [
+         {
+          "icon": "✏️",
+          "count": 5
+         }
+        ],
+        "caption": "Mua thêm 5 cái"
+       },
+       {
+        "who": "👨",
+        "items": [
+         {
+          "icon": "✏️",
+          "count": "?"
+         }
+        ],
+        "caption": "Tất cả mấy cái?"
+       }
+      ]
+     },
+     "options": [
+      "6",
+      "5",
+      "4",
+      "7"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm số bút có tất cả.\nDấu hiệu nhận biết: chữ \"mua thêm\" -> làm phép cộng.\nCách nghĩ: lúc đầu có mấy? Thêm (gộp) mấy? Con viết phép cộng rồi tính bằng cách đếm thêm.\nTự kiểm tra: đếm tất cả đồ vật trong tranh để kiểm tra."
+    },
+    {
+     "id": "t5-q19",
+     "q": "Tranh vẽ 3 con mèo và 2 con mèo chạy đến. Phép tính nào phù hợp?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🐱",
+          "count": 3
+         }
+        ],
+        "caption": "Có 3 con"
+       },
+       {
+        "items": [
+         {
+          "icon": "🐱",
+          "count": 2
+         }
+        ],
+        "caption": "Chạy đến 2 con"
+       }
+      ]
+     },
+     "options": [
+      "3 + 3 = 6",
+      "2 + 2 = 4",
+      "3 + 1 = 4",
+      "3 + 2 = 5"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chọn phép cộng đúng với tranh.\nDấu hiệu nhận biết: có một nhóm mèo, thêm một nhóm mèo chạy đến.\nCách nghĩ: số đầu tiên trong phép tính là số mèo lúc đầu, số thứ hai là số mèo chạy đến. Kết quả là tất cả số mèo.\nTự kiểm tra: kiểm tra cả hai số trong phép tính có khớp với tranh không, rồi đếm tất cả."
+    },
+    {
+     "id": "t5-q20",
+     "q": "\"Bốn cộng năm bằng chín\" viết là:",
+     "options": [
+      "4 + 9 = 5",
+      "4 + 5 = 9",
+      "5 + 9 = 4",
+      "4 − 5 = 9"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết câu đọc thành phép tính.\nDấu hiệu nhận biết: chữ \"cộng\" -> dấu +; chữ \"bằng\" -> dấu =.\nCách nghĩ: viết lần lượt từ trái sang phải đúng như câu đọc: số thứ nhất, dấu cộng, số thứ hai, dấu bằng, kết quả.\nTự kiểm tra: đọc lại phép tính con chọn, phải nghe giống hệt câu trong đề."
+    },
+    {
+     "id": "t5-q21",
+     "q": "Số nào điền vào chỗ ?: 5 + ? = 7",
+     "options": [
+      "3",
+      "2",
+      "1",
+      "12"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm số cần cộng thêm vào 5 để được 7.\nDấu hiệu nhận biết: phép cộng thiếu một số hạng.\nCách nghĩ: bắt đầu từ năm, đếm thêm cho đến khi được bảy. Con đã đếm thêm mấy tiếng?\nTự kiểm tra: thay số con tìm vào và tính lại."
+    },
+    {
+     "id": "t5-q22",
+     "q": "Số nào điền vào chỗ ?: ? + 3 = 8",
+     "options": [
+      "4",
+      "6",
+      "11",
+      "5"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm số mà cộng với 3 được 8.\nDấu hiệu nhận biết: phép cộng thiếu số thứ nhất.\nCách nghĩ: nhớ lại \"8 gồm 3 và mấy?\". Con lấy tám que tính, để riêng ba que và đếm số còn lại.\nTự kiểm tra: thay số con tìm vào và tính lại."
+    },
+    {
+     "id": "t5-q23",
+     "q": "Phép tính nào có kết quả bằng 6?",
+     "options": [
+      "4 + 2",
+      "3 + 2",
+      "5 + 2",
+      "4 + 4"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm phép cộng có kết quả 6.\nDấu hiệu nhận biết: phải tính từng phép rồi so với 6.\nCách nghĩ: con tính lần lượt từng phép bằng cách đếm thêm, phép nào ra đúng 6 thì chọn.\nTự kiểm tra: tính lại phép đã chọn một lần nữa."
+    },
+    {
+     "id": "t5-q24",
+     "q": "So sánh: 3 + 4 ? 6",
+     "options": [
+      "<",
+      "=",
+      ">",
+      "+"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? So sánh kết quả của 3 + 4 với 6.\nDấu hiệu nhận biết: một bên là phép tính, một bên là số.\nCách nghĩ: con tính 3 + 4 trước, rồi so sánh kết quả với 6 và chọn dấu.\nTự kiểm tra: đọc lại cả câu so sánh thành lời xem có đúng không."
+    },
+    {
+     "id": "t5-q25",
+     "q": "So sánh: 2 + 3 ? 3 + 2",
+     "options": [
+      "=",
+      ">",
+      "<",
+      "+"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh hai phép cộng.\nDấu hiệu nhận biết: hai phép cộng có cùng hai số, chỉ đổi chỗ.\nCách nghĩ: con tính từng bên rồi so sánh. Nhớ lại: đổi chỗ hai số trong phép cộng thì kết quả thế nào?\nTự kiểm tra: đọc lại câu so sánh thành lời."
+    },
+    {
+     "id": "t5-q26",
+     "q": "8 + 0 = ?",
+     "options": [
+      "0",
+      "9",
+      "8",
+      "7"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 8 + 0.\nDấu hiệu nhận biết: có số 0 trong phép cộng.\nCách nghĩ: cộng với 0 là không thêm gì. Đang có một số đồ vật, không thêm cái nào thì số đồ vật có thay đổi không?\nTự kiểm tra: thử với ví dụ khác: 3 + 0 = 3."
+    },
+    {
+     "id": "t5-q27",
+     "q": "1 + 2 = ?",
+     "options": [
+      "4",
+      "3",
+      "2",
+      "5"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính 1 + 2.\nDấu hiệu nhận biết: dấu + -> gộp lại, thêm vào.\nCách nghĩ: bắt đầu từ số lớn hơn trong hai số, rồi đếm thêm số bé (mỗi tiếng đếm gập một ngón tay) cho đến khi gập đủ số ngón.\nTự kiểm tra: đổi chỗ hai số rồi tính lại, kết quả phải giống nhau."
+    },
+    {
+     "id": "t5-q28",
+     "q": "5 + 5 = ?",
+     "options": [
+      "9",
+      "8",
+      "7",
+      "10"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 5 + 5.\nDấu hiệu nhận biết: dấu + -> gộp lại, thêm vào.\nCách nghĩ: bắt đầu từ số lớn hơn trong hai số, rồi đếm thêm số bé (mỗi tiếng đếm gập một ngón tay) cho đến khi gập đủ số ngón.\nTự kiểm tra: đổi chỗ hai số rồi tính lại, kết quả phải giống nhau."
+    },
+    {
+     "id": "t5-q29",
+     "q": "3 + 6 = ?",
+     "options": [
+      "10",
+      "8",
+      "9",
+      "7"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 3 + 6.\nDấu hiệu nhận biết: dấu + -> gộp lại, thêm vào.\nCách nghĩ: bắt đầu từ số lớn hơn trong hai số, rồi đếm thêm số bé (mỗi tiếng đếm gập một ngón tay) cho đến khi gập đủ số ngón.\nTự kiểm tra: đổi chỗ hai số rồi tính lại, kết quả phải giống nhau."
+    },
+    {
+     "id": "t5-q30",
+     "q": "2 + 2 = ?",
+     "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính 2 + 2.\nDấu hiệu nhận biết: dấu + -> gộp lại, thêm vào.\nCách nghĩ: bắt đầu từ số lớn hơn trong hai số, rồi đếm thêm số bé (mỗi tiếng đếm gập một ngón tay) cho đến khi gập đủ số ngón.\nTự kiểm tra: đổi chỗ hai số rồi tính lại, kết quả phải giống nhau."
+    },
+    {
+     "id": "t5-q31",
+     "q": "Lan gấp được 5 cái thuyền, Hà gấp được 2 cái thuyền. Hai bạn gấp được tất cả mấy cái thuyền?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "⛵",
+          "count": 5
+         }
+        ],
+        "caption": "Lan: 5 cái"
+       },
+       {
+        "who": "👩",
+        "items": [
+         {
+          "icon": "⛵",
+          "count": 2
+         }
+        ],
+        "caption": "Hà: 2 cái"
+       },
+       {
+        "items": [
+         {
+          "icon": "⛵",
+          "count": "?"
+         }
+        ],
+        "caption": "Tất cả mấy cái?"
+       }
+      ]
+     },
+     "options": [
+      "6",
+      "3",
+      "8",
+      "7"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm số thuyền có tất cả.\nDấu hiệu nhận biết: chữ \"tất cả\" -> làm phép cộng.\nCách nghĩ: lúc đầu có mấy? Thêm (gộp) mấy? Con viết phép cộng rồi tính bằng cách đếm thêm.\nTự kiểm tra: đếm tất cả đồ vật trong tranh để kiểm tra."
+    },
+    {
+     "id": "t5-q32",
+     "q": "Phép tính nào có kết quả bằng 10?",
+     "options": [
+      "6 + 3",
+      "7 + 3",
+      "5 + 4",
+      "8 + 1"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm phép cộng có kết quả 10.\nDấu hiệu nhận biết: phải tính từng phép rồi so với 10.\nCách nghĩ: con tính lần lượt từng phép bằng cách đếm thêm từ số lớn. Phép nào ra đủ hai bàn tay thì chọn.\nTự kiểm tra: nhớ lại các cặp số gộp lại được 10 đã học ở bài Mấy và mấy."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Bài 11. Phép trừ trong phạm vi 10",
+   "theory": {
+    "intro": "Bài 11 (Chủ đề 3): con học phép trừ qua các tình huống \"bớt đi\", \"tách ra\" để tìm phần còn lại, biết dấu −, trừ với số 0 và giải bài toán bằng tranh.",
+    "sections": [
+     {
+      "heading": "1. Bớt đi thì còn lại mấy?",
+      "content": "Đang có một số đồ vật, bớt đi (cho đi, ăn mất, bay đi...) một số thì còn lại bao nhiêu? Ta làm phép trừ.\nVí dụ: Có 5 quả táo, ăn 2 quả, còn lại 3 quả.\nViết: 5 − 2 = 3. Đọc: \"năm trừ hai bằng ba\".\nDấu − đọc là \"trừ\".",
+      "figure": {
+       "type": "story",
+       "scenes": [
+        {
+         "items": [
+          {
+           "icon": "🍎",
+           "count": 5
+          }
+         ],
+         "caption": "Có 5 quả"
+        },
+        {
+         "items": [
+          {
+           "icon": "🍎",
+           "count": 2
+          }
+         ],
+         "caption": "Ăn 2 quả"
+        },
+        {
+         "items": [
+          {
+           "icon": "🍎",
+           "count": "?"
+          }
+         ],
+         "caption": "Còn lại mấy quả?"
+        }
+       ]
+      },
+      "examples": [
+       "5 − 2 = 3 (năm trừ hai bằng ba)."
+      ]
+     },
+     {
+      "heading": "2. Tách ra, phần còn lại là mấy?",
+      "content": "Một nhóm gồm hai phần. Biết cả nhóm và một phần, muốn tìm phần kia ta làm phép trừ.\nVí dụ: Có 6 bạn, 4 bạn nam, số bạn nữ là 6 − 4 = 2.",
+      "examples": [
+       "8 gồm 5 và 3 nên 8 − 5 = 3 và 8 − 3 = 5."
+      ]
+     },
+     {
+      "heading": "3. Cách tính phép trừ",
+      "content": "Cách 1: lấy đủ que tính (ngón tay) bằng số thứ nhất, bớt đi số thứ hai, đếm phần còn lại.\nCách 2: đếm lùi. 7 − 2: từ bảy đếm lùi hai tiếng \"sáu, năm\" -> 5.\nCách 3: dùng \"mấy và mấy\": 7 gồm 2 và 5 nên 7 − 2 = 5."
+     },
+     {
+      "heading": "4. Phép trừ với số 0",
+      "content": "Một số trừ đi 0 thì bằng chính số đó: 6 − 0 = 6.\nMột số trừ đi chính nó thì bằng 0: 6 − 6 = 0."
+     },
+     {
+      "heading": "5. Bài toán bằng tranh",
+      "content": "Nhìn tranh, con nêu bài toán: \"Có ..., bớt đi (bay đi, cho đi) ... . Hỏi còn lại bao nhiêu?\" Rồi viết phép trừ và tính.\nChú ý: trong phép trừ, số lớn (số lúc đầu) viết trước.",
+      "examples": [
+       "Có 7 con chim, 3 con bay đi. Còn lại 7 − 3 = 4 con."
+      ]
+     }
+    ],
+    "memorize": [
+     "Bớt đi, cho đi, bay đi, ăn mất... -> làm phép trừ để tìm số còn lại.",
+     "Dấu − đọc là \"trừ\".",
+     "Số nào trừ 0 cũng bằng chính số đó.",
+     "Số nào trừ chính nó cũng bằng 0.",
+     "Trong phép trừ, viết số lúc đầu (số lớn) trước.",
+     "Có thể tính trừ bằng cách đếm lùi."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t6-q1",
+     "q": "5 − 2 = ?",
+     "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính 5 − 2.\nDấu hiệu nhận biết: dấu − -> bớt đi, tìm phần còn lại.\nCách nghĩ: con giơ số ngón tay bằng số thứ nhất, gập bớt số ngón bằng số thứ hai, rồi đếm số ngón còn giơ. Hoặc đếm lùi từ số thứ nhất.\nTự kiểm tra: lấy kết quả cộng với số đã bớt, phải được đúng số thứ nhất."
+    },
+    {
+     "id": "t6-q2",
+     "q": "7 − 3 = ?",
+     "options": [
+      "5",
+      "3",
+      "4",
+      "6"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 7 − 3.\nDấu hiệu nhận biết: dấu − -> bớt đi, tìm phần còn lại.\nCách nghĩ: con giơ số ngón tay bằng số thứ nhất, gập bớt số ngón bằng số thứ hai, rồi đếm số ngón còn giơ. Hoặc đếm lùi từ số thứ nhất.\nTự kiểm tra: lấy kết quả cộng với số đã bớt, phải được đúng số thứ nhất."
+    },
+    {
+     "id": "t6-q3",
+     "q": "9 − 4 = ?",
+     "options": [
+      "6",
+      "5",
+      "4",
+      "7"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính 9 − 4.\nDấu hiệu nhận biết: dấu − -> bớt đi, tìm phần còn lại.\nCách nghĩ: con giơ số ngón tay bằng số thứ nhất, gập bớt số ngón bằng số thứ hai, rồi đếm số ngón còn giơ. Hoặc đếm lùi từ số thứ nhất.\nTự kiểm tra: lấy kết quả cộng với số đã bớt, phải được đúng số thứ nhất."
+    },
+    {
+     "id": "t6-q4",
+     "q": "6 − 1 = ?",
+     "options": [
+      "6",
+      "4",
+      "7",
+      "5"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 6 − 1.\nDấu hiệu nhận biết: dấu − -> bớt đi, tìm phần còn lại.\nCách nghĩ: con giơ số ngón tay bằng số thứ nhất, gập bớt số ngón bằng số thứ hai, rồi đếm số ngón còn giơ. Hoặc đếm lùi từ số thứ nhất.\nTự kiểm tra: lấy kết quả cộng với số đã bớt, phải được đúng số thứ nhất."
+    },
+    {
+     "id": "t6-q5",
+     "q": "8 − 5 = ?",
+     "options": [
+      "4",
+      "2",
+      "3",
+      "5"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 8 − 5.\nDấu hiệu nhận biết: dấu − -> bớt đi, tìm phần còn lại.\nCách nghĩ: con giơ số ngón tay bằng số thứ nhất, gập bớt số ngón bằng số thứ hai, rồi đếm số ngón còn giơ. Hoặc đếm lùi từ số thứ nhất.\nTự kiểm tra: lấy kết quả cộng với số đã bớt, phải được đúng số thứ nhất."
+    },
+    {
+     "id": "t6-q6",
+     "q": "10 − 3 = ?",
+     "options": [
+      "7",
+      "8",
+      "6",
+      "9"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính 10 − 3.\nDấu hiệu nhận biết: dấu − -> bớt đi, tìm phần còn lại.\nCách nghĩ: con giơ số ngón tay bằng số thứ nhất, gập bớt số ngón bằng số thứ hai, rồi đếm số ngón còn giơ. Hoặc đếm lùi từ số thứ nhất.\nTự kiểm tra: lấy kết quả cộng với số đã bớt, phải được đúng số thứ nhất."
+    },
+    {
+     "id": "t6-q7",
+     "q": "4 − 4 = ?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 4 − 4.\nDấu hiệu nhận biết: dấu − -> bớt đi, tìm phần còn lại.\nCách nghĩ: có bao nhiêu thì bớt đi đúng bấy nhiêu. Còn lại cái nào không?\nTự kiểm tra: lấy kết quả cộng với số đã bớt, phải được đúng số thứ nhất."
+    },
+    {
+     "id": "t6-q8",
+     "q": "7 − 0 = ?",
+     "options": [
+      "8",
+      "7",
+      "6",
+      "9"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính 7 − 0.\nDấu hiệu nhận biết: dấu − -> bớt đi, tìm phần còn lại.\nCách nghĩ: trừ đi 0 nghĩa là không bớt gì. Số đồ vật có thay đổi không?\nTự kiểm tra: lấy kết quả cộng với số đã bớt, phải được đúng số thứ nhất."
+    },
+    {
+     "id": "t6-q9",
+     "q": "10 − 6 = ?",
+     "options": [
+      "5",
+      "4",
+      "3",
+      "6"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính 10 − 6.\nDấu hiệu nhận biết: dấu − -> bớt đi, tìm phần còn lại.\nCách nghĩ: con giơ số ngón tay bằng số thứ nhất, gập bớt số ngón bằng số thứ hai, rồi đếm số ngón còn giơ. Hoặc đếm lùi từ số thứ nhất.\nTự kiểm tra: lấy kết quả cộng với số đã bớt, phải được đúng số thứ nhất."
+    },
+    {
+     "id": "t6-q10",
+     "q": "9 − 7 = ?",
+     "options": [
+      "3",
+      "1",
+      "4",
+      "2"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 9 − 7.\nDấu hiệu nhận biết: dấu − -> bớt đi, tìm phần còn lại.\nCách nghĩ: con giơ số ngón tay bằng số thứ nhất, gập bớt số ngón bằng số thứ hai, rồi đếm số ngón còn giơ. Hoặc đếm lùi từ số thứ nhất.\nTự kiểm tra: lấy kết quả cộng với số đã bớt, phải được đúng số thứ nhất."
+    },
+    {
+     "id": "t6-q11",
+     "q": "6 − 3 = ?",
+     "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính 6 − 3.\nDấu hiệu nhận biết: dấu − -> bớt đi, tìm phần còn lại.\nCách nghĩ: con giơ số ngón tay bằng số thứ nhất, gập bớt số ngón bằng số thứ hai, rồi đếm số ngón còn giơ. Hoặc đếm lùi từ số thứ nhất.\nTự kiểm tra: lấy kết quả cộng với số đã bớt, phải được đúng số thứ nhất."
+    },
+    {
+     "id": "t6-q12",
+     "q": "8 − 2 = ?",
+     "options": [
+      "7",
+      "5",
+      "6",
+      "8"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 8 − 2.\nDấu hiệu nhận biết: dấu − -> bớt đi, tìm phần còn lại.\nCách nghĩ: con giơ số ngón tay bằng số thứ nhất, gập bớt số ngón bằng số thứ hai, rồi đếm số ngón còn giơ. Hoặc đếm lùi từ số thứ nhất.\nTự kiểm tra: lấy kết quả cộng với số đã bớt, phải được đúng số thứ nhất."
+    },
+    {
+     "id": "t6-q13",
+     "q": "Có 7 con chim đậu trên cành, 3 con bay đi. Còn lại mấy con chim?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "🌳",
+        "items": [
+         {
+          "icon": "🐦",
+          "count": 7
+         }
+        ],
+        "caption": "Có 7 con"
+       },
+       {
+        "items": [
+         {
+          "icon": "🐦",
+          "count": 3
+         }
+        ],
+        "caption": "Bay đi 3 con"
+       },
+       {
+        "who": "🌳",
+        "items": [
+         {
+          "icon": "🐦",
+          "count": "?"
+         }
+        ],
+        "caption": "Còn lại mấy con?"
+       }
+      ]
+     },
+     "options": [
+      "4",
+      "3",
+      "5",
+      "10"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm số chim còn lại.\nDấu hiệu nhận biết: chữ \"bay đi\" và \"còn lại\" -> làm phép trừ.\nCách nghĩ: lúc đầu có mấy? Bớt đi mấy? Con viết phép trừ (số lúc đầu viết trước) rồi tính.\nTự kiểm tra: lấy số còn lại cộng với số đã bớt, phải bằng số lúc đầu."
+    },
+    {
+     "id": "t6-q14",
+     "q": "Mẹ có 6 cái bánh, mẹ cho bé 2 cái. Mẹ còn lại mấy cái bánh?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👩",
+        "items": [
+         {
+          "icon": "🍪",
+          "count": 6
+         }
+        ],
+        "caption": "Mẹ có 6 cái"
+       },
+       {
+        "who": "👩",
+        "to": "👧",
+        "items": [
+         {
+          "icon": "🍪",
+          "count": 2
+         }
+        ],
+        "caption": "Cho bé 2 cái"
+       },
+       {
+        "who": "👩",
+        "items": [
+         {
+          "icon": "🍪",
+          "count": "?"
+         }
+        ],
+        "caption": "Mẹ còn mấy cái?"
+       }
+      ]
+     },
+     "options": [
+      "3",
+      "8",
+      "4",
+      "5"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số bánh còn lại.\nDấu hiệu nhận biết: chữ \"cho\" và \"còn lại\" -> làm phép trừ.\nCách nghĩ: lúc đầu có mấy? Bớt đi mấy? Con viết phép trừ (số lúc đầu viết trước) rồi tính.\nTự kiểm tra: lấy số còn lại cộng với số đã bớt, phải bằng số lúc đầu."
+    },
+    {
+     "id": "t6-q15",
+     "q": "Trên đĩa có 8 quả cam, bạn Nam ăn 1 quả. Trên đĩa còn lại mấy quả cam?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "🍽️",
+        "items": [
+         {
+          "icon": "🍊",
+          "count": 8
+         }
+        ],
+        "caption": "Có 8 quả"
+       },
+       {
+        "who": "👦",
+        "items": [
+         {
+          "icon": "🍊",
+          "count": 1
+         }
+        ],
+        "caption": "Nam ăn 1 quả"
+       },
+       {
+        "who": "🍽️",
+        "items": [
+         {
+          "icon": "🍊",
+          "count": "?"
+         }
+        ],
+        "caption": "Còn lại mấy quả?"
+       }
+      ]
+     },
+     "options": [
+      "8",
+      "7",
+      "6",
+      "9"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm số cam còn lại.\nDấu hiệu nhận biết: chữ \"ăn\" và \"còn lại\" -> làm phép trừ.\nCách nghĩ: lúc đầu có mấy? Bớt đi mấy? Con viết phép trừ (số lúc đầu viết trước) rồi tính.\nTự kiểm tra: lấy số còn lại cộng với số đã bớt, phải bằng số lúc đầu."
+    },
+    {
+     "id": "t6-q16",
+     "q": "Có 10 quả bóng bay, bị vỡ 4 quả. Còn lại mấy quả bóng bay?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🎈",
+          "count": 10
+         }
+        ],
+        "caption": "Có 10 quả"
+       },
+       {
+        "items": [
+         {
+          "icon": "💥",
+          "count": 4
+         }
+        ],
+        "caption": "Vỡ 4 quả"
+       },
+       {
+        "items": [
+         {
+          "icon": "🎈",
+          "count": "?"
+         }
+        ],
+        "caption": "Còn lại mấy quả?"
+       }
+      ]
+     },
+     "options": [
+      "5",
+      "7",
+      "4",
+      "6"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm số bóng bay còn lại.\nDấu hiệu nhận biết: chữ \"bị vỡ\" và \"còn lại\" -> làm phép trừ.\nCách nghĩ: lúc đầu có mấy? Bớt đi mấy? Con viết phép trừ (số lúc đầu viết trước) rồi tính.\nTự kiểm tra: lấy số còn lại cộng với số đã bớt, phải bằng số lúc đầu."
+    },
+    {
+     "id": "t6-q17",
+     "q": "Trong ao có 9 con vịt, 5 con lên bờ. Dưới ao còn lại mấy con vịt?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🦆",
+          "count": 9
+         }
+        ],
+        "caption": "Có 9 con"
+       },
+       {
+        "items": [
+         {
+          "icon": "🦆",
+          "count": 5
+         }
+        ],
+        "caption": "Lên bờ 5 con"
+       },
+       {
+        "items": [
+         {
+          "icon": "🦆",
+          "count": "?"
+         }
+        ],
+        "caption": "Dưới ao còn mấy con?"
+       }
+      ]
+     },
+     "options": [
+      "5",
+      "3",
+      "4",
+      "6"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số vịt còn lại.\nDấu hiệu nhận biết: chữ \"lên bờ\" và \"còn lại\" -> làm phép trừ.\nCách nghĩ: lúc đầu có mấy? Bớt đi mấy? Con viết phép trừ (số lúc đầu viết trước) rồi tính.\nTự kiểm tra: lấy số còn lại cộng với số đã bớt, phải bằng số lúc đầu."
+    },
+    {
+     "id": "t6-q18",
+     "q": "Có 6 bạn, trong đó có 4 bạn nam. Có mấy bạn nữ?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🧒",
+          "count": 6
+         }
+        ],
+        "caption": "Có 6 bạn"
+       },
+       {
+        "items": [
+         {
+          "icon": "👦",
+          "count": 4
+         }
+        ],
+        "caption": "4 bạn nam"
+       },
+       {
+        "items": [
+         {
+          "icon": "👧",
+          "count": "?"
+         }
+        ],
+        "caption": "Mấy bạn nữ?"
+       }
+      ]
+     },
+     "options": [
+      "2",
+      "4",
+      "3",
+      "10"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm số bạn nữ.\nDấu hiệu nhận biết: nhóm bạn gồm hai phần: nam và nữ; biết cả nhóm và một phần.\nCách nghĩ: lấy số bạn cả nhóm bớt đi số bạn nam. Con viết phép trừ rồi tính.\nTự kiểm tra: gộp số bạn nam với số bạn nữ phải bằng số bạn cả nhóm."
+    },
+    {
+     "id": "t6-q19",
+     "q": "Tranh: có 5 con gà, 2 con chạy đi. Phép tính nào phù hợp?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🐔",
+          "count": 5
+         }
+        ],
+        "caption": "Có 5 con"
+       },
+       {
+        "items": [
+         {
+          "icon": "🐔",
+          "count": 2
+         }
+        ],
+        "caption": "Chạy đi 2 con"
+       }
+      ]
+     },
+     "options": [
+      "5 + 2 = 7",
+      "5 − 3 = 2",
+      "2 − 5 = 3",
+      "5 − 2 = 3"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chọn phép tính đúng với tranh.\nDấu hiệu nhận biết: chữ \"chạy đi\" -> số gà ít đi.\nCách nghĩ: số gà ít đi thì con làm phép cộng hay phép trừ? Số viết trước là số gà lúc đầu, số viết sau là số gà chạy đi.\nTự kiểm tra: nhớ: trong phép trừ, số lúc đầu (số lớn hơn) viết trước."
+    },
+    {
+     "id": "t6-q20",
+     "q": "\"Tám trừ ba bằng năm\" viết là:",
+     "options": [
+      "8 + 3 = 5",
+      "8 − 3 = 5",
+      "3 − 8 = 5",
+      "8 − 5 = 3"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết câu đọc thành phép tính.\nDấu hiệu nhận biết: chữ \"trừ\" -> dấu −; chữ \"bằng\" -> dấu =.\nCách nghĩ: viết lần lượt từ trái sang phải đúng như câu đọc.\nTự kiểm tra: đọc lại phép tính con chọn, phải nghe giống hệt câu trong đề."
+    },
+    {
+     "id": "t6-q21",
+     "q": "Số nào điền vào chỗ ?: 9 − ? = 6",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "15"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm số cần bớt đi từ 9 để còn 6.\nDấu hiệu nhận biết: phép trừ thiếu số bị bớt.\nCách nghĩ: từ chín đếm lùi cho đến sáu. Con đã đếm lùi mấy tiếng?\nTự kiểm tra: thay số con tìm vào và tính lại."
+    },
+    {
+     "id": "t6-q22",
+     "q": "Phép tính nào có kết quả bằng 0?",
+     "options": [
+      "5 − 0",
+      "5 + 0",
+      "5 − 4",
+      "5 − 5"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm phép tính ra kết quả 0.\nDấu hiệu nhận biết: kết quả 0 là không còn lại gì.\nCách nghĩ: phép tính nào bớt đi hết tất cả, không còn cái nào?\nTự kiểm tra: tính lại từng phép để chắc chắn."
+    },
+    {
+     "id": "t6-q23",
+     "q": "So sánh: 8 − 2 ? 5",
+     "options": [
+      ">",
+      "<",
+      "=",
+      "−"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh kết quả của 8 − 2 với 5.\nDấu hiệu nhận biết: một bên là phép tính, một bên là số.\nCách nghĩ: con tính 8 − 2 trước, rồi so sánh kết quả với 5.\nTự kiểm tra: đọc lại câu so sánh thành lời."
+    },
+    {
+     "id": "t6-q24",
+     "q": "So sánh: 10 − 4 ? 7",
+     "options": [
+      ">",
+      "=",
+      "<",
+      "+"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? So sánh kết quả của 10 − 4 với 7.\nDấu hiệu nhận biết: một bên là phép tính, một bên là số.\nCách nghĩ: con tính 10 − 4 trước, rồi so sánh kết quả với 7.\nTự kiểm tra: đọc lại câu so sánh thành lời."
+    },
+    {
+     "id": "t6-q25",
+     "q": "Phép tính nào có kết quả bằng 4?",
+     "options": [
+      "7 − 3",
+      "7 − 2",
+      "6 − 1",
+      "9 − 3"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm phép trừ có kết quả 4.\nDấu hiệu nhận biết: phải tính từng phép rồi so với 4.\nCách nghĩ: con đếm lùi để tính từng phép, phép nào ra đúng 4 thì chọn.\nTự kiểm tra: thử lại: kết quả cộng số bị trừ đi phải bằng số đầu tiên."
+    },
+    {
+     "id": "t6-q26",
+     "q": "Có 5 cái kẹo, bé ăn hết 5 cái. Bé còn mấy cái kẹo?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "🍬",
+          "count": 5
+         }
+        ],
+        "caption": "Có 5 cái"
+       },
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "🍬",
+          "count": "?"
+         }
+        ],
+        "caption": "Ăn hết. Còn mấy cái?"
+       }
+      ]
+     },
+     "options": [
+      "5",
+      "1",
+      "0",
+      "10"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số kẹo còn lại.\nDấu hiệu nhận biết: chữ \"ăn hết\".\nCách nghĩ: ăn hết nghĩa là bớt đi tất cả. Có bao nhiêu thì bớt đi đúng bấy nhiêu, còn lại cái nào không?\nTự kiểm tra: nhớ: một số trừ đi chính nó."
+    },
+    {
+     "id": "t6-q27",
+     "q": "Từ 8, 3, 5 ta lập được phép trừ đúng nào?",
+     "options": [
+      "8 − 5 = 2",
+      "8 − 3 = 5",
+      "5 − 3 = 8",
+      "3 − 5 = 8"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn phép trừ đúng lập từ ba số đã cho.\nDấu hiệu nhận biết: trong phép trừ, số lớn nhất đứng đầu.\nCách nghĩ: số lớn nhất trong ba số phải đứng trước dấu −. Con thử tính từng phép xem phép nào đúng.\nTự kiểm tra: thử lại bằng phép cộng: kết quả cộng số trừ phải bằng số đầu."
+    },
+    {
+     "id": "t6-q28",
+     "q": "3 − 1 = ?",
+     "options": [
+      "3",
+      "1",
+      "4",
+      "2"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 3 − 1.\nDấu hiệu nhận biết: dấu − -> bớt đi, tìm phần còn lại.\nCách nghĩ: con giơ số ngón tay bằng số thứ nhất, gập bớt số ngón bằng số thứ hai, rồi đếm số ngón còn giơ. Hoặc đếm lùi từ số thứ nhất.\nTự kiểm tra: lấy kết quả cộng với số đã bớt, phải được đúng số thứ nhất."
+    },
+    {
+     "id": "t6-q29",
+     "q": "10 − 9 = ?",
+     "options": [
+      "2",
+      "0",
+      "1",
+      "3"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 10 − 9.\nDấu hiệu nhận biết: dấu − -> bớt đi, tìm phần còn lại.\nCách nghĩ: con giơ số ngón tay bằng số thứ nhất, gập bớt số ngón bằng số thứ hai, rồi đếm số ngón còn giơ. Hoặc đếm lùi từ số thứ nhất.\nTự kiểm tra: lấy kết quả cộng với số đã bớt, phải được đúng số thứ nhất."
+    },
+    {
+     "id": "t6-q30",
+     "q": "5 − 3 = ?",
+     "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính 5 − 3.\nDấu hiệu nhận biết: dấu − -> bớt đi, tìm phần còn lại.\nCách nghĩ: con giơ số ngón tay bằng số thứ nhất, gập bớt số ngón bằng số thứ hai, rồi đếm số ngón còn giơ. Hoặc đếm lùi từ số thứ nhất.\nTự kiểm tra: lấy kết quả cộng với số đã bớt, phải được đúng số thứ nhất."
+    },
+    {
+     "id": "t6-q31",
+     "q": "Bố trồng 9 cây hoa, đã nở hoa 6 cây. Còn mấy cây chưa nở hoa?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👨",
+        "items": [
+         {
+          "icon": "🌱",
+          "count": 9
+         }
+        ],
+        "caption": "Có 9 cây"
+       },
+       {
+        "items": [
+         {
+          "icon": "🌸",
+          "count": 6
+         }
+        ],
+        "caption": "6 cây đã nở"
+       },
+       {
+        "items": [
+         {
+          "icon": "🌱",
+          "count": "?"
+         }
+        ],
+        "caption": "Mấy cây chưa nở?"
+       }
+      ]
+     },
+     "options": [
+      "4",
+      "2",
+      "15",
+      "3"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm số cây chưa nở hoa còn lại.\nDấu hiệu nhận biết: chữ \"đã nở\" và \"còn lại\" -> làm phép trừ.\nCách nghĩ: lúc đầu có mấy? Bớt đi mấy? Con viết phép trừ (số lúc đầu viết trước) rồi tính.\nTự kiểm tra: lấy số còn lại cộng với số đã bớt, phải bằng số lúc đầu."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Bài 12–13. Bảng cộng, bảng trừ trong phạm vi 10. Luyện tập chung",
+   "theory": {
+    "intro": "Bài 12 giúp con thuộc bảng cộng, bảng trừ trong phạm vi 10 và thấy mối liên hệ giữa phép cộng và phép trừ. Bài 13 luyện tập chung: tính nhẩm, điền số, so sánh và giải bài toán bằng tranh.",
+    "sections": [
+     {
+      "heading": "1. Bảng cộng trong phạm vi 10",
+      "content": "Con học thuộc các phép cộng có kết quả không quá 10, ví dụ:\n1 + 1 = 2; 2 + 2 = 4; 3 + 3 = 6; 4 + 4 = 8; 5 + 5 = 10.\nCác cặp gộp lại được 10: 1 + 9, 2 + 8, 3 + 7, 4 + 6, 5 + 5.",
+      "examples": [
+       "6 + 3 = 9; 3 + 6 = 9 (đổi chỗ, kết quả không đổi)."
+      ]
+     },
+     {
+      "heading": "2. Bảng trừ trong phạm vi 10",
+      "content": "Con học thuộc các phép trừ trong phạm vi 10, ví dụ:\n10 − 1 = 9; 10 − 2 = 8; 10 − 3 = 7; 10 − 4 = 6; 10 − 5 = 5.\nMẹo: nhớ \"10 gồm mấy và mấy\" là suy ra được 10 trừ đi một số."
+     },
+     {
+      "heading": "3. Từ phép cộng suy ra phép trừ",
+      "content": "Từ ba số 2, 5, 7 ta lập được:\n2 + 5 = 7; 5 + 2 = 7; 7 − 2 = 5; 7 − 5 = 2.\nLấy tổng trừ đi một số thì được số kia.",
+      "examples": [
+       "Biết 4 + 3 = 7 thì 7 − 4 = 3 và 7 − 3 = 4."
+      ]
+     },
+     {
+      "heading": "4. Tính có hai dấu phép tính",
+      "content": "Với phép tính như 4 + 2 + 1, con tính lần lượt từ trái sang phải: 4 + 2 = 6, rồi 6 + 1 = 7.\nVới 8 − 3 − 2: 8 − 3 = 5, rồi 5 − 2 = 3."
+     },
+     {
+      "heading": "5. Chọn phép cộng hay phép trừ?",
+      "content": "Thêm vào, gộp lại, tất cả -> phép cộng.\nBớt đi, cho đi, bay đi, còn lại -> phép trừ.\nĐọc kĩ đề hoặc nhìn kĩ tranh trước khi chọn phép tính."
+     }
+    ],
+    "memorize": [
+     "Các cặp gộp được 10: 1 và 9, 2 và 8, 3 và 7, 4 và 6, 5 và 5.",
+     "Từ một phép cộng suy ra được hai phép trừ.",
+     "Tính có hai dấu: làm lần lượt từ trái sang phải.",
+     "Thêm, gộp, tất cả -> cộng; bớt, cho đi, còn lại -> trừ.",
+     "Đổi chỗ hai số trong phép cộng, kết quả không đổi."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t7-q1",
+     "q": "6 + 3 = ?",
+     "options": [
+      "9",
+      "10",
+      "8",
+      "7"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính 6 + 3.\nDấu hiệu nhận biết: dấu + -> thêm vào.\nCách nghĩ: nhớ bảng cộng; nếu chưa thuộc, bắt đầu từ số lớn hơn và đếm thêm.\nTự kiểm tra: lấy kết quả trừ đi một số, phải ra số kia."
+    },
+    {
+     "id": "t7-q2",
+     "q": "10 − 2 = ?",
+     "options": [
+      "9",
+      "7",
+      "8",
+      "10"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 10 − 2.\nDấu hiệu nhận biết: dấu − -> bớt đi.\nCách nghĩ: nhớ bảng trừ; hoặc nghĩ \"số đầu gồm số sau và mấy?\".\nTự kiểm tra: lấy kết quả cộng với số bị bớt, phải ra số đầu."
+    },
+    {
+     "id": "t7-q3",
+     "q": "4 + 6 = ?",
+     "options": [
+      "9",
+      "10",
+      "8",
+      "7"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính 4 + 6.\nDấu hiệu nhận biết: dấu + -> thêm vào.\nCách nghĩ: nhớ bảng cộng; nếu chưa thuộc, bắt đầu từ số lớn hơn và đếm thêm.\nTự kiểm tra: lấy kết quả trừ đi một số, phải ra số kia."
+    },
+    {
+     "id": "t7-q4",
+     "q": "9 − 5 = ?",
+     "options": [
+      "5",
+      "3",
+      "6",
+      "4"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 9 − 5.\nDấu hiệu nhận biết: dấu − -> bớt đi.\nCách nghĩ: nhớ bảng trừ; hoặc nghĩ \"số đầu gồm số sau và mấy?\".\nTự kiểm tra: lấy kết quả cộng với số bị bớt, phải ra số đầu."
+    },
+    {
+     "id": "t7-q5",
+     "q": "7 + 2 = ?",
+     "options": [
+      "10",
+      "8",
+      "9",
+      "7"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 7 + 2.\nDấu hiệu nhận biết: dấu + -> thêm vào.\nCách nghĩ: nhớ bảng cộng; nếu chưa thuộc, bắt đầu từ số lớn hơn và đếm thêm.\nTự kiểm tra: lấy kết quả trừ đi một số, phải ra số kia."
+    },
+    {
+     "id": "t7-q6",
+     "q": "10 − 7 = ?",
+     "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính 10 − 7.\nDấu hiệu nhận biết: dấu − -> bớt đi.\nCách nghĩ: nhớ bảng trừ; hoặc nghĩ \"số đầu gồm số sau và mấy?\".\nTự kiểm tra: lấy kết quả cộng với số bị bớt, phải ra số đầu."
+    },
+    {
+     "id": "t7-q7",
+     "q": "8 + 2 = ?",
+     "options": [
+      "9",
+      "8",
+      "7",
+      "10"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 8 + 2.\nDấu hiệu nhận biết: dấu + -> thêm vào.\nCách nghĩ: nhớ bảng cộng; nếu chưa thuộc, bắt đầu từ số lớn hơn và đếm thêm.\nTự kiểm tra: lấy kết quả trừ đi một số, phải ra số kia."
+    },
+    {
+     "id": "t7-q8",
+     "q": "6 − 4 = ?",
+     "options": [
+      "3",
+      "2",
+      "1",
+      "4"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính 6 − 4.\nDấu hiệu nhận biết: dấu − -> bớt đi.\nCách nghĩ: nhớ bảng trừ; hoặc nghĩ \"số đầu gồm số sau và mấy?\".\nTự kiểm tra: lấy kết quả cộng với số bị bớt, phải ra số đầu."
+    },
+    {
+     "id": "t7-q9",
+     "q": "4 + 2 + 1 = ?",
+     "options": [
+      "8",
+      "7",
+      "6",
+      "9"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính 4 + 2 + 1.\nDấu hiệu nhận biết: có hai dấu phép tính.\nCách nghĩ: tính lần lượt từ trái sang phải: làm phép tính đầu tiên trước, được kết quả bao nhiêu thì tính tiếp với số cuối.\nTự kiểm tra: tính lại một lần nữa, cẩn thận với từng dấu + hay −."
+    },
+    {
+     "id": "t7-q10",
+     "q": "8 − 3 − 2 = ?",
+     "options": [
+      "4",
+      "2",
+      "5",
+      "3"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 8 − 3 − 2.\nDấu hiệu nhận biết: có hai dấu phép tính.\nCách nghĩ: tính lần lượt từ trái sang phải: làm phép tính đầu tiên trước, được kết quả bao nhiêu thì tính tiếp với số cuối.\nTự kiểm tra: tính lại một lần nữa, cẩn thận với từng dấu + hay −."
+    },
+    {
+     "id": "t7-q11",
+     "q": "5 + 3 − 4 = ?",
+     "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính 5 + 3 − 4.\nDấu hiệu nhận biết: có hai dấu phép tính.\nCách nghĩ: tính lần lượt từ trái sang phải: làm phép tính đầu tiên trước, được kết quả bao nhiêu thì tính tiếp với số cuối.\nTự kiểm tra: tính lại một lần nữa, cẩn thận với từng dấu + hay −."
+    },
+    {
+     "id": "t7-q12",
+     "q": "9 − 4 + 3 = ?",
+     "options": [
+      "9",
+      "7",
+      "8",
+      "10"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 9 − 4 + 3.\nDấu hiệu nhận biết: có hai dấu phép tính.\nCách nghĩ: tính lần lượt từ trái sang phải: làm phép tính đầu tiên trước, được kết quả bao nhiêu thì tính tiếp với số cuối.\nTự kiểm tra: tính lại một lần nữa, cẩn thận với từng dấu + hay −."
+    },
+    {
+     "id": "t7-q13",
+     "q": "3 + 3 + 3 = ?",
+     "options": [
+      "9",
+      "10",
+      "8",
+      "7"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính 3 + 3 + 3.\nDấu hiệu nhận biết: có hai dấu phép tính.\nCách nghĩ: tính lần lượt từ trái sang phải: làm phép tính đầu tiên trước, được kết quả bao nhiêu thì tính tiếp với số cuối.\nTự kiểm tra: tính lại một lần nữa, cẩn thận với từng dấu + hay −."
+    },
+    {
+     "id": "t7-q14",
+     "q": "10 − 5 − 5 = ?",
+     "options": [
+      "1",
+      "2",
+      "0",
+      "3"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 10 − 5 − 5.\nDấu hiệu nhận biết: có hai dấu phép tính.\nCách nghĩ: tính lần lượt từ trái sang phải: làm phép tính đầu tiên trước, được kết quả bao nhiêu thì tính tiếp với số cuối.\nTự kiểm tra: tính lại một lần nữa, cẩn thận với từng dấu + hay −."
+    },
+    {
+     "id": "t7-q15",
+     "q": "Biết 4 + 3 = 7. Vậy 7 − 3 = ?",
+     "options": [
+      "3",
+      "4",
+      "10",
+      "5"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Dùng phép cộng đã biết để tính phép trừ.\nDấu hiệu nhận biết: ba số 4, 3, 7 cùng một \"gia đình\" phép tính.\nCách nghĩ: tổng bảy gồm hai phần, một phần là 3. Phần kia là số nào trong phép cộng đã cho?\nTự kiểm tra: cộng kết quả với 3, phải được 7."
+    },
+    {
+     "id": "t7-q16",
+     "q": "Từ ba số 2, 6, 8 lập được phép tính đúng nào?",
+     "options": [
+      "6 − 2 = 8",
+      "2 + 8 = 6",
+      "8 − 2 = 4",
+      "8 − 6 = 2"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm phép tính đúng dùng đúng ba số đã cho.\nDấu hiệu nhận biết: số lớn nhất là tổng; trong phép trừ, số lớn nhất đứng đầu.\nCách nghĩ: con tính thử từng phép và kiểm tra có dùng đúng ba số 2, 6, 8 không.\nTự kiểm tra: phép cộng thì số lớn nhất đứng sau dấu =; phép trừ thì số lớn nhất đứng đầu."
+    },
+    {
+     "id": "t7-q17",
+     "q": "Số nào điền vào chỗ ?: ? + 4 = 10",
+     "options": [
+      "5",
+      "7",
+      "6",
+      "4"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số cộng với 4 được 10.\nDấu hiệu nhận biết: nhớ các cặp số gộp lại được 10.\nCách nghĩ: mười gồm 4 và mấy? Con xoè hai bàn tay, gập 4 ngón và đếm số ngón còn lại.\nTự kiểm tra: thay số con tìm vào và tính lại."
+    },
+    {
+     "id": "t7-q18",
+     "q": "Số nào điền vào chỗ ?: 10 − ? = 2",
+     "options": [
+      "8",
+      "7",
+      "9",
+      "6"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm số cần bớt đi từ 10 để còn 2.\nDấu hiệu nhận biết: phép trừ thiếu số bị bớt.\nCách nghĩ: mười gồm 2 và mấy? Phần bớt đi chính là phần kia.\nTự kiểm tra: thay số con tìm vào và tính lại."
+    },
+    {
+     "id": "t7-q19",
+     "q": "So sánh: 5 + 4 ? 10 − 1",
+     "options": [
+      ">",
+      "<",
+      "+",
+      "="
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? So sánh kết quả hai phép tính.\nDấu hiệu nhận biết: hai bên đều là phép tính.\nCách nghĩ: con tính bên trái, tính bên phải, rồi so sánh hai kết quả.\nTự kiểm tra: đọc lại câu so sánh thành lời."
+    },
+    {
+     "id": "t7-q20",
+     "q": "So sánh: 3 + 4 ? 9 − 1",
+     "options": [
+      ">",
+      "<",
+      "=",
+      "−"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? So sánh kết quả hai phép tính.\nDấu hiệu nhận biết: hai bên đều là phép tính.\nCách nghĩ: con tính bên trái, tính bên phải, rồi so sánh hai kết quả.\nTự kiểm tra: đọc lại câu so sánh thành lời."
+    },
+    {
+     "id": "t7-q21",
+     "q": "Có 3 con thỏ, thêm 4 con thỏ chạy đến, rồi 2 con chạy đi. Còn lại mấy con thỏ?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🐰",
+          "count": 3
+         }
+        ],
+        "caption": "Có 3 con"
+       },
+       {
+        "items": [
+         {
+          "icon": "🐰",
+          "count": 4
+         }
+        ],
+        "caption": "Chạy đến 4 con"
+       },
+       {
+        "items": [
+         {
+          "icon": "🐰",
+          "count": 2
+         }
+        ],
+        "caption": "Chạy đi 2 con"
+       },
+       {
+        "items": [
+         {
+          "icon": "🐰",
+          "count": "?"
+         }
+        ],
+        "caption": "Còn mấy con?"
+       }
+      ]
+     },
+     "options": [
+      "7",
+      "5",
+      "9",
+      "4"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm số thỏ còn lại sau hai lần thay đổi.\nDấu hiệu nhận biết: \"chạy đến\" -> thêm; \"chạy đi\" -> bớt.\nCách nghĩ: bước 1: tính số thỏ sau khi có thêm thỏ chạy đến. Bước 2: lấy số đó bớt đi số thỏ chạy đi.\nTự kiểm tra: tính lại từng bước, đúng thứ tự trong đề."
+    },
+    {
+     "id": "t7-q22",
+     "q": "Hà có 10 nhãn vở, Hà cho Mai 3 nhãn vở. Hà còn mấy nhãn vở?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "🏷️",
+          "count": 10
+         }
+        ],
+        "caption": "Hà có 10 nhãn"
+       },
+       {
+        "who": "👧",
+        "to": "👩",
+        "items": [
+         {
+          "icon": "🏷️",
+          "count": 3
+         }
+        ],
+        "caption": "Cho Mai 3 nhãn"
+       },
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "🏷️",
+          "count": "?"
+         }
+        ],
+        "caption": "Hà còn mấy nhãn?"
+       }
+      ]
+     },
+     "options": [
+      "13",
+      "6",
+      "8",
+      "7"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm số nhãn vở Hà còn lại.\nDấu hiệu nhận biết: chữ \"cho\" và \"còn\" -> làm phép trừ.\nCách nghĩ: lúc đầu Hà có mấy nhãn? Hà cho đi mấy nhãn? Con viết phép trừ rồi tính.\nTự kiểm tra: cộng số còn lại với số đã cho, phải bằng số lúc đầu."
+    },
+    {
+     "id": "t7-q23",
+     "q": "Lớp có 5 bạn trực nhật, thêm 3 bạn đến giúp. Có tất cả mấy bạn?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🧒",
+          "count": 5
+         }
+        ],
+        "caption": "Có 5 bạn"
+       },
+       {
+        "items": [
+         {
+          "icon": "🧒",
+          "count": 3
+         }
+        ],
+        "caption": "Thêm 3 bạn"
+       },
+       {
+        "items": [
+         {
+          "icon": "🧒",
+          "count": "?"
+         }
+        ],
+        "caption": "Tất cả mấy bạn?"
+       }
+      ]
+     },
+     "options": [
+      "8",
+      "2",
+      "7",
+      "9"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm số bạn có tất cả.\nDấu hiệu nhận biết: chữ \"thêm\", \"tất cả\" -> làm phép cộng.\nCách nghĩ: lúc đầu có mấy bạn? Thêm mấy bạn? Con viết phép cộng và tính.\nTự kiểm tra: đếm tất cả các bạn trong hình."
+    },
+    {
+     "id": "t7-q24",
+     "q": "Tranh: trong giỏ có 9 quả trứng, mẹ lấy ra 4 quả. Phép tính nào phù hợp?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "🧺",
+        "items": [
+         {
+          "icon": "🥚",
+          "count": 9
+         }
+        ],
+        "caption": "Có 9 quả"
+       },
+       {
+        "who": "👩",
+        "items": [
+         {
+          "icon": "🥚",
+          "count": 4
+         }
+        ],
+        "caption": "Mẹ lấy ra 4 quả"
+       }
+      ]
+     },
+     "options": [
+      "9 − 3 = 6",
+      "4 + 5 = 9",
+      "9 − 4 = 5",
+      "9 − 5 = 4"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn phép tính đúng với tranh.\nDấu hiệu nhận biết: chữ \"lấy ra\" -> số trứng trong giỏ ít đi.\nCách nghĩ: số trứng ít đi thì làm phép gì? Số viết đầu là số trứng lúc đầu, số viết sau là số trứng lấy ra.\nTự kiểm tra: kiểm tra thứ tự các số trong phép tính có khớp với câu chuyện không."
+    },
+    {
+     "id": "t7-q25",
+     "q": "Phép tính nào có kết quả lớn nhất?",
+     "options": [
+      "6 + 3",
+      "10 − 2",
+      "4 + 3",
+      "9 − 1 − 1"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm phép tính có kết quả lớn nhất.\nDấu hiệu nhận biết: phải tính hết rồi so sánh.\nCách nghĩ: con tính kết quả từng phép, viết ra giấy, rồi tìm số lớn nhất.\nTự kiểm tra: so sánh lại các kết quả theo thứ tự đếm xuôi."
+    },
+    {
+     "id": "t7-q26",
+     "q": "Số nào điền vào chỗ ?: 3 + ? = 3",
+     "options": [
+      "3",
+      "1",
+      "0",
+      "6"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số cộng với 3 vẫn được 3.\nDấu hiệu nhận biết: kết quả bằng đúng số đầu.\nCách nghĩ: thêm vào bao nhiêu mà số lượng vẫn y như cũ?\nTự kiểm tra: thay số con tìm vào và tính lại."
+    },
+    {
+     "id": "t7-q27",
+     "q": "Kết quả của 2 + 8 và 8 + 2 thế nào?",
+     "options": [
+      "2 + 8 lớn hơn",
+      "Bằng nhau",
+      "8 + 2 lớn hơn",
+      "Không so sánh được"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? So sánh hai phép cộng có cùng hai số nhưng đổi chỗ.\nDấu hiệu nhận biết: hai số giống nhau, chỉ khác thứ tự.\nCách nghĩ: con tính cả hai phép rồi so sánh. Nhớ lại tính chất khi đổi chỗ hai số trong phép cộng.\nTự kiểm tra: thử với ví dụ khác: 1 + 4 và 4 + 1."
+    },
+    {
+     "id": "t7-q28",
+     "q": "5 + 5 = ?",
+     "options": [
+      "9",
+      "8",
+      "7",
+      "10"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 5 + 5.\nDấu hiệu nhận biết: dấu + -> thêm vào.\nCách nghĩ: nhớ bảng cộng; nếu chưa thuộc, bắt đầu từ số lớn hơn và đếm thêm.\nTự kiểm tra: lấy kết quả trừ đi một số, phải ra số kia."
+    },
+    {
+     "id": "t7-q29",
+     "q": "7 − 4 = ?",
+     "options": [
+      "4",
+      "2",
+      "3",
+      "5"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 7 − 4.\nDấu hiệu nhận biết: dấu − -> bớt đi.\nCách nghĩ: nhớ bảng trừ; hoặc nghĩ \"số đầu gồm số sau và mấy?\".\nTự kiểm tra: lấy kết quả cộng với số bị bớt, phải ra số đầu."
+    },
+    {
+     "id": "t7-q30",
+     "q": "1 + 9 = ?",
+     "options": [
+      "10",
+      "9",
+      "8",
+      "7"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính 1 + 9.\nDấu hiệu nhận biết: dấu + -> thêm vào.\nCách nghĩ: nhớ bảng cộng; nếu chưa thuộc, bắt đầu từ số lớn hơn và đếm thêm.\nTự kiểm tra: lấy kết quả trừ đi một số, phải ra số kia."
+    },
+    {
+     "id": "t7-q31",
+     "q": "10 − 6 = ?",
+     "options": [
+      "5",
+      "3",
+      "6",
+      "4"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 10 − 6.\nDấu hiệu nhận biết: dấu − -> bớt đi.\nCách nghĩ: nhớ bảng trừ; hoặc nghĩ \"số đầu gồm số sau và mấy?\".\nTự kiểm tra: lấy kết quả cộng với số bị bớt, phải ra số đầu."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "title": "Bài 14–16. Khối lập phương, khối hộp chữ nhật. Vị trí, định hướng trong không gian",
+   "theory": {
+    "intro": "Chủ đề 4 \"Làm quen với một số hình khối\": con nhận biết khối lập phương, khối hộp chữ nhật (Bài 14), học các vị trí trên – dưới, phải – trái, trước – sau, ở giữa (Bài 15) và luyện tập chung (Bài 16).",
+    "sections": [
+     {
+      "heading": "1. Khối lập phương",
+      "content": "Khối lập phương có 6 mặt đều là hình vuông bằng nhau.\nĐồ vật có dạng khối lập phương: con xúc xắc, khối ru-bích, hộp quà hình vuông, viên đá lạnh.",
+      "figure": {
+       "type": "story",
+       "scenes": [
+        {
+         "items": [
+          {
+           "icon": "🎲",
+           "count": 2
+          },
+          {
+           "icon": "🧊",
+           "count": 2
+          }
+         ],
+         "caption": "Xúc xắc, viên đá lạnh"
+        }
+       ]
+      }
+     },
+     {
+      "heading": "2. Khối hộp chữ nhật",
+      "content": "Khối hộp chữ nhật có 6 mặt, các mặt là hình chữ nhật (có thể có hai mặt là hình vuông).\nĐồ vật có dạng khối hộp chữ nhật: hộp bánh, hộp sữa, hộp bút, viên gạch, cái tủ, quyển sách."
+     },
+     {
+      "heading": "3. Phân biệt hai khối",
+      "content": "Khối lập phương: mọi mặt đều là hình vuông, nhìn mặt nào cũng giống nhau.\nKhối hộp chữ nhật: có mặt dài, mặt ngắn khác nhau.\nMuốn phân biệt, con nhìn các mặt của khối: mặt nào cũng vuông và bằng nhau thì là khối lập phương."
+     },
+     {
+      "heading": "4. Trên – dưới, trước – sau, ở giữa",
+      "content": "Quả bóng ở trên bàn, con mèo ở dưới gầm bàn.\nXếp hàng: bạn đứng trước con là bạn con nhìn thấy lưng; bạn đứng sau con ở phía lưng con.\nBạn đứng giữa hai bạn khác là bạn ở chính giữa hai bạn đó.",
+      "examples": [
+       "Hàng có Lan, Mai, Hoa đứng liền nhau: Mai đứng giữa Lan và Hoa."
+      ]
+     },
+     {
+      "heading": "5. Bên phải – bên trái",
+      "content": "Con giơ tay cầm thìa ăn cơm (với đa số các bạn là tay phải). Phía tay đó là bên phải, phía tay kia là bên trái.\nKhi đọc hàng đồ vật trong sách, ta thường đọc từ trái sang phải.\nChú ý: bên phải, bên trái tính theo người đang nhìn."
+     }
+    ],
+    "memorize": [
+     "Khối lập phương: 6 mặt đều là hình vuông bằng nhau (xúc xắc, ru-bích).",
+     "Khối hộp chữ nhật: có mặt dài, mặt ngắn (hộp bánh, hộp sữa, viên gạch).",
+     "Vị trí: trên – dưới, trước – sau, bên phải – bên trái, ở giữa.",
+     "Ở giữa: nằm giữa hai đồ vật hoặc hai người khác.",
+     "Đọc hàng từ trái sang phải."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t8-q1",
+     "q": "Con xúc xắc có dạng gì?",
+     "options": [
+      "Khối lập phương",
+      "Khối hộp chữ nhật",
+      "Hình vuông",
+      "Hình tròn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Con xúc xắc có dạng khối gì?\nDấu hiệu nhận biết: đồ vật có bề dày, cầm được trên tay -> là khối, không phải hình phẳng.\nCách nghĩ: con tưởng tượng các mặt của đồ vật: mặt nào cũng là hình vuông bằng nhau, hay có mặt dài, mặt ngắn khác nhau?\nTự kiểm tra: hình vuông, hình tròn là hình phẳng vẽ trên giấy – đồ vật trong đề là một khối."
+    },
+    {
+     "id": "t8-q2",
+     "q": "Hộp sữa tươi có dạng gì?",
+     "options": [
+      "Khối lập phương",
+      "Hình vuông",
+      "Khối hộp chữ nhật",
+      "Hình tròn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hộp sữa tươi có dạng khối gì?\nDấu hiệu nhận biết: đồ vật có bề dày, cầm được trên tay -> là khối, không phải hình phẳng.\nCách nghĩ: con tưởng tượng các mặt của đồ vật: mặt nào cũng là hình vuông bằng nhau, hay có mặt dài, mặt ngắn khác nhau?\nTự kiểm tra: hình vuông, hình tròn là hình phẳng vẽ trên giấy – đồ vật trong đề là một khối."
+    },
+    {
+     "id": "t8-q3",
+     "q": "Khối ru-bích có dạng gì?",
+     "options": [
+      "Khối hộp chữ nhật",
+      "Khối lập phương",
+      "Hình vuông",
+      "Hình tròn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Khối ru-bích có dạng khối gì?\nDấu hiệu nhận biết: đồ vật có bề dày, cầm được trên tay -> là khối, không phải hình phẳng.\nCách nghĩ: con tưởng tượng các mặt của đồ vật: mặt nào cũng là hình vuông bằng nhau, hay có mặt dài, mặt ngắn khác nhau?\nTự kiểm tra: hình vuông, hình tròn là hình phẳng vẽ trên giấy – đồ vật trong đề là một khối."
+    },
+    {
+     "id": "t8-q4",
+     "q": "Viên gạch xây nhà có dạng gì?",
+     "options": [
+      "Khối lập phương",
+      "Hình vuông",
+      "Hình tròn",
+      "Khối hộp chữ nhật"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Viên gạch xây nhà có dạng khối gì?\nDấu hiệu nhận biết: đồ vật có bề dày, cầm được trên tay -> là khối, không phải hình phẳng.\nCách nghĩ: con tưởng tượng các mặt của đồ vật: mặt nào cũng là hình vuông bằng nhau, hay có mặt dài, mặt ngắn khác nhau?\nTự kiểm tra: hình vuông, hình tròn là hình phẳng vẽ trên giấy – đồ vật trong đề là một khối."
+    },
+    {
+     "id": "t8-q5",
+     "q": "Hộp bút của con có dạng gì?",
+     "options": [
+      "Khối lập phương",
+      "Hình vuông",
+      "Khối hộp chữ nhật",
+      "Hình tròn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hộp bút của con có dạng khối gì?\nDấu hiệu nhận biết: đồ vật có bề dày, cầm được trên tay -> là khối, không phải hình phẳng.\nCách nghĩ: con tưởng tượng các mặt của đồ vật: mặt nào cũng là hình vuông bằng nhau, hay có mặt dài, mặt ngắn khác nhau?\nTự kiểm tra: hình vuông, hình tròn là hình phẳng vẽ trên giấy – đồ vật trong đề là một khối."
+    },
+    {
+     "id": "t8-q6",
+     "q": "Viên đá lạnh hình vuông đều các mặt có dạng gì?",
+     "options": [
+      "Khối lập phương",
+      "Khối hộp chữ nhật",
+      "Hình vuông",
+      "Hình tròn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Viên đá lạnh hình vuông đều các mặt có dạng khối gì?\nDấu hiệu nhận biết: đồ vật có bề dày, cầm được trên tay -> là khối, không phải hình phẳng.\nCách nghĩ: con tưởng tượng các mặt của đồ vật: mặt nào cũng là hình vuông bằng nhau, hay có mặt dài, mặt ngắn khác nhau?\nTự kiểm tra: hình vuông, hình tròn là hình phẳng vẽ trên giấy – đồ vật trong đề là một khối."
+    },
+    {
+     "id": "t8-q7",
+     "q": "Cái tủ quần áo có dạng gì?",
+     "options": [
+      "Khối lập phương",
+      "Hình vuông",
+      "Hình tròn",
+      "Khối hộp chữ nhật"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cái tủ quần áo có dạng khối gì?\nDấu hiệu nhận biết: đồ vật có bề dày, cầm được trên tay -> là khối, không phải hình phẳng.\nCách nghĩ: con tưởng tượng các mặt của đồ vật: mặt nào cũng là hình vuông bằng nhau, hay có mặt dài, mặt ngắn khác nhau?\nTự kiểm tra: hình vuông, hình tròn là hình phẳng vẽ trên giấy – đồ vật trong đề là một khối."
+    },
+    {
+     "id": "t8-q8",
+     "q": "Khối lập phương có mấy mặt?",
+     "options": [
+      "4",
+      "6",
+      "5",
+      "8"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đếm số mặt của khối lập phương.\nDấu hiệu nhận biết: mặt là các phần phẳng bao quanh khối.\nCách nghĩ: con cầm con xúc xắc: đếm mặt trên, mặt dưới, rồi xoay để đếm các mặt xung quanh.\nTự kiểm tra: đếm số chấm trên xúc xắc: mỗi mặt có số chấm khác nhau, mặt nhiều chấm nhất cho con biết có mấy mặt."
+    },
+    {
+     "id": "t8-q9",
+     "q": "Các mặt của khối lập phương là hình gì?",
+     "options": [
+      "Hình tròn",
+      "Hình vuông",
+      "Hình tam giác",
+      "Hình chữ nhật dài"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Gọi tên hình của mỗi mặt khối lập phương.\nDấu hiệu nhận biết: nhìn một mặt của con xúc xắc.\nCách nghĩ: mặt đó có mấy cạnh? Các cạnh dài bằng nhau hay có cạnh dài, cạnh ngắn?\nTự kiểm tra: nhớ lại đặc điểm các hình phẳng đã học."
+    },
+    {
+     "id": "t8-q10",
+     "q": "Hình ghép từ các khối lập phương nhỏ như trong tranh. Có mấy khối lập phương nhỏ?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🧊",
+          "count": 5
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "4",
+      "6",
+      "3",
+      "5"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đếm số khối lập phương nhỏ.\nDấu hiệu nhận biết: mỗi viên trong tranh là một khối.\nCách nghĩ: chỉ tay vào từng khối, đếm lần lượt, không bỏ sót, không đếm hai lần.\nTự kiểm tra: đếm lại một lần nữa từ phía bên kia."
+    },
+    {
+     "id": "t8-q11",
+     "q": "Có 3 khối lập phương và 4 khối hộp chữ nhật. Có tất cả mấy khối?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🎲",
+          "count": 3
+         }
+        ],
+        "caption": "Khối lập phương"
+       },
+       {
+        "items": [
+         {
+          "icon": "📦",
+          "count": 4
+         }
+        ],
+        "caption": "Khối hộp chữ nhật"
+       }
+      ]
+     },
+     "options": [
+      "7",
+      "6",
+      "8",
+      "1"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm tất cả các khối.\nDấu hiệu nhận biết: chữ \"tất cả\" -> gộp lại.\nCách nghĩ: con lấy số khối lập phương cộng với số khối hộp chữ nhật.\nTự kiểm tra: đếm lại các khối trong tranh."
+    },
+    {
+     "id": "t8-q12",
+     "q": "Ba bạn Lan, Mai, Hoa đứng thành hàng từ trái sang phải. Bạn nào đứng ở giữa?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👧",
+        "caption": "Lan"
+       },
+       {
+        "who": "👩",
+        "caption": "Mai"
+       },
+       {
+        "who": "🧒",
+        "caption": "Hoa"
+       }
+      ]
+     },
+     "options": [
+      "Lan",
+      "Hoa",
+      "Mai",
+      "Không có bạn nào"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm bạn đứng giữa hai bạn kia.\nDấu hiệu nhận biết: ba bạn đứng thành hàng ngang, đọc từ trái sang phải.\nCách nghĩ: con chỉ tay vào từng bạn theo thứ tự từ trái sang phải trong tranh, rồi xem bạn được hỏi đứng ở chỗ nào.\nTự kiểm tra: đọc lại câu trả lời và chỉ vào tranh để kiểm tra."
+    },
+    {
+     "id": "t8-q13",
+     "q": "Ba bạn Lan, Mai, Hoa đứng thành hàng từ trái sang phải. Bạn nào đứng bên trái Mai?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👧",
+        "caption": "Lan"
+       },
+       {
+        "who": "👩",
+        "caption": "Mai"
+       },
+       {
+        "who": "🧒",
+        "caption": "Hoa"
+       }
+      ]
+     },
+     "options": [
+      "Lan",
+      "Hoa",
+      "Mai",
+      "Không có bạn nào"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm bạn đứng ngay bên trái bạn Mai.\nDấu hiệu nhận biết: ba bạn đứng thành hàng ngang, đọc từ trái sang phải.\nCách nghĩ: con chỉ tay vào từng bạn theo thứ tự từ trái sang phải trong tranh, rồi xem bạn được hỏi đứng ở chỗ nào.\nTự kiểm tra: đọc lại câu trả lời và chỉ vào tranh để kiểm tra."
+    },
+    {
+     "id": "t8-q14",
+     "q": "Ba bạn Lan, Mai, Hoa đứng thành hàng từ trái sang phải. Bạn Hoa đứng ở đâu so với bạn Mai?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👧",
+        "caption": "Lan"
+       },
+       {
+        "who": "👩",
+        "caption": "Mai"
+       },
+       {
+        "who": "🧒",
+        "caption": "Hoa"
+       }
+      ]
+     },
+     "options": [
+      "Bên trái Mai",
+      "Phía trên Mai",
+      "Bên phải Mai",
+      "Phía dưới Mai"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hoa đứng ở phía nào của Mai.\nDấu hiệu nhận biết: ba bạn đứng thành hàng ngang, đọc từ trái sang phải.\nCách nghĩ: con chỉ tay vào từng bạn theo thứ tự từ trái sang phải trong tranh, rồi xem bạn được hỏi đứng ở chỗ nào.\nTự kiểm tra: đọc lại câu trả lời và chỉ vào tranh để kiểm tra."
+    },
+    {
+     "id": "t8-q15",
+     "q": "Quả bóng nằm dưới gầm bàn. Vậy cái bàn ở đâu so với quả bóng?",
+     "options": [
+      "Ở dưới quả bóng",
+      "Ở trên quả bóng",
+      "Ở bên trái quả bóng",
+      "Ở trong quả bóng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đổi cách nói vị trí: từ quả bóng sang cái bàn.\nDấu hiệu nhận biết: cặp từ ngược nhau: trên – dưới.\nCách nghĩ: nếu quả bóng thấp hơn, nằm dưới cái bàn, thì cái bàn cao hơn hay thấp hơn quả bóng?\nTự kiểm tra: tưởng tượng con đặt một quả bóng dưới gầm bàn ở nhà."
+    },
+    {
+     "id": "t8-q16",
+     "q": "Con mèo nằm ngủ trên nóc tủ. Con mèo ở vị trí nào so với cái tủ?",
+     "options": [
+      "Ở dưới",
+      "Ở giữa",
+      "Ở phía sau",
+      "Ở trên"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm vị trí của con mèo so với cái tủ.\nDấu hiệu nhận biết: chữ \"nóc tủ\" là phần cao nhất của tủ.\nCách nghĩ: nóc tủ là chỗ cao nhất. Con mèo nằm cao hơn hay thấp hơn cái tủ?\nTự kiểm tra: đọc lại câu: \"Con mèo ở ... cái tủ\" xem có hợp lí không."
+    },
+    {
+     "id": "t8-q17",
+     "q": "Các bạn xếp hàng: Nam đứng ngay sau Bình. Vậy Bình đứng ở đâu so với Nam?",
+     "options": [
+      "Ngay sau Nam",
+      "Bên trái Nam",
+      "Ngay trước Nam",
+      "Ở dưới Nam"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đổi cách nói vị trí: từ Nam sang Bình.\nDấu hiệu nhận biết: cặp từ ngược nhau: trước – sau.\nCách nghĩ: Nam đứng sau Bình thì Nam nhìn thấy lưng Bình. Vậy Bình ở phía trước hay phía sau Nam?\nTự kiểm tra: thử đứng xếp hàng với người nhà để kiểm tra."
+    },
+    {
+     "id": "t8-q18",
+     "q": "Trong hàng có 5 bạn. Bạn đứng ở giữa là bạn thứ mấy (đếm từ đầu hàng)?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🧒",
+          "count": 5
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm bạn đứng chính giữa hàng năm bạn.\nDấu hiệu nhận biết: chữ \"ở giữa\" -> số bạn đứng trước bằng số bạn đứng sau.\nCách nghĩ: con vẽ năm chấm thành hàng, gạch bớt dần một chấm ở mỗi đầu cho đến khi còn một chấm. Chấm đó là chấm thứ mấy?\nTự kiểm tra: đếm số bạn ở hai bên bạn con chọn, hai bên phải bằng nhau."
+    },
+    {
+     "id": "t8-q19",
+     "q": "Bông hoa ở trong lọ, lọ hoa đặt trên bàn. Lọ hoa ở đâu so với cái bàn?",
+     "options": [
+      "Ở dưới bàn",
+      "Ở trong bàn",
+      "Ở sau bàn",
+      "Ở trên bàn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm vị trí của lọ hoa so với cái bàn.\nDấu hiệu nhận biết: đọc kĩ vế câu nói về lọ hoa.\nCách nghĩ: đề có hai ý: bông hoa ở đâu, lọ hoa ở đâu. Con chỉ dùng ý nói về lọ hoa.\nTự kiểm tra: đừng nhầm với vị trí của bông hoa."
+    },
+    {
+     "id": "t8-q20",
+     "q": "Đi học, con đi từ nhà qua cổng trường rồi vào lớp. Cổng trường ở đâu trên đường đi?",
+     "options": [
+      "Ở trước nhà",
+      "Ở giữa nhà và lớp học",
+      "Ở sau lớp học",
+      "Ở trên lớp học"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Xác định vị trí cổng trường trên đường đi.\nDấu hiệu nhận biết: thứ tự: nhà -> cổng trường -> lớp học.\nCách nghĩ: cổng trường nằm sau nhà và trước lớp học trên đường đi. Vị trí nằm giữa hai chỗ khác gọi là gì?\nTự kiểm tra: vẽ đường đi bằng ba chấm để kiểm tra."
+    },
+    {
+     "id": "t8-q21",
+     "q": "Bạn Minh ngồi bàn đầu, bạn Hùng ngồi bàn thứ hai ngay phía sau. Ai ngồi phía trước?",
+     "options": [
+      "Hùng",
+      "Minh",
+      "Cả hai ngồi cạnh nhau",
+      "Không biết được"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm bạn ngồi phía trước.\nDấu hiệu nhận biết: chữ \"bàn đầu\", \"ngay phía sau\".\nCách nghĩ: bàn đầu là bàn gần bảng nhất. Bạn ngồi bàn đầu ở trước hay sau bạn ngồi bàn thứ hai?\nTự kiểm tra: tưởng tượng lớp học của con."
+    },
+    {
+     "id": "t8-q22",
+     "q": "Ngăn trên của giá sách có 4 quyển sách, ngăn dưới có 3 quyển. Ngăn nào nhiều sách hơn?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "📘",
+          "count": 4
+         }
+        ],
+        "caption": "Ngăn trên"
+       },
+       {
+        "items": [
+         {
+          "icon": "📕",
+          "count": 3
+         }
+        ],
+        "caption": "Ngăn dưới"
+       }
+      ]
+     },
+     "options": [
+      "Ngăn dưới",
+      "Hai ngăn bằng nhau",
+      "Ngăn giữa",
+      "Ngăn trên"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? So sánh số sách ở hai ngăn.\nDấu hiệu nhận biết: chữ \"nhiều ... hơn\" -> so sánh hai số.\nCách nghĩ: ngăn trên có mấy quyển, ngăn dưới có mấy quyển? Số nào lớn hơn?\nTự kiểm tra: đếm sách trong tranh."
+    },
+    {
+     "id": "t8-q23",
+     "q": "Đồ vật nào có dạng khối lập phương?",
+     "options": [
+      "Con xúc xắc",
+      "Quả bóng",
+      "Hộp sữa tươi",
+      "Quyển sách"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm đồ vật có các mặt đều là hình vuông bằng nhau.\nDấu hiệu nhận biết: khối lập phương: mọi mặt đều vuông và bằng nhau.\nCách nghĩ: con nghĩ về từng đồ vật: có mặt phẳng không? Các mặt có bằng nhau không?\nTự kiểm tra: đồ vật tròn lăn được thì không có mặt vuông."
+    },
+    {
+     "id": "t8-q24",
+     "q": "Đồ vật nào có dạng khối hộp chữ nhật?",
+     "options": [
+      "Con xúc xắc",
+      "Quả cam",
+      "Hộp bánh",
+      "Khối ru-bích"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm đồ vật có mặt dài, mặt ngắn.\nDấu hiệu nhận biết: khối hộp chữ nhật có các mặt không đều nhau.\nCách nghĩ: con nghĩ về từng đồ vật: các mặt có bằng nhau không? Đồ vật nào có mặt dài, mặt ngắn?\nTự kiểm tra: loại đồ vật có dạng tròn."
+    },
+    {
+     "id": "t8-q25",
+     "q": "Ba bạn Lan, Mai, Hoa đứng thành hàng từ trái sang phải. Bạn nào đứng ở đầu bên phải của hàng?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👧",
+        "caption": "Lan"
+       },
+       {
+        "who": "👩",
+        "caption": "Mai"
+       },
+       {
+        "who": "🧒",
+        "caption": "Hoa"
+       }
+      ]
+     },
+     "options": [
+      "Hoa",
+      "Lan",
+      "Mai",
+      "Không có bạn nào"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm bạn đứng cuối hàng, phía bên phải.\nDấu hiệu nhận biết: ba bạn đứng thành hàng ngang, đọc từ trái sang phải.\nCách nghĩ: con chỉ tay vào từng bạn theo thứ tự từ trái sang phải trong tranh, rồi xem bạn được hỏi đứng ở chỗ nào.\nTự kiểm tra: đọc lại câu trả lời và chỉ vào tranh để kiểm tra."
+    },
+    {
+     "id": "t8-q26",
+     "q": "Chiếc đèn treo trên trần nhà, cái bàn đặt dưới đèn. Cái gì ở cao hơn?",
+     "options": [
+      "Cái bàn",
+      "Cao bằng nhau",
+      "Chiếc đèn",
+      "Không biết được"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm đồ vật ở vị trí cao hơn.\nDấu hiệu nhận biết: chữ \"trên\", \"dưới\".\nCách nghĩ: đồ vật ở trên thì cao hơn hay thấp hơn đồ vật ở dưới?\nTự kiểm tra: nhìn lên trần nhà và xuống sàn nhà để so sánh."
+    },
+    {
+     "id": "t8-q27",
+     "q": "Khối nào có thể có tất cả các mặt bằng nhau?",
+     "options": [
+      "Khối hộp chữ nhật dài",
+      "Khối lập phương",
+      "Hình tam giác",
+      "Hình tròn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm khối có các mặt giống hệt nhau.\nDấu hiệu nhận biết: chữ \"khối\" và \"các mặt bằng nhau\".\nCách nghĩ: nghĩ về con xúc xắc và hộp sữa: khối nào nhìn mặt nào cũng giống nhau?\nTự kiểm tra: hình tam giác, hình tròn là hình phẳng, không phải khối."
+    },
+    {
+     "id": "t8-q28",
+     "q": "Có 8 khối gỗ, bé dùng 6 khối xếp thành cái tháp. Còn lại mấy khối gỗ?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "🧱",
+          "count": 8
+         }
+        ],
+        "caption": "Có 8 khối"
+       },
+       {
+        "items": [
+         {
+          "icon": "🧱",
+          "count": 6
+         }
+        ],
+        "caption": "Xếp tháp 6 khối"
+       },
+       {
+        "items": [
+         {
+          "icon": "🧱",
+          "count": "?"
+         }
+        ],
+        "caption": "Còn lại mấy khối?"
+       }
+      ]
+     },
+     "options": [
+      "3",
+      "1",
+      "14",
+      "2"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm số khối gỗ còn lại.\nDấu hiệu nhận biết: chữ \"dùng\", \"còn lại\" -> làm phép trừ.\nCách nghĩ: lấy số khối gỗ lúc đầu bớt đi số khối đã dùng.\nTự kiểm tra: cộng số khối còn lại với số khối đã dùng, phải bằng số lúc đầu."
+    },
+    {
+     "id": "t8-q29",
+     "q": "Con chó nằm trước cửa nhà, con mèo nằm sau nhà. Con vật nào ở gần cửa nhà hơn?",
+     "options": [
+      "Con mèo",
+      "Gần bằng nhau",
+      "Con chó",
+      "Không biết được"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm con vật ở chỗ cửa nhà.\nDấu hiệu nhận biết: chữ \"trước cửa nhà\" và \"sau nhà\".\nCách nghĩ: cửa nhà ở phía trước hay phía sau ngôi nhà? Con vật nằm cùng phía đó là con nào?\nTự kiểm tra: đọc lại từng ý của đề."
+    },
+    {
+     "id": "t8-q30",
+     "q": "Trên bàn có 2 hộp bánh (khối hộp chữ nhật) và 3 con xúc xắc. Có mấy đồ vật dạng khối lập phương?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "📦",
+          "count": 2
+         },
+         {
+          "icon": "🎲",
+          "count": 3
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "3",
+      "2",
+      "5",
+      "1"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm đồ vật có dạng khối lập phương.\nDấu hiệu nhận biết: khối lập phương: mọi mặt đều là hình vuông bằng nhau.\nCách nghĩ: trong hai loại đồ vật, loại nào có dạng khối lập phương? Đếm số đồ vật loại đó.\nTự kiểm tra: đừng gộp cả hai loại lại."
+    }
+   ]
+  },
+  {
+   "id": "t9",
+   "title": "Bài 17–20. Ôn tập học kì 1",
+   "theory": {
+    "intro": "Chủ đề 5 \"Ôn tập học kì 1\": ôn các số trong phạm vi 10 (Bài 17), phép cộng, phép trừ trong phạm vi 10 (Bài 18), hình học (Bài 19) và ôn tập chung (Bài 20).",
+    "sections": [
+     {
+      "heading": "1. Các số trong phạm vi 10",
+      "content": "Đếm, đọc, viết các số từ 0 đến 10.\nSo sánh số bằng dấu >, <, =. Xếp các số từ bé đến lớn, từ lớn đến bé.\nTách – gộp số: 7 gồm 3 và 4.",
+      "examples": [
+       "Xếp 6, 4, 8, 7 từ bé đến lớn: 4, 6, 7, 8."
+      ]
+     },
+     {
+      "heading": "2. Phép cộng, phép trừ trong phạm vi 10",
+      "content": "Thuộc bảng cộng, bảng trừ trong phạm vi 10.\nCộng hoặc trừ với 0: kết quả bằng chính số đó. Một số trừ chính nó bằng 0.\nTính có hai dấu: làm từ trái sang phải.",
+      "examples": [
+       "4 + 5 = 9; 9 − 5 = 4; 9 − 4 = 5."
+      ]
+     },
+     {
+      "heading": "3. Bài toán bằng tranh",
+      "content": "Đọc kĩ đề (hoặc nhìn tranh) để chọn phép tính:\nThêm, gộp, tất cả -> cộng. Bớt, cho đi, còn lại -> trừ.",
+      "examples": [
+       "Có 8 con cá, câu được thêm 2 con: 8 + 2 = 10 con."
+      ]
+     },
+     {
+      "heading": "4. Hình học và vị trí",
+      "content": "Hình phẳng: hình vuông, hình tròn, hình tam giác, hình chữ nhật.\nHình khối: khối lập phương, khối hộp chữ nhật.\nVị trí: trên – dưới, trước – sau, phải – trái, ở giữa."
+     }
+    ],
+    "memorize": [
+     "Đếm xuôi 0 -> 10, đếm ngược 10 -> 0.",
+     "Dấu > lớn hơn, dấu < bé hơn, dấu = bằng.",
+     "Thêm, gộp -> cộng; bớt, còn lại -> trừ.",
+     "Số cộng/trừ với 0 bằng chính nó; số trừ chính nó bằng 0.",
+     "Hình vuông 4 cạnh bằng nhau; hình tam giác 3 cạnh; hình tròn không có cạnh thẳng.",
+     "Khối lập phương: 6 mặt vuông bằng nhau; khối hộp chữ nhật: có mặt dài, mặt ngắn."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t9-q1",
+     "q": "Số \"bảy\" viết là:",
+     "options": [
+      "7",
+      "1",
+      "9",
+      "6"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Viết chữ số của số \"bảy\".\nDấu hiệu nhận biết: đề cho cách đọc, hỏi chữ số.\nCách nghĩ: con đếm xuôi từ đầu, vừa đếm vừa xoè ngón tay, đến tiếng \"bảy\" thì dừng và đếm số ngón đang xoè.\nTự kiểm tra: cẩn thận: chữ số này dễ nhầm với số một khi viết vội."
+    },
+    {
+     "id": "t9-q2",
+     "q": "Số còn thiếu: 6, 7, ?, 9, 10",
+     "options": [
+      "5",
+      "11",
+      "8",
+      "7"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số còn thiếu trong dãy đếm xuôi.\nDấu hiệu nhận biết: các số tăng dần từng 1.\nCách nghĩ: đếm tiếp sau 7 là số nào? Số đó phải đứng ngay trước 9.\nTự kiểm tra: đọc lại cả dãy, phải liền mạch."
+    },
+    {
+     "id": "t9-q3",
+     "q": "Xếp các số 6, 4, 8, 7 theo thứ tự từ bé đến lớn:",
+     "options": [
+      "8, 7, 6, 4",
+      "4, 6, 7, 8",
+      "4, 7, 6, 8",
+      "6, 4, 7, 8"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Sắp xếp bốn số từ bé đến lớn.\nDấu hiệu nhận biết: chữ \"từ bé đến lớn\".\nCách nghĩ: tìm số bé nhất viết trước, gạch nó đi, rồi tìm số bé nhất trong các số còn lại.\nTự kiểm tra: trong dãy đã xếp, số sau phải lớn hơn số trước."
+    },
+    {
+     "id": "t9-q4",
+     "q": "Số lớn nhất có một chữ số là:",
+     "options": [
+      "10",
+      "8",
+      "1",
+      "9"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm số lớn nhất mà chỉ viết bằng một chữ số.\nDấu hiệu nhận biết: hai điều kiện: có một chữ số, lớn nhất.\nCách nghĩ: con liệt kê các số có một chữ số theo thứ tự đếm xuôi. Số đứng cuối là số nào?\nTự kiểm tra: số 10 có mấy chữ số? Nó có thỏa mãn đề không?"
+    },
+    {
+     "id": "t9-q5",
+     "q": "Số nào lớn hơn 7 nhưng bé hơn 9?",
+     "options": [
+      "6",
+      "10",
+      "8",
+      "7"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số nằm giữa 7 và 9.\nDấu hiệu nhận biết: hai điều kiện: lớn hơn 7, bé hơn 9.\nCách nghĩ: đếm xuôi: bảy, ..., chín. Số nằm giữa là số nào?\nTự kiểm tra: so sánh số con chọn với 7 và với 9, phải đúng cả hai."
+    },
+    {
+     "id": "t9-q6",
+     "q": "10 gồm 6 và mấy?",
+     "options": [
+      "4",
+      "3",
+      "5",
+      "16"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tách 10 thành hai phần, một phần là 6.\nDấu hiệu nhận biết: chữ \"gồm ... và mấy\".\nCách nghĩ: xoè hai bàn tay, gập 6 ngón. Đếm số ngón còn xoè.\nTự kiểm tra: gộp số con tìm với 6, phải được 10."
+    },
+    {
+     "id": "t9-q7",
+     "q": "5 ? 9",
+     "options": [
+      ">",
+      "=",
+      "+",
+      "<"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Điền dấu so sánh giữa 5 và 9.\nDấu hiệu nhận biết: so sánh hai số.\nCách nghĩ: khi đếm xuôi, con gặp 5 trước hay 9 trước? Số gặp sau lớn hơn. Miệng dấu quay về số lớn.\nTự kiểm tra: đọc thành lời câu so sánh."
+    },
+    {
+     "id": "t9-q8",
+     "q": "Có mấy cái kẹo?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🍬",
+          "count": 9
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "8",
+      "9",
+      "10",
+      "7"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đếm số kẹo trong hình.\nDấu hiệu nhận biết: câu hỏi \"có mấy\" -> đếm.\nCách nghĩ: chỉ tay vào từng cái kẹo, đếm lần lượt, mỗi cái đếm một lần.\nTự kiểm tra: đếm lại một lần nữa theo chiều ngược lại."
+    },
+    {
+     "id": "t9-q9",
+     "q": "2 + 7 = ?",
+     "options": [
+      "10",
+      "9",
+      "8",
+      "7"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính 2 + 7.\nDấu hiệu nhận biết: dấu + -> thêm vào.\nCách nghĩ: nhớ bảng cộng; hoặc bắt đầu từ số lớn rồi đếm thêm.\nTự kiểm tra: lấy kết quả trừ đi một số, phải ra số kia."
+    },
+    {
+     "id": "t9-q10",
+     "q": "8 − 3 = ?",
+     "options": [
+      "6",
+      "4",
+      "7",
+      "5"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 8 − 3.\nDấu hiệu nhận biết: dấu − -> bớt đi.\nCách nghĩ: nhớ bảng trừ; hoặc đếm lùi từ số đầu.\nTự kiểm tra: lấy kết quả cộng với số bị bớt, phải ra số đầu."
+    },
+    {
+     "id": "t9-q11",
+     "q": "5 + 3 = ?",
+     "options": [
+      "8",
+      "9",
+      "7",
+      "10"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính 5 + 3.\nDấu hiệu nhận biết: dấu + -> thêm vào.\nCách nghĩ: nhớ bảng cộng; hoặc bắt đầu từ số lớn rồi đếm thêm.\nTự kiểm tra: lấy kết quả trừ đi một số, phải ra số kia."
+    },
+    {
+     "id": "t9-q12",
+     "q": "10 − 8 = ?",
+     "options": [
+      "3",
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 10 − 8.\nDấu hiệu nhận biết: dấu − -> bớt đi.\nCách nghĩ: nhớ bảng trừ; hoặc đếm lùi từ số đầu.\nTự kiểm tra: lấy kết quả cộng với số bị bớt, phải ra số đầu."
+    },
+    {
+     "id": "t9-q13",
+     "q": "0 + 7 = ?",
+     "options": [
+      "7",
+      "8",
+      "6",
+      "9"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính 0 + 7.\nDấu hiệu nhận biết: dấu + -> thêm vào.\nCách nghĩ: nhớ bảng cộng; hoặc bắt đầu từ số lớn rồi đếm thêm.\nTự kiểm tra: lấy kết quả trừ đi một số, phải ra số kia."
+    },
+    {
+     "id": "t9-q14",
+     "q": "9 − 0 = ?",
+     "options": [
+      "10",
+      "8",
+      "9",
+      "7"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 9 − 0.\nDấu hiệu nhận biết: dấu − -> bớt đi.\nCách nghĩ: nhớ bảng trừ; hoặc đếm lùi từ số đầu.\nTự kiểm tra: lấy kết quả cộng với số bị bớt, phải ra số đầu."
+    },
+    {
+     "id": "t9-q15",
+     "q": "6 + 4 = ?",
+     "options": [
+      "9",
+      "10",
+      "8",
+      "7"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính 6 + 4.\nDấu hiệu nhận biết: dấu + -> thêm vào.\nCách nghĩ: nhớ bảng cộng; hoặc bắt đầu từ số lớn rồi đếm thêm.\nTự kiểm tra: lấy kết quả trừ đi một số, phải ra số kia."
+    },
+    {
+     "id": "t9-q16",
+     "q": "7 − 5 = ?",
+     "options": [
+      "3",
+      "1",
+      "4",
+      "2"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính 7 − 5.\nDấu hiệu nhận biết: dấu − -> bớt đi.\nCách nghĩ: nhớ bảng trừ; hoặc đếm lùi từ số đầu.\nTự kiểm tra: lấy kết quả cộng với số bị bớt, phải ra số đầu."
+    },
+    {
+     "id": "t9-q17",
+     "q": "6 + 2 − 5 = ?",
+     "options": [
+      "2",
+      "4",
+      "3",
+      "8"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính 6 + 2 − 5.\nDấu hiệu nhận biết: có hai dấu phép tính.\nCách nghĩ: tính từ trái sang phải: làm phép cộng trước, được bao nhiêu thì trừ tiếp.\nTự kiểm tra: tính lại từng bước."
+    },
+    {
+     "id": "t9-q18",
+     "q": "So sánh: 4 + 3 ? 2 + 6",
+     "options": [
+      "<",
+      ">",
+      "=",
+      "−"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh kết quả hai phép cộng.\nDấu hiệu nhận biết: hai bên đều là phép tính.\nCách nghĩ: tính bên trái, tính bên phải, rồi so sánh hai kết quả.\nTự kiểm tra: đọc lại câu so sánh thành lời."
+    },
+    {
+     "id": "t9-q19",
+     "q": "Số nào điền vào chỗ ?: 7 − ? = 7",
+     "options": [
+      "7",
+      "1",
+      "14",
+      "0"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm số mà 7 bớt đi số đó vẫn còn 7.\nDấu hiệu nhận biết: kết quả bằng đúng số đầu.\nCách nghĩ: bớt đi bao nhiêu mà số lượng vẫn y như cũ?\nTự kiểm tra: thay số con tìm vào và tính lại."
+    },
+    {
+     "id": "t9-q20",
+     "q": "Bố câu được 8 con cá, sau đó câu thêm 2 con. Bố câu được tất cả mấy con cá?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👨",
+        "items": [
+         {
+          "icon": "🐟",
+          "count": 8
+         }
+        ],
+        "caption": "Câu được 8 con"
+       },
+       {
+        "who": "👨",
+        "items": [
+         {
+          "icon": "🐟",
+          "count": 2
+         }
+        ],
+        "caption": "Câu thêm 2 con"
+       },
+       {
+        "who": "🧺",
+        "items": [
+         {
+          "icon": "🐟",
+          "count": "?"
+         }
+        ],
+        "caption": "Tất cả mấy con?"
+       }
+      ]
+     },
+     "options": [
+      "9",
+      "10",
+      "6",
+      "8"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm số cá bố câu được.\nDấu hiệu nhận biết: chữ \"thêm\", \"tất cả\" -> phép cộng.\nCách nghĩ: lúc đầu bố câu được mấy con? Câu thêm mấy con? Viết phép cộng và tính.\nTự kiểm tra: đếm tất cả cá trong tranh."
+    },
+    {
+     "id": "t9-q21",
+     "q": "Có 9 quả bóng bay, bé thả bay mất 3 quả. Bé còn mấy quả bóng bay?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "🎈",
+          "count": 9
+         }
+        ],
+        "caption": "Có 9 quả"
+       },
+       {
+        "items": [
+         {
+          "icon": "🎈",
+          "count": 3
+         }
+        ],
+        "caption": "Bay mất 3 quả"
+       },
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "🎈",
+          "count": "?"
+         }
+        ],
+        "caption": "Còn mấy quả?"
+       }
+      ]
+     },
+     "options": [
+      "5",
+      "6",
+      "7",
+      "12"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm số bóng bay bé còn.\nDấu hiệu nhận biết: chữ \"bay mất\", \"còn\" -> phép trừ.\nCách nghĩ: lúc đầu có mấy quả? Bay mất mấy quả? Viết phép trừ và tính.\nTự kiểm tra: cộng số còn lại với số bay mất phải bằng số lúc đầu."
+    },
+    {
+     "id": "t9-q22",
+     "q": "Nam có 4 viên bi, Minh cho Nam thêm 3 viên. Nam có tất cả mấy viên bi?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👦",
+        "items": [
+         {
+          "icon": "🔵",
+          "count": 4
+         }
+        ],
+        "caption": "Nam có 4 viên"
+       },
+       {
+        "who": "🧒",
+        "to": "👦",
+        "items": [
+         {
+          "icon": "🔵",
+          "count": 3
+         }
+        ],
+        "caption": "Minh cho 3 viên"
+       },
+       {
+        "who": "👦",
+        "items": [
+         {
+          "icon": "🔵",
+          "count": "?"
+         }
+        ],
+        "caption": "Nam có mấy viên?"
+       }
+      ]
+     },
+     "options": [
+      "1",
+      "6",
+      "8",
+      "7"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm số bi của Nam sau khi được cho thêm.\nDấu hiệu nhận biết: chữ \"cho Nam thêm\" -> số bi của Nam nhiều lên.\nCách nghĩ: số bi của Nam nhiều lên thì làm phép cộng hay trừ? Viết phép tính rồi tính.\nTự kiểm tra: đếm bi trong tranh."
+    },
+    {
+     "id": "t9-q23",
+     "q": "Tranh: có 10 con gà, 4 con đi vào chuồng. Phép tính tìm số gà còn ở ngoài là:",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🐔",
+          "count": 10
+         }
+        ],
+        "caption": "Có 10 con gà"
+       },
+       {
+        "who": "🏠",
+        "items": [
+         {
+          "icon": "🐔",
+          "count": 4
+         }
+        ],
+        "caption": "4 con vào chuồng"
+       }
+      ]
+     },
+     "options": [
+      "10 − 4 = 6",
+      "10 + 4 = 14",
+      "10 − 6 = 4",
+      "4 + 6 = 10"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chọn phép tính tìm số gà ở ngoài chuồng.\nDấu hiệu nhận biết: chữ \"đi vào chuồng\" -> số gà ở ngoài ít đi.\nCách nghĩ: số gà ở ngoài ít đi thì làm phép gì? Số đầu là số gà lúc đầu, số sau là số gà vào chuồng.\nTự kiểm tra: kiểm tra thứ tự các số trong phép tính có đúng với câu chuyện không."
+    },
+    {
+     "id": "t9-q24",
+     "q": "Có 5 bạn nam và 5 bạn nữ múa hát. Có tất cả mấy bạn?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "👦",
+          "count": 5
+         }
+        ],
+        "caption": "5 bạn nam"
+       },
+       {
+        "items": [
+         {
+          "icon": "👧",
+          "count": 5
+         }
+        ],
+        "caption": "5 bạn nữ"
+       }
+      ]
+     },
+     "options": [
+      "9",
+      "5",
+      "10",
+      "0"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số bạn có tất cả.\nDấu hiệu nhận biết: chữ \"tất cả\" -> gộp lại, phép cộng.\nCách nghĩ: số bạn nam cộng với số bạn nữ. Con xoè mỗi tay năm ngón để tính.\nTự kiểm tra: đếm tất cả các bạn trong tranh."
+    },
+    {
+     "id": "t9-q25",
+     "q": "Đây là hình gì?",
+     "figure": {
+      "type": "shape",
+      "shape": "triangle"
+     },
+     "options": [
+      "Hình tam giác",
+      "Hình vuông",
+      "Hình tròn",
+      "Hình chữ nhật"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Gọi tên hình trong tranh.\nDấu hiệu nhận biết: đếm số cạnh của hình.\nCách nghĩ: hình có mấy cạnh thẳng, mấy góc? Hình có ba cạnh tên là gì?\nTự kiểm tra: so với biển báo giao thông đã học."
+    },
+    {
+     "id": "t9-q26",
+     "q": "Đây là hình gì?",
+     "figure": {
+      "type": "shape",
+      "shape": "rect"
+     },
+     "options": [
+      "Hình vuông",
+      "Hình tròn",
+      "Hình chữ nhật",
+      "Hình tam giác"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Gọi tên hình trong tranh.\nDấu hiệu nhận biết: hình có bốn cạnh, nhìn độ dài các cạnh.\nCách nghĩ: các cạnh có dài bằng nhau không, hay có hai cạnh dài, hai cạnh ngắn?\nTự kiểm tra: so với cái bảng lớp, quyển vở."
+    },
+    {
+     "id": "t9-q27",
+     "q": "Đồ vật nào có dạng khối hộp chữ nhật?",
+     "options": [
+      "Con xúc xắc",
+      "Hộp sữa tươi",
+      "Quả bóng",
+      "Đồng xu"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm đồ vật có các mặt là hình chữ nhật, có mặt dài, mặt ngắn.\nDấu hiệu nhận biết: khối hộp chữ nhật là đồ vật có bề dày, các mặt không đều nhau.\nCách nghĩ: con nghĩ về từng đồ vật: có mặt phẳng không? Các mặt bằng nhau hay có mặt dài, mặt ngắn?\nTự kiểm tra: đồ vật tròn hoặc mỏng dẹt thì không phải khối hộp chữ nhật."
+    },
+    {
+     "id": "t9-q28",
+     "q": "Trong hàng: Mai đứng trước Lan, Lan đứng trước Hà. Ai đứng ở giữa?",
+     "options": [
+      "Mai",
+      "Hà",
+      "Không có ai",
+      "Lan"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm bạn đứng giữa hai bạn kia.\nDấu hiệu nhận biết: thứ tự đứng trong hàng.\nCách nghĩ: con vẽ ba chấm theo thứ tự đề cho: bạn đứng đầu, rồi bạn sau đó, rồi bạn cuối. Chấm ở giữa là ai?\nTự kiểm tra: kiểm tra lại: bạn ở giữa phải có một bạn đứng trước và một bạn đứng sau."
+    },
+    {
+     "id": "t9-q29",
+     "q": "Hình nào có 4 cạnh bằng nhau?",
+     "options": [
+      "Hình chữ nhật",
+      "Hình tam giác",
+      "Hình vuông",
+      "Hình tròn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm hình có bốn cạnh dài như nhau.\nDấu hiệu nhận biết: hai điều kiện: bốn cạnh và bằng nhau.\nCách nghĩ: có hai hình có bốn cạnh. Hình nào có cạnh dài, cạnh ngắn khác nhau? Loại hình đó đi.\nTự kiểm tra: nghĩ tới viên gạch lát nền."
+    },
+    {
+     "id": "t9-q30",
+     "q": "Trong hình có mấy hình tròn?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "items": [
+         {
+          "icon": "🔵",
+          "count": 3
+         },
+         {
+          "icon": "🟥",
+          "count": 2
+         },
+         {
+          "icon": "🔺",
+          "count": 1
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm các hình tròn trong tranh.\nDấu hiệu nhận biết: hình tròn có viền cong, không có cạnh thẳng.\nCách nghĩ: con chỉ đếm những hình có viền cong, bỏ qua các hình có cạnh.\nTự kiểm tra: đếm lại một lần nữa."
+    }
+   ]
+  }
+ ]
+}
