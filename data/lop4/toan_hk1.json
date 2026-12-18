@@ -1,0 +1,4353 @@
+{
+ "title": "Toán lớp 4 – Học kỳ 1",
+ "lessons": [
+  {
+   "id": "t1",
+   "title": "Bài 1–2. Ôn tập các số và các phép tính trong phạm vi 100 000",
+   "theory": {
+    "intro": "Mở đầu Toán 4, con ôn lại các số đến 100 000: đọc, viết, phân tích cấu tạo số, so sánh, làm tròn; rồi ôn bốn phép tính cộng, trừ, nhân, chia và giải bài toán có lời văn.",
+    "sections": [
+     {
+      "heading": "1. Đọc, viết và phân tích số",
+      "content": "Số có năm chữ số gồm các hàng (từ trái sang phải): chục nghìn – nghìn – trăm – chục – đơn vị.\nViết số: viết lần lượt chữ số của từng hàng; hàng nào không có thì viết chữ số 0.\nĐọc số: đọc phần nghìn trước, rồi đọc ba chữ số cuối. Hàng chục bằng 0 đọc là \"linh\"; hàng trăm bằng 0 đọc là \"không trăm\".\nPhân tích số: viết số thành tổng các trăm nghìn, chục nghìn, nghìn, trăm, chục, đơn vị.",
+      "examples": [
+       "Sách: 4 chục nghìn, 2 nghìn, 5 trăm, 3 chục viết là 42 530, đọc là \"bốn mươi hai nghìn năm trăm ba mươi\".",
+       "Sách: 94 005 đọc là \"chín mươi tư nghìn không trăm linh năm\".",
+       "Sách: 75 850 = 70 000 + 5 000 + 800 + 50."
+      ]
+     },
+     {
+      "heading": "2. So sánh, xếp thứ tự, làm tròn số",
+      "content": "Số nào có nhiều chữ số hơn thì lớn hơn.\nHai số có cùng số chữ số: so sánh từng cặp chữ số từ trái sang phải; cặp đầu tiên khác nhau quyết định số nào lớn hơn.\nLàm tròn đến hàng nghìn: nhìn chữ số hàng trăm; bé hơn 5 thì làm tròn xuống, từ 5 trở lên thì làm tròn lên.",
+      "examples": [
+       "Sách: 68 534 > 68 499 vì hàng trăm 5 > 4.",
+       "Sách: số dân 12 967 người làm tròn đến hàng nghìn được 13 000 người (hàng trăm là 9).",
+       "Sách: số liều vắc-xin Thứ Năm (29 419) ít nhất vì là số duy nhất có hàng chục nghìn bằng 2."
+      ]
+     },
+     {
+      "heading": "3. Cộng, trừ trong phạm vi 100 000",
+      "content": "Đặt tính: viết các chữ số cùng hàng thẳng cột với nhau. Tính từ phải sang trái (từ hàng đơn vị).\nCộng: được 10 trở lên thì viết chữ số hàng đơn vị, nhớ 1 sang hàng bên trái.\nTrừ: chữ số trên bé hơn chữ số dưới thì mượn 1 ở hàng bên trái (thêm 10), rồi trả 1 vào số trừ ở hàng bên trái.\nTính nhẩm với số tròn nghìn: 46 000 + 4 000 = 50 000 (nghĩ: 46 nghìn + 4 nghìn = 50 nghìn).",
+      "examples": [
+       "Sách: 8 254 + 6 392 = 14 646.",
+       "Sách: 36 073 − 847 = 35 226.",
+       "Sách: 32 000 + 5 000 − 17 000 = 20 000."
+      ]
+     },
+     {
+      "heading": "4. Nhân, chia với số có một chữ số",
+      "content": "Nhân: nhân từ phải sang trái, nhớ sang hàng bên trái.\nChia: chia từ trái sang phải; mỗi lượt: chia – nhân – trừ – hạ. Số dư luôn bé hơn số chia.\nThử lại phép chia: thương × số chia + số dư = số bị chia.",
+      "examples": [
+       "Sách: 17 218 × 4 = 68 872.",
+       "Sách: 56 472 : 8 = 7 059.",
+       "Sách: 80 000 : 2, 5 000 × 8 và 20 000 × 2 có cùng kết quả 40 000."
+      ]
+     },
+     {
+      "heading": "5. Biểu thức và bài toán có lời văn",
+      "content": "Biểu thức có ngoặc: tính trong ngoặc trước.\nBiểu thức chỉ có cộng, trừ (hoặc chỉ có nhân, chia): tính từ trái sang phải.\nCó cả cộng/trừ và nhân/chia: nhân, chia trước; cộng, trừ sau.\nBài toán có lời văn: đọc kĩ, tìm cái đã cho và cái cần tìm, giải từng bước, viết đáp số có đơn vị.",
+      "figure": {
+       "type": "bar",
+       "rows": [
+        {
+         "label": "Hộp bút",
+         "segments": [
+          {
+           "size": 3,
+           "text": "16 500 đồng"
+          }
+         ]
+        },
+        {
+         "label": "Ba lô",
+         "segments": [
+          {
+           "size": 3
+          },
+          {
+           "size": 6,
+           "text": "62 500 đồng"
+          }
+         ],
+         "total": "? đồng"
+        }
+       ],
+       "caption": "Ba lô đắt hơn hộp bút 62 500 đồng"
+      },
+      "examples": [
+       "Sách: 57 670 − (29 653 − 2 653) = 57 670 − 27 000 = 30 670.",
+       "Sách: 4 xe chở gạo, mỗi xe 4 500 kg, chia đều cho 5 xã: 4 500 × 4 = 18 000 (kg); 18 000 : 5 = 3 600 (kg)."
+      ]
+     }
+    ],
+    "memorize": [
+     "Hàng từ trái sang phải: chục nghìn – nghìn – trăm – chục – đơn vị.",
+     "Hàng chục bằng 0 đọc là \"linh\", hàng trăm bằng 0 đọc là \"không trăm\".",
+     "So sánh: nhiều chữ số hơn thì lớn hơn; cùng số chữ số thì so từ trái sang phải.",
+     "Làm tròn đến hàng nghìn: nhìn hàng trăm; bé hơn 5 làm tròn xuống, từ 5 trở lên làm tròn lên.",
+     "Đặt tính thẳng hàng; cộng, trừ, nhân tính từ phải sang trái; chia tính từ trái sang phải.",
+     "Trong ngoặc trước; nhân, chia trước; cộng, trừ sau.",
+     "Số dư bé hơn số chia. Thử lại: thương × số chia + số dư = số bị chia."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t1-q1",
+     "q": "Số gồm 4 chục nghìn, 2 nghìn, 5 trăm, 3 chục viết là:",
+     "options": [
+      "42 530",
+      "42 503",
+      "4 253",
+      "40 253"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Viết số khi biết số chục nghìn, nghìn, trăm, chục.\nDấu hiệu nhận biết: có hàng chục nghìn -> số có năm chữ số; đề không nói đến đơn vị nghĩa là hàng đơn vị bằng 0.\nCách nghĩ: viết lần lượt từ trái sang phải: chục nghìn, nghìn, trăm, chục, đơn vị. Ví dụ: 3 chục nghìn, 1 nghìn, 6 trăm, 2 chục viết là 31 620.\nTự kiểm tra: số phải có đúng năm chữ số, chữ số cuối là chữ số hàng đơn vị."
+    },
+    {
+     "id": "t1-q2",
+     "q": "Số gồm 9 chục nghìn, 4 nghìn và 5 đơn vị viết là:",
+     "options": [
+      "94 050",
+      "9 405",
+      "94 005",
+      "90 405"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Viết số có năm chữ số, có những hàng bằng 0.\nDấu hiệu nhận biết: đề không nhắc tới hàng trăm và hàng chục -> hai hàng đó là chữ số 0.\nCách nghĩ: điền vào 5 ô: chục nghìn | nghìn | trăm | chục | đơn vị. Ô nào đề không cho thì viết 0.\nTự kiểm tra: đọc lại số con chọn, phải nghe thấy \"không trăm linh\"."
+    },
+    {
+     "id": "t1-q3",
+     "q": "Số 61 034 đọc là:",
+     "options": [
+      "Sáu mươi mốt nghìn ba trăm linh bốn",
+      "Sáu nghìn một trăm ba mươi tư",
+      "Sáu trăm mười nghìn ba trăm bốn mươi",
+      "Sáu mươi mốt nghìn không trăm ba mươi tư"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đọc số có năm chữ số.\nDấu hiệu nhận biết: chữ số hàng trăm là 0 -> khi đọc phải có \"không trăm\".\nCách nghĩ: tách số thành hai phần: phần nghìn (hai chữ số đầu) và ba chữ số cuối. Đọc phần nghìn trước rồi đọc ba chữ số cuối.\nTự kiểm tra: viết lại cách đọc con chọn thành số, xem có đúng là số trong đề không."
+    },
+    {
+     "id": "t1-q4",
+     "q": "Số \"hai mươi nghìn tám trăm linh chín\" viết là:",
+     "options": [
+      "20 890",
+      "20 809",
+      "2 809",
+      "28 009"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết số từ cách đọc.\nDấu hiệu nhận biết: \"linh\" nghĩa là hàng chục bằng 0.\nCách nghĩ: \"hai mươi nghìn\" là hai chữ số đầu; \"tám trăm linh chín\" là ba chữ số cuối: trăm là 8, chục là 0, đơn vị là 9.\nTự kiểm tra: số phải có năm chữ số; đọc lại số con chọn xem có giống đề không."
+    },
+    {
+     "id": "t1-q5",
+     "q": "Số thích hợp điền vào chỗ trống: 33 471 = 30 000 + 3 000 + ... + 70 + 1",
+     "options": [
+      "4",
+      "40",
+      "400",
+      "4 000"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số còn thiếu khi viết số thành tổng.\nDấu hiệu nhận biết: các số hạng lần lượt là chục nghìn, nghìn, ..., chục, đơn vị -> chỗ trống là phần hàng trăm.\nCách nghĩ: chữ số hàng trăm của 33 471 là mấy? Chữ số đó ở hàng trăm thì có giá trị bằng chữ số đó nhân 100.\nTự kiểm tra: cộng lại tất cả các số hạng, phải được đúng 33 471."
+    },
+    {
+     "id": "t1-q6",
+     "q": "Số thích hợp điền vào chỗ trống: 86 209 = 80 000 + 6 000 + ... + 9",
+     "options": [
+      "200",
+      "20",
+      "2 000",
+      "209"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm số còn thiếu trong tổng.\nDấu hiệu nhận biết: không có số hạng hàng chục vì chữ số hàng chục là 0.\nCách nghĩ: chữ số 2 trong 86 209 đứng ở hàng nào? Giá trị của nó là bao nhiêu?\nTự kiểm tra: 80 000 + 6 000 + (số con chọn) + 9 phải bằng 86 209."
+    },
+    {
+     "id": "t1-q7",
+     "q": "Số liền sau của 79 999 là:",
+     "options": [
+      "79 998",
+      "80 000",
+      "80 001",
+      "70 000"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm số liền sau.\nDấu hiệu nhận biết: số liền sau = số đã cho thêm 1 đơn vị.\nCách nghĩ: thêm 1 vào hàng đơn vị; hàng nào đủ 10 thì nhớ sang hàng bên trái. Ví dụ: 4 999 + 1 = 5 000.\nTự kiểm tra: lấy số con chọn trừ 1, phải được 79 999."
+    },
+    {
+     "id": "t1-q8",
+     "q": "Số liền trước của 100 000 là:",
+     "options": [
+      "100 001",
+      "99 990",
+      "10 000",
+      "99 999"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm số liền trước.\nDấu hiệu nhận biết: số liền trước = số đã cho bớt đi 1 đơn vị.\nCách nghĩ: số liền trước của 100 000 chính là số lớn nhất có năm chữ số. Số đó có năm chữ số giống nhau nào?\nTự kiểm tra: cộng số con chọn với 1, phải được 100 000."
+    },
+    {
+     "id": "t1-q9",
+     "q": "Điền dấu thích hợp: 45 031 ... 40 000 + 5 000 + 100 + 30",
+     "options": [
+      "<",
+      ">",
+      "=",
+      "Không so sánh được"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh một số với một tổng.\nDấu hiệu nhận biết: vế phải là tổng các hàng -> tính ra số trước rồi mới so sánh.\nCách nghĩ: ghép tổng thành số: 4 chục nghìn, 5 nghìn, 1 trăm, 3 chục. Sau đó so sánh từng hàng từ trái sang phải với 45 031.\nTự kiểm tra: hai số cùng hàng chục nghìn và hàng nghìn, hãy nhìn kĩ hàng trăm."
+    },
+    {
+     "id": "t1-q10",
+     "q": "Số bé nhất trong các số 20 107; 19 482; 15 999; 18 700 là:",
+     "options": [
+      "20 107",
+      "19 482",
+      "15 999",
+      "18 700"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số bé nhất.\nDấu hiệu nhận biết: các số đều có năm chữ số -> so sánh từ hàng chục nghìn, rồi đến hàng nghìn.\nCách nghĩ: số nào có hàng chục nghìn bé nhất? Nếu bằng nhau, xét tiếp hàng nghìn.\nTự kiểm tra: số con chọn phải bé hơn từng số còn lại."
+    },
+    {
+     "id": "t1-q11",
+     "q": "Trong các số 57 680; 48 954; 84 273; 39 825, số có chữ số hàng trăm là 8 là:",
+     "options": [
+      "57 680",
+      "48 954",
+      "84 273",
+      "39 825"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm số có chữ số 8 ở hàng trăm.\nDấu hiệu nhận biết: hàng trăm là chữ số thứ ba tính từ phải sang trái.\nCách nghĩ: với mỗi số, đếm từ phải sang: đơn vị, chục, trăm. Chữ số ở vị trí thứ ba là mấy?\nTự kiểm tra: chữ số 8 ở vị trí khác (hàng nghìn, chục nghìn, chục) không tính."
+    },
+    {
+     "id": "t1-q12",
+     "q": "Một xã có 12 967 người. Làm tròn số dân đến hàng nghìn ta được:",
+     "options": [
+      "12 000 người",
+      "13 000 người",
+      "12 970 người",
+      "12 900 người"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Làm tròn đến hàng nghìn.\nDấu hiệu nhận biết: làm tròn đến hàng nghìn thì nhìn chữ số hàng trăm.\nCách nghĩ: chữ số hàng trăm của 12 967 bé hơn 5 hay từ 5 trở lên? Nếu từ 5 trở lên thì hàng nghìn thêm 1, các hàng sau thành 0.\nTự kiểm tra: kết quả phải là số tròn nghìn (ba chữ số cuối là 000)."
+    },
+    {
+     "id": "t1-q13",
+     "q": "Số liều vắc-xin đã tiêm ở thành phố A: Thứ Hai 36 785; Thứ Ba 35 952; Thứ Tư 37 243; Thứ Năm 29 419. Ngày nào tiêm nhiều nhất?",
+     "options": [
+      "Thứ Hai",
+      "Thứ Ba",
+      "Thứ Tư",
+      "Thứ Năm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm ngày có số liều lớn nhất.\nDấu hiệu nhận biết: \"nhiều nhất\" -> tìm số lớn nhất.\nCách nghĩ: so sánh hàng chục nghìn trước; các số có cùng chữ số hàng chục nghìn thì so tiếp hàng nghìn.\nTự kiểm tra: số liều của ngày con chọn phải lớn hơn cả ba ngày kia."
+    },
+    {
+     "id": "t1-q14",
+     "q": "Cũng với số liều vắc-xin ở trên, thứ tự các ngày từ ít đến nhiều là:",
+     "options": [
+      "Thứ Năm, Thứ Ba, Thứ Hai, Thứ Tư",
+      "Thứ Tư, Thứ Hai, Thứ Ba, Thứ Năm",
+      "Thứ Năm, Thứ Hai, Thứ Ba, Thứ Tư",
+      "Thứ Ba, Thứ Năm, Thứ Hai, Thứ Tư"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Xếp các ngày theo số liều tăng dần.\nDấu hiệu nhận biết: \"từ ít đến nhiều\" -> bắt đầu bằng ngày có số bé nhất.\nCách nghĩ: tìm số bé nhất trước, rồi bé thứ hai... So sánh 36 785 và 35 952 bằng chữ số hàng nghìn.\nTự kiểm tra: đọc lần lượt số liều theo thứ tự con chọn, các số phải lớn dần."
+    },
+    {
+     "id": "t1-q15",
+     "q": "Tính nhẩm: 46 000 + 4 000 + 9 000 = ?",
+     "options": [
+      "50 000",
+      "59 000",
+      "58 000",
+      "69 000"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cộng nhẩm các số tròn nghìn.\nDấu hiệu nhận biết: các số đều tròn nghìn -> chỉ cần cộng số nghìn.\nCách nghĩ: 46 nghìn + 4 nghìn = mấy nghìn? Rồi cộng tiếp 9 nghìn.\nTự kiểm tra: trừ ngược 9 000 rồi 4 000 từ kết quả, phải về 46 000."
+    },
+    {
+     "id": "t1-q16",
+     "q": "Tính nhẩm: 73 000 − 3 000 − 50 000 = ?",
+     "options": [
+      "30 000",
+      "26 000",
+      "10 000",
+      "20 000"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Trừ nhẩm số tròn nghìn.\nDấu hiệu nhận biết: chỉ có phép trừ -> tính từ trái sang phải.\nCách nghĩ: 73 nghìn bớt 3 nghìn còn mấy nghìn? Bớt tiếp 50 nghìn.\nTự kiểm tra: cộng kết quả với 50 000 và 3 000, phải được 73 000."
+    },
+    {
+     "id": "t1-q17",
+     "q": "Kết quả của phép tính 58 623 + 25 047 là:",
+     "options": [
+      "83 670",
+      "83 660",
+      "73 670",
+      "83 570"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cộng hai số có năm chữ số.\nDấu hiệu nhận biết: đặt tính thẳng cột, cộng từ hàng đơn vị.\nCách nghĩ: 3 + 7 được 10, viết 0 nhớ 1 sang hàng chục. Nhớ cộng thêm phần nhớ ở mỗi hàng.\nTự kiểm tra: lấy kết quả trừ 25 047, phải được 58 623."
+    },
+    {
+     "id": "t1-q18",
+     "q": "Kết quả của phép tính 74 528 − 16 240 là:",
+     "options": [
+      "58 388",
+      "62 288",
+      "58 288",
+      "68 288"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Trừ hai số có năm chữ số.\nDấu hiệu nhận biết: ở hàng trăm 5 < 2 không? Ở hàng chục 2 < 4 -> phải mượn.\nCách nghĩ: trừ từ phải sang trái; hàng nào chữ số trên bé hơn chữ số dưới thì mượn 1 ở hàng bên trái, nhớ trả lại.\nTự kiểm tra: lấy kết quả cộng 16 240, phải được 74 528."
+    },
+    {
+     "id": "t1-q19",
+     "q": "Giá trị của biểu thức 57 670 − (29 653 − 2 653) là:",
+     "options": [
+      "25 364",
+      "31 670",
+      "27 000",
+      "30 670"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính giá trị biểu thức có ngoặc.\nDấu hiệu nhận biết: có dấu ngoặc -> tính trong ngoặc trước.\nCách nghĩ: 29 653 − 2 653 ra một số tròn nghìn. Sau đó lấy 57 670 trừ đi số đó.\nTự kiểm tra: nếu con trừ lần lượt từ trái sang phải mà bỏ qua ngoặc là sai quy tắc."
+    },
+    {
+     "id": "t1-q20",
+     "q": "Hộp bút giá 16 500 đồng. Ba lô đắt hơn hộp bút 62 500 đồng. Mẹ mua cho An một hộp bút và một ba lô. Mẹ phải trả bao nhiêu tiền?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Hộp bút",
+        "segments": [
+         {
+          "size": 3,
+          "text": "16 500 đồng"
+         }
+        ]
+       },
+       {
+        "label": "Ba lô",
+        "segments": [
+         {
+          "size": 3
+         },
+         {
+          "size": 6,
+          "text": "62 500 đồng"
+         }
+        ]
+       }
+      ],
+      "caption": "Mua cả hai: ? đồng"
+     },
+     "options": [
+      "79 000 đồng",
+      "95 500 đồng",
+      "46 000 đồng",
+      "78 000 đồng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tổng số tiền mua cả hai món.\nDấu hiệu nhận biết: \"đắt hơn\" -> phải tìm giá ba lô trước; \"cả hai\" -> cộng.\nCách nghĩ: Bước 1: giá ba lô = giá hộp bút + 62 500. Bước 2: số tiền phải trả = giá hộp bút + giá ba lô.\nTự kiểm tra: giá ba lô mới chỉ là một món, chưa phải số tiền mẹ trả."
+    },
+    {
+     "id": "t1-q21",
+     "q": "Kết quả của phép tính 5 071 × 9 là:",
+     "options": [
+      "45 539",
+      "45 630",
+      "45 639",
+      "45 649"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhân số có bốn chữ số với số có một chữ số.\nDấu hiệu nhận biết: nhân từ phải sang trái, có nhớ.\nCách nghĩ: 9 × 1 = 9, viết 9; 9 × 7 = 63, viết 3 nhớ 6; 9 × 0 = 0, thêm 6 nhớ... con làm tiếp hàng nghìn.\nTự kiểm tra: ước lượng 5 000 × 9 = 45 000, kết quả phải gần số này."
+    },
+    {
+     "id": "t1-q22",
+     "q": "Kết quả của phép tính 56 472 : 8 là:",
+     "options": [
+      "7 059",
+      "759",
+      "7 509",
+      "7 069"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chia số có năm chữ số cho số có một chữ số.\nDấu hiệu nhận biết: 5 < 8 nên lấy 56 chia trước -> thương có bốn chữ số.\nCách nghĩ: chia – nhân – trừ – hạ. Lượt nào hạ xuống được số bé hơn 8 thì viết 0 vào thương rồi hạ tiếp.\nTự kiểm tra: lấy thương nhân 8, phải được 56 472."
+    },
+    {
+     "id": "t1-q23",
+     "q": "Phép chia 91 503 : 7 có kết quả là:",
+     "options": [
+      "13 071",
+      "13 071 (dư 6)",
+      "1 371 (dư 6)",
+      "13 701 (dư 6)"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thực hiện phép chia có thể có dư.\nDấu hiệu nhận biết: chia đến lượt cuối mà còn thừa thì đó là số dư (bé hơn 7).\nCách nghĩ: chia lần lượt từ trái sang phải; lượt nào số bị chia bé hơn 7 thì viết 0 vào thương, đừng bỏ qua.\nTự kiểm tra: thương × 7 + số dư phải bằng 91 503."
+    },
+    {
+     "id": "t1-q24",
+     "q": "Phép tính nào có kết quả KHÁC các phép tính còn lại?",
+     "options": [
+      "80 000 : 2",
+      "5 000 × 8",
+      "20 000 × 2",
+      "6 000 × 4"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm phép tính có kết quả khác.\nDấu hiệu nhận biết: các số tròn nghìn -> tính nhẩm theo số nghìn.\nCách nghĩ: ví dụ 5 000 × 8 = 5 nghìn × 8 = 40 nghìn. Tính nhẩm từng phép tính như vậy.\nTự kiểm tra: ba phép tính phải cùng một kết quả, chỉ một phép tính khác."
+    },
+    {
+     "id": "t1-q25",
+     "q": "Có 4 xe chở gạo đi cứu trợ, mỗi xe chở 4 500 kg. Số gạo đó được chia đều cho 5 xã. Hỏi mỗi xã nhận được bao nhiêu ki-lô-gam gạo?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Số gạo",
+        "segments": [
+         {
+          "size": 4,
+          "text": "4 500 kg"
+         },
+         {
+          "size": 4
+         },
+         {
+          "size": 4
+         },
+         {
+          "size": 4
+         }
+        ],
+        "total": "4 xe"
+       },
+       {
+        "label": "Chia",
+        "segments": [
+         {
+          "size": 3.2,
+          "text": "? kg"
+         },
+         {
+          "size": 3.2
+         },
+         {
+          "size": 3.2
+         },
+         {
+          "size": 3.2
+         },
+         {
+          "size": 3.2
+         }
+        ],
+        "total": "5 xã"
+       }
+      ]
+     },
+     "options": [
+      "3 600 kg",
+      "18 000 kg",
+      "900 kg",
+      "4 500 kg"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số gạo của mỗi xã.\nDấu hiệu nhận biết: \"mỗi xe ... 4 xe\" -> nhân; \"chia đều cho 5 xã\" -> chia.\nCách nghĩ: Bước 1: tìm tổng số gạo của 4 xe. Bước 2: chia tổng số gạo cho 5.\nTự kiểm tra: số gạo mỗi xã nhân 5 phải bằng tổng số gạo của 4 xe."
+    },
+    {
+     "id": "t1-q26",
+     "q": "Tháng Một, một nhà máy sản xuất được 12 960 sản phẩm. Số sản phẩm tháng Hai giảm đi 2 lần so với tháng Một. Hỏi tháng Hai nhà máy sản xuất được bao nhiêu sản phẩm?",
+     "options": [
+      "12 958 sản phẩm",
+      "25 920 sản phẩm",
+      "6 480 sản phẩm",
+      "6 840 sản phẩm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số sản phẩm tháng Hai.\nDấu hiệu nhận biết: \"giảm đi 2 lần\" khác với \"giảm đi 2 sản phẩm\".\nCách nghĩ: giảm đi một số lần thì làm phép chia; giảm đi một số đơn vị thì làm phép trừ. Ở đây con dùng phép tính nào?\nTự kiểm tra: lấy kết quả nhân 2, phải được 12 960."
+    },
+    {
+     "id": "t1-q27",
+     "q": "Giá trị của biểu thức 43 680 − 7 120 × 5 là:",
+     "options": [
+      "182 800",
+      "8 800",
+      "36 560",
+      "8 080"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính giá trị biểu thức có trừ và nhân.\nDấu hiệu nhận biết: không có ngoặc, có cả trừ và nhân -> nhân trước, trừ sau.\nCách nghĩ: tính 7 120 × 5 trước, rồi lấy 43 680 trừ đi kết quả đó.\nTự kiểm tra: nếu trừ trước rồi mới nhân, kết quả sẽ rất lớn, đó là làm sai thứ tự."
+    },
+    {
+     "id": "t1-q28",
+     "q": "Một cửa hàng nhập về 4 050 quyển sách tham khảo. Số sách giáo khoa gấp 5 lần số sách tham khảo. Hỏi cửa hàng nhập về tất cả bao nhiêu quyển sách?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Tham khảo",
+        "segments": [
+         {
+          "size": 3,
+          "text": "4 050 quyển"
+         }
+        ]
+       },
+       {
+        "label": "Giáo khoa",
+        "segments": [
+         {
+          "size": 3
+         },
+         {
+          "size": 3
+         },
+         {
+          "size": 3
+         },
+         {
+          "size": 3
+         },
+         {
+          "size": 3
+         }
+        ]
+       }
+      ],
+      "caption": "Tất cả: ? quyển"
+     },
+     "options": [
+      "20 250 quyển",
+      "24 300 quyển",
+      "16 200 quyển",
+      "4 055 quyển"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tổng số sách cả hai loại.\nDấu hiệu nhận biết: \"gấp 5 lần\" -> nhân; \"tất cả\" -> cộng.\nCách nghĩ: Bước 1: số sách giáo khoa = 4 050 × 5. Bước 2: cộng với số sách tham khảo.\nTự kiểm tra: kết quả phải bằng 6 lần số sách tham khảo (1 phần + 5 phần)."
+    },
+    {
+     "id": "t1-q29",
+     "q": "Giá trị của biểu thức 13 206 × (36 : 9) là:",
+     "options": [
+      "52 804",
+      "39 618",
+      "52 824",
+      "66 030"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính biểu thức có ngoặc.\nDấu hiệu nhận biết: có ngoặc -> tính 36 : 9 trước.\nCách nghĩ: 36 : 9 bằng mấy? Rồi nhân 13 206 với số đó, nhân từ phải sang trái.\nTự kiểm tra: ước lượng 13 000 × kết quả trong ngoặc, đáp số phải gần số đó."
+    },
+    {
+     "id": "t1-q30",
+     "q": "Phép chia 54 658 : 9 có kết quả là:",
+     "options": [
+      "6 073 (dư 1)",
+      "6 073",
+      "673 (dư 1)",
+      "6 703 (dư 1)"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chia có dư.\nDấu hiệu nhận biết: 5 < 9 nên lấy 54 chia trước -> thương có bốn chữ số.\nCách nghĩ: chia – nhân – trừ – hạ. Hạ 6 xuống, 6 < 9 thì viết 0 vào thương rồi hạ tiếp.\nTự kiểm tra: thương × 9 + số dư phải bằng 54 658, và số dư phải bé hơn 9."
+    },
+    {
+     "id": "t1-q31",
+     "q": "Giá trị của biểu thức (54 000 − 6 000) : 8 là:",
+     "options": [
+      "53 250",
+      "6 000",
+      "6 750",
+      "5 250"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính biểu thức có ngoặc.\nDấu hiệu nhận biết: có ngoặc -> trừ trong ngoặc trước, chia sau.\nCách nghĩ: 54 nghìn − 6 nghìn = mấy nghìn? Rồi chia số nghìn đó cho 8.\nTự kiểm tra: lấy kết quả nhân 8, phải bằng kết quả trong ngoặc."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Bài 3–6. Số chẵn, số lẻ. Biểu thức chứa chữ. Giải bài toán có ba bước tính",
+   "theory": {
+    "intro": "Bài này giúp con nhận biết số chẵn, số lẻ; tính giá trị biểu thức chứa một, hai, ba chữ; và giải bài toán cần ba bước tính.",
+    "sections": [
+     {
+      "heading": "1. Số chẵn, số lẻ",
+      "content": "Số chẵn là số có chữ số hàng đơn vị là 0, 2, 4, 6, 8.\nSố lẻ là số có chữ số hàng đơn vị là 1, 3, 5, 7, 9.\nMuốn biết một số chẵn hay lẻ, con chỉ cần nhìn chữ số tận cùng (hàng đơn vị).\nHai số chẵn liên tiếp (hoặc hai số lẻ liên tiếp) hơn kém nhau 2 đơn vị. Trên một dãy phố, nhà một bên đánh số chẵn, bên kia đánh số lẻ.",
+      "examples": [
+       "Sách: 12, 108, 194, 656, 72 là số chẵn; 315, 71, 649, 113, 107 là số lẻ.",
+       "Sách: 116 và 118 là hai số chẵn liên tiếp; 117 và 119 là hai số lẻ liên tiếp.",
+       "Sách: từ 10 đến 31 có 11 số chẵn và 11 số lẻ."
+      ]
+     },
+     {
+      "heading": "2. Biểu thức chứa chữ",
+      "content": "Biểu thức chứa chữ là biểu thức có số, dấu phép tính và chữ (a, b, m, n...).\nMỗi lần thay chữ bằng số, ta tính được một giá trị của biểu thức.\nCách làm: viết lại biểu thức, thay chữ bằng số đã cho, rồi tính theo đúng thứ tự (trong ngoặc trước; nhân, chia trước; cộng, trừ sau).",
+      "examples": [
+       "Sách: với b = 27 thì (b + 4) × 3 = (27 + 4) × 3 = 31 × 3 = 93.",
+       "Sách: với a = 8, b = 2 thì a + b × 2 = 8 + 2 × 2 = 8 + 4 = 12.",
+       "Sách: với m = 9, n = 6, p = 4 thì m × (n − p) = 9 × 2 = 18."
+      ]
+     },
+     {
+      "heading": "3. Công thức tính chu vi",
+      "content": "Chu vi hình vuông cạnh a: P = a × 4.\nChu vi hình chữ nhật chiều dài a, chiều rộng b (cùng đơn vị đo): P = (a + b) × 2.\nChu vi hình tam giác có độ dài ba cạnh a, b, c: P = a + b + c.",
+      "figure": {
+       "type": "shape",
+       "shape": "rect",
+       "labels": [
+        "a",
+        "b"
+       ],
+       "caption": "P = (a + b) × 2"
+      },
+      "examples": [
+       "Sách: hình vuông cạnh 5 cm có chu vi 5 × 4 = 20 (cm).",
+       "Sách: hình chữ nhật dài 10 cm, rộng 7 cm có chu vi (10 + 7) × 2 = 34 (cm).",
+       "Sách: tam giác có ba cạnh 50 dm, 61 dm, 72 dm có chu vi 183 dm."
+      ]
+     },
+     {
+      "heading": "4. Giải bài toán có ba bước tính",
+      "content": "Đọc kĩ đề, tìm cái đã cho, cái cần tìm.\nTìm những số chưa biết cần dùng (bước 1, bước 2), rồi mới tính được câu trả lời (bước 3).\nMỗi bước viết một câu lời giải và một phép tính. Cuối cùng ghi đáp số có đơn vị.",
+      "figure": {
+       "type": "bar",
+       "rows": [
+        {
+         "label": "Bác Đào",
+         "segments": [
+          {
+           "size": 6,
+           "text": "1 200 con"
+          }
+         ]
+        },
+        {
+         "label": "Bác Mận",
+         "segments": [
+          {
+           "size": 4.5
+          },
+          {
+           "size": 1.5,
+           "text": "ít hơn 300",
+           "dashed": true
+          }
+         ]
+        },
+        {
+         "label": "Bác Cúc",
+         "segments": [
+          {
+           "size": 6
+          },
+          {
+           "size": 2.5,
+           "text": "500 con"
+          }
+         ]
+        }
+       ],
+       "caption": "Cả ba bác nuôi ? con vịt"
+      },
+      "examples": [
+       "Sách: Mai mua 5 quyển vở, mỗi quyển 8 000 đồng và 2 hộp bút màu, mỗi hộp 25 000 đồng.\nBước 1: tiền vở 8 000 × 5 = 40 000 (đồng). Bước 2: tiền bút màu 25 000 × 2 = 50 000 (đồng). Bước 3: Mai trả 40 000 + 50 000 = 90 000 (đồng).",
+       "Sách: thùng có 120 l nước mắm; ngày đầu bán 25 l, ngày thứ hai bán gấp đôi ngày đầu, ngày thứ ba bán 35 l. Còn lại 120 − (25 + 50 + 35) = 10 (l)."
+      ]
+     }
+    ],
+    "memorize": [
+     "Số chẵn tận cùng là 0, 2, 4, 6, 8; số lẻ tận cùng là 1, 3, 5, 7, 9.",
+     "Hai số chẵn (hoặc hai số lẻ) liên tiếp hơn kém nhau 2 đơn vị.",
+     "Thay chữ bằng số rồi tính, nhớ thứ tự: trong ngoặc trước; nhân, chia trước; cộng, trừ sau.",
+     "Chu vi hình vuông: P = a × 4. Chu vi hình chữ nhật: P = (a + b) × 2.",
+     "Chu vi tam giác: P = a + b + c.",
+     "Bài toán ba bước: tìm hai số chưa biết trước, rồi mới tính câu hỏi chính."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t2-q1",
+     "q": "Trong các số 315, 649, 656, 113, số nào là số chẵn?",
+     "options": [
+      "656",
+      "315",
+      "649",
+      "113"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm số chẵn.\nDấu hiệu nhận biết: chỉ cần nhìn chữ số hàng đơn vị (chữ số cuối cùng).\nCách nghĩ: số chẵn có chữ số cuối là 0, 2, 4, 6 hoặc 8. Con nhìn chữ số cuối của từng số.\nTự kiểm tra: chữ số đầu hay chữ số giữa không quyết định chẵn, lẻ."
+    },
+    {
+     "id": "t2-q2",
+     "q": "Trong các số 12, 108, 107, 194, số nào là số lẻ?",
+     "options": [
+      "12",
+      "108",
+      "107",
+      "194"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số lẻ.\nDấu hiệu nhận biết: số lẻ có chữ số hàng đơn vị là 1, 3, 5, 7, 9.\nCách nghĩ: nhìn chữ số cuối cùng của mỗi số và xếp vào nhóm chẵn hoặc lẻ.\nTự kiểm tra: hai số 108 và 107 giống nhau ở hai chữ số đầu, chỉ khác chữ số cuối, con nhìn kĩ."
+    },
+    {
+     "id": "t2-q3",
+     "q": "Từ 10 đến 31 có bao nhiêu số chẵn?",
+     "options": [
+      "10 số",
+      "12 số",
+      "22 số",
+      "11 số"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đếm các số chẵn từ 10 đến 31.\nDấu hiệu nhận biết: số chẵn đầu tiên là 10, số chẵn cuối cùng (không quá 31) là 30.\nCách nghĩ: viết ra 10, 12, 14, ... đến 30 rồi đếm. Hoặc: các số chẵn từ 10 đến 30 cách nhau 2, con đếm số bước nhảy rồi thêm 1.\nTự kiểm tra: từ 10 đến 31 có 22 số, số chẵn và số lẻ bằng nhau."
+    },
+    {
+     "id": "t2-q4",
+     "q": "Bên dãy nhà số chẵn, các nhà liền nhau đánh số 120, 122, ... Số nhà tiếp theo là:",
+     "options": [
+      "123",
+      "124",
+      "121",
+      "126"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm số nhà tiếp theo ở dãy số chẵn.\nDấu hiệu nhận biết: dãy chỉ có số chẵn -> hai nhà liền nhau hơn kém nhau 2.\nCách nghĩ: lấy số nhà cuối cùng đã biết cộng thêm 2.\nTự kiểm tra: số con chọn phải là số chẵn."
+    },
+    {
+     "id": "t2-q5",
+     "q": "Hai số lẻ liên tiếp hơn kém nhau mấy đơn vị?",
+     "options": [
+      "1 đơn vị",
+      "3 đơn vị",
+      "2 đơn vị",
+      "4 đơn vị"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Khoảng cách giữa hai số lẻ liền nhau.\nDấu hiệu nhận biết: giữa hai số lẻ liên tiếp luôn có một số chẵn.\nCách nghĩ: lấy ví dụ trong sách: 117 và 119. Con lấy số lớn trừ số bé xem được mấy.\nTự kiểm tra: thử thêm 5 và 7, khoảng cách có giống nhau không."
+    },
+    {
+     "id": "t2-q6",
+     "q": "Ba số lẻ liên tiếp, bắt đầu từ 67 là:",
+     "options": [
+      "67, 69, 71",
+      "67, 68, 69",
+      "67, 69, 70",
+      "67, 71, 75"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Viết ba số lẻ liên tiếp.\nDấu hiệu nhận biết: số lẻ liên tiếp -> mỗi số hơn số trước 2 đơn vị và đều là số lẻ.\nCách nghĩ: từ 67, cộng 2 được số thứ hai, cộng 2 tiếp được số thứ ba.\nTự kiểm tra: cả ba số đều phải tận cùng bằng 1, 3, 5, 7 hoặc 9."
+    },
+    {
+     "id": "t2-q7",
+     "q": "Với ba thẻ số 7, 4, 5, lập các số có hai chữ số khác nhau. Các số chẵn lập được là:",
+     "options": [
+      "47 và 45",
+      "74 và 54",
+      "74 và 57",
+      "54 và 75"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lập số chẵn có hai chữ số từ ba thẻ.\nDấu hiệu nhận biết: số chẵn thì chữ số hàng đơn vị phải là chữ số chẵn.\nCách nghĩ: trong ba thẻ, thẻ nào là chữ số chẵn? Đặt thẻ đó ở hàng đơn vị, rồi chọn thẻ còn lại cho hàng chục.\nTự kiểm tra: mọi số con chọn phải tận cùng bằng chữ số chẵn."
+    },
+    {
+     "id": "t2-q8",
+     "q": "Số chẵn liền sau số 78 là:",
+     "options": [
+      "79",
+      "82",
+      "76",
+      "80"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số chẵn ngay sau 78.\nDấu hiệu nhận biết: 78 là số chẵn -> số chẵn liền sau hơn nó 2 đơn vị.\nCách nghĩ: số liền sau 78 là số lẻ, nên phải nhảy thêm một bước nữa.\nTự kiểm tra: số con chọn phải chẵn và lớn hơn 78."
+    },
+    {
+     "id": "t2-q9",
+     "q": "Giá trị của biểu thức 125 : m với m = 5 là:",
+     "options": [
+      "25",
+      "120",
+      "130",
+      "625"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thay m bằng số rồi tính.\nDấu hiệu nhận biết: m = 5 -> viết 125 : 5.\nCách nghĩ: 125 : 5 = ? Có thể nghĩ: tách 125 thành 100 và phần còn lại; 100 : 5 = 20, chia tiếp phần còn lại cho 5 rồi cộng hai kết quả.\nTự kiểm tra: lấy kết quả nhân 5, phải được 125."
+    },
+    {
+     "id": "t2-q10",
+     "q": "Giá trị của biểu thức (b + 4) × 3 với b = 27 là:",
+     "options": [
+      "39",
+      "91",
+      "93",
+      "31"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thay b = 27 rồi tính.\nDấu hiệu nhận biết: có ngoặc -> tính b + 4 trước.\nCách nghĩ: (27 + 4) × 3: tính tổng trong ngoặc, rồi nhân với 3.\nTự kiểm tra: nếu con lấy 27 + 4 × 3 là đã bỏ ngoặc, sai thứ tự."
+    },
+    {
+     "id": "t2-q11",
+     "q": "Chu vi hình vuông được tính bằng P = a × 4. Với a = 9 cm thì chu vi là:",
+     "figure": {
+      "type": "shape",
+      "shape": "square",
+      "labels": [
+       "9 cm"
+      ],
+      "caption": "Hình vuông cạnh 9 cm"
+     },
+     "options": [
+      "13 cm",
+      "18 cm",
+      "81 cm",
+      "36 cm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính chu vi hình vuông cạnh 9 cm.\nDấu hiệu nhận biết: công thức P = a × 4, thay a bằng 9.\nCách nghĩ: chu vi là tổng độ dài 4 cạnh bằng nhau, nên lấy độ dài một cạnh nhân 4.\nTự kiểm tra: đừng nhầm với 9 + 4 hay 9 × 9 (đó là cách tính khác)."
+    },
+    {
+     "id": "t2-q12",
+     "q": "Giá trị của biểu thức 35 + 5 × a với a = 6 là:",
+     "options": [
+      "240",
+      "65",
+      "46",
+      "70"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thay a = 6 rồi tính.\nDấu hiệu nhận biết: có cộng và nhân, không có ngoặc -> nhân trước, cộng sau.\nCách nghĩ: tính 5 × 6 trước, rồi cộng với 35.\nTự kiểm tra: nếu cộng 35 + 5 trước rồi mới nhân là sai thứ tự."
+    },
+    {
+     "id": "t2-q13",
+     "q": "Hình chữ nhật có chiều dài 25 cm, chiều rộng 16 cm. Chu vi P = (a + b) × 2 là:",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "labels": [
+       "25 cm",
+       "16 cm"
+      ],
+      "caption": "Hình chữ nhật"
+     },
+     "options": [
+      "41 cm",
+      "57 cm",
+      "82 cm",
+      "66 cm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính chu vi hình chữ nhật.\nDấu hiệu nhận biết: a là chiều dài, b là chiều rộng; có ngoặc -> cộng trước.\nCách nghĩ: cộng chiều dài với chiều rộng (được nửa chu vi), rồi nhân với 2.\nTự kiểm tra: nửa chu vi chưa phải là chu vi, nhớ nhân 2."
+    },
+    {
+     "id": "t2-q14",
+     "q": "Giá trị của biểu thức a + b × 2 với a = 8, b = 2 là:",
+     "options": [
+      "12",
+      "20",
+      "10",
+      "16"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thay a, b rồi tính.\nDấu hiệu nhận biết: không có ngoặc, có cộng và nhân -> nhân trước.\nCách nghĩ: viết 8 + 2 × 2, tính 2 × 2 trước rồi cộng với 8.\nTự kiểm tra: (8 + 2) × 2 là biểu thức khác vì có ngoặc."
+    },
+    {
+     "id": "t2-q15",
+     "q": "Giá trị của biểu thức (a + b) : 2 với a = 15, b = 27 là:",
+     "options": [
+      "42",
+      "21",
+      "20",
+      "22"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thay a, b rồi tính.\nDấu hiệu nhận biết: có ngoặc -> cộng trước, chia sau.\nCách nghĩ: 15 + 27 = ?, rồi lấy tổng chia cho 2.\nTự kiểm tra: kết quả nhân 2 phải bằng tổng 15 + 27."
+    },
+    {
+     "id": "t2-q16",
+     "q": "Quãng đường ABCD dài m + 6 + n (km). Với m = 5, n = 9 thì quãng đường dài:",
+     "options": [
+      "14 km",
+      "15 km",
+      "11 km",
+      "20 km"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Độ dài cả quãng đường.\nDấu hiệu nhận biết: thay m = 5, n = 9 vào biểu thức m + 6 + n.\nCách nghĩ: viết 5 + 6 + 9 rồi cộng từ trái sang phải (hoặc ghép hai số dễ cộng trước).\nTự kiểm tra: phải cộng đủ cả ba đoạn đường."
+    },
+    {
+     "id": "t2-q17",
+     "q": "Giá trị của biểu thức 12 : (3 − m) với m = 1 là:",
+     "options": [
+      "6",
+      "4",
+      "12",
+      "11"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thay m = 1 rồi tính.\nDấu hiệu nhận biết: có ngoặc -> tính 3 − m trước.\nCách nghĩ: 3 − 1 = ?, rồi lấy 12 chia cho kết quả đó.\nTự kiểm tra: lấy kết quả nhân với số trong ngoặc, phải được 12."
+    },
+    {
+     "id": "t2-q18",
+     "q": "Hình tam giác có ba cạnh dài 62 cm, 75 cm, 81 cm. Chu vi hình tam giác là:",
+     "figure": {
+      "type": "shape",
+      "shape": "triangle",
+      "labels": [
+       "81 cm",
+       "75 cm",
+       "62 cm"
+      ]
+     },
+     "options": [
+      "208 cm",
+      "137 cm",
+      "218 cm",
+      "228 cm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chu vi tam giác.\nDấu hiệu nhận biết: P = a + b + c, cộng độ dài ba cạnh.\nCách nghĩ: 62 + 75 = ?, rồi cộng tiếp 81. Cẩn thận phần nhớ.\nTự kiểm tra: trừ ngược 81 rồi 75 từ kết quả, phải còn 62."
+    },
+    {
+     "id": "t2-q19",
+     "q": "Với m = 9, n = 6, p = 4, giá trị của biểu thức m × (n − p) là:",
+     "options": [
+      "50",
+      "7",
+      "36",
+      "18"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thay chữ bằng số rồi tính.\nDấu hiệu nhận biết: có ngoặc -> tính n − p trước.\nCách nghĩ: 6 − 4 = ?, rồi nhân 9 với kết quả.\nTự kiểm tra: 9 × 6 − 4 là bỏ ngoặc, sẽ ra kết quả khác."
+    },
+    {
+     "id": "t2-q20",
+     "q": "Với m = 9, n = 6, p = 4, biểu thức nào có giá trị bằng giá trị của m − (n − p)?",
+     "options": [
+      "m − n − p",
+      "m − n + p",
+      "m × (n − p)",
+      "m + n − p"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm biểu thức có cùng giá trị.\nDấu hiệu nhận biết: thay số vào từng biểu thức rồi so sánh.\nCách nghĩ: tính m − (n − p) = 9 − (6 − 4) trước. Sau đó tính từng biểu thức trong đáp án.\nTự kiểm tra: tính lại biểu thức con chọn một lần nữa cho chắc."
+    },
+    {
+     "id": "t2-q21",
+     "q": "Mai mua 5 quyển vở, mỗi quyển giá 8 000 đồng và 2 hộp bút màu, mỗi hộp giá 25 000 đồng. Mai phải trả tất cả bao nhiêu tiền?",
+     "figure": {
+      "type": "story",
+      "scenes": [
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "📘",
+          "count": 5
+         }
+        ],
+        "caption": "Mỗi quyển 8 000 đồng"
+       },
+       {
+        "who": "👧",
+        "items": [
+         {
+          "icon": "🖍️",
+          "count": 2
+         }
+        ],
+        "caption": "Mỗi hộp 25 000 đồng"
+       }
+      ]
+     },
+     "options": [
+      "33 000 đồng",
+      "65 000 đồng",
+      "90 000 đồng",
+      "80 000 đồng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tổng số tiền mua vở và bút màu.\nDấu hiệu nhận biết: bài toán ba bước: tiền vở, tiền bút màu, rồi tổng.\nCách nghĩ: Bước 1: 8 000 × 5. Bước 2: 25 000 × 2. Bước 3: cộng hai kết quả.\nTự kiểm tra: 8 000 + 25 000 chỉ là giá một quyển vở và một hộp bút, chưa đủ số lượng."
+    },
+    {
+     "id": "t2-q22",
+     "q": "Có 40 quả táo xếp vào các túi, mỗi túi 8 quả và 36 quả cam xếp vào các túi, mỗi túi 6 quả. Loại quả nào xếp được nhiều túi hơn và nhiều hơn mấy túi?",
+     "options": [
+      "Cam, nhiều hơn 1 túi",
+      "Táo, nhiều hơn 1 túi",
+      "Cam, nhiều hơn 4 túi",
+      "Số túi bằng nhau"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh số túi táo và số túi cam.\nDấu hiệu nhận biết: \"mỗi túi ... quả\" -> chia để tìm số túi.\nCách nghĩ: Bước 1: số túi táo = 40 : 8. Bước 2: số túi cam = 36 : 6. Bước 3: so sánh và lấy số lớn trừ số bé.\nTự kiểm tra: nhiều quả hơn chưa chắc nhiều túi hơn, vì mỗi túi đựng số quả khác nhau."
+    },
+    {
+     "id": "t2-q23",
+     "q": "Bác Đào nuôi 1 200 con vịt. Bác Mận nuôi ít hơn bác Đào 300 con. Bác Cúc nuôi nhiều hơn bác Đào 500 con. Cả ba bác nuôi bao nhiêu con vịt?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Bác Đào",
+        "segments": [
+         {
+          "size": 6,
+          "text": "1 200 con"
+         }
+        ]
+       },
+       {
+        "label": "Bác Mận",
+        "segments": [
+         {
+          "size": 4.5
+         },
+         {
+          "size": 1.5,
+          "text": "300",
+          "dashed": true
+         }
+        ]
+       },
+       {
+        "label": "Bác Cúc",
+        "segments": [
+         {
+          "size": 6
+         },
+         {
+          "size": 2.5,
+          "text": "500"
+         }
+        ]
+       }
+      ],
+      "caption": "Cả ba: ? con"
+     },
+     "options": [
+      "2 000 con",
+      "3 800 con",
+      "3 600 con",
+      "4 400 con"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tổng số vịt của ba bác.\nDấu hiệu nhận biết: \"ít hơn\", \"nhiều hơn\" so với bác Đào -> tìm số vịt của từng bác trước.\nCách nghĩ: Bước 1: bác Mận = 1 200 − 300. Bước 2: bác Cúc = 1 200 + 500. Bước 3: cộng số vịt của cả ba bác.\nTự kiểm tra: phải cộng cả số vịt của bác Đào."
+    },
+    {
+     "id": "t2-q24",
+     "q": "Thùng có 120 l nước mắm. Ngày đầu bán 25 l, ngày thứ hai bán gấp đôi ngày đầu, ngày thứ ba bán 35 l. Thùng còn lại bao nhiêu lít?",
+     "options": [
+      "35 l",
+      "60 l",
+      "110 l",
+      "10 l"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số nước mắm còn lại.\nDấu hiệu nhận biết: \"gấp đôi\" -> nhân 2; \"còn lại\" -> trừ.\nCách nghĩ: Bước 1: ngày thứ hai bán 25 × 2. Bước 2: cộng số lít bán cả ba ngày. Bước 3: lấy 120 trừ đi số đã bán.\nTự kiểm tra: số còn lại cộng số đã bán phải bằng 120 l."
+    },
+    {
+     "id": "t2-q25",
+     "q": "Thứ Sáu cửa hàng bán 12 máy tính. Thứ Bảy bán nhiều hơn thứ Sáu 5 máy. Chủ nhật bán nhiều hơn thứ Bảy 10 máy. Cả ba ngày bán được bao nhiêu máy tính?",
+     "options": [
+      "56 máy",
+      "27 máy",
+      "39 máy",
+      "46 máy"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tổng số máy bán trong ba ngày.\nDấu hiệu nhận biết: Chủ nhật so với thứ Bảy (không phải với thứ Sáu).\nCách nghĩ: Bước 1: thứ Bảy = 12 + 5. Bước 2: Chủ nhật = số máy thứ Bảy + 10. Bước 3: cộng cả ba ngày.\nTự kiểm tra: số máy Chủ nhật phải nhiều nhất trong ba ngày."
+    },
+    {
+     "id": "t2-q26",
+     "q": "Giỏ thứ nhất có 12 quả sầu riêng. Giỏ thứ hai có số quả bưởi gấp đôi số sầu riêng. Giỏ thứ ba có số quả xoài nhiều hơn số bưởi 13 quả. Giỏ thứ ba có bao nhiêu quả xoài?",
+     "options": [
+      "25 quả",
+      "24 quả",
+      "37 quả",
+      "73 quả"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số quả xoài ở giỏ thứ ba.\nDấu hiệu nhận biết: xoài so với bưởi, bưởi so với sầu riêng -> tìm bưởi trước.\nCách nghĩ: số bưởi = 12 × 2. Số xoài = số bưởi + 13.\nTự kiểm tra: số xoài phải nhiều hơn số bưởi."
+    },
+    {
+     "id": "t2-q27",
+     "q": "Cũng với ba giỏ quả ở câu trên (12 quả sầu riêng, bưởi gấp đôi sầu riêng, xoài nhiều hơn bưởi 13 quả), cả ba giỏ có bao nhiêu quả?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Sầu riêng",
+        "segments": [
+         {
+          "size": 3,
+          "text": "12 quả"
+         }
+        ]
+       },
+       {
+        "label": "Bưởi",
+        "segments": [
+         {
+          "size": 3
+         },
+         {
+          "size": 3
+         }
+        ]
+       },
+       {
+        "label": "Xoài",
+        "segments": [
+         {
+          "size": 3
+         },
+         {
+          "size": 3
+         },
+         {
+          "size": 3.2,
+          "text": "13 quả"
+         }
+        ]
+       }
+      ],
+      "caption": "Cả ba giỏ: ? quả"
+     },
+     "options": [
+      "61 quả",
+      "49 quả",
+      "37 quả",
+      "73 quả"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tổng số quả của ba giỏ.\nDấu hiệu nhận biết: bài toán ba bước: tìm bưởi, tìm xoài, rồi tính tổng.\nCách nghĩ: Bước 1: bưởi = 12 × 2. Bước 2: xoài = bưởi + 13. Bước 3: cộng sầu riêng, bưởi, xoài.\nTự kiểm tra: tổng phải lớn hơn số quả của bất kì giỏ nào."
+    },
+    {
+     "id": "t2-q28",
+     "q": "Từ 1 đến 20 có bao nhiêu số lẻ?",
+     "options": [
+      "9 số",
+      "10 số",
+      "11 số",
+      "20 số"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đếm số lẻ từ 1 đến 20.\nDấu hiệu nhận biết: số lẻ và số chẵn xen kẽ nhau.\nCách nghĩ: viết 1, 3, 5, ... đến số lẻ lớn nhất không quá 20 rồi đếm. Hoặc: từ 1 đến 20 có 20 số, mỗi cặp (lẻ, chẵn) có một số lẻ.\nTự kiểm tra: đếm lại bằng ngón tay theo từng cặp."
+    },
+    {
+     "id": "t2-q29",
+     "q": "Số lẻ lớn nhất có ba chữ số là:",
+     "options": [
+      "998",
+      "997",
+      "999",
+      "1 001"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số lẻ lớn nhất có ba chữ số.\nDấu hiệu nhận biết: số phải có đúng ba chữ số và tận cùng là chữ số lẻ.\nCách nghĩ: số lớn nhất có ba chữ số là số nào? Số đó chẵn hay lẻ?\nTự kiểm tra: số có bốn chữ số thì không còn là số có ba chữ số."
+    },
+    {
+     "id": "t2-q30",
+     "q": "Số chẵn bé nhất có bốn chữ số là:",
+     "options": [
+      "1 000",
+      "1 001",
+      "1 002",
+      "9 998"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số chẵn bé nhất có bốn chữ số.\nDấu hiệu nhận biết: số có bốn chữ số bé nhất là số nào? Kiểm tra chữ số hàng đơn vị của nó.\nCách nghĩ: số bé nhất có bốn chữ số tận cùng bằng chữ số mấy? Chữ số đó có phải chữ số chẵn không?\nTự kiểm tra: số con chọn phải có bốn chữ số và tận cùng bằng 0, 2, 4, 6 hoặc 8."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Bài 7–9. Góc và đơn vị đo góc. Góc nhọn, góc tù, góc bẹt",
+   "theory": {
+    "intro": "Con học đơn vị đo góc là độ, cách dùng thước đo góc, và phân biệt góc vuông, góc nhọn, góc tù, góc bẹt qua những hình ảnh quen thuộc như kim đồng hồ, chiếc kéo, chiếc quạt.",
+    "sections": [
+     {
+      "heading": "1. Đơn vị đo góc: độ",
+      "content": "Để đo góc, ta dùng thước đo góc. Đơn vị đo góc là độ, kí hiệu là °.\nVí dụ: 60° đọc là \"sáu mươi độ\".\nThước đo góc có hình nửa hình tròn, được chia thành 180 phần bằng nhau; mỗi phần ứng với 1°. Thước có hai vòng số: một vòng từ trái sang phải, một vòng từ phải sang trái.",
+      "examples": [
+       "Sách: góc đỉnh N, cạnh NM và NH có số đo 60°; góc đỉnh H, cạnh HM và HN có số đo 90°.",
+       "Sách: góc đỉnh C, cạnh CA và CB có số đo 35°."
+      ]
+     },
+     {
+      "heading": "2. Cách đo góc bằng thước đo góc",
+      "content": "Bước 1: Đặt thước sao cho tâm của thước trùng với đỉnh của góc.\nBước 2: Đặt một cạnh của góc đi qua vạch 0 của thước.\nBước 3: Cạnh còn lại đi qua vạch nào thì đọc số đo ở vạch đó, theo đúng vòng số có vạch 0 nằm trên cạnh thứ nhất.\nChú ý: đọc nhầm vòng số là lỗi hay gặp (ví dụ đọc 120° thành 60°).",
+      "examples": [
+       "Sách: dùng thước đo góc đo góc đỉnh B, cạnh BA và BC được 60°.",
+       "Sách: đo góc tạo bởi hai kim đồng hồ: lúc 3 giờ là 90°, lúc 4 giờ là 120°, lúc 6 giờ là 180°, lúc 2 giờ là 60°."
+      ]
+     },
+     {
+      "heading": "3. Góc vuông, góc nhọn, góc tù, góc bẹt",
+      "content": "Góc vuông có số đo bằng 90°.\nGóc nhọn bé hơn góc vuông (số đo bé hơn 90°).\nGóc tù lớn hơn góc vuông nhưng bé hơn góc bẹt (lớn hơn 90° và bé hơn 180°).\nGóc bẹt có số đo bằng 180°; hai cạnh của góc bẹt nằm trên cùng một đường thẳng. Góc bẹt bằng hai góc vuông.",
+      "figure": {
+       "type": "clock",
+       "hour": 4,
+       "minute": 0,
+       "caption": "Lúc 4 giờ, hai kim tạo thành góc tù (120°)"
+      },
+      "examples": [
+       "Sách: lúc 6 giờ hai kim đồng hồ tạo thành góc bẹt; lúc 2 giờ tạo thành góc nhọn; lúc 9 giờ tạo thành góc vuông; lúc 4 giờ tạo thành góc tù.",
+       "Sách: chiếc kéo màu đỏ của Việt mở thành góc tù, chiếc kéo màu xanh mở thành góc nhọn."
+      ]
+     },
+     {
+      "heading": "4. Góc quanh em",
+      "content": "Góc vuông: góc tường nhà, góc quyển vở, góc bảng.\nGóc tù: hai kim đồng hồ lúc 8 giờ, chiếc quạt giấy mở rộng.\nGóc nhọn: hai lưỡi kéo mở hẹp, hai kim đồng hồ lúc 1 giờ.\nGóc bẹt: hai kim đồng hồ lúc 6 giờ nằm thẳng hàng.",
+      "examples": [
+       "Sách: trong hình tứ giác ABCD có góc đỉnh A 90°, góc đỉnh B 60°, góc đỉnh C 90°, góc đỉnh D 120°."
+      ]
+     }
+    ],
+    "memorize": [
+     "Đơn vị đo góc là độ, kí hiệu °.",
+     "Góc vuông = 90°; góc bẹt = 180° (bằng hai góc vuông).",
+     "Góc nhọn bé hơn góc vuông.",
+     "Góc tù lớn hơn góc vuông và bé hơn góc bẹt.",
+     "Đo góc: tâm thước trùng đỉnh góc, một cạnh qua vạch 0, đọc số ở cạnh kia theo đúng vòng số.",
+     "Kim đồng hồ: 3 giờ, 9 giờ là góc vuông; 6 giờ là góc bẹt."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t3-q1",
+     "q": "Đơn vị đo góc là:",
+     "options": [
+      "độ",
+      "xăng-ti-mét",
+      "ki-lô-gam",
+      "mét vuông"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên đơn vị dùng để đo góc.\nDấu hiệu nhận biết: kí hiệu của đơn vị này là một vòng tròn nhỏ viết ở góc trên bên phải số, ví dụ 60°.\nCách nghĩ: xăng-ti-mét dùng để đo chiều dài, còn góc thì không phải là chiều dài. Con nhớ lại các vạch trên thước đo góc được ghi bằng đơn vị nào?\nTự kiểm tra: đọc thử \"60°\" thành lời."
+    },
+    {
+     "id": "t3-q2",
+     "q": "Số đo của góc vuông là:",
+     "options": [
+      "60°",
+      "180°",
+      "90°",
+      "100°"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Số đo góc vuông.\nDấu hiệu nhận biết: góc vuông là góc ở góc quyển vở, góc bảng.\nCách nghĩ: nhớ lại kim đồng hồ lúc 3 giờ tạo thành góc vuông, sách đo được bao nhiêu độ?\nTự kiểm tra: góc bẹt bằng hai góc vuông."
+    },
+    {
+     "id": "t3-q3",
+     "q": "Số đo của góc bẹt là:",
+     "options": [
+      "90°",
+      "120°",
+      "360°",
+      "180°"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Số đo góc bẹt.\nDấu hiệu nhận biết: hai cạnh của góc bẹt nằm trên cùng một đường thẳng.\nCách nghĩ: góc bẹt bằng hai góc vuông ghép lại. Lấy số đo góc vuông gấp lên 2 lần.\nTự kiểm tra: thước đo góc hình nửa tròn đo được tới góc bẹt."
+    },
+    {
+     "id": "t3-q4",
+     "q": "Góc nhọn là góc:",
+     "options": [
+      "lớn hơn góc vuông",
+      "bé hơn góc vuông",
+      "bằng góc vuông",
+      "bằng góc bẹt"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đặc điểm của góc nhọn.\nDấu hiệu nhận biết: hai lưỡi kéo mở hẹp tạo thành góc nhọn.\nCách nghĩ: so sánh góc nhọn với góc vuông (góc quyển vở): góc nhọn \"hẹp\" hơn hay \"rộng\" hơn?\nTự kiểm tra: góc 35° là một góc nhọn."
+    },
+    {
+     "id": "t3-q5",
+     "q": "Góc tù là góc:",
+     "options": [
+      "bé hơn góc vuông",
+      "bằng góc bẹt",
+      "lớn hơn góc vuông và bé hơn góc bẹt",
+      "lớn hơn góc bẹt"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đặc điểm của góc tù.\nDấu hiệu nhận biết: kim đồng hồ lúc 4 giờ tạo thành góc tù.\nCách nghĩ: góc tù rộng hơn góc vuông, nhưng hai cạnh chưa nằm thẳng hàng như góc bẹt.\nTự kiểm tra: góc 120° là góc tù."
+    },
+    {
+     "id": "t3-q6",
+     "q": "Góc có số đo 35° là:",
+     "options": [
+      "góc nhọn",
+      "góc tù",
+      "góc vuông",
+      "góc bẹt"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Gọi tên góc theo số đo.\nDấu hiệu nhận biết: so sánh số đo với 90° và 180°.\nCách nghĩ: 35° bé hơn hay lớn hơn 90°? Góc bé hơn góc vuông gọi là gì?\nTự kiểm tra: góc vuông phải đúng 90°."
+    },
+    {
+     "id": "t3-q7",
+     "q": "Góc có số đo 120° là:",
+     "options": [
+      "góc nhọn",
+      "góc tù",
+      "góc vuông",
+      "góc bẹt"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Gọi tên góc theo số đo.\nDấu hiệu nhận biết: so sánh 120° với 90° và với 180°.\nCách nghĩ: 120° lớn hơn 90° nhưng có bé hơn 180° không? Góc nằm giữa góc vuông và góc bẹt tên là gì?\nTự kiểm tra: góc bẹt phải đúng 180°."
+    },
+    {
+     "id": "t3-q8",
+     "q": "Trong các góc có số đo dưới đây, góc nào là góc nhọn?",
+     "options": [
+      "90°",
+      "125°",
+      "180°",
+      "55°"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm góc nhọn.\nDấu hiệu nhận biết: góc nhọn có số đo bé hơn 90°.\nCách nghĩ: so sánh từng số đo với 90°.\nTự kiểm tra: góc đúng 90° là góc vuông, không phải góc nhọn."
+    },
+    {
+     "id": "t3-q9",
+     "q": "Lúc 3 giờ, kim giờ và kim phút tạo thành góc có số đo bao nhiêu độ?",
+     "figure": {
+      "type": "clock",
+      "hour": 3,
+      "minute": 0
+     },
+     "options": [
+      "90°",
+      "60°",
+      "120°",
+      "180°"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số đo góc giữa hai kim lúc 3 giờ.\nDấu hiệu nhận biết: kim phút chỉ số 12, kim giờ chỉ số 3.\nCách nghĩ: nhìn hình: hai kim giống góc ở góc quyển vở không? Góc đó có số đo bao nhiêu?\nTự kiểm tra: lúc 6 giờ hai kim thẳng hàng; lúc 3 giờ góc chỉ bằng một nửa góc đó."
+    },
+    {
+     "id": "t3-q10",
+     "q": "Lúc 4 giờ, hai kim đồng hồ tạo thành góc có số đo:",
+     "figure": {
+      "type": "clock",
+      "hour": 4,
+      "minute": 0
+     },
+     "options": [
+      "90°",
+      "60°",
+      "120°",
+      "150°"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số đo góc giữa hai kim lúc 4 giờ.\nDấu hiệu nhận biết: từ số 12 đến số 4 có 4 khoảng; mỗi khoảng giữa hai số liền nhau trên mặt đồng hồ là 30°.\nCách nghĩ: lấy 30° nhân với số khoảng giữa kim phút và kim giờ.\nTự kiểm tra: góc này rộng hơn góc vuông (lúc 3 giờ)."
+    },
+    {
+     "id": "t3-q11",
+     "q": "Lúc 6 giờ, hai kim đồng hồ tạo thành:",
+     "figure": {
+      "type": "clock",
+      "hour": 6,
+      "minute": 0
+     },
+     "options": [
+      "góc vuông",
+      "góc tù",
+      "góc nhọn",
+      "góc bẹt"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Loại góc tạo bởi hai kim lúc 6 giờ.\nDấu hiệu nhận biết: kim phút chỉ số 12, kim giờ chỉ số 6.\nCách nghĩ: nhìn hình: hai kim có nằm trên cùng một đường thẳng không? Góc có hai cạnh thẳng hàng tên là gì?\nTự kiểm tra: lúc 3 giờ hai kim tạo góc vuông; lúc 6 giờ kim giờ đi xa gấp đôi so với lúc 3 giờ."
+    },
+    {
+     "id": "t3-q12",
+     "q": "Lúc 2 giờ, hai kim đồng hồ tạo thành góc có số đo:",
+     "figure": {
+      "type": "clock",
+      "hour": 2,
+      "minute": 0
+     },
+     "options": [
+      "90°",
+      "60°",
+      "30°",
+      "120°"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số đo góc giữa hai kim lúc 2 giờ.\nDấu hiệu nhận biết: giữa hai số liền nhau trên mặt đồng hồ là 30°.\nCách nghĩ: từ số 12 đến số 2 có mấy khoảng? Nhân số khoảng với 30°.\nTự kiểm tra: góc này hẹp hơn góc vuông nên là góc nhọn."
+    },
+    {
+     "id": "t3-q13",
+     "q": "Lúc 9 giờ, hai kim đồng hồ tạo thành:",
+     "figure": {
+      "type": "clock",
+      "hour": 9,
+      "minute": 0
+     },
+     "options": [
+      "góc bẹt",
+      "góc tù",
+      "góc vuông",
+      "góc nhọn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Loại góc tạo bởi hai kim lúc 9 giờ.\nDấu hiệu nhận biết: kim phút chỉ số 12, kim giờ chỉ số 9.\nCách nghĩ: từ số 9 đến số 12 có 3 khoảng, mỗi khoảng 30°. Góc này có số đo bao nhiêu? Đó là loại góc nào?\nTự kiểm tra: so sánh với hình đồng hồ lúc 3 giờ."
+    },
+    {
+     "id": "t3-q14",
+     "q": "Lúc 8 giờ, hai kim đồng hồ tạo thành:",
+     "figure": {
+      "type": "clock",
+      "hour": 8,
+      "minute": 0
+     },
+     "options": [
+      "góc tù",
+      "góc nhọn",
+      "góc vuông",
+      "góc bẹt"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Loại góc tạo bởi hai kim lúc 8 giờ.\nDấu hiệu nhận biết: từ số 8 đến số 12 (đi ngắn nhất) có 4 khoảng.\nCách nghĩ: 4 khoảng × 30° = ? So sánh số đo đó với 90° và 180°.\nTự kiểm tra: hai kim không thẳng hàng nên không phải góc bẹt."
+    },
+    {
+     "id": "t3-q15",
+     "q": "Lúc mấy giờ đúng thì hai kim đồng hồ tạo thành góc vuông?",
+     "options": [
+      "6 giờ",
+      "9 giờ",
+      "2 giờ",
+      "4 giờ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thời điểm hai kim tạo góc vuông.\nDấu hiệu nhận biết: góc vuông là 90° = 3 khoảng trên mặt đồng hồ.\nCách nghĩ: kim phút ở số 12; kim giờ phải cách số 12 đúng 3 khoảng (theo chiều nào cũng được).\nTự kiểm tra: lúc 6 giờ hai kim thẳng hàng, không phải góc vuông."
+    },
+    {
+     "id": "t3-q16",
+     "q": "Khi đo góc bằng thước đo góc, ta đặt tâm của thước trùng với:",
+     "options": [
+      "một điểm bất kì trên cạnh",
+      "đầu mút của cạnh",
+      "điểm giữa hai cạnh",
+      "đỉnh của góc"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Bước đầu tiên khi đo góc.\nDấu hiệu nhận biết: góc có một đỉnh và hai cạnh xuất phát từ đỉnh đó.\nCách nghĩ: hai cạnh của góc cùng đi ra từ một điểm. Tâm thước phải đặt ở điểm đó thì mới đo đúng.\nTự kiểm tra: sau bước này, một cạnh của góc phải đi qua vạch 0."
+    },
+    {
+     "id": "t3-q17",
+     "q": "Đặt thước đo góc đúng cách: một cạnh đi qua vạch 0, cạnh kia đi qua vạch có ghi 45 (đọc cùng vòng số với vạch 0 đó). Số đo của góc là:",
+     "options": [
+      "45°",
+      "135°",
+      "90°",
+      "55°"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đọc số đo góc trên thước.\nDấu hiệu nhận biết: phải đọc theo vòng số có vạch 0 nằm trên cạnh thứ nhất.\nCách nghĩ: thước có hai vòng số. Vòng số bắt đầu từ vạch 0 ở cạnh thứ nhất cho biết số đo; vòng kia sẽ cho số khác.\nTự kiểm tra: góc hẹp hơn góc vuông thì số đo phải bé hơn 90°."
+    },
+    {
+     "id": "t3-q18",
+     "q": "Chiếc kéo của Việt mở rộng, hai lưỡi kéo tạo thành góc lớn hơn góc vuông. Đó là:",
+     "options": [
+      "góc nhọn",
+      "góc vuông",
+      "góc tù",
+      "góc bẹt"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Gọi tên góc của hai lưỡi kéo.\nDấu hiệu nhận biết: \"lớn hơn góc vuông\" và hai lưỡi kéo không thẳng hàng.\nCách nghĩ: góc lớn hơn góc vuông mà chưa bằng góc bẹt thì gọi là gì?\nTự kiểm tra: góc nhọn thì bé hơn góc vuông."
+    },
+    {
+     "id": "t3-q19",
+     "q": "Góc tường nhà (chỗ hai bức tường gặp nhau) thường là:",
+     "options": [
+      "góc nhọn",
+      "góc tù",
+      "góc bẹt",
+      "góc vuông"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Loại góc ở góc tường nhà.\nDấu hiệu nhận biết: nhà xây vuông vức, góc tường giống góc quyển vở.\nCách nghĩ: con thử đặt ê ke vào góc tường, hai cạnh ê ke có khít không?\nTự kiểm tra: hai bức tường không nằm thẳng hàng nên không phải góc bẹt."
+    },
+    {
+     "id": "t3-q20",
+     "q": "Hình chữ nhật có bao nhiêu góc vuông?",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "caption": "Hình chữ nhật"
+     },
+     "options": [
+      "2 góc",
+      "4 góc",
+      "3 góc",
+      "1 góc"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đếm góc vuông của hình chữ nhật.\nDấu hiệu nhận biết: mọi góc của hình chữ nhật đều là góc vuông.\nCách nghĩ: hình chữ nhật có mấy đỉnh? Ở mỗi đỉnh có một góc.\nTự kiểm tra: dùng ê ke kiểm tra từng góc của quyển sách."
+    },
+    {
+     "id": "t3-q21",
+     "q": "Ghép hai góc vuông chung đỉnh, chung một cạnh và hai cạnh còn lại nằm thẳng hàng, ta được:",
+     "options": [
+      "góc tù",
+      "góc nhọn",
+      "góc bẹt",
+      "góc vuông"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ghép hai góc vuông được góc gì.\nDấu hiệu nhận biết: \"hai cạnh còn lại nằm thẳng hàng\".\nCách nghĩ: 90° + 90° = ? Góc có hai cạnh thẳng hàng là góc gì?\nTự kiểm tra: số đo góc tìm được phải là số đo của góc đó."
+    },
+    {
+     "id": "t3-q22",
+     "q": "Sắp xếp các góc 120°, 35°, 90°, 180° theo thứ tự từ bé đến lớn:",
+     "options": [
+      "35°, 90°, 120°, 180°",
+      "35°, 120°, 90°, 180°",
+      "180°, 120°, 90°, 35°",
+      "90°, 35°, 120°, 180°"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Xếp số đo góc tăng dần.\nDấu hiệu nhận biết: so sánh như so sánh số.\nCách nghĩ: góc nhọn < góc vuông < góc tù < góc bẹt. Xếp loại từng góc rồi sắp thứ tự.\nTự kiểm tra: dãy con chọn phải tăng dần."
+    },
+    {
+     "id": "t3-q23",
+     "q": "Tứ giác ABCD có góc đỉnh A là 90°, góc đỉnh B là 60°, góc đỉnh C là 90°, góc đỉnh D là 120°. Góc nào là góc tù?",
+     "options": [
+      "Góc đỉnh A",
+      "Góc đỉnh D",
+      "Góc đỉnh B",
+      "Góc đỉnh C"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm góc tù trong tứ giác.\nDấu hiệu nhận biết: góc tù lớn hơn 90° và bé hơn 180°.\nCách nghĩ: xét từng góc: số đo nào lớn hơn 90°?\nTự kiểm tra: góc tù phải rộng hơn góc vuông nhưng hai cạnh chưa thẳng hàng."
+    },
+    {
+     "id": "t3-q24",
+     "q": "Cũng tứ giác ABCD ở câu trên (90°, 60°, 90°, 120°), tứ giác có mấy góc vuông?",
+     "options": [
+      "1 góc",
+      "3 góc",
+      "4 góc",
+      "2 góc"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đếm góc vuông.\nDấu hiệu nhận biết: góc vuông có số đo đúng 90°.\nCách nghĩ: đếm xem trong bốn số đo có bao nhiêu số đo đúng bằng 90°.\nTự kiểm tra: góc 60° và 120° không phải góc vuông."
+    },
+    {
+     "id": "t3-q25",
+     "q": "Đo các góc đỉnh G được: 125°, 90° và 55°. Có mấy góc nhọn trong ba góc đó?",
+     "options": [
+      "1 góc",
+      "2 góc",
+      "3 góc",
+      "Không có góc nào"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm góc nhọn.\nDấu hiệu nhận biết: góc nhọn có số đo bé hơn 90°.\nCách nghĩ: xét từng số đo, so sánh với 90°.\nTự kiểm tra: góc đúng 90° không phải góc nhọn."
+    },
+    {
+     "id": "t3-q26",
+     "q": "Góc bẹt bằng mấy góc vuông?",
+     "options": [
+      "Ba góc vuông",
+      "Bốn góc vuông",
+      "Hai góc vuông",
+      "Một góc vuông"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? So sánh góc bẹt với góc vuông.\nDấu hiệu nhận biết: góc bẹt 180°, góc vuông 90°.\nCách nghĩ: 180° gấp 90° mấy lần? (hay: cộng mấy lần 90° thì được 180°?)\nTự kiểm tra: nhìn đồng hồ lúc 6 giờ: kim giờ đi qua số 3 – vị trí của góc vuông."
+    },
+    {
+     "id": "t3-q27",
+     "q": "Góc nào dưới đây là góc nhọn?",
+     "options": [
+      "90°",
+      "91°",
+      "180°",
+      "89°"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm số đo của một góc nhọn.\nDấu hiệu nhận biết: góc nhọn bé hơn góc vuông (90°).\nCách nghĩ: số nào bé hơn 90? Chú ý các số rất gần 90.\nTự kiểm tra: 91° lớn hơn 90° nên là góc tù."
+    },
+    {
+     "id": "t3-q28",
+     "q": "Góc nào dưới đây là góc tù?",
+     "options": [
+      "90°",
+      "150°",
+      "80°",
+      "180°"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm số đo của một góc tù.\nDấu hiệu nhận biết: góc tù lớn hơn 90° và bé hơn 180°.\nCách nghĩ: tìm số nằm giữa 90 và 180 (không bằng hai số đó).\nTự kiểm tra: 180° là góc bẹt, không phải góc tù."
+    },
+    {
+     "id": "t3-q29",
+     "q": "Dụng cụ dùng để đo số đo của một góc (ra độ) là:",
+     "options": [
+      "ê ke",
+      "com-pa",
+      "thước đo góc",
+      "thước dây"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Dụng cụ đo số đo góc.\nDấu hiệu nhận biết: dụng cụ có hình nửa hình tròn, có vạch chia từ 0 đến 180.\nCách nghĩ: ê ke chỉ giúp kiểm tra góc vuông, chưa đọc ra được số đo của mọi góc. Dụng cụ nào có vạch chia độ?\nTự kiểm tra: dụng cụ con chọn phải đọc ra được số đo như 35°, 120°."
+    },
+    {
+     "id": "t3-q30",
+     "q": "Nga mở các chiếc quạt giấy. Quạt mở hẹp hơn góc vuông tạo thành góc gì?",
+     "options": [
+      "góc nhọn",
+      "góc tù",
+      "góc bẹt",
+      "góc vuông"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Loại góc của chiếc quạt mở hẹp.\nDấu hiệu nhận biết: \"hẹp hơn góc vuông\".\nCách nghĩ: góc bé hơn góc vuông gọi là gì?\nTự kiểm tra: quạt mở rộng hơn góc vuông thì là loại góc khác."
+    },
+    {
+     "id": "t3-q31",
+     "q": "Lúc 6 giờ, góc tạo bởi hai kim đồng hồ có số đo:",
+     "figure": {
+      "type": "clock",
+      "hour": 6,
+      "minute": 0
+     },
+     "options": [
+      "90°",
+      "180°",
+      "120°",
+      "60°"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số đo góc giữa hai kim lúc 6 giờ.\nDấu hiệu nhận biết: từ số 12 đến số 6 có 6 khoảng, mỗi khoảng 30°.\nCách nghĩ: 6 khoảng × 30° = ? Hoặc: hai kim thẳng hàng tạo thành góc gì?\nTự kiểm tra: số đo đó bằng hai góc vuông."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Bài 10–16. Số có nhiều chữ số: hàng và lớp, lớp triệu, làm tròn, so sánh, dãy số tự nhiên",
+   "theory": {
+    "intro": "Con làm quen với số có sáu chữ số, số 1 000 000, các số trong phạm vi lớp triệu; biết hàng và lớp, làm tròn số đến hàng trăm nghìn, so sánh các số có nhiều chữ số và làm quen với dãy số tự nhiên.",
+    "sections": [
+     {
+      "heading": "1. Số có sáu chữ số. Số 1 000 000",
+      "content": "10 chục nghìn = 1 trăm nghìn (100 000). 10 trăm nghìn = 1 triệu (1 000 000).\nSố có sáu chữ số gồm: trăm nghìn – chục nghìn – nghìn – trăm – chục – đơn vị.\nĐọc: đọc ba chữ số đầu kèm chữ \"nghìn\", rồi đọc ba chữ số cuối.\n1 000 000 đọc là \"một triệu\"; đó là số liền sau của 999 999 (số lớn nhất có sáu chữ số).",
+      "examples": [
+       "Sách: 650 032 đọc là \"sáu trăm năm mươi nghìn không trăm ba mươi hai\".",
+       "Sách: 882 936 = 800 000 + 80 000 + 2 000 + 900 + 30 + 6.",
+       "Sách: năm 1900, ước tính có 500 000 con tê giác sống ngoài tự nhiên."
+      ]
+     },
+     {
+      "heading": "2. Hàng và lớp. Lớp triệu",
+      "content": "Cứ ba hàng (tính từ phải sang trái) hợp thành một lớp:\n• Lớp đơn vị: hàng đơn vị, hàng chục, hàng trăm.\n• Lớp nghìn: hàng nghìn, hàng chục nghìn, hàng trăm nghìn.\n• Lớp triệu: hàng triệu, hàng chục triệu, hàng trăm triệu.\nKhi viết số, ta để khoảng trống giữa các lớp. Đọc số: đọc từ lớp cao nhất, mỗi lớp đọc như số có ba chữ số kèm tên lớp (triệu, nghìn).",
+      "examples": [
+       "Sách: dân số Nhật Bản năm 2019 là 126 476 460 người, đọc là \"một trăm hai mươi sáu triệu bốn trăm bảy mươi sáu nghìn bốn trăm sáu mươi\".",
+       "Sách: trong 172 938, chữ số 3 thuộc hàng chục, lớp đơn vị.",
+       "Sách: trong 258 000 000, chữ số 2 thuộc hàng trăm triệu, lớp triệu."
+      ]
+     },
+     {
+      "heading": "3. Làm tròn số đến hàng trăm nghìn",
+      "content": "Làm tròn đến hàng trăm nghìn: nhìn chữ số hàng chục nghìn.\nNếu chữ số đó bé hơn 5 thì làm tròn xuống (giữ nguyên hàng trăm nghìn); nếu từ 5 trở lên thì làm tròn lên (hàng trăm nghìn thêm 1). Các chữ số bên phải hàng trăm nghìn đều thành 0.\nTương tự, làm tròn đến hàng chục nghìn thì nhìn chữ số hàng nghìn.",
+      "examples": [
+       "Sách: xe máy giá 18 490 000 đồng, làm tròn đến hàng trăm nghìn được 18 500 000 đồng.",
+       "Sách: xe đạp giá 2 125 000 đồng, làm tròn đến hàng trăm nghìn được 2 100 000 đồng.",
+       "Sách: 189 835 388 làm tròn đến hàng chục nghìn được 189 840 000."
+      ]
+     },
+     {
+      "heading": "4. So sánh các số có nhiều chữ số",
+      "content": "Số nào có nhiều chữ số hơn thì lớn hơn.\nHai số có cùng số chữ số: so sánh từng cặp chữ số ở cùng hàng, bắt đầu từ hàng cao nhất (bên trái). Cặp đầu tiên khác nhau quyết định.\nKhông so sánh chữ số cuối cùng trước.",
+      "examples": [
+       "Sách: 200 000 000 > 99 999 999 vì có nhiều chữ số hơn.",
+       "Sách: Việt cho rằng 23 938 399 > 37 003 847 vì 9 > 7 là sai; đúng là 23 938 399 < 37 003 847 vì hàng chục triệu 2 < 3.",
+       "Sách: số trâu 2 332 800 < số bò 6 230 500 < số lợn 22 027 900."
+      ]
+     },
+     {
+      "heading": "5. Dãy số tự nhiên",
+      "content": "Các số 0, 1, 2, 3, 4, 5, ... là các số tự nhiên. Xếp theo thứ tự từ bé đến lớn ta được dãy số tự nhiên.\nSố 0 là số tự nhiên bé nhất. Không có số tự nhiên lớn nhất (thêm 1 vào số nào cũng được số lớn hơn).\nHai số tự nhiên liên tiếp hơn kém nhau 1 đơn vị.",
+      "figure": {
+       "type": "numberline",
+       "from": 0,
+       "to": 10,
+       "step": 1,
+       "marks": [],
+       "caption": "Tia số biểu diễn dãy số tự nhiên"
+      },
+      "examples": [
+       "Sách: số liền trước của 10 000 là 9 999; số liền sau của 9 999 là 10 000.",
+       "Sách: dãy 5, 10, 15, 20, 25, 30, 35, 40 – mỗi số hơn số trước 5 đơn vị."
+      ]
+     }
+    ],
+    "memorize": [
+     "10 trăm nghìn = 1 triệu = 1 000 000.",
+     "Lớp đơn vị: đơn vị, chục, trăm. Lớp nghìn: nghìn, chục nghìn, trăm nghìn. Lớp triệu: triệu, chục triệu, trăm triệu.",
+     "Đọc số: đọc từ lớp cao nhất, mỗi lớp kèm tên lớp.",
+     "Làm tròn đến hàng trăm nghìn: nhìn hàng chục nghìn; bé hơn 5 xuống, từ 5 trở lên lên.",
+     "So sánh: nhiều chữ số hơn thì lớn hơn; cùng số chữ số thì so từ trái sang phải.",
+     "Số 0 là số tự nhiên bé nhất; không có số tự nhiên lớn nhất.",
+     "Hai số tự nhiên liên tiếp hơn kém nhau 1 đơn vị."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t4-q1",
+     "q": "Số 650 032 đọc là:",
+     "options": [
+      "Sáu trăm năm mươi nghìn không trăm ba mươi hai",
+      "Sáu trăm năm mươi nghìn ba trăm linh hai",
+      "Sáu mươi lăm nghìn không trăm ba mươi hai",
+      "Sáu trăm năm mươi nghìn không trăm ba mươi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đọc số có sáu chữ số.\nDấu hiệu nhận biết: lớp nghìn là 650, lớp đơn vị là 032.\nCách nghĩ: đọc lớp nghìn trước kèm chữ \"nghìn\", rồi đọc lớp đơn vị. Hàng trăm bằng 0 thì đọc \"không trăm\".\nTự kiểm tra: viết lại cách đọc con chọn thành số, so với đề."
+    },
+    {
+     "id": "t4-q2",
+     "q": "Số \"sáu trăm linh ba nghìn bốn trăm linh chín\" viết là:",
+     "options": [
+      "630 409",
+      "603 049",
+      "603 409",
+      "6 003 409"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Viết số từ cách đọc.\nDấu hiệu nhận biết: \"linh\" nghĩa là hàng chục bằng 0.\nCách nghĩ: phần trước chữ \"nghìn\" là lớp nghìn (ba chữ số); phần sau là lớp đơn vị (ba chữ số).\nTự kiểm tra: số phải có đúng sáu chữ số."
+    },
+    {
+     "id": "t4-q3",
+     "q": "Số thích hợp điền vào chỗ trống: 882 936 = 800 000 + 80 000 + ... + 900 + 30 + 6",
+     "options": [
+      "200",
+      "20 000",
+      "2",
+      "2 000"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm số hạng còn thiếu.\nDấu hiệu nhận biết: các số hạng đi lần lượt từ hàng trăm nghìn xuống hàng đơn vị; chỗ trống ở giữa chục nghìn và trăm.\nCách nghĩ: chỗ trống là giá trị của chữ số hàng nào? Chữ số đó trong 882 936 là mấy?\nTự kiểm tra: cộng tất cả các số hạng phải được 882 936."
+    },
+    {
+     "id": "t4-q4",
+     "q": "Số liền sau của 999 999 là:",
+     "options": [
+      "100 000",
+      "1 000 000",
+      "999 998",
+      "10 000 000"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số liền sau của số lớn nhất có sáu chữ số.\nDấu hiệu nhận biết: thêm 1 vào hàng đơn vị, các hàng đều nhớ sang hàng bên trái.\nCách nghĩ: ví dụ 9 999 + 1 = 10 000. Tương tự, 999 999 + 1 = ?\nTự kiểm tra: lấy số con chọn trừ 1, phải được 999 999."
+    },
+    {
+     "id": "t4-q5",
+     "q": "Trong số 736 772, chữ số 7 đầu tiên (bên trái) có giá trị là:",
+     "options": [
+      "70 000",
+      "7 000",
+      "700 000",
+      "700"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Giá trị của chữ số 7 ở vị trí đầu tiên.\nDấu hiệu nhận biết: số có sáu chữ số -> chữ số đầu tiên ở hàng trăm nghìn.\nCách nghĩ: giá trị = chữ số đó kèm các chữ số 0 thay cho các hàng bên phải nó.\nTự kiểm tra: đếm số chữ số 0 bằng số hàng đứng sau chữ số 7."
+    },
+    {
+     "id": "t4-q6",
+     "q": "Trong số 172 938, chữ số 3 thuộc hàng nào, lớp nào?",
+     "options": [
+      "Hàng chục, lớp đơn vị",
+      "Hàng trăm, lớp đơn vị",
+      "Hàng nghìn, lớp nghìn",
+      "Hàng chục nghìn, lớp nghìn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm hàng và lớp của chữ số 3.\nDấu hiệu nhận biết: đếm từ phải sang trái: đơn vị, chục, trăm (lớp đơn vị); nghìn, chục nghìn, trăm nghìn (lớp nghìn).\nCách nghĩ: chữ số 3 đứng thứ mấy tính từ bên phải?\nTự kiểm tra: ba chữ số cuối thuộc lớp đơn vị."
+    },
+    {
+     "id": "t4-q7",
+     "q": "Lớp nghìn gồm những hàng nào?",
+     "options": [
+      "Hàng đơn vị, hàng chục, hàng trăm",
+      "Hàng nghìn, hàng chục nghìn, hàng trăm nghìn",
+      "Hàng triệu, hàng chục triệu, hàng trăm triệu",
+      "Hàng trăm, hàng nghìn, hàng chục nghìn"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Các hàng thuộc lớp nghìn.\nDấu hiệu nhận biết: mỗi lớp có ba hàng, tên các hàng đều có chữ của tên lớp.\nCách nghĩ: lớp đơn vị có đơn vị, chục, trăm. Lớp nghìn cũng có ba hàng tương tự nhưng kèm chữ \"nghìn\".\nTự kiểm tra: hàng trăm thuộc lớp đơn vị."
+    },
+    {
+     "id": "t4-q8",
+     "q": "Trong số 810 003, chữ số 1 có giá trị là:",
+     "options": [
+      "1 000",
+      "100 000",
+      "1",
+      "10 000"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Giá trị của chữ số 1.\nDấu hiệu nhận biết: đếm vị trí từ phải sang trái để biết chữ số 1 ở hàng nào.\nCách nghĩ: 810 003: đơn vị là 3, chục 0, trăm 0, nghìn 0, chục nghìn là ?, trăm nghìn là 8.\nTự kiểm tra: giá trị phải có số chữ số 0 bằng số hàng đứng sau chữ số 1."
+    },
+    {
+     "id": "t4-q9",
+     "q": "Giá xe máy là \"mười bảy triệu đồng\". Số đó viết là:",
+     "options": [
+      "17 000 000 đồng",
+      "1 700 000 đồng",
+      "170 000 000 đồng",
+      "17 000 đồng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Viết số \"mười bảy triệu\".\nDấu hiệu nhận biết: \"triệu\" -> sau phần triệu là hai lớp nghìn và đơn vị, mỗi lớp ba chữ số 0.\nCách nghĩ: viết 17, rồi viết thêm lớp nghìn (000) và lớp đơn vị (000).\nTự kiểm tra: đếm phải có sáu chữ số 0 sau số 17."
+    },
+    {
+     "id": "t4-q10",
+     "q": "Trong số 258 000 000, chữ số 2 thuộc:",
+     "options": [
+      "Hàng chục triệu, lớp triệu",
+      "Hàng triệu, lớp triệu",
+      "Hàng trăm triệu, lớp triệu",
+      "Hàng trăm nghìn, lớp nghìn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hàng và lớp của chữ số 2.\nDấu hiệu nhận biết: số có chín chữ số, nhóm đầu tiên (258) là lớp triệu.\nCách nghĩ: trong lớp triệu, ba hàng từ phải sang trái là triệu, chục triệu, trăm triệu. Chữ số 2 đứng đầu nhóm.\nTự kiểm tra: lớp nghìn và lớp đơn vị ở đây đều là 000."
+    },
+    {
+     "id": "t4-q11",
+     "q": "Dân số Việt Nam năm 2019 là 97 338 579 người. Số đó đọc là:",
+     "options": [
+      "Chín triệu bảy trăm ba mươi ba nghìn tám trăm năm mươi bảy",
+      "Chín mươi bảy nghìn ba trăm ba mươi tám triệu năm trăm bảy mươi chín",
+      "Chín mươi bảy triệu ba trăm ba mươi tám nghìn năm trăm chín mươi bảy",
+      "Chín mươi bảy triệu ba trăm ba mươi tám nghìn năm trăm bảy mươi chín"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đọc số có tám chữ số.\nDấu hiệu nhận biết: tách lớp từ phải sang: 579 | 338 | 97.\nCách nghĩ: đọc lớp triệu (97) kèm \"triệu\", lớp nghìn (338) kèm \"nghìn\", rồi lớp đơn vị (579).\nTự kiểm tra: tên lớp đọc theo thứ tự triệu rồi mới đến nghìn."
+    },
+    {
+     "id": "t4-q12",
+     "q": "Số 3 045 302 viết thành tổng là:",
+     "options": [
+      "3 000 000 + 400 000 + 5 000 + 300 + 2",
+      "3 000 000 + 40 000 + 5 000 + 300 + 2",
+      "3 000 000 + 40 000 + 5 000 + 30 + 2",
+      "300 000 + 40 000 + 5 000 + 300 + 2"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Phân tích số thành tổng.\nDấu hiệu nhận biết: số có bảy chữ số, chữ số đầu ở hàng triệu.\nCách nghĩ: viết giá trị của từng chữ số khác 0: chữ số 3 đầu là 3 triệu, chữ số 4 ở hàng chục nghìn, ...\nTự kiểm tra: cộng tổng con chọn, phải ra đúng 3 045 302."
+    },
+    {
+     "id": "t4-q13",
+     "q": "Trong số 14 021 983, chữ số 0 ở hàng nào?",
+     "options": [
+      "Hàng chục nghìn",
+      "Hàng triệu",
+      "Hàng trăm nghìn",
+      "Hàng nghìn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hàng của chữ số 0.\nDấu hiệu nhận biết: tách lớp: 14 | 021 | 983.\nCách nghĩ: chữ số 0 nằm trong lớp nghìn (021) và đứng đầu lớp đó. Chữ số đứng đầu lớp nghìn thuộc hàng nào?\nTự kiểm tra: lớp nghìn gồm hàng nghìn, chục nghìn, trăm nghìn (từ phải sang trái)."
+    },
+    {
+     "id": "t4-q14",
+     "q": "Số liền sau của 999 999 999 là:",
+     "options": [
+      "1 000 000 000",
+      "999 999 998",
+      "100 000 000",
+      "10 000 000 000"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số liền sau của số lớn nhất có chín chữ số.\nDấu hiệu nhận biết: thêm 1 thì mọi hàng đều được 10, nhớ sang hàng bên trái.\nCách nghĩ: giống 999 + 1 = 1 000. Số mới có chữ số 1 đứng đầu, theo sau là bao nhiêu chữ số 0?\nTự kiểm tra: lấy số con chọn trừ 1, phải được 999 999 999."
+    },
+    {
+     "id": "t4-q15",
+     "q": "Trong số 63 782 910, chữ số 8 thuộc:",
+     "options": [
+      "Hàng nghìn, lớp nghìn",
+      "Hàng chục nghìn, lớp nghìn",
+      "Hàng trăm nghìn, lớp nghìn",
+      "Hàng chục, lớp đơn vị"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hàng và lớp của chữ số 8.\nDấu hiệu nhận biết: tách lớp: 63 | 782 | 910.\nCách nghĩ: chữ số 8 nằm ở nhóm giữa (lớp nghìn), đứng ở vị trí thứ hai tính từ phải của nhóm.\nTự kiểm tra: vị trí thứ nhất từ phải của lớp nghìn là hàng nghìn."
+    },
+    {
+     "id": "t4-q16",
+     "q": "Xe máy giá 18 490 000 đồng. Làm tròn giá xe đến hàng trăm nghìn ta được:",
+     "options": [
+      "18 400 000 đồng",
+      "19 000 000 đồng",
+      "18 000 000 đồng",
+      "18 500 000 đồng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Làm tròn đến hàng trăm nghìn.\nDấu hiệu nhận biết: làm tròn đến hàng trăm nghìn thì nhìn chữ số hàng chục nghìn.\nCách nghĩ: chữ số hàng chục nghìn của 18 490 000 là mấy? Từ 5 trở lên thì hàng trăm nghìn thêm 1.\nTự kiểm tra: kết quả có năm chữ số 0 ở cuối."
+    },
+    {
+     "id": "t4-q17",
+     "q": "Xe đạp giá 2 125 000 đồng. Làm tròn đến hàng trăm nghìn ta được:",
+     "options": [
+      "2 100 000 đồng",
+      "2 200 000 đồng",
+      "2 130 000 đồng",
+      "2 000 000 đồng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Làm tròn đến hàng trăm nghìn.\nDấu hiệu nhận biết: nhìn chữ số hàng chục nghìn.\nCách nghĩ: chữ số hàng chục nghìn của 2 125 000 là mấy? Bé hơn 5 thì giữ nguyên hàng trăm nghìn.\nTự kiểm tra: số làm tròn chỉ khác số ban đầu ở các hàng thấp hơn hàng trăm nghìn."
+    },
+    {
+     "id": "t4-q18",
+     "q": "Làm tròn số 189 835 388 đến hàng chục nghìn ta được:",
+     "options": [
+      "189 830 000",
+      "189 800 000",
+      "189 840 000",
+      "190 000 000"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Làm tròn đến hàng chục nghìn.\nDấu hiệu nhận biết: làm tròn đến hàng chục nghìn thì nhìn chữ số hàng nghìn.\nCách nghĩ: chữ số hàng nghìn là mấy? Nếu từ 5 trở lên thì chữ số hàng chục nghìn thêm 1, các hàng bên phải thành 0.\nTự kiểm tra: kết quả phải có bốn chữ số 0 ở cuối."
+    },
+    {
+     "id": "t4-q19",
+     "q": "Số nào dưới đây khi làm tròn đến hàng trăm nghìn thì được 200 000?",
+     "options": [
+      "149 000",
+      "250 001",
+      "284 910",
+      "190 001"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số nào làm tròn thành 200 000.\nDấu hiệu nhận biết: nhìn chữ số hàng chục nghìn của từng số.\nCách nghĩ: làm tròn lần lượt từng số. Ví dụ 349 000 có hàng chục nghìn là 4 nên làm tròn được 300 000.\nTự kiểm tra: số làm tròn được 200 000 phải nằm gần 200 000 hơn 100 000 và hơn 300 000."
+    },
+    {
+     "id": "t4-q20",
+     "q": "Năm 2017 bán được 3 272 353 xe máy. Làm tròn đến hàng trăm nghìn ta được:",
+     "options": [
+      "3 200 000 xe",
+      "3 300 000 xe",
+      "3 270 000 xe",
+      "3 000 000 xe"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Làm tròn đến hàng trăm nghìn.\nDấu hiệu nhận biết: nhìn chữ số hàng chục nghìn.\nCách nghĩ: chữ số hàng chục nghìn của 3 272 353 bé hơn 5 hay từ 5 trở lên?\nTự kiểm tra: kết quả phải là số tròn trăm nghìn."
+    },
+    {
+     "id": "t4-q21",
+     "q": "Điền dấu thích hợp: 3 004 000 ... 3 400 000",
+     "options": [
+      ">",
+      "=",
+      "<",
+      "Không so sánh được"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? So sánh hai số có bảy chữ số.\nDấu hiệu nhận biết: cùng số chữ số -> so từ trái sang phải.\nCách nghĩ: hàng triệu bằng nhau (3). Xét tiếp hàng trăm nghìn của hai số.\nTự kiểm tra: đọc to hai số để cảm nhận số nào lớn hơn."
+    },
+    {
+     "id": "t4-q22",
+     "q": "Điền dấu thích hợp: 278 992 000 ... 278 999",
+     "options": [
+      ">",
+      "<",
+      "=",
+      "Không so sánh được"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh hai số.\nDấu hiệu nhận biết: đếm số chữ số của mỗi số trước.\nCách nghĩ: số có nhiều chữ số hơn thì lớn hơn. Hai số này có bao nhiêu chữ số?\nTự kiểm tra: đừng chỉ nhìn ba chữ số đầu giống nhau (278)."
+    },
+    {
+     "id": "t4-q23",
+     "q": "Số trâu 2 332 800 con, số bò 6 230 500 con, số lợn 22 027 900 con. Thứ tự từ ít đến nhiều là:",
+     "options": [
+      "Lợn, bò, trâu",
+      "Trâu, bò, lợn",
+      "Bò, trâu, lợn",
+      "Trâu, lợn, bò"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Xếp các con vật theo số lượng tăng dần.\nDấu hiệu nhận biết: so sánh ba số có số chữ số khác nhau.\nCách nghĩ: số có tám chữ số lớn hơn số có bảy chữ số. Hai số cùng bảy chữ số thì so hàng triệu.\nTự kiểm tra: con vật đứng đầu phải có số lượng ít nhất."
+    },
+    {
+     "id": "t4-q24",
+     "q": "Việt nói: \"23 938 399 > 37 003 847 vì chữ số cuối 9 > 7\". Ý kiến của Việt:",
+     "options": [
+      "Đúng, vì chữ số cuối 9 lớn hơn 7",
+      "Đúng, vì số đầu có nhiều chữ số 9 hơn",
+      "Sai, vì hai số có số chữ số khác nhau",
+      "Sai, vì phải so sánh từ hàng cao nhất bên trái"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhận xét cách so sánh của Việt.\nDấu hiệu nhận biết: hai số đều có tám chữ số.\nCách nghĩ: khi hai số cùng số chữ số, ta bắt đầu so sánh ở hàng nào? Thử so hàng chục triệu của hai số.\nTự kiểm tra: đếm lại số chữ số của hai số."
+    },
+    {
+     "id": "t4-q25",
+     "q": "Số tự nhiên bé nhất là:",
+     "options": [
+      "0",
+      "1",
+      "10",
+      "Không có số bé nhất"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Số đứng đầu dãy số tự nhiên.\nDấu hiệu nhận biết: dãy số tự nhiên bắt đầu ở gốc của tia số.\nCách nghĩ: nhìn tia số: vạch đầu tiên (gốc) ghi số nào?\nTự kiểm tra: không có số tự nhiên nào đứng trước số đó."
+    },
+    {
+     "id": "t4-q26",
+     "q": "Có số tự nhiên lớn nhất không?",
+     "options": [
+      "Có, đó là 1 000 000",
+      "Có, đó là 999 999 999",
+      "Không có số tự nhiên lớn nhất",
+      "Có, đó là 1 000 000 000"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Dãy số tự nhiên có điểm cuối không.\nDấu hiệu nhận biết: số nào cũng có số liền sau.\nCách nghĩ: lấy một số rất lớn bất kì, thêm 1 vào thì được số lớn hơn hay bé hơn?\nTự kiểm tra: thử với 1 000 000 000: số liền sau của nó là bao nhiêu?"
+    },
+    {
+     "id": "t4-q27",
+     "q": "Hai số tự nhiên liên tiếp hơn kém nhau:",
+     "options": [
+      "2 đơn vị",
+      "10 đơn vị",
+      "0 đơn vị",
+      "1 đơn vị"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Khoảng cách giữa hai số tự nhiên liền nhau.\nDấu hiệu nhận biết: \"liên tiếp\" là đứng liền nhau trong dãy 0, 1, 2, 3, ...\nCách nghĩ: lấy ví dụ 81 và số liền sau của nó, trừ số lớn cho số bé.\nTự kiểm tra: hai số chẵn liên tiếp mới hơn kém nhau hai đơn vị."
+    },
+    {
+     "id": "t4-q28",
+     "q": "Số liền trước của 10 000 là:",
+     "options": [
+      "10 001",
+      "9 999",
+      "9 000",
+      "1 000"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số liền trước.\nDấu hiệu nhận biết: số liền trước = bớt đi 1 đơn vị.\nCách nghĩ: 10 000 − 1 = ? Bớt 1 ở hàng đơn vị thì phải mượn từ các hàng bên trái.\nTự kiểm tra: cộng số con chọn với 1 phải được 10 000."
+    },
+    {
+     "id": "t4-q29",
+     "q": "Số tiếp theo của dãy 5, 10, 15, 20, 25, ... là:",
+     "options": [
+      "26",
+      "35",
+      "30",
+      "50"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm quy luật dãy số.\nDấu hiệu nhận biết: hai số liền nhau hơn kém nhau bao nhiêu?\nCách nghĩ: 10 − 5 = 5, 15 − 10 = 5, ... Vậy số tiếp theo bằng số cuối cộng thêm 5.\nTự kiểm tra: số con chọn phải chia hết cho 5."
+    },
+    {
+     "id": "t4-q30",
+     "q": "Có các thẻ số 1, 9, 5, 1, 8, 9, 0. Bỏ đi thẻ số 0 rồi xếp sáu thẻ còn lại thành số lớn nhất có sáu chữ số. Số đó là:",
+     "options": [
+      "998 511",
+      "985 511",
+      "998 151",
+      "995 811"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lập số lớn nhất từ các thẻ.\nDấu hiệu nhận biết: muốn số lớn nhất thì chữ số lớn phải đứng ở hàng cao.\nCách nghĩ: xếp các chữ số 1, 9, 5, 1, 8, 9 theo thứ tự từ lớn đến bé, từ trái sang phải.\nTự kiểm tra: phải dùng đủ sáu thẻ, mỗi thẻ một lần."
+    },
+    {
+     "id": "t4-q31",
+     "q": "Số lớn nhất có sáu chữ số là:",
+     "options": [
+      "900 000",
+      "999 999",
+      "1 000 000",
+      "999 990"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số lớn nhất có sáu chữ số.\nDấu hiệu nhận biết: mỗi hàng đặt chữ số lớn nhất có thể.\nCách nghĩ: chữ số lớn nhất là chữ số nào? Muốn số lớn nhất thì hàng nào cũng nên dùng chữ số lớn nhất có thể.\nTự kiểm tra: số liền sau của nó là một triệu."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Bài 17–21. Một số đơn vị đo đại lượng: yến, tạ, tấn; dm², m², mm²; giây, thế kỉ",
+   "theory": {
+    "intro": "Con học thêm các đơn vị đo khối lượng lớn (yến, tạ, tấn), các đơn vị đo diện tích (đề-xi-mét vuông, mét vuông, mi-li-mét vuông) và các đơn vị đo thời gian (giây, thế kỉ); biết đổi đơn vị và giải toán thực tế.",
+    "sections": [
+     {
+      "heading": "1. Yến, tạ, tấn",
+      "content": "Để đo khối lượng các vật nặng hàng chục, hàng trăm, hàng nghìn ki-lô-gam, người ta dùng yến, tạ, tấn.\n1 yến = 10 kg\n1 tạ = 10 yến = 100 kg\n1 tấn = 10 tạ = 1 000 kg\nĐổi số đo có hai đơn vị: đổi phần đơn vị lớn ra đơn vị nhỏ rồi cộng phần còn lại. Ví dụ: 4 yến 5 kg = 40 kg + 5 kg = 45 kg.",
+      "examples": [
+       "Sách: 3 tạ = 300 kg; 30 tạ = 3 tấn; 5 tấn 2 tạ = 52 tạ; 6 tấn 40 kg = 6 040 kg.",
+       "Sách: xe chở tối đa 7 tạ, đã có 300 kg na bở; thêm 90 thùng na dai, mỗi thùng 5 kg thì nặng 300 + 450 = 750 (kg) > 700 kg nên không chở được."
+      ]
+     },
+     {
+      "heading": "2. Đề-xi-mét vuông, mét vuông, mi-li-mét vuông",
+      "content": "Đề-xi-mét vuông (dm²) là diện tích hình vuông cạnh 1 dm. 1 dm² = 100 cm².\nMét vuông (m²) là diện tích hình vuông cạnh 1 m. 1 m² = 100 dm².\nMi-li-mét vuông (mm²) là diện tích hình vuông cạnh 1 mm. 1 cm² = 100 mm².\nHai đơn vị đo diện tích liền nhau hơn kém nhau 100 lần.",
+      "figure": {
+       "type": "shape",
+       "shape": "square",
+       "labels": [
+        "1 dm"
+       ],
+       "caption": "1 dm² = 100 cm²"
+      },
+      "examples": [
+       "Sách: 6 dm² 50 cm² = 650 cm²; 3 m² 9 dm² = 309 dm²; 8 cm² 5 mm² = 805 mm².",
+       "Sách: sàn nhà Nam hình vuông cạnh 3 m có diện tích 9 m² = 900 dm²; mỗi viên gạch 5 dm × 1 dm có diện tích 5 dm²; cần 900 : 5 = 180 viên gạch."
+      ]
+     },
+     {
+      "heading": "3. Giây, thế kỉ",
+      "content": "1 phút = 60 giây. 1 giờ = 60 phút. 1 ngày = 24 giờ.\n1 thế kỉ = 100 năm. Từ năm 1 đến năm 100 là thế kỉ một (I), từ năm 101 đến năm 200 là thế kỉ hai (II), ... từ năm 1901 đến năm 2000 là thế kỉ hai mươi (XX), từ năm 2001 đến năm 2100 là thế kỉ hai mươi mốt (XXI).\nNgười ta dùng chữ số La Mã để ghi tên thế kỉ.\nNăm nhuận có tháng Hai 29 ngày.",
+      "examples": [
+       "Sách: 2 phút 11 giây = 120 giây + 11 giây = 131 giây; 4 giờ 10 phút = 250 phút.",
+       "Sách: năm 1998 kỉ niệm 300 năm Sài Gòn – Thành phố Hồ Chí Minh, vậy Sài Gòn được thành lập năm 1998 − 300 = 1698, thuộc thế kỉ XVII."
+      ]
+     },
+     {
+      "heading": "4. Vận dụng trong thực tế",
+      "content": "Khi so sánh, tính toán với các số đo, phải đổi về cùng một đơn vị.\nChọn đơn vị phù hợp: con voi nặng hàng tấn, bao gạo nặng vài yến; nhãn vở có diện tích vài chục cm², phòng học có diện tích vài chục m².",
+      "examples": [
+       "Sách: thửa ruộng 4 000 m² chia thành 4 phần bằng nhau, mỗi phần 1 000 m² thu khoảng 7 tạ thóc, cả thửa ruộng thu 7 × 4 = 28 (tạ).",
+       "Sách: Nam chạy một vòng sân hết 2 phút 30 giây = 150 giây; chạy hai vòng hết 300 giây."
+      ]
+     }
+    ],
+    "memorize": [
+     "1 yến = 10 kg; 1 tạ = 10 yến = 100 kg; 1 tấn = 10 tạ = 1 000 kg.",
+     "1 cm² = 100 mm²; 1 dm² = 100 cm²; 1 m² = 100 dm².",
+     "Hai đơn vị đo khối lượng liền nhau hơn kém nhau 10 lần; hai đơn vị đo diện tích liền nhau hơn kém nhau 100 lần.",
+     "1 phút = 60 giây; 1 thế kỉ = 100 năm.",
+     "Năm 1901 – 2000 là thế kỉ XX; năm 2001 – 2100 là thế kỉ XXI.",
+     "Tính toán, so sánh số đo: đổi về cùng đơn vị trước."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t5-q1",
+     "q": "1 yến bằng bao nhiêu ki-lô-gam?",
+     "options": [
+      "10 kg",
+      "100 kg",
+      "1 000 kg",
+      "5 kg"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đổi yến ra ki-lô-gam.\nDấu hiệu nhận biết: yến là đơn vị lớn hơn ki-lô-gam một bậc.\nCách nghĩ: nhớ bảng: yến – tạ – tấn; mỗi bậc gấp lên 10 lần.\nTự kiểm tra: 1 tạ = 100 kg, vậy 1 yến phải nhẹ hơn 1 tạ nhiều."
+    },
+    {
+     "id": "t5-q2",
+     "q": "1 tạ bằng bao nhiêu ki-lô-gam?",
+     "options": [
+      "10 kg",
+      "1 000 kg",
+      "100 kg",
+      "50 kg"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đổi tạ ra ki-lô-gam.\nDấu hiệu nhận biết: tạ lớn hơn ki-lô-gam hai bậc (kg -> yến -> tạ).\nCách nghĩ: 1 yến = 10 kg; 1 tạ = 10 yến. Vậy 1 tạ bằng 10 lần 10 kg.\nTự kiểm tra: 1 tạ phải nặng hơn 1 yến và nhẹ hơn 1 tấn."
+    },
+    {
+     "id": "t5-q3",
+     "q": "1 tấn bằng bao nhiêu ki-lô-gam?",
+     "options": [
+      "100 kg",
+      "10 kg",
+      "10 000 kg",
+      "1 000 kg"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đổi tấn ra ki-lô-gam.\nDấu hiệu nhận biết: tấn là đơn vị lớn nhất trong ba đơn vị yến, tạ, tấn.\nCách nghĩ: 1 tấn = 10 tạ, mà 1 tạ = 100 kg. Lấy 100 kg nhân 10.\nTự kiểm tra: một con voi trưởng thành nặng vài tấn, tức vài nghìn ki-lô-gam."
+    },
+    {
+     "id": "t5-q4",
+     "q": "3 tạ = ... kg",
+     "options": [
+      "30",
+      "300",
+      "3 000",
+      "13"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đổi tạ ra ki-lô-gam.\nDấu hiệu nhận biết: đổi từ đơn vị lớn ra đơn vị nhỏ -> nhân.\nCách nghĩ: 1 tạ = 100 kg. Vậy 3 tạ là 3 lần 100 kg.\nTự kiểm tra: chia ngược kết quả cho 100, phải được 3."
+    },
+    {
+     "id": "t5-q5",
+     "q": "30 tạ = ... tấn",
+     "options": [
+      "30",
+      "300",
+      "3",
+      "3 000"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đổi tạ ra tấn.\nDấu hiệu nhận biết: đổi từ đơn vị nhỏ ra đơn vị lớn -> chia.\nCách nghĩ: 10 tạ = 1 tấn. 30 tạ gồm mấy lần 10 tạ?\nTự kiểm tra: nhân ngược số tấn với 10, phải được 30 tạ."
+    },
+    {
+     "id": "t5-q6",
+     "q": "4 yến 5 kg = ... kg",
+     "options": [
+      "45",
+      "405",
+      "9",
+      "450"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đổi số đo có hai đơn vị ra ki-lô-gam.\nDấu hiệu nhận biết: 1 yến = 10 kg.\nCách nghĩ: đổi 4 yến ra kg, rồi cộng thêm 5 kg.\nTự kiểm tra: đừng viết ghép \"4\" và \"05\" thành số có ba chữ số."
+    },
+    {
+     "id": "t5-q7",
+     "q": "5 tạ 5 kg = ... kg",
+     "options": [
+      "55",
+      "505",
+      "550",
+      "5 005"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đổi tạ và ki-lô-gam ra ki-lô-gam.\nDấu hiệu nhận biết: 1 tạ = 100 kg.\nCách nghĩ: 5 tạ = 5 × 100 kg; cộng thêm 5 kg.\nTự kiểm tra: kết quả phải lớn hơn 500 một chút."
+    },
+    {
+     "id": "t5-q8",
+     "q": "6 tấn 40 kg = ... kg",
+     "options": [
+      "6 400",
+      "640",
+      "6 004",
+      "6 040"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đổi tấn và ki-lô-gam ra ki-lô-gam.\nDấu hiệu nhận biết: 1 tấn = 1 000 kg.\nCách nghĩ: 6 tấn = 6 000 kg; cộng thêm 40 kg.\nTự kiểm tra: 40 kg chỉ là vài chục, không làm thay đổi hàng trăm."
+    },
+    {
+     "id": "t5-q9",
+     "q": "5 tấn 2 tạ = ... tạ",
+     "options": [
+      "52",
+      "7",
+      "502",
+      "520"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đổi ra tạ.\nDấu hiệu nhận biết: 1 tấn = 10 tạ.\nCách nghĩ: 5 tấn = mấy tạ? Rồi cộng thêm 2 tạ.\nTự kiểm tra: không cộng thẳng 5 + 2 vì hai số khác đơn vị."
+    },
+    {
+     "id": "t5-q10",
+     "q": "Tính: 25 yến × 4 = ?",
+     "options": [
+      "29 yến",
+      "80 yến",
+      "100 yến",
+      "1 000 yến"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhân số đo khối lượng với một số.\nDấu hiệu nhận biết: tính như nhân số bình thường rồi giữ đơn vị yến.\nCách nghĩ: 25 × 4 = ? Mẹo: 25 × 4 giống như 4 lần 25 nghìn đồng.\nTự kiểm tra: kết quả viết kèm đơn vị yến."
+    },
+    {
+     "id": "t5-q11",
+     "q": "Tính: 138 tấn : 3 = ?",
+     "options": [
+      "45 tấn",
+      "416 tấn",
+      "43 tấn",
+      "46 tấn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chia số đo khối lượng cho một số.\nDấu hiệu nhận biết: chia như số bình thường, giữ đơn vị tấn.\nCách nghĩ: 13 : 3 được 4 dư 1; hạ 8 được 18; 18 : 3 = ?\nTự kiểm tra: lấy kết quả nhân 3, phải được 138."
+    },
+    {
+     "id": "t5-q12",
+     "q": "Một chú voi con nặng khoảng 120 kg (đã làm tròn đến hàng chục). Cân nặng thật của voi con có thể là:",
+     "options": [
+      "1 tạ 3 yến",
+      "1 tạ 17 kg",
+      "1 tạ 2 kg",
+      "1 tạ 9 kg"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số đo nào làm tròn đến hàng chục được 120 kg.\nDấu hiệu nhận biết: đổi từng đáp án ra ki-lô-gam trước (1 tạ = 100 kg, 1 yến = 10 kg).\nCách nghĩ: đổi xong, làm tròn mỗi số đến hàng chục: nhìn chữ số hàng đơn vị, bé hơn 5 xuống, từ 5 trở lên lên.\nTự kiểm tra: số đúng phải nằm trong khoảng từ 115 kg đến 124 kg."
+    },
+    {
+     "id": "t5-q13",
+     "q": "Xe chở được tối đa 7 tạ hàng. Trên xe đã có 300 kg na bở. Người ta muốn chở thêm 90 thùng na dai, mỗi thùng nặng 5 kg. Xe có chở được hết không?",
+     "options": [
+      "Chở được, còn dư 50 kg",
+      "Chở được, vừa đúng 7 tạ",
+      "Không chở được",
+      "Chở được, còn dư 400 kg"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? So sánh tổng khối lượng hàng với sức chở của xe.\nDấu hiệu nhận biết: có hai đơn vị tạ và kg -> đổi về kg.\nCách nghĩ: Bước 1: 7 tạ = ? kg. Bước 2: na dai nặng 5 × 90 = ? kg. Bước 3: cộng với 300 kg rồi so sánh với sức chở.\nTự kiểm tra: nhớ cộng cả số na bở đã có trên xe."
+    },
+    {
+     "id": "t5-q14",
+     "q": "Chim cánh cụt bố và mẹ nặng tất cả 80 kg. Cả nhà ba con (bố, mẹ, con) nặng 1 tạ. Chim cánh cụt con nặng bao nhiêu ki-lô-gam?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Cả nhà",
+        "segments": [
+         {
+          "size": 8,
+          "text": "80 kg (bố, mẹ)"
+         },
+         {
+          "size": 2,
+          "text": "?"
+         }
+        ],
+        "total": "1 tạ"
+       }
+      ]
+     },
+     "options": [
+      "20 kg",
+      "79 kg",
+      "180 kg",
+      "30 kg"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cân nặng của chim con.\nDấu hiệu nhận biết: 1 tạ là cân nặng cả ba con; bố mẹ là một phần.\nCách nghĩ: đổi 1 tạ ra kg, rồi bớt đi phần cân nặng của bố và mẹ.\nTự kiểm tra: cân nặng chim con cộng 80 kg phải bằng 1 tạ."
+    },
+    {
+     "id": "t5-q15",
+     "q": "Thuyền chở được tối đa 1 tạ. Ba người nặng 52 kg, 50 kg và 45 kg. Hai người nào KHÔNG thể đi cùng một chuyến?",
+     "options": [
+      "52 kg và 45 kg",
+      "52 kg và 50 kg",
+      "50 kg và 45 kg",
+      "Hai người nào cũng đi cùng được"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cặp người nặng quá sức chở của thuyền.\nDấu hiệu nhận biết: 1 tạ = 100 kg.\nCách nghĩ: cộng cân nặng của từng cặp rồi so sánh với 100 kg. Cặp nào vượt quá 100 kg thì không đi cùng được.\nTự kiểm tra: cặp vừa đúng hoặc dưới 100 kg vẫn đi được."
+    },
+    {
+     "id": "t5-q16",
+     "q": "1 m² = ... dm²",
+     "options": [
+      "10",
+      "1 000",
+      "10 000",
+      "100"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đổi mét vuông ra đề-xi-mét vuông.\nDấu hiệu nhận biết: hai đơn vị đo diện tích liền nhau.\nCách nghĩ: hình vuông cạnh 1 m = 10 dm được chia thành 10 hàng, mỗi hàng 10 ô vuông 1 dm². Có tất cả bao nhiêu ô?\nTự kiểm tra: đơn vị độ dài liền nhau hơn kém 10 lần, còn diện tích thì hơn kém nhiều hơn."
+    },
+    {
+     "id": "t5-q17",
+     "q": "6 dm² 50 cm² = ... cm²",
+     "options": [
+      "650",
+      "656",
+      "6 050",
+      "56"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đổi ra xăng-ti-mét vuông.\nDấu hiệu nhận biết: 1 dm² = 100 cm².\nCách nghĩ: 6 dm² = 6 × 100 cm²; cộng thêm 50 cm².\nTự kiểm tra: kết quả nằm giữa 600 và 700."
+    },
+    {
+     "id": "t5-q18",
+     "q": "3 m² 9 dm² = ... dm²",
+     "options": [
+      "39",
+      "390",
+      "309",
+      "3 009"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đổi ra đề-xi-mét vuông.\nDấu hiệu nhận biết: 1 m² = 100 dm².\nCách nghĩ: 3 m² = 300 dm²; cộng thêm 9 dm². Chú ý 9 dm² chỉ là số có một chữ số.\nTự kiểm tra: kết quả phải lớn hơn 300 một chút."
+    },
+    {
+     "id": "t5-q19",
+     "q": "8 cm² 5 mm² = ... mm²",
+     "options": [
+      "85",
+      "850",
+      "8 005",
+      "805"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đổi ra mi-li-mét vuông.\nDấu hiệu nhận biết: 1 cm² = 100 mm².\nCách nghĩ: 8 cm² = 800 mm²; cộng thêm 5 mm².\nTự kiểm tra: đừng ghép \"8\" với \"5\" thành số có hai chữ số."
+    },
+    {
+     "id": "t5-q20",
+     "q": "Nhãn vở có diện tích khoảng:",
+     "options": [
+      "15 mm²",
+      "15 cm²",
+      "15 dm²",
+      "15 m²"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn đơn vị phù hợp với diện tích nhãn vở.\nDấu hiệu nhận biết: nhãn vở to cỡ vài ngón tay.\nCách nghĩ: 1 mm² nhỏ như đầu kim; 1 cm² cỡ móng tay; 1 dm² to bằng bàn tay; 1 m² to bằng mặt bàn học. Nhãn vở gồm khoảng mười mấy ô vuông cỡ nào?\nTự kiểm tra: tưởng tượng 15 ô vuông của đơn vị con chọn ghép lại, có vừa bằng nhãn vở không."
+    },
+    {
+     "id": "t5-q21",
+     "q": "Phòng khách hình chữ nhật dài 7 m, rộng 5 m. Diện tích phòng khách là:",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "labels": [
+       "7 m",
+       "5 m"
+      ],
+      "caption": "Phòng khách"
+     },
+     "options": [
+      "24 m²",
+      "12 m²",
+      "35 m²",
+      "35 m"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Diện tích hình chữ nhật.\nDấu hiệu nhận biết: diện tích hình chữ nhật = chiều dài × chiều rộng.\nCách nghĩ: nhân 7 với 5; đơn vị diện tích là mét vuông.\nTự kiểm tra: (7 + 5) × 2 là chu vi, không phải diện tích."
+    },
+    {
+     "id": "t5-q22",
+     "q": "Sàn nhà Nam hình vuông cạnh 3 m. Lát bằng các viên gạch hình chữ nhật dài 5 dm, rộng 1 dm. Cần bao nhiêu viên gạch (không tính mạch vữa)?",
+     "figure": {
+      "type": "shape",
+      "shape": "square",
+      "labels": [
+       "3 m"
+      ],
+      "caption": "Sàn nhà hình vuông"
+     },
+     "options": [
+      "180 viên",
+      "9 viên",
+      "45 viên",
+      "1 800 viên"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số viên gạch cần lát.\nDấu hiệu nhận biết: sàn tính bằng m², gạch tính bằng dm² -> phải đổi về cùng đơn vị.\nCách nghĩ: Bước 1: diện tích sàn 3 × 3 = 9 m², đổi ra dm². Bước 2: diện tích một viên gạch 5 × 1 dm². Bước 3: chia diện tích sàn cho diện tích viên gạch.\nTự kiểm tra: số viên × 5 dm² phải bằng diện tích sàn đã đổi ra dm²."
+    },
+    {
+     "id": "t5-q23",
+     "q": "Tấm pin mặt trời gồm hai hình vuông cạnh 1 m ghép lại thành hình chữ nhật. Diện tích tấm pin là:",
+     "options": [
+      "20 dm²",
+      "200 dm²",
+      "2 dm²",
+      "100 dm²"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Diện tích tấm pin tính bằng dm².\nDấu hiệu nhận biết: mỗi hình vuông cạnh 1 m có diện tích 1 m².\nCách nghĩ: hai hình vuông được mấy m²? Đổi ra dm² (1 m² = 100 dm²).\nTự kiểm tra: tấm pin to gấp đôi một hình vuông 1 m²."
+    },
+    {
+     "id": "t5-q24",
+     "q": "2 phút 11 giây = ... giây",
+     "options": [
+      "211",
+      "71",
+      "120",
+      "131"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đổi phút và giây ra giây.\nDấu hiệu nhận biết: 1 phút = 60 giây.\nCách nghĩ: 2 phút = 2 × 60 giây; cộng thêm 11 giây.\nTự kiểm tra: không ghép \"2\" và \"11\" thành một số."
+    },
+    {
+     "id": "t5-q25",
+     "q": "4 giờ 10 phút = ... phút",
+     "options": [
+      "250",
+      "410",
+      "70",
+      "240"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đổi giờ và phút ra phút.\nDấu hiệu nhận biết: 1 giờ = 60 phút.\nCách nghĩ: 4 giờ = 4 × 60 phút; cộng thêm 10 phút.\nTự kiểm tra: kết quả lớn hơn 4 × 60 đúng 10 phút."
+    },
+    {
+     "id": "t5-q26",
+     "q": "5 ngày = ... giờ",
+     "options": [
+      "60",
+      "500",
+      "120",
+      "100"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đổi ngày ra giờ.\nDấu hiệu nhận biết: 1 ngày = 24 giờ.\nCách nghĩ: lấy 24 nhân 5.\nTự kiểm tra: kết quả chia cho 24 phải được 5."
+    },
+    {
+     "id": "t5-q27",
+     "q": "1 thế kỉ bằng bao nhiêu năm?",
+     "options": [
+      "10 năm",
+      "1 000 năm",
+      "50 năm",
+      "100 năm"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Số năm trong một thế kỉ.\nDấu hiệu nhận biết: thế kỉ XX gồm các năm từ 1901 đến 2000.\nCách nghĩ: đếm số năm từ năm 1901 đến năm 2000.\nTự kiểm tra: một người sống thọ cả đời mới được khoảng một thế kỉ."
+    },
+    {
+     "id": "t5-q28",
+     "q": "Năm 1960 thuộc thế kỉ nào?",
+     "options": [
+      "Thế kỉ XIX",
+      "Thế kỉ XX",
+      "Thế kỉ XXI",
+      "Thế kỉ XVI"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Năm 1960 nằm trong thế kỉ nào.\nDấu hiệu nhận biết: mỗi thế kỉ gồm 100 năm; các năm từ 1901 đến 2000 thuộc cùng một thế kỉ, các năm từ 2001 đến 2100 thuộc thế kỉ tiếp theo.\nCách nghĩ: năm 1960 nằm trong khoảng năm nào? Chú ý: năm 19.. không phải thế kỉ XIX.\nTự kiểm tra: năm 2024 thuộc thế kỉ XXI."
+    },
+    {
+     "id": "t5-q29",
+     "q": "Năm 1998 kỉ niệm 300 năm Sài Gòn – Thành phố Hồ Chí Minh. Sài Gòn được thành lập năm nào?",
+     "options": [
+      "Năm 1798",
+      "Năm 1598",
+      "Năm 1698",
+      "Năm 2298"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Năm thành lập Sài Gòn.\nDấu hiệu nhận biết: \"kỉ niệm 300 năm\" nghĩa là đã trôi qua 300 năm kể từ khi thành lập.\nCách nghĩ: lấy năm kỉ niệm trừ đi 300.\nTự kiểm tra: năm thành lập phải trước năm 1998."
+    },
+    {
+     "id": "t5-q30",
+     "q": "Sài Gòn được thành lập năm 1698. Năm đó thuộc thế kỉ nào?",
+     "options": [
+      "Thế kỉ XVII",
+      "Thế kỉ XVI",
+      "Thế kỉ XVIII",
+      "Thế kỉ XIX"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Năm 1698 thuộc thế kỉ nào.\nDấu hiệu nhận biết: thế kỉ thứ mười sáu gồm các năm từ 1501 đến 1600; mỗi thế kỉ sau tiếp thêm 100 năm.\nCách nghĩ: năm 1698 nằm trong khoảng từ 1601 đến 1700 hay khoảng nào khác?\nTự kiểm tra: năm 19.. thuộc thế kỉ XX, vậy năm 16.. (trừ năm 1600) thuộc thế kỉ nào?"
+    },
+    {
+     "id": "t5-q31",
+     "q": "Năm 1782, James Watt hoàn thiện máy hơi nước. Năm kỉ niệm 500 năm sự kiện này thuộc thế kỉ nào?",
+     "options": [
+      "Thế kỉ XXII",
+      "Thế kỉ XXIII",
+      "Thế kỉ XXI",
+      "Thế kỉ XVIII"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thế kỉ của năm kỉ niệm 500 năm.\nDấu hiệu nhận biết: kỉ niệm 500 năm -> cộng thêm 500 năm.\nCách nghĩ: Bước 1: 1782 + 500 = ? Bước 2: năm đó nằm trong khoảng 2101 – 2200 hay 2201 – 2300?\nTự kiểm tra: thế kỉ XXI gồm các năm 2001 – 2100."
+    },
+    {
+     "id": "t5-q32",
+     "q": "Nam chạy một vòng sân hết 2 phút 30 giây. Nam chạy hai vòng như thế hết bao nhiêu giây?",
+     "options": [
+      "260 giây",
+      "500 giây",
+      "150 giây",
+      "300 giây"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thời gian chạy hai vòng.\nDấu hiệu nhận biết: đáp án tính bằng giây -> đổi 2 phút 30 giây ra giây.\nCách nghĩ: Bước 1: 2 phút 30 giây = 2 × 60 + 30 giây. Bước 2: nhân kết quả với 2.\nTự kiểm tra: một vòng là bao nhiêu giây? Hai vòng gấp đôi số đó."
+    },
+    {
+     "id": "t5-q33",
+     "q": "Năm nhuận, tháng Hai có bao nhiêu ngày?",
+     "options": [
+      "29 ngày",
+      "28 ngày",
+      "30 ngày",
+      "31 ngày"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Số ngày tháng Hai năm nhuận.\nDấu hiệu nhận biết: năm nhuận cứ 4 năm mới có một lần, khi đó tháng Hai dài hơn năm thường.\nCách nghĩ: năm thường tháng Hai có bao nhiêu ngày? Năm nhuận thêm mấy ngày?\nTự kiểm tra: tháng Hai luôn ít ngày hơn các tháng khác."
+    },
+    {
+     "id": "t5-q34",
+     "q": "Thửa ruộng 4 000 m² được chia thành 4 phần bằng nhau. Mỗi phần thu hoạch được khoảng 7 tạ thóc. Cả thửa ruộng thu hoạch được khoảng bao nhiêu tạ thóc?",
+     "figure": {
+      "type": "groups",
+      "count": 4,
+      "each": 7,
+      "icon": "🌾",
+      "caption": "4 phần ruộng, mỗi phần 7 tạ thóc"
+     },
+     "options": [
+      "11 tạ",
+      "7 tạ",
+      "28 tạ",
+      "280 tạ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số thóc cả thửa ruộng.\nDấu hiệu nhận biết: có 4 phần bằng nhau, mỗi phần 7 tạ.\nCách nghĩ: mỗi phần thu 7 tạ, 4 phần thì thu mấy lần 7 tạ?\nTự kiểm tra: 7 + 4 là cộng số phần với số tạ, không có nghĩa."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Bài 22–26. Phép cộng, phép trừ các số có nhiều chữ số. Tính chất giao hoán, kết hợp. Tìm hai số biết tổng và hiệu",
+   "theory": {
+    "intro": "Con luyện cộng, trừ các số có nhiều chữ số, dùng tính chất giao hoán và kết hợp để tính thuận tiện, và học cách giải bài toán \"Tìm hai số khi biết tổng và hiệu của hai số đó\".",
+    "sections": [
+     {
+      "heading": "1. Cộng, trừ các số có nhiều chữ số",
+      "content": "Đặt tính: viết các chữ số cùng hàng thẳng cột.\nTính từ phải sang trái. Cộng: được từ 10 trở lên thì nhớ 1 sang hàng bên trái. Trừ: chữ số trên bé hơn chữ số dưới thì mượn 1 chục, rồi trả 1 vào hàng bên trái của số trừ.\nThử lại: lấy hiệu cộng số trừ phải được số bị trừ; lấy tổng trừ một số hạng phải được số hạng kia.",
+      "examples": [
+       "Sách: 482 824 + 420 546 = 903 370.",
+       "Sách: 895 332 − 282 429 = 612 903.",
+       "Sách: vệ tinh xanh bay 474 000 m mỗi phút; vệ tinh đỏ bay xa hơn 201 km = 201 000 m, tức 474 000 + 201 000 = 675 000 (m)."
+      ]
+     },
+     {
+      "heading": "2. Tính chất giao hoán và kết hợp của phép cộng",
+      "content": "Tính chất giao hoán: khi đổi chỗ các số hạng trong một tổng thì tổng không thay đổi: a + b = b + a.\nTính chất kết hợp: khi cộng một tổng hai số với số thứ ba, ta có thể cộng số thứ nhất với tổng của số thứ hai và số thứ ba: (a + b) + c = a + (b + c).\nTính thuận tiện: ghép các số hạng có tổng là số tròn chục, tròn trăm, tròn nghìn để cộng trước.",
+      "examples": [
+       "Sách: 746 + 487 = 487 + 746.",
+       "Sách: 30 + 89 + 70 = (30 + 70) + 89 = 100 + 89 = 189.",
+       "Sách: 372 + 290 + 10 + 28 = (372 + 28) + (290 + 10) = 400 + 300 = 700."
+      ]
+     },
+     {
+      "heading": "3. Tìm hai số khi biết tổng và hiệu",
+      "content": "Vẽ sơ đồ: đoạn số lớn dài hơn đoạn số bé một đoạn bằng hiệu.\nCách 1 (tìm số bé trước): Số bé = (Tổng − Hiệu) : 2; Số lớn = Tổng − Số bé (hoặc Số bé + Hiệu).\nCách 2 (tìm số lớn trước): Số lớn = (Tổng + Hiệu) : 2; Số bé = Tổng − Số lớn.\nThử lại: số lớn + số bé = tổng; số lớn − số bé = hiệu.",
+      "figure": {
+       "type": "bar",
+       "rows": [
+        {
+         "label": "Trứng gà",
+         "segments": [
+          {
+           "size": 5,
+           "text": "?"
+          },
+          {
+           "size": 1.5,
+           "text": "10 quả"
+          }
+         ],
+         "total": "80 quả"
+        },
+        {
+         "label": "Trứng vịt",
+         "segments": [
+          {
+           "size": 5,
+           "text": "?"
+          }
+         ]
+        }
+       ],
+       "caption": "Tổng 80 quả, trứng gà nhiều hơn trứng vịt 10 quả"
+      },
+      "examples": [
+       "Sách: mẹ bán 80 quả trứng gà và trứng vịt, trứng gà nhiều hơn trứng vịt 10 quả. Trứng vịt: (80 − 10) : 2 = 35 (quả); trứng gà: 80 − 35 = 45 (quả).",
+       "Sách: Mai hơn em Mi 3 tuổi, tổng số tuổi hai chị em là 15. Tuổi Mi: (15 − 3) : 2 = 6; tuổi Mai: 6 + 3 = 9.",
+       "Sách: hình chữ nhật có chu vi 40 cm, chiều dài hơn chiều rộng 4 cm. Nửa chu vi 20 cm; chiều rộng (20 − 4) : 2 = 8 (cm); chiều dài 12 cm."
+      ]
+     }
+    ],
+    "memorize": [
+     "Đặt tính thẳng cột; cộng, trừ từ phải sang trái; nhớ hoặc mượn đúng hàng.",
+     "Giao hoán: a + b = b + a.",
+     "Kết hợp: (a + b) + c = a + (b + c).",
+     "Tính thuận tiện: ghép các số có tổng tròn chục, tròn trăm, tròn nghìn.",
+     "Số bé = (Tổng − Hiệu) : 2.",
+     "Số lớn = (Tổng + Hiệu) : 2.",
+     "Bài toán cho chu vi hình chữ nhật: lấy nửa chu vi làm tổng của chiều dài và chiều rộng."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t6-q1",
+     "q": "Kết quả của phép tính 139 820 + 240 134 là:",
+     "options": [
+      "379 954",
+      "379 944",
+      "369 954",
+      "379 964"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cộng hai số có sáu chữ số.\nDấu hiệu nhận biết: đặt tính thẳng cột, cộng từ hàng đơn vị.\nCách nghĩ: 0 + 4, 2 + 3, 8 + 1, ... cộng lần lượt từng hàng; hàng nào được từ 10 trở lên thì nhớ.\nTự kiểm tra: lấy kết quả trừ 240 134, phải được 139 820."
+    },
+    {
+     "id": "t6-q2",
+     "q": "Kết quả của phép tính 482 824 + 420 546 là:",
+     "options": [
+      "902 370",
+      "903 360",
+      "903 370",
+      "803 370"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cộng hai số có sáu chữ số, có nhớ.\nDấu hiệu nhận biết: 4 + 6 = 10 -> viết 0, nhớ 1 sang hàng chục.\nCách nghĩ: cộng từng hàng từ phải sang trái, nhớ cộng phần nhớ vào hàng tiếp theo.\nTự kiểm tra: ước lượng 480 000 + 420 000 = 900 000, kết quả phải gần số này."
+    },
+    {
+     "id": "t6-q3",
+     "q": "Kết quả của phép tính 548 393 + 28 110 là:",
+     "options": [
+      "829 493",
+      "576 403",
+      "566 503",
+      "576 503"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cộng số có sáu chữ số với số có năm chữ số.\nDấu hiệu nhận biết: hai số có số chữ số khác nhau -> đặt thẳng hàng đơn vị, không thẳng chữ số đầu tiên.\nCách nghĩ: viết 28 110 lùi sang phải sao cho chữ số 0 cuối thẳng với chữ số 3 cuối. Rồi cộng từ phải sang trái.\nTự kiểm tra: tổng phải lớn hơn 548 393 khoảng 28 nghìn."
+    },
+    {
+     "id": "t6-q4",
+     "q": "Mỗi phút, vệ tinh màu xanh bay được 474 000 m. Vệ tinh màu đỏ bay xa hơn vệ tinh màu xanh 201 km. Mỗi phút vệ tinh màu đỏ bay được bao nhiêu mét?",
+     "options": [
+      "474 201 m",
+      "675 000 m",
+      "273 000 m",
+      "695 100 m"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Quãng đường vệ tinh đỏ bay mỗi phút.\nDấu hiệu nhận biết: hai số đo khác đơn vị (m và km) -> đổi về mét.\nCách nghĩ: 1 km = 1 000 m, vậy 201 km = ? m. \"Xa hơn\" -> cộng thêm.\nTự kiểm tra: nếu cộng thẳng 474 000 + 201 là quên đổi đơn vị."
+    },
+    {
+     "id": "t6-q5",
+     "q": "Có 100 000 đồng, Mai mua một chiếc cặp giá 90 000 đồng. Với số tiền còn lại, Mai mua được thêm món nào? (bút 24 600 đồng, vở 9 500 đồng, bộ thước 15 000 đồng)",
+     "options": [
+      "Chiếc bút",
+      "Bộ thước",
+      "Quyển vở",
+      "Cả vở và bộ thước"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Món đồ mua thêm được.\nDấu hiệu nhận biết: tổng tiền cặp và món đồ không được quá 100 000 đồng.\nCách nghĩ: tính số tiền còn lại sau khi mua cặp, rồi xem món nào có giá không vượt quá số tiền đó.\nTự kiểm tra: cộng giá cặp với giá món con chọn, so với 100 000 đồng."
+    },
+    {
+     "id": "t6-q6",
+     "q": "Kết quả của phép tính 637 891 − 412 520 là:",
+     "options": [
+      "225 371",
+      "225 471",
+      "235 371",
+      "1 050 411"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Trừ hai số có sáu chữ số.\nDấu hiệu nhận biết: ở mọi hàng chữ số trên đều không bé hơn chữ số dưới -> không cần mượn.\nCách nghĩ: trừ lần lượt từ hàng đơn vị: 1 − 0, 9 − 2, 8 − 5, ...\nTự kiểm tra: lấy kết quả cộng 412 520, phải được 637 891."
+    },
+    {
+     "id": "t6-q7",
+     "q": "Kết quả của phép tính 895 332 − 282 429 là:",
+     "options": [
+      "613 903",
+      "612 903",
+      "612 913",
+      "613 117"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Trừ có mượn.\nDấu hiệu nhận biết: hàng đơn vị 2 < 9, hàng trăm 3 < 4 -> phải mượn.\nCách nghĩ: 12 − 9 = 3, nhớ 1 vào số trừ hàng chục: 2 + 1 = 3, 3 − 3 = 0, ... làm tiếp các hàng còn lại.\nTự kiểm tra: lấy kết quả cộng 282 429, phải được 895 332."
+    },
+    {
+     "id": "t6-q8",
+     "q": "Bình nhiên liệu của máy bay màu xanh chứa 240 373 l, của máy bay màu hồng chứa 25 350 l. Bình của máy bay màu xanh chứa nhiều hơn bao nhiêu lít?",
+     "options": [
+      "265 723 l",
+      "215 123 l",
+      "14 873 l",
+      "215 023 l"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhiều hơn bao nhiêu lít.\nDấu hiệu nhận biết: \"nhiều hơn bao nhiêu\" -> lấy số lớn trừ số bé.\nCách nghĩ: đặt tính 240 373 − 25 350, chú ý thẳng hàng đơn vị (25 350 có năm chữ số).\nTự kiểm tra: lấy kết quả cộng 25 350, phải được 240 373."
+    },
+    {
+     "id": "t6-q9",
+     "q": "Mua vé vào khu vui chơi: vé của bốn bạn hết 320 000 đồng, vé của Mi hết 50 000 đồng. Rô-bốt đưa cô bán vé tờ 500 000 đồng. Cô trả lại bao nhiêu tiền?",
+     "options": [
+      "130 000 đồng",
+      "180 000 đồng",
+      "370 000 đồng",
+      "230 000 đồng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số tiền được trả lại.\nDấu hiệu nhận biết: có hai khoản tiền vé phải trả -> cộng trước, rồi trừ.\nCách nghĩ: Bước 1: tổng tiền vé = 320 000 + 50 000. Bước 2: tiền trả lại = 500 000 − tổng tiền vé.\nTự kiểm tra: tiền trả lại + tiền vé phải bằng 500 000 đồng."
+    },
+    {
+     "id": "t6-q10",
+     "q": "Rô-bốt viết số 2 130 574. Xoá đi một chữ số để được số lớn nhất có sáu chữ số. Số đó là:",
+     "options": [
+      "213 574",
+      "130 574",
+      "230 574",
+      "213 057"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Xoá một chữ số để được số lớn nhất.\nDấu hiệu nhận biết: muốn số lớn thì chữ số đứng đầu phải lớn.\nCách nghĩ: thử xoá từng chữ số trong bốn chữ số đầu rồi so sánh các số có sáu chữ số tạo thành.\nTự kiểm tra: số còn lại phải giữ nguyên thứ tự các chữ số."
+    },
+    {
+     "id": "t6-q11",
+     "q": "Số thích hợp điền vào chỗ trống: 746 + 487 = 487 + ...",
+     "options": [
+      "487",
+      "1 233",
+      "259",
+      "746"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Điền số theo tính chất giao hoán.\nDấu hiệu nhận biết: hai vế có cùng các số hạng nhưng đổi chỗ.\nCách nghĩ: khi đổi chỗ các số hạng thì tổng không đổi. Vế phải đã có 487, còn thiếu số hạng nào của vế trái?\nTự kiểm tra: không cần tính tổng mà vẫn điền được."
+    },
+    {
+     "id": "t6-q12",
+     "q": "Chữ thích hợp điền vào chỗ trống: a + b + 23 = a + (... + 23)",
+     "options": [
+      "a",
+      "b",
+      "23",
+      "c"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điền theo tính chất kết hợp.\nDấu hiệu nhận biết: vế phải nhóm số hạng thứ hai và thứ ba vào ngoặc.\nCách nghĩ: các số hạng của vế trái theo thứ tự là gì? Số hạng nào đang đứng trước 23?\nTự kiểm tra: hai vế phải có đủ và đúng các số hạng giống nhau."
+    },
+    {
+     "id": "t6-q13",
+     "q": "Câu nào nêu đúng tính chất giao hoán của phép cộng?",
+     "options": [
+      "Khi đổi chỗ các số hạng trong một tổng thì tổng tăng lên",
+      "Muốn cộng ba số, ta phải cộng từ phải sang trái",
+      "Khi đổi chỗ các số hạng trong một tổng thì tổng không thay đổi",
+      "Khi thêm một số hạng thì tổng không thay đổi"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phát biểu tính chất giao hoán.\nDấu hiệu nhận biết: \"giao hoán\" nghĩa là đổi chỗ cho nhau.\nCách nghĩ: thử với 3 + 5 và 5 + 3: kết quả có khác nhau không?\nTự kiểm tra: tính chất kết hợp nói về việc nhóm các số hạng, không phải đổi chỗ."
+    },
+    {
+     "id": "t6-q14",
+     "q": "Tính bằng cách thuận tiện: 92 + 74 + 26 = ?",
+     "options": [
+      "192",
+      "182",
+      "202",
+      "166"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính tổng ba số một cách thuận tiện.\nDấu hiệu nhận biết: có hai số hạng cộng lại được số tròn chục, tròn trăm.\nCách nghĩ: 74 + 26 = ? (số tròn trăm). Sau đó cộng với 92.\nTự kiểm tra: tính lại theo thứ tự từ trái sang phải, kết quả phải giống."
+    },
+    {
+     "id": "t6-q15",
+     "q": "Tính bằng cách thuận tiện: 60 + 187 + 40 + 13 = ?",
+     "options": [
+      "290",
+      "300",
+      "310",
+      "200"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính tổng bốn số thuận tiện.\nDấu hiệu nhận biết: 60 và 40 ghép được số tròn trăm; 187 và 13 cũng vậy.\nCách nghĩ: (60 + 40) + (187 + 13) = ? + ?\nTự kiểm tra: kết quả phải là số tròn trăm."
+    },
+    {
+     "id": "t6-q16",
+     "q": "Tính bằng cách thuận tiện: 592 + 99 + 208 = ?",
+     "options": [
+      "889",
+      "799",
+      "909",
+      "899"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính tổng thuận tiện.\nDấu hiệu nhận biết: 592 và 208 có chữ số hàng đơn vị cộng lại được 10.\nCách nghĩ: (592 + 208) + 99. Tính tổng trong ngoặc ra số tròn trăm rồi cộng 99.\nTự kiểm tra: cộng 99 giống như cộng 100 rồi bớt 1."
+    },
+    {
+     "id": "t6-q17",
+     "q": "Với a = 1 975, b = 1 991, c = 2 025, giá trị của biểu thức (a + b) + c là:",
+     "options": [
+      "5 991",
+      "5 891",
+      "4 000",
+      "6 091"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính giá trị biểu thức chứa ba chữ.\nDấu hiệu nhận biết: có thể dùng tính chất kết hợp, giao hoán để ghép a và c.\nCách nghĩ: (a + b) + c = (a + c) + b. 1 975 + 2 025 = ? (số tròn nghìn), rồi cộng 1 991.\nTự kiểm tra: tính theo thứ tự ban đầu, kết quả phải giống nhau."
+    },
+    {
+     "id": "t6-q18",
+     "q": "Từ cổng làng đến nhà Việt dài 182 m, từ cổng làng đến cây cổ thụ dài 75 m, từ cây cổ thụ đến nhà Nam dài 218 m. Tổng ba quãng đường đó dài bao nhiêu mét?",
+     "options": [
+      "465 m",
+      "400 m",
+      "475 m",
+      "575 m"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tổng ba quãng đường.\nDấu hiệu nhận biết: 182 và 218 ghép được số tròn trăm.\nCách nghĩ: 182 + 75 + 218 = (182 + 218) + 75.\nTự kiểm tra: tổng phải lớn hơn 400 m."
+    },
+    {
+     "id": "t6-q19",
+     "q": "Mẹ bán 80 quả trứng gà và trứng vịt. Số trứng gà nhiều hơn số trứng vịt 10 quả. Mẹ bán bao nhiêu quả trứng vịt?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Trứng gà",
+        "segments": [
+         {
+          "size": 5,
+          "text": "?"
+         },
+         {
+          "size": 2,
+          "text": "10 quả"
+         }
+        ]
+       },
+       {
+        "label": "Trứng vịt",
+        "segments": [
+         {
+          "size": 5,
+          "text": "?"
+         }
+        ]
+       }
+      ],
+      "caption": "Tổng: 80 quả"
+     },
+     "options": [
+      "45 quả",
+      "40 quả",
+      "70 quả",
+      "35 quả"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số trứng vịt (số bé).\nDấu hiệu nhận biết: biết tổng (80) và hiệu (10) -> bài toán tổng – hiệu.\nCách nghĩ: bớt phần hơn đi thì hai phần bằng nhau: lấy tổng trừ hiệu, rồi chia 2 được số bé.\nTự kiểm tra: số trứng vịt + 10 = số trứng gà; hai số cộng lại phải bằng 80."
+    },
+    {
+     "id": "t6-q20",
+     "q": "Mai hơn em Mi 3 tuổi. Tổng số tuổi của hai chị em là 15 tuổi. Mai bao nhiêu tuổi?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Mai",
+        "segments": [
+         {
+          "size": 5,
+          "text": "?"
+         },
+         {
+          "size": 2,
+          "text": "3 tuổi"
+         }
+        ]
+       },
+       {
+        "label": "Mi",
+        "segments": [
+         {
+          "size": 5,
+          "text": "?"
+         }
+        ]
+       }
+      ],
+      "caption": "Tổng: 15 tuổi"
+     },
+     "options": [
+      "6 tuổi",
+      "9 tuổi",
+      "12 tuổi",
+      "7 tuổi"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tuổi của Mai (số lớn).\nDấu hiệu nhận biết: biết tổng số tuổi và hiệu số tuổi.\nCách nghĩ: Cách 1: tìm tuổi Mi = (15 − 3) : 2, rồi cộng thêm 3. Cách 2: tuổi Mai = (15 + 3) : 2.\nTự kiểm tra: tuổi Mai + tuổi Mi = 15 và tuổi Mai − tuổi Mi = 3."
+    },
+    {
+     "id": "t6-q21",
+     "q": "Lớp võ có 40 bạn. Số bạn nữ ít hơn số bạn nam là 10 bạn. Lớp võ có bao nhiêu bạn nữ?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Nam",
+        "segments": [
+         {
+          "size": 5,
+          "text": "?"
+         },
+         {
+          "size": 2,
+          "text": "10 bạn"
+         }
+        ]
+       },
+       {
+        "label": "Nữ",
+        "segments": [
+         {
+          "size": 5,
+          "text": "?"
+         }
+        ]
+       }
+      ],
+      "caption": "Tổng: 40 bạn"
+     },
+     "options": [
+      "25 bạn",
+      "20 bạn",
+      "15 bạn",
+      "30 bạn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số bạn nữ (số bé).\nDấu hiệu nhận biết: tổng 40, hiệu 10, nữ ít hơn nam.\nCách nghĩ: số bé = (tổng − hiệu) : 2.\nTự kiểm tra: số bạn nữ + 10 = số bạn nam; cộng hai số phải được 40."
+    },
+    {
+     "id": "t6-q22",
+     "q": "Có 175 học sinh đi tham quan, chia thành hai nhóm. Nhóm thứ nhất nhiều hơn nhóm thứ hai 15 học sinh. Nhóm thứ nhất có bao nhiêu học sinh?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Nhóm 1",
+        "segments": [
+         {
+          "size": 5,
+          "text": "?"
+         },
+         {
+          "size": 2,
+          "text": "15"
+         }
+        ]
+       },
+       {
+        "label": "Nhóm 2",
+        "segments": [
+         {
+          "size": 5,
+          "text": "?"
+         }
+        ]
+       }
+      ],
+      "caption": "Tổng: 175 học sinh"
+     },
+     "options": [
+      "95 học sinh",
+      "80 học sinh",
+      "90 học sinh",
+      "160 học sinh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số học sinh nhóm thứ nhất (số lớn).\nDấu hiệu nhận biết: tổng 175, hiệu 15.\nCách nghĩ: số lớn = (tổng + hiệu) : 2; hoặc tìm số bé trước rồi cộng thêm 15.\nTự kiểm tra: hai nhóm cộng lại phải bằng 175."
+    },
+    {
+     "id": "t6-q23",
+     "q": "Hình chữ nhật có chu vi 40 cm, chiều dài hơn chiều rộng 4 cm. Chiều rộng hình chữ nhật là:",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "labels": [
+       "?",
+       "?"
+      ],
+      "caption": "Chu vi 40 cm, dài hơn rộng 4 cm"
+     },
+     "options": [
+      "12 cm",
+      "8 cm",
+      "18 cm",
+      "16 cm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chiều rộng (số bé).\nDấu hiệu nhận biết: chu vi là tổng của 2 chiều dài và 2 chiều rộng -> tổng của dài và rộng là nửa chu vi.\nCách nghĩ: Bước 1: nửa chu vi = 40 : 2. Bước 2: chiều rộng = (nửa chu vi − 4) : 2.\nTự kiểm tra: (dài + rộng) × 2 phải bằng 40 cm."
+    },
+    {
+     "id": "t6-q24",
+     "q": "Tổng của hai số lẻ liên tiếp là 20. Hai số đó là:",
+     "options": [
+      "10 và 10",
+      "8 và 12",
+      "7 và 13",
+      "9 và 11"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm hai số lẻ liên tiếp.\nDấu hiệu nhận biết: hai số lẻ liên tiếp hơn kém nhau 2 -> hiệu bằng 2.\nCách nghĩ: số bé = (20 − 2) : 2; số lớn = số bé + 2.\nTự kiểm tra: cả hai số phải là số lẻ và đứng liền nhau trong dãy số lẻ."
+    },
+    {
+     "id": "t6-q25",
+     "q": "Trong bài toán tìm hai số khi biết tổng và hiệu, số bé được tính bằng:",
+     "options": [
+      "(Tổng − Hiệu) : 2",
+      "(Tổng + Hiệu) : 2",
+      "Tổng − Hiệu",
+      "(Tổng − Hiệu) × 2"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Công thức tìm số bé.\nDấu hiệu nhận biết: nhìn sơ đồ: đoạn số lớn dài hơn đoạn số bé đúng bằng hiệu.\nCách nghĩ: bỏ phần hơn (hiệu) khỏi tổng thì còn lại hai đoạn bằng nhau, mỗi đoạn là số bé.\nTự kiểm tra: thử với tổng 15, hiệu 3: số bé phải là 6."
+    },
+    {
+     "id": "t6-q26",
+     "q": "Mai và Mi tiết kiệm được tất cả 80 000 đồng. Mai tiết kiệm nhiều hơn Mi 10 000 đồng. Mai tiết kiệm được bao nhiêu tiền?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Mai",
+        "segments": [
+         {
+          "size": 5,
+          "text": "?"
+         },
+         {
+          "size": 2,
+          "text": "10 000"
+         }
+        ]
+       },
+       {
+        "label": "Mi",
+        "segments": [
+         {
+          "size": 5,
+          "text": "?"
+         }
+        ]
+       }
+      ],
+      "caption": "Tổng: 80 000 đồng"
+     },
+     "options": [
+      "35 000 đồng",
+      "40 000 đồng",
+      "45 000 đồng",
+      "70 000 đồng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số tiền của Mai (số lớn).\nDấu hiệu nhận biết: tổng 80 000, hiệu 10 000.\nCách nghĩ: số lớn = (tổng + hiệu) : 2. Có thể tính theo nghìn: (80 + 10) : 2 nghìn.\nTự kiểm tra: tiền Mai − tiền Mi = 10 000 đồng."
+    },
+    {
+     "id": "t6-q27",
+     "q": "Mai và Mi gấp được 154 con hạc giấy. Mai gấp nhiều hơn Mi 12 con. Mai gấp được bao nhiêu con hạc?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Mai",
+        "segments": [
+         {
+          "size": 5,
+          "text": "?"
+         },
+         {
+          "size": 2,
+          "text": "12 con"
+         }
+        ]
+       },
+       {
+        "label": "Mi",
+        "segments": [
+         {
+          "size": 5,
+          "text": "?"
+         }
+        ]
+       }
+      ],
+      "caption": "Tổng: 154 con"
+     },
+     "options": [
+      "71 con",
+      "77 con",
+      "142 con",
+      "83 con"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số hạc của Mai (số lớn).\nDấu hiệu nhận biết: tổng 154, hiệu 12.\nCách nghĩ: số lớn = (154 + 12) : 2.\nTự kiểm tra: lấy số hạc của Mai trừ 12 được số hạc của Mi; cộng hai số phải bằng 154."
+    },
+    {
+     "id": "t6-q28",
+     "q": "Hai trường trồng được 450 cây. Trường Lê Lợi trồng ít hơn trường Kim Đồng 28 cây. Trường Lê Lợi trồng được bao nhiêu cây?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Kim Đồng",
+        "segments": [
+         {
+          "size": 5,
+          "text": "?"
+         },
+         {
+          "size": 2,
+          "text": "28 cây"
+         }
+        ]
+       },
+       {
+        "label": "Lê Lợi",
+        "segments": [
+         {
+          "size": 5,
+          "text": "?"
+         }
+        ]
+       }
+      ],
+      "caption": "Tổng: 450 cây"
+     },
+     "options": [
+      "239 cây",
+      "211 cây",
+      "225 cây",
+      "422 cây"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số cây trường Lê Lợi (số bé).\nDấu hiệu nhận biết: tổng 450, hiệu 28; Lê Lợi ít hơn.\nCách nghĩ: số bé = (450 − 28) : 2.\nTự kiểm tra: số cây Lê Lợi + 28 = số cây Kim Đồng; cộng hai số phải được 450."
+    },
+    {
+     "id": "t6-q29",
+     "q": "Tính bằng cách thuận tiện: 73 833 + 3 992 − 3 833 = ?",
+     "options": [
+      "77 825",
+      "70 000",
+      "73 992",
+      "73 892"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính nhanh biểu thức cộng, trừ.\nDấu hiệu nhận biết: 73 833 và 3 833 có ba chữ số cuối giống nhau.\nCách nghĩ: đổi chỗ: 73 833 − 3 833 + 3 992. Phép trừ trước ra số tròn chục nghìn.\nTự kiểm tra: tính theo thứ tự từ trái sang phải, kết quả phải giống."
+    },
+    {
+     "id": "t6-q30",
+     "q": "Ba ngày quyên góp được 28 500 000 đồng, 47 250 000 đồng và 80 250 000 đồng. Tổng số tiền quyên góp được là:",
+     "options": [
+      "156 000 000 đồng",
+      "155 000 000 đồng",
+      "146 000 000 đồng",
+      "156 500 000 đồng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tổng ba số tiền.\nDấu hiệu nhận biết: các số đều tròn nghìn -> có thể cộng theo nghìn đồng; phần lẻ 500 nghìn, 250 nghìn, 250 nghìn cộng lại tròn 1 triệu.\nCách nghĩ: cộng phần triệu: 28 + 47 + 80 = ? triệu; cộng phần lẻ: 500 + 250 + 250 = ? nghìn (đổi ra triệu); rồi cộng hai phần.\nTự kiểm tra: cộng lại theo cách khác, kết quả phải giống."
+    },
+    {
+     "id": "t6-q31",
+     "q": "Tính nhẩm: 1 000 000 + 600 000 − 200 000 = ?",
+     "options": [
+      "1 800 000",
+      "1 400 000",
+      "1 600 000",
+      "400 000"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cộng, trừ nhẩm số tròn trăm nghìn.\nDấu hiệu nhận biết: tính từ trái sang phải; có thể đếm theo trăm nghìn.\nCách nghĩ: 1 000 000 = 10 trăm nghìn. 10 + 6 − 2 = ? trăm nghìn.\nTự kiểm tra: kết quả phải lớn hơn 1 000 000 vì cộng nhiều hơn trừ."
+    },
+    {
+     "id": "t6-q32",
+     "q": "Hai bao gạo cân nặng tất cả 30 kg. Bao thứ nhất nặng hơn bao thứ hai 8 kg. Bao thứ nhất nặng bao nhiêu ki-lô-gam?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Bao 1",
+        "segments": [
+         {
+          "size": 5,
+          "text": "?"
+         },
+         {
+          "size": 2,
+          "text": "8 kg"
+         }
+        ]
+       },
+       {
+        "label": "Bao 2",
+        "segments": [
+         {
+          "size": 5,
+          "text": "?"
+         }
+        ]
+       }
+      ],
+      "caption": "Tổng: 30 kg"
+     },
+     "options": [
+      "11 kg",
+      "22 kg",
+      "15 kg",
+      "19 kg"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cân nặng bao thứ nhất (số lớn).\nDấu hiệu nhận biết: tổng 30 kg, hiệu 8 kg.\nCách nghĩ: số lớn = (30 + 8) : 2.\nTự kiểm tra: hai bao cộng lại phải bằng 30 kg và hơn kém nhau 8 kg."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Bài 27–32. Hai đường thẳng vuông góc. Hai đường thẳng song song. Hình bình hành, hình thoi",
+   "theory": {
+    "intro": "Con nhận biết và vẽ hai đường thẳng vuông góc, hai đường thẳng song song; làm quen với hình bình hành và hình thoi cùng các đặc điểm của chúng.",
+    "sections": [
+     {
+      "heading": "1. Hai đường thẳng vuông góc",
+      "content": "Kéo dài hai cạnh kề nhau của hình chữ nhật ta được hai đường thẳng vuông góc với nhau.\nHai đường thẳng vuông góc tạo thành 4 góc vuông có chung đỉnh.\nDùng ê ke để kiểm tra hoặc vẽ hai đường thẳng vuông góc.\nKhông có ê ke: gấp tờ giấy sao cho đường thẳng gấp trùng khít lên chính nó, nếp gấp vuông góc với đường thẳng đó.",
+      "figure": {
+       "type": "shape",
+       "shape": "rect",
+       "caption": "Hai cạnh kề nhau của hình chữ nhật vuông góc với nhau"
+      },
+      "examples": [
+       "Sách: tứ giác ABCD có góc A và góc D vuông: AB vuông góc với AD, DA vuông góc với DC.",
+       "Sách: quanh em có hai mép kề nhau ở góc quyển vở, hai cạnh kề nhau của bảng, của mặt bàn vuông góc với nhau."
+      ]
+     },
+     {
+      "heading": "2. Hai đường thẳng song song",
+      "content": "Kéo dài hai cạnh đối diện của hình chữ nhật ta được hai đường thẳng song song với nhau.\nHai đường thẳng song song không bao giờ cắt nhau (dù kéo dài mãi).\nVẽ đường thẳng song song: dùng ê ke vẽ đường thẳng vuông góc với đường thẳng đã cho, rồi vẽ tiếp đường thẳng vuông góc với đường thẳng vừa vẽ.",
+      "examples": [
+       "Sách: trong hình chữ nhật ABCD: AB song song với DC, AD song song với BC.",
+       "Sách: trong hình vuông MNPQ: MN song song với QP, MQ song song với NP.",
+       "Sách: hai chiếc đũa đặt cạnh nhau, hai mép đối diện của quyển sách là hình ảnh hai đường thẳng song song."
+      ]
+     },
+     {
+      "heading": "3. Hình bình hành",
+      "content": "Hình bình hành có hai cặp cạnh đối diện song song và bằng nhau.\nVí dụ hình bình hành ABCD: AB song song với DC, AD song song với BC; AB = DC, AD = BC.\nChu vi hình bình hành bằng tổng độ dài bốn cạnh.",
+      "figure": {
+       "type": "shape",
+       "shape": "parallelogram",
+       "labels": [
+        "7 cm",
+        "4 cm"
+       ],
+       "caption": "Hình bình hành"
+      },
+      "examples": [
+       "Sách: ABCD và CDEG là hai hình bình hành, AB = 3 dm thì EG = 3 dm; các cạnh song song với CD là AB và EG."
+      ]
+     },
+     {
+      "heading": "4. Hình thoi",
+      "content": "Hình thoi có hai cặp cạnh đối diện song song và bốn cạnh bằng nhau.\nHai đường chéo của hình thoi vuông góc với nhau.\nChu vi hình thoi cạnh a là a × 4.",
+      "figure": {
+       "type": "shape",
+       "shape": "rhombus",
+       "labels": [
+        "5 cm",
+        "5 cm",
+        "5 cm",
+        "5 cm"
+       ],
+       "caption": "Hình thoi: bốn cạnh bằng nhau"
+      },
+      "examples": [
+       "Sách: hình thoi ABCD có hai đường chéo AC và BD cắt nhau tại O; AC vuông góc với BD.",
+       "Hình thoi cạnh 5 cm có chu vi 5 × 4 = 20 (cm)."
+      ]
+     }
+    ],
+    "memorize": [
+     "Hai đường thẳng vuông góc tạo thành 4 góc vuông chung đỉnh. Dùng ê ke để kiểm tra.",
+     "Hai đường thẳng song song không bao giờ cắt nhau.",
+     "Hình chữ nhật: hai cạnh kề nhau vuông góc; hai cạnh đối diện song song.",
+     "Hình bình hành: hai cặp cạnh đối diện song song và bằng nhau.",
+     "Hình thoi: hai cặp cạnh đối diện song song, bốn cạnh bằng nhau; hai đường chéo vuông góc.",
+     "Chu vi hình thoi cạnh a: a × 4."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t7-q1",
+     "q": "Hai đường thẳng vuông góc với nhau tạo thành:",
+     "options": [
+      "4 góc vuông chung đỉnh",
+      "2 góc vuông và 2 góc tù",
+      "2 góc nhọn và 2 góc tù",
+      "1 góc bẹt"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Hai đường thẳng vuông góc tạo thành những góc nào.\nDấu hiệu nhận biết: kéo dài hai cạnh kề nhau của hình chữ nhật.\nCách nghĩ: vẽ hai đường thẳng cắt nhau như dấu cộng \"+\". Đếm các góc quanh điểm cắt và dùng ê ke kiểm tra từng góc.\nTự kiểm tra: nếu có góc tù thì hai đường thẳng không vuông góc."
+    },
+    {
+     "id": "t7-q2",
+     "q": "Dụng cụ thường dùng để kiểm tra hai đường thẳng có vuông góc với nhau không là:",
+     "options": [
+      "com-pa",
+      "thước dây",
+      "ê ke",
+      "cân đĩa"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Dụng cụ kiểm tra góc vuông.\nDấu hiệu nhận biết: dụng cụ hình tam giác có một góc vuông.\nCách nghĩ: com-pa dùng để vẽ hình tròn. Dụng cụ nào có sẵn một góc vuông để áp vào chỗ hai đường thẳng cắt nhau?\nTự kiểm tra: đặt góc vuông của dụng cụ vào chỗ hai đường thẳng cắt nhau."
+    },
+    {
+     "id": "t7-q3",
+     "q": "Trong hình chữ nhật ABCD, cạnh AB vuông góc với cạnh nào?",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "caption": "Hình chữ nhật ABCD"
+     },
+     "options": [
+      "CD",
+      "AC",
+      "Không có cạnh nào",
+      "AD"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cạnh vuông góc với AB.\nDấu hiệu nhận biết: trong hình chữ nhật, hai cạnh kề nhau (chung một đỉnh) thì vuông góc.\nCách nghĩ: cạnh AB có hai đầu là A và B. Cạnh nào cũng đi ra từ đỉnh A hoặc đỉnh B?\nTự kiểm tra: cạnh đối diện với AB thì song song với AB, không vuông góc."
+    },
+    {
+     "id": "t7-q4",
+     "q": "Trong hình chữ nhật ABCD, các cặp cạnh song song với nhau là:",
+     "options": [
+      "AB và AD; BC và CD",
+      "AB và DC; AD và BC",
+      "AB và BC; CD và DA",
+      "AC và BD"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Các cặp cạnh song song trong hình chữ nhật.\nDấu hiệu nhận biết: hai cạnh đối diện của hình chữ nhật song song với nhau.\nCách nghĩ: cạnh đối diện là cạnh không có chung đỉnh. Cạnh nào không chung đỉnh với AB?\nTự kiểm tra: AC và BD là đường chéo, không phải cạnh."
+    },
+    {
+     "id": "t7-q5",
+     "q": "Hai đường thẳng song song thì:",
+     "options": [
+      "cắt nhau tại một điểm",
+      "tạo thành 4 góc vuông",
+      "không bao giờ cắt nhau",
+      "cắt nhau khi kéo dài ra"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đặc điểm của hai đường thẳng song song.\nDấu hiệu nhận biết: hai thanh ray đường tàu hay hai mép đối diện của quyển sách.\nCách nghĩ: tưởng tượng kéo dài hai mép đối diện của quyển sách mãi mãi: chúng có gặp nhau không?\nTự kiểm tra: tạo thành 4 góc vuông là đặc điểm của hai đường thẳng vuông góc."
+    },
+    {
+     "id": "t7-q6",
+     "q": "Hình ảnh nào dưới đây gợi nên hai đường thẳng song song?",
+     "options": [
+      "Hai mép đối diện của quyển sách",
+      "Hai kim đồng hồ lúc 3 giờ",
+      "Hai cạnh kề nhau của bảng",
+      "Hai lưỡi kéo đang mở"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Ví dụ thực tế về hai đường thẳng song song.\nDấu hiệu nhận biết: song song là không bao giờ gặp nhau.\nCách nghĩ: xét từng hình ảnh: hai đường đó có chung một điểm (cắt nhau) không?\nTự kiểm tra: hai kim đồng hồ luôn gặp nhau ở tâm đồng hồ."
+    },
+    {
+     "id": "t7-q7",
+     "q": "Hình ảnh nào dưới đây gợi nên hai đường thẳng vuông góc?",
+     "options": [
+      "Hai chiếc đũa đặt cạnh nhau",
+      "Hai mép kề nhau ở góc quyển vở",
+      "Hai thanh ray đường tàu",
+      "Hai mép đối diện của mặt bàn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ví dụ về hai đường thẳng vuông góc.\nDấu hiệu nhận biết: vuông góc là cắt nhau và tạo thành góc vuông.\nCách nghĩ: hình ảnh nào có hai đường gặp nhau ở một góc giống góc ê ke?\nTự kiểm tra: hai đường không gặp nhau thì không thể vuông góc."
+    },
+    {
+     "id": "t7-q8",
+     "q": "Không có ê ke, làm thế nào để vẽ một đường thẳng vuông góc với đường thẳng AB trên tờ giấy?",
+     "options": [
+      "Kẻ một đường thẳng bất kì cắt AB",
+      "Kẻ theo mép thước một đường không cắt AB",
+      "Dùng thước dây đo độ dài AB",
+      "Gấp tờ giấy sao cho đường thẳng AB trùng khít lên chính nó, rồi kẻ theo nếp gấp"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách tạo đường vuông góc khi không có ê ke.\nDấu hiệu nhận biết: nếp gấp chia đôi một đường thẳng tạo ra hai góc bằng nhau.\nCách nghĩ: khi gấp để hai nửa của AB chồng khít lên nhau, hai góc ở hai bên nếp gấp bằng nhau và cộng lại thành góc bẹt. Mỗi góc là góc gì?\nTự kiểm tra: một đường cắt AB bất kì chưa chắc tạo góc vuông."
+    },
+    {
+     "id": "t7-q9",
+     "q": "Lúc 3 giờ, kim giờ và kim phút của đồng hồ:",
+     "figure": {
+      "type": "clock",
+      "hour": 3,
+      "minute": 0
+     },
+     "options": [
+      "vuông góc với nhau",
+      "song song với nhau",
+      "trùng nhau",
+      "tạo thành góc bẹt"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vị trí của hai kim lúc 3 giờ.\nDấu hiệu nhận biết: kim phút chỉ số 12, kim giờ chỉ số 3.\nCách nghĩ: hai kim gặp nhau ở tâm đồng hồ và tạo thành góc 90°. Hai đường tạo góc 90° gọi là gì?\nTự kiểm tra: hai kim luôn chung một điểm nên không thể song song."
+    },
+    {
+     "id": "t7-q10",
+     "q": "Việt xếp que diêm thành các chữ cái E, L, V, A. Chữ nào có cả que diêm song song và que diêm vuông góc?",
+     "options": [
+      "Chữ L",
+      "Chữ V",
+      "Chữ E",
+      "Chữ A"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chữ cái có cả cặp que song song và cặp que vuông góc.\nDấu hiệu nhận biết: cần ít nhất hai que nằm ngang (song song) và một que dọc cắt chúng thành góc vuông.\nCách nghĩ: vẽ từng chữ cái bằng các nét thẳng; chữ nào có nét ngang song song nhau và có nét dọc vuông góc với chúng?\nTự kiểm tra: chữ chỉ có một góc vuông mà không có hai nét song song thì chưa đủ."
+    },
+    {
+     "id": "t7-q11",
+     "q": "Hình bình hành có đặc điểm:",
+     "options": [
+      "Bốn góc đều là góc vuông",
+      "Chỉ có một cặp cạnh song song",
+      "Ba cạnh bằng nhau",
+      "Hai cặp cạnh đối diện song song và bằng nhau"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đặc điểm của hình bình hành.\nDấu hiệu nhận biết: hình bình hành trông giống hình chữ nhật bị \"xô nghiêng\".\nCách nghĩ: khi xô nghiêng hình chữ nhật, các cạnh đối diện có còn song song không? Độ dài các cạnh có thay đổi không?\nTự kiểm tra: khi bị xô nghiêng thì các góc không còn vuông nữa."
+    },
+    {
+     "id": "t7-q12",
+     "q": "Hình thoi có đặc điểm:",
+     "options": [
+      "Bốn góc đều là góc vuông",
+      "Hai cặp cạnh đối diện song song và bốn cạnh bằng nhau",
+      "Hai cạnh dài, hai cạnh ngắn",
+      "Không có cạnh nào song song"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đặc điểm của hình thoi.\nDấu hiệu nhận biết: hình thoi giống hình vuông bị \"xô nghiêng\".\nCách nghĩ: hình vuông có bốn cạnh thế nào? Khi xô nghiêng, độ dài các cạnh có đổi không?\nTự kiểm tra: hai cạnh dài, hai cạnh ngắn là đặc điểm của hình bình hành nói chung."
+    },
+    {
+     "id": "t7-q13",
+     "q": "Hình bình hành ABCD có cạnh AB dài 3 dm. Cạnh DC dài bao nhiêu?",
+     "figure": {
+      "type": "shape",
+      "shape": "parallelogram",
+      "caption": "Hình bình hành ABCD, AB = 3 dm"
+     },
+     "options": [
+      "6 dm",
+      "4 dm",
+      "3 dm",
+      "12 dm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Độ dài cạnh đối diện với AB.\nDấu hiệu nhận biết: trong hình bình hành, hai cạnh đối diện bằng nhau.\nCách nghĩ: DC có phải là cạnh đối diện với AB không (không chung đỉnh)?\nTự kiểm tra: không cần tính gì, chỉ cần nhớ đặc điểm của hình bình hành."
+    },
+    {
+     "id": "t7-q14",
+     "q": "ABCD và CDEG là hai hình bình hành. Những cạnh song song với cạnh CD là:",
+     "options": [
+      "AB và EG",
+      "AD và BC",
+      "DE và CG",
+      "AB và DE"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Các cạnh song song với CD.\nDấu hiệu nhận biết: CD là cạnh chung của hai hình bình hành.\nCách nghĩ: trong hình ABCD, cạnh nào đối diện với CD? Trong hình CDEG, cạnh nào đối diện với CD?\nTự kiểm tra: các cạnh chung đỉnh với CD thì cắt CD, không song song."
+    },
+    {
+     "id": "t7-q15",
+     "q": "Hình thoi ABCD có hai đường chéo AC và BD. Hai đường chéo đó:",
+     "options": [
+      "song song với nhau",
+      "vuông góc với nhau",
+      "không cắt nhau",
+      "luôn dài bằng một cạnh"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Vị trí của hai đường chéo hình thoi.\nDấu hiệu nhận biết: hai đường chéo cắt nhau tại một điểm O ở giữa hình thoi.\nCách nghĩ: dùng ê ke đặt vào điểm O, kiểm tra góc tạo bởi hai đường chéo.\nTự kiểm tra: hai đường cắt nhau thì không thể song song."
+    },
+    {
+     "id": "t7-q16",
+     "q": "Hình thoi có cạnh dài 5 cm. Chu vi hình thoi là:",
+     "figure": {
+      "type": "shape",
+      "shape": "rhombus",
+      "labels": [
+       "5 cm",
+       "5 cm",
+       "5 cm",
+       "5 cm"
+      ]
+     },
+     "options": [
+      "10 cm",
+      "25 cm",
+      "15 cm",
+      "20 cm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chu vi hình thoi.\nDấu hiệu nhận biết: bốn cạnh hình thoi bằng nhau.\nCách nghĩ: chu vi = độ dài một cạnh × 4.\nTự kiểm tra: 5 × 5 là cách tính diện tích hình vuông, không phải chu vi."
+    },
+    {
+     "id": "t7-q17",
+     "q": "Hình bình hành có hai cạnh kề nhau dài 7 cm và 4 cm. Chu vi hình bình hành là:",
+     "figure": {
+      "type": "shape",
+      "shape": "parallelogram",
+      "labels": [
+       "7 cm",
+       "4 cm"
+      ]
+     },
+     "options": [
+      "22 cm",
+      "11 cm",
+      "28 cm",
+      "18 cm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chu vi hình bình hành.\nDấu hiệu nhận biết: hai cạnh đối diện bằng nhau -> có hai cạnh 7 cm và hai cạnh 4 cm.\nCách nghĩ: chu vi = (7 + 4) × 2, giống cách tính chu vi hình chữ nhật.\nTự kiểm tra: 7 + 4 mới chỉ là nửa chu vi."
+    },
+    {
+     "id": "t7-q18",
+     "q": "Chu vi một hình thoi là 32 cm. Độ dài mỗi cạnh của hình thoi là:",
+     "options": [
+      "16 cm",
+      "28 cm",
+      "8 cm",
+      "128 cm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Độ dài một cạnh hình thoi khi biết chu vi.\nDấu hiệu nhận biết: chu vi gồm bốn cạnh bằng nhau.\nCách nghĩ: chu vi = cạnh × 4, vậy cạnh = chu vi : 4.\nTự kiểm tra: lấy cạnh nhân 4, phải được 32 cm."
+    },
+    {
+     "id": "t7-q19",
+     "q": "Các hình được xếp theo quy luật: thoi, bình hành, thoi, bình hành, thoi, ... Hình tiếp theo là:",
+     "options": [
+      "Hình thoi",
+      "Hình chữ nhật",
+      "Hình tam giác",
+      "Hình bình hành"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm hình tiếp theo theo quy luật.\nDấu hiệu nhận biết: hai hình lặp lại xen kẽ nhau.\nCách nghĩ: hình cuối cùng trong dãy là hình gì? Sau hình đó theo quy luật là hình nào?\nTự kiểm tra: đọc to dãy hình kể cả hình con chọn, nghe có đều đặn không."
+    },
+    {
+     "id": "t7-q20",
+     "q": "Tứ giác ABCD có góc đỉnh A và góc đỉnh D là góc vuông. Những cặp cạnh vuông góc với nhau là:",
+     "options": [
+      "AB và BC; BC và CD",
+      "AB và AD; DA và DC",
+      "AB và DC; AD và BC",
+      "AB và AD; BC và CD"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Các cặp cạnh vuông góc.\nDấu hiệu nhận biết: góc vuông ở đỉnh nào thì hai cạnh đi ra từ đỉnh đó vuông góc với nhau.\nCách nghĩ: ở đỉnh A có hai cạnh nào? Ở đỉnh D có hai cạnh nào?\nTự kiểm tra: góc B và góc C không vuông nên các cạnh ở đó không vuông góc."
+    },
+    {
+     "id": "t7-q21",
+     "q": "Cũng tứ giác ABCD có góc A và góc D vuông, cạnh AB và cạnh DC cùng vuông góc với AD. Hai cạnh AB và DC:",
+     "options": [
+      "vuông góc với nhau",
+      "cắt nhau tại A",
+      "song song với nhau",
+      "bằng nhau"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Quan hệ giữa AB và DC.\nDấu hiệu nhận biết: hai đường thẳng cùng vuông góc với một đường thẳng thứ ba.\nCách nghĩ: nhớ cách vẽ hai đường thẳng song song bằng ê ke: vẽ hai đường cùng vuông góc với một đường thẳng.\nTự kiểm tra: đề không cho biết độ dài AB và DC, nên không kết luận được chúng bằng nhau."
+    },
+    {
+     "id": "t7-q22",
+     "q": "Hình chữ nhật có bao nhiêu cặp cạnh vuông góc với nhau (hai cạnh kề nhau)?",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "caption": "Hình chữ nhật ABCD"
+     },
+     "options": [
+      "4 cặp",
+      "2 cặp",
+      "1 cặp",
+      "3 cặp"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm các cặp cạnh kề nhau vuông góc.\nDấu hiệu nhận biết: mỗi góc của hình chữ nhật là góc vuông, tạo bởi một cặp cạnh kề nhau.\nCách nghĩ: hình chữ nhật có mấy góc vuông? Mỗi góc vuông ứng với một cặp cạnh vuông góc.\nTự kiểm tra: liệt kê các cặp: AB và AD, AB và BC, ..."
+    },
+    {
+     "id": "t7-q23",
+     "q": "Trong hình vuông MNPQ, cạnh MN song song với cạnh nào?",
+     "figure": {
+      "type": "shape",
+      "shape": "square",
+      "caption": "Hình vuông MNPQ"
+     },
+     "options": [
+      "MQ",
+      "QP",
+      "NP",
+      "MP"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cạnh song song với MN.\nDấu hiệu nhận biết: trong hình vuông, hai cạnh đối diện song song.\nCách nghĩ: cạnh đối diện với MN là cạnh không có chung đỉnh M hay N.\nTự kiểm tra: MP là đường chéo, không phải cạnh."
+    },
+    {
+     "id": "t7-q24",
+     "q": "Trên mặt giấy, hai đường thẳng cùng vuông góc với một đường thẳng thứ ba thì:",
+     "options": [
+      "vuông góc với nhau",
+      "cắt nhau",
+      "trùng nhau",
+      "song song với nhau"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Quan hệ giữa hai đường thẳng cùng vuông góc với đường thứ ba.\nDấu hiệu nhận biết: nhìn hai cạnh đối diện của hình chữ nhật, chúng cùng vuông góc với cạnh nào?\nCách nghĩ: hai cạnh AD và BC cùng vuông góc với AB. AD và BC có cắt nhau không?\nTự kiểm tra: vẽ thử trên giấy kẻ ô vuông."
+    },
+    {
+     "id": "t7-q25",
+     "q": "Hình nào có hai cặp cạnh đối diện song song nhưng KHÔNG có góc vuông?",
+     "options": [
+      "Hình bình hành (không phải hình chữ nhật)",
+      "Hình chữ nhật",
+      "Hình vuông",
+      "Hình tam giác"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hình có hai cặp cạnh song song mà không có góc vuông.\nDấu hiệu nhận biết: hình chữ nhật, hình vuông có 4 góc vuông.\nCách nghĩ: hình nào \"xô nghiêng\" từ hình chữ nhật mà các cạnh đối diện vẫn song song?\nTự kiểm tra: hình tam giác chỉ có ba cạnh nên không có hai cặp cạnh đối diện."
+    },
+    {
+     "id": "t7-q26",
+     "q": "Hình thoi có mấy cạnh bằng nhau?",
+     "figure": {
+      "type": "shape",
+      "shape": "rhombus",
+      "caption": "Hình thoi"
+     },
+     "options": [
+      "2 cạnh",
+      "3 cạnh",
+      "4 cạnh",
+      "Không có cạnh nào"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số cạnh bằng nhau của hình thoi.\nDấu hiệu nhận biết: hình thoi giống hình vuông bị xô nghiêng.\nCách nghĩ: hình vuông có các cạnh thế nào với nhau? Xô nghiêng có làm cạnh dài ra hay ngắn đi không?\nTự kiểm tra: đếm số cạnh của hình thoi trước."
+    },
+    {
+     "id": "t7-q27",
+     "q": "Hình nào dưới đây KHÔNG có cặp cạnh nào song song?",
+     "options": [
+      "Hình bình hành",
+      "Hình thoi",
+      "Hình chữ nhật",
+      "Hình tam giác"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hình không có cạnh song song.\nDấu hiệu nhận biết: hai cạnh song song thì không bao giờ gặp nhau.\nCách nghĩ: ở mỗi hình, có cặp cạnh nào không chung đỉnh không? Nếu mọi cặp cạnh đều chung đỉnh thì không có cạnh song song.\nTự kiểm tra: vẽ thử hình con chọn, xem có hai cạnh nào không chung đỉnh không."
+    },
+    {
+     "id": "t7-q28",
+     "q": "Câu nào dưới đây đúng?",
+     "options": [
+      "Hình bình hành luôn có bốn góc vuông",
+      "Hình chữ nhật cũng có hai cặp cạnh đối diện song song",
+      "Hình thoi có hai cạnh dài và hai cạnh ngắn",
+      "Hai đường thẳng song song thì cắt nhau"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn câu đúng về các hình đã học.\nDấu hiệu nhận biết: nhớ lại đặc điểm của hình chữ nhật, hình bình hành, hình thoi.\nCách nghĩ: đọc từng câu, so với đặc điểm đã học. Ví dụ: hình bình hành có cần góc vuông không?\nTự kiểm tra: một câu sai chỉ cần có một hình ví dụ ngược lại."
+    },
+    {
+     "id": "t7-q29",
+     "q": "Qua điểm H nằm ngoài đường thẳng AB, Mai dùng ê ke vẽ đường thẳng CD vuông góc với AB. Góc tạo bởi CD và AB là:",
+     "options": [
+      "góc nhọn",
+      "góc tù",
+      "góc vuông",
+      "góc bẹt"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Loại góc tạo bởi hai đường thẳng vuông góc.\nDấu hiệu nhận biết: \"vuông góc\" -> hai đường thẳng cắt nhau theo góc của ê ke.\nCách nghĩ: góc của ê ke dùng để vẽ có số đo 90°. Góc có số đo 90° gọi là gì?\nTự kiểm tra: góc bẹt là khi hai cạnh thẳng hàng, không phải khi cắt nhau."
+    },
+    {
+     "id": "t7-q30",
+     "q": "Hình vuông có mấy cặp cạnh song song với nhau?",
+     "figure": {
+      "type": "shape",
+      "shape": "square",
+      "caption": "Hình vuông MNPQ"
+     },
+     "options": [
+      "2 cặp",
+      "1 cặp",
+      "4 cặp",
+      "Không có cặp nào"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm cặp cạnh song song của hình vuông.\nDấu hiệu nhận biết: cạnh song song là hai cạnh đối diện (không chung đỉnh).\nCách nghĩ: hình vuông MNPQ: cạnh MN đối diện cạnh nào? Cạnh MQ đối diện cạnh nào? Đếm số cặp.\nTự kiểm tra: hai cạnh kề nhau thì vuông góc chứ không song song."
+    },
+    {
+     "id": "t7-q31",
+     "q": "Lúc 6 giờ, kim giờ và kim phút nằm như thế nào?",
+     "figure": {
+      "type": "clock",
+      "hour": 6,
+      "minute": 0
+     },
+     "options": [
+      "Vuông góc với nhau",
+      "Thẳng hàng, tạo thành góc bẹt",
+      "Song song với nhau",
+      "Tạo thành góc nhọn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Vị trí hai kim lúc 6 giờ.\nDấu hiệu nhận biết: kim phút chỉ số 12, kim giờ chỉ số 6.\nCách nghĩ: số 12 và số 6 nằm ở hai đầu đối diện của mặt đồng hồ. Hai kim nối tâm với hai số đó nằm thế nào?\nTự kiểm tra: hai kim có chung điểm ở tâm nên không song song."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "title": "Bài 33–37. Ôn tập học kì 1",
+   "theory": {
+    "intro": "Bài ôn tập tổng hợp những gì con đã học ở học kì 1: các số đến lớp triệu, phép cộng, phép trừ, nhân chia với số có một chữ số, các đơn vị đo, góc và các hình đã học, bài toán tổng – hiệu.",
+    "sections": [
+     {
+      "heading": "1. Ôn tập các số đến lớp triệu",
+      "content": "Đọc, viết số theo từng lớp: lớp triệu – lớp nghìn – lớp đơn vị.\nGiá trị của một chữ số phụ thuộc vào hàng của nó.\nSo sánh, xếp thứ tự: nhiều chữ số hơn thì lớn hơn; cùng số chữ số thì so từ trái sang phải.\nLàm tròn: nhìn chữ số ở hàng ngay bên phải hàng cần làm tròn.",
+      "examples": [
+       "Sách: 517 906 384: lớp triệu gồm các chữ số 5, 1, 7; lớp nghìn gồm 9, 0, 6; lớp đơn vị gồm 3, 8, 4.",
+       "Sách: số học sinh tiểu học cả nước ngày 30/9/2020 là 8 891 344; làm tròn đến hàng trăm được 8 891 300, đến hàng trăm nghìn được 8 900 000."
+      ]
+     },
+     {
+      "heading": "2. Ôn tập phép cộng, phép trừ và biểu thức",
+      "content": "Đặt tính thẳng cột, tính từ phải sang trái.\nTính thuận tiện bằng tính chất giao hoán, kết hợp.\nThứ tự thực hiện: trong ngoặc trước; nhân, chia trước; cộng, trừ sau.",
+      "examples": [
+       "Sách: 16 370 + 6 090 + 2 530 + 4 010 = (16 370 + 2 530) + (6 090 + 4 010) = 18 900 + 10 100 = 29 000.",
+       "Sách: 26 000 + 9 015 × 6 = 26 000 + 54 090 = 80 090."
+      ]
+     },
+     {
+      "heading": "3. Ôn tập đo lường",
+      "content": "Khối lượng: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg.\nDiện tích: 1 cm² = 100 mm²; 1 dm² = 100 cm²; 1 m² = 100 dm².\nThời gian: 1 phút = 60 giây; 1 thế kỉ = 100 năm.\nSo sánh hai số đo: đổi về cùng một đơn vị rồi so sánh.",
+      "examples": [
+       "Sách: 5 tạ 4 yến = 540 kg > 538 kg.",
+       "Sách: 2 m² 5 dm² = 205 dm² < 250 dm².",
+       "Sách: mảnh đất hình chữ nhật dài 15 m, rộng kém chiều dài 6 m có diện tích 15 × 9 = 135 (m²)."
+      ]
+     },
+     {
+      "heading": "4. Ôn tập hình học và giải toán",
+      "content": "Góc nhọn < góc vuông (90°) < góc tù < góc bẹt (180°).\nHình bình hành: hai cặp cạnh đối diện song song và bằng nhau. Hình thoi: thêm bốn cạnh bằng nhau.\nBài toán tổng – hiệu: Số bé = (Tổng − Hiệu) : 2; Số lớn = (Tổng + Hiệu) : 2.",
+      "figure": {
+       "type": "bar",
+       "rows": [
+        {
+         "label": "Xe 1",
+         "segments": [
+          {
+           "size": 5,
+           "text": "?"
+          },
+          {
+           "size": 1,
+           "text": "4 tạ"
+          }
+         ],
+         "total": "5 tấn"
+        },
+        {
+         "label": "Xe 2",
+         "segments": [
+          {
+           "size": 5,
+           "text": "?"
+          }
+         ]
+        }
+       ],
+       "caption": "Hai xe chở 5 tấn muối, xe 1 chở nhiều hơn xe 2 là 4 tạ"
+      },
+      "examples": [
+       "Sách: hai xe chở 5 tấn muối, xe thứ nhất chở nhiều hơn xe thứ hai 4 tạ. Đổi 5 tấn = 50 tạ; xe thứ nhất: (50 + 4) : 2 = 27 (tạ); xe thứ hai: 50 − 27 = 23 (tạ)."
+      ]
+     }
+    ],
+    "memorize": [
+     "Lớp triệu – lớp nghìn – lớp đơn vị, mỗi lớp ba hàng.",
+     "So sánh số: nhiều chữ số hơn thì lớn hơn; cùng số chữ số thì so từ trái sang phải.",
+     "Trong ngoặc trước; nhân, chia trước; cộng, trừ sau.",
+     "Yến, tạ, tấn liền nhau gấp 10 lần; mm², cm², dm², m² liền nhau gấp 100 lần.",
+     "Góc vuông 90°, góc bẹt 180°.",
+     "Số bé = (Tổng − Hiệu) : 2; Số lớn = (Tổng + Hiệu) : 2.",
+     "So sánh, tính toán số đo: đổi về cùng đơn vị trước."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t8-q1",
+     "q": "Số 517 906 384 có các chữ số thuộc lớp triệu là:",
+     "options": [
+      "5, 1, 7",
+      "9, 0, 6",
+      "3, 8, 4",
+      "5, 1, 7, 9"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Các chữ số của lớp triệu.\nDấu hiệu nhận biết: tách số thành các lớp, mỗi lớp ba chữ số, tính từ phải sang trái.\nCách nghĩ: ba chữ số cuối là lớp đơn vị, ba chữ số tiếp theo là lớp nghìn, phần còn lại bên trái là lớp triệu.\nTự kiểm tra: lớp triệu luôn nằm ở bên trái cùng."
+    },
+    {
+     "id": "t8-q2",
+     "q": "Số 517 906 384 đọc là:",
+     "options": [
+      "Năm trăm mười bảy triệu chín trăm sáu mươi nghìn ba trăm tám mươi tư",
+      "Năm mươi mốt triệu bảy trăm chín mươi nghìn sáu trăm ba mươi tám",
+      "Năm trăm mười bảy triệu chín trăm linh sáu nghìn ba trăm tám mươi tư",
+      "Năm trăm mười bảy nghìn chín trăm linh sáu triệu ba trăm tám mươi tư"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đọc số có chín chữ số.\nDấu hiệu nhận biết: lớp nghìn là 906 -> hàng chục bằng 0, đọc \"linh\".\nCách nghĩ: đọc lớp triệu (517) + \"triệu\", lớp nghìn (906) + \"nghìn\", rồi lớp đơn vị (384).\nTự kiểm tra: tên lớp đọc theo thứ tự triệu trước, nghìn sau."
+    },
+    {
+     "id": "t8-q3",
+     "q": "Số 815 036 viết thành tổng là:",
+     "options": [
+      "800 000 + 10 000 + 5 000 + 300 + 6",
+      "800 000 + 15 000 + 36",
+      "80 000 + 10 000 + 5 000 + 30 + 6",
+      "800 000 + 10 000 + 5 000 + 30 + 6"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Phân tích số thành tổng các hàng.\nDấu hiệu nhận biết: chữ số hàng trăm là 0 nên không có số hạng hàng trăm.\nCách nghĩ: viết giá trị từng chữ số khác 0 theo hàng: trăm nghìn, chục nghìn, nghìn, chục, đơn vị.\nTự kiểm tra: cộng tổng con chọn, phải được 815 036."
+    },
+    {
+     "id": "t8-q4",
+     "q": "Trong số 4 297 603, chữ số 4 có giá trị là:",
+     "options": [
+      "400 000",
+      "4 000 000",
+      "40 000",
+      "4 000"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Giá trị của chữ số 4.\nDấu hiệu nhận biết: số có bảy chữ số, chữ số đầu tiên ở hàng triệu.\nCách nghĩ: viết 4 rồi thêm các chữ số 0 thay cho mọi hàng đứng sau nó.\nTự kiểm tra: đếm số chữ số 0 bằng số chữ số đứng sau chữ số 4."
+    },
+    {
+     "id": "t8-q5",
+     "q": "Trong số 703 410, chữ số 7 có giá trị là:",
+     "options": [
+      "70 000",
+      "7 000",
+      "700 000",
+      "700"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Giá trị của chữ số 7.\nDấu hiệu nhận biết: số có sáu chữ số, chữ số đầu tiên ở hàng trăm nghìn.\nCách nghĩ: sau chữ số 7 còn mấy chữ số? Viết 7 rồi thêm bấy nhiêu chữ số 0.\nTự kiểm tra: đọc giá trị con chọn, phải có chữ \"trăm nghìn\"."
+    },
+    {
+     "id": "t8-q6",
+     "q": "Viết thêm chữ số 2 vào bên trái một số có ba chữ số thì được số mới lớn hơn số cũ bao nhiêu đơn vị?",
+     "options": [
+      "2 000",
+      "200",
+      "20",
+      "2"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số mới hơn số cũ bao nhiêu.\nDấu hiệu nhận biết: viết thêm vào bên trái số có ba chữ số -> chữ số đó đứng ở hàng nghìn.\nCách nghĩ: thử với một số cụ thể, ví dụ 345: viết thêm 2 vào bên trái được số nào? Lấy số mới trừ 345.\nTự kiểm tra: thử thêm với một số có ba chữ số khác, kết quả phải giống."
+    },
+    {
+     "id": "t8-q7",
+     "q": "Năm 2019, khách du lịch đến Việt Nam từ Ma-lai-xi-a là 606 200 người, từ Thái Lan 509 800 người, từ Cam-pu-chia 227 900 người, từ Lào 98 500 người. Nước nào có ít khách nhất?",
+     "options": [
+      "Ma-lai-xi-a",
+      "Lào",
+      "Thái Lan",
+      "Cam-pu-chia"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nước có số khách ít nhất.\nDấu hiệu nhận biết: \"ít nhất\" -> tìm số bé nhất.\nCách nghĩ: đếm số chữ số của mỗi số trước. Số có ít chữ số hơn thì bé hơn.\nTự kiểm tra: số con chọn phải bé hơn ba số còn lại."
+    },
+    {
+     "id": "t8-q8",
+     "q": "Số học sinh tiểu học là 8 891 344. Làm tròn số này đến hàng trăm ta được:",
+     "options": [
+      "8 891 400",
+      "8 891 000",
+      "8 900 000",
+      "8 891 300"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Làm tròn đến hàng trăm.\nDấu hiệu nhận biết: làm tròn đến hàng trăm thì nhìn chữ số hàng chục.\nCách nghĩ: chữ số hàng chục của 8 891 344 là mấy? Bé hơn 5 thì giữ nguyên hàng trăm, hàng chục và đơn vị thành 0.\nTự kiểm tra: kết quả phải có hai chữ số 0 ở cuối."
+    },
+    {
+     "id": "t8-q9",
+     "q": "Làm tròn số 8 891 344 đến hàng trăm nghìn ta được:",
+     "options": [
+      "8 900 000",
+      "8 800 000",
+      "8 890 000",
+      "9 000 000"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Làm tròn đến hàng trăm nghìn.\nDấu hiệu nhận biết: nhìn chữ số hàng chục nghìn.\nCách nghĩ: chữ số hàng chục nghìn là mấy? Từ 5 trở lên thì hàng trăm nghìn thêm 1, các hàng sau thành 0.\nTự kiểm tra: kết quả có năm chữ số 0 ở cuối."
+    },
+    {
+     "id": "t8-q10",
+     "q": "Trong số 1 571 210, chữ số 7 thuộc:",
+     "options": [
+      "Hàng nghìn, lớp nghìn",
+      "Hàng trăm nghìn, lớp nghìn",
+      "Hàng chục nghìn, lớp nghìn",
+      "Hàng triệu, lớp triệu"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hàng và lớp của chữ số 7.\nDấu hiệu nhận biết: tách lớp: 1 | 571 | 210.\nCách nghĩ: chữ số 7 nằm ở lớp giữa, đứng ở vị trí thứ mấy của lớp đó (tính từ phải)?\nTự kiểm tra: trong lớp nghìn, từ phải sang: nghìn, chục nghìn, trăm nghìn."
+    },
+    {
+     "id": "t8-q11",
+     "q": "Các số 21 025; 9 999; 12 509; 20 152 xếp theo thứ tự từ lớn đến bé là:",
+     "options": [
+      "9 999; 12 509; 20 152; 21 025",
+      "21 025; 12 509; 20 152; 9 999",
+      "20 152; 21 025; 12 509; 9 999",
+      "21 025; 20 152; 12 509; 9 999"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Xếp các số giảm dần.\nDấu hiệu nhận biết: \"từ lớn đến bé\" -> số lớn nhất đứng đầu.\nCách nghĩ: số có bốn chữ số bé nhất. Các số có năm chữ số so hàng chục nghìn, rồi hàng nghìn.\nTự kiểm tra: đọc dãy con chọn, các số phải bé dần."
+    },
+    {
+     "id": "t8-q12",
+     "q": "Kết quả của phép tính 3 675 + 2 918 là:",
+     "options": [
+      "6 583",
+      "6 593",
+      "5 593",
+      "6 693"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cộng hai số có bốn chữ số.\nDấu hiệu nhận biết: 5 + 8 = 13 -> viết 3, nhớ 1.\nCách nghĩ: cộng từng hàng từ phải sang trái, nhớ cộng phần nhớ.\nTự kiểm tra: lấy kết quả trừ 2 918, phải được 3 675."
+    },
+    {
+     "id": "t8-q13",
+     "q": "Kết quả của phép tính 62 748 − 35 261 là:",
+     "options": [
+      "27 587",
+      "33 513",
+      "27 487",
+      "37 487"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Trừ hai số có năm chữ số.\nDấu hiệu nhận biết: hàng chục 4 < 6, hàng nghìn 2 < 5 -> phải mượn.\nCách nghĩ: trừ từ phải sang trái; mượn ở hàng nào thì trả 1 vào số trừ ở hàng bên trái.\nTự kiểm tra: lấy kết quả cộng 35 261, phải được 62 748."
+    },
+    {
+     "id": "t8-q14",
+     "q": "Kết quả của phép tính 24 185 : 5 là:",
+     "options": [
+      "4 837",
+      "4 827",
+      "483",
+      "4 737"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chia số có năm chữ số cho 5.\nDấu hiệu nhận biết: 2 < 5 nên lấy 24 chia trước -> thương có bốn chữ số.\nCách nghĩ: chia – nhân – trừ – hạ lần lượt từng lượt.\nTự kiểm tra: lấy thương nhân 5, phải được 24 185."
+    },
+    {
+     "id": "t8-q15",
+     "q": "Kết quả của phép tính 23 152 × 4 là:",
+     "options": [
+      "92 508",
+      "92 608",
+      "82 608",
+      "92 618"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhân số có năm chữ số với 4.\nDấu hiệu nhận biết: nhân từ phải sang trái, có nhớ.\nCách nghĩ: 4 × 2 = 8; 4 × 5 = 20, viết 0 nhớ 2; ... con làm tiếp các hàng còn lại.\nTự kiểm tra: ước lượng 23 000 × 4 = 92 000."
+    },
+    {
+     "id": "t8-q16",
+     "q": "Giá trị của biểu thức 78 060 : (10 − 7) + 300 045 là:",
+     "options": [
+      "326 045",
+      "27 015",
+      "326 165",
+      "326 065"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính biểu thức có ngoặc, chia và cộng.\nDấu hiệu nhận biết: có ngoặc -> tính 10 − 7 trước; rồi chia trước, cộng sau.\nCách nghĩ: Bước 1: 10 − 7 = ? Bước 2: 78 060 chia cho số đó. Bước 3: cộng với 300 045.\nTự kiểm tra: kiểm tra lại phép chia bằng phép nhân."
+    },
+    {
+     "id": "t8-q17",
+     "q": "Giá trị của biểu thức 26 000 + 9 015 × 6 là:",
+     "options": [
+      "80 090",
+      "210 090",
+      "80 900",
+      "35 015"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính biểu thức có cộng và nhân.\nDấu hiệu nhận biết: không có ngoặc -> nhân trước, cộng sau.\nCách nghĩ: tính 9 015 × 6 trước, rồi cộng với 26 000.\nTự kiểm tra: nếu cộng trước rồi mới nhân thì kết quả quá lớn."
+    },
+    {
+     "id": "t8-q18",
+     "q": "Vườn ươm hình chữ nhật có chiều rộng 45 m, chiều dài gấp 2 lần chiều rộng. Người ta rào xung quanh vườn, chừa cửa vào rộng 4 m. Hàng rào dài bao nhiêu mét?",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "labels": [
+       "?",
+       "45 m"
+      ],
+      "caption": "Chiều dài gấp 2 lần chiều rộng"
+     },
+     "options": [
+      "270 m",
+      "131 m",
+      "266 m",
+      "274 m"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Độ dài hàng rào (đã trừ cửa).\nDấu hiệu nhận biết: \"rào xung quanh\" -> tính chu vi; \"chừa cửa\" -> bớt đi chiều rộng cửa.\nCách nghĩ: Bước 1: chiều dài = 45 × 2. Bước 2: chu vi = (dài + rộng) × 2. Bước 3: bớt 4 m cửa.\nTự kiểm tra: hàng rào phải ngắn hơn chu vi đúng 4 m."
+    },
+    {
+     "id": "t8-q19",
+     "q": "Có 120 học sinh học bơi và 60 học sinh học bóng đá, mỗi môn chia đều thành 5 lớp. Mỗi lớp học bơi nhiều hơn mỗi lớp bóng đá bao nhiêu học sinh?",
+     "options": [
+      "60 học sinh",
+      "24 học sinh",
+      "36 học sinh",
+      "12 học sinh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Một lớp bơi hơn một lớp bóng đá bao nhiêu bạn.\nDấu hiệu nhận biết: \"chia đều thành 5 lớp\" -> chia cho 5.\nCách nghĩ: Bước 1: số bạn mỗi lớp bơi = 120 : 5. Bước 2: mỗi lớp bóng đá = 60 : 5. Bước 3: lấy số lớn trừ số bé.\nTự kiểm tra: 120 − 60 là hiệu của cả hai môn, chưa chia lớp."
+    },
+    {
+     "id": "t8-q20",
+     "q": "Hai xe chở 5 tấn muối. Xe thứ nhất chở nhiều hơn xe thứ hai 4 tạ. Xe thứ nhất chở bao nhiêu tạ muối?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Xe 1",
+        "segments": [
+         {
+          "size": 5,
+          "text": "?"
+         },
+         {
+          "size": 1,
+          "text": "4 tạ"
+         }
+        ]
+       },
+       {
+        "label": "Xe 2",
+        "segments": [
+         {
+          "size": 5
+         }
+        ]
+       }
+      ],
+      "caption": "Tổng: 5 tấn"
+     },
+     "options": [
+      "23 tạ",
+      "27 tạ",
+      "25 tạ",
+      "54 tạ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số muối xe thứ nhất (số lớn).\nDấu hiệu nhận biết: tổng và hiệu khác đơn vị (tấn, tạ) -> đổi 5 tấn ra tạ trước.\nCách nghĩ: Bước 1: 5 tấn = ? tạ. Bước 2: số lớn = (tổng + hiệu) : 2.\nTự kiểm tra: hai xe cộng lại phải bằng 5 tấn."
+    },
+    {
+     "id": "t8-q21",
+     "q": "Vườn có 760 cây ổi và cây chuối. Số cây ổi nhiều hơn số cây chuối 40 cây. Vườn có bao nhiêu cây chuối?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Ổi",
+        "segments": [
+         {
+          "size": 5
+         },
+         {
+          "size": 1,
+          "text": "40 cây"
+         }
+        ]
+       },
+       {
+        "label": "Chuối",
+        "segments": [
+         {
+          "size": 5,
+          "text": "?"
+         }
+        ]
+       }
+      ],
+      "caption": "Tổng: 760 cây"
+     },
+     "options": [
+      "400 cây",
+      "380 cây",
+      "360 cây",
+      "720 cây"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số cây chuối (số bé).\nDấu hiệu nhận biết: tổng 760, hiệu 40, chuối ít hơn.\nCách nghĩ: số bé = (tổng − hiệu) : 2.\nTự kiểm tra: số cây chuối + 40 = số cây ổi; hai số cộng lại phải bằng 760."
+    },
+    {
+     "id": "t8-q22",
+     "q": "Điền dấu thích hợp: 1 m² 56 dm² ... 27 dm² + 89 dm²",
+     "options": [
+      ">",
+      "<",
+      "=",
+      "Không so sánh được"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh hai số đo diện tích.\nDấu hiệu nhận biết: hai vế khác cách viết -> đổi cả hai vế ra dm².\nCách nghĩ: vế trái: 1 m² = 100 dm², cộng 56 dm². Vế phải: cộng 27 với 89.\nTự kiểm tra: so sánh hai số dm² vừa tính được."
+    },
+    {
+     "id": "t8-q23",
+     "q": "Điền dấu thích hợp: 150 mm² × 2 ... 3 cm²",
+     "options": [
+      ">",
+      "=",
+      "<",
+      "Không so sánh được"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? So sánh hai số đo diện tích.\nDấu hiệu nhận biết: khác đơn vị mm² và cm² -> đổi về mm².\nCách nghĩ: tính vế trái: 150 × 2 = ? mm². Đổi vế phải: 1 cm² = 100 mm².\nTự kiểm tra: so sánh hai số mm² vừa tìm được."
+    },
+    {
+     "id": "t8-q24",
+     "q": "Điền dấu thích hợp: 2 tấn 2 tạ ... 2 220 kg",
+     "options": [
+      ">",
+      "=",
+      "Không so sánh được",
+      "<"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? So sánh hai số đo khối lượng.\nDấu hiệu nhận biết: đổi vế trái ra ki-lô-gam.\nCách nghĩ: 2 tấn = 2 000 kg; 2 tạ = 200 kg. Cộng lại rồi so sánh với 2 220 kg.\nTự kiểm tra: đừng nhầm 2 tạ thành 20 kg hay 220 kg."
+    },
+    {
+     "id": "t8-q25",
+     "q": "3 dm² 90 cm² = ... cm²",
+     "options": [
+      "390",
+      "3 090",
+      "93",
+      "3 900"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đổi ra xăng-ti-mét vuông.\nDấu hiệu nhận biết: 1 dm² = 100 cm².\nCách nghĩ: 3 dm² = 300 cm², cộng thêm 90 cm².\nTự kiểm tra: kết quả bé hơn 4 dm² = 400 cm²."
+    },
+    {
+     "id": "t8-q26",
+     "q": "Mảnh đất hình chữ nhật có chiều dài 15 m, chiều rộng kém chiều dài 6 m. Diện tích mảnh đất là:",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "labels": [
+       "15 m",
+       "?"
+      ],
+      "caption": "Chiều rộng kém chiều dài 6 m"
+     },
+     "options": [
+      "90 m²",
+      "48 m²",
+      "135 m²",
+      "225 m²"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Diện tích hình chữ nhật.\nDấu hiệu nhận biết: \"kém chiều dài 6 m\" -> tìm chiều rộng bằng phép trừ.\nCách nghĩ: Bước 1: chiều rộng = 15 − 6. Bước 2: diện tích = chiều dài × chiều rộng.\nTự kiểm tra: 15 × 6 là lấy nhầm số \"kém\" làm chiều rộng."
+    },
+    {
+     "id": "t8-q27",
+     "q": "Con bê nặng 140 kg, con bò nặng 360 kg. Cả hai con nặng bao nhiêu tạ?",
+     "options": [
+      "50 tạ",
+      "500 tạ",
+      "4 tạ",
+      "5 tạ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tổng cân nặng tính bằng tạ.\nDấu hiệu nhận biết: cộng hai số kg rồi đổi ra tạ.\nCách nghĩ: Bước 1: 140 + 360 = ? kg. Bước 2: 100 kg = 1 tạ, vậy số kg đó bằng mấy tạ?\nTự kiểm tra: nhân số tạ con chọn với 100 phải ra tổng số kg."
+    },
+    {
+     "id": "t8-q28",
+     "q": "1 phút 30 giây = ... giây",
+     "options": [
+      "130",
+      "90",
+      "80",
+      "100"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đổi ra giây.\nDấu hiệu nhận biết: 1 phút = 60 giây.\nCách nghĩ: 60 giây cộng thêm 30 giây.\nTự kiểm tra: đừng ghép 1 và 30 thành một số."
+    },
+    {
+     "id": "t8-q29",
+     "q": "Mua một chiếc mũ giá 50 000 đồng, một đôi dép giá 70 000 đồng và một con gấu bông giá 65 000 đồng. Tổng số tiền phải trả là:",
+     "options": [
+      "175 000 đồng",
+      "120 000 đồng",
+      "185 000 đồng",
+      "195 000 đồng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tổng tiền ba món đồ.\nDấu hiệu nhận biết: các giá đều tròn nghìn -> cộng theo nghìn đồng.\nCách nghĩ: 50 + 70 + 65 = ? nghìn đồng. Có thể cộng 50 + 70 trước cho dễ.\nTự kiểm tra: trừ ngược từng giá từ kết quả, phải về 0."
+    },
+    {
+     "id": "t8-q30",
+     "q": "Tính bằng cách thuận tiện: 16 370 + 6 090 + 2 530 + 4 010 = ?",
+     "options": [
+      "29 000",
+      "26 000",
+      "28 000",
+      "29 100"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính tổng bốn số thuận tiện.\nDấu hiệu nhận biết: 16 370 và 2 530 có phần trăm, chục cộng lại tròn trăm; 6 090 và 4 010 cũng vậy.\nCách nghĩ: (16 370 + 2 530) + (6 090 + 4 010) = ? + ?\nTự kiểm tra: cộng lại theo thứ tự ban đầu, kết quả phải giống."
+    },
+    {
+     "id": "t8-q31",
+     "q": "Đo góc đỉnh M, cạnh MA và MC được 120°. Góc đó là:",
+     "options": [
+      "góc nhọn",
+      "góc tù",
+      "góc vuông",
+      "góc bẹt"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Loại góc có số đo 120°.\nDấu hiệu nhận biết: so sánh 120° với 90° và 180°.\nCách nghĩ: góc lớn hơn góc vuông mà bé hơn góc bẹt gọi là gì?\nTự kiểm tra: góc nhọn thì bé hơn 90°."
+    },
+    {
+     "id": "t8-q32",
+     "q": "Hình nào dưới đây có bốn cạnh bằng nhau và hai cặp cạnh đối diện song song, nhưng các góc không vuông?",
+     "options": [
+      "Hình bình hành có hai cạnh dài khác nhau",
+      "Hình chữ nhật",
+      "Hình tam giác",
+      "Hình thoi"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhận biết hình qua đặc điểm.\nDấu hiệu nhận biết: \"bốn cạnh bằng nhau\" nhưng \"góc không vuông\" -> không phải hình vuông.\nCách nghĩ: hình nào giống hình vuông bị xô nghiêng?\nTự kiểm tra: hình chữ nhật có bốn góc vuông."
+    }
+   ]
+  }
+ ]
+}

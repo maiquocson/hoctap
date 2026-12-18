@@ -1,0 +1,4669 @@
+{
+ "title": "Toán lớp 4 – Học kỳ 2",
+ "lessons": [
+  {
+   "id": "t1",
+   "title": "Bài 38–41. Nhân, chia với số có một chữ số. Tính chất giao hoán, kết hợp của phép nhân. Nhân, chia với 10, 100, 1 000",
+   "theory": {
+    "intro": "Bài 38–41 (Chủ đề 8, Toán 4 tập 2): con học nhân, chia số có nhiều chữ số với số có một chữ số, tính chất giao hoán và kết hợp của phép nhân, và cách nhân, chia nhẩm với 10, 100, 1 000.",
+    "sections": [
+     {
+      "heading": "1. Nhân với số có một chữ số (Bài 38)",
+      "content": "Đặt tính: viết thừa số có nhiều chữ số ở trên, số có một chữ số ở dưới, thẳng cột hàng đơn vị.\nNhân lần lượt từ phải sang trái: hàng đơn vị, hàng chục, hàng trăm...\nNhân được bao nhiêu thì viết chữ số hàng đơn vị, còn \"nhớ\" sang hàng bên trái.\nTrong biểu thức có cả cộng (trừ) và nhân: làm phép nhân trước.",
+      "examples": [
+       "Sách: 27 283 × 3 = 81 849; 40 819 × 5 = 204 095.",
+       "Sách: bóng đèn trong nhà có tuổi thọ 12 250 giờ, bóng đèn đường gấp 3 lần: 12 250 × 3 = 36 750 (giờ).",
+       "Sách: 460 839 + 29 210 × 3 = 460 839 + 87 630 = 548 469."
+      ]
+     },
+     {
+      "heading": "2. Chia cho số có một chữ số (Bài 39)",
+      "content": "Đặt tính chia, chia lần lượt từ trái sang phải.\nMỗi lượt: chia – nhân – trừ – hạ chữ số tiếp theo.\nSố dư luôn bé hơn số chia.\nKiểm tra: thương × số chia + số dư = số bị chia.",
+      "examples": [
+       "Sách: 38 295 : 3 = 12 765.",
+       "Sách: 872 905 : 6 = 145 484 (dư 1). Thử lại: 145 484 × 6 + 1 = 872 905.",
+       "Sách: cô Lan có 150 000 đồng, mua 3 kg xoài còn lại 15 000 đồng. Giá 1 kg xoài: (150 000 − 15 000) : 3 = 45 000 (đồng)."
+      ]
+     },
+     {
+      "heading": "3. Tính chất giao hoán và kết hợp của phép nhân (Bài 40)",
+      "content": "Giao hoán: khi đổi chỗ các thừa số trong một tích thì tích không thay đổi: a × b = b × a.\nKết hợp: khi nhân một tích hai số với số thứ ba, ta có thể nhân số thứ nhất với tích của số thứ hai và số thứ ba: (a × b) × c = a × (b × c).\nỨng dụng: nhóm các số có tích tròn chục, tròn trăm (2 × 5 = 10, 4 × 25 = 100, 20 × 5 = 100) để tính nhanh.",
+      "examples": [
+       "Sách: 4 × 9 = 9 × 4; 3 112 × 8 = 8 × 3 112.",
+       "Sách: 4 × 20 × 5 = 4 × (20 × 5) = 4 × 100 = 400.",
+       "Sách: Rô-bốt làm 3 chiếc bánh, mỗi bánh cắt 5 miếng, mỗi miếng 2 quả dâu: 2 × 5 × 3 = 30 (quả)."
+      ]
+     },
+     {
+      "heading": "4. Nhân, chia với 10, 100, 1 000, ... (Bài 41)",
+      "content": "Nhân với 10, 100, 1 000: viết thêm 1, 2, 3 chữ số 0 vào bên phải số đó.\nChia số tròn chục, tròn trăm, tròn nghìn cho 10, 100, 1 000: bỏ bớt 1, 2, 3 chữ số 0 ở bên phải số đó.\nÁp dụng đổi đơn vị: 1 yến = 10 kg, 1 tạ = 100 kg, 1 tấn = 1 000 kg.",
+      "examples": [
+       "Sách: 1 348 × 100 = 134 800; 378 000 : 1 000 = 378.",
+       "Sách: Rô-bốt chạy 10 vòng sân, mỗi vòng 375 m: 375 × 10 = 3 750 (m).",
+       "Sách: 500 kg = 5 tạ; 8 000 kg = 8 tấn."
+      ]
+     }
+    ],
+    "memorize": [
+     "Nhân: nhân từ phải sang trái, nhớ sang hàng bên trái.",
+     "Chia: chia từ trái sang phải; số dư bé hơn số chia.",
+     "Thử lại phép chia: thương × số chia + số dư = số bị chia.",
+     "a × b = b × a (giao hoán).",
+     "(a × b) × c = a × (b × c) (kết hợp).",
+     "Nhân với 10, 100, 1 000: thêm 1, 2, 3 chữ số 0 vào bên phải.",
+     "Chia số tròn chục, trăm, nghìn cho 10, 100, 1 000: bỏ bớt 1, 2, 3 chữ số 0 bên phải."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t1-q1",
+     "q": "Tính: 27 283 × 3 = ?",
+     "options": [
+      "81 749",
+      "61 849",
+      "81 849",
+      "81 846"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Kết quả phép nhân số có năm chữ số với 3.\nDấu hiệu nhận biết: nhân với số có một chữ số -> đặt tính, nhân từ phải sang trái.\nCách nghĩ: 3 × 3 = 9, viết 9; 3 × 8 = 24, viết 4 nhớ 2; tiếp tục với hàng trăm, hàng nghìn, nhớ cộng thêm phần nhớ.\nTự kiểm tra: 27 283 gần bằng 27 000, mà 27 000 × 3 = 81 000, kết quả phải gần số này."
+    },
+    {
+     "id": "t1-q2",
+     "q": "Tính: 40 819 × 5 = ?",
+     "options": [
+      "204 095",
+      "200 095",
+      "204 045",
+      "24 095"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Kết quả của 40 819 × 5.\nDấu hiệu nhận biết: có chữ số 0 ở hàng nghìn, nhân 0 được 0 nhưng vẫn phải cộng phần nhớ.\nCách nghĩ: nhân 5 lần lượt với 9, 1, 8, 0, 4 từ phải sang trái, nhớ đúng sang hàng bên trái.\nTự kiểm tra: 40 000 × 5 = 200 000, kết quả phải lớn hơn một chút."
+    },
+    {
+     "id": "t1-q3",
+     "q": "Tính: 374 519 × 2 = ?",
+     "options": [
+      "748 038",
+      "749 028",
+      "648 038",
+      "749 038"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Gấp đôi số 374 519.\nDấu hiệu nhận biết: nhân với 2 cũng là cộng số đó với chính nó.\nCách nghĩ: 9 × 2 = 18 viết 8 nhớ 1; 1 × 2 = 2, thêm 1 là 3; cứ thế đến hàng trăm nghìn.\nTự kiểm tra: con cộng 374 519 + 374 519 xem có ra cùng kết quả không."
+    },
+    {
+     "id": "t1-q4",
+     "q": "Bóng đèn trong nhà có tuổi thọ 12 250 giờ. Bóng đèn đường có tuổi thọ gấp 3 lần. Bóng đèn đường có tuổi thọ bao nhiêu giờ?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Đèn trong nhà",
+        "segments": [
+         {
+          "size": 4,
+          "text": "12 250 giờ"
+         }
+        ]
+       },
+       {
+        "label": "Đèn đường",
+        "segments": [
+         {
+          "size": 4
+         },
+         {
+          "size": 4
+         },
+         {
+          "size": 4
+         }
+        ],
+        "total": "? giờ"
+       }
+      ]
+     },
+     "options": [
+      "12 253 giờ",
+      "36 750 giờ",
+      "36 650 giờ",
+      "4 083 giờ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tuổi thọ của bóng đèn đường.\nDấu hiệu nhận biết: \"gấp 3 lần\" -> lấy số đã biết nhân với 3.\nCách nghĩ: đặt tính 12 250 × 3, nhân từ hàng đơn vị.\nTự kiểm tra: \"gấp\" thì không cộng thêm 3 và cũng không chia cho 3."
+    },
+    {
+     "id": "t1-q5",
+     "q": "Rô-bốt có 200 000 đồng. Rô-bốt mua 2 bộ cờ vua, mỗi bộ giá 80 000 đồng. Rô-bốt còn lại bao nhiêu tiền?",
+     "options": [
+      "120 000 đồng",
+      "40 000 đồng",
+      "160 000 đồng",
+      "20 000 đồng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số tiền còn lại sau khi mua.\nDấu hiệu nhận biết: bài toán hai bước: tính tiền mua trước, rồi tính tiền còn lại.\nCách nghĩ: 2 bộ cờ giá bao nhiêu? (nhân). Lấy số tiền có trừ đi số tiền mua.\nTự kiểm tra: tiền còn lại cộng tiền mua phải bằng 200 000 đồng."
+    },
+    {
+     "id": "t1-q6",
+     "q": "Giá trị của biểu thức 460 839 + 29 210 × 3 là:",
+     "options": [
+      "1 470 147",
+      "490 049",
+      "548 459",
+      "548 469"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Giá trị biểu thức có cộng và nhân.\nDấu hiệu nhận biết: biểu thức không có ngoặc, có cả phép cộng và phép nhân.\nCách nghĩ: làm phép nhân 29 210 × 3 trước, rồi mới cộng với 460 839.\nChú ý: nếu cộng trước rồi mới nhân sẽ ra số rất lớn, đó là làm sai thứ tự."
+    },
+    {
+     "id": "t1-q7",
+     "q": "Giá trị của biểu thức 648 501 − 20 810 × 4 là:",
+     "options": [
+      "565 261",
+      "2 510 764",
+      "627 691",
+      "565 361"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Giá trị biểu thức có trừ và nhân.\nDấu hiệu nhận biết: không có ngoặc -> nhân, chia trước; cộng, trừ sau.\nCách nghĩ: tính 20 810 × 4 trước, sau đó lấy 648 501 trừ đi kết quả đó.\nTự kiểm tra: kết quả phải bé hơn 648 501 vì ta trừ đi một số."
+    },
+    {
+     "id": "t1-q8",
+     "q": "Trên bàn cờ, mỗi ô có số hạt thóc gấp đôi ô liền trước. Ô thứ 18 có 131 072 hạt. Ô thứ 20 có bao nhiêu hạt thóc?",
+     "options": [
+      "262 144",
+      "131 076",
+      "524 288",
+      "393 216"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số hạt thóc ở ô thứ 20.\nDấu hiệu nhận biết: \"gấp đôi ô liền trước\" -> mỗi ô tiếp theo nhân 2.\nCách nghĩ: từ ô 18 đến ô 20 phải gấp đôi mấy lần? Ô 19 = ô 18 × 2, ô 20 = ô 19 × 2.\nTự kiểm tra: nếu chỉ nhân 2 một lần thì con mới tìm được ô thứ 19."
+    },
+    {
+     "id": "t1-q9",
+     "q": "Tính: 38 295 : 3 = ?",
+     "options": [
+      "12 756",
+      "1 765",
+      "12 865",
+      "12 765"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thương của 38 295 chia cho 3.\nDấu hiệu nhận biết: chia cho số có một chữ số -> chia từ trái sang phải.\nCách nghĩ: 3 chia 3 được 1; hạ 8, 8 chia 3 được 2 dư 2; hạ 2 được 22... cứ chia – nhân – trừ – hạ.\nTự kiểm tra: lấy thương nhân 3 phải ra đúng 38 295."
+    },
+    {
+     "id": "t1-q10",
+     "q": "Phép chia 872 905 : 6 có thương và số dư là:",
+     "options": [
+      "145 484 (dư 7)",
+      "145 484 (dư 1)",
+      "145 483 (dư 1)",
+      "14 548 (dư 1)"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thương và số dư của phép chia.\nDấu hiệu nhận biết: chia cho 6 nên số dư phải bé hơn 6.\nCách nghĩ: đặt tính chia lần lượt từ chữ số 8 ở bên trái.\nTự kiểm tra: thương × 6 + số dư phải bằng 872 905. Loại ngay đáp án có số dư không bé hơn 6."
+    },
+    {
+     "id": "t1-q11",
+     "q": "Tính: 489 325 : 5 = ?",
+     "options": [
+      "97 856",
+      "9 765",
+      "97 865",
+      "98 865"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thương của 489 325 : 5.\nDấu hiệu nhận biết: chữ số đầu tiên 4 bé hơn 5 nên phải lấy 48 để chia.\nCách nghĩ: 48 chia 5 được 9 dư 3; hạ 9 được 39; tiếp tục như vậy.\nTự kiểm tra: thương nhân 5 phải ra 489 325."
+    },
+    {
+     "id": "t1-q12",
+     "q": "Cô Lan có 150 000 đồng. Sau khi mua 3 kg xoài, cô còn lại 15 000 đồng. Giá 1 kg xoài là bao nhiêu tiền?",
+     "options": [
+      "45 000 đồng",
+      "50 000 đồng",
+      "55 000 đồng",
+      "135 000 đồng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Giá tiền của 1 ki-lô-gam xoài.\nDấu hiệu nhận biết: bài toán hai bước: tìm số tiền mua 3 kg, rồi tìm giá 1 kg.\nCách nghĩ: số tiền đã tiêu = số tiền có − số tiền còn lại. Chia số tiền đã tiêu cho số ki-lô-gam.\nTự kiểm tra: giá 1 kg × 3 + 15 000 phải bằng 150 000."
+    },
+    {
+     "id": "t1-q13",
+     "q": "Tìm hai số biết tổng của chúng là 34 500 và hiệu là 4 500. Số lớn là:",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Số lớn",
+        "segments": [
+         {
+          "size": 6
+         },
+         {
+          "size": 2,
+          "text": "4 500"
+         }
+        ],
+        "total": "?"
+       },
+       {
+        "label": "Số bé",
+        "segments": [
+         {
+          "size": 6
+         }
+        ]
+       }
+      ],
+      "caption": "Tổng: 34 500"
+     },
+     "options": [
+      "19 500",
+      "15 000",
+      "39 000",
+      "17 250"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số lớn trong bài toán tổng – hiệu.\nDấu hiệu nhận biết: đề cho tổng và hiệu của hai số.\nCách nghĩ: số lớn = (tổng + hiệu) : 2; số bé = (tổng − hiệu) : 2.\nTự kiểm tra: số lớn trừ đi hiệu được số bé, cộng hai số phải bằng tổng."
+    },
+    {
+     "id": "t1-q14",
+     "q": "Cứ 4 hộp sữa đóng thành 1 vỉ. Có 819 635 hộp sữa thì đóng được nhiều nhất bao nhiêu vỉ và thừa mấy hộp?",
+     "options": [
+      "204 909 vỉ, thừa 1 hộp",
+      "204 908 vỉ, thừa 4 hộp",
+      "204 908 vỉ, thừa 3 hộp",
+      "20 490 vỉ, thừa 3 hộp"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số vỉ sữa đóng được và số hộp còn thừa.\nDấu hiệu nhận biết: chia đều thành từng nhóm 4 -> phép chia cho 4, có thể có dư.\nCách nghĩ: thương là số vỉ, số dư là số hộp thừa.\nTự kiểm tra: số hộp thừa phải bé hơn 4 (nếu đủ 4 hộp thì đóng thêm được 1 vỉ)."
+    },
+    {
+     "id": "t1-q15",
+     "q": "Ali Baba có 250 000 đồng tiền vàng, chia thành 5 phần bằng nhau rồi cho đi 1 phần. Ali Baba còn lại bao nhiêu đồng tiền vàng?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Tiền vàng",
+        "segments": [
+         {
+          "size": 2,
+          "text": "cho đi"
+         },
+         {
+          "size": 2
+         },
+         {
+          "size": 2
+         },
+         {
+          "size": 2
+         },
+         {
+          "size": 2
+         }
+        ],
+        "total": "250 000"
+       }
+      ]
+     },
+     "options": [
+      "50 000 đồng",
+      "200 000 đồng",
+      "245 000 đồng",
+      "150 000 đồng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số tiền vàng còn lại.\nDấu hiệu nhận biết: chia 5 phần bằng nhau, cho đi 1 phần -> còn lại 4 phần.\nCách nghĩ: tìm 1 phần bằng cách chia cho 5, rồi lấy tổng trừ 1 phần (hoặc nhân 1 phần với 4).\nTự kiểm tra: số còn lại phải gấp 4 lần số đã cho đi."
+    },
+    {
+     "id": "t1-q16",
+     "q": "Một cây cầu chỉ cho xe có tổng khối lượng dưới 20 tấn đi qua. Xe nào đi qua được cầu?",
+     "options": [
+      "Xe nặng 21 117 kg",
+      "Xe nặng 20 840 kg",
+      "Xe nặng 20 001 kg",
+      "Xe nặng 19 648 kg"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Xe có khối lượng nhỏ hơn giới hạn của cầu.\nDấu hiệu nhận biết: giới hạn tính bằng tấn, khối lượng xe tính bằng ki-lô-gam -> đổi về cùng đơn vị.\nCách nghĩ: 1 tấn = 1 000 kg, vậy 20 tấn bằng bao nhiêu ki-lô-gam? So sánh từng xe với số đó.\nTự kiểm tra: xe được đi phải có số ki-lô-gam bé hơn số vừa đổi."
+    },
+    {
+     "id": "t1-q17",
+     "q": "Theo tính chất giao hoán, 3 112 × 8 = 8 × ...",
+     "options": [
+      "8",
+      "24 896",
+      "3 112",
+      "3 120"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số còn thiếu để hai tích bằng nhau.\nDấu hiệu nhận biết: hai vế có cùng thừa số 8, chỉ đổi chỗ.\nCách nghĩ: khi đổi chỗ các thừa số thì tích không đổi. Thừa số còn lại ở vế trái là số nào?\nTự kiểm tra: không cần tính tích, chỉ cần viết đúng thừa số bị đổi chỗ."
+    },
+    {
+     "id": "t1-q18",
+     "q": "Có 6 hàng ghế, mỗi hàng 15 người. Bạn Mai tính 6 × 15 bằng cách đổi thành 15 × 6. Có tất cả bao nhiêu người?",
+     "figure": {
+      "type": "groups",
+      "count": 6,
+      "each": 15,
+      "icon": "🧑",
+      "caption": "6 hàng, mỗi hàng 15 người"
+     },
+     "options": [
+      "90 người",
+      "21 người",
+      "80 người",
+      "96 người"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tổng số người dự tiệc.\nDấu hiệu nhận biết: các hàng có số người bằng nhau -> phép nhân.\nCách nghĩ: 15 × 6 = 10 × 6 + 5 × 6. Con tính từng phần rồi cộng lại.\nTự kiểm tra: đổi chỗ thừa số không làm thay đổi tích."
+    },
+    {
+     "id": "t1-q19",
+     "q": "Tính bằng cách thuận tiện: 4 × 20 × 5 = ?",
+     "options": [
+      "80",
+      "100",
+      "4 100",
+      "400"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tích của ba số.\nDấu hiệu nhận biết: 20 × 5 ra một số tròn trăm.\nCách nghĩ: dùng tính chất kết hợp: 4 × (20 × 5). Tính trong ngoặc trước rồi nhân với 4.\nTự kiểm tra: tính theo thứ tự từ trái sang phải (4 × 20) × 5 cũng phải ra cùng kết quả."
+    },
+    {
+     "id": "t1-q20",
+     "q": "Tính bằng cách thuận tiện: 4 × 25 × 3 = ?",
+     "options": [
+      "100",
+      "300",
+      "32",
+      "400"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tích của ba số 4, 25 và 3.\nDấu hiệu nhận biết: 4 × 25 là cặp số cho tích tròn trăm.\nCách nghĩ: nhóm (4 × 25) trước, được số tròn trăm, rồi nhân với 3.\nTự kiểm tra: đổi thứ tự 25 × 3 × 4 cũng phải ra cùng một kết quả."
+    },
+    {
+     "id": "t1-q21",
+     "q": "Rô-bốt làm 3 chiếc bánh, mỗi bánh cắt thành 5 miếng, mỗi miếng có 2 quả dâu tây. Có tất cả bao nhiêu quả dâu tây?",
+     "figure": {
+      "type": "groups",
+      "count": 3,
+      "each": 10,
+      "icon": "🍓",
+      "caption": "3 chiếc bánh"
+     },
+     "options": [
+      "10",
+      "30",
+      "15",
+      "25"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tổng số quả dâu tây trên các bánh.\nDấu hiệu nhận biết: \"mỗi bánh ... mỗi miếng ...\" -> nhân liên tiếp.\nCách nghĩ: một bánh có bao nhiêu quả dâu (2 × 5)? Ba bánh có bao nhiêu?\nTự kiểm tra: con có thể tính số miếng bánh trước (5 × 3) rồi nhân với 2, kết quả phải giống nhau."
+    },
+    {
+     "id": "t1-q22",
+     "q": "Biết 9 × 68 130 = 613 170. Không tính, cho biết 68 130 × 9 = ?",
+     "options": [
+      "613 179",
+      "68 139",
+      "6 131 700",
+      "613 170"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Kết quả của tích khi đổi chỗ thừa số.\nDấu hiệu nhận biết: hai tích có cùng hai thừa số 9 và 68 130.\nCách nghĩ: tính chất giao hoán nói gì về tích khi đổi chỗ các thừa số?\nTự kiểm tra: con không cần đặt tính, chỉ cần dùng kết quả đề đã cho."
+    },
+    {
+     "id": "t1-q23",
+     "q": "Số thích hợp điền vào chỗ chấm: (6 × 15) × 21 = 6 × (... × 21)",
+     "options": [
+      "15",
+      "6",
+      "21",
+      "90"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số còn thiếu trong ngoặc.\nDấu hiệu nhận biết: hai vế có cùng ba thừa số, chỉ khác cách nhóm ngoặc.\nCách nghĩ: tính chất kết hợp: (a × b) × c = a × (b × c). Ở vế trái, a là 6, c là 21, vậy b là số nào?\nTự kiểm tra: ba thừa số ở hai vế phải giống hệt nhau."
+    },
+    {
+     "id": "t1-q24",
+     "q": "Số thích hợp điền vào chỗ chấm: 23 × 3 × 4 = 12 × ...",
+     "options": [
+      "3",
+      "4",
+      "23",
+      "69"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số còn thiếu để hai vế bằng nhau.\nDấu hiệu nhận biết: vế phải có 12, mà 3 × 4 = 12.\nCách nghĩ: nhóm 3 × 4 lại thành 12 theo tính chất kết hợp, còn lại thừa số nào?\nTự kiểm tra: tính cả hai vế, kết quả phải bằng nhau."
+    },
+    {
+     "id": "t1-q25",
+     "q": "Tính nhẩm: 1 348 × 100 = ?",
+     "options": [
+      "13 480",
+      "1 348 000",
+      "134 080",
+      "134 800"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Kết quả nhân một số với 100.\nDấu hiệu nhận biết: nhân với 100 -> viết thêm hai chữ số 0 vào bên phải.\nCách nghĩ: viết số 1 348 rồi thêm đúng hai chữ số 0 vào bên phải, sau đó tách lớp cho dễ đọc.\nChú ý: thêm một chữ số 0 là nhân 10, thêm ba chữ số 0 là nhân 1 000."
+    },
+    {
+     "id": "t1-q26",
+     "q": "Tính nhẩm: 378 000 : 1 000 = ?",
+     "options": [
+      "3 780",
+      "378",
+      "37 800",
+      "37"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Kết quả chia số tròn nghìn cho 1 000.\nDấu hiệu nhận biết: chia cho 1 000 -> bỏ bớt ba chữ số 0 ở bên phải.\nCách nghĩ: 378 000 có ba chữ số 0 ở cuối, bỏ đi ba chữ số 0 đó.\nTự kiểm tra: lấy kết quả nhân 1 000 phải được lại 378 000."
+    },
+    {
+     "id": "t1-q27",
+     "q": "Tính nhẩm: 18 390 : 10 = ?",
+     "options": [
+      "183 900",
+      "18 380",
+      "1 839",
+      "183"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Kết quả chia số tròn chục cho 10.\nDấu hiệu nhận biết: chia cho 10 -> bỏ bớt một chữ số 0 ở bên phải.\nCách nghĩ: 18 390 có một chữ số 0 tận cùng, bỏ chữ số 0 đó đi.\nTự kiểm tra: kết quả × 10 phải được 18 390."
+    },
+    {
+     "id": "t1-q28",
+     "q": "Rô-bốt chạy 10 vòng quanh sân vận động, mỗi vòng dài 375 m. Rô-bốt đã chạy bao nhiêu mét?",
+     "options": [
+      "3 750 m",
+      "385 m",
+      "37 500 m",
+      "3 075 m"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Quãng đường Rô-bốt chạy được.\nDấu hiệu nhận biết: chạy nhiều vòng bằng nhau -> nhân; nhân với 10 thì nhẩm được.\nCách nghĩ: 375 × 10: thêm một chữ số 0 vào bên phải 375.\nTự kiểm tra: cộng thêm 10 (375 + 10) là hiểu sai đề."
+    },
+    {
+     "id": "t1-q29",
+     "q": "Hội trường có hai dãy ghế, mỗi dãy xếp 10 hàng, mỗi hàng 8 chỗ ngồi. Hội trường có bao nhiêu chỗ ngồi?",
+     "options": [
+      "160",
+      "80",
+      "20",
+      "180"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tổng số chỗ ngồi của cả hai dãy.\nDấu hiệu nhận biết: \"mỗi dãy ... mỗi hàng ...\" -> nhân nhiều lần.\nCách nghĩ: một dãy có bao nhiêu chỗ (8 × 10)? Hai dãy thì gấp mấy lần?\nTự kiểm tra: con đừng quên còn dãy ghế thứ hai."
+    },
+    {
+     "id": "t1-q30",
+     "q": "Đổi: 8 000 kg = ... tấn",
+     "options": [
+      "80",
+      "800",
+      "8",
+      "8 000"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đổi ki-lô-gam sang tấn.\nDấu hiệu nhận biết: 1 tấn = 1 000 kg -> đổi kg ra tấn thì chia cho 1 000.\nCách nghĩ: chia số tròn nghìn cho 1 000 là bỏ bớt ba chữ số 0 ở bên phải.\nTự kiểm tra: nhân kết quả với 1 000 phải được lại 8 000."
+    },
+    {
+     "id": "t1-q31",
+     "q": "Đổi: 400 yến = ... tạ",
+     "options": [
+      "4",
+      "40",
+      "400",
+      "4 000"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đổi yến sang tạ.\nDấu hiệu nhận biết: 1 tạ = 10 yến -> đổi yến ra tạ thì chia cho 10.\nCách nghĩ: 400 chia cho 10 bằng cách bỏ một chữ số 0.\nTự kiểm tra: số tạ phải ít hơn số yến vì tạ là đơn vị lớn hơn."
+    },
+    {
+     "id": "t1-q32",
+     "q": "Một đoàn tàu có 25 toa. Từ toa 16 đến toa 25 dùng để chở hàng, mỗi toa chở 12 tấn. Các toa hàng chở được bao nhiêu tấn?",
+     "options": [
+      "108 tấn",
+      "192 tấn",
+      "300 tấn",
+      "120 tấn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tổng khối lượng hàng các toa chở được.\nDấu hiệu nhận biết: \"từ toa 16 đến toa 25\" -> phải đếm có bao nhiêu toa.\nCách nghĩ: số toa = 25 − 16 + 1 (tính cả toa đầu và toa cuối). Sau đó nhân với 12.\nChú ý: nếu chỉ lấy 25 − 16 là con quên mất một toa."
+    },
+    {
+     "id": "t1-q33",
+     "q": "Một đoạn đường dài 500 m. Cứ 10 m có một cột đèn, cả hai đầu đường đều có cột. Có tất cả bao nhiêu cột đèn?",
+     "options": [
+      "50",
+      "49",
+      "51",
+      "5 000"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số cột đèn trên đoạn đường.\nDấu hiệu nhận biết: trồng cột ở cả hai đầu -> số cột nhiều hơn số khoảng cách 1.\nCách nghĩ: có bao nhiêu khoảng 10 m trong 500 m? Rồi cộng thêm 1.\nTự kiểm tra: thử với đoạn 20 m: có 2 khoảng và 3 cột."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Bài 42–45. Tính chất phân phối. Nhân với số có hai chữ số. Chia cho số có hai chữ số. Ước lượng",
+   "theory": {
+    "intro": "Bài 42–45 (Chủ đề 8): con học tính chất nhân một số với một tổng, một hiệu; nhân với số có hai chữ số; chia cho số có hai chữ số; và tập ước lượng kết quả phép tính.",
+    "sections": [
+     {
+      "heading": "1. Tính chất phân phối của phép nhân đối với phép cộng (Bài 42)",
+      "content": "Khi nhân một số với một tổng, ta có thể nhân số đó với từng số hạng của tổng rồi cộng các kết quả lại:\na × (b + c) = a × b + a × c.\nTương tự với một hiệu: a × (b − c) = a × b − a × c.\nỨng dụng tính nhanh: 67 × 3 + 67 × 7 = 67 × (3 + 7) = 67 × 10 = 670.",
+      "examples": [
+       "Sách: 43 × (2 + 6) = 43 × 8 = 344; 43 × 2 + 43 × 6 = 86 + 258 = 344.",
+       "Sách: khối 4 có 2 lớp học vẽ, khối 3 có 3 lớp, mỗi lớp 12 bạn: 12 × 2 + 12 × 3 = 12 × 5 = 60 (bạn).",
+       "Sách: cửa hàng có 9 súc vải, mỗi súc 36 m, đã bán 5 súc: 36 × 9 − 36 × 5 = 36 × 4 = 144 (m)."
+      ]
+     },
+     {
+      "heading": "2. Nhân với số có hai chữ số (Bài 43)",
+      "content": "Đặt tính, rồi nhân lần lượt:\n- Nhân với chữ số hàng đơn vị được tích riêng thứ nhất.\n- Nhân với chữ số hàng chục được tích riêng thứ hai, viết lùi sang trái một cột so với tích riêng thứ nhất.\n- Cộng hai tích riêng.\nNhân nhẩm với số tròn chục: 36 × 40 = 36 × 4 × 10 = 1 440.",
+      "examples": [
+       "Sách: 87 × 23 = 2 001 (tích riêng 261 và 174).",
+       "Sách: 18 bao ngô, mỗi bao 35 kg: 35 × 18 = 630 (kg).",
+       "Sách: hình chữ nhật dài 30 cm, rộng 24 cm có diện tích 30 × 24 = 720 (cm²)."
+      ]
+     },
+     {
+      "heading": "3. Chia cho số có hai chữ số (Bài 44)",
+      "content": "Đặt tính, chia từ trái sang phải. Ở mỗi lượt chia, con ước lượng thương bằng cách làm tròn số chia (vd 14 coi như 10 hoặc 15, 37 coi như 40) rồi thử lại.\nSố dư phải bé hơn số chia.\nChia nhẩm số tròn chục, tròn trăm: 450 : 90 = 45 : 9 = 5 (cùng bỏ một chữ số 0 ở số bị chia và số chia).",
+      "examples": [
+       "Sách: 322 : 14 = 23; 1 557 : 42 = 37 (dư 3).",
+       "Sách: 384 chiếc ghế xếp thành các hàng, mỗi hàng 24 chiếc: 384 : 24 = 16 (hàng).",
+       "Sách: sân bóng có diện tích 7 140 m², chiều rộng 68 m: chiều dài 7 140 : 68 = 105 (m)."
+      ]
+     },
+     {
+      "heading": "4. Ước lượng trong tính toán (Bài 45)",
+      "content": "Làm tròn các số rồi tính nhẩm để biết kết quả \"khoảng bao nhiêu\".\nƯớc lượng giúp phát hiện kết quả sai: nếu kết quả tính được khác xa kết quả ước lượng thì phải tính lại.",
+      "examples": [
+       "Sách: 7 960 + 1 980 khoảng 8 000 + 2 000 = 10 000.",
+       "Sách: 89 × 26 > 2 700 là sai, vì 89 < 90 và 26 < 30 nên 89 × 26 < 90 × 30 = 2 700."
+      ]
+     }
+    ],
+    "memorize": [
+     "a × (b + c) = a × b + a × c.",
+     "a × (b − c) = a × b − a × c.",
+     "Nhân với số có hai chữ số: tích riêng thứ hai viết lùi sang trái một cột.",
+     "Chia cho số có hai chữ số: ước lượng thương bằng cách làm tròn số chia.",
+     "Số dư luôn bé hơn số chia.",
+     "Ước lượng: làm tròn số rồi tính nhẩm để kiểm tra kết quả."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t2-q1",
+     "q": "Biểu thức nào có giá trị bằng 43 × (2 + 6)?",
+     "options": [
+      "43 × 2 + 6",
+      "43 + 2 × 6",
+      "43 × 2 + 43 × 6",
+      "43 × 2 × 6"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách viết khác của một số nhân với một tổng.\nDấu hiệu nhận biết: có dạng a × (b + c).\nCách nghĩ: số 43 phải được nhân với từng số hạng trong ngoặc, rồi cộng các kết quả lại.\nTự kiểm tra: tính cả hai biểu thức xem có cùng kết quả không."
+    },
+    {
+     "id": "t2-q2",
+     "q": "Với m = 4, n = 5, p = 3, giá trị của m × (n + p) là:",
+     "options": [
+      "32",
+      "23",
+      "27",
+      "60"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Giá trị biểu thức chứa chữ.\nDấu hiệu nhận biết: thay chữ bằng số, có ngoặc thì tính trong ngoặc trước.\nCách nghĩ: thay m, n, p bằng các số đã cho; tính n + p rồi nhân với m.\nTự kiểm tra: tính m × n + m × p cũng phải ra cùng kết quả."
+    },
+    {
+     "id": "t2-q3",
+     "q": "Khối lớp 4 có 2 lớp học vẽ, khối lớp 3 có 3 lớp học vẽ, mỗi lớp có 12 bạn. Có tất cả bao nhiêu bạn học vẽ?",
+     "figure": {
+      "type": "groups",
+      "count": 5,
+      "each": 12,
+      "icon": "🧒",
+      "caption": "5 lớp, mỗi lớp 12 bạn"
+     },
+     "options": [
+      "24",
+      "36",
+      "17",
+      "60"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tổng số bạn học vẽ của hai khối.\nDấu hiệu nhận biết: mỗi lớp có cùng 12 bạn -> có thể dùng 12 × (2 + 3).\nCách nghĩ: có tất cả mấy lớp học vẽ? Nhân số lớp với số bạn mỗi lớp.\nTự kiểm tra: tính riêng từng khối rồi cộng lại, kết quả phải như nhau."
+    },
+    {
+     "id": "t2-q4",
+     "q": "Tính bằng cách thuận tiện: 67 × 3 + 67 × 7 = ?",
+     "options": [
+      "201",
+      "670",
+      "469",
+      "6 700"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Giá trị biểu thức, tính nhanh.\nDấu hiệu nhận biết: hai tích có chung thừa số 67.\nCách nghĩ: đưa về 67 × (3 + 7). Trong ngoặc ra số tròn chục, nhân nhẩm cho nhanh.\nTự kiểm tra: kết quả phải là một số tròn chục."
+    },
+    {
+     "id": "t2-q5",
+     "q": "Tính bằng cách thuận tiện: 27 × 6 + 73 × 6 = ?",
+     "options": [
+      "162",
+      "600",
+      "438",
+      "1 000"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Giá trị biểu thức, tính nhanh.\nDấu hiệu nhận biết: hai tích có chung thừa số 6; 27 + 73 là số tròn trăm.\nCách nghĩ: viết thành (27 + 73) × 6 rồi nhân nhẩm.\nTự kiểm tra: kết quả là số tròn trăm."
+    },
+    {
+     "id": "t2-q6",
+     "q": "Tính bằng cách thuận tiện: 321 × 3 + 321 × 5 + 321 × 2 = ?",
+     "options": [
+      "3 201",
+      "963",
+      "32 100",
+      "3 210"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Giá trị biểu thức có ba tích.\nDấu hiệu nhận biết: cả ba tích đều có thừa số 321.\nCách nghĩ: 321 × (3 + 5 + 2). Cộng các số trong ngoặc trước, rồi nhân nhẩm.\nTự kiểm tra: nhân với 10 thì chỉ cần thêm một chữ số 0."
+    },
+    {
+     "id": "t2-q7",
+     "q": "Đoàn xe chở hàng cứu trợ: đợt một 3 chuyến, mỗi chuyến 44 thùng; đợt hai 3 chuyến, mỗi chuyến 56 thùng. Cả hai đợt chở bao nhiêu thùng hàng?",
+     "options": [
+      "300",
+      "100",
+      "132",
+      "168"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tổng số thùng hàng hai đợt.\nDấu hiệu nhận biết: cả hai đợt đều 3 chuyến -> 44 × 3 + 56 × 3 = (44 + 56) × 3.\nCách nghĩ: cộng số thùng của một chuyến đợt một và một chuyến đợt hai, rồi nhân với 3.\nTự kiểm tra: tính riêng từng đợt rồi cộng, kết quả phải giống nhau."
+    },
+    {
+     "id": "t2-q8",
+     "q": "Cửa hàng có 9 súc vải hoa, mỗi súc dài 36 m. Cửa hàng đã bán 5 súc. Cửa hàng còn lại bao nhiêu mét vải hoa?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "9 súc vải",
+        "segments": [
+         {
+          "size": 5,
+          "text": "đã bán 5 súc"
+         },
+         {
+          "size": 4,
+          "text": "còn lại ? m"
+         }
+        ]
+       }
+      ],
+      "caption": "Mỗi súc dài 36 m"
+     },
+     "options": [
+      "180",
+      "324",
+      "144",
+      "40"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số mét vải còn lại.\nDấu hiệu nhận biết: các súc dài bằng nhau -> có thể tính số súc còn lại trước.\nCách nghĩ: còn lại mấy súc (9 − 5)? Nhân số súc đó với 36.\nTự kiểm tra: 36 × 9 − 36 × 5 phải bằng 36 × (9 − 5)."
+    },
+    {
+     "id": "t2-q9",
+     "q": "Tính bằng cách thuận tiện: 48 × 9 − 48 × 8 = ?",
+     "options": [
+      "17",
+      "816",
+      "96",
+      "48"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Giá trị biểu thức, tính nhanh.\nDấu hiệu nhận biết: hai tích có chung thừa số 48 -> a × b − a × c = a × (b − c).\nCách nghĩ: 48 × (9 − 8). Hiệu trong ngoặc là bao nhiêu? Nhân 48 với số đó.\nTự kiểm tra: không cần tính 48 × 9 và 48 × 8 riêng."
+    },
+    {
+     "id": "t2-q10",
+     "q": "So sánh: 23 × (7 − 4) ... 23 × 7 − 23 × 4",
+     "options": [
+      ">",
+      "=",
+      "<",
+      "Không so sánh được"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Điền dấu so sánh.\nDấu hiệu nhận biết: vế trái là một số nhân với một hiệu.\nCách nghĩ: con tính giá trị từng vế (hoặc nhớ tính chất nhân một số với một hiệu) rồi so sánh.\nTự kiểm tra: vế trái 23 × 3; vế phải 161 − 92. Tính ra rồi đối chiếu."
+    },
+    {
+     "id": "t2-q11",
+     "q": "Tính: 87 × 23 = ?",
+     "options": [
+      "435",
+      "1 911",
+      "2 001",
+      "2 091"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tích của hai số có hai chữ số.\nDấu hiệu nhận biết: nhân với số có hai chữ số -> có hai tích riêng.\nCách nghĩ: 87 × 3 được tích riêng thứ nhất; 87 × 2 được tích riêng thứ hai, viết lùi sang trái một cột; cộng lại.\nTự kiểm tra: 87 × 23 gần bằng 90 × 20 = 1 800, kết quả phải gần đó."
+    },
+    {
+     "id": "t2-q12",
+     "q": "Tính: 134 × 32 = ?",
+     "options": [
+      "4 288",
+      "670",
+      "4 188",
+      "1 340"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Kết quả của 134 × 32.\nDấu hiệu nhận biết: thừa số thứ hai có hai chữ số.\nCách nghĩ: 134 × 2 = tích riêng thứ nhất; 134 × 3 = tích riêng thứ hai (lùi một cột); cộng hai tích riêng.\nChú ý: nếu không lùi cột, con sẽ được một số quá nhỏ."
+    },
+    {
+     "id": "t2-q13",
+     "q": "Có 18 bao ngô, mỗi bao nặng 35 kg. Có tất cả bao nhiêu ki-lô-gam ngô?",
+     "figure": {
+      "type": "groups",
+      "count": 18,
+      "each": 35,
+      "icon": "🌽",
+      "caption": "18 bao, mỗi bao 35 kg"
+     },
+     "options": [
+      "630 kg",
+      "53 kg",
+      "595 kg",
+      "665 kg"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Khối lượng ngô của tất cả các bao.\nDấu hiệu nhận biết: các bao nặng bằng nhau -> phép nhân.\nCách nghĩ: lấy khối lượng một bao nhân với số bao: 35 × 18.\nTự kiểm tra: 35 × 20 = 700, kết quả phải bé hơn 700 một chút."
+    },
+    {
+     "id": "t2-q14",
+     "q": "Tính nhẩm: 36 × 40 = ?",
+     "options": [
+      "144",
+      "14 400",
+      "1 440",
+      "760"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhân với số tròn chục.\nDấu hiệu nhận biết: 40 = 4 × 10.\nCách nghĩ: tính 36 × 4 trước, rồi thêm một chữ số 0 vào bên phải.\nTự kiểm tra: thêm hai chữ số 0 là nhân với 400, không phải 40."
+    },
+    {
+     "id": "t2-q15",
+     "q": "Tính nhẩm: 2 300 × 50 = ?",
+     "options": [
+      "11 500",
+      "115 000",
+      "1 150 000",
+      "23 050"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhân số tròn trăm với số tròn chục.\nDấu hiệu nhận biết: 2 300 = 23 × 100, 50 = 5 × 10.\nCách nghĩ: tính 23 × 5, rồi thêm tổng cộng ba chữ số 0 vào bên phải.\nTự kiểm tra: đếm lại số chữ số 0 ở hai thừa số."
+    },
+    {
+     "id": "t2-q16",
+     "q": "Một hình chữ nhật có chiều dài 30 cm, chiều rộng 24 cm. Diện tích hình chữ nhật đó là:",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "labels": [
+       "30 cm",
+       "24 cm"
+      ],
+      "caption": "Hình chữ nhật"
+     },
+     "options": [
+      "108 cm²",
+      "54 cm²",
+      "720 cm",
+      "720 cm²"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Diện tích hình chữ nhật.\nDấu hiệu nhận biết: S = chiều dài × chiều rộng (cùng đơn vị đo).\nCách nghĩ: nhân 30 với 24 (nhẩm 3 × 24 rồi thêm 0); đơn vị diện tích là xăng-ti-mét vuông.\nChú ý: (dài + rộng) × 2 là công thức chu vi, không phải diện tích."
+    },
+    {
+     "id": "t2-q17",
+     "q": "Cửa hàng bán 12 kg xoài giá 30 000 đồng/kg và 20 kg cam giá 25 000 đồng/kg. Cửa hàng thu được tất cả bao nhiêu tiền?",
+     "options": [
+      "55 000 đồng",
+      "360 000 đồng",
+      "860 000 đồng",
+      "1 650 000 đồng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tổng số tiền bán xoài và cam.\nDấu hiệu nhận biết: bài toán hai bước, mỗi loại quả tính riêng rồi cộng.\nCách nghĩ: tiền xoài = 30 000 × 12; tiền cam = 25 000 × 20; cộng hai số tiền.\nTự kiểm tra: tiền cam phải nhiều hơn tiền xoài."
+    },
+    {
+     "id": "t2-q18",
+     "q": "Hộp A có 18 gói kẹo, mỗi gói 25 viên. Hộp B có 22 gói kẹo, mỗi gói 20 viên. Hộp nào có nhiều kẹo hơn và nhiều hơn bao nhiêu viên?",
+     "options": [
+      "Hộp A, nhiều hơn 10 viên",
+      "Hộp B, nhiều hơn 10 viên",
+      "Hộp A, nhiều hơn 4 viên",
+      "Hai hộp bằng nhau"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh số kẹo ở hai hộp.\nDấu hiệu nhận biết: mỗi hộp phải tính số kẹo bằng phép nhân trước.\nCách nghĩ: hộp A: 25 × 18; hộp B: 20 × 22. Lấy số lớn trừ số bé.\nChú ý: hộp có nhiều gói hơn chưa chắc có nhiều kẹo hơn."
+    },
+    {
+     "id": "t2-q19",
+     "q": "Tính: 322 : 14 = ?",
+     "options": [
+      "21",
+      "32",
+      "230",
+      "23"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thương của phép chia cho số có hai chữ số.\nDấu hiệu nhận biết: lấy 32 chia cho 14 trước (vì 3 bé hơn 14).\nCách nghĩ: 32 : 14 được 2, dư 4; hạ 2 được 42; 42 : 14 được mấy?\nTự kiểm tra: thương × 14 phải bằng 322."
+    },
+    {
+     "id": "t2-q20",
+     "q": "Phép chia 1 557 : 42 có thương và số dư là:",
+     "options": [
+      "37 (dư 45)",
+      "37 (dư 3)",
+      "36 (dư 3)",
+      "38 (dư 3)"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thương và số dư.\nDấu hiệu nhận biết: chia cho 42 thì số dư phải bé hơn 42.\nCách nghĩ: lấy 155 chia cho 42 (ước lượng 155 : 40), sau đó hạ 7 và chia tiếp.\nTự kiểm tra: thương × 42 + số dư phải bằng 1 557."
+    },
+    {
+     "id": "t2-q21",
+     "q": "Tính nhẩm: 45 000 : 900 = ?",
+     "options": [
+      "5",
+      "50",
+      "500",
+      "45"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chia số tròn nghìn cho số tròn trăm.\nDấu hiệu nhận biết: cùng bỏ hai chữ số 0 ở số bị chia và số chia thì thương không đổi.\nCách nghĩ: 45 000 : 900 = 450 : 9. Con nhẩm 45 : 9 trước rồi xem còn thừa chữ số 0 nào.\nTự kiểm tra: thương × 900 phải bằng 45 000."
+    },
+    {
+     "id": "t2-q22",
+     "q": "Có 384 chiếc ghế xếp thành các hàng, mỗi hàng 24 chiếc. Xếp được bao nhiêu hàng ghế?",
+     "figure": {
+      "type": "groups",
+      "count": "?",
+      "each": 24,
+      "icon": "🪑",
+      "caption": "384 ghế, mỗi hàng 24 ghế"
+     },
+     "options": [
+      "14",
+      "18",
+      "360",
+      "16"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số hàng ghế.\nDấu hiệu nhận biết: chia đều thành các hàng, mỗi hàng 24 chiếc -> phép chia.\nCách nghĩ: tính 384 : 24. Ước lượng 38 : 24 được 1, rồi hạ 4 và chia tiếp.\nTự kiểm tra: số hàng × 24 phải bằng 384."
+    },
+    {
+     "id": "t2-q23",
+     "q": "Một sân bóng đá hình chữ nhật có diện tích 7 140 m², chiều rộng 68 m. Chiều dài sân bóng là:",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "labels": [
+       "?",
+       "68 m"
+      ],
+      "caption": "Diện tích 7 140 m²"
+     },
+     "options": [
+      "105 m",
+      "15 m",
+      "150 m",
+      "173 m"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chiều dài sân bóng.\nDấu hiệu nhận biết: biết diện tích và chiều rộng -> chiều dài = diện tích : chiều rộng.\nCách nghĩ: đặt tính 7 140 : 68. Chú ý có lượt chia được 0 ở giữa thương.\nTự kiểm tra: chiều dài × 68 phải bằng 7 140."
+    },
+    {
+     "id": "t2-q24",
+     "q": "Đội diễu hành có 15 hàng, mỗi hàng 28 người. Nếu xếp lại thành các hàng, mỗi hàng 20 người thì được bao nhiêu hàng?",
+     "options": [
+      "14",
+      "20",
+      "21",
+      "30"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số hàng sau khi xếp lại.\nDấu hiệu nhận biết: bài toán hai bước: tìm tổng số người, rồi chia cho 20.\nCách nghĩ: số người = 28 × 15. Sau đó chia tổng số người cho 20.\nTự kiểm tra: số hàng mới × 20 phải bằng tổng số người."
+    },
+    {
+     "id": "t2-q25",
+     "q": "Mỗi chiếc xe đạp cần 2 bánh, mỗi bánh 36 nan hoa. Có 2 115 nan hoa thì lắp được nhiều nhất bao nhiêu xe đạp?",
+     "options": [
+      "58 xe, thừa 27 nan hoa",
+      "29 xe, thừa 72 nan hoa",
+      "30 xe, thừa 45 nan hoa",
+      "29 xe, thừa 27 nan hoa"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số xe đạp lắp đủ nan hoa và số nan thừa.\nDấu hiệu nhận biết: một xe cần bao nhiêu nan hoa? (2 bánh × 36 nan).\nCách nghĩ: lấy 2 115 chia cho số nan của một xe; thương là số xe, số dư là số nan thừa.\nTự kiểm tra: số nan thừa phải ít hơn số nan một xe cần."
+    },
+    {
+     "id": "t2-q26",
+     "q": "Ước lượng: 7 960 + 1 980 khoảng bao nhiêu?",
+     "options": [
+      "9 000",
+      "10 000",
+      "8 000",
+      "11 000"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Kết quả gần đúng của phép cộng.\nDấu hiệu nhận biết: \"khoảng\" -> làm tròn các số rồi tính nhẩm.\nCách nghĩ: làm tròn đến hàng nghìn: 7 960 gần với bao nhiêu nghìn? 1 980 gần với bao nhiêu nghìn? Cộng hai số tròn đó.\nTự kiểm tra: kết quả ước lượng phải gần kết quả tính đúng."
+    },
+    {
+     "id": "t2-q27",
+     "q": "Ước lượng (làm tròn đến hàng chục nghìn): 50 217 − 21 052 khoảng bao nhiêu?",
+     "options": [
+      "20 000",
+      "70 000",
+      "30 000",
+      "29 000"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hiệu gần đúng, tính theo chục nghìn.\nDấu hiệu nhận biết: \"khoảng mấy chục nghìn\" -> làm tròn đến hàng chục nghìn.\nCách nghĩ: 50 217 gần với mấy chục nghìn? 21 052 gần với mấy chục nghìn? Trừ hai số tròn đó.\nTự kiểm tra: kết quả phải là số tròn chục nghìn."
+    },
+    {
+     "id": "t2-q28",
+     "q": "Khẳng định \"89 × 26 > 2 700\" đúng hay sai? Vì sao?",
+     "options": [
+      "Sai, vì 89 < 90 và 26 < 30 nên 89 × 26 < 2 700",
+      "Đúng, vì 89 × 26 gần bằng 90 × 30",
+      "Đúng, vì 89 > 26",
+      "Sai, vì 89 × 26 = 2 700"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Kiểm tra một khẳng định bằng ước lượng.\nDấu hiệu nhận biết: 2 700 = 90 × 30.\nCách nghĩ: so sánh 89 với 90 và 26 với 30. Khi cả hai thừa số đều nhỏ đi thì tích lớn lên hay nhỏ đi?\nTự kiểm tra: con có thể đặt tính 89 × 26 để chắc chắn."
+    },
+    {
+     "id": "t2-q29",
+     "q": "Bạn Nam tính 3 879 + 2 901 = 7 080. Dùng ước lượng, con thấy kết quả đó thế nào?",
+     "options": [
+      "Sai, vì tổng phải bé hơn 4 000 + 3 000 = 7 000",
+      "Đúng, vì 4 000 + 3 000 = 7 000",
+      "Đúng, vì tổng của hai số có bốn chữ số luôn lớn hơn 7 000",
+      "Sai, vì tổng phải bé hơn 6 000"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phát hiện kết quả sai bằng ước lượng.\nDấu hiệu nhận biết: 3 879 < 4 000 và 2 901 < 3 000.\nCách nghĩ: hai số hạng đều bé hơn số tròn nghìn bên cạnh, vậy tổng của chúng bé hơn hay lớn hơn tổng hai số tròn nghìn đó?\nTự kiểm tra: tổng hai số tròn nghìn đó là bao nhiêu? So với 7 080."
+    },
+    {
+     "id": "t2-q30",
+     "q": "Kết quả của 15 × 28 khoảng bao nhiêu? (làm tròn 28 thành 30)",
+     "options": [
+      "300",
+      "4 500",
+      "450",
+      "45"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ước lượng tích.\nDấu hiệu nhận biết: làm tròn 28 lên số tròn chục gần nhất.\nCách nghĩ: tính nhẩm 15 × 30 = 15 × 3 × 10.\nTự kiểm tra: tích thật 15 × 28 sẽ bé hơn kết quả ước lượng một chút vì 28 < 30."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Bài 46–48. Tìm số trung bình cộng. Bài toán liên quan đến rút về đơn vị. Luyện tập chung",
+   "theory": {
+    "intro": "Bài 46–48 (Chủ đề 8): con học cách tìm số trung bình cộng, giải bài toán liên quan đến rút về đơn vị, và luyện tập chung các phép nhân, chia đã học.",
+    "sections": [
+     {
+      "heading": "1. Tìm số trung bình cộng (Bài 46)",
+      "content": "Muốn tìm số trung bình cộng của nhiều số, ta tính tổng của các số đó rồi chia tổng đó cho số các số hạng.\nVí dụ: trung bình cộng của 10, 20, 30 là (10 + 20 + 30) : 3 = 20.\nSố trung bình cộng luôn nằm giữa số bé nhất và số lớn nhất.",
+      "examples": [
+       "Sách: ba tổ trồng được 15, 20, 22 cây. Trung bình mỗi tổ trồng (15 + 20 + 22) : 3 = 19 (cây).",
+       "Sách: bốn lớp có 35, 37, 43, 45 học sinh. Trung bình mỗi lớp có (35 + 37 + 43 + 45) : 4 = 40 (học sinh).",
+       "Sách: 8 bao gạo tẻ nặng 400 kg, 4 bao gạo nếp nặng 224 kg. Trung bình mỗi bao nặng (400 + 224) : 12 = 52 (kg)."
+      ]
+     },
+     {
+      "heading": "2. Bài toán liên quan đến rút về đơn vị (Bài 47)",
+      "content": "Bước 1 (rút về đơn vị): tìm giá trị của một phần bằng phép chia.\nBước 2: \n- Dạng 1: biết giá trị một phần, tìm giá trị nhiều phần -> làm phép nhân.\n- Dạng 2: biết giá trị một phần, tìm số phần -> làm phép chia.",
+      "figure": {
+       "type": "groups",
+       "count": 10,
+       "each": 2,
+       "icon": "🧂",
+       "caption": "20 kg đường chia đều 10 túi"
+      },
+      "examples": [
+       "Sách (dạng 1): 20 kg đường chia đều vào 10 túi. Một túi có 20 : 10 = 2 (kg); 3 túi có 2 × 3 = 6 (kg).",
+       "Sách (dạng 2): 5 chiếc thước đo góc giá 40 000 đồng. Một chiếc giá 40 000 : 5 = 8 000 (đồng); 24 000 đồng mua được 24 000 : 8 000 = 3 (chiếc).",
+       "Sách: 24 hộp sữa chua đóng đều vào 6 vỉ. Một vỉ có 24 : 6 = 4 (hộp); 16 hộp đóng được 16 : 4 = 4 (vỉ)."
+      ]
+     },
+     {
+      "heading": "3. Luyện tập chung (Bài 48)",
+      "content": "Ôn lại: nhân, chia với số có một, hai chữ số; nhân, chia nhẩm với 10, 100, 1 000; tính chất giao hoán, kết hợp, phân phối; chu vi, diện tích hình chữ nhật, hình vuông; trung bình cộng.",
+      "examples": [
+       "Sách: khối lớp 4 có 7 lớp với 231 học sinh. Trung bình mỗi lớp có 231 : 7 = 33 (học sinh).",
+       "Sách: 15 thùng xoài nặng 675 kg, mỗi thùng 45 kg. Bán 8 thùng thì còn (15 − 8) × 45 = 315 (kg).",
+       "Sách: 930 × 65 + 65 × 70 = 65 × (930 + 70) = 65 × 1 000 = 65 000."
+      ]
+     }
+    ],
+    "memorize": [
+     "Trung bình cộng = tổng các số : số các số hạng.",
+     "Số trung bình cộng nằm giữa số bé nhất và số lớn nhất.",
+     "Rút về đơn vị: trước hết tìm giá trị của một phần (phép chia).",
+     "Tìm giá trị nhiều phần: lấy giá trị một phần nhân với số phần.",
+     "Tìm số phần: lấy tổng chia cho giá trị một phần.",
+     "Chu vi hình chữ nhật = (dài + rộng) × 2; diện tích = dài × rộng."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t3-q1",
+     "q": "Số trung bình cộng của 20 và 30 là:",
+     "options": [
+      "50",
+      "10",
+      "25",
+      "5"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số trung bình cộng của hai số.\nDấu hiệu nhận biết: \"trung bình cộng\" -> tính tổng rồi chia cho số các số hạng.\nCách nghĩ: có mấy số? Cộng chúng lại rồi chia cho số lượng đó.\nTự kiểm tra: kết quả phải nằm giữa 20 và 30."
+    },
+    {
+     "id": "t3-q2",
+     "q": "Số trung bình cộng của 5, 12 và 19 là:",
+     "options": [
+      "12",
+      "36",
+      "18",
+      "14"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Trung bình cộng của ba số.\nDấu hiệu nhận biết: có 3 số hạng -> chia tổng cho 3.\nCách nghĩ: cộng 5 + 12 + 19, rồi chia tổng cho 3.\nChú ý: tổng của các số chưa phải là trung bình cộng."
+    },
+    {
+     "id": "t3-q3",
+     "q": "Ba tổ trồng được lần lượt 15 cây, 20 cây và 22 cây. Trung bình mỗi tổ trồng được bao nhiêu cây?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Tổ 1",
+        "segments": [
+         {
+          "size": 15,
+          "text": "15"
+         }
+        ]
+       },
+       {
+        "label": "Tổ 2",
+        "segments": [
+         {
+          "size": 20,
+          "text": "20"
+         }
+        ]
+       },
+       {
+        "label": "Tổ 3",
+        "segments": [
+         {
+          "size": 22,
+          "text": "22"
+         }
+        ]
+       },
+       {
+        "label": "Trung bình",
+        "segments": [
+         {
+          "size": 19,
+          "dashed": true
+         }
+        ],
+        "total": "?"
+       }
+      ]
+     },
+     "options": [
+      "57 cây",
+      "20 cây",
+      "18 cây",
+      "19 cây"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số cây trung bình mỗi tổ.\nDấu hiệu nhận biết: \"trung bình mỗi tổ\" -> tìm số trung bình cộng.\nCách nghĩ: tổng số cây của ba tổ là bao nhiêu? Chia đều cho 3 tổ.\nTự kiểm tra: kết quả nằm giữa 15 và 22."
+    },
+    {
+     "id": "t3-q4",
+     "q": "Bốn lớp có lần lượt 35, 37, 43 và 45 học sinh. Trung bình mỗi lớp có bao nhiêu học sinh?",
+     "options": [
+      "160 học sinh",
+      "40 học sinh",
+      "39 học sinh",
+      "53 học sinh"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số học sinh trung bình của một lớp.\nDấu hiệu nhận biết: có 4 lớp -> chia tổng cho 4.\nCách nghĩ: cộng số học sinh của bốn lớp, rồi chia cho 4.\nTự kiểm tra: kết quả nằm giữa 35 và 45."
+    },
+    {
+     "id": "t3-q5",
+     "q": "Các chặng đua dài 60 km, 160 km, 42 km và 154 km. Trung bình mỗi chặng dài bao nhiêu ki-lô-mét?",
+     "options": [
+      "416 km",
+      "104 km",
+      "101 km",
+      "139 km"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Độ dài trung bình của một chặng.\nDấu hiệu nhận biết: có 4 chặng.\nCách nghĩ: tính tổng độ dài 4 chặng rồi chia cho 4.\nTự kiểm tra: kết quả phải lớn hơn chặng ngắn nhất và bé hơn chặng dài nhất."
+    },
+    {
+     "id": "t3-q6",
+     "q": "Nhụy hoa ghi số trung bình cộng của các số trên cánh hoa: 13, 15, 17, 19, 21. Số ở nhụy hoa là:",
+     "options": [
+      "85",
+      "15",
+      "19",
+      "17"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Trung bình cộng của năm số.\nDấu hiệu nhận biết: có 5 cánh hoa -> chia tổng cho 5.\nCách nghĩ: cộng năm số rồi chia cho 5. Mẹo: các số cách đều nhau thì trung bình cộng là số ở chính giữa.\nTự kiểm tra: nhân kết quả với 5 phải ra tổng các số."
+    },
+    {
+     "id": "t3-q7",
+     "q": "Có 8 bao gạo tẻ nặng tất cả 400 kg và 4 bao gạo nếp nặng tất cả 224 kg. Trung bình mỗi bao gạo nặng bao nhiêu ki-lô-gam?",
+     "options": [
+      "52 kg",
+      "50 kg",
+      "56 kg",
+      "78 kg"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Khối lượng trung bình của một bao gạo (cả tẻ và nếp).\nDấu hiệu nhận biết: phải tìm tổng khối lượng và tổng số bao.\nCách nghĩ: tổng khối lượng = 400 + 224; tổng số bao = 8 + 4. Lấy tổng khối lượng chia cho tổng số bao.\nChú ý: không lấy trung bình của 400 và 224 vì số bao hai loại khác nhau."
+    },
+    {
+     "id": "t3-q8",
+     "q": "Ngày thứ nhất làm được 20 cái bánh, ngày thứ hai làm nhiều hơn ngày thứ nhất 4 cái. Trung bình mỗi ngày làm được bao nhiêu cái bánh?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Ngày 1",
+        "segments": [
+         {
+          "size": 20,
+          "text": "20 cái"
+         }
+        ]
+       },
+       {
+        "label": "Ngày 2",
+        "segments": [
+         {
+          "size": 20
+         },
+         {
+          "size": 4,
+          "text": "4 cái"
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "24 cái",
+      "12 cái",
+      "22 cái",
+      "44 cái"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số bánh trung bình mỗi ngày.\nDấu hiệu nhận biết: phải tìm số bánh ngày thứ hai trước.\nCách nghĩ: ngày thứ hai = 20 + 4. Cộng số bánh hai ngày rồi chia cho 2.\nTự kiểm tra: kết quả nằm giữa số bánh của hai ngày."
+    },
+    {
+     "id": "t3-q9",
+     "q": "Trung bình cộng của hai số là 15. Một số là 18. Số còn lại là:",
+     "options": [
+      "3",
+      "33",
+      "16",
+      "12"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số chưa biết trong hai số.\nDấu hiệu nhận biết: biết trung bình cộng của 2 số -> tìm được tổng của 2 số.\nCách nghĩ: tổng hai số = trung bình cộng × 2. Lấy tổng trừ số đã biết.\nTự kiểm tra: cộng hai số rồi chia 2 phải được 15."
+    },
+    {
+     "id": "t3-q10",
+     "q": "Khối lớp 4 có 7 lớp với tổng 231 học sinh. Trung bình mỗi lớp có bao nhiêu học sinh?",
+     "options": [
+      "32 học sinh",
+      "33 học sinh",
+      "238 học sinh",
+      "34 học sinh"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số học sinh trung bình của một lớp.\nDấu hiệu nhận biết: đã biết tổng số học sinh và số lớp.\nCách nghĩ: chỉ cần chia tổng số học sinh cho số lớp.\nTự kiểm tra: kết quả × 7 phải bằng 231."
+    },
+    {
+     "id": "t3-q11",
+     "q": "Có 20 kg đường chia đều vào 10 túi. Hỏi 3 túi như thế có bao nhiêu ki-lô-gam đường?",
+     "figure": {
+      "type": "groups",
+      "count": 10,
+      "each": "?",
+      "icon": "🧂",
+      "caption": "20 kg đường chia đều 10 túi"
+     },
+     "options": [
+      "2 kg",
+      "60 kg",
+      "6 kg",
+      "23 kg"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Khối lượng đường trong 3 túi.\nDấu hiệu nhận biết: \"chia đều\" rồi hỏi \"mấy túi như thế\" -> bài toán rút về đơn vị.\nCách nghĩ: bước 1: một túi có bao nhiêu ki-lô-gam (chia)? Bước 2: 3 túi thì nhân lên.\nTự kiểm tra: 3 túi phải ít hơn 20 kg của 10 túi."
+    },
+    {
+     "id": "t3-q12",
+     "q": "Có 60 quả trứng xếp đều vào 6 khay. Hỏi 4 khay như thế có bao nhiêu quả trứng?",
+     "figure": {
+      "type": "groups",
+      "count": 6,
+      "each": "?",
+      "icon": "🥚",
+      "caption": "60 quả trứng xếp đều 6 khay"
+     },
+     "options": [
+      "40 quả",
+      "10 quả",
+      "24 quả",
+      "56 quả"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số trứng trong 4 khay.\nDấu hiệu nhận biết: bài toán rút về đơn vị, dạng tìm giá trị nhiều phần.\nCách nghĩ: một khay có mấy quả (60 : 6)? 4 khay có mấy quả (nhân với 4)?\nTự kiểm tra: 4 khay ít hơn 6 khay nên số trứng phải ít hơn 60."
+    },
+    {
+     "id": "t3-q13",
+     "q": "Mua 5 chiếc thước đo góc cùng loại hết 40 000 đồng. Với 24 000 đồng thì mua được mấy chiếc thước như thế?",
+     "options": [
+      "3 chiếc",
+      "8 chiếc",
+      "5 chiếc",
+      "4 chiếc"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số thước mua được với 24 000 đồng.\nDấu hiệu nhận biết: bài toán rút về đơn vị, dạng tìm số phần.\nCách nghĩ: bước 1: giá một chiếc thước = 40 000 : 5. Bước 2: 24 000 chia cho giá một chiếc.\nTự kiểm tra: số thước × giá một chiếc phải bằng 24 000 đồng."
+    },
+    {
+     "id": "t3-q14",
+     "q": "Có 24 hộp sữa chua đóng đều vào 6 vỉ. Hỏi 16 hộp sữa chua thì đóng được mấy vỉ như thế?",
+     "figure": {
+      "type": "groups",
+      "count": 6,
+      "each": "?",
+      "icon": "🥛",
+      "caption": "24 hộp đóng đều 6 vỉ"
+     },
+     "options": [
+      "2 vỉ",
+      "6 vỉ",
+      "4 vỉ",
+      "64 vỉ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số vỉ đóng được từ 16 hộp.\nDấu hiệu nhận biết: biết tổng và hỏi số phần -> rút về đơn vị rồi chia.\nCách nghĩ: một vỉ có mấy hộp (24 : 6)? Lấy 16 chia cho số hộp một vỉ.\nTự kiểm tra: số vỉ × số hộp một vỉ phải bằng 16."
+    },
+    {
+     "id": "t3-q15",
+     "q": "Đổi 9 kg giấy vụn được 3 cây xanh. Hỏi đổi 12 kg giấy vụn được mấy cây?",
+     "options": [
+      "3 cây",
+      "4 cây",
+      "36 cây",
+      "6 cây"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số cây đổi được từ 12 kg giấy.\nDấu hiệu nhận biết: rút về đơn vị: tìm số ki-lô-gam giấy đổi 1 cây.\nCách nghĩ: 1 cây cần 9 : 3 ki-lô-gam giấy. 12 kg chứa bao nhiêu lần số đó?\nTự kiểm tra: số cây × số kg giấy một cây phải bằng 12."
+    },
+    {
+     "id": "t3-q16",
+     "q": "Bốn que tính xếp thành hình vuông có chu vi 60 cm. Dùng 3 que tính như thế xếp thành hình tam giác. Chu vi hình tam giác là:",
+     "figure": {
+      "type": "shape",
+      "shape": "triangle",
+      "labels": [
+       "1 que",
+       "1 que",
+       "1 que"
+      ],
+      "caption": "Hình tam giác xếp bằng 3 que tính"
+     },
+     "options": [
+      "20 cm",
+      "15 cm",
+      "57 cm",
+      "45 cm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chu vi hình tam giác xếp từ 3 que.\nDấu hiệu nhận biết: các que tính dài bằng nhau; chu vi hình vuông = tổng 4 que.\nCách nghĩ: một que dài bao nhiêu (60 : 4)? Hình tam giác có 3 que thì chu vi là bao nhiêu?\nTự kiểm tra: tam giác ít que hơn hình vuông nên chu vi nhỏ hơn 60 cm."
+    },
+    {
+     "id": "t3-q17",
+     "q": "Cũng với các que tính dài như trên (mỗi que 15 cm), một hình chữ nhật xếp bằng 6 que có chu vi là:",
+     "options": [
+      "60 cm",
+      "75 cm",
+      "90 cm",
+      "21 cm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chu vi hình chữ nhật xếp từ 6 que.\nDấu hiệu nhận biết: chu vi = tổng độ dài các que tạo nên hình.\nCách nghĩ: lấy độ dài một que nhân với số que.\nTự kiểm tra: 6 que nhiều hơn 4 que nên chu vi phải lớn hơn 60 cm."
+    },
+    {
+     "id": "t3-q18",
+     "q": "Một ô tô đi 3 giờ được 162 km. Hỏi trong 5 giờ ô tô đó đi được bao nhiêu ki-lô-mét? (mỗi giờ đi được quãng đường như nhau)",
+     "options": [
+      "270 km",
+      "54 km",
+      "810 km",
+      "167 km"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Quãng đường đi trong 5 giờ.\nDấu hiệu nhận biết: mỗi giờ đi như nhau -> rút về đơn vị: tìm quãng đường 1 giờ.\nCách nghĩ: 1 giờ đi được 162 : 3 km. 5 giờ thì nhân với 5.\nTự kiểm tra: 5 giờ phải đi xa hơn 3 giờ."
+    },
+    {
+     "id": "t3-q19",
+     "q": "Tính nhẩm: 6 254 000 : 1 000 = ?",
+     "options": [
+      "62 540",
+      "625 400",
+      "6 254 000 000",
+      "6 254"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chia số tròn nghìn cho 1 000.\nDấu hiệu nhận biết: chia cho 1 000 -> bỏ ba chữ số 0 bên phải.\nCách nghĩ: viết lại số đã cho rồi xoá ba chữ số 0 ở cuối.\nTự kiểm tra: kết quả × 1 000 phải được số ban đầu."
+    },
+    {
+     "id": "t3-q20",
+     "q": "Tính: 91 207 × 8 = ?",
+     "options": [
+      "729 616",
+      "729 656",
+      "72 965",
+      "739 656"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhân số có năm chữ số với 8.\nDấu hiệu nhận biết: nhân với số có một chữ số.\nCách nghĩ: nhân 8 lần lượt với 7, 0, 2, 1, 9 từ phải sang trái, nhớ đúng.\nTự kiểm tra: 90 000 × 8 = 720 000, kết quả phải lớn hơn số này một chút."
+    },
+    {
+     "id": "t3-q21",
+     "q": "Tính: 37 872 : 9 = ?",
+     "options": [
+      "428",
+      "4 208",
+      "4 280",
+      "4 218"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thương của 37 872 : 9.\nDấu hiệu nhận biết: 3 bé hơn 9 nên lấy 37 để chia trước.\nCách nghĩ: 37 : 9 = 4 dư 1; hạ 8 được 18... Chú ý có lượt chia ra 0.\nTự kiểm tra: thương × 9 phải bằng 37 872."
+    },
+    {
+     "id": "t3-q22",
+     "q": "Tính: 2 615 × 63 = ?",
+     "options": [
+      "23 535",
+      "164 645",
+      "156 900",
+      "164 745"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhân với số có hai chữ số.\nDấu hiệu nhận biết: có hai tích riêng: 2 615 × 3 và 2 615 × 6.\nCách nghĩ: viết tích riêng thứ hai lùi sang trái một cột rồi cộng.\nTự kiểm tra: 2 615 × 63 gần 2 600 × 60 = 156 000."
+    },
+    {
+     "id": "t3-q23",
+     "q": "Mảnh vườn hình chữ nhật dài 14 m, rộng 10 m và mảnh vườn hình vuông cạnh 12 m. Khẳng định nào đúng?",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "labels": [
+       "14 m",
+       "10 m"
+      ],
+      "caption": "Mảnh vườn hình chữ nhật"
+     },
+     "options": [
+      "Hai mảnh vườn có chu vi bằng nhau",
+      "Hai mảnh vườn có diện tích bằng nhau",
+      "Mảnh hình chữ nhật có chu vi lớn hơn",
+      "Mảnh hình vuông có chu vi lớn hơn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh chu vi, diện tích hai mảnh vườn.\nDấu hiệu nhận biết: chu vi hình chữ nhật = (dài + rộng) × 2; chu vi hình vuông = cạnh × 4.\nCách nghĩ: tính chu vi và diện tích từng mảnh rồi so sánh.\nTự kiểm tra: diện tích hình chữ nhật 14 × 10, hình vuông 12 × 12 – tính ra rồi đối chiếu."
+    },
+    {
+     "id": "t3-q24",
+     "q": "Có 15 thùng xoài, mỗi thùng nặng 45 kg. Cửa hàng đã bán 8 thùng. Cửa hàng còn lại bao nhiêu ki-lô-gam xoài?",
+     "options": [
+      "360 kg",
+      "675 kg",
+      "315 kg",
+      "305 kg"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số ki-lô-gam xoài còn lại.\nDấu hiệu nhận biết: các thùng nặng bằng nhau.\nCách nghĩ: còn lại mấy thùng (15 − 8)? Nhân số thùng còn lại với 45.\nTự kiểm tra: con cũng có thể lấy tổng 675 kg trừ khối lượng 8 thùng đã bán."
+    },
+    {
+     "id": "t3-q25",
+     "q": "Có 760 cái bút, đóng vào các hộp, mỗi hộp 12 cái. Đóng được nhiều nhất bao nhiêu hộp và còn thừa mấy cái bút?",
+     "options": [
+      "63 hộp, thừa 12 cái bút",
+      "64 hộp, thừa 4 cái bút",
+      "62 hộp, thừa 16 cái bút",
+      "63 hộp, thừa 4 cái bút"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số hộp và số bút thừa.\nDấu hiệu nhận biết: chia 760 cho 12, có số dư.\nCách nghĩ: thương là số hộp, số dư là số bút thừa.\nTự kiểm tra: số bút thừa phải ít hơn 12, nếu không thì đóng thêm được hộp nữa."
+    },
+    {
+     "id": "t3-q26",
+     "q": "Tính bằng cách thuận tiện: 930 × 65 + 65 × 70 = ?",
+     "options": [
+      "6 500",
+      "65 000",
+      "60 450",
+      "650 000"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính nhanh giá trị biểu thức.\nDấu hiệu nhận biết: hai tích có chung thừa số 65.\nCách nghĩ: đưa về 65 × (930 + 70). Tổng trong ngoặc là số tròn nghìn.\nTự kiểm tra: nhân với 1 000 thì thêm ba chữ số 0."
+    },
+    {
+     "id": "t3-q27",
+     "q": "Tìm số trung bình cộng của 36, 42 và 57.",
+     "options": [
+      "135",
+      "42",
+      "45",
+      "47"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Trung bình cộng của ba số.\nDấu hiệu nhận biết: 3 số hạng.\nCách nghĩ: tổng ba số chia cho 3.\nTự kiểm tra: kết quả nằm giữa 36 và 57."
+    },
+    {
+     "id": "t3-q28",
+     "q": "Trung bình cộng của ba số là 30. Tổng của ba số đó là:",
+     "options": [
+      "90",
+      "10",
+      "33",
+      "60"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tổng khi biết trung bình cộng.\nDấu hiệu nhận biết: trung bình cộng = tổng : số các số hạng, nên tổng = trung bình cộng × số các số hạng.\nCách nghĩ: nhân trung bình cộng với số các số hạng.\nTự kiểm tra: chia tổng tìm được cho 3 phải ra 30."
+    },
+    {
+     "id": "t3-q29",
+     "q": "Mua 4 quyển vở cùng loại hết 32 000 đồng. Mua 7 quyển vở như thế hết bao nhiêu tiền?",
+     "options": [
+      "56 000 đồng",
+      "8 000 đồng",
+      "35 000 đồng",
+      "224 000 đồng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số tiền mua 7 quyển vở.\nDấu hiệu nhận biết: bài toán rút về đơn vị.\nCách nghĩ: một quyển giá 32 000 : 4; 7 quyển thì nhân với 7.\nTự kiểm tra: 7 quyển phải đắt hơn 4 quyển."
+    },
+    {
+     "id": "t3-q30",
+     "q": "Ba bạn Mai, Việt, Nam cao lần lượt 132 cm, 135 cm và 141 cm. Chiều cao trung bình của ba bạn là:",
+     "options": [
+      "135 cm",
+      "408 cm",
+      "136 cm",
+      "138 cm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chiều cao trung bình của ba bạn.\nDấu hiệu nhận biết: \"trung bình\" của 3 số đo.\nCách nghĩ: cộng ba chiều cao rồi chia cho 3.\nTự kiểm tra: kết quả phải lớn hơn bạn thấp nhất và bé hơn bạn cao nhất."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Bài 49–52. Làm quen với yếu tố thống kê, xác suất: dãy số liệu, biểu đồ cột, số lần xuất hiện của sự kiện",
+   "theory": {
+    "intro": "Bài 49–52 (Chủ đề 9. Làm quen với yếu tố thống kê, xác suất): con học đọc, sắp xếp dãy số liệu thống kê, đọc và hoàn thiện biểu đồ cột, kiểm đếm số lần xuất hiện của một sự kiện.",
+    "sections": [
+     {
+      "heading": "1. Dãy số liệu thống kê (Bài 49)",
+      "content": "Khi ghi lại các số đo, số đếm theo một thứ tự, ta được một dãy số liệu thống kê.\nTừ dãy số liệu, con có thể: đếm có bao nhiêu số liệu, tìm số liệu thứ mấy, số lớn nhất, số bé nhất, sắp xếp từ bé đến lớn (hoặc ngược lại), tính trung bình cộng, nhận xét tăng hay giảm.",
+      "examples": [
+       "Sách: số bàn thắng của Nam, Việt, Rô-bốt, Dũng lần lượt là 7, 6, 2, 4. Dũng ghi được 4 bàn; số bàn thắng nhiều nhất là 7; có 2 bạn ghi được hơn 5 bàn.",
+       "Sách: Việt hái dâu trong 8 ngày được 2, 3, 4, 5, 7, 8, 10, 13 (quả): số dâu hái được tăng dần theo từng ngày.",
+       "Sách: thời gian tập thể dục của 5 người nhà Mai là 20, 40, 10, 50, 30 phút; trung bình (20 + 40 + 10 + 50 + 30) : 5 = 30 (phút)."
+      ]
+     },
+     {
+      "heading": "2. Biểu đồ cột (Bài 50)",
+      "content": "Biểu đồ cột biểu diễn số liệu bằng các cột. Cột càng cao thì số liệu càng lớn.\nCách đọc: tên biểu đồ cho biết nói về điều gì; hàng dưới ghi tên các đối tượng (lớp, ngày, tháng...); số ghi trên đỉnh cột (hoặc trục bên trái) cho biết số liệu của mỗi cột.\nTừ biểu đồ, con trả lời: cột nào cao nhất/thấp nhất, hơn kém bao nhiêu, tổng, trung bình cộng.",
+      "examples": [
+       "Sách: biểu đồ số sách các lớp quyên góp: 4A: 60, 4B: 52, 4C: 80, 4D: 68, 4E: 40 quyển. Lớp 4C góp nhiều nhất, lớp 4E góp ít nhất; có 4 lớp góp hơn 50 quyển.",
+       "Sách: quãng đường Rô-bốt chạy 5 ngày: 700 m, 800 m, 1 100 m, 1 400 m, 1 700 m. Trung bình mỗi ngày chạy 1 140 m."
+      ]
+     },
+     {
+      "heading": "3. Số lần xuất hiện của một sự kiện (Bài 51)",
+      "content": "Khi làm một việc nhiều lần (lấy bóng, tung xúc xắc...), mỗi kết quả có thể xảy ra là một sự kiện.\nDùng bảng kiểm đếm (gạch mỗi lần xảy ra) để ghi lại, rồi đếm số lần xuất hiện của từng sự kiện.\nSự kiện có nhiều khả năng hơn (vd hộp có nhiều bóng xanh hơn) thường xuất hiện nhiều lần hơn, nhưng mỗi lần thử không biết trước kết quả.",
+      "examples": [
+       "Sách: hộp có 3 quả bóng xanh và 1 quả bóng vàng. Lấy 1 quả: có thể xảy ra 2 sự kiện: lấy được bóng xanh, lấy được bóng vàng.",
+       "Sách: túi có 2 bút xanh và 1 bút vàng, Mai lấy ra 2 bút: có thể lấy được 1 bút vàng và 1 bút xanh, hoặc 2 bút xanh."
+      ]
+     },
+     {
+      "heading": "4. Luyện tập chung (Bài 52)",
+      "content": "Kết hợp đọc dãy số liệu, biểu đồ cột, tính tổng, trung bình cộng và nêu các sự kiện có thể xảy ra.",
+      "examples": [
+       "Sách: nhóm Rô-bốt bán đồ chơi tái chế được 180 000, 70 000, 125 000, 80 000, 100 000 đồng trong 5 ngày; có 2 ngày bán được hơn 100 000 đồng.",
+       "Sách: Mai và Mi làm chậu cây trong 10 ngày: 2, 3, 5, 5, 5, 8, 8, 10, 12, 12 chậu; trung bình mỗi ngày 70 : 10 = 7 (chậu)."
+      ]
+     }
+    ],
+    "memorize": [
+     "Dãy số liệu thống kê: các số liệu ghi lại theo thứ tự.",
+     "Đọc dãy số liệu: đếm số liệu, tìm số lớn nhất, bé nhất, sắp xếp, tính trung bình cộng.",
+     "Biểu đồ cột: cột càng cao, số liệu càng lớn.",
+     "Đọc tên biểu đồ, tên các cột và số liệu trên mỗi cột.",
+     "Mỗi kết quả có thể xảy ra gọi là một sự kiện.",
+     "Dùng bảng kiểm đếm để đếm số lần xuất hiện của mỗi sự kiện."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t4-q1",
+     "q": "Số bàn thắng của Nam, Việt, Rô-bốt, Dũng lần lượt là: 7; 6; 2; 4. Bạn Dũng ghi được mấy bàn thắng?",
+     "options": [
+      "7",
+      "6",
+      "4",
+      "2"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số bàn thắng của bạn Dũng.\nDấu hiệu nhận biết: dãy số liệu viết theo đúng thứ tự tên các bạn.\nCách nghĩ: Dũng đứng thứ mấy trong danh sách tên? Tìm số liệu ở vị trí đó.\nTự kiểm tra: đếm lại vị trí tên và vị trí số phải khớp nhau."
+    },
+    {
+     "id": "t4-q2",
+     "q": "Số bàn thắng của Nam, Việt, Rô-bốt, Dũng lần lượt là: 7; 6; 2; 4. Có mấy bạn ghi được nhiều hơn 5 bàn thắng?",
+     "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số bạn có hơn 5 bàn thắng.\nDấu hiệu nhận biết: \"nhiều hơn 5\" -> chỉ đếm các số lớn hơn 5 (không tính số 5).\nCách nghĩ: đi lần lượt từng số trong dãy, số nào lớn hơn 5 thì đánh dấu, rồi đếm.\nTự kiểm tra: đếm lại các số bé hơn 5, cộng hai nhóm phải được 4 bạn."
+    },
+    {
+     "id": "t4-q3",
+     "q": "Số bàn thắng của Nam, Việt, Rô-bốt, Dũng lần lượt là: 7; 6; 2; 4. Tổng số bàn thắng của bốn bạn là:",
+     "options": [
+      "17",
+      "20",
+      "13",
+      "19"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tổng các số liệu trong dãy.\nDấu hiệu nhận biết: \"tổng\" -> cộng tất cả các số trong dãy.\nCách nghĩ: cộng 7 + 6 trước, rồi cộng thêm 2 và 4.\nTự kiểm tra: cộng theo thứ tự khác cũng phải ra cùng kết quả."
+    },
+    {
+     "id": "t4-q4",
+     "q": "Số quyển sách các bạn đọc trong tháng: 5; 13; 1; 8; 4. Dãy số liệu sắp xếp theo thứ tự từ bé đến lớn là:",
+     "options": [
+      "13; 8; 5; 4; 1",
+      "1; 4; 5; 8; 13",
+      "1; 4; 5; 13; 8",
+      "5; 13; 1; 8; 4"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Sắp xếp dãy số liệu tăng dần.\nDấu hiệu nhận biết: \"từ bé đến lớn\" -> số bé nhất đứng đầu.\nCách nghĩ: tìm số bé nhất, viết trước; gạch nó đi rồi tìm số bé nhất trong các số còn lại.\nTự kiểm tra: đọc lại dãy, mỗi số phải lớn hơn số đứng trước nó."
+    },
+    {
+     "id": "t4-q5",
+     "q": "Rô-bốt ghi số chữ cái trong tên các bạn tổ 1: 4; 3; 2; 3; 4; 5; 3; 5. Dãy số liệu này có bao nhiêu số?",
+     "options": [
+      "5",
+      "8",
+      "7",
+      "29"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số lượng số liệu trong dãy.\nDấu hiệu nhận biết: mỗi số ứng với một bạn, kể cả các số giống nhau.\nCách nghĩ: đếm từng số trong dãy, ngăn cách bởi dấu chấm phẩy.\nChú ý: số lặp lại (như 3, 4, 5) vẫn phải đếm mỗi lần xuất hiện."
+    },
+    {
+     "id": "t4-q6",
+     "q": "Rô-bốt ghi số chữ cái trong tên các bạn tổ 1: 4; 3; 2; 3; 4; 5; 3; 5. Tên ngắn nhất có mấy chữ cái?",
+     "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số chữ cái của tên ngắn nhất.\nDấu hiệu nhận biết: \"ngắn nhất\" -> số bé nhất trong dãy.\nCách nghĩ: so sánh các số trong dãy, tìm số bé nhất.\nTự kiểm tra: không có số nào trong dãy bé hơn số con chọn."
+    },
+    {
+     "id": "t4-q7",
+     "q": "Rô-bốt ghi số chữ cái trong tên các bạn tổ 1: 4; 3; 2; 3; 4; 5; 3; 5. Vì sao trong tổ 1 không có bạn nào tên là \"Nguyệt\"?",
+     "options": [
+      "Vì tên \"Nguyệt\" có 6 chữ cái, nhiều hơn mọi số trong dãy",
+      "Vì tên \"Nguyệt\" có 5 chữ cái",
+      "Vì tên \"Nguyệt\" có 2 chữ cái",
+      "Vì dãy có 8 số"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lí do không có tên Nguyệt trong tổ.\nDấu hiệu nhận biết: so sánh số chữ cái của tên với dãy số liệu.\nCách nghĩ: đếm số chữ cái N-g-u-y-ê-t. Số đó có xuất hiện trong dãy không?\nTự kiểm tra: số lớn nhất trong dãy là bao nhiêu?"
+    },
+    {
+     "id": "t4-q8",
+     "q": "Việt hái dâu trong 8 ngày, số quả hái được lần lượt là: 2; 3; 4; 5; 7; 8; 10; 13. Ngày nào Việt hái được ít dâu nhất?",
+     "options": [
+      "Ngày thứ tám",
+      "Ngày thứ hai",
+      "Ngày thứ nhất",
+      "Ngày thứ năm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ngày có số dâu ít nhất.\nDấu hiệu nhận biết: số liệu ghi theo thứ tự ngày.\nCách nghĩ: tìm số bé nhất trong dãy, rồi xem nó ở vị trí thứ mấy.\nTự kiểm tra: số ở vị trí đó phải bé hơn mọi số khác."
+    },
+    {
+     "id": "t4-q9",
+     "q": "Việt hái dâu trong 8 ngày, số quả hái được lần lượt là: 2; 3; 4; 5; 7; 8; 10; 13. Nhận xét nào đúng?",
+     "options": [
+      "Số dâu hái được giảm dần theo từng ngày",
+      "Ngày nào cũng hái được số dâu như nhau",
+      "Ngày thứ tư hái được nhiều nhất",
+      "Số dâu hái được tăng dần theo từng ngày"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhận xét về sự thay đổi của dãy số liệu.\nDấu hiệu nhận biết: so sánh mỗi ngày với ngày liền trước.\nCách nghĩ: số sau lớn hơn hay bé hơn số trước? Điều đó có đúng với mọi cặp liền nhau không?\nTự kiểm tra: kiểm tra ngày cuối so với ngày đầu."
+    },
+    {
+     "id": "t4-q10",
+     "q": "Thời gian tập thể dục mỗi ngày của 5 người trong gia đình Mai là: 20; 40; 10; 50; 30 (phút). Trung bình mỗi người tập bao nhiêu phút?",
+     "options": [
+      "150 phút",
+      "30 phút",
+      "25 phút",
+      "35 phút"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thời gian tập trung bình của một người.\nDấu hiệu nhận biết: \"trung bình\" của 5 số liệu.\nCách nghĩ: cộng 5 số liệu rồi chia cho 5.\nTự kiểm tra: kết quả nằm giữa 10 và 50."
+    },
+    {
+     "id": "t4-q11",
+     "q": "Số giờ ngủ mỗi đêm của 6 bạn: 10; 6; 8; 14; 9; 12. Số giờ ngủ được khuyến nghị là từ 9 đến 12 giờ. Có mấy bạn ngủ đúng khuyến nghị?",
+     "options": [
+      "4",
+      "2",
+      "3",
+      "6"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số bạn ngủ từ 9 đến 12 giờ.\nDấu hiệu nhận biết: \"từ 9 đến 12\" -> tính cả 9 và 12, không tính số lớn hơn 12.\nCách nghĩ: xét lần lượt từng số: số đó có nằm trong khoảng từ 9 đến 12 không?\nChú ý: ngủ quá nhiều (hơn 12 giờ) cũng không đúng khuyến nghị."
+    },
+    {
+     "id": "t4-q12",
+     "q": "Biểu đồ cột cho biết số sách các lớp quyên góp: 4A: 60 quyển; 4B: 52 quyển; 4C: 80 quyển; 4D: 68 quyển; 4E: 40 quyển. Lớp nào quyên góp được nhiều sách nhất?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "4A",
+        "segments": [
+         {
+          "size": 60,
+          "text": "60"
+         }
+        ]
+       },
+       {
+        "label": "4B",
+        "segments": [
+         {
+          "size": 52,
+          "text": "52"
+         }
+        ]
+       },
+       {
+        "label": "4C",
+        "segments": [
+         {
+          "size": 80,
+          "text": "80"
+         }
+        ]
+       },
+       {
+        "label": "4D",
+        "segments": [
+         {
+          "size": 68,
+          "text": "68"
+         }
+        ]
+       },
+       {
+        "label": "4E",
+        "segments": [
+         {
+          "size": 40,
+          "text": "40"
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "4C",
+      "4A",
+      "4D",
+      "4E"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lớp có số sách nhiều nhất.\nDấu hiệu nhận biết: trên biểu đồ cột, cột cao nhất ứng với số liệu lớn nhất.\nCách nghĩ: so sánh các số 60, 52, 80, 68, 40, tìm số lớn nhất rồi xem là của lớp nào.\nTự kiểm tra: không có lớp nào có số sách lớn hơn lớp con chọn."
+    },
+    {
+     "id": "t4-q13",
+     "q": "Biểu đồ cột cho biết số sách các lớp quyên góp: 4A: 60 quyển; 4B: 52 quyển; 4C: 80 quyển; 4D: 68 quyển; 4E: 40 quyển. Có mấy lớp quyên góp được hơn 50 quyển sách?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "4A",
+        "segments": [
+         {
+          "size": 60,
+          "text": "60"
+         }
+        ]
+       },
+       {
+        "label": "4B",
+        "segments": [
+         {
+          "size": 52,
+          "text": "52"
+         }
+        ]
+       },
+       {
+        "label": "4C",
+        "segments": [
+         {
+          "size": 80,
+          "text": "80"
+         }
+        ]
+       },
+       {
+        "label": "4D",
+        "segments": [
+         {
+          "size": 68,
+          "text": "68"
+         }
+        ]
+       },
+       {
+        "label": "4E",
+        "segments": [
+         {
+          "size": 40,
+          "text": "40"
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số lớp góp hơn 50 quyển.\nDấu hiệu nhận biết: \"hơn 50\" -> chỉ đếm các số lớn hơn 50.\nCách nghĩ: lần lượt so sánh số sách mỗi lớp với 50, đếm số lớp thoả mãn.\nTự kiểm tra: đếm lớp không thoả mãn, cộng lại phải đủ 5 lớp."
+    },
+    {
+     "id": "t4-q14",
+     "q": "Biểu đồ cột cho biết số sách các lớp quyên góp: 4A: 60 quyển; 4B: 52 quyển; 4C: 80 quyển; 4D: 68 quyển; 4E: 40 quyển. Lớp 4C quyên góp nhiều hơn lớp 4E bao nhiêu quyển?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "4A",
+        "segments": [
+         {
+          "size": 60,
+          "text": "60"
+         }
+        ]
+       },
+       {
+        "label": "4B",
+        "segments": [
+         {
+          "size": 52,
+          "text": "52"
+         }
+        ]
+       },
+       {
+        "label": "4C",
+        "segments": [
+         {
+          "size": 80,
+          "text": "80"
+         }
+        ]
+       },
+       {
+        "label": "4D",
+        "segments": [
+         {
+          "size": 68,
+          "text": "68"
+         }
+        ]
+       },
+       {
+        "label": "4E",
+        "segments": [
+         {
+          "size": 40,
+          "text": "40"
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "120 quyển",
+      "20 quyển",
+      "40 quyển",
+      "28 quyển"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số sách lớp 4C hơn lớp 4E.\nDấu hiệu nhận biết: \"nhiều hơn bao nhiêu\" -> phép trừ.\nCách nghĩ: đọc số liệu của hai lớp trên biểu đồ, lấy số lớn trừ số bé.\nTự kiểm tra: số sách lớp 4E cộng kết quả phải bằng số sách lớp 4C."
+    },
+    {
+     "id": "t4-q15",
+     "q": "Biểu đồ cột cho biết số sách các lớp quyên góp: 4A: 60 quyển; 4B: 52 quyển; 4C: 80 quyển; 4D: 68 quyển; 4E: 40 quyển. Cả năm lớp quyên góp được tất cả bao nhiêu quyển sách?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "4A",
+        "segments": [
+         {
+          "size": 60,
+          "text": "60"
+         }
+        ]
+       },
+       {
+        "label": "4B",
+        "segments": [
+         {
+          "size": 52,
+          "text": "52"
+         }
+        ]
+       },
+       {
+        "label": "4C",
+        "segments": [
+         {
+          "size": 80,
+          "text": "80"
+         }
+        ]
+       },
+       {
+        "label": "4D",
+        "segments": [
+         {
+          "size": 68,
+          "text": "68"
+         }
+        ]
+       },
+       {
+        "label": "4E",
+        "segments": [
+         {
+          "size": 40,
+          "text": "40"
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "290 quyển",
+      "300 quyển",
+      "310 quyển",
+      "60 quyển"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tổng số sách của 5 lớp.\nDấu hiệu nhận biết: \"tất cả\" -> cộng các số liệu.\nCách nghĩ: nhóm các số cho dễ cộng: 60 + 40, 52 + 68, rồi cộng thêm 80.\nTự kiểm tra: cộng theo thứ tự khác phải ra cùng kết quả."
+    },
+    {
+     "id": "t4-q16",
+     "q": "Số học sinh mượn sách trong 5 ngày là: 35; 50; 50; 70; 115. Trung bình mỗi ngày có bao nhiêu học sinh mượn sách?",
+     "options": [
+      "320 học sinh",
+      "50 học sinh",
+      "70 học sinh",
+      "64 học sinh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số học sinh mượn sách trung bình mỗi ngày.\nDấu hiệu nhận biết: 5 ngày -> chia tổng cho 5.\nCách nghĩ: cộng số học sinh 5 ngày rồi chia cho 5.\nTự kiểm tra: kết quả nằm giữa 35 và 115."
+    },
+    {
+     "id": "t4-q17",
+     "q": "Quãng đường Rô-bốt chạy trong 5 ngày: 700 m; 800 m; 1 100 m; 1 400 m; 1 700 m. Trung bình mỗi ngày Rô-bốt chạy được bao nhiêu mét?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Ngày 1",
+        "segments": [
+         {
+          "size": 7,
+          "text": "700 m"
+         }
+        ]
+       },
+       {
+        "label": "Ngày 2",
+        "segments": [
+         {
+          "size": 8,
+          "text": "800 m"
+         }
+        ]
+       },
+       {
+        "label": "Ngày 3",
+        "segments": [
+         {
+          "size": 11,
+          "text": "1 100 m"
+         }
+        ]
+       },
+       {
+        "label": "Ngày 4",
+        "segments": [
+         {
+          "size": 14,
+          "text": "1 400 m"
+         }
+        ]
+       },
+       {
+        "label": "Ngày 5",
+        "segments": [
+         {
+          "size": 17,
+          "text": "1 700 m"
+         }
+        ]
+       }
+      ]
+     },
+     "options": [
+      "1 100 m",
+      "5 700 m",
+      "1 140 m",
+      "1 200 m"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Quãng đường trung bình mỗi ngày.\nDấu hiệu nhận biết: trung bình cộng của 5 số liệu.\nCách nghĩ: tính tổng quãng đường 5 ngày rồi chia cho 5.\nTự kiểm tra: kết quả lớn hơn 700 m và bé hơn 1 700 m."
+    },
+    {
+     "id": "t4-q18",
+     "q": "Quãng đường Rô-bốt chạy trong 5 ngày: 700 m; 800 m; 1 100 m; 1 400 m; 1 700 m. Nhận xét nào đúng?",
+     "options": [
+      "Quãng đường chạy ngày sau luôn dài hơn ngày trước",
+      "Quãng đường chạy ngày sau luôn ngắn hơn ngày trước",
+      "Ngày thứ ba chạy xa nhất",
+      "Ngày nào cũng chạy như nhau"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhận xét về dãy số liệu quãng đường.\nDấu hiệu nhận biết: so sánh từng ngày với ngày liền trước.\nCách nghĩ: 800 so với 700, 1 100 so với 800... số liệu thay đổi thế nào?\nTự kiểm tra: xem lại ngày chạy xa nhất là ngày thứ mấy."
+    },
+    {
+     "id": "t4-q19",
+     "q": "Số vé xem phim bán được từ thứ Hai đến Chủ nhật: 285; 540; 2 150; 410; 1 105; 1 200; 1 610. Có mấy ngày bán được hơn 1 000 vé?",
+     "options": [
+      "3",
+      "5",
+      "2",
+      "4"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số ngày bán hơn 1 000 vé.\nDấu hiệu nhận biết: so sánh từng số liệu với 1 000.\nCách nghĩ: số có bốn chữ số (từ 1 000 trở lên) mới lớn hơn 1 000; đếm các số đó.\nTự kiểm tra: các số có ba chữ số đều bé hơn 1 000."
+    },
+    {
+     "id": "t4-q20",
+     "q": "Số vé xem phim bán được từ thứ Hai đến Chủ nhật: 285; 540; 2 150; 410; 1 105; 1 200; 1 610. Ngày nào bán được nhiều vé nhất?",
+     "options": [
+      "Chủ nhật",
+      "Thứ Tư",
+      "Thứ Bảy",
+      "Thứ Hai"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ngày có số vé lớn nhất.\nDấu hiệu nhận biết: số liệu ghi lần lượt từ thứ Hai đến Chủ nhật.\nCách nghĩ: tìm số lớn nhất trong dãy, rồi đếm xem nó ở vị trí thứ mấy (vị trí 1 là thứ Hai).\nChú ý: ngày cuối tuần chưa chắc là ngày bán nhiều nhất."
+    },
+    {
+     "id": "t4-q21",
+     "q": "Số ngày mưa trong ba tháng lần lượt là 20, 25, 15 ngày. Trung bình mỗi tháng có bao nhiêu ngày mưa?",
+     "options": [
+      "60 ngày",
+      "20 ngày",
+      "25 ngày",
+      "15 ngày"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số ngày mưa trung bình mỗi tháng.\nDấu hiệu nhận biết: trung bình cộng của 3 số liệu.\nCách nghĩ: cộng ba số rồi chia cho 3.\nTự kiểm tra: kết quả nằm giữa tháng ít mưa nhất và tháng mưa nhiều nhất."
+    },
+    {
+     "id": "t4-q22",
+     "q": "Hộp có 3 quả bóng xanh và 1 quả bóng vàng. Rô-bốt lấy ra 1 quả bóng. Các sự kiện có thể xảy ra là:",
+     "options": [
+      "Chỉ có thể lấy được bóng xanh",
+      "Lấy được bóng đỏ; lấy được bóng xanh",
+      "Lấy được cả bóng xanh và bóng vàng cùng lúc",
+      "Lấy được bóng xanh; lấy được bóng vàng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Những kết quả có thể xảy ra khi lấy 1 quả bóng.\nDấu hiệu nhận biết: trong hộp có những màu bóng nào?\nCách nghĩ: lấy 1 quả thì quả đó có thể mang những màu nào có trong hộp?\nTự kiểm tra: màu không có trong hộp thì không thể lấy được."
+    },
+    {
+     "id": "t4-q23",
+     "q": "Hộp có 3 quả bóng xanh và 1 quả bóng vàng. Lấy 1 quả rồi trả lại, làm 20 lần. Sự kiện nào có khả năng xuất hiện nhiều lần hơn?",
+     "options": [
+      "Lấy được bóng xanh",
+      "Lấy được bóng vàng",
+      "Lấy được bóng đỏ",
+      "Hai sự kiện luôn xuất hiện số lần bằng nhau"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Sự kiện thường xảy ra nhiều hơn.\nDấu hiệu nhận biết: số bóng mỗi màu trong hộp khác nhau.\nCách nghĩ: màu nào có nhiều quả hơn thì mỗi lần lấy dễ trúng màu đó hơn.\nChú ý: không chắc chắn lần nào cũng như vậy, chỉ là khả năng nhiều hơn."
+    },
+    {
+     "id": "t4-q24",
+     "q": "Túi có 2 bút xanh và 1 bút vàng. Mai lấy ra 2 bút. Các sự kiện có thể xảy ra là:",
+     "options": [
+      "Lấy được 2 bút vàng; lấy được 2 bút xanh",
+      "Chỉ có thể lấy được 2 bút xanh",
+      "Lấy được 1 bút vàng và 1 bút xanh; lấy được 2 bút xanh",
+      "Lấy được 1 bút vàng và 1 bút đỏ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Các trường hợp màu của 2 bút lấy ra.\nDấu hiệu nhận biết: trong túi chỉ có 1 bút vàng.\nCách nghĩ: có thể lấy được 2 bút vàng không? Liệt kê các cách chọn 2 bút từ 2 bút xanh và 1 bút vàng.\nTự kiểm tra: số bút mỗi màu lấy ra không vượt quá số bút màu đó trong túi."
+    },
+    {
+     "id": "t4-q25",
+     "q": "Nam tung xúc xắc nhiều lần và ghi bảng kiểm đếm. Mặt 5 chấm có các vạch kiểm đếm: |||| ||. Mặt 5 chấm xuất hiện mấy lần?",
+     "options": [
+      "2",
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số lần xuất hiện mặt 5 chấm.\nDấu hiệu nhận biết: mỗi vạch kiểm đếm là một lần xuất hiện.\nCách nghĩ: đếm nhóm vạch đầu (4 vạch) rồi đếm tiếp nhóm sau và cộng lại.\nTự kiểm tra: đếm lại từng vạch một lần nữa."
+    },
+    {
+     "id": "t4-q26",
+     "q": "Tung hai xúc xắc rồi cộng số chấm ở mặt trên. Tổng nào KHÔNG thể xảy ra?",
+     "options": [
+      "2",
+      "13",
+      "7",
+      "12"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tổng số chấm không thể có.\nDấu hiệu nhận biết: mỗi xúc xắc có từ 1 đến 6 chấm.\nCách nghĩ: tổng nhỏ nhất là 1 + 1, tổng lớn nhất là 6 + 6. Tổng nào nằm ngoài khoảng đó?\nTự kiểm tra: thử tìm hai mặt có tổng bằng số con chọn – nếu tìm được thì nó có thể xảy ra."
+    },
+    {
+     "id": "t4-q27",
+     "q": "Nhóm Rô-bốt bán đồ chơi tái chế trong 5 ngày được: 180 000; 70 000; 125 000; 80 000; 100 000 (đồng). Có mấy ngày bán được hơn 100 000 đồng?",
+     "options": [
+      "3",
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số ngày bán hơn 100 000 đồng.\nDấu hiệu nhận biết: \"hơn 100 000\" -> ngày bán đúng 100 000 không được tính.\nCách nghĩ: so sánh từng số với 100 000, đếm các số lớn hơn.\nChú ý: số 100 000 bằng chứ không lớn hơn 100 000."
+    },
+    {
+     "id": "t4-q28",
+     "q": "Nhóm Rô-bốt bán đồ chơi tái chế trong 5 ngày được: 180 000; 70 000; 125 000; 80 000; 100 000 (đồng). Cả 5 ngày nhóm bán được tất cả bao nhiêu tiền?",
+     "options": [
+      "555 000 đồng",
+      "545 000 đồng",
+      "455 000 đồng",
+      "111 000 đồng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tổng số tiền 5 ngày.\nDấu hiệu nhận biết: \"tất cả\" -> cộng các số liệu.\nCách nghĩ: cộng nhẩm theo nghìn: 180 + 70 + 125 + 80 + 100 (nghìn đồng).\nTự kiểm tra: nhóm 180 + 70 và 125 + 80 + 100 rồi cộng lại."
+    },
+    {
+     "id": "t4-q29",
+     "q": "Mai và Mi làm chậu cây tái chế trong 10 ngày: 2; 3; 5; 5; 5; 8; 8; 10; 12; 12 (chậu). Trung bình mỗi ngày làm được bao nhiêu chậu?",
+     "options": [
+      "7 chậu",
+      "70 chậu",
+      "5 chậu",
+      "8 chậu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số chậu trung bình mỗi ngày.\nDấu hiệu nhận biết: dãy có 10 số liệu.\nCách nghĩ: cộng 10 số liệu rồi chia cho 10.\nTự kiểm tra: kết quả × 10 phải bằng tổng số chậu."
+    },
+    {
+     "id": "t4-q30",
+     "q": "Số câu đố 6 bạn giải được: 7; 6; 3; 6; 9; 5. Trung bình mỗi bạn giải được bao nhiêu câu đố?",
+     "options": [
+      "36",
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số câu đố trung bình mỗi bạn.\nDấu hiệu nhận biết: 6 bạn -> chia tổng cho 6.\nCách nghĩ: cộng 6 số liệu rồi chia cho 6.\nTự kiểm tra: kết quả nằm giữa 3 và 9."
+    },
+    {
+     "id": "t4-q31",
+     "q": "Việt có 4 cái hộp: 1 hộp đựng kẹo và 3 hộp đựng tẩy. Việt chọn ngẫu nhiên 1 hộp. Sự kiện nào có khả năng xảy ra nhiều hơn?",
+     "options": [
+      "Chọn được hộp đựng kẹo",
+      "Chọn được hộp đựng tẩy",
+      "Chọn được hộp đựng bút",
+      "Hai sự kiện có khả năng như nhau"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Sự kiện dễ xảy ra hơn.\nDấu hiệu nhận biết: số hộp mỗi loại khác nhau.\nCách nghĩ: loại hộp nào nhiều hơn thì dễ được chọn hơn.\nTự kiểm tra: loại hộp không có thì không thể chọn được."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Bài 53–56. Khái niệm phân số. Phân số và phép chia số tự nhiên. Tính chất cơ bản của phân số. Rút gọn phân số",
+   "theory": {
+    "intro": "Bài 53–56 (Chủ đề 10. Phân số): con làm quen với phân số, tử số, mẫu số; viết thương của phép chia dưới dạng phân số; học tính chất cơ bản của phân số và cách rút gọn phân số.",
+    "sections": [
+     {
+      "heading": "1. Khái niệm phân số (Bài 53)",
+      "content": "Chia một hình thành các phần bằng nhau, tô màu một số phần, ta có một phân số.\nVí dụ: hình tròn chia thành 4 phần bằng nhau, tô màu 3 phần -> đã tô màu 3/4 hình tròn, đọc là \"ba phần tư\".\nTrong phân số 3/4: 3 là tử số (viết trên gạch ngang), cho biết số phần được tô màu; 4 là mẫu số (viết dưới gạch ngang), cho biết hình được chia thành mấy phần bằng nhau. Mẫu số là số tự nhiên khác 0.",
+      "figure": {
+       "type": "fraction",
+       "parts": 4,
+       "shaded": 3,
+       "style": "circle"
+      },
+      "examples": [
+       "Sách: hình chia 5 phần bằng nhau, tô 2 phần -> 2/5 (hai phần năm).",
+       "Sách: 5/9 đọc là \"năm phần chín\"; 4/7 đọc là \"bốn phần bảy\".",
+       "Sách: bức tường chia 10 phần bằng nhau, đã sơn 7 phần -> đã sơn 7/10, còn 3/10 chưa sơn."
+      ]
+     },
+     {
+      "heading": "2. Phân số và phép chia số tự nhiên (Bài 54)",
+      "content": "Thương của phép chia số tự nhiên cho số tự nhiên (khác 0) có thể viết thành một phân số: tử số là số bị chia, mẫu số là số chia. Ví dụ 5 : 9 = 5/9.\nMọi số tự nhiên đều viết được thành phân số có mẫu số là 1: 17 = 17/1.\nPhân số có tử số bằng mẫu số thì bằng 1: 42/42 = 1. Phân số có tử số là 0 thì bằng 0: 0/6 = 0.",
+      "examples": [
+       "Sách: 13 : 17 = 13/17; 72 : 25 = 72/25.",
+       "Sách: 34 : 17 = 34/17 = 2; 20 : 5 = 20/5 = 4.",
+       "Sách: đoạn AB chia thành 5 phần bằng nhau; AD gồm 2 phần nên AD = 2/5 AB."
+      ]
+     },
+     {
+      "heading": "3. Tính chất cơ bản của phân số (Bài 55)",
+      "content": "Nếu nhân cả tử số và mẫu số của một phân số với cùng một số tự nhiên khác 0 thì được một phân số bằng phân số đã cho.\nNếu cả tử số và mẫu số cùng chia hết cho một số tự nhiên khác 0 thì sau khi chia ta được một phân số bằng phân số đã cho.",
+      "figure": {
+       "type": "fraction",
+       "parts": 6,
+       "shaded": 4,
+       "style": "bar"
+      },
+      "examples": [
+       "Sách: 2/5 = (2 × 3)/(5 × 3) = 6/15.",
+       "Sách: 8/20 = (8 : 4)/(20 : 4) = 2/5.",
+       "Sách: 2/3 = 6/9 = 12/18 = 30/45."
+      ]
+     },
+     {
+      "heading": "4. Rút gọn phân số (Bài 56)",
+      "content": "Rút gọn phân số: chia cả tử số và mẫu số cho cùng một số tự nhiên lớn hơn 1 (mà cả hai cùng chia hết), được phân số bằng phân số đã cho nhưng có tử số và mẫu số bé hơn.\nLàm đến khi không chia được nữa thì được phân số tối giản (tử số và mẫu số không cùng chia hết cho số nào lớn hơn 1).\nDấu hiệu hay dùng: cùng chẵn thì chia 2; cùng tận cùng 0 hoặc 5 thì chia 5; cùng tận cùng 0 thì chia 10.",
+      "examples": [
+       "Sách: 12/18 = 6/9 = 2/3.",
+       "Sách: 80/100 = 4/5; 75/125 = 3/5.",
+       "Sách: 2/3, 5/17, 1/10 là các phân số tối giản; 9/21, 10/15, 7/14 chưa tối giản."
+      ]
+     }
+    ],
+    "memorize": [
+     "Phân số gồm tử số (trên gạch ngang) và mẫu số (dưới gạch ngang, khác 0).",
+     "Mẫu số: số phần bằng nhau được chia ra; tử số: số phần được lấy.",
+     "a : b = a/b (b khác 0); số tự nhiên n = n/1.",
+     "Tử số bằng mẫu số thì phân số bằng 1; tử số bằng 0 thì phân số bằng 0.",
+     "Nhân (hoặc chia) cả tử và mẫu với cùng một số khác 0 thì được phân số bằng nó.",
+     "Rút gọn đến khi được phân số tối giản."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t5-q1",
+     "q": "Phân số chỉ phần đã tô màu của hình là:",
+     "figure": {
+      "type": "fraction",
+      "parts": 4,
+      "shaded": 3,
+      "style": "circle"
+     },
+     "options": [
+      "1/4",
+      "4/3",
+      "3/4",
+      "3/1"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Viết phân số chỉ phần tô màu.\nDấu hiệu nhận biết: hình được chia thành các phần bằng nhau.\nCách nghĩ: đếm tổng số phần bằng nhau (viết ở mẫu số) và số phần được tô (viết ở tử số).\nChú ý: số phần không tô màu không phải là tử số."
+    },
+    {
+     "id": "t5-q2",
+     "q": "Phân số chỉ phần đã tô màu của hình là:",
+     "figure": {
+      "type": "fraction",
+      "parts": 5,
+      "shaded": 2,
+      "style": "bar"
+     },
+     "options": [
+      "2/5",
+      "3/5",
+      "5/2",
+      "2/3"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phân số chỉ phần được tô màu.\nDấu hiệu nhận biết: thanh được chia thành các ô bằng nhau.\nCách nghĩ: có tất cả mấy ô? Có mấy ô được tô? Ô tô màu viết trên, tổng số ô viết dưới.\nTự kiểm tra: mẫu số phải là tổng số ô."
+    },
+    {
+     "id": "t5-q3",
+     "q": "Phân số chỉ phần đã tô màu của hình là:",
+     "figure": {
+      "type": "fraction",
+      "parts": 8,
+      "shaded": 3,
+      "style": "circle"
+     },
+     "options": [
+      "5/8",
+      "8/3",
+      "3/5",
+      "3/8"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Phân số chỉ phần được tô màu.\nDấu hiệu nhận biết: hình tròn chia thành các phần bằng nhau.\nCách nghĩ: đếm tất cả các phần, rồi đếm các phần tô màu.\nChú ý: các phần không tô cho ta một phân số khác."
+    },
+    {
+     "id": "t5-q4",
+     "q": "Phân số 5/9 đọc là:",
+     "options": [
+      "Chín phần năm",
+      "Năm phần chín",
+      "Năm chia chín phần",
+      "Năm và chín"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách đọc phân số.\nDấu hiệu nhận biết: phân số đọc tử số trước, rồi đến chữ \"phần\", sau cùng là mẫu số.\nCách nghĩ: ví dụ 2/3 đọc là \"hai phần ba\". Con áp dụng tương tự.\nTự kiểm tra: số đọc trước chữ \"phần\" phải là số ở trên gạch ngang."
+    },
+    {
+     "id": "t5-q5",
+     "q": "Phân số \"bảy phần mười chín\" viết là:",
+     "options": [
+      "19/7",
+      "7/19",
+      "7/9",
+      "719"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết phân số từ cách đọc.\nDấu hiệu nhận biết: số đọc trước chữ \"phần\" là tử số, số đọc sau là mẫu số.\nCách nghĩ: viết tử số ở trên (bên trái dấu /), mẫu số ở dưới (bên phải dấu /).\nTự kiểm tra: đọc lại phân số con chọn xem có đúng như đề không."
+    },
+    {
+     "id": "t5-q6",
+     "q": "Trong phân số 4/7, mẫu số là:",
+     "options": [
+      "4",
+      "11",
+      "3",
+      "7"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Mẫu số của phân số.\nDấu hiệu nhận biết: mẫu số viết dưới gạch ngang (sau dấu /).\nCách nghĩ: mẫu số cho biết hình được chia thành mấy phần bằng nhau.\nTự kiểm tra: tử số viết trên gạch ngang, đừng nhầm."
+    },
+    {
+     "id": "t5-q7",
+     "q": "Một bức tường được chia thành 10 phần bằng nhau, đã sơn 7 phần. Phân số chỉ phần tường CHƯA sơn là:",
+     "figure": {
+      "type": "fraction",
+      "parts": 10,
+      "shaded": 7,
+      "style": "bar"
+     },
+     "options": [
+      "3/10",
+      "7/10",
+      "10/3",
+      "3/7"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phần tường chưa được sơn.\nDấu hiệu nhận biết: chữ \"chưa sơn\" -> đếm số phần không được sơn.\nCách nghĩ: tổng có 10 phần, đã sơn 7 phần, vậy còn mấy phần chưa sơn? Viết phân số với mẫu số 10.\nTự kiểm tra: phần đã sơn cộng phần chưa sơn phải đủ 10 phần."
+    },
+    {
+     "id": "t5-q8",
+     "q": "Viết thương của phép chia 13 : 17 dưới dạng phân số:",
+     "options": [
+      "17/13",
+      "13/1",
+      "13/17",
+      "1/17"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Viết thương thành phân số.\nDấu hiệu nhận biết: a : b = a/b.\nCách nghĩ: số bị chia làm tử số, số chia làm mẫu số.\nTự kiểm tra: số đứng trước dấu \":\" phải ở trên gạch ngang."
+    },
+    {
+     "id": "t5-q9",
+     "q": "Phân số 34/17 bằng số tự nhiên nào?",
+     "options": [
+      "17",
+      "3",
+      "51",
+      "2"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Giá trị của phân số dưới dạng số tự nhiên.\nDấu hiệu nhận biết: phân số chính là phép chia tử số cho mẫu số.\nCách nghĩ: tính 34 : 17.\nTự kiểm tra: lấy kết quả nhân 17 phải được 34."
+    },
+    {
+     "id": "t5-q10",
+     "q": "Phân số 42/42 bằng:",
+     "options": [
+      "0",
+      "1",
+      "42",
+      "84"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Giá trị của phân số có tử số bằng mẫu số.\nDấu hiệu nhận biết: tử số và mẫu số bằng nhau.\nCách nghĩ: 42/42 = 42 : 42. Một số chia cho chính nó được bao nhiêu?\nTự kiểm tra: lấy cả cái bánh chia 42 phần và lấy hết 42 phần thì được bao nhiêu cái bánh?"
+    },
+    {
+     "id": "t5-q11",
+     "q": "Phân số 0/6 bằng:",
+     "options": [
+      "6",
+      "1",
+      "0",
+      "1/6"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Giá trị của phân số có tử số là 0.\nDấu hiệu nhận biết: tử số bằng 0 -> không lấy phần nào.\nCách nghĩ: 0 : 6 bằng bao nhiêu?\nTự kiểm tra: chia hình thành 6 phần nhưng không tô phần nào thì phần tô màu là bao nhiêu?"
+    },
+    {
+     "id": "t5-q12",
+     "q": "Số 17 viết dưới dạng phân số có mẫu số là 1 là:",
+     "options": [
+      "17/1",
+      "1/17",
+      "17/17",
+      "17/0"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Viết số tự nhiên thành phân số.\nDấu hiệu nhận biết: mọi số tự nhiên đều viết được thành phân số có mẫu số 1.\nCách nghĩ: số tự nhiên chính là tử số, mẫu số là 1.\nChú ý: mẫu số không bao giờ được bằng 0."
+    },
+    {
+     "id": "t5-q13",
+     "q": "Đổ đều 2 bình nước đầy (như nhau) vào 5 can. Mỗi can chứa bao nhiêu phần của một bình?",
+     "options": [
+      "2/5 bình",
+      "5/2 bình",
+      "1/5 bình",
+      "2/10 bình"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lượng nước mỗi can, tính theo bình.\nDấu hiệu nhận biết: chia đều 2 bình cho 5 can -> phép chia 2 : 5.\nCách nghĩ: thương của 2 : 5 viết thành phân số như thế nào?\nTự kiểm tra: mỗi can nhận ít hơn 1 bình vì số can nhiều hơn số bình."
+    },
+    {
+     "id": "t5-q14",
+     "q": "Đoạn thẳng AB được chia thành 5 phần bằng nhau. Đoạn AD gồm 2 phần như thế. Vậy AD bằng mấy phần của AB?",
+     "figure": {
+      "type": "numberline",
+      "from": 0,
+      "to": 5,
+      "step": 1,
+      "labels": false,
+      "marks": [
+       {
+        "at": 0,
+        "text": "A"
+       },
+       {
+        "at": 2,
+        "text": "D"
+       },
+       {
+        "at": 5,
+        "text": "B"
+       }
+      ]
+     },
+     "options": [
+      "5/2",
+      "1/5",
+      "2/5",
+      "3/5"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Độ dài AD so với AB.\nDấu hiệu nhận biết: AB có 5 phần bằng nhau -> mẫu số 5.\nCách nghĩ: AD có mấy phần trong số đó? Viết số đó làm tử số.\nTự kiểm tra: AD ngắn hơn AB nên phân số phải bé hơn 1."
+    },
+    {
+     "id": "t5-q15",
+     "q": "Số thích hợp: 2/5 = 6/...",
+     "options": [
+      "10",
+      "15",
+      "8",
+      "30"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Mẫu số còn thiếu để hai phân số bằng nhau.\nDấu hiệu nhận biết: tử số từ 2 thành 6 -> đã nhân với mấy?\nCách nghĩ: theo tính chất cơ bản, mẫu số cũng phải nhân với cùng số đó.\nTự kiểm tra: rút gọn phân số vừa tìm phải được lại 2/5."
+    },
+    {
+     "id": "t5-q16",
+     "q": "Số thích hợp: 8/20 = .../5",
+     "options": [
+      "4",
+      "3",
+      "8",
+      "2"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tử số còn thiếu.\nDấu hiệu nhận biết: mẫu số từ 20 thành 5 -> đã chia cho mấy?\nCách nghĩ: chia tử số cho cùng số đó.\nTự kiểm tra: nhân ngược lại cả tử và mẫu phải được 8/20."
+    },
+    {
+     "id": "t5-q17",
+     "q": "Phân số nào bằng phân số 4/7?",
+     "options": [
+      "4/14",
+      "8/7",
+      "8/14",
+      "7/4"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm phân số bằng 4/7.\nDấu hiệu nhận biết: nhân cả tử số và mẫu số với cùng một số.\nCách nghĩ: với mỗi lựa chọn, kiểm tra xem tử và mẫu có cùng được nhân với một số không.\nChú ý: chỉ nhân tử số hoặc chỉ nhân mẫu số thì phân số thay đổi."
+    },
+    {
+     "id": "t5-q18",
+     "q": "Phân số nào bằng phân số 2/3?",
+     "figure": {
+      "type": "fraction",
+      "parts": 3,
+      "shaded": 2,
+      "style": "bar"
+     },
+     "options": [
+      "6/9",
+      "3/2",
+      "2/9",
+      "4/9"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phân số bằng 2/3.\nDấu hiệu nhận biết: tính chất cơ bản của phân số.\nCách nghĩ: rút gọn từng lựa chọn (nếu được) xem có ra 2/3 không.\nTự kiểm tra: phân số bằng nhau phải chỉ cùng một phần của hình."
+    },
+    {
+     "id": "t5-q19",
+     "q": "Cho 2/3 = 6/9 = 12/... = 30/... Hai số còn thiếu lần lượt là:",
+     "options": [
+      "18 và 40",
+      "15 và 45",
+      "27 và 90",
+      "18 và 45"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hai mẫu số còn thiếu.\nDấu hiệu nhận biết: các phân số đều bằng 2/3.\nCách nghĩ: từ 2 đến 12 là nhân với mấy? Từ 2 đến 30 là nhân với mấy? Nhân mẫu số 3 với cùng số đó.\nTự kiểm tra: mỗi phân số rút gọn đều phải ra 2/3."
+    },
+    {
+     "id": "t5-q20",
+     "q": "Rút gọn phân số 36/40 đến tối giản ta được:",
+     "options": [
+      "18/20",
+      "9/10",
+      "6/10",
+      "9/8"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Phân số tối giản bằng 36/40.\nDấu hiệu nhận biết: 36 và 40 cùng chia hết cho 2, cho 4.\nCách nghĩ: chia cả tử và mẫu cho 4 (hoặc chia 2 hai lần).\nChú ý: nếu tử và mẫu vẫn còn cùng chia hết cho một số lớn hơn 1 thì chưa tối giản."
+    },
+    {
+     "id": "t5-q21",
+     "q": "Phân số nào là phân số tối giản?",
+     "options": [
+      "9/21",
+      "5/17",
+      "10/15",
+      "7/14"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Phân số không rút gọn được nữa.\nDấu hiệu nhận biết: phân số tối giản: tử số và mẫu số không cùng chia hết cho số nào lớn hơn 1.\nCách nghĩ: thử chia từng phân số cho 2, 3, 5, 7... Phân số nào không thể chia được thì tối giản.\nTự kiểm tra: 9 và 21 cùng chia hết cho 3 – loại kiểu phân số như vậy."
+    },
+    {
+     "id": "t5-q22",
+     "q": "Rút gọn phân số 12/18 đến tối giản:",
+     "options": [
+      "6/9",
+      "4/6",
+      "3/2",
+      "2/3"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Phân số tối giản bằng 12/18.\nDấu hiệu nhận biết: 12 và 18 cùng chẵn, cùng chia hết cho 3.\nCách nghĩ: chia cả tử và mẫu cho 2, rồi lại cho 3 (hoặc chia ngay cho 6).\nChú ý: dừng lại khi không còn chia được nữa."
+    },
+    {
+     "id": "t5-q23",
+     "q": "Rút gọn phân số 80/100 ta được phân số tối giản:",
+     "options": [
+      "4/5",
+      "8/10",
+      "40/50",
+      "5/4"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phân số tối giản bằng 80/100.\nDấu hiệu nhận biết: tử và mẫu cùng tận cùng là 0 -> chia cho 10 trước.\nCách nghĩ: sau khi chia 10, xem tử và mẫu còn cùng chia hết cho 2 không.\nTự kiểm tra: phân số cuối cùng không rút gọn được nữa."
+    },
+    {
+     "id": "t5-q24",
+     "q": "Rút gọn phân số 75/125 đến tối giản ta được:",
+     "options": [
+      "15/25",
+      "5/3",
+      "3/5",
+      "3/4"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phân số tối giản bằng 75/125.\nDấu hiệu nhận biết: tử và mẫu cùng tận cùng là 5 -> chia cho 5.\nCách nghĩ: chia cho 5 một lần, xem còn chia tiếp cho 5 được không.\nTự kiểm tra: nhân ngược lại phải được 75/125."
+    },
+    {
+     "id": "t5-q25",
+     "q": "Phân số 48/60 rút gọn được phân số nào?",
+     "options": [
+      "5/4",
+      "8/12",
+      "6/5",
+      "4/5"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Phân số tối giản bằng 48/60.\nDấu hiệu nhận biết: 48 và 60 cùng chia hết cho 12.\nCách nghĩ: có thể chia dần cho 2, 2, 3 hoặc chia ngay cho 12.\nTự kiểm tra: phân số kết quả bé hơn 1 vì 48 < 60."
+    },
+    {
+     "id": "t5-q26",
+     "q": "Thỏ nâu được 5/10 cái bánh, thỏ xám được 1/4 cái bánh, thỏ trắng được 25/100 cái bánh. Hai bạn thỏ nào được phần bánh bằng nhau?",
+     "options": [
+      "Thỏ nâu và thỏ xám",
+      "Thỏ xám và thỏ trắng",
+      "Thỏ nâu và thỏ trắng",
+      "Cả ba bạn được bằng nhau"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hai phần bánh bằng nhau.\nDấu hiệu nhận biết: các phân số có mẫu số khác nhau -> rút gọn về tối giản để so sánh.\nCách nghĩ: rút gọn 5/10 và 25/100, rồi so với 1/4.\nTự kiểm tra: hai phân số bằng nhau thì rút gọn ra cùng một phân số tối giản."
+    },
+    {
+     "id": "t5-q27",
+     "q": "Phân số nào bằng phân số 3/4?",
+     "figure": {
+      "type": "fraction",
+      "parts": 4,
+      "shaded": 3,
+      "style": "bar"
+     },
+     "options": [
+      "2/8",
+      "3/8",
+      "6/8",
+      "4/3"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phân số bằng 3/4.\nDấu hiệu nhận biết: nhân cả tử và mẫu của 3/4 với cùng một số.\nCách nghĩ: thử nhân cả tử và mẫu với 2 xem được phân số nào.\nTự kiểm tra: rút gọn phân số con chọn phải được 3/4."
+    },
+    {
+     "id": "t5-q28",
+     "q": "Số thích hợp: 13/54 = 39/...",
+     "options": [
+      "162",
+      "108",
+      "156",
+      "57"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Mẫu số còn thiếu.\nDấu hiệu nhận biết: tử số từ 13 thành 39 -> nhân với mấy?\nCách nghĩ: nhân mẫu số 54 với cùng số đó.\nTự kiểm tra: chia ngược lại cả tử và mẫu phải được 13/54."
+    },
+    {
+     "id": "t5-q29",
+     "q": "Rút gọn phân số 10/15 ta được:",
+     "options": [
+      "2/3",
+      "3/2",
+      "5/15",
+      "1/3"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phân số tối giản bằng 10/15.\nDấu hiệu nhận biết: 10 và 15 cùng chia hết cho 5.\nCách nghĩ: chia cả tử số và mẫu số cho 5.\nTự kiểm tra: phân số kết quả không rút gọn được nữa."
+    },
+    {
+     "id": "t5-q30",
+     "q": "Viết thương của phép chia 72 : 25 dưới dạng phân số:",
+     "options": [
+      "25/72",
+      "72/1",
+      "72/25",
+      "7/25"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Viết thương thành phân số.\nDấu hiệu nhận biết: thương a : b viết thành a/b.\nCách nghĩ: số bị chia viết trên, số chia viết dưới.\nChú ý: phân số có tử lớn hơn mẫu vẫn là phân số đúng cách viết."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Bài 57–59. Quy đồng mẫu số các phân số. So sánh phân số. Luyện tập chung",
+   "theory": {
+    "intro": "Bài 57–59 (Chủ đề 10. Phân số): con học quy đồng mẫu số các phân số, so sánh hai phân số (cùng mẫu số, khác mẫu số, so sánh với 1) và luyện tập chung về phân số.",
+    "sections": [
+     {
+      "heading": "1. Quy đồng mẫu số các phân số (Bài 57)",
+      "content": "Quy đồng mẫu số là biến đổi các phân số thành các phân số bằng chúng và có cùng mẫu số.\nỞ lớp 4, thường gặp trường hợp mẫu số của phân số này chia hết cho mẫu số của phân số kia:\n- Lấy mẫu số lớn làm mẫu số chung.\n- Tìm thương của mẫu số chung chia cho mẫu số bé.\n- Nhân cả tử số và mẫu số của phân số có mẫu số bé với thương đó; giữ nguyên phân số có mẫu số chung.",
+      "examples": [
+       "Sách: quy đồng 5/9 và 11/18: 18 : 9 = 2; 5/9 = 10/18; giữ nguyên 11/18.",
+       "Sách: quy đồng 13/60 và 9/20: 9/20 = 27/60; giữ nguyên 13/60.",
+       "Sách: quy đồng 3/5; 4/7; 9/35 được 21/35; 20/35; 9/35."
+      ]
+     },
+     {
+      "heading": "2. So sánh hai phân số cùng mẫu số (Bài 58)",
+      "content": "Trong hai phân số có cùng mẫu số: phân số nào có tử số bé hơn thì bé hơn; tử số lớn hơn thì lớn hơn; tử số bằng nhau thì hai phân số bằng nhau.\nSo sánh với 1: tử số bé hơn mẫu số thì phân số bé hơn 1; tử số bằng mẫu số thì bằng 1; tử số lớn hơn mẫu số thì lớn hơn 1.",
+      "figure": {
+       "type": "fraction",
+       "parts": 7,
+       "shaded": 5,
+       "style": "bar"
+      },
+      "examples": [
+       "Sách: 5/7 > 4/7; 5/8 < 7/8.",
+       "Sách: 12/15 < 1; 9/7 > 1; 3/3 = 1; 99/100 < 1.",
+       "Sách: xếp 15/19; 7/19; 17/19; 5/19 từ bé đến lớn: 5/19; 7/19; 15/19; 17/19."
+      ]
+     },
+     {
+      "heading": "3. So sánh hai phân số khác mẫu số (Bài 58)",
+      "content": "Muốn so sánh hai phân số khác mẫu số, ta quy đồng mẫu số hai phân số đó rồi so sánh tử số của hai phân số mới.\nHai phân số có cùng tử số: phân số nào có mẫu số bé hơn thì lớn hơn (vd 5/6 > 5/12).",
+      "examples": [
+       "Sách: ốc sên nâu bò 3/5 m, ốc sên vàng 1/2 m, ốc sên đen 7/10 m. Đổi 3/5 = 6/10, 1/2 = 5/10 -> ốc sên đen bò xa nhất.",
+       "Sách: Việt tô màu 3/8 tờ giấy, Mai tô 3/4 tờ giấy; 3/4 = 6/8 > 3/8 nên Mai tô nhiều hơn.",
+       "Sách: 8/9 > 11/18 vì 8/9 = 16/18."
+      ]
+     },
+     {
+      "heading": "4. Luyện tập chung (Bài 59)",
+      "content": "Vận dụng: rút gọn, quy đồng, so sánh, sắp xếp phân số; tính nhanh tích ở tử và mẫu bằng cách gạch các thừa số giống nhau.",
+      "examples": [
+       "Sách: (5 × 6 × 12)/(6 × 12 × 7) = 5/7 (gạch 6 và 12 ở cả tử và mẫu).",
+       "Sách: xếp 21/32; 11/16; 3/4; 25/32; 17/16; 9/8 theo thứ tự từ bé đến lớn (quy đồng về mẫu số 32).",
+       "Sách: 9/8 > 1 > 31/32 nên quả bưởi 9/8 kg nặng hơn quả thanh long 31/32 kg."
+      ]
+     }
+    ],
+    "memorize": [
+     "Quy đồng: đưa các phân số về cùng mẫu số mà giá trị không đổi.",
+     "Nếu mẫu số lớn chia hết cho mẫu số bé, chọn mẫu số lớn làm mẫu số chung.",
+     "Cùng mẫu số: tử số lớn hơn thì phân số lớn hơn.",
+     "Khác mẫu số: quy đồng rồi so sánh tử số.",
+     "Tử < mẫu: phân số bé hơn 1; tử = mẫu: bằng 1; tử > mẫu: lớn hơn 1.",
+     "Cùng tử số: mẫu số bé hơn thì phân số lớn hơn."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t6-q1",
+     "q": "Quy đồng mẫu số hai phân số 5/9 và 11/18 ta được:",
+     "options": [
+      "5/18 và 11/18",
+      "10/9 và 11/18",
+      "10/18 và 11/18",
+      "5/9 và 22/18"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hai phân số mới có cùng mẫu số.\nDấu hiệu nhận biết: 18 chia hết cho 9 -> chọn 18 làm mẫu số chung.\nCách nghĩ: 18 : 9 = 2. Nhân cả tử và mẫu của 5/9 với 2; giữ nguyên 11/18.\nChú ý: phải nhân cả tử số, không chỉ đổi mẫu số."
+    },
+    {
+     "id": "t6-q2",
+     "q": "Quy đồng mẫu số hai phân số 13/60 và 9/20 ta được:",
+     "options": [
+      "13/60 và 27/60",
+      "13/60 và 9/60",
+      "13/20 và 9/20",
+      "39/60 và 27/60"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Quy đồng hai phân số.\nDấu hiệu nhận biết: 60 chia hết cho 20 -> mẫu số chung là 60.\nCách nghĩ: 60 : 20 được mấy? Nhân cả tử và mẫu của 9/20 với số đó; giữ nguyên 13/60.\nTự kiểm tra: rút gọn phân số mới phải được lại 9/20."
+    },
+    {
+     "id": "t6-q3",
+     "q": "Hai phân số bằng 2/3 và 3/4, có mẫu số chung là 12, lần lượt là:",
+     "options": [
+      "2/12 và 3/12",
+      "6/12 và 8/12",
+      "8/12 và 6/12",
+      "8/12 và 9/12"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Viết 2/3 và 3/4 với mẫu số 12.\nDấu hiệu nhận biết: 12 chia hết cho cả 3 và 4.\nCách nghĩ: 12 : 3 = 4, nhân cả tử và mẫu của 2/3 với 4; 12 : 4 = 3, nhân cả tử và mẫu của 3/4 với 3.\nTự kiểm tra: rút gọn mỗi phân số mới phải được phân số ban đầu."
+    },
+    {
+     "id": "t6-q4",
+     "q": "Quy đồng mẫu số 5/6 và 11/24, phân số 5/6 trở thành:",
+     "options": [
+      "5/24",
+      "20/24",
+      "10/24",
+      "30/24"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết 5/6 với mẫu số 24.\nDấu hiệu nhận biết: 24 chia hết cho 6.\nCách nghĩ: 24 : 6 = ? Nhân cả tử số 5 và mẫu số 6 với số đó.\nTự kiểm tra: rút gọn kết quả phải được 5/6."
+    },
+    {
+     "id": "t6-q5",
+     "q": "Quy đồng mẫu số 2/3 và 77/300, phân số 2/3 trở thành:",
+     "options": [
+      "2/300",
+      "200/300",
+      "20/300",
+      "100/300"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết 2/3 với mẫu số 300.\nDấu hiệu nhận biết: 300 chia hết cho 3.\nCách nghĩ: 300 : 3 = ? Nhân cả tử và mẫu của 2/3 với số đó.\nTự kiểm tra: rút gọn kết quả cho 100 phải ra 2/3."
+    },
+    {
+     "id": "t6-q6",
+     "q": "Rút gọn rồi quy đồng mẫu số 10/25 và 14/40 ta được:",
+     "options": [
+      "2/5 và 7/20",
+      "10/20 và 14/20",
+      "4/20 và 7/20",
+      "8/20 và 7/20"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Rút gọn trước, sau đó quy đồng.\nDấu hiệu nhận biết: 10/25 chia được cho 5; 14/40 chia được cho 2.\nCách nghĩ: rút gọn hai phân số; xem mẫu số nào chia hết cho mẫu số kia để chọn mẫu số chung.\nTự kiểm tra: kết quả phải có cùng mẫu số và bằng các phân số ban đầu."
+    },
+    {
+     "id": "t6-q7",
+     "q": "Quy đồng mẫu số ba phân số 3/5; 4/7; 9/35 ta được:",
+     "options": [
+      "21/35; 20/35; 9/35",
+      "3/35; 4/35; 9/35",
+      "15/35; 28/35; 9/35",
+      "21/35; 28/35; 9/35"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Quy đồng ba phân số.\nDấu hiệu nhận biết: 35 chia hết cho 5 và cho 7.\nCách nghĩ: 35 : 5 = 7, nhân cả tử và mẫu của 3/5 với 7; 35 : 7 = 5, nhân cả tử và mẫu của 4/7 với 5.\nChú ý: nhân tử số với đúng số đã nhân ở mẫu số của chính phân số đó."
+    },
+    {
+     "id": "t6-q8",
+     "q": "Phân số có mẫu số 72 và bằng phân số 2/9 là:",
+     "options": [
+      "2/72",
+      "18/72",
+      "16/72",
+      "14/72"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Viết 2/9 với mẫu số 72.\nDấu hiệu nhận biết: 72 chia hết cho 9.\nCách nghĩ: 72 : 9 = ? Nhân tử số 2 với số đó.\nTự kiểm tra: rút gọn kết quả phải được 2/9."
+    },
+    {
+     "id": "t6-q9",
+     "q": "So sánh: 5/7 ... 4/7",
+     "figure": {
+      "type": "fraction",
+      "parts": 7,
+      "shaded": 5,
+      "style": "bar"
+     },
+     "options": [
+      "<",
+      "=",
+      "Không so sánh được",
+      ">"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? So sánh hai phân số cùng mẫu số.\nDấu hiệu nhận biết: hai phân số cùng mẫu số 7.\nCách nghĩ: cùng mẫu số thì so sánh tử số: tử số lớn hơn thì phân số lớn hơn.\nTự kiểm tra: vẽ thanh chia 7 phần, tô 5 phần và 4 phần rồi so."
+    },
+    {
+     "id": "t6-q10",
+     "q": "So sánh: 5/8 ... 7/8",
+     "options": [
+      ">",
+      "<",
+      "=",
+      "Không so sánh được"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? So sánh hai phân số cùng mẫu số.\nDấu hiệu nhận biết: cùng mẫu số 8.\nCách nghĩ: so sánh tử số 5 và 7.\nTự kiểm tra: lấy ít phần hơn thì phân số bé hơn."
+    },
+    {
+     "id": "t6-q11",
+     "q": "Phân số nào bé hơn 1?",
+     "options": [
+      "9/7",
+      "3/3",
+      "99/100",
+      "27/25"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phân số bé hơn 1.\nDấu hiệu nhận biết: so sánh tử số với mẫu số.\nCách nghĩ: tử số bé hơn mẫu số thì phân số bé hơn 1.\nTự kiểm tra: phân số có tử bằng mẫu thì bằng 1, không bé hơn 1."
+    },
+    {
+     "id": "t6-q12",
+     "q": "Phân số nào lớn hơn 1?",
+     "options": [
+      "9/7",
+      "12/15",
+      "3/3",
+      "99/100"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phân số lớn hơn 1.\nDấu hiệu nhận biết: tử số lớn hơn mẫu số.\nCách nghĩ: xét từng phân số: tử số lớn hơn, bằng hay bé hơn mẫu số?\nTự kiểm tra: phân số lớn hơn 1 nghĩa là lấy nhiều hơn cả một hình."
+    },
+    {
+     "id": "t6-q13",
+     "q": "Sắp xếp các phân số 15/19; 7/19; 17/19; 5/19 theo thứ tự từ bé đến lớn:",
+     "options": [
+      "5/19; 7/19; 15/19; 17/19",
+      "17/19; 15/19; 7/19; 5/19",
+      "5/19; 15/19; 7/19; 17/19",
+      "7/19; 5/19; 15/19; 17/19"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Sắp xếp tăng dần.\nDấu hiệu nhận biết: các phân số cùng mẫu số 19.\nCách nghĩ: chỉ cần sắp xếp các tử số từ bé đến lớn.\nTự kiểm tra: tử số phải tăng dần từ trái sang phải."
+    },
+    {
+     "id": "t6-q14",
+     "q": "Ốc sên nâu bò được 3/5 m, ốc sên vàng bò được 1/2 m, ốc sên đen bò được 7/10 m. Ốc sên nào bò được xa nhất?",
+     "options": [
+      "Ốc sên nâu",
+      "Ốc sên vàng",
+      "Ốc sên đen",
+      "Ba ốc sên bò xa bằng nhau"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Quãng đường dài nhất.\nDấu hiệu nhận biết: ba phân số khác mẫu số; 10 chia hết cho 5 và 2.\nCách nghĩ: quy đồng về mẫu số 10 rồi so sánh tử số.\nTự kiểm tra: phân số lớn nhất ứng với quãng đường dài nhất."
+    },
+    {
+     "id": "t6-q15",
+     "q": "So sánh: 8/9 ... 11/18",
+     "options": [
+      "<",
+      ">",
+      "=",
+      "Không so sánh được"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? So sánh hai phân số khác mẫu số.\nDấu hiệu nhận biết: 18 chia hết cho 9.\nCách nghĩ: viết 8/9 thành phân số có mẫu số 18, rồi so sánh tử số.\nTự kiểm tra: sau khi quy đồng, hai phân số phải có cùng mẫu số."
+    },
+    {
+     "id": "t6-q16",
+     "q": "So sánh: 13/18 ... 2/3",
+     "options": [
+      "<",
+      "=",
+      "Không so sánh được",
+      ">"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? So sánh hai phân số khác mẫu số.\nDấu hiệu nhận biết: 18 chia hết cho 3.\nCách nghĩ: đổi 2/3 thành phân số có mẫu số 18, rồi so sánh tử số.\nTự kiểm tra: kiểm tra lại phép nhân khi quy đồng."
+    },
+    {
+     "id": "t6-q17",
+     "q": "Việt tô màu 3/8 tờ giấy, Mai tô màu 3/4 tờ giấy. Bạn nào tô màu nhiều hơn?",
+     "figure": {
+      "type": "fraction",
+      "parts": 8,
+      "shaded": 3,
+      "style": "bar"
+     },
+     "options": [
+      "Việt",
+      "Hai bạn tô bằng nhau",
+      "Mai",
+      "Không so sánh được"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ai tô màu nhiều hơn.\nDấu hiệu nhận biết: hai phân số cùng tử số 3.\nCách nghĩ: cùng tử số thì phân số nào có mẫu số bé hơn sẽ lớn hơn. Hoặc quy đồng 3/4 về mẫu số 8.\nTự kiểm tra: tờ giấy chia 4 phần thì mỗi phần lớn hơn hay nhỏ hơn khi chia 8 phần?"
+    },
+    {
+     "id": "t6-q18",
+     "q": "So sánh: 5/6 ... 5/12",
+     "options": [
+      ">",
+      "<",
+      "=",
+      "Không so sánh được"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh hai phân số cùng tử số.\nDấu hiệu nhận biết: cùng tử số 5, mẫu số khác nhau.\nCách nghĩ: chia cái bánh thành 6 phần thì mỗi phần to hơn hay nhỏ hơn khi chia thành 12 phần?\nTự kiểm tra: con có thể quy đồng về mẫu số 12 để chắc chắn."
+    },
+    {
+     "id": "t6-q19",
+     "q": "So sánh: 45/60 ... 3/4",
+     "options": [
+      ">",
+      "<",
+      "Không so sánh được",
+      "="
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? So sánh hai phân số.\nDấu hiệu nhận biết: 45/60 rút gọn được.\nCách nghĩ: rút gọn 45/60 (chia cho 15) rồi so sánh với 3/4.\nTự kiểm tra: hoặc quy đồng 3/4 về mẫu số 60."
+    },
+    {
+     "id": "t6-q20",
+     "q": "Bình A có 3/4 l nước, bình B có 5/8 l nước, bình C có 7/8 l nước. Bình nào có ít nước nhất?",
+     "options": [
+      "Bình A",
+      "Bình B",
+      "Bình C",
+      "Ba bình bằng nhau"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Bình chứa ít nước nhất.\nDấu hiệu nhận biết: 8 chia hết cho 4 -> quy đồng về mẫu số 8.\nCách nghĩ: đổi 3/4 ra phần tám, rồi so sánh ba tử số.\nTự kiểm tra: phân số bé nhất ứng với bình ít nước nhất."
+    },
+    {
+     "id": "t6-q21",
+     "q": "Rút gọn phân số 56/42 đến tối giản:",
+     "options": [
+      "28/21",
+      "4/3",
+      "3/4",
+      "8/6"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Phân số tối giản bằng 56/42.\nDấu hiệu nhận biết: 56 và 42 cùng chia hết cho 2 và cho 7.\nCách nghĩ: chia cả tử và mẫu cho 14 (hoặc chia 2 rồi chia 7).\nChú ý: tử lớn hơn mẫu thì kết quả vẫn phải có tử lớn hơn mẫu."
+    },
+    {
+     "id": "t6-q22",
+     "q": "Rút gọn phân số 63/81 đến tối giản ta được:",
+     "options": [
+      "9/7",
+      "21/27",
+      "7/8",
+      "7/9"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Phân số tối giản bằng 63/81.\nDấu hiệu nhận biết: 63 và 81 cùng chia hết cho 9.\nCách nghĩ: chia cả tử và mẫu cho 9.\nTự kiểm tra: nhân ngược lại phải được 63/81."
+    },
+    {
+     "id": "t6-q23",
+     "q": "Tính nhanh: (5 × 6 × 12)/(6 × 12 × 7) = ?",
+     "options": [
+      "5/7",
+      "7/5",
+      "6/7",
+      "1"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Rút gọn một phân số có tích ở tử và mẫu.\nDấu hiệu nhận biết: tử và mẫu có các thừa số giống nhau (6 và 12).\nCách nghĩ: chia cả tử và mẫu cho 6 rồi cho 12, tức là gạch các thừa số giống nhau ở trên và dưới.\nTự kiểm tra: thừa số còn lại ở tử là số nào, ở mẫu là số nào?"
+    },
+    {
+     "id": "t6-q24",
+     "q": "Tính nhanh: (9 × 8 × 15)/(15 × 9 × 16) = ?",
+     "options": [
+      "8/15",
+      "2",
+      "1/2",
+      "9/16"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Rút gọn phân số có tích ở tử và mẫu.\nDấu hiệu nhận biết: 9 và 15 có ở cả tử và mẫu.\nCách nghĩ: gạch 9 và 15 ở trên và dưới, còn lại một phân số, rút gọn tiếp nếu được.\nChú ý: kết quả cuối cùng phải là phân số tối giản."
+    },
+    {
+     "id": "t6-q25",
+     "q": "Điểm B nằm trên đoạn AC sao cho AB = 1/4 AC. Đoạn BC bằng bao nhiêu phần của AC?",
+     "figure": {
+      "type": "numberline",
+      "from": 0,
+      "to": 4,
+      "step": 1,
+      "labels": false,
+      "marks": [
+       {
+        "at": 0,
+        "text": "A"
+       },
+       {
+        "at": 1,
+        "text": "B"
+       },
+       {
+        "at": 4,
+        "text": "C"
+       }
+      ]
+     },
+     "options": [
+      "1/4",
+      "4/3",
+      "1/3",
+      "3/4"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Độ dài BC so với AC.\nDấu hiệu nhận biết: AC được chia thành 4 phần bằng nhau, AB chiếm 1 phần.\nCách nghĩ: BC là phần còn lại của AC sau khi bỏ AB. Còn lại mấy phần trong 4 phần?\nTự kiểm tra: AB + BC phải bằng cả đoạn AC (4/4)."
+    },
+    {
+     "id": "t6-q26",
+     "q": "Viết các số 2; 1/2; 3/4 thành phân số có mẫu số 12, phân số ứng với số 2 là:",
+     "options": [
+      "2/12",
+      "24/12",
+      "12/12",
+      "12/2"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết số 2 thành phân số mẫu số 12.\nDấu hiệu nhận biết: 2 = 2/1.\nCách nghĩ: nhân cả tử và mẫu của 2/1 với 12.\nTự kiểm tra: chia tử cho mẫu phải được 2."
+    },
+    {
+     "id": "t6-q27",
+     "q": "Sắp xếp 3/4; 11/16; 21/32 theo thứ tự từ bé đến lớn:",
+     "options": [
+      "3/4; 11/16; 21/32",
+      "11/16; 21/32; 3/4",
+      "21/32; 11/16; 3/4",
+      "21/32; 3/4; 11/16"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Sắp xếp tăng dần ba phân số.\nDấu hiệu nhận biết: 32 chia hết cho 16 và 4 -> quy đồng về mẫu số 32.\nCách nghĩ: đổi 3/4 và 11/16 thành phần ba mươi hai, rồi so sánh các tử số.\nTự kiểm tra: tử số sau khi quy đồng phải tăng dần."
+    },
+    {
+     "id": "t6-q28",
+     "q": "Quả bưởi nặng 9/8 kg, quả thanh long nặng 31/32 kg. Cuội nói: \"Quả thanh long nặng hơn quả bưởi\". Cuội nói đúng hay sai?",
+     "options": [
+      "Sai, vì 9/8 > 1 > 31/32",
+      "Đúng, vì 31 > 9",
+      "Đúng, vì 32 > 8",
+      "Sai, vì hai quả nặng bằng nhau"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Kiểm tra lời Cuội.\nDấu hiệu nhận biết: so sánh mỗi phân số với 1.\nCách nghĩ: 9/8 có tử lớn hơn hay bé hơn mẫu? 31/32 thì sao? Từ đó so sánh hai phân số qua số 1.\nChú ý: không so sánh riêng tử số hoặc mẫu số khi hai phân số khác cả tử lẫn mẫu."
+    },
+    {
+     "id": "t6-q29",
+     "q": "Rô-bốt được 1/3 cái bánh, Mai được 4/9 cái bánh. Ai được nhiều bánh hơn?",
+     "options": [
+      "Mai",
+      "Rô-bốt",
+      "Hai bạn bằng nhau",
+      "Không so sánh được"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh hai phần bánh.\nDấu hiệu nhận biết: 9 chia hết cho 3.\nCách nghĩ: viết 1/3 thành phân số có mẫu số 9, rồi so sánh tử số với 4/9.\nTự kiểm tra: phần bánh lớn hơn ứng với phân số lớn hơn."
+    },
+    {
+     "id": "t6-q30",
+     "q": "Ba bạn chia một chiếc bánh: Nam được 1/2, Mi được 1/6, Việt được 1/3 chiếc bánh. Bạn nào được ít bánh nhất?",
+     "options": [
+      "Nam",
+      "Việt",
+      "Mi",
+      "Ba bạn bằng nhau"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phần bánh nhỏ nhất.\nDấu hiệu nhận biết: ba phân số cùng tử số 1.\nCách nghĩ: cùng tử số thì phân số có mẫu số lớn nhất là phân số bé nhất (bánh chia càng nhiều phần thì mỗi phần càng nhỏ).\nTự kiểm tra: có thể quy đồng về mẫu số 6 rồi so sánh tử số."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Bài 60–62. Phép cộng, phép trừ phân số",
+   "theory": {
+    "intro": "Bài 60–62 (Chủ đề 11. Phép cộng, phép trừ phân số): con học cộng, trừ hai phân số cùng mẫu số, khác mẫu số, cộng trừ số tự nhiên với phân số, và giải bài toán có lời văn với phân số.",
+    "sections": [
+     {
+      "heading": "1. Cộng hai phân số cùng mẫu số (Bài 60)",
+      "content": "Muốn cộng hai phân số có cùng mẫu số, ta cộng hai tử số với nhau và giữ nguyên mẫu số.\nVí dụ: 2/7 + 4/7 = (2 + 4)/7 = 6/7.\nPhép cộng phân số cũng có tính chất giao hoán và kết hợp: 2/9 + 5/9 = 5/9 + 2/9.",
+      "figure": {
+       "type": "fraction",
+       "parts": 7,
+       "shaded": 6,
+       "style": "bar"
+      },
+      "examples": [
+       "Sách: Mai đọc ngày đầu 2/7 quyển sách, ngày sau 3/7 quyển. Cả hai ngày đọc được 2/7 + 3/7 = 5/7 (quyển sách).",
+       "Sách: cô Ba dùng 7/15 tấm vải may quần, 4/15 may áo, 2/15 may túi: 7/15 + 4/15 + 2/15 = 13/15 (tấm vải)."
+      ]
+     },
+     {
+      "heading": "2. Cộng hai phân số khác mẫu số (Bài 60)",
+      "content": "Muốn cộng hai phân số khác mẫu số, ta quy đồng mẫu số hai phân số, rồi cộng hai phân số đó.\nNên rút gọn phân số trước (nếu được) để tính cho gọn, và rút gọn kết quả đến tối giản.",
+      "examples": [
+       "Sách: 3/5 + 1/10 = 6/10 + 1/10 = 7/10.",
+       "Sách: đội 1 sửa 3/10 quãng đường, đội 2 sửa 1/5 quãng đường. Cả hai đội sửa 3/10 + 2/10 = 5/10 = 1/2 (quãng đường).",
+       "Sách: 1/4 l + 5/6 l + 11/12 l = 3/12 + 10/12 + 11/12 = 24/12 = 2 (l) nước cam."
+      ]
+     },
+     {
+      "heading": "3. Phép trừ phân số (Bài 61)",
+      "content": "Muốn trừ hai phân số có cùng mẫu số, ta trừ tử số của phân số thứ nhất cho tử số của phân số thứ hai và giữ nguyên mẫu số.\nMuốn trừ hai phân số khác mẫu số, ta quy đồng mẫu số hai phân số, rồi trừ hai phân số đó.",
+      "examples": [
+       "Sách: 9/11 − 3/11 = 6/11.",
+       "Sách: Dế Trũi có 3/8 lá cỏ, cho Dế Mèn 1/4 lá cỏ. Dế Trũi còn 3/8 − 2/8 = 1/8 (lá cỏ).",
+       "Sách: bác Tân dùng 7/12 mảnh đất trồng rau và hoa, trong đó rau chiếm 1/3 mảnh đất. Phần trồng hoa: 7/12 − 4/12 = 3/12 = 1/4 (mảnh đất)."
+      ]
+     },
+     {
+      "heading": "4. Cộng, trừ số tự nhiên với phân số (Bài 62)",
+      "content": "Viết số tự nhiên thành phân số có cùng mẫu số với phân số kia, rồi cộng hoặc trừ.\nVí dụ: 1 + 4/9 = 9/9 + 4/9 = 13/9; 3 − 5/6 = 18/6 − 5/6 = 13/6.\nPhần còn lại của \"cả\" một thứ gì đó = 1 – phần đã dùng.",
+      "examples": [
+       "Sách: ô tô giờ đầu đi 2/7 quãng đường, giờ sau đi 3/7 quãng đường. Sau hai giờ đi được 5/7 quãng đường.",
+       "Sách: anh A Phan thu hoạch 1/5 rẫy cà phê, chị Rang Hu 3/10 rẫy, chú Y Phui 7/20 rẫy. Cả ba người thu hoạch 4/20 + 6/20 + 7/20 = 17/20 (rẫy)."
+      ]
+     }
+    ],
+    "memorize": [
+     "Cộng (trừ) cùng mẫu số: cộng (trừ) tử số, giữ nguyên mẫu số.",
+     "Khác mẫu số: quy đồng mẫu số rồi cộng (trừ).",
+     "Rút gọn kết quả đến phân số tối giản.",
+     "Số tự nhiên n = n/1; 1 = 2/2 = 3/3 = ...",
+     "Phần còn lại = 1 – phần đã dùng (khi \"1\" là cả quãng đường, cả mảnh đất...).",
+     "Phép cộng phân số có tính chất giao hoán, kết hợp."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t7-q1",
+     "q": "Tính: 2/7 + 4/7 = ?",
+     "figure": {
+      "type": "fraction",
+      "parts": 7,
+      "shaded": 2,
+      "style": "bar"
+     },
+     "options": [
+      "6/14",
+      "8/7",
+      "6/7",
+      "2/7"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cộng hai phân số cùng mẫu số.\nDấu hiệu nhận biết: hai phân số cùng mẫu số 7.\nCách nghĩ: cộng hai tử số, giữ nguyên mẫu số.\nChú ý: không cộng hai mẫu số với nhau."
+    },
+    {
+     "id": "t7-q2",
+     "q": "Tính: 27/125 + 16/125 = ?",
+     "options": [
+      "43/125",
+      "43/250",
+      "11/125",
+      "42/125"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tổng hai phân số cùng mẫu số.\nDấu hiệu nhận biết: cùng mẫu số 125.\nCách nghĩ: cộng 27 + 16 ở tử số, mẫu số vẫn là 125.\nTự kiểm tra: mẫu số của kết quả phải giống mẫu số ban đầu."
+    },
+    {
+     "id": "t7-q3",
+     "q": "Tính: 4/7 + 3/7 = ?",
+     "figure": {
+      "type": "fraction",
+      "parts": 7,
+      "shaded": 4,
+      "style": "bar"
+     },
+     "options": [
+      "7/14",
+      "1/7",
+      "12/7",
+      "1"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tổng hai phân số cùng mẫu số.\nDấu hiệu nhận biết: cùng mẫu số 7.\nCách nghĩ: cộng tử số, giữ mẫu số. Nếu tử số bằng mẫu số thì phân số bằng bao nhiêu?\nTự kiểm tra: tô 4 phần rồi tô thêm 3 phần của thanh 7 phần thì thanh đó thế nào?"
+    },
+    {
+     "id": "t7-q4",
+     "q": "Mai đọc một quyển sách: ngày thứ nhất đọc 2/7 quyển, ngày thứ hai đọc 3/7 quyển. Cả hai ngày Mai đọc được bao nhiêu phần quyển sách?",
+     "options": [
+      "5/14 quyển sách",
+      "5/7 quyển sách",
+      "1/7 quyển sách",
+      "6/7 quyển sách"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Phần sách đọc được trong hai ngày.\nDấu hiệu nhận biết: \"cả hai ngày\" -> phép cộng.\nCách nghĩ: cộng hai phân số cùng mẫu số 7.\nTự kiểm tra: kết quả phải lớn hơn phần đọc của mỗi ngày."
+    },
+    {
+     "id": "t7-q5",
+     "q": "Cô Ba dùng 7/15 tấm vải may quần, 4/15 tấm vải may áo và 2/15 tấm vải may túi. Cô Ba đã dùng bao nhiêu phần tấm vải?",
+     "options": [
+      "13/45 tấm vải",
+      "13/15 tấm vải",
+      "11/15 tấm vải",
+      "2/15 tấm vải"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tổng phần vải đã dùng.\nDấu hiệu nhận biết: cộng ba phân số cùng mẫu số 15.\nCách nghĩ: cộng ba tử số, giữ nguyên mẫu số 15.\nTự kiểm tra: phần vải đã dùng phải bé hơn cả tấm (15/15)."
+    },
+    {
+     "id": "t7-q6",
+     "q": "Tính: 3/5 + 1/10 = ?",
+     "options": [
+      "4/15",
+      "4/10",
+      "7/5",
+      "7/10"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cộng hai phân số khác mẫu số.\nDấu hiệu nhận biết: 10 chia hết cho 5 -> mẫu số chung là 10.\nCách nghĩ: đổi 3/5 thành phân số có mẫu số 10, rồi cộng tử số.\nChú ý: không lấy tử cộng tử, mẫu cộng mẫu."
+    },
+    {
+     "id": "t7-q7",
+     "q": "Tính: 8/9 + 2/3 = ?",
+     "options": [
+      "14/9",
+      "10/12",
+      "10/9",
+      "10/3"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cộng hai phân số khác mẫu số.\nDấu hiệu nhận biết: 9 chia hết cho 3.\nCách nghĩ: đổi 2/3 sang phần chín, rồi cộng với 8/9.\nTự kiểm tra: kết quả lớn hơn 1 vì 8/9 gần bằng 1 và cộng thêm 2/3."
+    },
+    {
+     "id": "t7-q8",
+     "q": "Tính: 1/2 + 5/8 = ?",
+     "options": [
+      "6/10",
+      "6/8",
+      "9/8",
+      "5/16"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tổng hai phân số khác mẫu số.\nDấu hiệu nhận biết: 8 chia hết cho 2.\nCách nghĩ: đổi 1/2 thành phân số có mẫu số 8, rồi cộng.\nTự kiểm tra: 1/2 = 4/8, cộng thêm 5/8 thì vượt quá 8/8."
+    },
+    {
+     "id": "t7-q9",
+     "q": "Rút gọn rồi tính: 3/12 + 3/4 = ?",
+     "options": [
+      "6/16",
+      "6/12",
+      "3/4",
+      "1"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Rút gọn trước rồi cộng.\nDấu hiệu nhận biết: 3/12 rút gọn được (chia cho 3).\nCách nghĩ: rút gọn 3/12, sau đó cộng với 3/4 (cùng mẫu số). Kết quả có tử bằng mẫu thì bằng mấy?\nTự kiểm tra: một phần tư cộng ba phần tư là đủ mấy phần tư?"
+    },
+    {
+     "id": "t7-q10",
+     "q": "Đội 1 sửa được 3/10 quãng đường, đội 2 sửa được 1/5 quãng đường. Cả hai đội sửa được bao nhiêu phần quãng đường?",
+     "options": [
+      "4/15 quãng đường",
+      "1/2 quãng đường",
+      "4/10 quãng đường",
+      "1/10 quãng đường"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tổng phần quãng đường hai đội sửa.\nDấu hiệu nhận biết: hai phân số khác mẫu số, 10 chia hết cho 5.\nCách nghĩ: quy đồng 1/5 về mẫu số 10, cộng với 3/10, rồi rút gọn kết quả.\nChú ý: nhớ rút gọn đến phân số tối giản."
+    },
+    {
+     "id": "t7-q11",
+     "q": "Việt dùng 1/2 số tiền mua vở và 1/6 số tiền mua bút. Việt đã dùng bao nhiêu phần số tiền?",
+     "options": [
+      "2/8 số tiền",
+      "1/3 số tiền",
+      "2/3 số tiền",
+      "1/12 số tiền"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tổng phần tiền đã tiêu.\nDấu hiệu nhận biết: cộng hai phân số; 6 chia hết cho 2.\nCách nghĩ: 1/2 = .../6. Cộng với 1/6 rồi rút gọn.\nTự kiểm tra: kết quả phải lớn hơn 1/2."
+    },
+    {
+     "id": "t7-q12",
+     "q": "Mai pha 1/4 l nước cam, Việt pha 5/6 l, Nam pha 11/12 l. Cả ba bạn pha được bao nhiêu lít nước cam?",
+     "options": [
+      "2 l",
+      "17/22 l",
+      "22/12 l",
+      "3 l"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tổng số lít nước cam.\nDấu hiệu nhận biết: 12 chia hết cho 4 và 6 -> mẫu số chung 12.\nCách nghĩ: đổi 1/4 và 5/6 ra phần mười hai, cộng ba tử số, rồi chia tử cho mẫu.\nTự kiểm tra: kết quả phải là số lít của cả ba bạn."
+    },
+    {
+     "id": "t7-q13",
+     "q": "Tính bằng cách thuận tiện: 5/17 + 7/17 + 13/17 = ?",
+     "options": [
+      "25/17",
+      "25/51",
+      "20/17",
+      "12/17"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cộng ba phân số cùng mẫu số.\nDấu hiệu nhận biết: cùng mẫu số 17.\nCách nghĩ: nhóm 7/17 + 13/17 trước cho tròn chục ở tử, rồi cộng 5/17.\nTự kiểm tra: mẫu số vẫn giữ là 17."
+    },
+    {
+     "id": "t7-q14",
+     "q": "Tính: 9/11 − 3/11 = ?",
+     "options": [
+      "3/11",
+      "12/11",
+      "6/11",
+      "6/22"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Trừ hai phân số cùng mẫu số.\nDấu hiệu nhận biết: cùng mẫu số 11.\nCách nghĩ: lấy tử số thứ nhất trừ tử số thứ hai, giữ nguyên mẫu số.\nChú ý: không trừ mẫu số cho mẫu số."
+    },
+    {
+     "id": "t7-q15",
+     "q": "Tính: 22/15 − 8/15 = ?",
+     "options": [
+      "30/15",
+      "14/15",
+      "14/30",
+      "15/15"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hiệu hai phân số cùng mẫu số.\nDấu hiệu nhận biết: cùng mẫu số 15.\nCách nghĩ: tử số: 22 − 8; mẫu số giữ nguyên.\nTự kiểm tra: lấy kết quả cộng 8/15 phải được 22/15."
+    },
+    {
+     "id": "t7-q16",
+     "q": "Tính: 3/4 − 1/8 = ?",
+     "options": [
+      "2/4",
+      "2/8",
+      "3/8",
+      "5/8"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Trừ hai phân số khác mẫu số.\nDấu hiệu nhận biết: 8 chia hết cho 4.\nCách nghĩ: đổi 3/4 sang phần tám, rồi trừ đi 1/8.\nTự kiểm tra: cộng kết quả với 1/8 phải được 3/4."
+    },
+    {
+     "id": "t7-q17",
+     "q": "Tính: 2/5 − 3/20 = ?",
+     "options": [
+      "3/10",
+      "1/15",
+      "1/4",
+      "11/20"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Trừ hai phân số khác mẫu số.\nDấu hiệu nhận biết: 20 chia hết cho 5.\nCách nghĩ: đổi 2/5 sang phần hai mươi, trừ đi 3/20, rồi rút gọn kết quả.\nChú ý: kết quả phải là phân số tối giản."
+    },
+    {
+     "id": "t7-q18",
+     "q": "Dế Trũi có 3/8 lá cỏ, Dế Trũi cho Dế Mèn 1/4 lá cỏ. Dế Trũi còn lại bao nhiêu phần lá cỏ?",
+     "figure": {
+      "type": "fraction",
+      "parts": 8,
+      "shaded": 3,
+      "style": "bar"
+     },
+     "options": [
+      "1/8 lá cỏ",
+      "2/4 lá cỏ",
+      "5/8 lá cỏ",
+      "2/8 lá cỏ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phần lá cỏ còn lại.\nDấu hiệu nhận biết: \"cho\" -> bớt đi -> phép trừ; 8 chia hết cho 4.\nCách nghĩ: đổi 1/4 sang phần tám, rồi lấy 3/8 trừ đi.\nTự kiểm tra: phần còn lại cộng phần đã cho phải bằng 3/8."
+    },
+    {
+     "id": "t7-q19",
+     "q": "Rút gọn rồi tính: 12/20 − 2/5 = ?",
+     "options": [
+      "10/15",
+      "10/20",
+      "3/5",
+      "1/5"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Rút gọn trước, rồi trừ.\nDấu hiệu nhận biết: 12/20 rút gọn được (chia cho 4).\nCách nghĩ: rút gọn 12/20 về mẫu số 5, rồi trừ 2/5.\nTự kiểm tra: kết quả cộng 2/5 phải bằng 12/20."
+    },
+    {
+     "id": "t7-q20",
+     "q": "Bác Tân dùng 7/12 mảnh đất để trồng rau và hoa, trong đó trồng rau 1/3 mảnh đất. Phần đất trồng hoa chiếm bao nhiêu phần mảnh đất?",
+     "options": [
+      "6/9 mảnh đất",
+      "1/4 mảnh đất",
+      "11/12 mảnh đất",
+      "3/4 mảnh đất"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Phần đất trồng hoa.\nDấu hiệu nhận biết: phần rau + phần hoa = 7/12 -> phần hoa = 7/12 – phần rau.\nCách nghĩ: đổi 1/3 sang phần mười hai, trừ, rồi rút gọn.\nTự kiểm tra: phần hoa cộng phần rau phải bằng 7/12."
+    },
+    {
+     "id": "t7-q21",
+     "q": "Một sợi dây dài 3/4 m, một que tre dài 5/12 m. Sợi dây dài hơn que tre bao nhiêu mét?",
+     "options": [
+      "2/8 m",
+      "1/3 m",
+      "2/12 m",
+      "7/6 m"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Độ dài hơn kém.\nDấu hiệu nhận biết: \"dài hơn bao nhiêu\" -> phép trừ; 12 chia hết cho 4.\nCách nghĩ: đổi 3/4 sang phần mười hai, trừ 5/12, rồi rút gọn.\nTự kiểm tra: kết quả cộng 5/12 phải bằng 3/4."
+    },
+    {
+     "id": "t7-q22",
+     "q": "Tính: 2/3 + 4/9 = ?",
+     "options": [
+      "6/12",
+      "6/9",
+      "10/3",
+      "10/9"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cộng hai phân số khác mẫu số.\nDấu hiệu nhận biết: 9 chia hết cho 3.\nCách nghĩ: đổi 2/3 sang phần chín rồi cộng tử số.\nTự kiểm tra: kết quả lớn hơn 1 hay bé hơn 1? Ước lượng: 2/3 + gần 1/2."
+    },
+    {
+     "id": "t7-q23",
+     "q": "Tính: 7/22 − 3/11 = ?",
+     "options": [
+      "1/22",
+      "4/11",
+      "4/22",
+      "1/11"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Trừ hai phân số khác mẫu số.\nDấu hiệu nhận biết: 22 chia hết cho 11.\nCách nghĩ: đổi 3/11 sang phần hai mươi hai rồi trừ.\nTự kiểm tra: kết quả cộng 3/11 phải bằng 7/22."
+    },
+    {
+     "id": "t7-q24",
+     "q": "Anh A Phan thu hoạch 1/5 rẫy cà phê, chị Rang Hu thu hoạch 3/10 rẫy, chú Y Phui thu hoạch 7/20 rẫy. Cả ba người thu hoạch được bao nhiêu phần rẫy cà phê?",
+     "options": [
+      "11/35 rẫy",
+      "11/20 rẫy",
+      "17/20 rẫy",
+      "13/20 rẫy"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tổng phần rẫy ba người thu hoạch.\nDấu hiệu nhận biết: 20 chia hết cho 5 và 10 -> mẫu số chung 20.\nCách nghĩ: đổi 1/5 và 3/10 sang phần hai mươi, rồi cộng ba tử số.\nTự kiểm tra: kết quả bé hơn 1 vì ba người chưa thu hoạch hết rẫy."
+    },
+    {
+     "id": "t7-q25",
+     "q": "Khẳng định nào ĐÚNG?",
+     "options": [
+      "5/4 + 5/12 = 10/16",
+      "7/10 − 1/5 = 6/5",
+      "3/6 + 2/3 = 5/9",
+      "1/2 − 1/8 = 3/8"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Phép tính viết đúng.\nDấu hiệu nhận biết: mỗi phép tính có phân số khác mẫu số.\nCách nghĩ: con tự tính lại từng phép tính (quy đồng rồi cộng, trừ) và so với kết quả đã viết.\nChú ý: lỗi hay gặp là cộng (trừ) cả tử lẫn mẫu."
+    },
+    {
+     "id": "t7-q26",
+     "q": "Ô tô giờ đầu chạy được 2/7 quãng đường, giờ sau chạy được 3/7 quãng đường. Hỏi còn lại bao nhiêu phần quãng đường chưa đi?",
+     "options": [
+      "5/7 quãng đường",
+      "2/7 quãng đường",
+      "1/7 quãng đường",
+      "3/7 quãng đường"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Phần quãng đường chưa đi.\nDấu hiệu nhận biết: cả quãng đường là 1 = 7/7.\nCách nghĩ: tính phần đã đi trong hai giờ, rồi lấy 7/7 trừ đi.\nTự kiểm tra: phần đã đi + phần chưa đi = 7/7."
+    },
+    {
+     "id": "t7-q27",
+     "q": "Tính: 1 + 4/9 = ?",
+     "options": [
+      "5/9",
+      "5/10",
+      "13/9",
+      "4/9"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cộng số tự nhiên với phân số.\nDấu hiệu nhận biết: viết 1 thành phân số có mẫu số 9.\nCách nghĩ: 1 = 9/9. Cộng với 4/9.\nChú ý: không viết 1 thành 1/9."
+    },
+    {
+     "id": "t7-q28",
+     "q": "Tính: 3 − 5/6 = ?",
+     "options": [
+      "13/6",
+      "2/6",
+      "1/6",
+      "15/6"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Trừ số tự nhiên cho phân số.\nDấu hiệu nhận biết: viết 3 thành phân số có mẫu số 6.\nCách nghĩ: 3 = 18/6. Lấy 18/6 trừ 5/6.\nTự kiểm tra: kết quả cộng 5/6 phải bằng 3."
+    },
+    {
+     "id": "t7-q29",
+     "q": "Rô-bốt còn 7/12 chai nước giặt. Rô-bốt dùng 1/3 chai để giặt chăn, rồi dùng thêm 1/6 chai để giặt quần áo. Còn lại bao nhiêu phần chai nước giặt?",
+     "options": [
+      "1/12 chai",
+      "5/12 chai",
+      "1/4 chai",
+      "7/12 chai"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phần nước giặt còn lại.\nDấu hiệu nhận biết: dùng hai lần -> trừ hai lần; mẫu số chung 12.\nCách nghĩ: đổi 1/3 và 1/6 sang phần mười hai, rồi lấy 7/12 trừ lần lượt.\nTự kiểm tra: phần còn lại + hai phần đã dùng = 7/12."
+    },
+    {
+     "id": "t7-q30",
+     "q": "Bác Tư dùng 2/5 khu đất để xây nhà và 3/10 khu đất để trồng cây, phần còn lại làm sân và lối đi. Sân và lối đi chiếm bao nhiêu phần khu đất?",
+     "options": [
+      "7/10 khu đất",
+      "1/10 khu đất",
+      "3/10 khu đất",
+      "5/15 khu đất"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phần đất làm sân và lối đi.\nDấu hiệu nhận biết: cả khu đất là 1; \"phần còn lại\" -> trừ.\nCách nghĩ: tính phần đã dùng (2/5 + 3/10), rồi lấy 1 = 10/10 trừ đi.\nTự kiểm tra: ba phần cộng lại phải bằng 1."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "title": "Bài 63–66. Phép nhân, phép chia phân số. Tìm phân số của một số",
+   "theory": {
+    "intro": "Bài 63–66 (Chủ đề 12. Phép nhân, phép chia phân số): con học nhân hai phân số, nhân phân số với số tự nhiên, chia hai phân số (dùng phân số đảo ngược), tìm phân số của một số và giải toán có lời văn.",
+    "sections": [
+     {
+      "heading": "1. Phép nhân phân số (Bài 63)",
+      "content": "Muốn nhân hai phân số, ta lấy tử số nhân với tử số, mẫu số nhân với mẫu số.\nVí dụ: 4/7 × 3/5 = (4 × 3)/(7 × 5) = 12/35.\nNhân phân số với số tự nhiên: nhân số tự nhiên với tử số, giữ nguyên mẫu số: 9/11 × 8 = 72/11.\nPhân số nhân với 1 bằng chính nó; nhân với 0 bằng 0.\nNên rút gọn trước (hoặc sau) khi nhân để được phân số tối giản.",
+      "examples": [
+       "Sách: tấm nhôm hình chữ nhật dài 6/7 m, rộng 3/5 m có diện tích 6/7 × 3/5 = 18/35 (m²).",
+       "Sách: hình vuông cạnh 3/5 dm có chu vi 3/5 × 4 = 12/5 (dm).",
+       "Sách: 8 hiệp sĩ, mỗi người ăn 1/2 cái bánh pizza bò và 1/8 cái bánh pizza gà: 1/2 × 8 + 1/8 × 8 = 4 + 1 = 5 (cái bánh)."
+      ]
+     },
+     {
+      "heading": "2. Tính chất của phép nhân phân số (Bài 63)",
+      "content": "Giao hoán: 2/3 × 4/5 = 4/5 × 2/3.\nKết hợp: (1/3 × 2/5) × 3/4 = 1/3 × (2/5 × 3/4).\nNhân một tổng với một phân số: (a + b) × c = a × c + b × c.\nÁp dụng tính thuận tiện: 3/5 × 17/21 + 2/5 × 17/21 = (3/5 + 2/5) × 17/21 = 1 × 17/21 = 17/21.",
+      "examples": [
+       "Sách: 11/19 × 2/7 + 5/7 × 11/19 = 11/19 × (2/7 + 5/7) = 11/19."
+      ]
+     },
+     {
+      "heading": "3. Phép chia phân số (Bài 64)",
+      "content": "Phân số đảo ngược của một phân số là phân số có tử số và mẫu số đổi chỗ cho nhau: phân số đảo ngược của 5/8 là 8/5.\nMuốn chia hai phân số, ta lấy phân số thứ nhất nhân với phân số thứ hai đảo ngược.\nVí dụ: 3/7 : 5/8 = 3/7 × 8/5 = 24/35.\nChia số tự nhiên cho phân số: 2 : 3/4 = 2 × 4/3 = 8/3. Chia phân số cho số tự nhiên: 3/4 : 2 = 3/8 (nhân mẫu số với số đó).",
+      "examples": [
+       "Sách: thanh thép dài 3/2 m cắt thành các đoạn 1/8 m: 3/2 : 1/8 = 3/2 × 8 = 12 (đoạn).",
+       "Sách: bóng tháp dài 9/4 m, gấp đôi chiều cao tháp. Chiều cao tháp là 9/4 : 2 = 9/8 (m)."
+      ]
+     },
+     {
+      "heading": "4. Tìm phân số của một số (Bài 65)",
+      "content": "Muốn tìm phân số của một số, ta lấy số đó nhân với phân số đã cho.\nVí dụ: 4/7 của 42 là 42 × 4/7 = 24 (cũng là 42 : 7 × 4).\nBước làm dễ nhẩm: chia số đó cho mẫu số, rồi nhân với tử số.",
+      "figure": {
+       "type": "groups",
+       "count": 7,
+       "each": 6,
+       "icon": "🧒",
+       "caption": "42 bạn chia thành 7 phần bằng nhau"
+      },
+      "examples": [
+       "Sách: lớp có 42 học sinh, số học sinh nữ bằng 4/7 số học sinh cả lớp: 42 × 4/7 = 24 (học sinh nữ).",
+       "Sách: tháng Một công ty làm 4 500 đôi giày, tháng Hai làm được 3/5 số đó: 4 500 × 3/5 = 2 700 (đôi).",
+       "Sách: có 20 con chim, 3/5 số đó là chim sẻ: 20 × 3/5 = 12 (con)."
+      ]
+     },
+     {
+      "heading": "5. Luyện tập chung (Bài 66)",
+      "content": "Kết hợp các phép tính với phân số; giải toán: tìm phân số của một số, phần còn lại, diện tích, chu vi với số đo là phân số.",
+      "examples": [
+       "Sách: quãng đường dài 45 km, anh Thanh đã đi 2/3 quãng đường. Còn phải đi 45 − 45 × 2/3 = 15 (km).",
+       "Sách: cứ 1 kg chuối tươi sấy được 1/5 kg chuối khô; 15 tạ chuối tươi sấy được 15 × 1/5 = 3 (tạ) chuối khô.",
+       "Sách: ông nội 72 tuổi, tuổi Việt bằng 1/8 tuổi ông: Việt 72 × 1/8 = 9 (tuổi)."
+      ]
+     }
+    ],
+    "memorize": [
+     "Nhân phân số: tử nhân tử, mẫu nhân mẫu.",
+     "Nhân phân số với số tự nhiên: nhân số đó với tử số, giữ nguyên mẫu số.",
+     "Phân số đảo ngược: đổi chỗ tử số và mẫu số.",
+     "Chia phân số: nhân phân số thứ nhất với phân số thứ hai đảo ngược.",
+     "Tìm phân số của một số: lấy số đó nhân với phân số.",
+     "Diện tích hình chữ nhật = dài × rộng; chu vi = (dài + rộng) × 2 (kể cả số đo là phân số)."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t8-q1",
+     "q": "Tính: 4/7 × 3/5 = ?",
+     "options": [
+      "7/12",
+      "20/21",
+      "12/35",
+      "12/5"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tích hai phân số.\nDấu hiệu nhận biết: phép nhân phân số.\nCách nghĩ: tử nhân tử (4 × 3), mẫu nhân mẫu (7 × 5).\nChú ý: nhân phân số không cần quy đồng mẫu số."
+    },
+    {
+     "id": "t8-q2",
+     "q": "Tính: 2/5 × 1/2 = ?",
+     "options": [
+      "1/5",
+      "2/7",
+      "3/7",
+      "4/5"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tích hai phân số rồi rút gọn.\nDấu hiệu nhận biết: nhân tử với tử, mẫu với mẫu.\nCách nghĩ: tính 2 × 1 và 5 × 2, sau đó rút gọn phân số vừa được.\nTự kiểm tra: một nửa của 2/5 phải nhỏ hơn 2/5."
+    },
+    {
+     "id": "t8-q3",
+     "q": "Tính: 1/6 × 1/4 = ?",
+     "options": [
+      "1/10",
+      "2/10",
+      "4/6",
+      "1/24"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tích hai phân số có tử số 1.\nDấu hiệu nhận biết: tử nhân tử, mẫu nhân mẫu.\nCách nghĩ: tử số 1 × 1; mẫu số 6 × 4.\nChú ý: không cộng mẫu số."
+    },
+    {
+     "id": "t8-q4",
+     "q": "Rút gọn rồi tính: 2/4 × 9/5 = ?",
+     "options": [
+      "18/9",
+      "9/10",
+      "11/9",
+      "9/20"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Rút gọn trước rồi nhân.\nDấu hiệu nhận biết: 2/4 rút gọn được.\nCách nghĩ: rút gọn 2/4, rồi nhân tử với tử, mẫu với mẫu.\nTự kiểm tra: kết quả phải là phân số tối giản."
+    },
+    {
+     "id": "t8-q5",
+     "q": "Một tấm nhôm hình chữ nhật dài 6/7 m, rộng 3/5 m. Diện tích tấm nhôm là:",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "labels": [
+       "6/7 m",
+       "3/5 m"
+      ],
+      "caption": "Tấm nhôm hình chữ nhật"
+     },
+     "options": [
+      "9/12 m²",
+      "18/35 m²",
+      "18/35 m",
+      "51/35 m²"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Diện tích hình chữ nhật.\nDấu hiệu nhận biết: diện tích = chiều dài × chiều rộng.\nCách nghĩ: nhân hai phân số: tử nhân tử, mẫu nhân mẫu; đơn vị là mét vuông.\nChú ý: cộng chiều dài với chiều rộng là bước tính chu vi."
+    },
+    {
+     "id": "t8-q6",
+     "q": "Tính: 9/11 × 8 = ?",
+     "options": [
+      "72/88",
+      "17/11",
+      "9/88",
+      "72/11"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhân phân số với số tự nhiên.\nDấu hiệu nhận biết: 8 = 8/1.\nCách nghĩ: nhân 8 với tử số, giữ nguyên mẫu số.\nChú ý: không nhân cả tử và mẫu với 8 (như vậy phân số không đổi)."
+    },
+    {
+     "id": "t8-q7",
+     "q": "Tính: 15/8 × 0 = ?",
+     "options": [
+      "0",
+      "15/8",
+      "15/0",
+      "1"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhân phân số với 0.\nDấu hiệu nhận biết: một thừa số bằng 0.\nCách nghĩ: số nào nhân với 0 cũng bằng mấy?\nChú ý: mẫu số không bao giờ được bằng 0."
+    },
+    {
+     "id": "t8-q8",
+     "q": "Một hình vuông có cạnh 3/5 dm. Chu vi hình vuông đó là:",
+     "figure": {
+      "type": "shape",
+      "shape": "square",
+      "labels": [
+       "3/5 dm"
+      ],
+      "caption": "Hình vuông"
+     },
+     "options": [
+      "12/20 dm",
+      "9/25 dm",
+      "12/5 dm",
+      "7/5 dm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chu vi hình vuông.\nDấu hiệu nhận biết: chu vi hình vuông = cạnh × 4.\nCách nghĩ: nhân phân số 3/5 với 4: nhân 4 với tử số, giữ mẫu số.\nChú ý: cạnh × cạnh là diện tích, không phải chu vi."
+    },
+    {
+     "id": "t8-q9",
+     "q": "Bè cá hình chữ nhật dài 25/2 m, rộng 19/2 m. Chu vi bè cá là:",
+     "options": [
+      "22 m",
+      "475/4 m",
+      "88 m",
+      "44 m"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chu vi hình chữ nhật.\nDấu hiệu nhận biết: chu vi = (dài + rộng) × 2.\nCách nghĩ: cộng hai phân số cùng mẫu số 2, rồi nhân với 2.\nTự kiểm tra: nhân với 2 rồi chia mẫu số 2 – có thể giản ước cho nhanh."
+    },
+    {
+     "id": "t8-q10",
+     "q": "Có 8 hiệp sĩ, mỗi người ăn 1/2 cái bánh pizza bò và 1/8 cái bánh pizza gà. Các hiệp sĩ ăn tất cả bao nhiêu cái bánh?",
+     "options": [
+      "4 cái bánh",
+      "5 cái bánh",
+      "1 cái bánh",
+      "5/8 cái bánh"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tổng số bánh 8 hiệp sĩ ăn.\nDấu hiệu nhận biết: mỗi người ăn như nhau -> nhân với 8.\nCách nghĩ: số bánh bò = 1/2 × 8; số bánh gà = 1/8 × 8; cộng lại.\nTự kiểm tra: hai loại bánh đều phải tính."
+    },
+    {
+     "id": "t8-q11",
+     "q": "Tính bằng cách thuận tiện: 3/5 × 17/21 + 2/5 × 17/21 = ?",
+     "options": [
+      "51/105",
+      "1",
+      "17/21",
+      "34/21"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính nhanh.\nDấu hiệu nhận biết: hai tích có chung thừa số 17/21.\nCách nghĩ: (3/5 + 2/5) × 17/21. Tổng trong ngoặc bằng bao nhiêu?\nTự kiểm tra: nhân một phân số với 1 thì được chính nó."
+    },
+    {
+     "id": "t8-q12",
+     "q": "Phân số đảo ngược của 3/4 là:",
+     "options": [
+      "4/3",
+      "3/4",
+      "1/4",
+      "3/1"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phân số đảo ngược.\nDấu hiệu nhận biết: \"đảo ngược\" -> đổi chỗ tử số và mẫu số.\nCách nghĩ: số ở trên chuyển xuống dưới, số ở dưới chuyển lên trên.\nTự kiểm tra: nhân một phân số với phân số đảo ngược của nó luôn được 1."
+    },
+    {
+     "id": "t8-q13",
+     "q": "Tính: 3/7 : 5/8 = ?",
+     "options": [
+      "24/35",
+      "15/56",
+      "35/24",
+      "8/15"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chia hai phân số.\nDấu hiệu nhận biết: phép chia phân số -> nhân với phân số đảo ngược.\nCách nghĩ: giữ 3/7, đổi dấu chia thành nhân, đảo ngược 5/8.\nChú ý: tử nhân tử, mẫu nhân mẫu sau khi đã đảo ngược."
+    },
+    {
+     "id": "t8-q14",
+     "q": "Tính: 1/3 : 1/2 = ?",
+     "options": [
+      "1/6",
+      "3/2",
+      "2/3",
+      "1/5"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chia hai phân số.\nDấu hiệu nhận biết: chia cho 1/2.\nCách nghĩ: 1/3 nhân với phân số đảo ngược của 1/2.\nTự kiểm tra: lấy kết quả nhân 1/2 phải được 1/3."
+    },
+    {
+     "id": "t8-q15",
+     "q": "Tính: 3/5 : 3/4 = ?",
+     "options": [
+      "9/20",
+      "4/5",
+      "5/4",
+      "1"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thương hai phân số rồi rút gọn.\nDấu hiệu nhận biết: nhân với phân số đảo ngược của 3/4.\nCách nghĩ: 3/5 × 4/3, sau đó rút gọn (gạch số 3 ở tử và mẫu).\nTự kiểm tra: kết quả nhân 3/4 phải được 3/5."
+    },
+    {
+     "id": "t8-q16",
+     "q": "Tính: 4 : 1/3 = ?",
+     "options": [
+      "4/3",
+      "1/12",
+      "7",
+      "12"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chia số tự nhiên cho phân số.\nDấu hiệu nhận biết: chia cho 1/3 cũng là nhân với phân số đảo ngược.\nCách nghĩ: 4 nhân với 3/1. Có bao nhiêu phần ba trong 4 cái bánh?\nTự kiểm tra: kết quả nhân 1/3 phải được 4."
+    },
+    {
+     "id": "t8-q17",
+     "q": "Tính: 5/7 : 3 = ?",
+     "options": [
+      "15/7",
+      "5/10",
+      "5/21",
+      "15/21"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chia phân số cho số tự nhiên.\nDấu hiệu nhận biết: 3 = 3/1, phân số đảo ngược là 1/3.\nCách nghĩ: 5/7 × 1/3: giữ tử số, nhân mẫu số với 3.\nChú ý: chia cho 3 thì kết quả nhỏ đi, không lớn lên."
+    },
+    {
+     "id": "t8-q18",
+     "q": "Một thanh thép dài 3/2 m được cắt thành các đoạn dài 1/8 m. Cắt được bao nhiêu đoạn?",
+     "options": [
+      "12 đoạn",
+      "3/16 đoạn",
+      "8 đoạn",
+      "16 đoạn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số đoạn thép cắt được.\nDấu hiệu nhận biết: chia độ dài thanh thép cho độ dài mỗi đoạn.\nCách nghĩ: 3/2 : 1/8 = 3/2 × 8/1. Rút gọn để ra số tự nhiên.\nTự kiểm tra: số đoạn × 1/8 m phải bằng 3/2 m."
+    },
+    {
+     "id": "t8-q19",
+     "q": "Bóng của cái tháp dài 9/4 m, gấp đôi chiều cao của tháp. Chiều cao của tháp là:",
+     "options": [
+      "9/2 m",
+      "7/4 m",
+      "11/4 m",
+      "9/8 m"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chiều cao của tháp.\nDấu hiệu nhận biết: bóng gấp đôi chiều cao -> chiều cao = độ dài bóng : 2.\nCách nghĩ: chia phân số cho 2: giữ tử số, nhân mẫu số với 2.\nTự kiểm tra: chiều cao × 2 phải bằng độ dài bóng."
+    },
+    {
+     "id": "t8-q20",
+     "q": "Tìm phân số thích hợp: 2/5 × ? = 3/10",
+     "options": [
+      "3/25",
+      "3/4",
+      "4/3",
+      "3/2"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thừa số chưa biết.\nDấu hiệu nhận biết: tìm thừa số = tích : thừa số đã biết.\nCách nghĩ: lấy 3/10 chia cho 2/5 (nhân với 5/2), rồi rút gọn.\nTự kiểm tra: nhân 2/5 với kết quả phải được 3/10."
+    },
+    {
+     "id": "t8-q21",
+     "q": "Lớp học có 42 học sinh, số học sinh nữ bằng 4/7 số học sinh cả lớp. Lớp có bao nhiêu học sinh nữ?",
+     "figure": {
+      "type": "groups",
+      "count": 7,
+      "each": 6,
+      "icon": "🧒",
+      "caption": "42 bạn chia thành 7 phần bằng nhau"
+     },
+     "options": [
+      "6 học sinh",
+      "24 học sinh",
+      "18 học sinh",
+      "28 học sinh"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số học sinh nữ.\nDấu hiệu nhận biết: \"bằng 4/7 số học sinh cả lớp\" -> tìm phân số của một số.\nCách nghĩ: lấy 42 nhân với 4/7, tức là 42 : 7 rồi nhân 4.\nTự kiểm tra: số học sinh nữ phải ít hơn 42."
+    },
+    {
+     "id": "t8-q22",
+     "q": "Một công ty tháng Một làm được 4 500 đôi giày, tháng Hai làm được bằng 3/5 số giày tháng Một. Tháng Hai công ty làm được bao nhiêu đôi giày?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Tháng Một",
+        "segments": [
+         {
+          "size": 1
+         },
+         {
+          "size": 1
+         },
+         {
+          "size": 1
+         },
+         {
+          "size": 1
+         },
+         {
+          "size": 1
+         }
+        ],
+        "total": "4 500 đôi"
+       },
+       {
+        "label": "Tháng Hai",
+        "segments": [
+         {
+          "size": 1
+         },
+         {
+          "size": 1
+         },
+         {
+          "size": 1
+         }
+        ],
+        "total": "? đôi"
+       }
+      ]
+     },
+     "options": [
+      "900 đôi",
+      "1 800 đôi",
+      "7 500 đôi",
+      "2 700 đôi"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số đôi giày tháng Hai.\nDấu hiệu nhận biết: tìm 3/5 của 4 500.\nCách nghĩ: 4 500 : 5 được một phần, nhân với 3 được ba phần.\nChú ý: 4 500 : 5 mới chỉ là 1/5."
+    },
+    {
+     "id": "t8-q23",
+     "q": "Mai rót 150 ml nước vào cốc thứ nhất. Lượng nước ở cốc thứ hai bằng 8/5 lượng nước ở cốc thứ nhất. Cốc thứ hai có bao nhiêu mi-li-lít nước?",
+     "options": [
+      "240 ml",
+      "30 ml",
+      "94 ml",
+      "120 ml"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lượng nước cốc thứ hai.\nDấu hiệu nhận biết: tìm 8/5 của 150.\nCách nghĩ: 150 : 5 rồi nhân 8.\nTự kiểm tra: phân số lớn hơn 1 nên cốc thứ hai nhiều nước hơn cốc thứ nhất."
+    },
+    {
+     "id": "t8-q24",
+     "q": "Trên dây điện có 20 con chim, trong đó 3/5 số chim là chim sẻ. Có bao nhiêu con chim sẻ?",
+     "figure": {
+      "type": "groups",
+      "count": 5,
+      "each": 4,
+      "icon": "🐦",
+      "caption": "20 con chim chia 5 phần bằng nhau"
+     },
+     "options": [
+      "4 con",
+      "8 con",
+      "12 con",
+      "15 con"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số chim sẻ.\nDấu hiệu nhận biết: tìm 3/5 của 20.\nCách nghĩ: chia 20 con thành 5 phần bằng nhau, lấy 3 phần.\nTự kiểm tra: số chim còn lại (không phải chim sẻ) phải là 2 phần."
+    },
+    {
+     "id": "t8-q25",
+     "q": "Một con tàu hoạt động 50 năm, trong đó 2/5 thời gian hoạt động ở Thái Bình Dương. Tàu hoạt động ở Thái Bình Dương bao nhiêu năm?",
+     "options": [
+      "10 năm",
+      "25 năm",
+      "30 năm",
+      "20 năm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số năm tàu hoạt động ở Thái Bình Dương.\nDấu hiệu nhận biết: tìm 2/5 của 50.\nCách nghĩ: 50 nhân với 2/5 (chia 5 rồi nhân 2).\nTự kiểm tra: kết quả phải bé hơn một nửa của 50 vì 2/5 < 1/2."
+    },
+    {
+     "id": "t8-q26",
+     "q": "Chim sẻ cánh xanh có 16 quả hồng, nó ăn 1/2 của 1/2 số quả hồng. Nó đã ăn bao nhiêu quả?",
+     "options": [
+      "8 quả",
+      "4 quả",
+      "2 quả",
+      "12 quả"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số quả hồng đã ăn.\nDấu hiệu nhận biết: \"1/2 của 1/2\" -> lấy một nửa hai lần.\nCách nghĩ: một nửa của 16 là bao nhiêu? Lại lấy một nửa của số đó.\nTự kiểm tra: kết quả là 16 × 1/2 × 1/2."
+    },
+    {
+     "id": "t8-q27",
+     "q": "Quãng đường từ nhà anh Thanh đến thị trấn dài 45 km. Anh đã đi được 2/3 quãng đường. Anh còn phải đi bao nhiêu ki-lô-mét nữa?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Quãng đường",
+        "segments": [
+         {
+          "size": 1,
+          "text": "đã đi"
+         },
+         {
+          "size": 1,
+          "text": "đã đi"
+         },
+         {
+          "size": 1,
+          "text": "?"
+         }
+        ],
+        "total": "45 km"
+       }
+      ]
+     },
+     "options": [
+      "30 km",
+      "43 km",
+      "15 km",
+      "20 km"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Quãng đường còn lại.\nDấu hiệu nhận biết: bài toán hai bước: tìm 2/3 của 45, rồi trừ.\nCách nghĩ: quãng đường đã đi = 45 × 2/3. Lấy 45 trừ quãng đường đã đi.\nChú ý: 45 × 2/3 là phần đã đi, chưa phải đáp số."
+    },
+    {
+     "id": "t8-q28",
+     "q": "Cứ 1 kg chuối tươi sấy được 1/5 kg chuối khô. Thu hoạch 15 tạ chuối tươi thì sấy được bao nhiêu tạ chuối khô?",
+     "options": [
+      "3 tạ",
+      "5 tạ",
+      "75 tạ",
+      "10 tạ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số tạ chuối khô.\nDấu hiệu nhận biết: chuối khô bằng 1/5 khối lượng chuối tươi.\nCách nghĩ: tìm 1/5 của 15 tạ.\nTự kiểm tra: chuối khô phải nhẹ hơn chuối tươi."
+    },
+    {
+     "id": "t8-q29",
+     "q": "Một vại có 15 l tương. Người ta rót vào 8 lọ, mỗi lọ 3/4 l. Trong vại còn lại bao nhiêu lít tương?",
+     "options": [
+      "9 l",
+      "6 l",
+      "12 l",
+      "14 l"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lượng tương còn lại.\nDấu hiệu nhận biết: hai bước: tính lượng đã rót, rồi trừ.\nCách nghĩ: lượng đã rót = 3/4 × 8. Lấy 15 trừ đi.\nTự kiểm tra: số đã rót + số còn lại = 15 l."
+    },
+    {
+     "id": "t8-q30",
+     "q": "Ông nội Việt 72 tuổi. Tuổi Việt bằng 1/8 tuổi ông. Anh Chúc hơn Việt 5 tuổi. Anh Chúc bao nhiêu tuổi?",
+     "options": [
+      "9 tuổi",
+      "4 tuổi",
+      "14 tuổi",
+      "77 tuổi"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tuổi anh Chúc.\nDấu hiệu nhận biết: hai bước: tìm tuổi Việt (1/8 của 72), rồi cộng 5.\nCách nghĩ: tuổi Việt = 72 : 8. Anh Chúc hơn Việt 5 tuổi.\nChú ý: tuổi Việt chưa phải đáp số."
+    },
+    {
+     "id": "t8-q31",
+     "q": "Công ty nhận làm 1 000 chiếc hộp cói, tổ bác Diễm nhận 1/4 số hộp. Mỗi hộp nặng 3/2 kg. Số hộp của tổ bác Diễm nặng tất cả bao nhiêu ki-lô-gam?",
+     "options": [
+      "250 kg",
+      "375 kg",
+      "1 500 kg",
+      "125 kg"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Khối lượng các hộp của tổ bác Diễm.\nDấu hiệu nhận biết: hai bước: số hộp = 1/4 của 1 000; khối lượng = số hộp × 3/2.\nCách nghĩ: tìm số hộp trước, rồi nhân với 3/2 (chia 2 rồi nhân 3).\nTự kiểm tra: mỗi hộp nặng hơn 1 kg nên tổng khối lượng phải lớn hơn số hộp."
+    }
+   ]
+  },
+  {
+   "id": "t9",
+   "title": "Bài 67–73. Ôn tập cuối năm",
+   "theory": {
+    "intro": "Bài 67–73 (Chủ đề 13. Ôn tập cuối năm): con ôn lại số tự nhiên, các phép tính với số tự nhiên, phân số và các phép tính với phân số, hình học và đo lường, thống kê và xác suất.",
+    "sections": [
+     {
+      "heading": "1. Ôn tập số tự nhiên (Bài 67)",
+      "content": "Đọc, viết số theo các hàng, các lớp (lớp đơn vị, lớp nghìn, lớp triệu).\nGiá trị của chữ số phụ thuộc vào vị trí (hàng) của nó.\nHai số tự nhiên liên tiếp hơn kém nhau 1; hai số chẵn (lẻ) liên tiếp hơn kém nhau 2.\nSố 0 là số tự nhiên bé nhất; không có số tự nhiên lớn nhất.\nLàm tròn: xét chữ số ở hàng ngay bên phải hàng cần làm tròn: bé hơn 5 thì làm tròn xuống, từ 5 trở lên thì làm tròn lên.",
+      "examples": [
+       "Sách: số gồm 7 triệu, 9 trăm nghìn, 6 nghìn, 4 trăm, 5 chục viết là 7 906 450.",
+       "Sách: dân số Việt Nam ngày 1/4/2019 là 96 208 984 người; làm tròn đến hàng trăm nghìn được 96 200 000."
+      ]
+     },
+     {
+      "heading": "2. Ôn tập phép tính với số tự nhiên (Bài 68)",
+      "content": "Đặt tính và tính cộng, trừ, nhân, chia.\nThứ tự thực hiện: trong ngoặc trước; nhân, chia trước; cộng, trừ sau.\nTính chất: giao hoán, kết hợp của phép cộng và phép nhân; nhân một số với một tổng.\nBài toán tổng – hiệu: số lớn = (tổng + hiệu) : 2; số bé = (tổng − hiệu) : 2.",
+      "examples": [
+       "Sách: hai xe chở 39 000 l nước, xe thứ nhất chở nhiều hơn xe thứ hai 3 000 l. Xe thứ nhất chở (39 000 + 3 000) : 2 = 21 000 (l).",
+       "Sách: 467 × 46 + 467 × 54 = 467 × 100 = 46 700."
+      ]
+     },
+     {
+      "heading": "3. Ôn tập phân số và phép tính với phân số (Bài 69, 70)",
+      "content": "Rút gọn, quy đồng, so sánh phân số.\nCộng, trừ: cùng mẫu số thì cộng (trừ) tử số; khác mẫu số thì quy đồng trước.\nNhân: tử nhân tử, mẫu nhân mẫu. Chia: nhân với phân số đảo ngược.\nTìm phân số của một số: lấy số đó nhân với phân số.",
+      "examples": [
+       "Sách: bác Tư dùng 2/5 khu đất xây nhà, 3/10 trồng cây; phần còn lại là 1 − 2/5 − 3/10 = 3/10 (khu đất).",
+       "Sách: Nam có 400 000 đồng, dùng 3/8 số tiền mua sách vở. Tiền mua sách vở là 400 000 × 3/8 = 150 000 (đồng)."
+      ]
+     },
+     {
+      "heading": "4. Ôn tập hình học và đo lường (Bài 71)",
+      "content": "Góc nhọn, góc vuông, góc tù, góc bẹt; hai đường thẳng vuông góc, song song; hình bình hành, hình thoi.\nĐơn vị khối lượng: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg.\nĐơn vị diện tích: 1 m² = 100 dm²; 1 dm² = 100 cm²; 1 cm² = 100 mm².\nThời gian: 1 giờ = 60 phút; 1 phút = 60 giây; 1 thế kỉ = 100 năm.",
+      "figure": {
+       "type": "shape",
+       "shape": "rhombus",
+       "caption": "Hình thoi"
+      },
+      "examples": [
+       "Sách: 2 tấn 4 tạ = 24 tạ; 4 tạ 5 kg = 405 kg.",
+       "Sách: lớp học dài 8 m, rộng 6 m, lát gạch vuông cạnh 50 cm: cần 480 000 : 2 500 = 192 (viên gạch)."
+      ]
+     },
+     {
+      "heading": "5. Ôn tập thống kê và xác suất (Bài 72, 73)",
+      "content": "Đọc dãy số liệu, biểu đồ cột; tính tổng, trung bình cộng; nêu các sự kiện có thể xảy ra và đếm số lần xuất hiện.",
+      "examples": [
+       "Sách: số người đồng diễn của ba đội là 120, 140, 100 người; trung bình mỗi đội (120 + 140 + 100) : 3 = 120 (người)."
+      ]
+     }
+    ],
+    "memorize": [
+     "Số tự nhiên bé nhất là 0; không có số tự nhiên lớn nhất.",
+     "Thứ tự tính: ngoặc -> nhân, chia -> cộng, trừ.",
+     "Số lớn = (tổng + hiệu) : 2; số bé = (tổng − hiệu) : 2.",
+     "Trung bình cộng = tổng : số các số hạng.",
+     "1 tấn = 10 tạ = 100 yến = 1 000 kg.",
+     "1 m² = 100 dm²; 1 dm² = 100 cm²; 1 cm² = 100 mm².",
+     "1 giờ = 60 phút; 1 phút = 60 giây; 1 thế kỉ = 100 năm.",
+     "Phép tính phân số: cộng trừ cần cùng mẫu; nhân tử với tử, mẫu với mẫu; chia thì nhân đảo ngược."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t9-q1",
+     "q": "Số gồm 7 triệu, 9 trăm nghìn, 6 nghìn, 4 trăm, 5 chục viết là:",
+     "options": [
+      "7 960 450",
+      "7 906 405",
+      "7 906 450",
+      "796 450"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Viết số từ các hàng.\nDấu hiệu nhận biết: có hàng triệu -> số có bảy chữ số; hàng nào không được nhắc tới thì viết 0.\nCách nghĩ: viết lần lượt: triệu, trăm nghìn, chục nghìn, nghìn, trăm, chục, đơn vị.\nTự kiểm tra: hàng chục nghìn và hàng đơn vị không được nhắc tới."
+    },
+    {
+     "id": "t9-q2",
+     "q": "Trong số 903 460, chữ số 9 có giá trị là:",
+     "options": [
+      "900 000",
+      "9",
+      "90 000",
+      "9 000"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Giá trị của chữ số 9.\nDấu hiệu nhận biết: giá trị phụ thuộc vào hàng của chữ số.\nCách nghĩ: đếm từ phải sang trái để biết chữ số 9 ở hàng nào, rồi viết thêm các chữ số 0 tương ứng.\nTự kiểm tra: số có sáu chữ số thì chữ số đầu tiên ở hàng trăm nghìn."
+    },
+    {
+     "id": "t9-q3",
+     "q": "Khẳng định nào SAI?",
+     "options": [
+      "0 là số tự nhiên bé nhất",
+      "Số liền sau của 1 000 000 là 1 000 001",
+      "Dãy số tự nhiên không có số lớn nhất",
+      "9 999 999 là số tự nhiên lớn nhất"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm khẳng định sai về số tự nhiên.\nDấu hiệu nhận biết: nhớ lại đặc điểm của dãy số tự nhiên.\nCách nghĩ: thêm 1 vào bất kì số tự nhiên nào ta được số nào? Có số nào lớn nhất không?\nTự kiểm tra: đọc lại từng câu và tự hỏi \"có đúng với mọi số không?\"."
+    },
+    {
+     "id": "t9-q4",
+     "q": "Dân số Việt Nam ngày 1/4/2019 là 96 208 984 người. Làm tròn số đó đến hàng trăm nghìn ta được:",
+     "options": [
+      "96 300 000",
+      "96 200 000",
+      "96 210 000",
+      "96 209 000"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Làm tròn đến hàng trăm nghìn.\nDấu hiệu nhận biết: xét chữ số hàng chục nghìn (ngay bên phải hàng trăm nghìn).\nCách nghĩ: chữ số hàng chục nghìn của 96 208 984 là mấy? Bé hơn 5 thì giữ nguyên hàng trăm nghìn, từ 5 trở lên thì hàng trăm nghìn thêm 1; các hàng sau thành 0.\nChú ý: làm tròn đến hàng nghìn và hàng chục nghìn cho các kết quả khác."
+    },
+    {
+     "id": "t9-q5",
+     "q": "Từ các thẻ số 0, 1, 2, 3, số chẵn bé nhất có bốn chữ số khác nhau là:",
+     "options": [
+      "1 023",
+      "1 032",
+      "0 123",
+      "1 230"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số chẵn nhỏ nhất có bốn chữ số khác nhau.\nDấu hiệu nhận biết: số có bốn chữ số thì chữ số đầu không được là 0; số chẵn có chữ số tận cùng chẵn.\nCách nghĩ: chọn chữ số hàng nghìn nhỏ nhất khác 0, sau đó xếp các chữ số còn lại sao cho số nhỏ nhất mà tận cùng là chữ số chẵn.\nTự kiểm tra: số con chọn có tận cùng là chữ số chẵn không?"
+    },
+    {
+     "id": "t9-q6",
+     "q": "Tính: 509 × 37 = ?",
+     "options": [
+      "18 733",
+      "5 090",
+      "15 270",
+      "18 833"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhân với số có hai chữ số.\nDấu hiệu nhận biết: có hai tích riêng 509 × 7 và 509 × 3.\nCách nghĩ: viết tích riêng thứ hai lùi sang trái một cột rồi cộng.\nTự kiểm tra: 500 × 37 = 18 500, kết quả phải lớn hơn một chút."
+    },
+    {
+     "id": "t9-q7",
+     "q": "Phép chia 8 962 : 28 có thương và số dư là:",
+     "options": [
+      "320 (dư 2)",
+      "32 (dư 2)",
+      "320 (dư 28)",
+      "321 (dư 2)"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thương và số dư.\nDấu hiệu nhận biết: chia cho số có hai chữ số; số dư bé hơn 28.\nCách nghĩ: lấy 89 chia cho 28 trước, rồi hạ tiếp. Chú ý lượt cuối có thể chia được 0.\nTự kiểm tra: thương × 28 + số dư phải bằng 8 962."
+    },
+    {
+     "id": "t9-q8",
+     "q": "Hai xe chở tất cả 39 000 l nước. Xe thứ nhất chở nhiều hơn xe thứ hai 3 000 l. Xe thứ nhất chở bao nhiêu lít nước?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Xe thứ nhất",
+        "segments": [
+         {
+          "size": 6
+         },
+         {
+          "size": 1,
+          "text": "3 000 l"
+         }
+        ],
+        "total": "? l"
+       },
+       {
+        "label": "Xe thứ hai",
+        "segments": [
+         {
+          "size": 6
+         }
+        ]
+       }
+      ],
+      "caption": "Tổng: 39 000 l"
+     },
+     "options": [
+      "18 000 l",
+      "19 500 l",
+      "21 000 l",
+      "42 000 l"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số lít nước xe thứ nhất chở.\nDấu hiệu nhận biết: biết tổng và hiệu -> bài toán tổng – hiệu; xe thứ nhất là số lớn.\nCách nghĩ: số lớn = (tổng + hiệu) : 2.\nTự kiểm tra: hai xe cộng lại phải bằng 39 000 l."
+    },
+    {
+     "id": "t9-q9",
+     "q": "Một đoàn tàu có 17 toa: 9 toa mỗi toa chở 15 300 kg hàng, 8 toa mỗi toa chở 13 600 kg hàng. Trung bình mỗi toa chở bao nhiêu ki-lô-gam hàng?",
+     "options": [
+      "14 450 kg",
+      "28 900 kg",
+      "246 500 kg",
+      "14 500 kg"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Khối lượng trung bình mỗi toa.\nDấu hiệu nhận biết: tính tổng khối lượng tất cả các toa rồi chia cho số toa.\nCách nghĩ: tổng = 15 300 × 9 + 13 600 × 8; chia tổng cho 17.\nChú ý: không lấy (15 300 + 13 600) : 2 vì số toa hai loại khác nhau."
+    },
+    {
+     "id": "t9-q10",
+     "q": "Giá trị của biểu thức 4 824 − (9 365 − 5 465) : 15 là:",
+     "options": [
+      "260",
+      "4 564",
+      "5 084",
+      "4 664"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Giá trị biểu thức có ngoặc.\nDấu hiệu nhận biết: có ngoặc, có chia và trừ.\nCách nghĩ: tính trong ngoặc trước, rồi chia cho 15, cuối cùng lấy 4 824 trừ đi.\nTự kiểm tra: kết quả phải bé hơn 4 824."
+    },
+    {
+     "id": "t9-q11",
+     "q": "Ô tô đi 100 km tốn 10 l xăng, giá 1 l xăng là 23 400 đồng. Đi 300 km thì tốn bao nhiêu tiền xăng?",
+     "options": [
+      "234 000 đồng",
+      "70 200 đồng",
+      "702 000 đồng",
+      "7 020 000 đồng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tiền xăng cho 300 km.\nDấu hiệu nhận biết: 300 km gấp 3 lần 100 km.\nCách nghĩ: tiền xăng đi 100 km = 23 400 × 10. Đi 300 km thì gấp 3 lần.\nTự kiểm tra: đếm lại số chữ số 0 khi nhân với 10."
+    },
+    {
+     "id": "t9-q12",
+     "q": "Tính bằng cách thuận tiện: 467 × 46 + 467 × 54 = ?",
+     "options": [
+      "46 700",
+      "4 670",
+      "467 000",
+      "21 482"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính nhanh.\nDấu hiệu nhận biết: hai tích có chung thừa số 467.\nCách nghĩ: 467 × (46 + 54). Tổng trong ngoặc là số tròn trăm.\nTự kiểm tra: nhân với 100 thì thêm hai chữ số 0."
+    },
+    {
+     "id": "t9-q13",
+     "q": "Rút gọn phân số 24/28 đến tối giản ta được:",
+     "options": [
+      "6/7",
+      "12/14",
+      "7/6",
+      "4/7"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phân số tối giản bằng 24/28.\nDấu hiệu nhận biết: 24 và 28 cùng chia hết cho 4.\nCách nghĩ: chia cả tử và mẫu cho 4.\nTự kiểm tra: kết quả không rút gọn được nữa."
+    },
+    {
+     "id": "t9-q14",
+     "q": "Rút gọn phân số 18/33 ta được:",
+     "options": [
+      "9/16",
+      "3/11",
+      "6/11",
+      "6/33"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phân số tối giản bằng 18/33.\nDấu hiệu nhận biết: 18 và 33 cùng chia hết cho 3.\nCách nghĩ: chia cả tử và mẫu cho 3.\nTự kiểm tra: nhân ngược lại phải được 18/33."
+    },
+    {
+     "id": "t9-q15",
+     "q": "Tính: 3/5 + 7/25 = ?",
+     "options": [
+      "10/30",
+      "22/25",
+      "10/25",
+      "21/25"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cộng hai phân số khác mẫu số.\nDấu hiệu nhận biết: 25 chia hết cho 5.\nCách nghĩ: đổi 3/5 sang phần hai mươi lăm rồi cộng.\nChú ý: không cộng mẫu số với mẫu số."
+    },
+    {
+     "id": "t9-q16",
+     "q": "Tính: 8/11 − 19/33 = ?",
+     "options": [
+      "11/22",
+      "3/33",
+      "5/11",
+      "5/33"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Trừ hai phân số khác mẫu số.\nDấu hiệu nhận biết: 33 chia hết cho 11.\nCách nghĩ: đổi 8/11 sang phần ba mươi ba rồi trừ 19/33.\nTự kiểm tra: kết quả cộng 19/33 phải bằng 8/11."
+    },
+    {
+     "id": "t9-q17",
+     "q": "Tính: 16/21 × 3/5 = ?",
+     "options": [
+      "16/105",
+      "19/26",
+      "16/35",
+      "80/63"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhân hai phân số.\nDấu hiệu nhận biết: tử nhân tử, mẫu nhân mẫu.\nCách nghĩ: có thể rút gọn 3 và 21 trước khi nhân cho gọn.\nTự kiểm tra: kết quả phải là phân số tối giản."
+    },
+    {
+     "id": "t9-q18",
+     "q": "Tính: 14/41 : 7/9 = ?",
+     "options": [
+      "18/41",
+      "98/369",
+      "2/41",
+      "41/18"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chia hai phân số.\nDấu hiệu nhận biết: nhân với phân số đảo ngược của 7/9.\nCách nghĩ: 14/41 × 9/7. Rút gọn 14 và 7 rồi nhân.\nTự kiểm tra: kết quả nhân 7/9 phải được 14/41."
+    },
+    {
+     "id": "t9-q19",
+     "q": "Nam có 400 000 đồng. Nam dùng 3/8 số tiền mua sách vở, số tiền còn lại góp vào quỹ giúp bạn. Nam góp vào quỹ bao nhiêu tiền?",
+     "options": [
+      "150 000 đồng",
+      "50 000 đồng",
+      "200 000 đồng",
+      "250 000 đồng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số tiền góp quỹ.\nDấu hiệu nhận biết: hai bước: tìm 3/8 của 400 000, rồi tìm phần còn lại.\nCách nghĩ: tiền mua sách vở = 400 000 : 8 × 3. Lấy 400 000 trừ đi.\nTự kiểm tra: tiền góp quỹ ứng với 5/8 số tiền."
+    },
+    {
+     "id": "t9-q20",
+     "q": "Tấm bìa hình chữ nhật có diện tích 7/25 m², chiều rộng 2/5 m. Chiều dài tấm bìa là:",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "labels": [
+       "?",
+       "2/5 m"
+      ],
+      "caption": "Diện tích 7/25 m²"
+     },
+     "options": [
+      "14/125 m",
+      "7/10 m",
+      "10/7 m",
+      "9/30 m"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chiều dài hình chữ nhật.\nDấu hiệu nhận biết: chiều dài = diện tích : chiều rộng.\nCách nghĩ: 7/25 : 2/5 = 7/25 × 5/2, rồi rút gọn.\nTự kiểm tra: chiều dài × chiều rộng phải bằng 7/25."
+    },
+    {
+     "id": "t9-q21",
+     "q": "Đổi: 2 tấn 4 tạ = ... tạ",
+     "options": [
+      "204",
+      "24",
+      "2 400",
+      "6"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đổi tấn và tạ ra tạ.\nDấu hiệu nhận biết: 1 tấn = 10 tạ.\nCách nghĩ: 2 tấn bằng bao nhiêu tạ? Cộng thêm 4 tạ.\nChú ý: không viết ghép 2 và 4 thành \"204\"."
+    },
+    {
+     "id": "t9-q22",
+     "q": "Đổi: 4 tạ 5 kg = ... kg",
+     "options": [
+      "45",
+      "450",
+      "4 005",
+      "405"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đổi tạ và ki-lô-gam ra ki-lô-gam.\nDấu hiệu nhận biết: 1 tạ = 100 kg.\nCách nghĩ: 4 tạ bằng bao nhiêu ki-lô-gam? Cộng thêm 5 kg.\nChú ý: 5 kg chỉ là 5 đơn vị, không phải 5 chục."
+    },
+    {
+     "id": "t9-q23",
+     "q": "Đổi: 3 giờ 25 phút = ... phút",
+     "options": [
+      "205",
+      "325",
+      "185",
+      "55"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đổi giờ, phút ra phút.\nDấu hiệu nhận biết: 1 giờ = 60 phút.\nCách nghĩ: 3 giờ = 60 × 3 phút, cộng thêm 25 phút.\nChú ý: không viết ghép 3 và 25."
+    },
+    {
+     "id": "t9-q24",
+     "q": "Đổi: 15 phút = ... giây",
+     "options": [
+      "150",
+      "75",
+      "900",
+      "1 500"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đổi phút ra giây.\nDấu hiệu nhận biết: 1 phút = 60 giây.\nCách nghĩ: nhân 15 với 60.\nTự kiểm tra: số giây phải lớn hơn số phút rất nhiều."
+    },
+    {
+     "id": "t9-q25",
+     "q": "Đổi: 6 dm² 15 cm² = ... cm²",
+     "options": [
+      "6 015",
+      "75",
+      "6 150",
+      "615"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đổi dm² và cm² ra cm².\nDấu hiệu nhận biết: 1 dm² = 100 cm².\nCách nghĩ: 6 dm² bằng bao nhiêu cm²? Cộng thêm 15 cm².\nChú ý: đơn vị diện tích liền nhau gấp nhau 100 lần, không phải 10 lần."
+    },
+    {
+     "id": "t9-q26",
+     "q": "Nam 10 tuổi, Nam kém mẹ 30 tuổi. Năm 2024, mẹ Nam sinh năm nào và thuộc thế kỉ nào?",
+     "options": [
+      "Năm 1984, thế kỉ XIX",
+      "Năm 1984, thế kỉ XX",
+      "Năm 1994, thế kỉ XX",
+      "Năm 2014, thế kỉ XXI"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Năm sinh và thế kỉ của mẹ.\nDấu hiệu nhận biết: tuổi mẹ = tuổi Nam + 30; năm sinh = 2024 – tuổi mẹ.\nCách nghĩ: tính năm sinh. Các năm từ 1901 đến 2000 thuộc thế kỉ XX.\nTự kiểm tra: năm sinh cộng tuổi mẹ phải được 2024."
+    },
+    {
+     "id": "t9-q27",
+     "q": "Phòng học hình chữ nhật dài 8 m, rộng 6 m. Lát nền bằng gạch hình vuông cạnh 50 cm. Cần bao nhiêu viên gạch? (không tính mạch vữa)",
+     "figure": {
+      "type": "shape",
+      "shape": "rect",
+      "labels": [
+       "8 m",
+       "6 m"
+      ],
+      "caption": "Nền phòng học"
+     },
+     "options": [
+      "48 viên",
+      "96 viên",
+      "192 viên",
+      "1 920 viên"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số viên gạch lát kín nền.\nDấu hiệu nhận biết: số viên gạch = diện tích nền : diện tích một viên (cùng đơn vị).\nCách nghĩ: đổi diện tích nền ra cm²: 8 × 6 m² = ... cm². Diện tích một viên: 50 × 50 cm². Chia hai số.\nMẹo: 1 m dài vừa 2 viên, vậy chiều dài và chiều rộng xếp được mấy viên?"
+    },
+    {
+     "id": "t9-q28",
+     "q": "Hình thoi ABCD có góc A bằng 60°. Góc C của hình thoi bằng:",
+     "figure": {
+      "type": "shape",
+      "shape": "rhombus",
+      "caption": "Hình thoi ABCD"
+     },
+     "options": [
+      "60°",
+      "120°",
+      "90°",
+      "30°"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số đo góc C.\nDấu hiệu nhận biết: A và C là hai góc đối diện của hình thoi.\nCách nghĩ: trong hình thoi, hai góc đối diện có số đo như thế nào với nhau?\nTự kiểm tra: góc B và góc D (hai góc còn lại) cũng bằng nhau."
+    },
+    {
+     "id": "t9-q29",
+     "q": "Đội văn nghệ có 30 bạn, số bạn nam nhiều hơn số bạn nữ 4 bạn. Đội có bao nhiêu bạn nữ?",
+     "figure": {
+      "type": "bar",
+      "rows": [
+       {
+        "label": "Nam",
+        "segments": [
+         {
+          "size": 6
+         },
+         {
+          "size": 2,
+          "text": "4 bạn"
+         }
+        ]
+       },
+       {
+        "label": "Nữ",
+        "segments": [
+         {
+          "size": 6
+         }
+        ],
+        "total": "? bạn"
+       }
+      ],
+      "caption": "Tổng: 30 bạn"
+     },
+     "options": [
+      "13 bạn",
+      "17 bạn",
+      "15 bạn",
+      "26 bạn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số bạn nữ.\nDấu hiệu nhận biết: biết tổng và hiệu; số bạn nữ là số bé.\nCách nghĩ: số bé = (tổng − hiệu) : 2.\nTự kiểm tra: số nữ + 4 = số nam; nam + nữ = 30."
+    },
+    {
+     "id": "t9-q30",
+     "q": "Kho có 31 tấn 5 tạ muối. Đợt một chuyển đi 2/5 số muối, đợt hai chuyển đi 3/7 số muối. Cả hai đợt chuyển đi bao nhiêu tạ muối?",
+     "options": [
+      "126 tạ",
+      "135 tạ",
+      "261 tạ",
+      "54 tạ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số tạ muối hai đợt chuyển đi.\nDấu hiệu nhận biết: đổi 31 tấn 5 tạ ra tạ trước; tìm phân số của một số.\nCách nghĩ: đổi sang tạ, tính 2/5 của số đó và 3/7 của số đó, rồi cộng.\nTự kiểm tra: kết quả phải ít hơn tổng số muối trong kho."
+    },
+    {
+     "id": "t9-q31",
+     "q": "Trong ba ngày, cửa hàng bán được 45 m, 38 m và 52 m vải. Trung bình mỗi ngày bán được bao nhiêu mét vải?",
+     "options": [
+      "135 m",
+      "45 m",
+      "44 m",
+      "46 m"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số mét vải trung bình mỗi ngày.\nDấu hiệu nhận biết: 3 ngày -> chia tổng cho 3.\nCách nghĩ: cộng ba số rồi chia cho 3.\nTự kiểm tra: kết quả nằm giữa 38 và 52."
+    },
+    {
+     "id": "t9-q32",
+     "q": "Thùng có 100 l dầu. Lấy 2/5 số dầu rót đều vào 8 can. Hỏi 3 can như thế có bao nhiêu lít dầu?",
+     "options": [
+      "40 l",
+      "5 l",
+      "24 l",
+      "15 l"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số lít dầu trong 3 can.\nDấu hiệu nhận biết: ba bước: tìm 2/5 của 100 l, chia đều 8 can, rồi tính 3 can.\nCách nghĩ: số dầu lấy ra = 100 × 2/5; mỗi can = số đó : 8; 3 can = mỗi can × 3.\nTự kiểm tra: 3 can phải ít hơn số dầu đã lấy ra."
+    },
+    {
+     "id": "t9-q33",
+     "q": "Bốn ô tô cùng đi một quãng đường: xe đỏ hết 1/5 giờ, xe xanh hết 780 giây, xe đen hết 1/6 giờ, xe trắng hết 11 phút. Xe nào đi lâu nhất?",
+     "options": [
+      "Xe đỏ",
+      "Xe đen",
+      "Xe xanh",
+      "Xe trắng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Xe đi mất nhiều thời gian nhất.\nDấu hiệu nhận biết: thời gian ghi bằng nhiều đơn vị khác nhau -> đổi hết ra phút.\nCách nghĩ: 1/5 giờ = 60 : 5 phút; 1/6 giờ = 60 : 6 phút; 780 giây = 780 : 60 phút. So sánh bốn số phút.\nTự kiểm tra: thời gian lớn nhất ứng với xe đi lâu nhất."
+    }
+   ]
+  }
+ ]
+}

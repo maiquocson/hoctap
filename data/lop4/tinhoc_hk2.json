@@ -1,0 +1,3355 @@
+{
+ "title": "Tin học lớp 4 – Học kỳ 2",
+ "lessons": [
+  {
+   "id": "t1",
+   "title": "Bài 9. Hiệu ứng chuyển trang",
+   "theory": {
+    "intro": "Chủ đề 5 – Ứng dụng tin học. Ở Bài 7, Bài 8 con đã tạo bài trình chiếu và định dạng chữ trên trang chiếu. Bài 9 giúp con làm cho các trang chiếu xuất hiện sinh động, hấp dẫn hơn khi trình chiếu bằng hiệu ứng chuyển trang trong phần mềm PowerPoint.",
+    "sections": [
+     {
+      "heading": "1. Hiệu ứng chuyển trang là gì?",
+      "content": "Khi thầy cô trình chiếu, mỗi lần chuyển sang trang mới, trang chiếu có thể hiện ra bằng nhiều cách: mờ dần hiện lên, trượt vào từ một bên, mở ra như tấm rèm...\nCách trang chiếu xuất hiện khi chuyển từ trang trước sang trang sau gọi là hiệu ứng chuyển trang.\nPhần mềm trình chiếu PowerPoint có hai loại hiệu ứng: hiệu ứng chuyển trang (cho cả trang chiếu) và hiệu ứng hoạt hình (cho từng đối tượng như chữ, hình ảnh trên trang).\nHiệu ứng chuyển trang giúp bài trình chiếu sinh động và hấp dẫn hơn, thu hút người xem.",
+      "examples": [
+       "Trang 1 đang hiện, bấm chuyển trang: trang 2 trượt vào từ bên phải – đó là một hiệu ứng chuyển trang.",
+       "Chữ tiêu đề bay vào từng chữ một là hiệu ứng hoạt hình, không phải hiệu ứng chuyển trang."
+      ]
+     },
+     {
+      "heading": "2. Dải lệnh Transitions",
+      "content": "Các nút lệnh tạo hiệu ứng chuyển trang nằm trên dải lệnh Transitions.\n- Nhóm Transition to This Slide: chứa danh sách các kiểu hiệu ứng (ví dụ Fade, Push, Wipe, Split...). Nháy vào mũi tên ở góc nhóm để xem thêm nhiều hiệu ứng.\n- Nút Preview: xem trước hiệu ứng vừa chọn.\n- Nút Effect Options: tuỳ chỉnh hiệu ứng, ví dụ chọn hướng trang chiếu xuất hiện (từ trái, từ phải, từ trên xuống...), tuỳ loại hiệu ứng.\n- Nút Apply To All: áp dụng hiệu ứng đang chọn cho tất cả các trang chiếu.\nChú ý: dải lệnh Animations dùng cho hiệu ứng hoạt hình của đối tượng, còn Design dùng để chọn mẫu thiết kế.",
+      "examples": [
+       "Muốn trang chiếu trượt vào từ bên trái: chọn hiệu ứng Push, rồi nháy Effect Options và chọn hướng From Left."
+      ]
+     },
+     {
+      "heading": "3. Các bước tạo hiệu ứng chuyển trang",
+      "content": "Bước 1: Ở khung bên trái, nháy chuột chọn trang chiếu cần tạo hiệu ứng.\nBước 2: Chọn dải lệnh Transitions.\nBước 3: Trong nhóm Transition to This Slide, nháy chọn một hiệu ứng. Phần mềm sẽ cho con xem thử ngay hiệu ứng đó.\nBước 4 (nếu muốn): nháy Effect Options để chọn hướng xuất hiện; nháy Apply To All nếu muốn mọi trang dùng chung hiệu ứng này.\nMỗi trang chiếu chỉ có một kiểu hiệu ứng chuyển trang. Nếu chọn hiệu ứng khác, hiệu ứng mới sẽ thay cho hiệu ứng cũ. Nhưng một bài trình chiếu có thể có nhiều hiệu ứng khác nhau (mỗi trang một kiểu).\nMuốn bỏ hiệu ứng của một trang: chọn trang đó rồi chọn None.",
+      "examples": [
+       "Bài “Hồ Hoàn Kiếm” có 4 trang: trang 1 dùng Fade, trang 2 dùng Push, trang 3 dùng Wipe, trang 4 dùng Split – bài có 4 hiệu ứng khác nhau, mỗi trang một hiệu ứng."
+      ]
+     },
+     {
+      "heading": "4. Trình chiếu và lưu bài",
+      "content": "Muốn xem hiệu ứng khi trình chiếu: nhấn phím F5 để trình chiếu từ trang đầu tiên. Nhấn phím mũi tên hoặc nháy chuột để chuyển trang, nhấn Esc để thoát trình chiếu.\nSau khi tạo hiệu ứng, nhớ lưu lại: chọn File rồi Save (hoặc nhấn Ctrl + S).\nTrong bài luyện tập, sách yêu cầu tạo 4 trang chiếu giới thiệu Hồ Hoàn Kiếm, tạo hiệu ứng chuyển trang rồi lưu tệp với tên “Ho Hoan Kiem” vào thư mục mang tên của em (đã tạo ở Bài 5). Phần vận dụng: mở lại tệp “The thao” (làm ở Bài 8), chọn hiệu ứng chuyển trang rồi lưu lại.",
+      "examples": [
+       "Đang trình chiếu mà muốn quay về màn hình soạn thảo: nhấn phím Esc."
+      ]
+     },
+     {
+      "heading": "5. Dùng hiệu ứng sao cho đẹp",
+      "content": "Hiệu ứng giúp bài trình chiếu hấp dẫn, nhưng không nên dùng quá nhiều kiểu lạ mắt làm người xem rối mắt, mất tập trung vào nội dung.\nNên chọn hiệu ứng nhẹ nhàng, phù hợp với nội dung; có thể dùng chung một hiệu ứng cho cả bài bằng Apply To All.",
+      "examples": [
+       "Bài giới thiệu cảnh đẹp quê hương: dùng hiệu ứng Fade nhẹ nhàng cho cả bài sẽ đẹp và dễ theo dõi."
+      ]
+     }
+    ],
+    "memorize": [
+     "Hiệu ứng chuyển trang là cách trang chiếu xuất hiện khi chuyển từ trang trước sang trang sau.",
+     "Các nút lệnh hiệu ứng chuyển trang nằm trên dải lệnh Transitions (nhóm Transition to This Slide).",
+     "Các bước: chọn trang chiếu → Transitions → chọn hiệu ứng.",
+     "Mỗi trang chiếu chỉ có một kiểu hiệu ứng chuyển trang; cả bài có thể có nhiều hiệu ứng khác nhau.",
+     "Effect Options: chọn hướng xuất hiện; Apply To All: áp dụng cho tất cả trang; Preview: xem trước.",
+     "F5: trình chiếu từ đầu; Esc: thoát trình chiếu; Ctrl + S: lưu bài."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t1-q1",
+     "q": "Cách trang chiếu xuất hiện khi chuyển từ trang trước sang trang sau gọi là gì?",
+     "options": [
+      "Hiệu ứng hoạt hình",
+      "Mẫu thiết kế",
+      "Hiệu ứng chuyển trang",
+      "Phông chữ"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên gọi của cách một trang chiếu hiện ra khi đổi trang.\nDấu hiệu nhận biết: đề nói tới cả trang chiếu và lúc chuyển từ trang này sang trang khác.\nCách nghĩ: hiệu ứng dành cho từng chữ, từng hình trên trang có tên khác. Còn hiệu ứng cho cả trang lúc đổi trang tên là gì?"
+    },
+    {
+     "id": "t1-q2",
+     "q": "Các nút lệnh của hiệu ứng chuyển trang nằm trên dải lệnh nào?",
+     "options": [
+      "Transitions",
+      "Design",
+      "Animations",
+      "Home"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Dải lệnh chứa các hiệu ứng chuyển trang.\nDấu hiệu nhận biết: tên dải lệnh tiếng Anh có nghĩa là “sự chuyển tiếp”.\nTự kiểm tra: Design dùng chọn mẫu thiết kế, Home chứa lệnh định dạng chữ – không phải nơi chọn hiệu ứng chuyển trang."
+    },
+    {
+     "id": "t1-q3",
+     "q": "Bước đầu tiên khi tạo hiệu ứng chuyển trang cho một trang chiếu là gì?",
+     "options": [
+      "Nhấn phím F5",
+      "Chọn File rồi Save",
+      "Tắt phần mềm trình chiếu",
+      "Chọn trang chiếu cần tạo hiệu ứng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Việc phải làm trước tiên.\nCách nghĩ: phần mềm cần biết con muốn tạo hiệu ứng cho trang nào. Vậy trước khi chọn hiệu ứng, con phải làm gì ở khung bên trái?\nTự kiểm tra: F5 dùng để trình chiếu, Save dùng để lưu – đều không phải việc làm đầu tiên."
+    },
+    {
+     "id": "t1-q4",
+     "q": "Thứ tự đúng các bước tạo hiệu ứng chuyển trang là:",
+     "options": [
+      "Chọn hiệu ứng → chọn trang chiếu → chọn dải lệnh Transitions",
+      "Chọn trang chiếu → chọn dải lệnh Transitions → chọn hiệu ứng",
+      "Chọn dải lệnh Design → chọn hiệu ứng → nhấn Esc",
+      "Nhấn F5 → chọn trang chiếu → chọn hiệu ứng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Sắp xếp đúng các bước.\nCách nghĩ: phần mềm có biết con muốn tạo hiệu ứng cho trang nào nếu con chưa chọn trang không? Hiệu ứng nằm trong dải lệnh nào – chưa mở dải lệnh đó thì có bấm được hiệu ứng không?\nTự kiểm tra: dải lệnh Design không chứa hiệu ứng chuyển trang."
+    },
+    {
+     "id": "t1-q5",
+     "q": "Phát biểu nào sau đây là đúng?",
+     "options": [
+      "Mỗi trang chiếu có thể có cùng lúc nhiều hiệu ứng chuyển trang",
+      "Mỗi trang chiếu chỉ có một kiểu hiệu ứng chuyển trang",
+      "Một bài trình chiếu chỉ được dùng một hiệu ứng chuyển trang",
+      "Hiệu ứng chuyển trang làm bài trình chiếu kém hấp dẫn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm câu đúng về hiệu ứng chuyển trang.\nCách nghĩ: con thử chọn hiệu ứng Fade cho trang 2, rồi chọn tiếp Push cho trang 2. Hiệu ứng Fade còn không, hay bị thay bằng Push?\nTự kiểm tra: mỗi trang một hiệu ứng thì cả bài có thể có nhiều hiệu ứng khác nhau."
+    },
+    {
+     "id": "t1-q6",
+     "q": "Bài trình chiếu “Hồ Hoàn Kiếm” có 4 trang. Trang 1 dùng Fade, trang 2 dùng Push, trang 3 dùng Wipe, trang 4 dùng Split. Điều này có được không?",
+     "options": [
+      "Không được, cả bài chỉ được dùng một hiệu ứng",
+      "Không được, chỉ trang đầu tiên mới có hiệu ứng",
+      "Được, nhưng phải dùng dải lệnh Design",
+      "Được, vì mỗi trang có thể chọn một hiệu ứng khác nhau"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Một bài có thể dùng nhiều hiệu ứng khác nhau cho các trang không.\nCách nghĩ: quy tắc là “mỗi trang chiếu một kiểu hiệu ứng”. Ở đây mỗi trang có mấy hiệu ứng? Có trang nào bị hai hiệu ứng không?\nTự kiểm tra: nhớ lại hiệu ứng chuyển trang nằm ở dải lệnh nào."
+    },
+    {
+     "id": "t1-q7",
+     "q": "Trang 3 đang có hiệu ứng Fade. Em chọn tiếp hiệu ứng Push cho trang 3. Khi trình chiếu, trang 3 xuất hiện thế nào?",
+     "options": [
+      "Theo hiệu ứng Push",
+      "Theo hiệu ứng Fade",
+      "Theo cả Fade và Push cùng lúc",
+      "Không có hiệu ứng nào"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Trang 3 còn giữ hiệu ứng nào.\nDấu hiệu nhận biết: mỗi trang chiếu chỉ có một kiểu hiệu ứng chuyển trang.\nCách nghĩ: khi con chọn hiệu ứng mới cho một trang đã có hiệu ứng, hiệu ứng mới sẽ thêm vào hay thay thế hiệu ứng cũ?"
+    },
+    {
+     "id": "t1-q8",
+     "q": "Hiệu ứng chuyển trang có tác dụng gì?",
+     "options": [
+      "Giúp chữ trên trang chiếu to hơn",
+      "Giúp lưu bài trình chiếu nhanh hơn",
+      "Giúp bài trình chiếu sinh động và hấp dẫn hơn",
+      "Giúp thêm hình ảnh vào trang chiếu"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lợi ích của hiệu ứng chuyển trang.\nCách nghĩ: nhớ lại phần Khởi động: khi thầy cô trình chiếu, các trang xuất hiện rất ấn tượng. Điều đó làm người xem cảm thấy thế nào?\nTự kiểm tra: làm chữ to hơn là việc định dạng chữ ở Bài 8."
+    },
+    {
+     "id": "t1-q9",
+     "q": "Nút lệnh Effect Options trên dải lệnh Transitions dùng để làm gì?",
+     "options": [
+      "Lưu bài trình chiếu",
+      "Thêm một trang chiếu mới",
+      "Đổi màu chữ trên trang chiếu",
+      "Tuỳ chỉnh hiệu ứng, ví dụ chọn hướng trang chiếu xuất hiện"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chức năng của nút Effect Options.\nDấu hiệu nhận biết: “Effect” là hiệu ứng, “Options” là các lựa chọn.\nCách nghĩ: sau khi đã chọn một hiệu ứng, con còn muốn chọn thêm gì cho hiệu ứng đó? (Ví dụ: trượt vào từ bên trái hay bên phải?)"
+    },
+    {
+     "id": "t1-q10",
+     "q": "Em muốn trang chiếu trượt vào từ bên trái thay vì từ bên phải. Em dùng nút lệnh nào sau khi đã chọn hiệu ứng?",
+     "options": [
+      "Apply To All",
+      "Effect Options",
+      "Preview",
+      "New Slide"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nút nào cho đổi hướng xuất hiện của hiệu ứng.\nCách nghĩ: hướng xuất hiện là một “tuỳ chọn” của hiệu ứng. Nút nào có nghĩa là các lựa chọn cho hiệu ứng?\nTự kiểm tra: New Slide dùng để thêm trang mới, không liên quan đến hiệu ứng."
+    },
+    {
+     "id": "t1-q11",
+     "q": "Nút Apply To All trên dải lệnh Transitions dùng để làm gì?",
+     "options": [
+      "Áp dụng hiệu ứng đang chọn cho tất cả các trang chiếu",
+      "Xoá tất cả các trang chiếu",
+      "Lưu tất cả các tệp",
+      "Xem trước hiệu ứng của một trang"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Ý nghĩa nút Apply To All.\nCách nghĩ: nhớ lại lúc muốn 10 trang dùng chung một hiệu ứng mà không phải chọn lại từng trang. Nút này giúp con làm gì với hiệu ứng đang chọn?\nTự kiểm tra: nút này nằm trên dải Transitions nên chỉ làm việc với hiệu ứng, không xoá hay lưu tệp."
+    },
+    {
+     "id": "t1-q12",
+     "q": "Em muốn tất cả 10 trang chiếu dùng chung hiệu ứng Fade nhanh nhất. Em làm thế nào?",
+     "options": [
+      "Chọn lần lượt từng trang rồi chọn Fade cho từng trang",
+      "Nhấn phím F5 mười lần",
+      "Chọn Fade cho một trang rồi nháy Apply To All",
+      "Chọn dải lệnh Design rồi chọn Fade"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách nhanh nhất để mọi trang có cùng hiệu ứng.\nCách nghĩ: chọn từng trang cũng làm được nhưng mất công. Có nút nào áp dụng một lần cho tất cả không?\nTự kiểm tra: F5 dùng để trình chiếu, không tạo hiệu ứng."
+    },
+    {
+     "id": "t1-q13",
+     "q": "Nút Preview trên dải lệnh Transitions dùng để:",
+     "options": [
+      "Xoá hiệu ứng chuyển trang",
+      "In bài trình chiếu",
+      "Xem trước hiệu ứng chuyển trang",
+      "Chèn âm nhạc vào trang chiếu"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chức năng nút Preview.\nCách nghĩ: sau khi chọn hiệu ứng, con muốn nhìn hiệu ứng đó chạy thử thế nào mà không cần trình chiếu cả bài. Nút Preview giúp làm việc gì?\nTự kiểm tra: nút này không làm thay đổi gì trên trang chiếu."
+    },
+    {
+     "id": "t1-q14",
+     "q": "Để xem hết các kiểu hiệu ứng chuyển trang trong nhóm Transition to This Slide, em làm thế nào?",
+     "options": [
+      "Nháy vào mũi tên ở góc dưới bên phải danh sách hiệu ứng",
+      "Nhấn phím Esc",
+      "Chọn File rồi Save",
+      "Nháy vào dải lệnh Home"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách mở rộng danh sách hiệu ứng.\nCách nghĩ: danh sách hiệu ứng trên dải lệnh chỉ hiện được vài ô. Ở góc danh sách thường có một nút nhỏ hình mũi tên để mở rộng ra.\nTự kiểm tra: Esc dùng để thoát, không mở thêm gì."
+    },
+    {
+     "id": "t1-q15",
+     "q": "Phím nào dùng để trình chiếu bài từ trang đầu tiên để xem các hiệu ứng?",
+     "options": [
+      "F1",
+      "Esc",
+      "Delete",
+      "F5"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím bắt đầu trình chiếu.\nCách nghĩ: nhớ lại Bài 7: muốn trình chiếu từ trang đầu tiên con nhấn một phím chức năng ở hàng trên cùng bàn phím.\nTự kiểm tra: Esc là phím thoát trình chiếu; Delete là phím xoá."
+    },
+    {
+     "id": "t1-q16",
+     "q": "Đang trình chiếu, em muốn thoát về màn hình soạn thảo. Em nhấn phím nào?",
+     "options": [
+      "F5",
+      "Esc",
+      "Enter",
+      "Shift"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Phím thoát khỏi chế độ trình chiếu.\nCách nghĩ: phím này nằm ở góc trên bên trái bàn phím, thường dùng để thoát khỏi việc đang làm.\nTự kiểm tra: Enter khi đang trình chiếu sẽ chuyển sang trang tiếp theo."
+    },
+    {
+     "id": "t1-q17",
+     "q": "Sau khi tạo hiệu ứng chuyển trang, em lưu bài trình chiếu bằng cách nào?",
+     "options": [
+      "Nhấn phím F5",
+      "Chọn File rồi Save (hoặc nhấn Ctrl + S)",
+      "Nhấn phím Backspace",
+      "Chọn dải lệnh Transitions rồi Preview"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách lưu bài.\nCách nghĩ: lưu bài trình chiếu giống như con đã làm ở Bài 7. Khi đó con dùng bảng chọn nào, tổ hợp phím nào?\nTự kiểm tra: Preview chỉ xem trước hiệu ứng, không lưu."
+    },
+    {
+     "id": "t1-q18",
+     "q": "Hiệu ứng làm từng dòng chữ, từng hình ảnh trên trang chiếu bay vào gọi là gì?",
+     "options": [
+      "Hiệu ứng chuyển trang",
+      "Mẫu thiết kế",
+      "Bố cục trang chiếu",
+      "Hiệu ứng hoạt hình"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên hiệu ứng áp dụng cho từng đối tượng trên trang.\nDấu hiệu nhận biết: hiệu ứng ở đây không dành cho cả trang, mà cho từng dòng chữ, từng hình.\nCách nghĩ: PowerPoint có hai loại hiệu ứng. Loại cho cả trang khi đổi trang là hiệu ứng chuyển trang. Vậy loại còn lại là gì?"
+    },
+    {
+     "id": "t1-q19",
+     "q": "Dải lệnh Animations dùng để làm gì?",
+     "options": [
+      "Tạo hiệu ứng hoạt hình cho chữ, hình ảnh trên trang chiếu",
+      "Tạo hiệu ứng chuyển trang",
+      "Lưu bài trình chiếu",
+      "Chọn phông chữ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Công dụng của dải lệnh Animations.\nCách nghĩ: PowerPoint có hai loại hiệu ứng: loại cho cả trang lúc đổi trang nằm ở dải Transitions. Vậy dải Animations dành cho loại hiệu ứng nào?\nTự kiểm tra: nhớ lại lúc làm cho từng dòng chữ bay vào trang, con đã mở dải lệnh nào."
+    },
+    {
+     "id": "t1-q20",
+     "q": "Câu hỏi Khởi động: “Khi thầy cô trình chiếu, các trang chiếu xuất hiện ấn tượng và hấp dẫn. Làm thế nào để có được điều đó?” Câu trả lời phù hợp là:",
+     "options": [
+      "Dùng phần mềm luyện gõ bàn phím",
+      "Phóng to màn hình máy tính",
+      "Dùng hiệu ứng chuyển trang và hiệu ứng hoạt hình của phần mềm trình chiếu",
+      "Gõ thật nhiều chữ lên trang chiếu"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Vì sao các trang chiếu hiện ra hấp dẫn.\nCách nghĩ: phần mềm trình chiếu có công cụ gì làm trang chiếu và các đối tượng xuất hiện có chuyển động?\nTự kiểm tra: gõ thật nhiều chữ làm trang chiếu rối, không làm hấp dẫn hơn."
+    },
+    {
+     "id": "t1-q21",
+     "q": "Muốn tạo hiệu ứng chuyển trang cho trang chiếu số 3, em nháy chọn trang số 3 ở đâu?",
+     "options": [
+      "Ở thanh công việc của Windows",
+      "Ở bảng chọn File",
+      "Ở dải lệnh Animations",
+      "Ở khung bên trái chứa danh sách các trang chiếu"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nơi chọn trang chiếu.\nCách nghĩ: trong cửa sổ PowerPoint, các trang chiếu được xếp thành danh sách hình thu nhỏ. Danh sách ấy nằm ở phía nào của cửa sổ?\nTự kiểm tra: thanh công việc là của Windows, không chứa trang chiếu."
+    },
+    {
+     "id": "t1-q22",
+     "q": "Muốn bỏ hiệu ứng chuyển trang của một trang chiếu, em chọn trang đó rồi chọn hiệu ứng nào trong dải Transitions?",
+     "options": [
+      "Fade",
+      "None",
+      "Push",
+      "Wipe"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lựa chọn nào có nghĩa là “không dùng hiệu ứng”.\nCách nghĩ: trong danh sách hiệu ứng có một ô dành cho trường hợp không muốn trang chuyển động. Ô ấy thường đứng đầu danh sách.\nTự kiểm tra: chọn xong, bấm Preview – nếu đúng thì trang hiện ra ngay, không có chuyển động."
+    },
+    {
+     "id": "t1-q23",
+     "q": "Theo sách, em lưu tệp trình chiếu giới thiệu Hồ Hoàn Kiếm với tên nào?",
+     "options": [
+      "Ho Hoan Kiem",
+      "The thao",
+      "Bai1",
+      "ChuCa"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên tệp của bài luyện tập về Hồ Hoàn Kiếm.\nCách nghĩ: tên tệp thường đặt giống nội dung bài, viết không dấu để dễ đọc trên mọi máy.\nTự kiểm tra: “The thao” là tệp của Bài 8, nói về thể thao."
+    },
+    {
+     "id": "t1-q24",
+     "q": "Phần Vận dụng của Bài 9 yêu cầu em mở lại tệp nào đã làm ở Bài 8 để thêm hiệu ứng chuyển trang?",
+     "options": [
+      "Ho Hoan Kiem",
+      "Robot",
+      "The thao",
+      "Bai3"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tệp trình chiếu đã lưu ở Bài 8.\nCách nghĩ: ở Bài 8 con làm bài trình chiếu về một chủ đề vận động, chơi môn bóng, môn bơi...\nTự kiểm tra: “Robot” là tệp Scratch, không phải bài trình chiếu."
+    },
+    {
+     "id": "t1-q25",
+     "q": "Bạn Hà dùng 10 kiểu hiệu ứng lạ mắt cho 10 trang, làm người xem rối mắt. Em khuyên Hà điều gì?",
+     "options": [
+      "Không bao giờ được dùng hiệu ứng chuyển trang",
+      "Dùng thêm thật nhiều hiệu ứng hoạt hình",
+      "Chọn hiệu ứng nhẹ nhàng, phù hợp nội dung, không dùng quá nhiều kiểu",
+      "Xoá bớt chữ trên các trang chiếu"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lời khuyên dùng hiệu ứng hợp lí.\nCách nghĩ: hiệu ứng giúp bài hấp dẫn, nhưng nếu quá nhiều thì người xem chú ý hiệu ứng hay chú ý nội dung?\nTự kiểm tra: “không bao giờ dùng” thì bài trình chiếu mất đi sự sinh động – quá cực đoan."
+    },
+    {
+     "id": "t1-q26",
+     "q": "Phát biểu nào SAI về hiệu ứng chuyển trang?",
+     "options": [
+      "Một trang chiếu có thể dùng cùng lúc nhiều hiệu ứng chuyển trang",
+      "Có thể áp dụng một hiệu ứng cho tất cả các trang chiếu",
+      "Có thể thay đổi hiệu ứng chuyển trang bất cứ lúc nào",
+      "Hiệu ứng chuyển trang làm bài trình chiếu sinh động hơn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm câu SAI.\nCách nghĩ: nhớ quy tắc về số hiệu ứng chuyển trang trên mỗi trang chiếu. Câu nào nói ngược với quy tắc đó?\nTự kiểm tra: nút Apply To All cho thấy có thể áp dụng một hiệu ứng cho mọi trang."
+    },
+    {
+     "id": "t1-q27",
+     "q": "Khi vừa nháy chọn một hiệu ứng trong nhóm Transition to This Slide, điều gì xảy ra?",
+     "options": [
+      "Phần mềm tự động lưu tệp",
+      "Bài trình chiếu bắt đầu trình chiếu từ đầu",
+      "Trang chiếu bị xoá",
+      "Phần mềm cho xem thử ngay hiệu ứng đó trên trang chiếu đang chọn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Phản ứng của phần mềm khi chọn hiệu ứng.\nCách nghĩ: con nhớ lúc thực hành: vừa bấm vào một hiệu ứng, trang chiếu ở giữa màn hình làm gì?\nTự kiểm tra: muốn trình chiếu cả bài phải nhấn F5, không tự bắt đầu."
+    },
+    {
+     "id": "t1-q28",
+     "q": "Em đã chọn hiệu ứng nhưng quên chọn trang chiếu trước. Hiệu ứng sẽ được áp dụng cho trang nào?",
+     "options": [
+      "Tất cả các trang chiếu",
+      "Trang chiếu đang được chọn lúc đó",
+      "Trang chiếu cuối cùng",
+      "Không trang nào cả"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hiệu ứng rơi vào trang nào khi không chọn lại trang.\nCách nghĩ: lúc nào trong PowerPoint cũng có một trang đang được chọn (đang hiện ở giữa màn hình). Hiệu ứng gắn vào trang nào?\nTự kiểm tra: muốn áp dụng cho tất cả phải bấm thêm Apply To All."
+    },
+    {
+     "id": "t1-q29",
+     "q": "Vì sao em nên trình chiếu thử (nhấn F5) sau khi tạo hiệu ứng chuyển trang?",
+     "options": [
+      "Để lưu bài trình chiếu",
+      "Để kiểm tra các hiệu ứng có hiện ra như mong muốn không",
+      "Để xoá các hiệu ứng",
+      "Để đổi tên tệp"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Mục đích của việc trình chiếu thử.\nCách nghĩ: hiệu ứng chỉ chạy đầy đủ khi trình chiếu. Con muốn biết điều gì trước khi trình bày cho cả lớp xem?\nTự kiểm tra: F5 không lưu và không đổi tên tệp."
+    },
+    {
+     "id": "t1-q30",
+     "q": "Hiệu ứng Push làm trang chiếu mới “đẩy” trang cũ ra khỏi màn hình. Em muốn trang mới đẩy từ dưới lên. Em làm thế nào?",
+     "options": [
+      "Chọn hiệu ứng Push rồi nháy Apply To All",
+      "Chọn dải lệnh Animations rồi chọn Push",
+      "Nhấn phím mũi tên lên khi trình chiếu",
+      "Chọn hiệu ứng Push rồi chọn hướng từ dưới lên trong Effect Options"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách đổi hướng của hiệu ứng Push.\nCách nghĩ: đổi hướng là tuỳ chỉnh hiệu ứng. Nút nào trên dải Transitions chứa các lựa chọn hướng?\nTự kiểm tra: Apply To All chỉ áp dụng cho mọi trang, không đổi hướng."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Bài 10. Phần mềm soạn thảo văn bản",
+   "theory": {
+    "intro": "Phần mềm trình chiếu phù hợp với nội dung ngắn gọn trên trang chiếu. Còn khi cần viết nội dung chi tiết như một bài văn, một lá thư, con dùng phần mềm soạn thảo văn bản (ví dụ Microsoft Word). Bài 10 giúp con làm quen với phần mềm này: gõ chữ, xoá chữ gõ sai, lưu và đóng văn bản.",
+    "sections": [
+     {
+      "heading": "1. Phần mềm soạn thảo văn bản dùng để làm gì?",
+      "content": "Phần mềm soạn thảo văn bản giúp em:\n- Gõ và chỉnh sửa văn bản.\n- Định dạng văn bản (đổi phông chữ, cỡ chữ, màu chữ...).\n- Lưu văn bản để lần sau mở ra dùng tiếp.\nPhần mềm soạn thảo hay dùng là Microsoft Word. Biểu tượng của Word có chữ W màu xanh dương (khác với PowerPoint có chữ P màu cam).\nPhần mềm soạn thảo không dùng để khám phá thế giới tự nhiên hay chơi trò chơi.",
+      "examples": [
+       "Viết một lá thư thăm ông bà, một bài văn tả con vật → dùng phần mềm soạn thảo văn bản.",
+       "Làm vài trang giới thiệu ngắn gọn để chiếu cho cả lớp xem → dùng phần mềm trình chiếu."
+      ]
+     },
+     {
+      "heading": "2. Khởi động phần mềm và gõ văn bản",
+      "content": "Bước 1: Nháy đúp chuột vào biểu tượng Word trên màn hình nền để khởi động phần mềm.\nBước 2: Nháy chuột vào vùng soạn thảo (phần trang giấy trắng). Con thấy một vạch đứng nhấp nháy – đó là con trỏ soạn thảo, cho biết chữ gõ vào sẽ xuất hiện ở đâu.\nBước 3: Gõ văn bản. Chữ xuất hiện tại vị trí con trỏ soạn thảo.\n- Hết một dòng, chữ tự xuống dòng mới, con không cần nhấn Enter.\n- Nhấn Enter khi muốn kết thúc một đoạn hoặc một dòng thơ để xuống dòng mới.\n- Giữa các từ gõ một dấu cách (phím Space).",
+      "examples": [
+       "Gõ bài thơ: hết mỗi dòng thơ con nhấn Enter để sang dòng mới; hết một khổ thơ có thể nhấn Enter thêm một lần để tạo dòng trống."
+      ]
+     },
+     {
+      "heading": "3. Sửa lỗi gõ sai: phím Delete và Backspace",
+      "content": "Khi gõ sai, con di chuyển con trỏ soạn thảo đến chỗ sai (nháy chuột vào đó hoặc dùng các phím mũi tên), xoá chữ sai rồi gõ lại.\n- Phím Delete: xoá kí tự ở bên phải con trỏ soạn thảo.\n- Phím Backspace: xoá kí tự ở bên trái con trỏ soạn thảo.\n- Muốn xoá nhiều chữ cùng lúc: chọn (bôi đen) phần văn bản đó rồi nhấn Delete hoặc Backspace.\nChú ý: các phím mũi tên chỉ di chuyển con trỏ, không xoá chữ.",
+      "examples": [
+       "Gõ nhầm “hoa hồnng”: đặt con trỏ ngay sau chữ n thừa rồi nhấn Backspace một lần; hoặc đặt con trỏ ngay trước chữ n thừa rồi nhấn Delete.",
+       "Muốn xoá cả câu: kéo chuột bôi đen câu đó rồi nhấn Delete."
+      ]
+     },
+     {
+      "heading": "4. Lưu văn bản và thoát phần mềm",
+      "content": "Lưu văn bản: chọn File rồi chọn Save (hoặc nhấn Ctrl + S). Lần lưu đầu tiên, cửa sổ Save As hiện ra: chọn thư mục mang tên của em, gõ tên tệp (ví dụ “Bai1”) rồi nháy Save – giống như cách lưu bài trình chiếu.\nThoát phần mềm: nháy nút X ở góc trên bên phải cửa sổ.\nTrong bài luyện tập, sách yêu cầu gõ một bài thơ bốn khổ của nhà thơ Trần Đăng Khoa và lưu với tên “Bai1”. Phần vận dụng: gõ một đoạn văn tả người, cây cối hoặc con vật em yêu thích (sách có đoạn văn mẫu tả chú chó Tanie) rồi lưu với tên phù hợp.",
+      "examples": [
+       "Gõ xong đoạn văn tả con mèo: File → Save → chọn thư mục tên em → gõ tên “Con meo” → Save."
+      ]
+     }
+    ],
+    "memorize": [
+     "Phần mềm soạn thảo văn bản dùng để gõ, chỉnh sửa, định dạng và lưu văn bản.",
+     "Con trỏ soạn thảo là vạch đứng nhấp nháy, cho biết chữ gõ vào sẽ hiện ở đâu.",
+     "Delete xoá kí tự bên phải con trỏ; Backspace xoá kí tự bên trái con trỏ.",
+     "Chọn (bôi đen) văn bản rồi nhấn Delete hoặc Backspace để xoá cả phần đã chọn.",
+     "Nhấn Enter để xuống dòng, sang đoạn mới.",
+     "Lưu: File → Save (Ctrl + S); thoát: nháy nút X."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t2-q1",
+     "q": "Em muốn viết một bài văn dài tả con vật em yêu thích. Phần mềm nào phù hợp nhất?",
+     "options": [
+      "Phần mềm trình chiếu",
+      "Phần mềm luyện gõ bàn phím",
+      "Phần mềm soạn thảo văn bản",
+      "Phần mềm vẽ Paint"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phần mềm hợp với nội dung dài, chi tiết.\nCách nghĩ: phần mềm trình chiếu hợp với nội dung ngắn gọn trên từng trang chiếu. Một bài văn dài, một lá thư thì hợp với phần mềm nào?\nTự kiểm tra: Paint dùng để vẽ tranh."
+    },
+    {
+     "id": "t2-q2",
+     "q": "Phần mềm trình chiếu phù hợp với loại nội dung nào?",
+     "options": [
+      "Nội dung ngắn gọn, súc tích trên từng trang chiếu",
+      "Một lá thư dài gửi ông bà",
+      "Một bài văn nhiều đoạn",
+      "Một câu chuyện dài nhiều trang"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Kiểu nội dung hợp với phần mềm trình chiếu.\nCách nghĩ: trang chiếu được chiếu lên cho cả lớp xem, chữ phải to và ít. Vậy nội dung nên dài hay ngắn?\nTự kiểm tra: thư, bài văn dài hợp với phần mềm soạn thảo."
+    },
+    {
+     "id": "t2-q3",
+     "q": "Việc nào KHÔNG làm được bằng phần mềm soạn thảo văn bản?",
+     "options": [
+      "Gõ và chỉnh sửa văn bản",
+      "Định dạng văn bản",
+      "Lưu văn bản",
+      "Khám phá thế giới tự nhiên"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm việc phần mềm soạn thảo không làm.\nCách nghĩ: phần mềm soạn thảo làm việc với chữ, với văn bản. Việc nào không liên quan gì đến văn bản?\nTự kiểm tra: gõ, sửa, định dạng, lưu đều là việc làm với văn bản."
+    },
+    {
+     "id": "t2-q4",
+     "q": "Phần mềm soạn thảo văn bản hay dùng có tên là gì?",
+     "options": [
+      "Microsoft PowerPoint",
+      "Microsoft Word",
+      "Scratch",
+      "Paint"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên một phần mềm soạn thảo văn bản.\nCách nghĩ: PowerPoint là phần mềm trình chiếu con đã học ở Bài 7–9; Scratch để lập trình. Phần mềm có biểu tượng chữ W là gì?"
+    },
+    {
+     "id": "t2-q5",
+     "q": "Biểu tượng của phần mềm soạn thảo Word có đặc điểm gì?",
+     "options": [
+      "Có chữ P màu cam",
+      "Có chữ W màu xanh dương",
+      "Có hình chú mèo màu cam",
+      "Có hình bảng màu vẽ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách nhận ra biểu tượng Word.\nCách nghĩ: tên phần mềm bắt đầu bằng chữ cái nào? Biểu tượng thường in chữ cái đầu của tên phần mềm.\nTự kiểm tra: chú mèo là biểu tượng của Scratch."
+    },
+    {
+     "id": "t2-q6",
+     "q": "Để khởi động phần mềm Word, em làm thế nào?",
+     "options": [
+      "Nhấn phím Delete",
+      "Nháy chuột phải vào thùng rác",
+      "Nhấn phím F5",
+      "Nháy đúp chuột vào biểu tượng Word trên màn hình nền"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách mở phần mềm.\nCách nghĩ: con mở PowerPoint, Paint bằng cách nào thì mở Word cũng làm như vậy với biểu tượng của nó.\nTự kiểm tra: F5 dùng để trình chiếu trong PowerPoint."
+    },
+    {
+     "id": "t2-q7",
+     "q": "Vạch đứng nhấp nháy trong vùng soạn thảo gọi là gì?",
+     "options": [
+      "Con trỏ soạn thảo",
+      "Con trỏ chuột",
+      "Thanh cuộn",
+      "Dải lệnh"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên của vạch nhấp nháy.\nCách nghĩ: vạch này chỉ chỗ chữ sẽ hiện ra khi con gõ – nó “trỏ” vào vị trí soạn thảo.\nTự kiểm tra: con trỏ chuột di chuyển theo con chuột, thường có hình mũi tên."
+    },
+    {
+     "id": "t2-q8",
+     "q": "Con trỏ soạn thảo cho em biết điều gì?",
+     "options": [
+      "Số trang của văn bản",
+      "Tên tệp văn bản",
+      "Vị trí chữ sẽ xuất hiện khi em gõ",
+      "Văn bản đã được lưu hay chưa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ý nghĩa của con trỏ soạn thảo.\nCách nghĩ: con thử nháy chuột vào giữa một câu rồi gõ một chữ. Chữ hiện ra ở đâu so với vạch nhấp nháy?"
+    },
+    {
+     "id": "t2-q9",
+     "q": "Sau khi mở Word, muốn bắt đầu gõ chữ em cần làm gì trước?",
+     "options": [
+      "Chọn File rồi Save",
+      "Nhấn phím Esc",
+      "Nháy nút X",
+      "Nháy chuột vào vùng soạn thảo để con trỏ soạn thảo nhấp nháy"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Việc chuẩn bị trước khi gõ.\nCách nghĩ: chữ chỉ xuất hiện ở chỗ có con trỏ soạn thảo. Làm sao để con trỏ xuất hiện trên trang giấy trắng?\nTự kiểm tra: nút X sẽ đóng phần mềm."
+    },
+    {
+     "id": "t2-q10",
+     "q": "Phím Delete dùng để làm gì?",
+     "options": [
+      "Xoá kí tự ở bên trái con trỏ soạn thảo",
+      "Xoá kí tự ở bên phải con trỏ soạn thảo",
+      "Xuống dòng mới",
+      "Viết chữ hoa"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tác dụng của phím Delete.\nCách nghĩ: có hai phím xoá. Phím Backspace (mũi tên lùi về sau) xoá về phía nào? Vậy phím còn lại xoá về phía nào?\nTự kiểm tra: xuống dòng là việc của phím Enter."
+    },
+    {
+     "id": "t2-q11",
+     "q": "Phím Backspace dùng để làm gì?",
+     "options": [
+      "Xoá kí tự ở bên trái con trỏ soạn thảo",
+      "Xoá kí tự ở bên phải con trỏ soạn thảo",
+      "Di chuyển con trỏ xuống dòng dưới",
+      "Lưu văn bản"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tác dụng của phím Backspace.\nDấu hiệu nhận biết: “Back” nghĩa là lùi về sau. Trên bàn phím, phím này thường vẽ mũi tên chỉ sang trái.\nCách nghĩ: lùi về sau tức là xoá chữ vừa gõ nằm ở phía nào của con trỏ?"
+    },
+    {
+     "id": "t2-q12",
+     "q": "Em gõ “Mùa xuânn” (thừa một chữ n ở cuối). Con trỏ soạn thảo đang ở ngay sau chữ n cuối cùng. Em nhấn phím nào một lần để sửa?",
+     "options": [
+      "Delete",
+      "Enter",
+      "Backspace",
+      "Phím mũi tên xuống"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phím xoá chữ n thừa.\nDấu hiệu nhận biết: chữ cần xoá nằm bên trái con trỏ.\nCách nghĩ: phím nào xoá kí tự bên trái con trỏ?\nTự kiểm tra: phím mũi tên chỉ di chuyển con trỏ, không xoá."
+    },
+    {
+     "id": "t2-q13",
+     "q": "Con trỏ soạn thảo đang ở ngay TRƯỚC chữ cái gõ thừa. Em nhấn phím nào để xoá chữ đó?",
+     "options": [
+      "Backspace",
+      "Enter",
+      "Delete",
+      "Shift"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phím xoá chữ nằm sau con trỏ.\nDấu hiệu nhận biết: con trỏ đứng trước chữ thừa, tức là chữ thừa nằm bên phải con trỏ.\nCách nghĩ: phím nào xoá kí tự bên phải con trỏ?"
+    },
+    {
+     "id": "t2-q14",
+     "q": "Phát biểu nào về việc xoá văn bản là KHÔNG đúng?",
+     "options": [
+      "Nhấn phím mũi tên xuống để xoá phần văn bản đã chọn",
+      "Delete xoá kí tự bên phải con trỏ soạn thảo",
+      "Backspace xoá kí tự bên trái con trỏ soạn thảo",
+      "Chọn văn bản rồi nhấn Delete hoặc Backspace để xoá phần đã chọn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm câu sai về cách xoá.\nCách nghĩ: phím nào thật sự xoá chữ, phím nào chỉ di chuyển con trỏ?\nTự kiểm tra: con nhớ lại câu hỏi trong sách: có một phím được nêu như phím xoá nhưng thật ra chỉ làm con trỏ di chuyển."
+    },
+    {
+     "id": "t2-q15",
+     "q": "Muốn xoá cả một câu dài cùng lúc, em làm thế nào nhanh nhất?",
+     "options": [
+      "Nhấn Enter nhiều lần",
+      "Nhấn phím mũi tên trái nhiều lần",
+      "Đóng phần mềm rồi mở lại",
+      "Chọn (bôi đen) cả câu rồi nhấn Delete"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách xoá nhiều chữ một lúc.\nCách nghĩ: xoá từng chữ một rất lâu. Nếu con chọn trước cả phần cần xoá rồi nhấn phím xoá thì sao?\nTự kiểm tra: phím mũi tên chỉ di chuyển con trỏ."
+    },
+    {
+     "id": "t2-q16",
+     "q": "Khi gõ bài thơ, hết một dòng thơ em muốn sang dòng mới. Em nhấn phím nào?",
+     "options": [
+      "Space",
+      "Enter",
+      "Delete",
+      "Esc"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Phím xuống dòng.\nCách nghĩ: phím Space chỉ tạo dấu cách giữa các từ trên cùng một dòng. Phím nào làm con trỏ nhảy xuống đầu dòng mới?\nTự kiểm tra: nhấn xong, con trỏ phải đứng ở đầu một dòng mới."
+    },
+    {
+     "id": "t2-q17",
+     "q": "Giữa hai từ trong câu, em gõ phím nào để tạo khoảng trống?",
+     "options": [
+      "Enter",
+      "Phím cách (Space)",
+      "Backspace",
+      "Tab"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Phím tạo khoảng cách giữa hai từ.\nCách nghĩ: đây là phím dài nhất trên bàn phím, nằm ở hàng dưới cùng, gõ bằng ngón cái.\nTự kiểm tra: Backspace sẽ xoá bớt chữ."
+    },
+    {
+     "id": "t2-q18",
+     "q": "Khi gõ một đoạn văn dài, hết dòng thì chữ sẽ thế nào?",
+     "options": [
+      "Dừng lại, không gõ tiếp được",
+      "Bị xoá mất",
+      "Chạy ra ngoài trang giấy",
+      "Tự động xuống dòng mới, em không cần nhấn Enter"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Điều xảy ra khi gõ đến cuối dòng.\nCách nghĩ: con nhớ lúc gõ đoạn văn: chữ chạm lề phải thì phần mềm soạn thảo làm gì với chữ tiếp theo?\nTự kiểm tra: chữ không bao giờ tự bị xoá."
+    },
+    {
+     "id": "t2-q19",
+     "q": "Em gõ sai một chữ ở giữa đoạn văn. Cách sửa đúng là:",
+     "options": [
+      "Nháy chuột đặt con trỏ soạn thảo vào chỗ sai, xoá chữ sai rồi gõ lại",
+      "Xoá cả đoạn văn rồi gõ lại từ đầu",
+      "Đóng phần mềm không lưu",
+      "Nhấn Enter ở chỗ sai"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách sửa một chữ gõ sai.\nCách nghĩ: muốn sửa chỗ nào thì con trỏ soạn thảo phải ở đâu? Sau đó dùng phím xoá nào cho phù hợp?\nTự kiểm tra: xoá cả đoạn thì mất công gõ lại – không cần thiết."
+    },
+    {
+     "id": "t2-q20",
+     "q": "Để di chuyển con trỏ soạn thảo đến vị trí khác mà không xoá chữ, em dùng:",
+     "options": [
+      "Phím Delete",
+      "Phím Backspace",
+      "Các phím mũi tên hoặc nháy chuột vào vị trí đó",
+      "Phím Enter"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách đưa con trỏ đến chỗ khác.\nCách nghĩ: con chỉ muốn đổi chỗ con trỏ, chữ phải giữ nguyên. Có những phím nào, thao tác chuột nào chỉ làm con trỏ chạy đi mà không thay đổi chữ?\nTự kiểm tra: sau khi làm, văn bản phải còn nguyên, không mất chữ, không thêm dòng."
+    },
+    {
+     "id": "t2-q21",
+     "q": "Để lưu văn bản, em chọn lệnh nào?",
+     "options": [
+      "Insert rồi Picture",
+      "Home rồi Copy",
+      "Nút X",
+      "File rồi Save"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Lệnh lưu văn bản.\nCách nghĩ: lưu văn bản giống lưu bài trình chiếu: vào bảng chọn nào, lệnh “lưu” tiếng Anh là gì?\nTự kiểm tra: nút X dùng để đóng phần mềm."
+    },
+    {
+     "id": "t2-q22",
+     "q": "Tổ hợp phím nào dùng để lưu văn bản nhanh?",
+     "options": [
+      "Ctrl + C",
+      "Ctrl + S",
+      "Ctrl + V",
+      "Ctrl + X"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím tắt lưu văn bản.\nCách nghĩ: lưu tiếng Anh là Save – chữ cái đầu là gì?\nTự kiểm tra: Ctrl + C, Ctrl + V, Ctrl + X dùng để sao chép, dán, cắt – con đã dùng ở Bài 5."
+    },
+    {
+     "id": "t2-q23",
+     "q": "Khi lưu văn bản lần đầu, cửa sổ nào hiện ra để em đặt tên tệp?",
+     "options": [
+      "Save As",
+      "Insert Picture",
+      "Transitions",
+      "Recycle Bin"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên cửa sổ đặt tên tệp khi lưu.\nCách nghĩ: con đã gặp cửa sổ này khi lưu bài trình chiếu: có ô gõ tên tệp và ô chọn thư mục. Tên cửa sổ có nghĩa là “lưu thành”.\nTự kiểm tra: Recycle Bin là thùng rác."
+    },
+    {
+     "id": "t2-q24",
+     "q": "Theo sách, bài thơ em gõ ở phần Luyện tập được lưu với tên tệp nào?",
+     "options": [
+      "Ho Hoan Kiem",
+      "The thao",
+      "Bai1",
+      "Robot"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên tệp của bài thơ trong phần Luyện tập Bài 10.\nCách nghĩ: đây là bài soạn thảo đầu tiên của con, nên tên tệp đánh số thứ tự bắt đầu từ số mấy?\nTự kiểm tra: “Ho Hoan Kiem” là tệp trình chiếu ở Bài 9."
+    },
+    {
+     "id": "t2-q25",
+     "q": "Em nên lưu tệp văn bản của mình vào đâu để dễ tìm lại?",
+     "options": [
+      "Thùng rác",
+      "Một thư mục bất kì của bạn khác",
+      "Thư mục mang tên của em",
+      "Không cần lưu"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nơi lưu tệp hợp lí.\nCách nghĩ: ở Bài 5 con đã tạo một thư mục riêng để cất bài làm của mình. Đó là thư mục nào?\nTự kiểm tra: lưu vào thư mục của bạn khác sẽ làm lẫn bài, không lịch sự."
+    },
+    {
+     "id": "t2-q26",
+     "q": "Để thoát phần mềm soạn thảo, em làm thế nào?",
+     "options": [
+      "Nháy nút X ở góc trên bên phải cửa sổ",
+      "Nhấn phím Delete",
+      "Nhấn phím Enter",
+      "Nháy vào dải lệnh Insert"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách đóng phần mềm.\nCách nghĩ: mọi cửa sổ trong Windows đều có nút đóng ở cùng một góc. Nút đó có hình gì?"
+    },
+    {
+     "id": "t2-q27",
+     "q": "Vì sao nên lưu văn bản trước khi thoát phần mềm?",
+     "options": [
+      "Để chữ to hơn",
+      "Để máy tính chạy nhanh hơn",
+      "Để văn bản tự in ra giấy",
+      "Để lần sau mở ra dùng tiếp, không mất bài đã gõ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lợi ích của việc lưu.\nCách nghĩ: nếu con thoát mà không lưu, bài đã gõ có còn lại trong máy không?"
+    },
+    {
+     "id": "t2-q28",
+     "q": "Phần Vận dụng Bài 10 yêu cầu em dùng phần mềm soạn thảo để làm gì?",
+     "options": [
+      "Tạo bài trình chiếu về thể thao",
+      "Viết một đoạn văn tả người, cây cối hoặc con vật em yêu thích",
+      "Vẽ một bức tranh phong cảnh",
+      "Lập trình cho chú mèo di chuyển"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhiệm vụ của phần Vận dụng.\nCách nghĩ: đây là bài về phần mềm soạn thảo, nên sản phẩm phải là một văn bản. Sách có đoạn văn mẫu tả chú chó Tanie.\nTự kiểm tra: lập trình cho chú mèo là việc của phần mềm Scratch."
+    },
+    {
+     "id": "t2-q29",
+     "q": "Bạn Nam gõ xong bài thơ và nhấn nút X ngay. Máy hiện thông báo hỏi có lưu không. Nam nên làm gì để giữ bài?",
+     "options": [
+      "Chọn không lưu (Don’t Save)",
+      "Chọn lưu (Save), đặt tên và chọn thư mục rồi lưu",
+      "Tắt máy tính ngay",
+      "Rút dây điện"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách giữ lại bài thơ vừa gõ.\nCách nghĩ: thông báo hỏi con có muốn lưu những gì vừa gõ không. Muốn giữ bài thì trả lời thế nào?\nTự kiểm tra: tắt máy hay rút điện đột ngột sẽ làm mất bài và hại máy."
+    },
+    {
+     "id": "t2-q30",
+     "q": "Trong văn bản, em muốn tách một đoạn văn dài thành hai đoạn. Em đặt con trỏ soạn thảo vào chỗ cần tách rồi nhấn phím nào?",
+     "options": [
+      "Delete",
+      "Space",
+      "Backspace",
+      "Enter"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Phím tạo đoạn mới.\nCách nghĩ: phím nào đưa phần chữ phía sau con trỏ xuống dòng mới, bắt đầu đoạn mới?\nTự kiểm tra: Delete và Backspace làm mất chữ, không tách đoạn."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Bài 11. Chỉnh sửa văn bản",
+   "theory": {
+    "intro": "Trong bài thơ, nhiều câu được lặp lại. Gõ lại từng lần rất mất công! Bài 11 dạy con cách chọn văn bản, sao chép, di chuyển văn bản và chèn hình ảnh minh hoạ vào văn bản trong phần mềm soạn thảo.",
+    "sections": [
+     {
+      "heading": "1. Chọn văn bản",
+      "content": "Muốn sao chép, di chuyển hay xoá một phần văn bản, trước hết con phải chọn (bôi đen) phần văn bản đó.\nCách chọn: đặt con trỏ chuột ở đầu phần cần chọn, nhấn giữ nút trái chuột và kéo đến cuối phần cần chọn rồi thả tay. Phần được chọn sẽ có nền màu khác (thường màu xám hoặc xanh nhạt).\nMuốn bỏ chọn: nháy chuột vào một chỗ bất kì khác trong văn bản.",
+      "examples": [
+       "Chọn dòng thơ “Ai trồng cây”: đặt chuột trước chữ “Ai”, nhấn giữ nút trái chuột, kéo đến sau chữ “cây” rồi thả."
+      ]
+     },
+     {
+      "heading": "2. Sao chép văn bản (Copy – Paste)",
+      "content": "Sao chép giúp con có thêm một bản giống hệt phần văn bản đã chọn ở chỗ khác, mà không phải gõ lại.\nBước 1: Chọn phần văn bản cần sao chép.\nBước 2: Chọn lệnh Copy (trên dải lệnh Home) hoặc nhấn Ctrl + C.\nBước 3: Đặt con trỏ soạn thảo vào vị trí cần đặt bản sao.\nBước 4: Chọn lệnh Paste hoặc nhấn Ctrl + V.\nSau khi sao chép, văn bản gốc vẫn ở chỗ cũ. Con có thể dán (Paste) nhiều lần ở nhiều chỗ.",
+      "examples": [
+       "Bài thơ “Ai trồng cây” của Bế Kiến Quốc có câu “Ai trồng cây” lặp lại ở đầu mỗi khổ: con gõ một lần, sao chép (Ctrl + C) rồi dán (Ctrl + V) vào đầu các khổ sau."
+      ]
+     },
+     {
+      "heading": "3. Di chuyển văn bản (Cut – Paste)",
+      "content": "Di chuyển giúp con chuyển phần văn bản đã chọn sang chỗ khác.\nBước 1: Chọn phần văn bản cần di chuyển.\nBước 2: Chọn lệnh Cut hoặc nhấn Ctrl + X. Phần văn bản biến mất khỏi chỗ cũ.\nBước 3: Đặt con trỏ soạn thảo vào vị trí mới.\nBước 4: Chọn lệnh Paste hoặc nhấn Ctrl + V.\nKhác nhau giữa sao chép và di chuyển:\n- Sao chép: văn bản xuất hiện ở chỗ mới, chỗ cũ VẪN CÒN.\n- Di chuyển: văn bản xuất hiện ở chỗ mới, chỗ cũ KHÔNG CÒN nữa.\nMẹo: nếu làm nhầm, nhấn Ctrl + Z để huỷ thao tác vừa làm.",
+      "examples": [
+       "Gõ nhầm thứ tự hai khổ thơ: chọn khổ thơ bị đặt sai, Cut (Ctrl + X), đặt con trỏ vào đúng chỗ rồi Paste (Ctrl + V)."
+      ]
+     },
+     {
+      "heading": "4. Chèn hình ảnh vào văn bản",
+      "content": "Bước 1: Đặt con trỏ soạn thảo vào chỗ muốn chèn hình (ví dụ cuối bài thơ, nhấn Enter để có dòng mới).\nBước 2: Chọn dải lệnh Insert, nháy nút Picture. Cửa sổ Insert Picture hiện ra.\nBước 3: Chọn tệp hình ảnh rồi nháy Insert.\nHình ảnh minh hoạ giúp văn bản sinh động, dễ hiểu hơn.",
+      "examples": [
+       "Bài thơ về trồng cây: chèn thêm ảnh các bạn nhỏ đang trồng cây ở cuối bài."
+      ]
+     },
+     {
+      "heading": "5. Mở lại tệp và lưu với tên mới",
+      "content": "Mở tệp đã lưu: khởi động Word, chọn File → Open, tìm đến thư mục chứa tệp, chọn tệp rồi nháy Open.\nLưu với tên mới (giữ nguyên tệp cũ): chọn File → Save As, gõ tên mới, chọn thư mục rồi lưu.\nTrong bài luyện tập, sách yêu cầu gõ bài thơ của Bế Kiến Quốc, chèn hình minh hoạ và lưu với tên “Bai3”. Phần vận dụng: mở lại tệp đã lưu ở Bài 10, chèn hình phù hợp rồi lưu với tên mới.",
+      "examples": [
+       "Mở tệp tả con mèo ở Bài 10 → chèn ảnh con mèo → File → Save As → đặt tên “Con meo co anh”."
+      ]
+     }
+    ],
+    "memorize": [
+     "Muốn sao chép, di chuyển, xoá phần văn bản: phải chọn (bôi đen) phần đó trước.",
+     "Sao chép: Copy (Ctrl + C) rồi Paste (Ctrl + V) – chỗ cũ vẫn còn.",
+     "Di chuyển: Cut (Ctrl + X) rồi Paste (Ctrl + V) – chỗ cũ không còn.",
+     "Chèn hình: Insert → Picture → chọn hình → Insert.",
+     "Mở tệp: File → Open; lưu với tên mới: File → Save As.",
+     "Ctrl + Z: huỷ thao tác vừa làm."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t3-q1",
+     "q": "Trong bài thơ có câu “Ai trồng cây” lặp lại nhiều lần. Cách nào giúp em không phải gõ lại câu đó?",
+     "options": [
+      "Xoá câu đó đi",
+      "Gõ lại từng lần cho nhớ",
+      "Sao chép câu đó rồi dán vào các chỗ cần thiết",
+      "Chèn một hình ảnh thay cho câu đó"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách viết những câu lặp lại nhanh nhất.\nCách nghĩ: phần mềm soạn thảo có lệnh tạo thêm một bản giống hệt phần văn bản đã có. Đó là lệnh gì?\nTự kiểm tra: gõ lại từng lần vẫn được nhưng tốn công – đề hỏi cách không phải gõ lại."
+    },
+    {
+     "id": "t3-q2",
+     "q": "Trước khi sao chép hoặc di chuyển một phần văn bản, em phải làm gì?",
+     "options": [
+      "Chọn (bôi đen) phần văn bản đó",
+      "Lưu văn bản",
+      "Đóng phần mềm",
+      "Nhấn phím Enter"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bước đầu tiên khi sao chép, di chuyển.\nCách nghĩ: phần mềm cần biết con muốn sao chép đúng chữ nào. Con chỉ cho phần mềm biết bằng cách nào?"
+    },
+    {
+     "id": "t3-q3",
+     "q": "Để chọn một dòng thơ bằng chuột, em làm thế nào?",
+     "options": [
+      "Nháy đúp vào biểu tượng Word",
+      "Nháy chuột phải vào thanh công việc",
+      "Nhấn phím Delete",
+      "Nhấn giữ nút trái chuột ở đầu dòng, kéo đến cuối dòng rồi thả"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thao tác chuột để chọn văn bản.\nCách nghĩ: con cần “quét” qua phần chữ muốn chọn. Thao tác chuột nào giúp quét từ điểm này đến điểm khác?\nTự kiểm tra: Delete sẽ xoá chữ chứ không chọn."
+    },
+    {
+     "id": "t3-q4",
+     "q": "Phần văn bản đã được chọn trông thế nào?",
+     "options": [
+      "Chữ biến mất",
+      "Có nền màu khác (thường xám hoặc xanh nhạt)",
+      "Chữ chuyển thành màu đỏ đậm",
+      "Chữ tự in nghiêng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Dấu hiệu nhận ra phần văn bản được chọn.\nCách nghĩ: người ta hay gọi chọn văn bản là “bôi đen”. Vậy phần được chọn trông như được bôi một lớp gì phía sau chữ?"
+    },
+    {
+     "id": "t3-q5",
+     "q": "Tổ hợp phím nào dùng để sao chép phần văn bản đã chọn?",
+     "options": [
+      "Ctrl + V",
+      "Ctrl + C",
+      "Ctrl + X",
+      "Ctrl + S"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím tắt sao chép.\nCách nghĩ: sao chép tiếng Anh là Copy, bắt đầu bằng chữ cái nào?\nTự kiểm tra: Ctrl + S dùng để lưu."
+    },
+    {
+     "id": "t3-q6",
+     "q": "Tổ hợp phím nào dùng để dán văn bản?",
+     "options": [
+      "Ctrl + C",
+      "Ctrl + X",
+      "Ctrl + Z",
+      "Ctrl + V"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím tắt dán (Paste).\nCách nghĩ: trên bàn phím, ba chữ X, C, V nằm cạnh nhau ở hàng dưới. Cắt, sao chép rồi đến dán – theo thứ tự từ trái sang phải."
+    },
+    {
+     "id": "t3-q7",
+     "q": "Tổ hợp phím nào dùng để cắt (Cut) phần văn bản đã chọn?",
+     "options": [
+      "Ctrl + X",
+      "Ctrl + C",
+      "Ctrl + V",
+      "Ctrl + S"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím tắt cắt văn bản.\nCách nghĩ: hình chữ cái nào trông giống chiếc kéo đang mở? Chiếc kéo dùng để cắt."
+    },
+    {
+     "id": "t3-q8",
+     "q": "Các bước sao chép văn bản theo đúng thứ tự là:",
+     "options": [
+      "Copy → chọn văn bản → Paste → đặt con trỏ vào chỗ mới",
+      "Paste → chọn văn bản → Copy",
+      "Chọn văn bản → Copy → đặt con trỏ vào chỗ mới → Paste",
+      "Đặt con trỏ vào chỗ mới → Paste → Copy"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thứ tự các bước sao chép.\nCách nghĩ: phải chọn trước rồi mới ra lệnh. Lệnh Paste (dán) được dùng ở đâu – chỗ cũ hay chỗ mới?\nTự kiểm tra: không thể Paste khi chưa Copy gì cả."
+    },
+    {
+     "id": "t3-q9",
+     "q": "Các bước di chuyển văn bản theo đúng thứ tự là:",
+     "options": [
+      "Chọn văn bản → Copy → nhấn Delete",
+      "Cut → Paste → chọn văn bản",
+      "Đặt con trỏ vào chỗ mới → Cut → chọn văn bản",
+      "Chọn văn bản → Cut → đặt con trỏ vào chỗ mới → Paste"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thứ tự các bước di chuyển.\nCách nghĩ: di chuyển giống sao chép, chỉ khác ở lệnh thứ hai: không phải “sao chép” mà là lệnh làm phần văn bản rời khỏi chỗ cũ."
+    },
+    {
+     "id": "t3-q10",
+     "q": "Sau khi SAO CHÉP một câu sang chỗ mới, câu ở chỗ cũ thế nào?",
+     "options": [
+      "Biến mất khỏi chỗ cũ",
+      "Vẫn còn ở chỗ cũ",
+      "Bị đổi thành chữ in hoa",
+      "Bị chuyển xuống cuối văn bản"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Văn bản gốc sau khi sao chép.\nCách nghĩ: “sao chép” giống như photo một tờ giấy: tờ gốc có mất không?"
+    },
+    {
+     "id": "t3-q11",
+     "q": "Sau khi DI CHUYỂN một câu sang chỗ mới, câu ở chỗ cũ thế nào?",
+     "options": [
+      "Không còn ở chỗ cũ nữa",
+      "Vẫn còn ở chỗ cũ",
+      "Được nhân đôi ở chỗ cũ",
+      "Được tô màu vàng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Văn bản gốc sau khi di chuyển.\nCách nghĩ: con chuyển quyển sách từ bàn sang giá sách. Trên bàn còn quyển sách đó không?"
+    },
+    {
+     "id": "t3-q12",
+     "q": "Điểm khác nhau giữa sao chép và di chuyển văn bản là gì?",
+     "options": [
+      "Sao chép xoá văn bản ở chỗ cũ, di chuyển thì giữ lại",
+      "Sao chép dùng Ctrl + X, di chuyển dùng Ctrl + C",
+      "Sao chép giữ lại văn bản ở chỗ cũ, di chuyển thì chỗ cũ không còn",
+      "Hai thao tác giống hệt nhau"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? So sánh sao chép và di chuyển.\nCách nghĩ: con nghĩ tới “photo một tờ giấy” và “mang tờ giấy sang chỗ khác”. Trường hợp nào tờ gốc còn lại?\nTự kiểm tra: kiểm tra lại phím tắt: chữ C là Copy."
+    },
+    {
+     "id": "t3-q13",
+     "q": "Lệnh Copy, Cut, Paste nằm trên dải lệnh nào của Word?",
+     "options": [
+      "Insert",
+      "File",
+      "Home",
+      "Transitions"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Dải lệnh chứa các lệnh sao chép, cắt, dán.\nCách nghĩ: đây là dải lệnh đầu tiên, hiện sẵn khi mở Word, có tên nghĩa là “trang chủ”.\nTự kiểm tra: Transitions là dải lệnh của PowerPoint."
+    },
+    {
+     "id": "t3-q14",
+     "q": "Em đã sao chép câu “Ai trồng cây”. Em có thể dán câu đó mấy lần?",
+     "options": [
+      "Nhiều lần, ở nhiều chỗ khác nhau",
+      "Chỉ đúng một lần",
+      "Không lần nào",
+      "Chỉ hai lần"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số lần dán sau một lần sao chép.\nCách nghĩ: sau khi Copy, máy tính ghi nhớ câu đó. Con thử đặt con trỏ ở khổ 2, dán; rồi đặt ở khổ 3, dán tiếp – có được không?"
+    },
+    {
+     "id": "t3-q15",
+     "q": "Em gõ khổ thơ thứ ba lên trước khổ thơ thứ hai. Cách sửa nhanh nhất là:",
+     "options": [
+      "Xoá cả bài thơ rồi gõ lại",
+      "Chọn khổ thơ rồi Copy và Paste",
+      "Chèn hình ảnh vào giữa hai khổ",
+      "Chọn khổ thơ bị đặt sai, Cut rồi Paste vào đúng vị trí"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đổi chỗ một khổ thơ.\nCách nghĩ: khổ thơ cần sang chỗ mới và không được còn lại ở chỗ cũ. Đó là sao chép hay di chuyển?\nTự kiểm tra: nếu Copy – Paste thì khổ thơ sẽ bị lặp hai lần."
+    },
+    {
+     "id": "t3-q16",
+     "q": "Bài thơ “Ai trồng cây” trong phần Luyện tập của Bài 11 là của tác giả nào?",
+     "options": [
+      "Trần Đăng Khoa",
+      "Bế Kiến Quốc",
+      "Tô Hoài",
+      "Phạm Hổ"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tác giả bài thơ trong phần Luyện tập.\nCách nghĩ: bài thơ con gõ ở Bài 10 là của Trần Đăng Khoa; bài thơ ở Bài 11 là của một nhà thơ khác."
+    },
+    {
+     "id": "t3-q17",
+     "q": "Trong bài thơ của Bế Kiến Quốc ở phần Luyện tập Bài 11, câu thơ nào được lặp lại ở đầu nhiều khổ thơ?",
+     "options": [
+      "“Chim hót lời mê say”",
+      "“Ai trồng cây”",
+      "“Trên vòm cây”",
+      "“Quên nắng xa đường dài”"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Câu thơ lặp lại nhiều lần.\nCách nghĩ: nhớ lại tên bài thơ – nhà thơ thường lấy câu được nhắc đi nhắc lại để đặt tên cho bài.\nTự kiểm tra: câu được lặp chính là câu con nên dùng lệnh sao chép khi gõ."
+    },
+    {
+     "id": "t3-q18",
+     "q": "Để chèn một hình ảnh vào văn bản, em chọn dải lệnh nào?",
+     "options": [
+      "Home",
+      "File",
+      "Design",
+      "Insert"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Dải lệnh để chèn hình.\nDấu hiệu nhận biết: tên dải lệnh là một từ tiếng Anh có nghĩa “chèn vào”.\nCách nghĩ: trên dải lệnh này có nút Picture (hình ảnh). Con nhớ lại dải lệnh đứng ngay sau Home."
+    },
+    {
+     "id": "t3-q19",
+     "q": "Các bước chèn hình ảnh vào văn bản theo đúng thứ tự là:",
+     "options": [
+      "Đặt con trỏ vào chỗ cần chèn → Insert → Picture → chọn hình → Insert",
+      "Insert → Picture → đóng phần mềm",
+      "Chọn hình → Copy → Ctrl + S",
+      "File → Save → Picture"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thứ tự chèn hình.\nCách nghĩ: trước tiên phải cho phần mềm biết hình sẽ nằm ở đâu (con trỏ soạn thảo). Sau đó mới mở dải lệnh chèn và chọn hình.\nTự kiểm tra: File → Save là lệnh lưu."
+    },
+    {
+     "id": "t3-q20",
+     "q": "Khi nháy nút Picture trên dải lệnh Insert, cửa sổ nào hiện ra?",
+     "options": [
+      "Save As",
+      "Transitions",
+      "Insert Picture",
+      "Kids Typing"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Cửa sổ để chọn tệp hình ảnh.\nCách nghĩ: cửa sổ này dùng để “chèn hình”, tên tiếng Anh ghép từ hai chữ chèn và hình.\nTự kiểm tra: Save As là cửa sổ lưu tệp."
+    },
+    {
+     "id": "t3-q21",
+     "q": "Hình ảnh minh hoạ trong văn bản có tác dụng gì?",
+     "options": [
+      "Làm văn bản không thể lưu được",
+      "Tự động sửa lỗi chính tả",
+      "Làm chữ to hơn",
+      "Làm văn bản sinh động, dễ hiểu hơn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lợi ích của hình minh hoạ.\nCách nghĩ: sách giáo khoa của con có nhiều tranh ảnh. Tranh ảnh giúp con đọc thấy thế nào?"
+    },
+    {
+     "id": "t3-q22",
+     "q": "Để mở một tệp văn bản đã lưu, em chọn lệnh nào?",
+     "options": [
+      "File → Save",
+      "File → Open",
+      "Insert → Picture",
+      "Home → Cut"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Lệnh mở tệp.\nCách nghĩ: “mở” trong tiếng Anh là gì? Lệnh này nằm trong bảng chọn File cùng với lệnh lưu.\nTự kiểm tra: Save là lưu, không phải mở."
+    },
+    {
+     "id": "t3-q23",
+     "q": "Em mở tệp của Bài 10, chèn thêm hình và muốn lưu thành một tệp MỚI, giữ nguyên tệp cũ. Em dùng lệnh nào?",
+     "options": [
+      "File → Save As rồi đặt tên mới",
+      "File → Save",
+      "Home → Paste",
+      "Nút X rồi chọn không lưu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lưu thành tệp có tên khác.\nCách nghĩ: lệnh Save ghi đè lên tệp cũ với tên cũ. Lệnh nào cho con đặt tên khác (“lưu thành”)?\nTự kiểm tra: chọn không lưu thì mất phần hình vừa chèn."
+    },
+    {
+     "id": "t3-q24",
+     "q": "Theo sách, bài thơ của Bế Kiến Quốc sau khi gõ và chèn hình được lưu với tên nào?",
+     "options": [
+      "Bai1",
+      "The thao",
+      "Bai3",
+      "ChuCa"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên tệp trong phần Luyện tập Bài 11.\nCách nghĩ: các bài soạn thảo được đánh số: bài thơ ở Bài 10 lưu tên “Bai1”, bài ở Bài 11 được đánh số lớn hơn."
+    },
+    {
+     "id": "t3-q25",
+     "q": "Em vừa lỡ xoá mất một đoạn văn. Tổ hợp phím nào giúp lấy lại (huỷ thao tác vừa làm)?",
+     "options": [
+      "Ctrl + S",
+      "Ctrl + C",
+      "Ctrl + Z",
+      "Ctrl + X"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phím tắt huỷ thao tác vừa làm (Undo).\nCách nghĩ: phím tắt này là Ctrl kết hợp với một chữ cái ở hàng phím dưới cùng, cùng hàng với X, C, V.\nTự kiểm tra: sau khi nhấn, đoạn văn vừa xoá phải hiện lại."
+    },
+    {
+     "id": "t3-q26",
+     "q": "Bạn Lan chọn câu thơ rồi nhấn Ctrl + X, sau đó đặt con trỏ ở cuối bài và nhấn Ctrl + V. Lan đã làm gì?",
+     "options": [
+      "Di chuyển câu thơ xuống cuối bài",
+      "Sao chép câu thơ xuống cuối bài",
+      "Xoá hẳn câu thơ",
+      "Lưu bài thơ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Gọi tên việc Lan đã làm.\nDấu hiệu nhận biết: Lan dùng Ctrl + X trước rồi Ctrl + V.\nCách nghĩ: Ctrl + X là cắt – chỗ cũ có còn câu thơ không? Sau đó dán ở chỗ mới. Vậy đó là sao chép hay di chuyển?"
+    },
+    {
+     "id": "t3-q27",
+     "q": "Bạn Minh chọn câu “Ai trồng cây”, nhấn Ctrl + C, đặt con trỏ ở đầu khổ 2 rồi nhấn Ctrl + V. Kết quả là gì?",
+     "options": [
+      "Câu “Ai trồng cây” chỉ còn ở khổ 2",
+      "Câu “Ai trồng cây” bị xoá ở cả hai khổ",
+      "Bài thơ được lưu lại",
+      "Câu “Ai trồng cây” có ở cả khổ 1 và đầu khổ 2"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Kết quả sau khi Minh dùng Ctrl + C rồi Ctrl + V.\nCách nghĩ: Ctrl + C là sao chép – câu gốc còn hay mất? Ctrl + V dán thêm một bản ở đâu?"
+    },
+    {
+     "id": "t3-q28",
+     "q": "Em muốn bỏ chọn phần văn bản đang được bôi đen. Em làm thế nào?",
+     "options": [
+      "Nhấn phím Delete",
+      "Nháy chuột vào một chỗ khác trong văn bản",
+      "Nhấn Ctrl + X",
+      "Nhấn phím Backspace"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách bỏ chọn mà không làm mất chữ.\nCách nghĩ: con chỉ muốn bỏ lớp bôi đen, chữ phải còn nguyên. Hãy nghĩ xem mỗi cách làm có làm mất phần chữ đang chọn không.\nTự kiểm tra: sau khi làm, chữ vẫn còn đủ và không còn bị bôi đen."
+    },
+    {
+     "id": "t3-q29",
+     "q": "Bạn Hoa chọn một từ rồi nhấn phím Delete. Điều gì xảy ra?",
+     "options": [
+      "Từ đó được sao chép",
+      "Từ đó bị xoá khỏi văn bản",
+      "Từ đó được in đậm",
+      "Văn bản được lưu"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tác dụng của Delete khi đã chọn văn bản.\nCách nghĩ: nhớ lại Bài 10: chọn văn bản rồi nhấn phím xoá thì phần đã chọn thế nào?"
+    },
+    {
+     "id": "t3-q30",
+     "q": "Trong phần Vận dụng Bài 11, em mở lại tệp đã làm ở Bài 10 để làm gì?",
+     "options": [
+      "Tạo hiệu ứng chuyển trang",
+      "Luyện gõ phím số",
+      "Lập trình cho bọ dừa vẽ hình",
+      "Chèn hình ảnh phù hợp rồi lưu với tên mới"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhiệm vụ phần Vận dụng.\nCách nghĩ: Bài 11 có phần học thêm cách đưa tranh ảnh vào văn bản. Phần Vận dụng cho con làm việc đó với đoạn văn tả người, cây hoặc con vật đã viết.\nTự kiểm tra: hiệu ứng chuyển trang là của phần mềm trình chiếu."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Bài 12A. Thực hành sử dụng công cụ đa phương tiện",
+   "theory": {
+    "intro": "Bài 12 có hai phần để lựa chọn: 12A (đa phương tiện) và 12B (phần mềm luyện gõ). Ở Bài 12A, con dùng máy tính để xem video tìm hiểu về Tết cổ truyền, truyền thuyết thời Hùng Vương, truyền thống chống giặc ngoại xâm của dân tộc, rồi kể lại điều con học được.",
+    "sections": [
+     {
+      "heading": "1. Đa phương tiện là gì?",
+      "content": "Đa phương tiện là sự kết hợp nhiều dạng thông tin: chữ, hình ảnh, âm thanh, video (hình ảnh chuyển động).\nVideo là một sản phẩm đa phương tiện: vừa có hình ảnh chuyển động, vừa có âm thanh (lời kể, âm nhạc), có khi có cả chữ.\nXem video giúp con học lịch sử, văn hoá dễ nhớ và hấp dẫn hơn chỉ đọc chữ.",
+      "examples": [
+       "Một đoạn phim hoạt hình kể truyện “Sự tích quả dưa hấu” có hình ảnh, lời kể và nhạc nền → đó là sản phẩm đa phương tiện."
+      ]
+     },
+     {
+      "heading": "2. Mở và xem video trên máy tính",
+      "content": "Cách mở tệp video bằng phần mềm Windows Media Player:\nBước 1: Tìm tệp video trên máy tính (thầy cô đã chuẩn bị sẵn).\nBước 2: Nháy nút phải chuột vào biểu tượng tệp video, chọn Open with, rồi chọn Windows Media Player.\nBước 3: Dùng các nút điều khiển của phần mềm để xem: nút phát (Play) / tạm dừng (Pause), nút dừng (Stop), nút chỉnh âm lượng, nút xem toàn màn hình.\nTrước khi xem, con nên nghĩ xem mình muốn tìm hiểu điều gì; trong khi xem, ghi nhớ những chi tiết ấn tượng để kể lại.",
+      "examples": [
+       "Đang xem mà cần ghi lại một ý: nháy nút tạm dừng (Pause), ghi xong lại nháy nút phát (Play) để xem tiếp."
+      ]
+     },
+     {
+      "heading": "3. Các nhiệm vụ trong bài",
+      "content": "Nhiệm vụ 1: Xem video về ý nghĩa của Tết Nguyên đán và phong tục ngày Tết của ba miền Bắc, Trung, Nam; kể lại những điều em thấy thú vị.\nNhiệm vụ 2: Xem video về các truyền thuyết thời Hùng Vương (ví dụ “Sự tích quả dưa hấu”) rồi kể lại câu chuyện.\nLuyện tập 1: Kể tên một video về truyền thống chống giặc ngoại xâm của dân tộc ta và nói em học được gì. Ví dụ: video về Ngô Quyền và chiến thắng Bạch Đằng năm 938 – Ngô Quyền cho cắm cọc nhọn bịt sắt ở cửa sông Bạch Đằng, lợi dụng thuỷ triều để đánh tan quân Nam Hán.\nLuyện tập 2: Kể tên ứng dụng em đã dùng để xem video trên máy tính hoặc điện thoại (ví dụ YouTube).\nVận dụng: Kể tên một sản phẩm đa phương tiện giới thiệu sự kiện lịch sử hoặc nét văn hoá ở quê hương em.",
+      "examples": [
+       "Video “Chiến thắng Bạch Đằng 938”: khi nước triều lên, quân ta nhử giặc vào sâu; khi nước rút, bãi cọc nhô lên làm thuyền giặc bị vỡ, đắm."
+      ]
+     },
+     {
+      "heading": "4. Xem video an toàn và có ích",
+      "content": "- Xem video theo hướng dẫn của thầy cô, bố mẹ; chọn video phù hợp với lứa tuổi.\n- Không xem quá lâu, giữ khoảng cách hợp lí với màn hình để bảo vệ mắt.\n- Chỉnh âm lượng vừa phải, không làm ảnh hưởng người xung quanh.\n- Khi gặp nội dung lạ, đáng sợ: dừng xem và báo ngay với người lớn.",
+      "examples": [
+       "Đang xem trên YouTube thì hiện quảng cáo lạ mời bấm vào: con không bấm, nhờ bố mẹ giúp."
+      ]
+     }
+    ],
+    "memorize": [
+     "Đa phương tiện là sự kết hợp chữ, hình ảnh, âm thanh, video.",
+     "Mở video: nháy nút phải chuột vào tệp video → Open with → Windows Media Player.",
+     "Nút Play: phát; Pause: tạm dừng; Stop: dừng hẳn.",
+     "Chiến thắng Bạch Đằng năm 938 do Ngô Quyền lãnh đạo, dùng bãi cọc và thuỷ triều.",
+     "YouTube là ứng dụng hay dùng để xem video.",
+     "Xem video có chọn lọc, đúng giờ, có người lớn hướng dẫn."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t4-q1",
+     "q": "Đa phương tiện là gì?",
+     "options": [
+      "Chỉ gồm chữ viết",
+      "Chỉ gồm âm thanh",
+      "Sự kết hợp nhiều dạng thông tin như chữ, hình ảnh, âm thanh, video",
+      "Nhiều chiếc xe chở người"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nghĩa của từ “đa phương tiện” trong tin học.\nDấu hiệu nhận biết: “đa” là nhiều; “phương tiện” ở đây là các cách đưa thông tin tới người xem.\nCách nghĩ: một sản phẩm đa phương tiện có một dạng hay nhiều dạng thông tin?"
+    },
+    {
+     "id": "t4-q2",
+     "q": "Sản phẩm nào sau đây là sản phẩm đa phương tiện?",
+     "options": [
+      "Một video hoạt hình có hình ảnh, lời kể và nhạc nền",
+      "Một tờ giấy chỉ có chữ",
+      "Một bức ảnh đen trắng không có chữ",
+      "Một bản nhạc chỉ có tiếng đàn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhận ra sản phẩm đa phương tiện.\nCách nghĩ: đếm xem mỗi sản phẩm có mấy dạng thông tin (chữ, hình, âm thanh, video). Sản phẩm nào kết hợp nhiều dạng nhất?"
+    },
+    {
+     "id": "t4-q3",
+     "q": "Video gồm những dạng thông tin nào?",
+     "options": [
+      "Chỉ có chữ",
+      "Chỉ có hình ảnh đứng yên",
+      "Chỉ có con số",
+      "Hình ảnh chuyển động và âm thanh, có khi có cả chữ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thành phần của một video.\nCách nghĩ: khi con xem phim hoạt hình, con thấy gì và nghe được gì?"
+    },
+    {
+     "id": "t4-q4",
+     "q": "Phần mềm nào được dùng trong bài để mở và xem tệp video trên máy tính?",
+     "options": [
+      "Microsoft Word",
+      "Windows Media Player",
+      "Kiran’s Typing Tutor",
+      "Scratch"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phần mềm phát video.\nDấu hiệu nhận biết: “Media” là phương tiện, “Player” là trình phát.\nTự kiểm tra: Word để soạn thảo, Scratch để lập trình."
+    },
+    {
+     "id": "t4-q5",
+     "q": "Các bước mở tệp video bằng Windows Media Player là:",
+     "options": [
+      "Nháy đúp vào biểu tượng Word → File → Open",
+      "Nháy nút phải chuột vào tệp video → Open with → Windows Media Player",
+      "Nháy vào thùng rác → Restore",
+      "Nhấn phím F5"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thứ tự mở video bằng một phần mềm chọn sẵn.\nCách nghĩ: “Open with” nghĩa là “mở bằng”. Muốn thấy lệnh này, con nháy nút chuột nào vào tệp video?\nTự kiểm tra: F5 là phím trình chiếu của PowerPoint."
+    },
+    {
+     "id": "t4-q6",
+     "q": "Lệnh “Open with” có nghĩa là gì?",
+     "options": [
+      "Xoá tệp",
+      "Đổi tên tệp",
+      "Lưu tệp",
+      "Mở bằng (chọn phần mềm để mở tệp)"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nghĩa của lệnh Open with.\nCách nghĩ: “Open” là mở, “with” là “bằng, với”. Ghép lại nghĩa là gì?"
+    },
+    {
+     "id": "t4-q7",
+     "q": "Đang xem video, em muốn dừng tạm thời để ghi chép rồi xem tiếp. Em nháy nút nào?",
+     "options": [
+      "Pause (tạm dừng)",
+      "Stop (dừng hẳn)",
+      "Nút X đóng phần mềm",
+      "Nút tăng âm lượng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nút dừng một lát rồi xem tiếp từ chỗ cũ.\nCách nghĩ: có hai nút dừng: một nút dừng hẳn (lần sau phát lại từ đầu), một nút chỉ dừng tạm. Con cần nút nào?\nTự kiểm tra: nút X sẽ đóng luôn phần mềm."
+    },
+    {
+     "id": "t4-q8",
+     "q": "Nút Play trong phần mềm xem video dùng để làm gì?",
+     "options": [
+      "Tạm dừng video",
+      "Xoá video",
+      "Phát (bắt đầu chạy) video",
+      "Tắt tiếng video"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Ý nghĩa nút Play.\nDấu hiệu nhận biết: nút có hình tam giác chỉ sang phải.\nCách nghĩ: “Play” trong trình phát nghĩa là cho chạy, cho phát."
+    },
+    {
+     "id": "t4-q9",
+     "q": "Muốn video hiện to trên cả màn hình, em dùng nút nào?",
+     "options": [
+      "Nút tạm dừng",
+      "Nút giảm âm lượng",
+      "Nút dừng hẳn",
+      "Nút xem toàn màn hình"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nút phóng to video.\nCách nghĩ: video đang nằm trong một cửa sổ nhỏ. Nút nào làm video phủ kín “toàn bộ” màn hình?"
+    },
+    {
+     "id": "t4-q10",
+     "q": "Nhiệm vụ 1 của Bài 12A yêu cầu em xem video về chủ đề gì?",
+     "options": [
+      "Cách lập trình Scratch",
+      "Tết Nguyên đán và phong tục ngày Tết ba miền",
+      "Cách gõ phím số",
+      "Cách chèn hình vào văn bản"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nội dung video ở Nhiệm vụ 1.\nCách nghĩ: video này nói về một ngày lễ lớn nhất trong năm của người Việt và phong tục của miền Bắc, miền Trung, miền Nam."
+    },
+    {
+     "id": "t4-q11",
+     "q": "Tết Nguyên đán có phong tục ở ba miền nào của nước ta?",
+     "options": [
+      "Bắc, Trung, Nam",
+      "Đông, Tây, Nam",
+      "Trên, dưới, giữa",
+      "Núi, biển, đồng bằng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tên ba miền của Việt Nam.\nCách nghĩ: nước ta trải dài, chia thành ba miền: miền có Hà Nội, miền có Huế, miền có Thành phố Hồ Chí Minh."
+    },
+    {
+     "id": "t4-q12",
+     "q": "Nhiệm vụ 2 yêu cầu xem video về các truyền thuyết thời kì nào?",
+     "options": [
+      "Thời nhà Nguyễn",
+      "Thời hiện đại",
+      "Thời Hùng Vương",
+      "Thời tương lai"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Thời kì của các truyền thuyết trong Nhiệm vụ 2.\nCách nghĩ: “Sự tích quả dưa hấu”, “Sơn Tinh, Thuỷ Tinh”, “Bánh chưng, bánh giầy” là truyền thuyết về thời các vua dựng nước đầu tiên của nước ta."
+    },
+    {
+     "id": "t4-q13",
+     "q": "Ví dụ truyền thuyết thời Hùng Vương được nhắc trong bài là gì?",
+     "options": [
+      "Cô bé quàng khăn đỏ",
+      "Nàng Bạch Tuyết",
+      "Sự tích quả dưa hấu",
+      "Ba chú lợn con"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Một truyền thuyết thời Hùng Vương.\nCách nghĩ: truyền thuyết thời Hùng Vương là chuyện xưa của Việt Nam, kể về thời các vua Hùng dựng nước. Truyện nào có nhân vật sống ở thời vua Hùng?\nTự kiểm tra: nhớ lại các truyện con đã xem trong video ở Nhiệm vụ 2."
+    },
+    {
+     "id": "t4-q14",
+     "q": "Trong “Sự tích quả dưa hấu”, nhân vật nào đã trồng được giống dưa hấu trên đảo hoang?",
+     "options": [
+      "Mai An Tiêm",
+      "Thánh Gióng",
+      "Sơn Tinh",
+      "Lang Liêu"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nhân vật chính của truyện.\nCách nghĩ: con nhớ lại video: người con nuôi của vua Hùng bị đày ra đảo, nhặt hạt giống chim thả xuống rồi trồng ra quả dưa ruột đỏ. Tên người đó là gì?\nTự kiểm tra: Lang Liêu là người làm bánh chưng, bánh giầy."
+    },
+    {
+     "id": "t4-q15",
+     "q": "Luyện tập 1 yêu cầu kể tên video về chủ đề gì?",
+     "options": [
+      "Cách nấu ăn",
+      "Thế giới động vật hoang dã",
+      "Các môn thể thao",
+      "Truyền thống chống giặc ngoại xâm của dân tộc"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chủ đề video ở Luyện tập 1.\nCách nghĩ: ví dụ được nêu là video về Ngô Quyền và trận Bạch Đằng – đó là chủ đề gì của lịch sử dân tộc?"
+    },
+    {
+     "id": "t4-q16",
+     "q": "Chiến thắng Bạch Đằng năm 938 do ai lãnh đạo?",
+     "options": [
+      "Hai Bà Trưng",
+      "Ngô Quyền",
+      "Trần Hưng Đạo",
+      "Lê Lợi"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Người chỉ huy trận Bạch Đằng năm 938.\nCách nghĩ: trận này mở ra thời kì độc lập lâu dài. Vị anh hùng đã cho cắm cọc ở cửa sông Bạch Đằng năm 938 là ai?"
+    },
+    {
+     "id": "t4-q17",
+     "q": "Trận Bạch Đằng do Ngô Quyền lãnh đạo diễn ra vào năm nào?",
+     "options": [
+      "1288",
+      "938",
+      "1945",
+      "40"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Năm diễn ra trận Bạch Đằng của Ngô Quyền.\nCách nghĩ: con nhớ lại video: đây là thế kỉ X, một số có ba chữ số.\nChú ý: năm 1288 cũng có trận Bạch Đằng nhưng do Trần Hưng Đạo chỉ huy."
+    },
+    {
+     "id": "t4-q18",
+     "q": "Ngô Quyền đã cho cắm gì ở cửa sông Bạch Đằng để đánh giặc?",
+     "options": [
+      "Cờ lau",
+      "Những chiếc thuyền lớn",
+      "Hàng rào tre",
+      "Cọc gỗ nhọn bịt sắt"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Vật được cắm dưới lòng sông.\nCách nghĩ: khi nước triều rút, vật này nhô lên làm thủng, vỡ thuyền giặc. Vật đó phải nhọn và cứng.\nTự kiểm tra: cờ lau gắn với chuyện Đinh Bộ Lĩnh lúc nhỏ."
+    },
+    {
+     "id": "t4-q19",
+     "q": "Ngô Quyền đã lợi dụng hiện tượng tự nhiên nào để thắng giặc trên sông Bạch Đằng?",
+     "options": [
+      "Thuỷ triều lên xuống",
+      "Động đất",
+      "Tuyết rơi",
+      "Núi lửa"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hiện tượng tự nhiên giúp ta thắng.\nCách nghĩ: cửa sông gần biển, nước lúc lên cao, lúc rút xuống theo giờ. Hiện tượng đó gọi là gì?"
+    },
+    {
+     "id": "t4-q20",
+     "q": "Luyện tập 2: Ứng dụng nào thường dùng để xem video trên máy tính hoặc điện thoại?",
+     "options": [
+      "Microsoft Word",
+      "Paint",
+      "YouTube",
+      "Calculator (Máy tính bỏ túi)"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ứng dụng xem video.\nCách nghĩ: ứng dụng này có biểu tượng hình chữ nhật đỏ với nút phát màu trắng ở giữa.\nTự kiểm tra: Word dùng để soạn thảo văn bản."
+    },
+    {
+     "id": "t4-q21",
+     "q": "Phần Vận dụng của Bài 12A yêu cầu em làm gì?",
+     "options": [
+      "Lập trình chú mèo vẽ hình tam giác",
+      "Luyện gõ các từ chỉ màu sắc",
+      "Tạo hiệu ứng chuyển trang",
+      "Kể tên sản phẩm đa phương tiện giới thiệu lịch sử hoặc văn hoá quê hương em"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhiệm vụ của phần Vận dụng Bài 12A.\nCách nghĩ: bài này về đa phương tiện và tìm hiểu lịch sử, văn hoá. Phần vận dụng đưa con về gần hơn: nơi con sinh ra, lớn lên."
+    },
+    {
+     "id": "t4-q22",
+     "q": "Trước khi xem một video để học, em nên làm gì?",
+     "options": [
+      "Tắt hết âm thanh",
+      "Nghĩ xem mình muốn tìm hiểu điều gì trong video",
+      "Xem thật nhanh cho xong",
+      "Bấm vào mọi quảng cáo"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc chuẩn bị trước khi xem video học tập.\nCách nghĩ: nếu biết trước mình cần tìm hiểu gì, khi xem con sẽ chú ý điều gì hơn?"
+    },
+    {
+     "id": "t4-q23",
+     "q": "Sau khi xem video ở Nhiệm vụ 1 và 2, em được yêu cầu làm gì?",
+     "options": [
+      "Kể lại những chi tiết, điều thú vị em học được",
+      "Xoá video khỏi máy",
+      "Gõ lại toàn bộ lời trong video",
+      "Đổi tên tệp video"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hoạt động sau khi xem.\nCách nghĩ: mục đích xem video là để học. Cách nào cho thầy cô biết con đã hiểu và nhớ nội dung?"
+    },
+    {
+     "id": "t4-q24",
+     "q": "Đang xem video thì xuất hiện nội dung đáng sợ, không phù hợp. Em nên làm gì?",
+     "options": [
+      "Xem tiếp đến hết",
+      "Chia sẻ cho các bạn cùng xem",
+      "Dừng xem và báo ngay với thầy cô hoặc bố mẹ",
+      "Tắt máy tính rồi không nói với ai"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách xử lí nội dung không phù hợp.\nCách nghĩ: khi gặp điều không an toàn trên mạng, ai là người giúp con xử lí đúng?\nTự kiểm tra: chia sẻ cho bạn sẽ làm bạn cũng gặp nội dung xấu."
+    },
+    {
+     "id": "t4-q25",
+     "q": "Việc nào giúp bảo vệ mắt khi xem video trên máy tính?",
+     "options": [
+      "Ngồi sát màn hình",
+      "Xem liên tục nhiều giờ",
+      "Ngồi cách màn hình hợp lí và không xem quá lâu",
+      "Tắt đèn phòng khi xem"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thói quen tốt cho mắt.\nCách nghĩ: mắt mỏi khi nhìn gần và nhìn lâu. Vậy nên ngồi thế nào, xem bao lâu?"
+    },
+    {
+     "id": "t4-q26",
+     "q": "Khi xem video trong phòng máy có nhiều bạn, em nên chỉnh âm lượng thế nào?",
+     "options": [
+      "Vừa phải hoặc dùng tai nghe, không làm ồn người khác",
+      "To hết cỡ",
+      "Tắt hẳn tiếng nhưng vẫn mở to loa",
+      "To hơn máy của bạn bên cạnh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách dùng âm lượng lịch sự.\nCách nghĩ: các bạn khác cũng đang xem video của mình. Nếu máy con quá to thì các bạn thấy thế nào?"
+    },
+    {
+     "id": "t4-q27",
+     "q": "Vì sao học lịch sử qua video thường dễ nhớ hơn chỉ đọc chữ?",
+     "options": [
+      "Vì video không có nội dung",
+      "Vì video luôn rất ngắn",
+      "Vì video không cần xem",
+      "Vì video có hình ảnh chuyển động và âm thanh sinh động"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ưu điểm của video khi học.\nCách nghĩ: video là sản phẩm đa phương tiện. Nhiều dạng thông tin cùng lúc (hình, tiếng) giúp con hình dung thế nào?"
+    },
+    {
+     "id": "t4-q28",
+     "q": "Nút Stop trong phần mềm xem video khác nút Pause ở điểm nào?",
+     "options": [
+      "Stop tạm dừng, Pause dừng hẳn",
+      "Stop dừng hẳn video, Pause chỉ tạm dừng để xem tiếp từ chỗ cũ",
+      "Stop dùng để xoá video",
+      "Hai nút giống hệt nhau"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? So sánh hai nút dừng.\nCách nghĩ: nhớ lại câu hỏi trước: muốn dừng để ghi chép rồi xem tiếp, con dùng nút nào? Còn nút kia, khi bấm phát lại thì video chạy từ đâu?\nTự kiểm tra: hai nút có tên khác nhau thì việc làm cũng khác nhau."
+    },
+    {
+     "id": "t4-q29",
+     "q": "Khi kể lại nội dung một video lịch sử cho cả lớp, em nên làm gì?",
+     "options": [
+      "Đọc thuộc lòng toàn bộ lời trong video",
+      "Kể những chi tiết chính theo đúng trình tự trong video bằng lời của mình",
+      "Chỉ nói tên video rồi thôi",
+      "Kể thêm những chi tiết tự bịa ra cho hấp dẫn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách kể lại nội dung video.\nCách nghĩ: các bạn nghe con kể cần hiểu được câu chuyện. Con nên kể ý chính hay đọc thuộc từng chữ? Có được thêm điều không có trong video không?\nTự kiểm tra: chỉ nói tên video thì các bạn chưa biết nội dung."
+    },
+    {
+     "id": "t4-q30",
+     "q": "Bài 12 trong sách Tin học 4 có hai phần 12A và 12B. Điều nào đúng?",
+     "options": [
+      "Cả hai phần đều nói về lập trình Scratch",
+      "Cả hai phần đều nói về hiệu ứng chuyển trang",
+      "Phần 12B nói về video lịch sử",
+      "Đó là hai phần để lựa chọn: đa phương tiện hoặc luyện gõ bàn phím"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nội dung của hai phần Bài 12.\nCách nghĩ: Bài 12A con đang học là về video, đa phương tiện. Con xem mục lục sách: Bài 12B có tên là gì, có giống Bài 12A không?\nTự kiểm tra: video lịch sử thuộc phần A, không phải phần B."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Bài 12B. Phần mềm luyện gõ bằng bàn phím",
+   "theory": {
+    "intro": "Bài 12B (phần lựa chọn của Bài 12) giúp con luyện gõ bàn phím bằng phần mềm Kiran’s Typing Tutor: gõ chữ hoa bằng phím Shift, gõ các từ chỉ màu sắc và luyện gõ hàng phím số. Con nhớ ôn lại cách đặt tay và gõ phím đúng cách đã học ở Bài 2.",
+    "sections": [
+     {
+      "heading": "1. Phần mềm Kiran’s Typing Tutor",
+      "content": "Kiran’s Typing Tutor là phần mềm luyện gõ bàn phím.\nBước 1: Khởi động phần mềm. Ở màn hình chính, nháy nút Kids Typing (luyện gõ dành cho trẻ em).\nBước 2: Trong mục Course (khoá học), chọn bài luyện, ví dụ Colours (màu sắc) hoặc Numbers (chữ số).\nBước 3: Gõ theo các chữ, từ mà phần mềm hiển thị.\nBước 4: Luyện xong, nháy nút Close để quay về màn hình chính.",
+      "examples": [
+       "Luyện tập: chọn Kids Typing → Course → Colours để gõ các từ chỉ màu sắc (red, blue, green...).",
+       "Vận dụng: chọn Kids Typing → Course → Numbers để luyện gõ hàng phím số."
+      ]
+     },
+     {
+      "heading": "2. Phím Shift và cách gõ chữ hoa",
+      "content": "Bàn phím có hai phím Shift: một bên trái, một bên phải (hàng phím dưới).\nMuốn gõ chữ hoa: nhấn giữ phím Shift rồi gõ phím chữ cái.\nMuốn gõ kí tự phía trên của phím có hai kí tự (ví dụ phím số 1 có thêm dấu !): nhấn giữ Shift rồi gõ phím đó.\nQuy tắc dùng hai phím Shift: phím cần gõ nằm ở nửa bên trái bàn phím (do tay trái gõ) thì dùng ngón út tay phải nhấn Shift bên phải; phím cần gõ nằm ở nửa bên phải (do tay phải gõ) thì dùng ngón út tay trái nhấn Shift bên trái. Hai tay phối hợp như vậy giúp gõ nhanh và đúng.",
+      "examples": [
+       "Gõ chữ “A” hoa: phím A do tay trái gõ → ngón út tay phải giữ Shift bên phải, ngón út tay trái gõ A.",
+       "Gõ chữ “L” hoa: phím L do tay phải gõ → ngón út tay trái giữ Shift bên trái, ngón áp út tay phải gõ L."
+      ]
+     },
+     {
+      "heading": "3. Các phím khác cần biết",
+      "content": "- Phím Tab, Ctrl, Alt cũng nằm ở hai bên bàn phím nhưng không dùng để gõ chữ hoa.\n- Hàng phím số nằm trên cùng (trên hàng phím trên), gồm các số 1, 2, ..., 9, 0. Khi gõ số, các ngón tay vươn lên từ hàng phím cơ sở rồi trở về.\n- Hàng phím cơ sở: A S D F G H J K L ; – hai phím F và J có gờ nổi để đặt hai ngón trỏ.",
+      "examples": [
+       "Gõ số 5: ngón trỏ tay trái vươn từ phím F lên phím 5 rồi trở về F."
+      ]
+     },
+     {
+      "heading": "4. Luyện gõ đúng cách",
+      "content": "- Ngồi thẳng lưng, mắt nhìn ngang màn hình, hai tay đặt nhẹ lên hàng phím cơ sở.\n- Gõ đúng ngón quy định cho mỗi phím, cố gắng không nhìn bàn phím.\n- Gõ đều tay, chính xác trước rồi mới nhanh dần.\n- Luyện tập thường xuyên mỗi ngày một ít.",
+      "examples": [
+       "Bạn Hùng gõ nhanh nhưng sai nhiều – Hùng nên gõ chậm lại cho đúng, rồi tăng tốc dần."
+      ]
+     }
+    ],
+    "memorize": [
+     "Phần mềm luyện gõ trong bài: Kiran’s Typing Tutor (nút Kids Typing, mục Course).",
+     "Bài Colours: gõ từ chỉ màu sắc; bài Numbers: luyện hàng phím số.",
+     "Muốn gõ chữ hoa: nhấn giữ Shift rồi gõ chữ cái.",
+     "Phím do tay trái gõ → dùng Shift bên phải; phím do tay phải gõ → dùng Shift bên trái.",
+     "Phím có hai kí tự: giữ Shift để gõ kí tự phía trên.",
+     "Nút Close: quay về màn hình chính của phần mềm."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t5-q1",
+     "q": "Phần mềm luyện gõ bàn phím được dùng trong Bài 12B có tên là gì?",
+     "options": [
+      "Windows Media Player",
+      "Microsoft Word",
+      "Kiran’s Typing Tutor",
+      "Scratch"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên phần mềm luyện gõ.\nDấu hiệu nhận biết: “Typing” là đánh máy, gõ phím; “Tutor” là người dạy kèm.\nTự kiểm tra: Windows Media Player để xem video."
+    },
+    {
+     "id": "t5-q2",
+     "q": "Ở màn hình chính của Kiran’s Typing Tutor, em nháy nút nào để vào phần luyện gõ cho trẻ em?",
+     "options": [
+      "Kids Typing",
+      "Close",
+      "Save",
+      "Insert"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nút vào phần luyện gõ dành cho thiếu nhi.\nDấu hiệu nhận biết: “Kids” nghĩa là trẻ em.\nTự kiểm tra: nút Close dùng để đóng, quay về."
+    },
+    {
+     "id": "t5-q3",
+     "q": "Trong Kiran’s Typing Tutor, các bài luyện (Colours, Numbers...) được chọn ở mục nào?",
+     "options": [
+      "File",
+      "Transitions",
+      "Picture",
+      "Course"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Mục chứa danh sách bài luyện.\nCách nghĩ: tên mục là từ tiếng Anh có nghĩa là “khoá học”. Một khoá học gồm nhiều bài học.\nTự kiểm tra: Transitions là dải lệnh của PowerPoint."
+    },
+    {
+     "id": "t5-q4",
+     "q": "Bài luyện Colours giúp em luyện gõ gì?",
+     "options": [
+      "Hàng phím số",
+      "Các từ chỉ màu sắc",
+      "Các dấu câu",
+      "Tên các con vật"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nội dung bài Colours.\nDấu hiệu nhận biết: “Colours” là tiếng Anh, nghĩa là các màu sắc (red, blue, green...)."
+    },
+    {
+     "id": "t5-q5",
+     "q": "Phần Vận dụng của Bài 12B yêu cầu em chọn bài luyện nào để luyện gõ hàng phím số?",
+     "options": [
+      "Colours",
+      "Numbers",
+      "Kids Typing",
+      "Close"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Bài luyện gõ hàng phím số.\nCách nghĩ: “số” trong tiếng Anh là “number”. Tên bài là dạng số nhiều của từ đó."
+    },
+    {
+     "id": "t5-q6",
+     "q": "Luyện gõ xong, em nháy nút nào để quay về màn hình chính?",
+     "options": [
+      "Kids Typing",
+      "Course",
+      "Numbers",
+      "Close"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nút thoát khỏi bài luyện.\nCách nghĩ: nút này có nghĩa là “đóng” bài đang luyện lại.\nTự kiểm tra: Numbers là tên một bài luyện, không phải nút thoát."
+    },
+    {
+     "id": "t5-q7",
+     "q": "Thứ tự đúng các bước luyện gõ từ chỉ màu sắc là:",
+     "options": [
+      "Mở phần mềm → Kids Typing → Course → Colours → gõ theo phần mềm → Close",
+      "Close → Colours → Kids Typing → mở phần mềm",
+      "Mở phần mềm → Close → gõ theo phần mềm",
+      "Colours → mở phần mềm → Numbers"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Sắp xếp các bước luyện gõ.\nCách nghĩ: trước hết phải mở phần mềm; vào phần cho trẻ em; chọn khoá học rồi chọn bài; gõ; cuối cùng mới đóng lại."
+    },
+    {
+     "id": "t5-q8",
+     "q": "Muốn gõ chữ cái in hoa, em nhấn giữ phím nào rồi gõ chữ cái?",
+     "options": [
+      "Tab",
+      "Ctrl",
+      "Shift",
+      "Alt"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím dùng để gõ chữ hoa.\nCách nghĩ: phím này có hình mũi tên chỉ lên, có ở cả hai bên của hàng phím dưới.\nTự kiểm tra: Tab dùng để nhảy cách một khoảng lớn."
+    },
+    {
+     "id": "t5-q9",
+     "q": "Bàn phím có mấy phím Shift?",
+     "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Số phím Shift.\nCách nghĩ: con nhìn hàng phím dưới của bàn phím: phía bên trái có một phím Shift, phía bên phải thì sao?"
+    },
+    {
+     "id": "t5-q10",
+     "q": "Để gõ chữ hoa “A” (phím A do tay trái gõ), em dùng phím Shift nào?",
+     "options": [
+      "Shift bên trái",
+      "Shift bên phải",
+      "Không cần phím Shift",
+      "Phím Ctrl bên trái"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn phím Shift phù hợp.\nDấu hiệu nhận biết: phím A nằm ở nửa trái, do tay trái gõ.\nCách nghĩ: tay trái đang bận gõ A thì tay nào rảnh để nhấn Shift? Phím Shift ở phía tay đó."
+    },
+    {
+     "id": "t5-q11",
+     "q": "Để gõ chữ hoa “L” (phím L do tay phải gõ), em dùng phím Shift nào?",
+     "options": [
+      "Shift bên trái",
+      "Shift bên phải",
+      "Phím Tab",
+      "Phím Alt"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chọn phím Shift khi gõ chữ L hoa.\nDấu hiệu nhận biết: phím L nằm ở nửa phải bàn phím.\nCách nghĩ: tay phải gõ L, vậy tay nào nhấn Shift?"
+    },
+    {
+     "id": "t5-q12",
+     "q": "Quy tắc dùng hai phím Shift là gì?",
+     "options": [
+      "Luôn dùng Shift bên trái",
+      "Luôn dùng Shift bên phải",
+      "Phím do tay trái gõ thì dùng Shift bên phải, phím do tay phải gõ thì dùng Shift bên trái",
+      "Phím do tay trái gõ thì dùng Shift bên trái"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Quy tắc chọn phím Shift.\nCách nghĩ: một tay gõ phím chữ, tay còn lại nhấn Shift – hai tay chia việc cho nhau. Nếu cùng một tay vừa nhấn Shift vừa gõ chữ thì có khó không?"
+    },
+    {
+     "id": "t5-q13",
+     "q": "Em muốn gõ chữ hoa “K”. Em làm thế nào?",
+     "options": [
+      "Ngón út tay phải giữ Shift bên phải, tay phải gõ phím K",
+      "Gõ phím K hai lần",
+      "Ngón út tay trái giữ Shift bên trái, tay phải gõ phím K",
+      "Nhấn phím Tab rồi gõ K"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách gõ chữ K hoa.\nDấu hiệu nhận biết: phím K nằm ở nửa phải bàn phím, do tay phải gõ.\nCách nghĩ: áp dụng quy tắc chia việc cho hai tay: tay gõ chữ và tay nhấn Shift phải khác nhau."
+    },
+    {
+     "id": "t5-q14",
+     "q": "Em muốn gõ chữ hoa “D”. Em dùng phím Shift nào?",
+     "options": [
+      "Shift bên phải",
+      "Shift bên trái",
+      "Không dùng Shift",
+      "Phím Ctrl"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chọn Shift khi gõ chữ D hoa.\nCách nghĩ: phím D nằm ở hàng phím cơ sở, bên tay nào? Tay đó gõ chữ, tay kia nhấn Shift."
+    },
+    {
+     "id": "t5-q15",
+     "q": "Các phím có hai kí tự (ví dụ phím số 1 có thêm dấu !). Muốn gõ kí tự ở phía trên, em làm thế nào?",
+     "options": [
+      "Gõ phím đó hai lần",
+      "Nhấn phím Tab rồi gõ phím đó",
+      "Nhấn phím Alt rồi gõ phím đó",
+      "Nhấn giữ Shift rồi gõ phím đó"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách gõ kí tự phía trên của phím.\nCách nghĩ: gõ chữ hoa và gõ kí tự phía trên đều dùng chung một phím trợ giúp. Đó là phím nào?"
+    },
+    {
+     "id": "t5-q16",
+     "q": "Phím nào sau đây KHÔNG dùng để gõ chữ hoa?",
+     "options": [
+      "Shift bên trái",
+      "Tab",
+      "Shift bên phải",
+      "Caps Lock"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm phím không giúp gõ chữ hoa.\nCách nghĩ: nhớ lại các cách gõ chữ hoa: giữ một phím trong lúc gõ chữ, hoặc bật một chế độ có đèn báo trên bàn phím. Phím nào không thuộc các cách đó?\nTự kiểm tra: nghĩ xem phím con chọn thường được dùng để làm gì."
+    },
+    {
+     "id": "t5-q17",
+     "q": "Hàng phím số nằm ở đâu trên bàn phím?",
+     "options": [
+      "Dưới cùng, cạnh phím cách",
+      "Trên cùng, phía trên hàng phím trên",
+      "Ở giữa hàng phím cơ sở",
+      "Không có trên bàn phím"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Vị trí hàng phím số.\nCách nghĩ: con nhìn bàn phím: hàng phím Q W E R T Y nằm trên hàng phím cơ sở. Hàng có các số 1, 2, 3... nằm ở đâu so với hàng đó?"
+    },
+    {
+     "id": "t5-q18",
+     "q": "Hai phím nào trên hàng phím cơ sở có gờ nổi để đặt hai ngón trỏ?",
+     "options": [
+      "A và L",
+      "D và K",
+      "G và H",
+      "F và J"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Hai phím có gờ.\nCách nghĩ: nhớ lại Bài 2: khi đặt tay, hai ngón trỏ đặt trên hai phím có gờ để không cần nhìn bàn phím. Hai phím đó ở bên trái G và bên phải H."
+    },
+    {
+     "id": "t5-q19",
+     "q": "Hàng phím cơ sở gồm các phím nào?",
+     "options": [
+      "A S D F G H J K L ;",
+      "Q W E R T Y U I O P",
+      "Z X C V B N M",
+      "1 2 3 4 5 6 7 8 9 0"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Các phím của hàng cơ sở.\nCách nghĩ: hàng cơ sở là nơi đặt các ngón tay khi bắt đầu gõ, có hai phím có gờ F và J.\nTự kiểm tra: hàng có Q W E là hàng phím trên."
+    },
+    {
+     "id": "t5-q20",
+     "q": "Khi gõ phím số, các ngón tay làm thế nào?",
+     "options": [
+      "Đặt cố định trên hàng phím số",
+      "Chỉ dùng một ngón trỏ để gõ",
+      "Vươn lên từ hàng phím cơ sở để gõ rồi trở về hàng cơ sở",
+      "Dùng ngón cái để gõ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách gõ hàng phím số.\nCách nghĩ: khi gõ hàng phím trên, các ngón tay cũng vươn lên rồi trở về. Hàng phím số còn cao hơn nữa – có làm khác không?"
+    },
+    {
+     "id": "t5-q21",
+     "q": "Khi luyện gõ, điều nào sau đây là đúng?",
+     "options": [
+      "Gõ thật nhanh, sai cũng không sao",
+      "Nhìn bàn phím mọi lúc",
+      "Chỉ dùng hai ngón trỏ để gõ",
+      "Gõ chính xác trước, rồi tăng tốc độ dần"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách luyện gõ tốt.\nCách nghĩ: nếu gõ nhanh mà sai nhiều thì phải sửa lại nhiều lần. Vậy nên ưu tiên điều gì trước?"
+    },
+    {
+     "id": "t5-q22",
+     "q": "Tư thế ngồi đúng khi luyện gõ bàn phím là:",
+     "options": [
+      "Cúi sát vào bàn phím",
+      "Ngồi thẳng lưng, mắt nhìn ngang màn hình, hai tay đặt nhẹ trên hàng phím cơ sở",
+      "Nằm trên ghế để gõ",
+      "Ngồi nghiêng một bên"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tư thế ngồi khi gõ phím.\nCách nghĩ: tư thế nào giúp lưng không đau, mắt không mỏi?"
+    },
+    {
+     "id": "t5-q23",
+     "q": "Bạn Hùng gõ nhanh nhưng sai rất nhiều chữ. Em khuyên Hùng điều gì?",
+     "options": [
+      "Gõ chậm lại cho đúng ngón, đúng phím, rồi nhanh dần",
+      "Gõ nhanh hơn nữa",
+      "Không cần luyện gõ",
+      "Nhìn bàn phím và chỉ dùng một ngón"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lời khuyên cho bạn gõ sai nhiều.\nCách nghĩ: gõ sai nhiều vì vội. Muốn gõ đúng thì nên đi chậm hay đi nhanh trước?"
+    },
+    {
+     "id": "t5-q24",
+     "q": "Để gõ được số 5, ngón tay nào của tay trái vươn lên từ phím F?",
+     "options": [
+      "Ngón út",
+      "Ngón cái",
+      "Ngón trỏ",
+      "Ngón áp út"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ngón tay gõ phím 5.\nCách nghĩ: phím F do ngón nào đặt lên? Các phím nằm thẳng phía trên F (R, 4, 5...) do cùng ngón đó phụ trách.\nTự kiểm tra: ngón cái chỉ dùng để gõ phím cách."
+    },
+    {
+     "id": "t5-q25",
+     "q": "Trong bài Colours, em gõ từ “red”. Từ này có nghĩa là màu gì?",
+     "options": [
+      "Màu xanh lam",
+      "Màu vàng",
+      "Màu đỏ",
+      "Màu xanh lá"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nghĩa của từ red.\nCách nghĩ: con nhớ tiếng Anh: màu của quả cà chua chín, của lá cờ Tổ quốc là gì?"
+    },
+    {
+     "id": "t5-q26",
+     "q": "Muốn gõ dấu chấm than “!” (nằm phía trên phím số 1), em làm thế nào?",
+     "options": [
+      "Giữ Shift bên phải rồi gõ phím số 1",
+      "Gõ phím số 1 hai lần",
+      "Giữ Shift bên trái rồi gõ phím số 1 bằng tay trái",
+      "Giữ Tab rồi gõ phím số 1"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách gõ dấu “!”.\nDấu hiệu nhận biết: dấu này là kí tự phía trên của phím số 1; phím số 1 nằm ở mép trái bàn phím, do ngón út tay trái gõ.\nCách nghĩ: kí tự phía trên cần phím gì? Tay trái đang gõ thì tay nào nhấn phím đó?"
+    },
+    {
+     "id": "t5-q27",
+     "q": "Phát biểu nào đúng về phần mềm luyện gõ bàn phím?",
+     "options": [
+      "Giúp em vẽ tranh",
+      "Giúp em xem video lịch sử",
+      "Giúp em lập trình rô-bốt",
+      "Giúp em luyện gõ đúng ngón, nhanh và chính xác hơn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tác dụng của phần mềm luyện gõ.\nCách nghĩ: tên phần mềm có chữ “Typing” – nó giúp con rèn kĩ năng gì?"
+    },
+    {
+     "id": "t5-q28",
+     "q": "Vì sao nên luyện gõ phím thường xuyên mỗi ngày một ít?",
+     "options": [
+      "Để bàn phím sạch hơn",
+      "Để các ngón tay quen vị trí phím, gõ nhanh và chính xác hơn",
+      "Để máy tính chạy nhanh hơn",
+      "Để không cần dùng chuột nữa"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lợi ích của luyện tập đều đặn.\nCách nghĩ: giống học đàn hay đi xe đạp: tập đều đặn thì tay chân sẽ thế nào với các động tác?"
+    },
+    {
+     "id": "t5-q29",
+     "q": "Em muốn gõ chữ “Hà” có chữ H viết hoa. Phím H do tay phải gõ. Em dùng phím Shift nào?",
+     "options": [
+      "Shift bên phải",
+      "Shift bên trái",
+      "Phím Tab",
+      "Không cần phím nào"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn phím Shift khi gõ chữ H hoa.\nDấu hiệu nhận biết: đề đã cho biết tay phải gõ phím H.\nCách nghĩ: tay phải đang gõ chữ thì tay nào rảnh để giữ Shift? Phím Shift nằm ở phía tay đó."
+    },
+    {
+     "id": "t5-q30",
+     "q": "Bạn Mai dùng ngón út tay trái giữ Shift bên trái rồi cũng dùng tay trái gõ chữ “Q” hoa. Mai làm như vậy có đúng quy tắc không?",
+     "options": [
+      "Đúng, vì Q nằm bên trái",
+      "Đúng, vì phím Shift nào cũng như nhau",
+      "Chưa đúng, vì chữ Q không gõ hoa được",
+      "Chưa đúng, vì phím Q do tay trái gõ nên phải dùng Shift bên phải"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhận xét cách gõ của Mai.\nDấu hiệu nhận biết: phím Q nằm ở góc trái bàn phím.\nCách nghĩ: theo quy tắc, tay gõ chữ và tay nhấn Shift có được là cùng một tay không?"
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Bài 13. Chơi với máy tính",
+   "theory": {
+    "intro": "Chủ đề 6 – Giải quyết vấn đề với sự trợ giúp của máy tính. Bài 13 cho con biết: muốn máy tính làm việc (kể cả chơi trò chơi) thì phải ra lệnh cho máy tính bằng chương trình. Con làm quen với phần mềm lập trình Scratch qua trò chơi “Điều khiển rô-bốt”.",
+    "sections": [
+     {
+      "heading": "1. Ra lệnh để điều khiển rô-bốt",
+      "content": "Nếu rô-bốt là một nhân vật trong máy tính, con điều khiển nó bằng cách đưa ra các chỉ dẫn bằng một ngôn ngữ phù hợp mà rô-bốt (máy tính) hiểu được.\nMỗi chỉ dẫn để ra lệnh cho máy tính làm một việc gọi là một câu lệnh (lệnh).\nCác câu lệnh được sắp xếp theo một trình tự nhất định tạo thành chương trình. Máy tính thực hiện các lệnh lần lượt từ trên xuống dưới.",
+      "examples": [
+       "Dãy chỉ dẫn: “Đi thẳng 3 bước, quay phải” lặp lại 4 lần → người (hoặc rô-bốt) đi theo một hình vuông và trở về chỗ cũ."
+      ]
+     },
+     {
+      "heading": "2. Ngôn ngữ lập trình và Scratch",
+      "content": "Ngôn ngữ dùng để viết chương trình cho máy tính gọi là ngôn ngữ lập trình.\nViết chương trình là tạo ra các câu lệnh và sắp xếp chúng theo một trình tự để máy tính thực hiện.\nScratch là một ngôn ngữ lập trình trực quan: con không phải gõ lệnh mà kéo thả các khối lệnh có màu sắc và ghép chúng lại. Các lệnh trong Scratch có thể hiển thị bằng tiếng Việt.\nCác trò chơi trên máy tính cũng được tạo ra bằng cách viết chương trình. Máy tính có thể “chơi” trò chơi khi thực hiện chương trình đó.",
+      "examples": [
+       "Khối lệnh “di chuyển 10 bước” trong Scratch là một câu lệnh: chú mèo sẽ đi thẳng 10 bước."
+      ]
+     },
+     {
+      "heading": "3. Khởi động Scratch và mở tệp trò chơi",
+      "content": "Bước 1: Nháy đúp chuột vào biểu tượng Scratch (hình chú mèo) trên màn hình nền để khởi động.\nBước 2: Nháy vào biểu tượng quả địa cầu ở góc trên bên trái, chọn ngôn ngữ Tiếng Việt.\nBước 3: Chọn Tập tin → Mở từ máy tính, tìm và mở tệp chương trình trò chơi (ví dụ tệp “Robot” – trò chơi “Điều khiển rô-bốt”).",
+      "examples": [
+       "Màn hình Scratch đang hiện tiếng Anh → nháy quả địa cầu → chọn Tiếng Việt, các khối lệnh sẽ hiện chữ tiếng Việt."
+      ]
+     },
+     {
+      "heading": "4. Chạy, dừng chương trình và thoát Scratch",
+      "content": "- Chạy chương trình: nháy chuột vào nút lá cờ xanh (hoặc nháy vào khối lệnh).\n- Dừng chương trình: nháy vào nút dừng màu đỏ (bên cạnh lá cờ xanh).\n- Muốn chơi lại: nháy lá cờ xanh lần nữa.\n- Thoát Scratch: nháy nút X ở góc trên bên phải cửa sổ.\nỞ phần Vận dụng, con mở tệp “Trochoi”, chạy chương trình và chơi trò chơi theo các bước trên.",
+      "examples": [
+       "Chơi trò “Điều khiển rô-bốt” nhiều lần: cờ xanh để bắt đầu, nút đỏ để dừng, cờ xanh để chơi ván mới."
+      ]
+     }
+    ],
+    "memorize": [
+     "Câu lệnh là chỉ dẫn để ra lệnh cho máy tính làm việc.",
+     "Chương trình là các câu lệnh được sắp xếp theo một trình tự; máy tính thực hiện lần lượt từ trên xuống dưới.",
+     "Ngôn ngữ dùng để viết chương trình gọi là ngôn ngữ lập trình; Scratch là một ngôn ngữ lập trình trực quan.",
+     "Lập trình Scratch bằng cách kéo thả các khối lệnh; lệnh có thể hiện bằng tiếng Việt.",
+     "Quả địa cầu: chọn ngôn ngữ; Tập tin → Mở từ máy tính: mở tệp.",
+     "Lá cờ xanh: chạy chương trình; nút đỏ: dừng chương trình."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t6-q1",
+     "q": "Nếu rô-bốt là một nhân vật trong máy tính, em điều khiển nó bằng cách nào?",
+     "options": [
+      "Nói to vào màn hình",
+      "Lắc mạnh con chuột",
+      "Đưa ra các chỉ dẫn bằng ngôn ngữ phù hợp mà máy tính hiểu được",
+      "Tắt rồi bật lại máy tính"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách điều khiển nhân vật trong máy tính.\nCách nghĩ: rô-bốt trong máy tính chỉ làm theo những gì nó “hiểu”. Con phải đưa cho nó cái gì?"
+    },
+    {
+     "id": "t6-q2",
+     "q": "Chỉ dẫn để ra lệnh cho máy tính làm một việc gọi là gì?",
+     "options": [
+      "Câu lệnh",
+      "Tệp",
+      "Thư mục",
+      "Trang chiếu"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên gọi của một chỉ dẫn cho máy tính.\nCách nghĩ: chỉ dẫn đó là một “lệnh” để máy tính làm theo."
+    },
+    {
+     "id": "t6-q3",
+     "q": "Viết chương trình được hiểu là gì?",
+     "options": [
+      "Gõ một bài văn trong Word",
+      "Vẽ một bức tranh",
+      "Xem một video",
+      "Tạo ra các câu lệnh và sắp xếp chúng theo một trình tự để máy tính thực hiện"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nghĩa của “viết chương trình”.\nCách nghĩ: chương trình gồm những gì? Các thành phần ấy phải được xếp như thế nào?"
+    },
+    {
+     "id": "t6-q4",
+     "q": "Máy tính thực hiện các câu lệnh trong chương trình như thế nào?",
+     "options": [
+      "Từ dưới lên trên",
+      "Lần lượt theo trình tự, từ trên xuống dưới",
+      "Chọn ngẫu nhiên một lệnh",
+      "Thực hiện tất cả cùng một lúc"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thứ tự máy tính làm theo lệnh.\nCách nghĩ: các khối lệnh trong Scratch được ghép nối tiếp nhau thành một cột. Máy làm lệnh nào trước?"
+    },
+    {
+     "id": "t6-q5",
+     "q": "Ngôn ngữ dùng để viết chương trình cho máy tính gọi là gì?",
+     "options": [
+      "Ngôn ngữ kí hiệu",
+      "Ngôn ngữ lập trình",
+      "Tiếng mẹ đẻ",
+      "Ngôn ngữ cơ thể"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên loại ngôn ngữ để viết chương trình.\nCách nghĩ: viết chương trình còn được gọi là “lập trình”. Ngôn ngữ dùng để làm việc đó tên là gì?"
+    },
+    {
+     "id": "t6-q6",
+     "q": "Scratch là gì?",
+     "options": [
+      "Một phần mềm soạn thảo văn bản",
+      "Một phần mềm xem video",
+      "Một trang web tìm kiếm",
+      "Một ngôn ngữ lập trình trực quan"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Scratch là loại gì.\nCách nghĩ: trong Scratch con ghép các khối lệnh để điều khiển nhân vật – đó là việc lập trình. “Trực quan” nghĩa là nhìn thấy được, kéo thả được."
+    },
+    {
+     "id": "t6-q7",
+     "q": "Để lập trình bằng Scratch, em làm thế nào?",
+     "options": [
+      "Kéo thả và ghép các khối lệnh",
+      "Gõ thật nhiều chữ bằng tiếng Anh",
+      "Vẽ hình bằng bút chì",
+      "Nói lệnh vào micro"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách tạo chương trình trong Scratch.\nCách nghĩ: các lệnh Scratch có dạng gì, màu sắc ra sao? Con đưa chúng vào chương trình bằng thao tác chuột nào?"
+    },
+    {
+     "id": "t6-q8",
+     "q": "Phát biểu nào đúng về Scratch?",
+     "options": [
+      "Scratch chỉ dùng được tiếng Anh",
+      "Scratch không thể tạo trò chơi",
+      "Các lệnh trong Scratch có thể hiển thị bằng tiếng Việt",
+      "Lệnh trong Scratch được thực hiện từ dưới lên trên"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm câu đúng về Scratch.\nCách nghĩ: nhớ nút quả địa cầu: nó cho con chọn ngôn ngữ nào cho các khối lệnh?\nTự kiểm tra: con đã chơi trò “Điều khiển rô-bốt” làm bằng Scratch."
+    },
+    {
+     "id": "t6-q9",
+     "q": "Phát biểu nào SAI?",
+     "options": [
+      "Có thể dùng Scratch để mô tả từng bước thực hiện một trò chơi",
+      "Các lệnh Scratch được sắp xếp theo trình tự tạo thành chương trình",
+      "Lệnh trong Scratch có thể viết bằng tiếng Việt",
+      "Máy tính không thể chơi trò chơi"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm câu sai.\nCách nghĩ: nhớ lại phần Luyện tập 1 của sách. Con vừa chơi trò chơi trên máy tính ở bài này – vậy câu nào nói ngược với điều con đã làm?"
+    },
+    {
+     "id": "t6-q10",
+     "q": "Các trò chơi trên máy tính được tạo ra bằng cách nào?",
+     "options": [
+      "Chụp ảnh màn hình",
+      "Viết chương trình bằng ngôn ngữ lập trình",
+      "Gõ văn bản trong Word",
+      "Tạo hiệu ứng chuyển trang"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Trò chơi máy tính được làm ra thế nào.\nCách nghĩ: trò chơi “Điều khiển rô-bốt” được làm bằng Scratch. Scratch là một ngôn ngữ gì?"
+    },
+    {
+     "id": "t6-q11",
+     "q": "Biểu tượng của phần mềm Scratch có hình gì?",
+     "options": [
+      "Chú mèo màu cam",
+      "Chữ W màu xanh",
+      "Chữ P màu cam",
+      "Quả địa cầu"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Hình biểu tượng Scratch.\nCách nghĩ: nhân vật mặc định xuất hiện trên sân khấu khi mở Scratch là con vật gì? Biểu tượng phần mềm có hình con vật đó.\nTự kiểm tra: chữ W là Word, chữ P là PowerPoint."
+    },
+    {
+     "id": "t6-q12",
+     "q": "Để khởi động Scratch, em làm thế nào?",
+     "options": [
+      "Nháy vào quả địa cầu",
+      "Nhấn phím F5",
+      "Nháy đúp chuột vào biểu tượng Scratch trên màn hình nền",
+      "Chọn File → Save"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách mở phần mềm Scratch.\nCách nghĩ: mở Word, PowerPoint con làm thế nào? Mở Scratch cũng làm tương tự với biểu tượng của nó."
+    },
+    {
+     "id": "t6-q13",
+     "q": "Biểu tượng quả địa cầu ở góc trên bên trái màn hình Scratch dùng để làm gì?",
+     "options": [
+      "Mở trang web",
+      "Chạy chương trình",
+      "Chọn ngôn ngữ hiển thị",
+      "Dừng chương trình"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Chức năng nút quả địa cầu.\nCách nghĩ: quả địa cầu tượng trưng cho các nước trên thế giới, mỗi nước một thứ tiếng. Nút này giúp con đổi gì?"
+    },
+    {
+     "id": "t6-q14",
+     "q": "Muốn Scratch hiện các lệnh bằng tiếng Việt, em làm thế nào?",
+     "options": [
+      "Nháy quả địa cầu rồi chọn Tiếng Việt",
+      "Nháy lá cờ xanh",
+      "Chọn Tập tin → Lưu về máy tính",
+      "Nháy nút dừng màu đỏ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách đổi ngôn ngữ trong Scratch.\nCách nghĩ: nút nào trong Scratch dùng để chọn ngôn ngữ? Sau khi nháy, con chọn tiếng nào trong danh sách?"
+    },
+    {
+     "id": "t6-q15",
+     "q": "Để mở tệp trò chơi “Robot” trong Scratch, em chọn lệnh nào?",
+     "options": [
+      "Tập tin → Lưu về máy tính",
+      "Quả địa cầu → Tiếng Việt",
+      "Nút lá cờ xanh",
+      "Tập tin → Mở từ máy tính"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Lệnh mở tệp đã lưu trên máy.\nCách nghĩ: tệp nằm sẵn trên máy tính. Trong bảng chọn Tập tin, lệnh nào có chữ “mở”?\nTự kiểm tra: “Lưu về máy tính” dùng để lưu, không phải mở."
+    },
+    {
+     "id": "t6-q16",
+     "q": "Thứ tự đúng để khởi động Scratch, chọn tiếng Việt và mở tệp là:",
+     "options": [
+      "Tập tin → Mở từ máy tính → nháy đúp biểu tượng Scratch",
+      "Nháy đúp biểu tượng Scratch → nháy quả địa cầu chọn Tiếng Việt → Tập tin → Mở từ máy tính",
+      "Nháy quả địa cầu → nháy đúp biểu tượng Scratch → lá cờ xanh",
+      "Lá cờ xanh → Tập tin → nháy đúp biểu tượng Scratch"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Sắp xếp các bước.\nCách nghĩ: chưa mở phần mềm thì con có thấy quả địa cầu và bảng chọn Tập tin không? Muốn đọc tên lệnh bằng tiếng Việt thì nên đổi ngôn ngữ trước hay sau khi mở tệp?\nTự kiểm tra: lá cờ xanh chỉ dùng khi đã có chương trình để chạy."
+    },
+    {
+     "id": "t6-q17",
+     "q": "Nút lá cờ xanh trong Scratch dùng để làm gì?",
+     "options": [
+      "Dừng chương trình",
+      "Chạy chương trình",
+      "Chọn ngôn ngữ",
+      "Lưu chương trình"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Chức năng nút lá cờ xanh.\nCách nghĩ: trong cuộc đua, phất cờ xanh nghĩa là gì – bắt đầu hay kết thúc?"
+    },
+    {
+     "id": "t6-q18",
+     "q": "Muốn dừng chương trình đang chạy trong Scratch, em nháy vào đâu?",
+     "options": [
+      "Lá cờ xanh",
+      "Quả địa cầu",
+      "Biểu tượng chú mèo",
+      "Nút dừng màu đỏ bên cạnh lá cờ xanh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nút dừng chương trình.\nCách nghĩ: đèn giao thông màu gì báo hiệu phải dừng lại? Nút dừng của Scratch cũng có màu đó."
+    },
+    {
+     "id": "t6-q19",
+     "q": "Đang chơi trò “Điều khiển rô-bốt”, em muốn chơi lại ván mới. Em làm thế nào?",
+     "options": [
+      "Nháy lá cờ xanh lần nữa",
+      "Nháy quả địa cầu",
+      "Chọn Tập tin → Lưu về máy tính",
+      "Tắt máy tính"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách bắt đầu lại trò chơi.\nCách nghĩ: nút nào dùng để chạy chương trình? Chạy lại chương trình nghĩa là bắt đầu ván mới."
+    },
+    {
+     "id": "t6-q20",
+     "q": "Để thoát phần mềm Scratch, em làm thế nào?",
+     "options": [
+      "Nháy lá cờ xanh",
+      "Nháy quả địa cầu",
+      "Nháy nút X ở góc trên bên phải cửa sổ",
+      "Nhấn phím Enter"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách đóng Scratch.\nCách nghĩ: đóng mọi cửa sổ phần mềm trên Windows đều dùng chung một nút. Nút đó ở góc nào, hình gì?"
+    },
+    {
+     "id": "t6-q21",
+     "q": "Thứ tự đúng để chạy chương trình, dừng chương trình rồi thoát Scratch là:",
+     "options": [
+      "Nháy nút X → nháy lá cờ xanh → nháy nút dừng",
+      "Nháy nút dừng → nháy nút X → nháy lá cờ xanh",
+      "Nháy quả địa cầu → nháy nút X → nháy lá cờ xanh",
+      "Nháy lá cờ xanh → nháy nút dừng màu đỏ → nháy nút X"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Sắp xếp thao tác.\nCách nghĩ: chương trình chưa chạy thì có cần dừng không? Nếu đóng phần mềm trước thì còn bấm được nút nào nữa không?\nTự kiểm tra: quả địa cầu dùng để đổi ngôn ngữ, không liên quan đến chạy hay dừng."
+    },
+    {
+     "id": "t6-q22",
+     "q": "Có chỉ dẫn: “Đi thẳng 3 bước rồi quay phải”, lặp lại 4 lần. Người làm theo sẽ đi theo hình gì?",
+     "options": [
+      "Hình tam giác",
+      "Hình vuông",
+      "Đường thẳng",
+      "Hình tròn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hình của đường đi.\nCách nghĩ: con thử đi trong lớp: mỗi lần đi 3 bước rồi rẽ phải một góc vuông, làm 4 lần. Đường đi có mấy cạnh bằng nhau, mấy góc vuông?"
+    },
+    {
+     "id": "t6-q23",
+     "q": "Có chỉ dẫn: “Đi thẳng 3 bước rồi quay phải”, lặp lại 4 lần. Cuối cùng người đó đứng ở đâu?",
+     "options": [
+      "Trở về đúng chỗ xuất phát",
+      "Cách chỗ xuất phát 12 bước",
+      "Ở bên trái chỗ xuất phát 3 bước",
+      "Ở phía sau chỗ xuất phát 6 bước"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vị trí cuối cùng sau 4 lần đi và quay.\nCách nghĩ: đường đi là một hình khép kín có 4 cạnh bằng nhau. Đi hết 4 cạnh thì con về đâu?"
+    },
+    {
+     "id": "t6-q24",
+     "q": "Nếu đổi thứ tự hai lệnh trong chương trình, điều gì có thể xảy ra?",
+     "options": [
+      "Chương trình không thay đổi gì",
+      "Máy tính tự sắp xếp lại cho đúng",
+      "Nhân vật có thể làm khác đi so với ý muốn",
+      "Máy tính bị hỏng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Vai trò của thứ tự lệnh.\nCách nghĩ: máy tính làm lần lượt từ trên xuống. Nếu con đổi “quay phải” lên trước “đi thẳng”, nhân vật sẽ đi về hướng nào trước?"
+    },
+    {
+     "id": "t6-q25",
+     "q": "Phần Vận dụng của Bài 13 yêu cầu em mở tệp nào để chạy và chơi trò chơi?",
+     "options": [
+      "Bai1",
+      "Ho Hoan Kiem",
+      "Trochoi",
+      "The thao"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên tệp ở phần Vận dụng.\nCách nghĩ: tên tệp viết không dấu, nghĩa là “trò chơi”.\nTự kiểm tra: “Bai1” là tệp văn bản ở Bài 10."
+    },
+    {
+     "id": "t6-q26",
+     "q": "Trong Scratch, ngoài lá cờ xanh, em còn có thể chạy một đoạn lệnh bằng cách nào?",
+     "options": [
+      "Nháy chuột vào khối lệnh đó",
+      "Nháy vào quả địa cầu",
+      "Nhấn phím Delete",
+      "Nháy nút X"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách khác để chạy lệnh.\nCách nghĩ: con thử nhớ lúc thực hành: không bấm cờ xanh mà bấm thẳng vào chính đoạn lệnh trong vùng tạo chương trình thì nhân vật có làm theo không?\nTự kiểm tra: Delete và nút X không chạy được lệnh."
+    },
+    {
+     "id": "t6-q27",
+     "q": "Mục đích của việc viết chương trình là gì?",
+     "options": [
+      "Để máy tính tắt nhanh hơn",
+      "Để làm bàn phím đẹp hơn",
+      "Để xoá các tệp trên máy",
+      "Để máy tính thực hiện công việc theo ý muốn của con người"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Viết chương trình để làm gì.\nCách nghĩ: máy tính không tự biết phải làm gì. Chương trình chứa các lệnh của ai, để máy làm theo điều gì?"
+    },
+    {
+     "id": "t6-q28",
+     "q": "Câu nào đúng về chương trình máy tính và trò chơi?",
+     "options": [
+      "Trò chơi máy tính không cần câu lệnh nào",
+      "Trò chơi máy tính là một chương trình gồm nhiều câu lệnh",
+      "Chỉ người lớn mới chơi được trò chơi trên máy tính",
+      "Trò chơi máy tính tự sinh ra, không ai tạo"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Mối liên hệ giữa trò chơi và chương trình.\nCách nghĩ: trò “Điều khiển rô-bốt” con mở bằng Scratch được ghép từ những gì?"
+    },
+    {
+     "id": "t6-q29",
+     "q": "Chương trình cho rô-bốt có 3 lệnh: “đi thẳng 2 bước”, “quay trái”, “đi thẳng 1 bước”. Rô-bốt làm việc nào ĐẦU TIÊN?",
+     "options": [
+      "Quay trái",
+      "Đi thẳng 2 bước",
+      "Đi thẳng 1 bước",
+      "Làm cả ba việc cùng lúc"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lệnh được thực hiện trước tiên.\nCách nghĩ: máy tính thực hiện các lệnh theo thứ tự nào? Lệnh nằm ở vị trí nào sẽ được làm trước?\nTự kiểm tra: máy tính không làm nhiều lệnh cùng một lúc mà làm lần lượt."
+    },
+    {
+     "id": "t6-q30",
+     "q": "Bạn An chơi xong trò chơi “Điều khiển rô-bốt” và muốn tự tạo trò chơi như thế. An cần học gì?",
+     "options": [
+      "Học tạo hiệu ứng chuyển trang",
+      "Học luyện gõ phím số",
+      "Học chèn hình vào văn bản",
+      "Học lập trình, ví dụ với Scratch"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Muốn tự tạo trò chơi thì cần học gì.\nCách nghĩ: trò chơi được tạo ra bằng cách nào? Bài sau (Bài 14) sẽ giúp con khám phá môi trường nào?"
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Bài 14. Khám phá môi trường lập trình trực quan",
+   "theory": {
+    "intro": "Sau khi chơi trò “Điều khiển rô-bốt”, bạn An muốn tự tạo chương trình. Bài 14 giúp con làm quen với màn hình Scratch: các nhóm lệnh, vùng tạo chương trình, sân khấu, nhân vật; cách ghép lệnh để điều khiển chú mèo di chuyển, xoay và vẽ hình; cách lưu chương trình.",
+    "sections": [
+     {
+      "heading": "1. Màn hình làm việc của Scratch",
+      "content": "Màn hình Scratch gồm các khu vực chính:\n- Khu vực nhóm lệnh (bên trái): các nhóm lệnh, mỗi nhóm một màu; nháy vào tên nhóm sẽ hiện các lệnh của nhóm đó.\n- Vùng tạo chương trình (ở giữa): nơi con kéo thả và ghép các lệnh thành chương trình.\n- Sân khấu (bên phải, phía trên): nơi nhân vật hoạt động. Phía trên sân khấu có nút lá cờ xanh (chạy) và nút đỏ (dừng), góc trên bên phải có nút mở rộng sân khấu ra toàn màn hình.\n- Khu vực nhân vật (dưới sân khấu): hiện các nhân vật của chương trình. Nhân vật có sẵn là chú mèo.\n- Nút mở rộng (góc dưới bên trái): thêm các nhóm lệnh mở rộng, ví dụ nhóm Bút vẽ.",
+      "examples": [
+       "Muốn xem chú mèo chạy to rõ: nháy nút toàn màn hình ở góc sân khấu; nhấn Esc để trở lại màn hình Scratch."
+      ]
+     },
+     {
+      "heading": "2. Các nhóm lệnh và màu sắc",
+      "content": "Các lệnh trong Scratch được chia thành nhóm, mỗi nhóm một màu để dễ nhận biết:\n- Chuyển động (màu xanh dương): di chuyển, xoay nhân vật. Ví dụ: “di chuyển 10 bước” làm nhân vật đi thẳng 10 bước.\n- Hiển thị (màu tím): cho nhân vật nói, nghĩ, đổi trang phục... Ví dụ: “nói Xin chào! trong 2 giây”.\n- Âm thanh (màu hồng): phát âm thanh.\n- Sự kiện (màu vàng): lệnh bắt đầu chương trình. Ví dụ: “khi bấm vào lá cờ xanh”.\n- Điều khiển (màu vàng cam): đợi, lặp lại... Ví dụ: “đợi 1 giây”, “lặp lại 10”.\n- Cảm biến (màu xanh da trời nhạt): kiểm tra chạm, hỏi đáp...\n- Bút vẽ (nhóm mở rộng, màu xanh lá): “đặt bút”, “nhấc bút”, “xoá tất cả” – giúp nhân vật vẽ đường đi.",
+      "examples": [
+       "Lệnh “khi bấm vào lá cờ xanh” có màu vàng, đầu tròn ở trên → thuộc nhóm Sự kiện, luôn đặt trên cùng chương trình."
+      ]
+     },
+     {
+      "heading": "3. Tạo chương trình: kéo thả và ghép lệnh",
+      "content": "Bước 1: Nháy vào nhóm lệnh, kéo lệnh cần dùng thả vào vùng tạo chương trình.\nBước 2: Kéo lệnh tiếp theo, thả sát ngay bên dưới lệnh trước để hai lệnh khớp vào nhau.\nBước 3: Thay đổi số trong lệnh nếu cần: nháy vào ô số, gõ số mới (ví dụ đổi 10 bước thành 60 bước, 15 độ thành 120 độ).\nBước 4: Nháy lá cờ xanh để chạy chương trình, quan sát nhân vật trên sân khấu.\nMuốn bỏ một lệnh: kéo lệnh đó ra khỏi chương trình thả về khu vực nhóm lệnh.\nMuốn dùng nhóm Bút vẽ: nháy nút mở rộng ở góc dưới bên trái, chọn Bút vẽ – nhóm mới xuất hiện trong khu vực nhóm lệnh.",
+      "examples": [
+       "Chương trình: “khi bấm vào lá cờ xanh” → “di chuyển 60 bước” → “xoay ↻ 15 độ”: chú mèo đi 60 bước rồi quay phải 15 độ."
+      ]
+     },
+     {
+      "heading": "4. Vẽ hình bằng chú mèo",
+      "content": "Muốn chú mèo vẽ đường đi: đặt lệnh “đặt bút” trước các lệnh di chuyển.\nVẽ hình tam giác đều: lặp lại 3 lần cặp lệnh “di chuyển 100 bước” và “xoay 120 độ” (3 × 120 = 360 độ, chú mèo quay đủ một vòng).\nVẽ hình vuông: lặp lại 4 lần cặp lệnh “di chuyển 100 bước” và “xoay 90 độ” (4 × 90 = 360 độ).\nKhi di chuyển, xoay, nhân vật có thể bị lộn ngược; con có thể thêm lệnh để đưa nhân vật về hướng ban đầu.",
+      "examples": [
+       "Tam giác: đặt bút → di chuyển 100 bước → xoay 120 độ → di chuyển 100 bước → xoay 120 độ → di chuyển 100 bước → xoay 120 độ."
+      ]
+     },
+     {
+      "heading": "5. Lưu chương trình",
+      "content": "Bước 1: Nếu đang xem toàn màn hình, nhấn Esc để trở lại màn hình Scratch.\nBước 2: Chọn Tập tin → Lưu về máy tính.\nBước 3: Trong cửa sổ Save As, chọn thư mục của em, gõ tên tệp rồi nháy Save.\nBước 4: Muốn thoát Scratch, nháy nút X ở góc trên bên phải.",
+      "examples": [
+       "Lưu chương trình chú mèo vẽ tam giác vào thư mục tên em với tên “Tam giac”."
+      ]
+     }
+    ],
+    "memorize": [
+     "Màn hình Scratch: khu vực nhóm lệnh, vùng tạo chương trình, sân khấu, khu vực nhân vật.",
+     "Mỗi nhóm lệnh một màu: Chuyển động – xanh dương; Sự kiện – vàng; Hiển thị – tím; Điều khiển – vàng cam.",
+     "Tạo chương trình: kéo thả lệnh vào vùng tạo chương trình, ghép nối tiếp nhau.",
+     "Nhóm Bút vẽ là nhóm mở rộng, thêm bằng nút mở rộng ở góc dưới bên trái.",
+     "Tam giác đều: 3 lần (di chuyển, xoay 120 độ); hình vuông: 4 lần (di chuyển, xoay 90 độ).",
+     "Lưu chương trình: Tập tin → Lưu về máy tính."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t7-q1",
+     "q": "Trong màn hình Scratch, nơi em kéo thả và ghép các lệnh lại gọi là gì?",
+     "options": [
+      "Sân khấu",
+      "Khu vực nhân vật",
+      "Vùng tạo chương trình",
+      "Thanh công việc"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên khu vực ghép lệnh.\nCách nghĩ: các lệnh ghép lại tạo thành chương trình. Vậy nơi “tạo” ra chương trình có tên là gì?\nTự kiểm tra: sân khấu là nơi nhân vật hoạt động."
+    },
+    {
+     "id": "t7-q2",
+     "q": "Nơi nhân vật hoạt động khi chạy chương trình trong Scratch gọi là gì?",
+     "options": [
+      "Sân khấu",
+      "Vùng tạo chương trình",
+      "Khu vực nhóm lệnh",
+      "Thùng rác"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên khu vực nhân vật biểu diễn.\nCách nghĩ: ở nhà hát, diễn viên biểu diễn ở đâu? Scratch đặt tên khu vực này giống như vậy."
+    },
+    {
+     "id": "t7-q3",
+     "q": "Khu vực nhóm lệnh trong Scratch nằm ở đâu?",
+     "options": [
+      "Bên phải, phía trên",
+      "Dưới sân khấu",
+      "Ở giữa màn hình",
+      "Bên trái màn hình"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Vị trí khu vực nhóm lệnh.\nCách nghĩ: con nhớ lại màn hình Scratch: cột các nút tròn có màu (Chuyển động, Hiển thị...) nằm ở phía nào?"
+    },
+    {
+     "id": "t7-q4",
+     "q": "Nhân vật có sẵn khi mở Scratch là gì?",
+     "options": [
+      "Chú chó",
+      "Chú mèo",
+      "Con cá",
+      "Bọ dừa"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nhân vật mặc định.\nCách nghĩ: biểu tượng của phần mềm Scratch có hình con vật nào? Đó cũng là nhân vật có sẵn trên sân khấu."
+    },
+    {
+     "id": "t7-q5",
+     "q": "Nhóm lệnh Chuyển động có màu gì?",
+     "options": [
+      "Tím",
+      "Xanh dương",
+      "Vàng",
+      "Hồng"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Màu của nhóm Chuyển động.\nCách nghĩ: nhóm đầu tiên trong danh sách, chứa lệnh “di chuyển 10 bước”. Con nhớ lại màu của khối lệnh đó."
+    },
+    {
+     "id": "t7-q6",
+     "q": "Lệnh “di chuyển 10 bước” làm nhân vật làm gì?",
+     "options": [
+      "Quay một vòng tròn",
+      "Nói “Xin chào” 10 giây",
+      "Biến mất 10 giây",
+      "Đi thẳng 10 bước theo hướng đang quay mặt"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tác dụng của lệnh di chuyển.\nCách nghĩ: “di chuyển” là đi. Nhân vật sẽ đi về phía nào – phía mặt đang hướng tới hay quay đi chỗ khác?"
+    },
+    {
+     "id": "t7-q7",
+     "q": "Lệnh “di chuyển 10 bước” thuộc nhóm lệnh nào?",
+     "options": [
+      "Chuyển động",
+      "Hiển thị",
+      "Sự kiện",
+      "Âm thanh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhóm của lệnh di chuyển.\nCách nghĩ: các nhóm lệnh được chia theo việc nhân vật làm: đi lại – xoay, đổi hình dáng – nói, phát tiếng, chờ – lặp... Lệnh này làm nhân vật làm việc gì?\nTự kiểm tra: lệnh này có màu xanh dương giống các lệnh “xoay” – chúng cùng một nhóm."
+    },
+    {
+     "id": "t7-q8",
+     "q": "Lệnh “khi bấm vào lá cờ xanh” thuộc nhóm lệnh nào?",
+     "options": [
+      "Chuyển động",
+      "Điều khiển",
+      "Sự kiện",
+      "Bút vẽ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhóm của lệnh bắt đầu chương trình.\nCách nghĩ: lệnh này không làm nhân vật đi hay nói, cũng không lặp hay chờ. Nó “bắt” một việc con làm (bấm cờ) để chương trình bắt đầu. Nhóm nào chứa những lệnh bắt đầu bằng chữ “khi...”?\nTự kiểm tra: nhóm Chuyển động chỉ chứa lệnh làm nhân vật đi, xoay."
+    },
+    {
+     "id": "t7-q9",
+     "q": "Lệnh “khi bấm vào lá cờ xanh” thường được đặt ở đâu trong chương trình?",
+     "options": [
+      "Dưới cùng chương trình",
+      "Ở giữa hai lệnh di chuyển",
+      "Trên sân khấu",
+      "Trên cùng chương trình"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Vị trí lệnh bắt đầu.\nCách nghĩ: lệnh này cho biết KHI NÀO chương trình chạy. Máy tính làm từ trên xuống, vậy lệnh này phải ở đâu?"
+    },
+    {
+     "id": "t7-q10",
+     "q": "Lệnh “nói Xin chào! trong 2 giây” thuộc nhóm lệnh nào?",
+     "options": [
+      "Chuyển động",
+      "Hiển thị",
+      "Cảm biến",
+      "Sự kiện"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhóm lệnh cho nhân vật nói, nghĩ.\nCách nghĩ: lời nói hiện thành bong bóng chữ trên sân khấu – nó làm thay đổi cái người xem nhìn thấy ở nhân vật, không làm nhân vật đi hay phát ra tiếng.\nTự kiểm tra: nhóm Sự kiện chứa các lệnh “khi...” để bắt đầu chương trình."
+    },
+    {
+     "id": "t7-q11",
+     "q": "Lệnh “đợi 1 giây” thuộc nhóm lệnh nào?",
+     "options": [
+      "Điều khiển",
+      "Chuyển động",
+      "Hiển thị",
+      "Âm thanh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhóm chứa lệnh đợi, lặp lại.\nCách nghĩ: lệnh đợi không làm nhân vật đi hay nói, mà điều chỉnh cách chương trình chạy (dừng chờ, lặp lại). Nhóm nào làm việc đó?"
+    },
+    {
+     "id": "t7-q12",
+     "q": "Phương án nào KHÔNG phải tên một nhóm lệnh trong Scratch?",
+     "options": [
+      "Sự kiện",
+      "Điều khiển",
+      "Chờ đợi",
+      "Chuyển động"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm tên không có trong danh sách nhóm lệnh.\nCách nghĩ: con nhớ lại cột nhóm lệnh bên trái màn hình Scratch, đọc lần lượt tên từng nhóm. Tên nào con chưa thấy trong cột đó?\nChú ý: có những từ là tên một lệnh chứ không phải tên một nhóm."
+    },
+    {
+     "id": "t7-q13",
+     "q": "Phương án nào liệt kê ĐÚNG tên ba nhóm lệnh của Scratch?",
+     "options": [
+      "Sự kiện, Chuyển động, Màn hình",
+      "Thao tác, Hiển thị, Chuyển động",
+      "Hiển thị, Âm thanh, Điều khiển",
+      "Hành động, Kết quả, Tính toán"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm dãy tên nhóm lệnh đúng.\nCách nghĩ: kiểm tra từng tên trong mỗi dãy, chỉ cần một tên sai là cả dãy sai. Nhớ lại cột nhóm lệnh bên trái màn hình Scratch với các nút tròn nhiều màu.\nTự kiểm tra: dãy đúng phải có cả ba tên đều nằm trong cột nhóm lệnh."
+    },
+    {
+     "id": "t7-q14",
+     "q": "Vì sao các nhóm lệnh trong Scratch có màu khác nhau?",
+     "options": [
+      "Để dễ nhận biết lệnh thuộc nhóm nào",
+      "Để trang trí cho đẹp, không có ý nghĩa",
+      "Để nhân vật đổi màu",
+      "Để chương trình chạy nhanh hơn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Ý nghĩa của màu sắc nhóm lệnh.\nCách nghĩ: nhìn một khối lệnh màu xanh dương trong chương trình, con có đoán được nó thuộc nhóm nào không?"
+    },
+    {
+     "id": "t7-q15",
+     "q": "Nhóm lệnh Bút vẽ được thêm vào bằng cách nào?",
+     "options": [
+      "Nháy lá cờ xanh",
+      "Nháy quả địa cầu",
+      "Chọn Tập tin → Mở từ máy tính",
+      "Nháy nút mở rộng ở góc dưới bên trái rồi chọn Bút vẽ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách thêm nhóm Bút vẽ.\nCách nghĩ: Bút vẽ là nhóm “mở rộng”, không có sẵn. Phải dùng nút nào để thêm các nhóm mở rộng?"
+    },
+    {
+     "id": "t7-q16",
+     "q": "Lệnh nào giúp chú mèo vẽ đường đi khi di chuyển?",
+     "options": [
+      "nhấc bút",
+      "đặt bút",
+      "xoá tất cả",
+      "đợi 1 giây"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lệnh để bắt đầu vẽ.\nCách nghĩ: giống con vẽ trên giấy: muốn vẽ ra nét thì bút phải chạm xuống giấy hay nhấc lên?\nTự kiểm tra: “xoá tất cả” làm mất hết nét vẽ."
+    },
+    {
+     "id": "t7-q17",
+     "q": "Để đặt lệnh mới nối tiếp lệnh trước trong chương trình, em làm thế nào?",
+     "options": [
+      "Thả lệnh mới ở xa lệnh trước",
+      "Kéo lệnh mới thả sát ngay bên dưới lệnh trước cho khớp vào nhau",
+      "Gõ tên lệnh bằng bàn phím",
+      "Nháy đúp vào sân khấu"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách ghép lệnh.\nCách nghĩ: các khối lệnh giống những miếng ghép có khớp. Muốn chúng thành một chương trình thì phải đặt thế nào?\nTự kiểm tra: lệnh thả rời ra sẽ không chạy cùng chương trình."
+    },
+    {
+     "id": "t7-q18",
+     "q": "Muốn đổi “di chuyển 10 bước” thành “di chuyển 60 bước”, em làm thế nào?",
+     "options": [
+      "Kéo lệnh đó 6 lần",
+      "Nháy lá cờ xanh 60 lần",
+      "Xoá nhân vật rồi thêm lại",
+      "Nháy vào ô số 10 trong lệnh rồi gõ số 60"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách thay đổi số trong lệnh.\nCách nghĩ: trong khối lệnh có một ô trắng chứa số. Ô trắng đó dùng để làm gì?"
+    },
+    {
+     "id": "t7-q19",
+     "q": "Chương trình nào làm chú mèo lần lượt: đi 60 bước, rồi quay phải 15 độ?",
+     "options": [
+      "di chuyển 60 bước → xoay ↻ 15 độ",
+      "xoay ↻ 15 độ → di chuyển 60 bước",
+      "di chuyển 15 bước → xoay ↻ 60 độ",
+      "di chuyển 60 bước → xoay ↺ 60 độ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chọn chương trình đúng yêu cầu.\nCách nghĩ: kiểm tra ba điều: thứ tự lệnh (đi trước hay quay trước?), số bước, số độ. Mũi tên ↻ chỉ chiều quay phải (cùng chiều kim đồng hồ)."
+    },
+    {
+     "id": "t7-q20",
+     "q": "Lệnh “xoay ↻ 15 độ” làm nhân vật quay theo chiều nào?",
+     "options": [
+      "Ngược chiều kim đồng hồ (quay trái)",
+      "Lộn ngược đầu xuống",
+      "Chiều kim đồng hồ (quay phải)",
+      "Không quay"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chiều quay của lệnh có mũi tên ↻.\nCách nghĩ: con nhìn mũi tên trên lệnh: nó vòng theo chiều nào? So với chiều quay của kim đồng hồ thì sao?"
+    },
+    {
+     "id": "t7-q21",
+     "q": "Để chú mèo vẽ một hình tam giác đều, mỗi lần chú mèo phải xoay bao nhiêu độ?",
+     "options": [
+      "90 độ",
+      "60 độ",
+      "180 độ",
+      "120 độ"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Góc xoay khi vẽ tam giác đều.\nCách nghĩ: chú mèo vẽ 3 cạnh, xoay 3 lần, và sau cùng phải quay đủ một vòng 360 độ. Lấy 360 chia cho số lần xoay.\nTự kiểm tra: nhân số độ con chọn với 3, phải ra 360."
+    },
+    {
+     "id": "t7-q22",
+     "q": "Để vẽ hình tam giác đều, em cần lặp lại cặp lệnh “di chuyển 100 bước, xoay 120 độ” mấy lần?",
+     "options": [
+      "4 lần",
+      "3 lần",
+      "2 lần",
+      "6 lần"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số lần lặp khi vẽ tam giác.\nCách nghĩ: mỗi lần lặp vẽ được một cạnh. Hình tam giác có mấy cạnh?"
+    },
+    {
+     "id": "t7-q23",
+     "q": "Để vẽ hình vuông, mỗi lần chú mèo xoay bao nhiêu độ?",
+     "options": [
+      "90 độ",
+      "120 độ",
+      "45 độ",
+      "360 độ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Góc xoay khi vẽ hình vuông.\nCách nghĩ: hình vuông có 4 góc vuông. Sau 4 lần xoay chú mèo quay đủ 360 độ. Lấy 360 chia 4.\nTự kiểm tra: nhân kết quả với 4 phải ra 360."
+    },
+    {
+     "id": "t7-q24",
+     "q": "Chương trình: đặt bút → di chuyển 100 bước → xoay 90 độ, lặp lại cặp lệnh di chuyển – xoay đủ 4 lần. Chú mèo vẽ ra hình gì?",
+     "options": [
+      "Hình tam giác",
+      "Hình tròn",
+      "Hình vuông",
+      "Một đường thẳng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hình được vẽ.\nCách nghĩ: có mấy cạnh? Các cạnh dài bằng nhau không? Mỗi góc là bao nhiêu độ?"
+    },
+    {
+     "id": "t7-q25",
+     "q": "Khi di chuyển và xoay, chú mèo bị lộn ngược. Theo sách, em làm gì?",
+     "options": [
+      "Xoá chú mèo đi",
+      "Tắt Scratch rồi mở lại",
+      "Thêm một lệnh sau lệnh xoay để đưa nhân vật về hướng ban đầu",
+      "Đổi màu sân khấu"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách sửa chú mèo bị lộn ngược.\nCách nghĩ: chương trình làm chú mèo quay nên mới lộn. Muốn sửa thì con thêm hay bớt lệnh, và đặt ở sau lệnh nào?"
+    },
+    {
+     "id": "t7-q26",
+     "q": "Nút ở góc trên bên phải sân khấu dùng để làm gì?",
+     "options": [
+      "Mở rộng sân khấu ra toàn màn hình",
+      "Xoá nhân vật",
+      "Lưu chương trình",
+      "Đổi ngôn ngữ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chức năng nút ở góc sân khấu.\nCách nghĩ: sân khấu khá nhỏ. Muốn nhìn nhân vật rõ hơn, con cần làm sân khấu thế nào?"
+    },
+    {
+     "id": "t7-q27",
+     "q": "Đang xem sân khấu toàn màn hình, em muốn trở lại màn hình Scratch. Em nhấn phím nào?",
+     "options": [
+      "Enter",
+      "Delete",
+      "F5",
+      "Esc"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím thoát chế độ toàn màn hình.\nCách nghĩ: trong PowerPoint, con thoát trình chiếu bằng phím nào? Scratch cũng dùng phím đó."
+    },
+    {
+     "id": "t7-q28",
+     "q": "Để lưu chương trình Scratch, em chọn lệnh nào?",
+     "options": [
+      "Tập tin → Mở từ máy tính",
+      "Tập tin → Lưu về máy tính",
+      "Nút lá cờ xanh",
+      "Quả địa cầu"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Lệnh lưu chương trình.\nCách nghĩ: trong bảng chọn Tập tin có hai lệnh với “máy tính”: một để mở, một để lưu. Con cần lệnh nào?"
+    },
+    {
+     "id": "t7-q29",
+     "q": "Muốn bỏ một lệnh ra khỏi chương trình, em làm thế nào?",
+     "options": [
+      "Nháy lá cờ xanh",
+      "Kéo lệnh đó ra khỏi chương trình, thả về khu vực nhóm lệnh",
+      "Nháy vào sân khấu",
+      "Nhấn phím F5"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách xoá một lệnh.\nCách nghĩ: con đưa lệnh vào chương trình bằng cách kéo từ khu vực nhóm lệnh sang. Muốn bỏ đi thì làm ngược lại thế nào?"
+    },
+    {
+     "id": "t7-q30",
+     "q": "Chương trình gồm: “khi bấm vào lá cờ xanh”, “di chuyển 10 bước”, “đợi 1 giây”. Chương trình dùng lệnh của những nhóm nào?",
+     "options": [
+      "Sự kiện, Hiển thị, Âm thanh",
+      "Chuyển động, Bút vẽ, Cảm biến",
+      "Điều khiển, Hiển thị, Bút vẽ",
+      "Sự kiện, Chuyển động, Điều khiển"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Xác định nhóm của từng lệnh.\nCách nghĩ: xét lần lượt: lệnh bắt đầu khi bấm cờ thuộc nhóm nào? Lệnh làm nhân vật đi thuộc nhóm nào? Lệnh đợi thuộc nhóm nào?"
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "title": "Bài 15–16. Tạo chương trình diễn tả ý tưởng – Chương trình của em",
+   "theory": {
+    "intro": "Bài 15 giúp con biến một ý tưởng thành chương trình Scratch: chọn nhân vật, chọn phông nền sân khấu và ghép lệnh cho nhân vật (ví dụ “Chú chó đáng yêu”, “Bể cá cảnh”). Bài 16 là bài thực hành: con nâng cấp chương trình của mình – thêm nhiều nhân vật, lập trình cho bọ dừa vẽ hình chữ nhật.",
+    "sections": [
+     {
+      "heading": "1. Từ ý tưởng đến chương trình",
+      "content": "Để tạo chương trình diễn tả một ý tưởng, con cần xác định:\n- Nhân vật: ai/con gì hoạt động?\n- Sân khấu (phông nền): hoạt động diễn ra ở đâu?\n- Các lệnh: nhân vật làm những việc gì, theo thứ tự nào?\nNhân vật trên sân khấu không tự hoạt động mà làm theo các lệnh do người lập trình tạo ra.\nVí dụ ý tưởng “Chú chó đáng yêu” của bạn An:\n- Thay nhân vật mèo bằng nhân vật chú chó; thay phông nền trắng bằng phông nền khu vườn.\n- Chú chó di chuyển đến vị trí ngẫu nhiên trong vườn, không chạy ra khỏi vườn, và phát ra tiếng sủa.",
+      "examples": [
+       "Ý tưởng “Bể cá cảnh” của bạn Minh: nhân vật là chú cá, phông nền là bể nước; cá bơi qua lại, chạm vào thành bể thì quay lại."
+      ]
+     },
+     {
+      "heading": "2. Thêm, xoá nhân vật và đổi phông nền",
+      "content": "Khi mở Scratch, nhân vật có sẵn là chú mèo, phông nền màu trắng.\n- Xoá nhân vật: chọn nhân vật ở khu vực nhân vật, nháy biểu tượng thùng rác ở góc hình nhân vật.\n- Thêm nhân vật: nháy nút Chọn một nhân vật (dưới khu vực nhân vật) để mở thư viện nhân vật, rồi nháy chọn nhân vật muốn thêm (chó, cá, bọ dừa...).\n- Đổi phông nền: nháy nút Chọn một phông nền (dưới góc phải, cạnh sân khấu) để mở thư viện phông nền, rồi chọn phông nền phù hợp.\nMột chương trình có thể có một hoặc nhiều nhân vật, tuỳ mục đích của chương trình.",
+      "examples": [
+       "Đổi nhân vật: xoá mèo (thùng rác) → mở thư viện nhân vật → chọn chú chó."
+      ]
+     },
+     {
+      "heading": "3. Một số lệnh dùng trong bài",
+      "content": "- Sự kiện: “khi bấm vào lá cờ xanh” – bắt đầu chương trình.\n- Chuyển động: “di chuyển ... bước”, “đi tới vị trí ngẫu nhiên” (nhân vật nhảy đến một chỗ bất kì trên sân khấu), “nếu chạm cạnh, bật lại” (chạm mép sân khấu thì quay lại, không đi ra ngoài), “đặt kiểu xoay trái - phải” (khi bật lại, nhân vật chỉ quay trái/phải, không bị lộn ngược).\n- Âm thanh: “phát âm thanh ...” – ví dụ tiếng chó sủa.\n- Điều khiển: “đợi ... giây”, “lặp lại 10” (lặp các lệnh bên trong 10 lần), “liên tục” (lặp mãi).\nChương trình “Bể cá cảnh” dùng các nhóm lệnh: Sự kiện, Điều khiển, Âm thanh, Chuyển động.",
+      "examples": [
+       "Chú cá bơi mãi trong bể: khi bấm vào lá cờ xanh → liên tục [di chuyển 10 bước → nếu chạm cạnh, bật lại]."
+      ]
+     },
+     {
+      "heading": "4. Chạy và lưu chương trình",
+      "content": "Nháy lá cờ xanh để chạy, quan sát nhân vật có làm đúng ý tưởng không; nếu chưa đúng thì sửa lệnh rồi chạy lại.\nLưu: Tập tin → Lưu về máy tính → chọn thư mục, đặt tên (ví dụ chương trình bể cá lưu tên “ChuCa”).\nVận dụng Bài 15: nâng cấp “Chú chó đáng yêu” và “Bể cá cảnh” để khi chạm cạnh bật lại, nhân vật không bị lộn ngược.",
+      "examples": [
+       "Chú cá chạm thành bể bật lại thì bị lộn ngược bụng lên trên → thêm lệnh đặt kiểu xoay trái - phải."
+      ]
+     },
+     {
+      "heading": "5. Bài 16 – Chương trình của em",
+      "content": "Luyện tập 1: Mở chương trình “Bể cá cảnh” (tệp ChuCa), thêm nhiều nhân vật cá khác nhau, tạo chương trình cho chúng giống chú cá ban đầu, chạy và quan sát cả đàn cá bơi.\nLuyện tập 2: Thêm nhân vật bọ dừa, lập trình cho bọ dừa vừa đi vừa vẽ hình chữ nhật; xoá nhân vật mèo; chạy chương trình.\nCách vẽ hình chữ nhật: đặt bút → di chuyển (chiều dài) → xoay 90 độ → di chuyển (chiều rộng) → xoay 90 độ → di chuyển (chiều dài) → xoay 90 độ → di chuyển (chiều rộng) → xoay 90 độ. Hình chữ nhật có 4 góc vuông, hai cạnh đối diện dài bằng nhau.\nVận dụng: tạo chương trình cho nhân vật bọ cánh cứng vừa di chuyển vừa vẽ đường đi theo hình trong sách.",
+      "examples": [
+       "Bọ dừa vẽ hình chữ nhật dài 100 bước, rộng 60 bước: (di chuyển 100, xoay 90, di chuyển 60, xoay 90) lặp lại 2 lần."
+      ]
+     }
+    ],
+    "memorize": [
+     "Tạo chương trình diễn tả ý tưởng cần: nhân vật, sân khấu (phông nền) và các lệnh.",
+     "Nhân vật hoạt động theo lệnh do người lập trình tạo ra.",
+     "Xoá nhân vật: biểu tượng thùng rác; thêm nhân vật: nút Chọn một nhân vật (thư viện nhân vật).",
+     "Đổi phông nền: nút Chọn một phông nền (thư viện phông nền).",
+     "“nếu chạm cạnh, bật lại”: nhân vật không đi ra khỏi sân khấu.",
+     "Hình chữ nhật: 4 lần xoay 90 độ, hai cạnh đối diện bằng nhau."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t8-q1",
+     "q": "Để tạo chương trình diễn tả một ý tưởng trong Scratch, em cần xác định những gì?",
+     "options": [
+      "Chỉ cần nhân vật",
+      "Chỉ cần phông nền",
+      "Nhân vật, sân khấu và các lệnh",
+      "Tên tệp và mật khẩu"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Các thành phần của một chương trình Scratch.\nCách nghĩ: con tự hỏi: ai hoạt động? hoạt động ở đâu? làm những việc gì? Mỗi câu hỏi ứng với một thành phần."
+    },
+    {
+     "id": "t8-q2",
+     "q": "Nhân vật trên sân khấu Scratch hoạt động như thế nào?",
+     "options": [
+      "Theo các lệnh do người lập trình tạo ra",
+      "Tự do theo ý thích của nhân vật",
+      "Theo tiếng nói của người xem",
+      "Ngẫu nhiên, không theo quy tắc nào"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhân vật làm theo cái gì.\nCách nghĩ: nếu con không ghép lệnh nào cho chú mèo, chú mèo có tự đi không?"
+    },
+    {
+     "id": "t8-q3",
+     "q": "Khi mở Scratch, nhân vật và phông nền có sẵn là gì?",
+     "options": [
+      "Chú chó và phông nền khu vườn",
+      "Chú cá và phông nền bể nước",
+      "Bọ dừa và phông nền màu đen",
+      "Chú mèo và phông nền màu trắng"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nhân vật và sân khấu mặc định.\nCách nghĩ: nhớ lại lần đầu mở Scratch: con vật nào đứng giữa sân khấu, sân khấu khi đó có hình gì phía sau không?"
+    },
+    {
+     "id": "t8-q4",
+     "q": "Trong ý tưởng “Chú chó đáng yêu” của bạn An, nhân vật và phông nền được chọn là gì?",
+     "options": [
+      "Chú mèo và bể cá",
+      "Chú chó và khu vườn",
+      "Con cá và khu vườn",
+      "Bọ dừa và sân trường"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhân vật, phông nền trong ý tưởng của An.\nCách nghĩ: tên ý tưởng đã cho biết nhân vật. Chú chó chạy chơi ở đâu trong ý tưởng của An?"
+    },
+    {
+     "id": "t8-q5",
+     "q": "Trong ý tưởng “Chú chó đáng yêu”, việc nào KHÔNG thuộc yêu cầu của chương trình?",
+     "options": [
+      "Chú chó di chuyển đến vị trí ngẫu nhiên trong vườn",
+      "Chú chó vẽ hình tam giác",
+      "Chú chó không chạy ra khỏi vườn",
+      "Chú chó phát ra tiếng sủa"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm việc không có trong ý tưởng của An.\nCách nghĩ: ý tưởng của An gồm ba việc: chú chó di chuyển, không ra khỏi vườn, và phát ra tiếng gì đó. Việc nào khác hẳn?"
+    },
+    {
+     "id": "t8-q6",
+     "q": "Để xoá một nhân vật, em nháy vào biểu tượng nào?",
+     "options": [
+      "Lá cờ xanh",
+      "Quả địa cầu",
+      "Nút dừng màu đỏ",
+      "Thùng rác"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Biểu tượng xoá nhân vật.\nCách nghĩ: trên máy tính, thứ gì không cần nữa thường được bỏ vào đâu?"
+    },
+    {
+     "id": "t8-q7",
+     "q": "Để thêm nhân vật mới, em làm thế nào?",
+     "options": [
+      "Nháy nút Chọn một nhân vật để mở thư viện nhân vật rồi chọn nhân vật",
+      "Nháy lá cờ xanh",
+      "Nháy biểu tượng thùng rác",
+      "Chọn Tập tin → Lưu về máy tính"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách thêm nhân vật.\nCách nghĩ: các nhân vật có sẵn được cất trong một “thư viện”. Nút nào dưới khu vực nhân vật mở thư viện đó?\nTự kiểm tra: thùng rác để xoá, không để thêm."
+    },
+    {
+     "id": "t8-q8",
+     "q": "Để thay đổi phông nền sân khấu, em làm thế nào?",
+     "options": [
+      "Nháy nút Chọn một nhân vật",
+      "Nháy biểu tượng thùng rác",
+      "Nháy nút Chọn một phông nền để mở thư viện phông nền rồi chọn",
+      "Nhấn phím Esc"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách đổi phông nền.\nCách nghĩ: phông nền cũng có thư viện riêng, khác với thư viện nhân vật. Nút mở thư viện phông nền có tên thế nào?"
+    },
+    {
+     "id": "t8-q9",
+     "q": "Thao tác nào KHÔNG dùng để thay đổi phông nền?",
+     "options": [
+      "Nháy nút Chọn một phông nền",
+      "Mở thư viện phông nền",
+      "Chọn một phông nền trong thư viện",
+      "Nháy nút Chọn một nhân vật để mở thư viện nhân vật"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm thao tác không liên quan đến phông nền.\nCách nghĩ: con đọc kĩ từng thao tác: thao tác nào làm việc với nhân vật chứ không phải với phông nền?"
+    },
+    {
+     "id": "t8-q10",
+     "q": "Thứ tự đúng để thay chú mèo bằng chú chó là:",
+     "options": [
+      "Chọn chú chó → nháy lá cờ xanh → xoá mèo bằng quả địa cầu",
+      "Xoá mèo bằng thùng rác → mở thư viện nhân vật → chọn chú chó",
+      "Mở thư viện phông nền → chọn chú chó",
+      "Lưu về máy tính → xoá mèo"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thứ tự thay nhân vật.\nCách nghĩ: bỏ nhân vật cũ dùng biểu tượng gì? Thêm nhân vật mới phải mở thư viện nào – nhân vật hay phông nền?"
+    },
+    {
+     "id": "t8-q11",
+     "q": "Lệnh “nếu chạm cạnh, bật lại” có tác dụng gì?",
+     "options": [
+      "Khi chạm mép sân khấu, nhân vật quay lại, không đi ra ngoài",
+      "Nhân vật biến mất khi chạm cạnh",
+      "Nhân vật phát ra tiếng kêu",
+      "Nhân vật đổi màu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Ý nghĩa của lệnh “nếu chạm cạnh, bật lại”.\nCách nghĩ: quả bóng ném vào tường thì “bật lại” thế nào? Cạnh ở đây là mép của sân khấu."
+    },
+    {
+     "id": "t8-q12",
+     "q": "Trong ý tưởng của An, chú chó “không chạy ra khỏi vườn”. Lệnh nào giúp làm được điều đó?",
+     "options": [
+      "phát âm thanh",
+      "đợi 1 giây",
+      "nếu chạm cạnh, bật lại",
+      "đặt bút"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lệnh giữ nhân vật trong sân khấu.\nCách nghĩ: khu vườn là cả sân khấu. Chú chó chạm đến mép sân khấu thì phải làm gì để không ra ngoài?"
+    },
+    {
+     "id": "t8-q13",
+     "q": "Lệnh “đi tới vị trí ngẫu nhiên” làm nhân vật làm gì?",
+     "options": [
+      "Đứng yên tại chỗ",
+      "Quay một vòng",
+      "Đến một chỗ bất kì trên sân khấu",
+      "Đi về giữa sân khấu"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nghĩa của “vị trí ngẫu nhiên”.\nCách nghĩ: “ngẫu nhiên” là không biết trước, như khi tung xúc xắc. Mỗi lần chạy, nhân vật đến chỗ giống hay khác nhau?"
+    },
+    {
+     "id": "t8-q14",
+     "q": "Để chú chó phát ra tiếng sủa, em dùng lệnh thuộc nhóm nào?",
+     "options": [
+      "Âm thanh",
+      "Chuyển động",
+      "Bút vẽ",
+      "Cảm biến"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhóm lệnh phát ra tiếng.\nCách nghĩ: tiếng sủa là thứ con nghe bằng tai. Nhóm lệnh nào lo việc phát ra tiếng?"
+    },
+    {
+     "id": "t8-q15",
+     "q": "Nhóm lệnh nào giúp nhân vật hiện lời nói, suy nghĩ?",
+     "options": [
+      "Âm thanh",
+      "Sự kiện",
+      "Chuyển động",
+      "Hiển thị"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhóm chứa lệnh “nói”, “nghĩ”.\nCách nghĩ: lời nói hiện ra thành bong bóng chữ cho người xem nhìn thấy – nó thay đổi cái người xem thấy ở nhân vật, không phát ra tiếng và không làm nhân vật đi.\nTự kiểm tra: nhớ lại Bài 14: lệnh “nói Xin chào! trong 2 giây” nằm ở nhóm nào."
+    },
+    {
+     "id": "t8-q16",
+     "q": "Lệnh “lặp lại 10” có tác dụng gì?",
+     "options": [
+      "Đợi 10 giây",
+      "Thực hiện các lệnh bên trong nó 10 lần",
+      "Di chuyển 10 bước",
+      "Xoá 10 nhân vật"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ý nghĩa của lệnh lặp lại.\nCách nghĩ: lệnh này giống cái “ngoặm” ôm lấy các lệnh khác. Những lệnh bên trong sẽ được làm mấy lần?"
+    },
+    {
+     "id": "t8-q17",
+     "q": "Muốn chú cá bơi mãi không dừng, em đặt các lệnh bơi vào trong lệnh nào?",
+     "options": [
+      "đợi 1 giây",
+      "liên tục",
+      "khi bấm vào lá cờ xanh",
+      "nói Xin chào!"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lệnh lặp mãi mãi.\nCách nghĩ: “lặp lại 10” chỉ lặp một số lần. Lệnh nào trong nhóm Điều khiển lặp không ngừng cho tới khi bấm nút dừng?"
+    },
+    {
+     "id": "t8-q18",
+     "q": "Ý tưởng “Bể cá cảnh” của bạn Minh là gì?",
+     "options": [
+      "Chú cá vẽ hình vuông",
+      "Chú cá nói “Xin chào”",
+      "Chú cá đứng yên giữa bể",
+      "Chú cá bơi trong bể, chạm thành bể thì quay lại"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nội dung ý tưởng của Minh.\nCách nghĩ: cá trong bể thật bơi thế nào? Khi bơi đến thành bể, cá có bơi xuyên qua được không?"
+    },
+    {
+     "id": "t8-q19",
+     "q": "Chương trình “Bể cá cảnh” dùng lệnh của những nhóm nào?",
+     "options": [
+      "Sự kiện, Điều khiển, Âm thanh, Chuyển động",
+      "Bút vẽ, Cảm biến, Hiển thị, Âm thanh",
+      "Chuyển động, Bút vẽ, Hiển thị, Cảm biến",
+      "Sự kiện, Bút vẽ, Hiển thị, Cảm biến"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Các nhóm lệnh trong chương trình bể cá.\nCách nghĩ: chương trình cần lệnh bắt đầu khi bấm cờ, lệnh lặp mãi, lệnh phát tiếng nước, lệnh bơi và bật lại. Mỗi lệnh thuộc nhóm nào?\nTự kiểm tra: dãy đúng phải có đủ nhóm cho mọi lệnh và không có nhóm thừa."
+    },
+    {
+     "id": "t8-q20",
+     "q": "Theo sách, chương trình “Bể cá cảnh” được lưu với tên tệp nào?",
+     "options": [
+      "Trochoi",
+      "Robot",
+      "ChuCa",
+      "Bai3"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên tệp của chương trình bể cá.\nCách nghĩ: tên tệp viết không dấu, nói về nhân vật chính của chương trình."
+    },
+    {
+     "id": "t8-q21",
+     "q": "Chú cá chạm thành bể bật lại thì bị lộn ngược. Phần Vận dụng Bài 15 yêu cầu gì?",
+     "options": [
+      "Xoá chú cá đi",
+      "Đổi chú cá thành chú mèo",
+      "Tắt lệnh “nếu chạm cạnh, bật lại”",
+      "Nâng cấp chương trình để nhân vật bật lại mà không bị lộn ngược"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Yêu cầu của phần Vận dụng.\nCách nghĩ: vấn đề ở đây là gì? Con cần sửa cho chú cá trông thế nào khi quay lại?"
+    },
+    {
+     "id": "t8-q22",
+     "q": "Lệnh “đặt kiểu xoay trái - phải” giúp ích gì cho chú cá khi bật lại?",
+     "options": [
+      "Chú cá bơi nhanh hơn",
+      "Chú cá chỉ quay trái hoặc phải, không bị lộn ngược",
+      "Chú cá phát ra tiếng nước",
+      "Chú cá biến mất"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tác dụng của kiểu xoay trái - phải.\nCách nghĩ: khi chỉ cho phép quay sang trái hoặc sang phải, chú cá có thể bị lật bụng lên trên nữa không?"
+    },
+    {
+     "id": "t8-q23",
+     "q": "Một chương trình Scratch có thể có bao nhiêu nhân vật?",
+     "options": [
+      "Một hoặc nhiều nhân vật, tuỳ mục đích chương trình",
+      "Chỉ đúng một nhân vật",
+      "Không có nhân vật nào",
+      "Chỉ đúng hai nhân vật"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số nhân vật trong một chương trình.\nCách nghĩ: ở Bài 16, con thêm nhiều chú cá vào bể. Vậy số nhân vật có bị giới hạn chỉ một không?"
+    },
+    {
+     "id": "t8-q24",
+     "q": "Luyện tập 1 của Bài 16 yêu cầu em làm gì với chương trình “Bể cá cảnh”?",
+     "options": [
+      "Xoá hết các chú cá",
+      "Đổi bể cá thành khu vườn",
+      "Thêm nhiều nhân vật cá khác và tạo chương trình cho chúng giống chú cá ban đầu",
+      "Cho chú cá vẽ hình tam giác"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhiệm vụ Luyện tập 1 Bài 16.\nCách nghĩ: một bể cá chỉ có một chú cá thì hơi buồn. Con làm gì để bể cá sinh động hơn?"
+    },
+    {
+     "id": "t8-q25",
+     "q": "Trong Bài 16, em lập trình cho bọ dừa vừa đi vừa vẽ hình gì?",
+     "options": [
+      "Hình tam giác",
+      "Hình tròn",
+      "Hình chữ nhật",
+      "Ngôi sao"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Hình bọ dừa vẽ trong Luyện tập 2.\nCách nghĩ: hình này có 4 góc vuông, hai cạnh dài và hai cạnh ngắn hơn."
+    },
+    {
+     "id": "t8-q26",
+     "q": "Để vẽ hình chữ nhật, mỗi lần bọ dừa phải xoay bao nhiêu độ?",
+     "options": [
+      "90 độ",
+      "120 độ",
+      "60 độ",
+      "180 độ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Góc xoay khi vẽ hình chữ nhật.\nCách nghĩ: hình chữ nhật có 4 góc, mỗi góc là góc gì? Bọ dừa xoay 4 lần thì phải đủ 360 độ."
+    },
+    {
+     "id": "t8-q27",
+     "q": "Chương trình nào làm bọ dừa vẽ hình chữ nhật dài 100 bước, rộng 60 bước?",
+     "options": [
+      "(di chuyển 100 bước, xoay 90 độ) lặp lại 4 lần",
+      "(di chuyển 100 bước, xoay 120 độ) lặp lại 3 lần",
+      "(di chuyển 60 bước, xoay 60 độ) lặp lại 2 lần",
+      "(di chuyển 100 bước, xoay 90 độ, di chuyển 60 bước, xoay 90 độ) lặp lại 2 lần"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chọn chương trình vẽ đúng hình chữ nhật.\nCách nghĩ: hình chữ nhật có cạnh dài và cạnh ngắn xen kẽ nhau, các góc đều vuông. Nếu mọi cạnh đều 100 bước thì ra hình gì?\nTự kiểm tra: đếm tổng số lần xoay và số độ mỗi lần, nhân lại phải ra 360."
+    },
+    {
+     "id": "t8-q28",
+     "q": "Chương trình (di chuyển 100 bước, xoay 90 độ) lặp lại 4 lần sẽ vẽ ra hình gì?",
+     "options": [
+      "Hình chữ nhật có hai cạnh khác nhau",
+      "Hình vuông",
+      "Hình tam giác",
+      "Một đường thẳng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hình được vẽ.\nCách nghĩ: có 4 cạnh, mỗi cạnh dài bao nhiêu bước? Các cạnh bằng nhau hết thì đó là hình gì đặc biệt?"
+    },
+    {
+     "id": "t8-q29",
+     "q": "Trong Luyện tập 2 Bài 16, sau khi thêm bọ dừa, sách yêu cầu làm gì với nhân vật mèo?",
+     "options": [
+      "Cho mèo vẽ hình tròn",
+      "Xoá nhân vật mèo",
+      "Đổi màu mèo",
+      "Cho mèo đuổi theo bọ dừa"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhân vật mèo ở Luyện tập 2.\nCách nghĩ: chương trình này chỉ cần bọ dừa vẽ hình. Chú mèo có sẵn trên sân khấu còn cần nữa không?\nTự kiểm tra: đề không yêu cầu mèo vẽ hay chạy theo ai."
+    },
+    {
+     "id": "t8-q30",
+     "q": "Em chạy chương trình nhưng nhân vật làm chưa đúng ý tưởng. Em nên làm gì?",
+     "options": [
+      "Bỏ luôn ý tưởng đó",
+      "Tắt máy tính",
+      "Xoá tất cả nhân vật",
+      "Xem lại, sửa các lệnh rồi chạy thử lại"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách xử lí khi chương trình chưa đúng.\nCách nghĩ: người lập trình luôn chạy thử, tìm chỗ sai và sửa. Lỗi thường nằm ở đâu: thứ tự lệnh, con số trong lệnh hay thiếu lệnh?"
+    }
+   ]
+  }
+ ]
+}
