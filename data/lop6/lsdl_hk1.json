@@ -71,10 +71,10 @@
      "id": "t1-q2",
      "q": "Môn Lịch sử ở trường giúp con tìm hiểu về điều gì?",
      "options": [
-      "Quá khứ của loài người và xã hội loài người, từ khi con người xuất hiện đến nay",
+      "Quá khứ của loài người và xã hội loài người",
       "Sự hình thành các loại đá và khoáng sản",
-      "Các hành tinh trong hệ Mặt Trời",
-      "Đời sống của các loài thực vật"
+      "Các hành tinh, ngôi sao trong hệ Mặt Trời",
+      "Đời sống của các loài thực vật quanh ta"
      ],
      "answer": 0,
      "recall": true,
@@ -84,10 +84,10 @@
      "id": "t1-q3",
      "q": "Học lịch sử giúp chúng ta điều gì?",
      "options": [
-      "Chỉ để thuộc lòng thật nhiều năm tháng",
+      "Thuộc lòng thật nhiều năm tháng để đi thi",
       "Dự báo chính xác thời tiết ngày mai",
       "Biết cách tính diện tích ruộng đất",
-      "Biết cội nguồn, hiểu hiện tại và rút kinh nghiệm cho tương lai"
+      "Biết cội nguồn, hiểu hiện tại rõ hơn"
      ],
      "answer": 3,
      "recall": true,
@@ -146,10 +146,10 @@
      "id": "t1-q8",
      "q": "Tư liệu gốc là gì?",
      "options": [
-      "Tư liệu do người đời sau sưu tầm, biên soạn lại",
-      "Những câu chuyện dân gian truyền qua nhiều đời",
-      "Tư liệu ra đời vào thời điểm sự kiện xảy ra hoặc do người trong cuộc ghi lại",
-      "Tư liệu được viết bằng tiếng nước ngoài"
+      "Tư liệu do người đời sau sưu tầm, biên soạn lại từ nhiều sách khác nhau",
+      "Những câu chuyện dân gian được kể truyền miệng qua rất nhiều đời",
+      "Tư liệu ra đời cùng lúc với sự kiện hoặc do người trong cuộc ghi lại",
+      "Những tư liệu được viết bằng tiếng nước ngoài, phải dịch mới đọc được"
      ],
      "answer": 2,
      "recall": true,
@@ -172,10 +172,10 @@
      "id": "t1-q10",
      "q": "Hạn chế của tư liệu truyền miệng là gì?",
      "options": [
-      "Không ai có thể hiểu được nội dung",
-      "Chỉ được viết bằng chữ Hán",
-      "Qua nhiều đời kể lại có thể bị thêm bớt, có yếu tố tưởng tượng",
-      "Luôn bị chôn sâu dưới lòng đất"
+      "Dùng nhiều từ cổ nên không ai hiểu được",
+      "Viết bằng chữ Hán nên rất ít người đọc được",
+      "Qua nhiều đời kể lại có thể bị thêm bớt",
+      "Bị chôn sâu dưới lòng đất nên rất khó tìm"
      ],
      "answer": 2,
      "recall": true,
@@ -556,10 +556,10 @@
      "id": "t2-q7",
      "q": "Người tinh khôn khác Người tối cổ ở điểm nào?",
      "options": [
-      "Cấu tạo cơ thể cơ bản giống người ngày nay, bộ não phát triển hơn",
-      "Vẫn còn đi bằng bốn chân",
-      "Chưa biết sử dụng công cụ lao động",
-      "Trên người phủ một lớp lông dày như vượn"
+      "Cấu tạo cơ thể cơ bản giống người ngày nay",
+      "Vẫn còn đi bằng bốn chân, chưa đứng thẳng được",
+      "Chưa biết sử dụng các công cụ lao động bằng đá",
+      "Trên người phủ một lớp lông dày như loài vượn"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Điểm tiến bộ của người tinh khôn so với người tối cổ.\nDấu hiệu nhận biết: tên “tinh khôn” nói lên trí khôn đã phát triển.\nCách nghĩ: mỗi bước tiến hoá làm con người khác loài vượn nhiều hơn. Người tinh khôn ở bước cuối – con hình dung dáng người và trí óc của họ đã thay đổi đến mức nào?\nTự kiểm tra: ngay từ thời người tối cổ, con người đã đi bằng hai chân – loại lựa chọn nói “bốn chân”."
@@ -581,10 +581,10 @@
      "id": "t2-q9",
      "q": "Thị tộc là gì?",
      "options": [
-      "Nhóm gồm nhiều bộ lạc sống trên một vùng rộng lớn",
-      "Một nhà nước có vua đứng đầu",
-      "Nhóm người buôn bán đi khắp nơi",
-      "Nhóm gồm vài thế hệ có cùng dòng máu, sống chung, làm chung, ăn chung"
+      "Nhóm gồm nhiều bộ lạc cùng sống trên một vùng đất rộng lớn",
+      "Một nhà nước nhỏ, có vua đứng đầu và có quân đội riêng",
+      "Nhóm người không họ hàng, rủ nhau đi buôn bán khắp nơi",
+      "Nhóm gồm vài thế hệ có cùng dòng máu, sống chung, làm chung"
      ],
      "answer": 3,
      "recall": true,
@@ -620,10 +620,10 @@
      "id": "t2-q12",
      "q": "Việc người nguyên thuỷ chôn người chết kèm theo công cụ lao động chứng tỏ điều gì?",
      "options": [
-      "Họ đã có đời sống tinh thần, tin vào cuộc sống sau khi chết",
-      "Họ không cần dùng công cụ nữa",
-      "Họ đã biết buôn bán công cụ",
-      "Công cụ của họ đã làm bằng sắt"
+      "Họ tin rằng có cuộc sống sau khi chết",
+      "Họ có quá nhiều công cụ, không cần dùng nữa",
+      "Họ đã biết trao đổi, buôn bán công cụ",
+      "Họ đã biết làm ra công cụ bằng sắt"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ý nghĩa của tục chôn đồ theo người chết.\nDấu hiệu nhận biết: đây là một phong tục, cho thấy cách người xưa suy nghĩ về cái chết.\nCách nghĩ: vì sao người ta lại để công cụ bên cạnh người đã mất? Họ nghĩ người đã mất sẽ dùng công cụ ấy ở đâu?\nTự kiểm tra: việc chôn đồ không cho biết công cụ làm bằng chất liệu gì – loại lựa chọn nói về chất liệu."
@@ -633,9 +633,9 @@
      "q": "Hình khắc mặt người trên vách hang Đồng Nội (Hoà Bình) thể hiện điều gì về người nguyên thuỷ ở Việt Nam?",
      "options": [
       "Họ đã có đời sống tinh thần phong phú",
-      "Họ đã biết làm đồ sắt",
-      "Họ đã xây dựng nhà nước",
-      "Họ đã có chữ viết riêng"
+      "Họ đã biết luyện kim và làm ra đồ sắt",
+      "Họ đã xây dựng được nhà nước đầu tiên",
+      "Họ đã có chữ viết riêng của mình"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ý nghĩa của hình khắc trên vách hang.\nDấu hiệu nhận biết: khắc, vẽ hình lên vách đá là hoạt động nghệ thuật, không phải để kiếm ăn.\nCách nghĩ: đời sống con người có phần lo cho cơ thể (ăn, ở, công cụ) và phần lo cho tâm hồn (niềm tin, nghệ thuật, làm đẹp). Bức khắc thuộc phần nào?\nTự kiểm tra: một hình khắc mặt người không phải là chữ viết – loại lựa chọn đó."
@@ -708,10 +708,10 @@
      "id": "t2-q19",
      "q": "Công cụ bằng kim loại xuất hiện đã đem lại kết quả gì cho sản xuất?",
      "options": [
-      "Con người bỏ hẳn trồng trọt",
-      "Sản phẩm làm ra ít hơn trước",
-      "Con người quay lại sống trong hang",
-      "Năng suất lao động tăng, xuất hiện sản phẩm dư thừa"
+      "Con người bỏ hẳn trồng trọt, chuyển sang săn bắt",
+      "Sản phẩm làm ra ít hơn so với khi dùng đồ đá",
+      "Con người quay lại sống trong các hang động",
+      "Năng suất lao động tăng, có sản phẩm dư thừa"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tác động của công cụ kim loại đến sản xuất.\nDấu hiệu nhận biết: công cụ kim loại sắc bén, bền chắc hơn công cụ đá.\nCách nghĩ: khi có lưỡi cày tốt hơn, người ta khai phá được nhiều đất hơn hay ít hơn? Lúa gạo thu được có thể nhiều hơn mức cần ăn không?\nTự kiểm tra: công cụ tốt lên thì sản xuất không thể kém đi – loại lựa chọn nói sản phẩm ít hơn."
@@ -796,10 +796,10 @@
      "id": "t2-q26",
      "q": "Các di tích người tối cổ được tìm thấy ở nhiều nơi trên đất nước ta chứng tỏ điều gì?",
      "options": [
-      "Người tối cổ ở Việt Nam đã biết làm đồ sắt",
-      "Việt Nam là nơi đầu tiên xuất hiện chữ viết",
-      "Việt Nam là một trong những nơi có con người sinh sống từ rất sớm",
-      "Người tối cổ chỉ sống ở miền Nam Việt Nam"
+      "Người tối cổ ở Việt Nam đã biết làm ra đồ sắt",
+      "Việt Nam là nơi đầu tiên trên thế giới xuất hiện chữ viết",
+      "Việt Nam là nơi có con người sinh sống từ rất sớm",
+      "Người tối cổ ở nước ta chỉ sống tập trung ở miền Nam"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ý nghĩa của các dấu tích người tối cổ ở Việt Nam.\nDấu hiệu nhận biết: người tối cổ là dạng người rất xưa, cách nay hàng trăm nghìn năm trở lên.\nCách nghĩ: nếu ở một vùng đất tìm được dấu tích của dạng người rất xưa, thì con người đã có mặt ở đó từ bao giờ?\nTự kiểm tra: các di tích ở Lạng Sơn, Thanh Hoá, Gia Lai, Đồng Nai trải dài cả nước – lựa chọn nói “chỉ ở một miền” là sai."
@@ -808,10 +808,10 @@
      "id": "t2-q27",
      "q": "Người nguyên thuỷ dùng lửa KHÔNG nhằm mục đích nào sau đây?",
      "options": [
-      "Sưởi ấm",
-      "Đúc công cụ bằng sắt ngay từ đầu thời nguyên thuỷ",
-      "Nướng chín thức ăn",
-      "Xua đuổi thú dữ"
+      "Sưởi ấm khi trời lạnh giá",
+      "Đúc đồ sắt ngay từ thời đồ đá",
+      "Nướng chín thức ăn kiếm được",
+      "Xua đuổi thú dữ trong rừng"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tìm việc người nguyên thuỷ thời đầu CHƯA làm được với lửa.\nDấu hiệu nhận biết: chữ “KHÔNG” -> ba lựa chọn là công dụng thật của lửa thời đó.\nCách nghĩ: con hình dung một đống lửa trại giữa rừng thời đồ đá. Việc nào làm được ngay với đống lửa ấy, việc nào cần một kĩ thuật mà phải đến cuối thời nguyên thuỷ con người mới có?\nTự kiểm tra: đọc lại lựa chọn đã chọn và hỏi: vào đầu thời nguyên thuỷ, con người đã có thứ đó chưa?"
@@ -965,10 +965,10 @@
      "id": "t3-q7",
      "q": "Vì sao người Ai Cập cổ đại giỏi về hình học?",
      "options": [
-      "Vì hằng năm phải đo đạc lại ruộng đất sau mỗi mùa lũ sông Nin",
-      "Vì họ thường xuyên đi biển buôn bán xa",
-      "Vì họ phải chế tạo đồng hồ đo thời gian",
-      "Vì họ thường tổ chức thi đấu thể thao"
+      "Vì mỗi năm phải đo lại ruộng đất sau mùa lũ sông Nin",
+      "Vì họ thường xuyên đi biển, buôn bán với các nước ở xa",
+      "Vì họ phải chế tạo đồng hồ để đo thời gian trong ngày",
+      "Vì họ thường tổ chức các cuộc thi đấu thể thao lớn"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nguyên nhân giúp hình học Ai Cập phát triển.\nDấu hiệu nhận biết: hình học dùng để đo độ dài, tính diện tích.\nCách nghĩ: con nhớ đặc điểm của sông Nin: mỗi năm nó gây ra hiện tượng gì? Hiện tượng đó khiến người nông dân phải đo, tính lại điều gì?\nTự kiểm tra: thi đấu thể thao không cần tính diện tích – loại."
@@ -1017,8 +1017,8 @@
      "q": "Người Lưỡng Hà cổ đại viết chữ lên vật liệu nào?",
      "options": [
       "Giấy làm từ vỏ cây",
-      "Những tấm đất sét ướt, sau đó phơi hoặc nung khô",
-      "Lụa tơ tằm",
+      "Những tấm đất sét ướt",
+      "Vải lụa dệt từ tơ tằm",
       "Mai rùa, xương thú"
      ],
      "answer": 1,
@@ -1198,10 +1198,10 @@
      "id": "t3-q25",
      "q": "Thành tựu nào của người Ấn Độ cổ đại được cả thế giới dùng hằng ngày đến nay?",
      "options": [
-      "Chữ hình nêm",
+      "Chữ viết hình nêm",
       "Kĩ thuật ướp xác",
       "Giấy pa-pi-rút",
-      "Hệ chữ số, trong đó có số 0"
+      "Hệ chữ số có số 0"
      ],
      "answer": 3,
      "recall": true,
@@ -1237,10 +1237,10 @@
      "id": "t3-q28",
      "q": "Ai Cập, Lưỡng Hà, Ấn Độ cổ đại có điểm chung nào về điều kiện tự nhiên?",
      "options": [
-      "Đều hình thành bên lưu vực các con sông lớn, có đồng bằng phù sa màu mỡ",
+      "Đều hình thành ở lưu vực các con sông lớn",
       "Đều nằm trên những bán đảo nhiều núi, đất khô cằn",
-      "Đều nằm ở châu Âu",
-      "Đều là vùng băng giá quanh năm"
+      "Đều nằm ở châu Âu, bên bờ Địa Trung Hải",
+      "Đều là vùng lạnh giá, có băng tuyết quanh năm"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Điểm giống nhau về tự nhiên của ba nền văn minh.\nDấu hiệu nhận biết: nhớ tên con sông gắn với từng nước: Ai Cập – ?, Lưỡng Hà – ?, Ấn Độ – ?\nCách nghĩ: nghề chính của cư dân cổ đại phương Đông là trồng trọt. Trồng trọt cần đất đai và nguồn nước như thế nào?\nTự kiểm tra: Ai Cập ở châu Phi, Ấn Độ ở châu Á – lựa chọn nói “đều ở châu Âu” là sai."
@@ -1412,8 +1412,8 @@
      "id": "t4-q8",
      "q": "Xã hội phong kiến Trung Quốc gồm hai giai cấp chính nào?",
      "options": [
-      "Chủ nô và nô lệ",
-      "Quý tộc và tăng lữ",
+      "Chủ nô và nô lệ làm việc ở xưởng",
+      "Quý tộc và tăng lữ trong đền thờ",
       "Địa chủ và nông dân lĩnh canh",
       "Vương công và vũ sĩ"
      ],
@@ -1503,9 +1503,9 @@
      "id": "t4-q15",
      "q": "Hy Lạp cổ đại nằm ở đâu?",
      "options": [
-      "Bán đảo I-ta-li-a",
-      "Bán đảo I-bê-ri-a",
-      "Phía nam bán đảo Ban-căng và nhiều đảo nhỏ ven biển Địa Trung Hải",
+      "Toàn bộ bán đảo I-ta-li-a hình chiếc ủng",
+      "Phía tây bán đảo I-bê-ri-a ở châu Âu",
+      "Phía nam bán đảo Ban-căng ở châu Âu",
       "Bán đảo Xcan-đi-na-vi ở Bắc Âu"
      ],
      "answer": 2,
@@ -1670,10 +1670,10 @@
      "id": "t4-q28",
      "q": "Điểm khác nhau cơ bản về điều kiện tự nhiên giữa Hy Lạp – La Mã với các nước phương Đông cổ đại (Ai Cập, Trung Quốc…) là gì?",
      "options": [
-      "Hy Lạp – La Mã ít đồng bằng màu mỡ nhưng nhiều vịnh, cảng biển; phương Đông có đồng bằng phù sa rộng bên sông lớn",
-      "Hy Lạp – La Mã có sông lớn hơn phương Đông",
+      "Hy Lạp – La Mã có ít đồng bằng màu mỡ hơn phương Đông",
+      "Hy Lạp – La Mã có nhiều sông lớn hơn phương Đông",
       "Phương Đông giáp biển còn Hy Lạp – La Mã không giáp biển",
-      "Hai vùng có điều kiện tự nhiên giống hệt nhau"
+      "Hy Lạp – La Mã và phương Đông có tự nhiên giống hệt nhau"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? So sánh tự nhiên phương Tây và phương Đông cổ đại.\nDấu hiệu nhận biết: văn minh phương Đông gắn với các dòng sông; văn minh Hy Lạp – La Mã gắn với biển Địa Trung Hải.\nCách nghĩ: ở phương Đông, người dân sống chủ yếu nhờ gì: sông và đồng bằng hay biển? Ở Hy Lạp – La Mã đất trồng nhiều hay ít, bờ biển thế nào?\nTự kiểm tra: đề hỏi điểm “khác nhau” – lựa chọn nói hai vùng giống hệt nhau chắc chắn sai."
@@ -1857,10 +1857,10 @@
      "id": "t5-q9",
      "q": "Ở di chỉ Óc Eo, các nhà khảo cổ tìm thấy đồng tiền La Mã, gương đồng Trung Quốc. Điều đó chứng tỏ gì?",
      "options": [
-      "Phù Nam là một tỉnh của La Mã",
-      "Người Phù Nam tự đúc tiền La Mã",
-      "Người Phù Nam chưa biết buôn bán",
-      "Phù Nam có quan hệ buôn bán đường biển rộng rãi với nhiều nước"
+      "Phù Nam là một tỉnh ở xa nhất của đế quốc La Mã",
+      "Người Phù Nam đã tự đúc được tiền của La Mã",
+      "Người Phù Nam thời đó chưa biết trao đổi, buôn bán",
+      "Phù Nam có buôn bán đường biển với nhiều nước"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý nghĩa của các hiện vật nước ngoài ở Óc Eo.\nDấu hiệu nhận biết: đồ vật đến từ những nơi rất xa (châu Âu, Trung Quốc) lại nằm ở một cảng biển.\nCách nghĩ: bằng cách nào mà đồng tiền của La Mã và gương của Trung Quốc có thể đến được Óc Eo? Ai mang chúng đến, và để làm gì?\nTự kiểm tra: La Mã ở rất xa, không cai trị vùng Đông Nam Á – lựa chọn nói Phù Nam là một tỉnh của La Mã là sai."
@@ -1869,10 +1869,10 @@
      "id": "t5-q10",
      "q": "Cơ sở kinh tế chủ yếu để các quốc gia sơ kì ở Đông Nam Á hình thành là gì?",
      "options": [
-      "Khai thác dầu mỏ",
-      "Chăn nuôi ngựa trên thảo nguyên",
-      "Nông nghiệp trồng lúa nước kết hợp với dùng công cụ kim loại",
-      "Sản xuất máy móc"
+      "Khai thác dầu mỏ ngoài biển để bán",
+      "Chăn nuôi ngựa và cừu trên thảo nguyên",
+      "Nông nghiệp trồng lúa nước ở đồng bằng",
+      "Sản xuất máy móc trong các nhà máy"
      ],
      "answer": 2,
      "recall": true,
@@ -1934,10 +1934,10 @@
      "id": "t5-q15",
      "q": "Vì sao Sri Vi-giay-a trở thành vương quốc giàu mạnh về thương mại?",
      "options": [
-      "Vì có nhiều mỏ dầu lớn",
-      "Vì có đồng cỏ rộng để nuôi ngựa",
-      "Vì kiểm soát eo biển Ma-lắc-ca, nơi tàu buôn qua lại tấp nập",
-      "Vì nằm sâu trong lục địa, xa biển"
+      "Vì có nhiều mỏ dầu lớn để khai thác và bán cho nước khác",
+      "Vì có đồng cỏ rộng để nuôi ngựa và bán cho thương nhân",
+      "Vì kiểm soát eo biển Ma-lắc-ca, nơi có nhiều tàu buôn",
+      "Vì nằm sâu trong lục địa, xa biển nên ít bị tấn công"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nguyên nhân Sri Vi-giay-a giàu về buôn bán.\nDấu hiệu nhận biết: Sri Vi-giay-a ở đảo Xu-ma-tơ-ra – con xem vị trí của đảo này trên bản đồ Đông Nam Á.\nCách nghĩ: buôn bán đường biển giàu lên nhờ có nhiều tàu thuyền qua lại. Nhìn bản đồ, thuyền buôn đi giữa Ấn Độ và Trung Quốc thường phải đi ngang qua đâu?\nTự kiểm tra: Xu-ma-tơ-ra là một hòn đảo – không thể “nằm sâu trong lục địa”."
@@ -1988,7 +1988,7 @@
       "Nho giáo và Đạo giáo",
       "Hồi giáo và Do Thái giáo",
       "Thiên Chúa giáo và Tin Lành",
-      "Hin-đu giáo (Bà La Môn giáo) và Phật giáo"
+      "Hin-đu giáo và Phật giáo"
      ],
      "answer": 3,
      "recall": true,
@@ -1998,10 +1998,10 @@
      "id": "t5-q20",
      "q": "Dựa vào chữ viết của Ấn Độ, cư dân Đông Nam Á đã sáng tạo ra loại chữ viết nào?",
      "options": [
-      "Chữ Hán, chữ Nôm",
+      "Chữ Hán và chữ Nôm",
       "Chữ Chăm cổ, chữ Khơ-me cổ",
-      "Chữ cái La-tinh",
-      "Chữ hình nêm"
+      "Chữ cái La-tinh, chữ Quốc ngữ",
+      "Chữ hình nêm trên đất sét"
      ],
      "answer": 1,
      "recall": true,
@@ -2076,10 +2076,10 @@
      "id": "t5-q26",
      "q": "Vị trí nào khiến Đông Nam Á sớm có giao lưu buôn bán và văn hoá với bên ngoài?",
      "options": [
-      "Nằm giữa sa mạc rộng lớn, xa biển",
-      "Bị bao quanh bởi băng tuyết",
-      "Nằm trên con đường biển nối Ấn Độ với Trung Quốc",
-      "Nằm ở cực Bắc của Trái Đất"
+      "Nằm giữa sa mạc rộng lớn, ở rất xa biển",
+      "Nằm trong vùng có băng tuyết bao quanh cả năm",
+      "Nằm trên đường biển nối Ấn Độ với Trung Quốc",
+      "Nằm ở gần cực Bắc của Trái Đất, ít người qua lại"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lợi thế vị trí của Đông Nam Á.\nDấu hiệu nhận biết: Đông Nam Á có rất nhiều đảo, bán đảo và bờ biển dài.\nCách nghĩ: nhớ lại: Đông Nam Á nằm kẹp giữa những nền văn minh lớn nào? Thời xưa, thuyền buôn của họ muốn qua lại với nhau thì đi theo đường nào, có ghé qua Đông Nam Á không?\nTự kiểm tra: Đông Nam Á có khí hậu nhiệt đới nóng ẩm – không có băng tuyết, loại."
@@ -2156,10 +2156,10 @@
      "id": "t6-q1",
      "q": "Học môn Địa lí giúp con điều gì?",
      "options": [
-      "Chỉ để thuộc tên các nước trên thế giới",
-      "Biết cách giải phương trình",
-      "Hiểu về Trái Đất, các hiện tượng tự nhiên và hoạt động của con người",
-      "Biết cách viết một bài văn hay"
+      "Thuộc tên tất cả các nước trên thế giới để đi thi",
+      "Biết cách giải các phương trình và bài toán khó",
+      "Hiểu về Trái Đất và hoạt động của con người",
+      "Biết cách viết một bài văn hay, giàu hình ảnh"
      ],
      "answer": 2,
      "recall": true,
@@ -2182,10 +2182,10 @@
      "id": "t6-q3",
      "q": "Kinh tuyến là gì?",
      "options": [
-      "Vòng tròn vuông góc với các đường nối hai cực",
-      "Đường vẽ song song với Xích đạo",
-      "Đường biên giới giữa hai quốc gia",
-      "Đường nối liền hai điểm cực Bắc và cực Nam trên bề mặt quả Địa Cầu"
+      "Vòng tròn nằm ngang, vuông góc với các đường nối hai cực",
+      "Vòng tròn chạy quanh quả Địa Cầu, song song với Xích đạo",
+      "Đường biên giới giữa hai quốc gia được vẽ trên quả Địa Cầu",
+      "Đường nối cực Bắc với cực Nam trên bề mặt quả Địa Cầu"
      ],
      "answer": 3,
      "recall": true,
@@ -2195,10 +2195,10 @@
      "id": "t6-q4",
      "q": "Vĩ tuyến là gì?",
      "options": [
-      "Đường nối cực Bắc với cực Nam",
-      "Vòng tròn trên bề mặt quả Địa Cầu vuông góc với các kinh tuyến",
-      "Đường đi qua đài thiên văn Grin-uých",
-      "Nửa vòng tròn dài bằng nhau đi qua hai cực"
+      "Đường nối liền cực Bắc với cực Nam trên quả Địa Cầu",
+      "Vòng tròn trên quả Địa Cầu vuông góc với các kinh tuyến",
+      "Đường đi qua đài thiên văn Grin-uých ở ngoại ô Luân Đôn",
+      "Nửa vòng tròn dài bằng nhau, đi qua hai cực của Trái Đất"
      ],
      "answer": 1,
      "recall": true,
@@ -2208,10 +2208,10 @@
      "id": "t6-q5",
      "q": "Kinh tuyến gốc (0°) đi qua địa điểm nào?",
      "options": [
-      "Thủ đô Hà Nội (Việt Nam)",
-      "Đài thiên văn Grin-uých ở Luân Đôn (Anh)",
-      "Thủ đô Pa-ri (Pháp)",
-      "Đỉnh núi Ê-vơ-rét"
+      "Hồ Gươm ở Hà Nội (Việt Nam)",
+      "Đài thiên văn Grin-uých (Anh)",
+      "Tháp Ép-phen ở Pa-ri (Pháp)",
+      "Đỉnh núi Ê-vơ-rét (Nê-pan)"
      ],
      "answer": 1,
      "recall": true,
@@ -2550,10 +2550,10 @@
      "id": "t7-q1",
      "q": "Bản đồ là gì?",
      "options": [
-      "Bức ảnh chụp một con đường từ trên cao",
-      "Mô hình Trái Đất có hình cầu",
-      "Hình ảnh thu nhỏ tương đối chính xác về một khu vực hay toàn bộ bề mặt Trái Đất lên mặt phẳng",
-      "Bức tranh phong cảnh do hoạ sĩ vẽ tự do"
+      "Bức ảnh chụp một con đường hay một ngôi làng từ trên máy bay",
+      "Mô hình thu nhỏ của Trái Đất, có hình cầu và quay được quanh trục",
+      "Hình ảnh thu nhỏ, khá chính xác của bề mặt Trái Đất trên mặt phẳng",
+      "Bức tranh phong cảnh của một vùng đất do hoạ sĩ vẽ theo ý thích"
      ],
      "answer": 2,
      "recall": true,
@@ -2563,10 +2563,10 @@
      "id": "t7-q2",
      "q": "Vì sao bản đồ thế giới thường có sai số, nhất là ở những vùng xa trung tâm?",
      "options": [
-      "Vì bề mặt Trái Đất cong, khi trải phẳng lên giấy sẽ bị biến dạng",
-      "Vì người vẽ bản đồ cố tình vẽ sai",
-      "Vì giấy in bản đồ quá nhỏ",
-      "Vì Trái Đất luôn thay đổi hình dạng mỗi ngày"
+      "Vì bề mặt Trái Đất cong nên bị biến dạng khi trải phẳng",
+      "Vì người vẽ bản đồ cố tình vẽ sai ở những vùng xa trung tâm",
+      "Vì giấy in bản đồ quá nhỏ nên không đủ chỗ vẽ các nước",
+      "Vì Trái Đất thay đổi hình dạng mỗi ngày nên vẽ không kịp"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nguyên nhân bản đồ có sai số.\nDấu hiệu nhận biết: con so sánh hình dạng của Trái Đất với hình dạng của tờ bản đồ.\nCách nghĩ: con thử bóc vỏ quả cam rồi ép xuống bàn: vỏ có nằm gọn được không, hay bị rách, giãn ra? Bản đồ thế giới gặp chuyện tương tự thế nào?\nTự kiểm tra: hình dạng Trái Đất không thay đổi mỗi ngày – loại."
@@ -2601,10 +2601,10 @@
      "id": "t7-q5",
      "q": "Với bản đồ không vẽ lưới kinh, vĩ tuyến, ta xác định phương hướng dựa vào đâu?",
      "options": [
-      "Màu sắc của bản đồ",
+      "Màu sắc đậm, nhạt của các vùng",
       "Mũi tên chỉ hướng Bắc trên bản đồ",
-      "Tên của bản đồ",
-      "Kích thước tờ giấy"
+      "Tên bản đồ ghi ở phía trên cùng",
+      "Kích thước của tờ giấy in bản đồ"
      ],
      "answer": 1,
      "recall": true,
@@ -2651,10 +2651,10 @@
      "id": "t7-q9",
      "q": "Tỉ lệ bản đồ cho biết điều gì?",
      "options": [
-      "Độ cao của các ngọn núi",
-      "Số lượng dân cư của khu vực",
-      "Hướng Bắc trên bản đồ",
-      "Mức độ thu nhỏ khoảng cách trên bản đồ so với khoảng cách ngoài thực tế"
+      "Độ cao của các ngọn núi được vẽ trên bản đồ",
+      "Số lượng dân cư đang sống trong khu vực trên bản đồ",
+      "Hướng Bắc nằm ở phía nào trên tờ bản đồ",
+      "Mức thu nhỏ khoảng cách trên bản đồ so với thực tế"
      ],
      "answer": 3,
      "recall": true,
@@ -2965,10 +2965,10 @@
      "id": "t8-q1",
      "q": "Kí hiệu bản đồ dùng để làm gì?",
      "options": [
-      "Trang trí cho bản đồ thêm đẹp",
-      "Ghi tên người vẽ bản đồ",
-      "Thể hiện vị trí, đặc điểm của các đối tượng địa lí trên bản đồ",
-      "Cho biết giá tiền của bản đồ"
+      "Trang trí cho tờ bản đồ thêm đẹp và nhiều màu sắc",
+      "Ghi tên người vẽ và năm vẽ ra tờ bản đồ đó",
+      "Thể hiện vị trí, đặc điểm của các đối tượng địa lí",
+      "Cho biết giá tiền và nơi bán của tờ bản đồ"
      ],
      "answer": 2,
      "recall": true,
@@ -3051,10 +3051,10 @@
      "id": "t8-q8",
      "q": "Bảng chú giải trên bản đồ có tác dụng gì?",
      "options": [
-      "Ghi tỉ lệ của bản đồ",
-      "Chỉ hướng Bắc của bản đồ",
-      "Giải thích nội dung và ý nghĩa của các kí hiệu trên bản đồ",
-      "Ghi số trang của bản đồ"
+      "Ghi tỉ lệ thu nhỏ của bản đồ",
+      "Chỉ hướng Bắc nằm ở phía nào",
+      "Giải thích ý nghĩa của các kí hiệu",
+      "Ghi số trang của bản đồ trong sách"
      ],
      "answer": 2,
      "recall": true,
@@ -3065,9 +3065,9 @@
      "q": "Khi đọc một bản đồ, việc đầu tiên con nên làm là gì?",
      "options": [
       "Đo khoảng cách giữa hai điểm bất kì",
-      "Đếm số màu trên bản đồ",
-      "Gấp bản đồ lại cho gọn",
-      "Đọc tên bản đồ để biết bản đồ thể hiện nội dung gì, vùng nào"
+      "Đếm xem trên bản đồ có bao nhiêu màu",
+      "Gấp bản đồ lại nhiều lần cho gọn",
+      "Đọc tên bản đồ để biết nội dung của nó"
      ],
      "answer": 3,
      "recall": true,
@@ -3116,9 +3116,9 @@
      "id": "t8-q13",
      "q": "Khi tìm đường đi trên bản đồ, ta dựa vào đâu để biết đâu là đường giao thông?",
      "options": [
-      "Kí hiệu đường giao thông trong bảng chú giải",
-      "Màu xanh lam của biển",
-      "Tên bản đồ",
+      "Kí hiệu trong bảng chú giải",
+      "Màu xanh lam của sông, biển",
+      "Tên bản đồ ghi ở phía trên",
       "Mũi tên chỉ hướng Bắc"
      ],
      "answer": 0,
@@ -3153,10 +3153,10 @@
      "id": "t8-q16",
      "q": "Lược đồ trí nhớ là gì?",
      "options": [
-      "Bản đồ in sẵn trong sách giáo khoa",
-      "Ảnh chụp vệ tinh của một vùng đất",
-      "Bản đồ số trên điện thoại",
-      "Thông tin không gian về thế giới xung quanh được lưu giữ trong trí nhớ con người"
+      "Bản đồ in sẵn trong sách giáo khoa để học sinh ghi nhớ",
+      "Ảnh chụp một vùng đất từ vệ tinh bay quanh Trái Đất",
+      "Bản đồ số được lưu trong bộ nhớ của điện thoại, máy tính",
+      "Thông tin về không gian xung quanh được lưu giữ trong trí nhớ"
      ],
      "answer": 3,
      "recall": true,
@@ -3179,10 +3179,10 @@
      "id": "t8-q18",
      "q": "Khi vẽ lược đồ trí nhớ đường đi từ nhà đến trường, con cần thể hiện những gì?",
      "options": [
-      "Điểm xuất phát, điểm đến, hướng đi, các điểm mốc dọc đường và khoảng cách ước lượng",
-      "Chỉ cần vẽ ngôi nhà của mình thật đẹp",
-      "Kinh độ, vĩ độ chính xác của từng ngôi nhà",
-      "Màu sơn của từng ngôi nhà trên đường"
+      "Điểm xuất phát, điểm đến, hướng đi và các điểm mốc",
+      "Hình ngôi nhà của mình được vẽ và tô màu thật đẹp",
+      "Kinh độ, vĩ độ chính xác của từng ngôi nhà dọc đường",
+      "Màu sơn và số tầng của từng ngôi nhà trên đường đi"
      ],
      "answer": 0,
      "recall": true,
@@ -3192,10 +3192,10 @@
      "id": "t8-q19",
      "q": "Điểm mốc trên lược đồ trí nhớ đường đi là gì?",
      "options": [
-      "Những đám mây trên trời",
+      "Những đám mây có hình lạ ở trên trời",
       "Những chiếc xe đang chạy trên đường",
-      "Những người đi bộ trên vỉa hè",
-      "Những đối tượng dễ nhận ra dọc đường như ngã tư, chợ, cây xăng"
+      "Những người đi bộ ở trên vỉa hè",
+      "Những nơi dễ nhận ra như ngã tư, chợ"
      ],
      "answer": 3,
      "recall": true,
@@ -3205,10 +3205,10 @@
      "id": "t8-q20",
      "q": "Vì sao người dân ở lâu một vùng thường có lược đồ trí nhớ về vùng đó rất rõ?",
      "options": [
-      "Vì họ luôn mang theo bản đồ giấy",
-      "Vì họ đã đi lại, quan sát nhiều lần nên ghi nhớ được vị trí, hướng và khoảng cách",
+      "Vì đi đâu họ cũng mang theo bản đồ giấy",
+      "Vì họ đã đi lại, quan sát nơi đó nhiều lần",
       "Vì họ học thuộc toạ độ của từng ngôi nhà",
-      "Vì vùng đó không có con đường nào"
+      "Vì ở vùng đó không có con đường nào cả"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nguyên nhân lược đồ trí nhớ rõ ràng.\nDấu hiệu nhận biết: lược đồ trí nhớ hình thành từ trải nghiệm thực tế.\nCách nghĩ: con nhớ đường đến trường rõ hơn hay đường đến một nơi mới đi một lần rõ hơn? Vì sao?\nTự kiểm tra: lược đồ trí nhớ nằm trong đầu, không phải trên bản đồ giấy – loại."
@@ -3266,9 +3266,9 @@
      "q": "Khi vẽ lược đồ trí nhớ một khu vực (ví dụ khu vui chơi gần nhà), con cần làm gì?",
      "options": [
       "Vẽ thật nhiều màu sắc cho đẹp, không cần đúng vị trí",
-      "Đo chính xác từng mét bằng thước dây",
-      "Chỉ ghi tên khu vực, không cần vẽ gì",
-      "Xác định phạm vi khu vực, vẽ các đối tượng chính và vị trí tương đối giữa chúng"
+      "Đo chính xác từng mét của khu vực bằng thước dây rồi mới vẽ",
+      "Ghi tên khu vực thật to ở giữa trang giấy, không cần vẽ gì",
+      "Vẽ các đối tượng chính và vị trí của chúng so với nhau"
      ],
      "answer": 3,
      "recall": true,
@@ -3392,9 +3392,9 @@
      "q": "Vì sao Trái Đất có sự sống?",
      "options": [
       "Vì Trái Đất là hành tinh lớn nhất hệ Mặt Trời",
-      "Vì Trái Đất cách Mặt Trời một khoảng vừa phải, nhận lượng nhiệt và ánh sáng thích hợp, có nước lỏng",
-      "Vì Trái Đất đứng yên không chuyển động",
-      "Vì Trái Đất ở gần Mặt Trời nhất"
+      "Vì Trái Đất cách Mặt Trời một khoảng vừa phải",
+      "Vì Trái Đất đứng yên một chỗ, không chuyển động",
+      "Vì Trái Đất là hành tinh ở gần Mặt Trời nhất"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Điều kiện giúp Trái Đất có sự sống.\nDấu hiệu nhận biết: sự sống cần nhiệt độ không quá nóng, không quá lạnh và cần nước.\nCách nghĩ: hành tinh quá gần Mặt Trời thì thế nào? Quá xa thì thế nào? Trái Đất nằm ở vị trí ra sao?\nTự kiểm tra: hành tinh gần Mặt Trời nhất là Thuỷ tinh, không phải Trái Đất – loại."
@@ -3468,10 +3468,10 @@
      "id": "t9-q11",
      "q": "Vì sao trên Trái Đất có hiện tượng ngày và đêm?",
      "options": [
-      "Vì Mặt Trời tắt vào ban đêm",
-      "Vì Trái Đất hình cầu nên Mặt Trời chỉ chiếu sáng được một nửa",
-      "Vì Mặt Trăng che khuất Mặt Trời mỗi tối",
-      "Vì Trái Đất có hai mặt phẳng"
+      "Vì Mặt Trời tắt vào ban đêm và sáng lại vào buổi sáng",
+      "Vì Trái Đất hình cầu nên chỉ được chiếu sáng một nửa",
+      "Vì Mặt Trăng đi qua và che khuất Mặt Trời vào mỗi buổi tối",
+      "Vì Trái Đất có hai mặt phẳng, một mặt sáng và một mặt tối"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nguyên nhân có ngày và đêm.\nDấu hiệu nhận biết: Mặt Trời luôn phát sáng; điều quyết định là hình dạng của Trái Đất.\nCách nghĩ: con soi đèn pin vào quả bóng trong phòng tối: quả bóng có sáng hết mọi phía không? Phần sáng giống ban ngày, phần tối giống ban đêm.\nTự kiểm tra: Mặt Trời không bao giờ “tắt” – loại."
@@ -3667,10 +3667,10 @@
      "id": "t9-q27",
      "q": "Giả sử Trái Đất không tự quay quanh trục, điều gì sẽ xảy ra?",
      "options": [
-      "Mọi nơi vẫn có ngày đêm dài 12 giờ như cũ",
-      "Một nửa Trái Đất luôn là ngày, nửa kia luôn là đêm trong thời gian rất dài",
-      "Trái Đất sẽ có hình vuông",
-      "Mặt Trời sẽ ngừng phát sáng"
+      "Mọi nơi vẫn có ngày và đêm luân phiên, mỗi buổi dài 12 giờ",
+      "Một nửa là ngày, nửa kia là đêm trong thời gian rất dài",
+      "Trái Đất sẽ không còn là hình cầu mà chuyển thành hình vuông",
+      "Mặt Trời sẽ ngừng phát sáng nên cả Trái Đất chìm trong đêm"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Suy luận khi Trái Đất ngừng tự quay.\nDấu hiệu nhận biết: ngày đêm luân phiên là hệ quả của tự quay.\nCách nghĩ: quay lại thí nghiệm đèn pin – quả bóng: giữ quả bóng đứng yên thì phần sáng và phần tối thay đổi thế nào?\nTự kiểm tra: việc Trái Đất quay hay không không ảnh hưởng đến việc Mặt Trời phát sáng – loại."
@@ -3777,9 +3777,9 @@
      "id": "t10-q3",
      "q": "Vì sao cứ 4 năm lại có một năm nhuận 366 ngày?",
      "options": [
-      "Vì Trái Đất cứ 4 năm lại quay chậm đi",
-      "Vì Mặt Trời cứ 4 năm lại to ra",
-      "Vì người xưa thích số 4",
+      "Vì cứ 4 năm Trái Đất lại quay chậm đi, mỗi ngày dài thêm ra",
+      "Vì cứ 4 năm Mặt Trời lại to ra nên Trái Đất đi đường dài hơn",
+      "Vì người xưa thích số 4 nên chọn 4 năm thêm vào lịch 1 ngày",
       "Vì mỗi năm dư ra khoảng 6 giờ, 4 năm cộng lại đủ 1 ngày"
      ],
      "answer": 3,
@@ -3963,10 +3963,10 @@
      "id": "t10-q18",
      "q": "Khi dùng la bàn, cần lưu ý điều gì?",
      "options": [
-      "Đặt la bàn nằm ngang và để xa các vật bằng sắt thép, nam châm",
-      "Lắc mạnh la bàn trước khi đọc",
+      "Đặt la bàn nằm ngang, xa các vật bằng sắt",
+      "Lắc mạnh la bàn vài lần trước khi đọc hướng",
       "Đặt la bàn sát điện thoại, chìa khoá sắt",
-      "Cầm la bàn dựng đứng lên"
+      "Cầm la bàn dựng đứng lên cho dễ nhìn"
      ],
      "answer": 0,
      "recall": true,
@@ -4232,10 +4232,10 @@
      "id": "t11-q7",
      "q": "Vì sao vỏ Trái Đất có vai trò rất quan trọng đối với con người?",
      "options": [
-      "Vì đây là nơi tồn tại các thành phần tự nhiên và là nơi sinh sống của con người",
-      "Vì đây là lớp nóng nhất của Trái Đất",
-      "Vì đây là lớp dày nhất của Trái Đất",
-      "Vì vỏ Trái Đất ở trạng thái lỏng"
+      "Vì đây là nơi con người và muôn loài sinh sống",
+      "Vì đây là lớp nóng nhất, giữ ấm cho Trái Đất",
+      "Vì đây là lớp dày nhất trong ba lớp của Trái Đất",
+      "Vì đây là lớp ở trạng thái lỏng, chứa nhiều nước"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Vai trò của vỏ Trái Đất.\nDấu hiệu nhận biết: “đối với con người” -> nghĩ về những gì con người cần để sống.\nCách nghĩ: đất trồng, nước, rừng, khoáng sản, nhà cửa của chúng ta nằm ở lớp nào của Trái Đất?\nTự kiểm tra: vỏ Trái Đất là lớp mỏng nhất, không phải dày nhất – loại."
@@ -4244,10 +4244,10 @@
      "id": "t11-q8",
      "q": "Mảng kiến tạo là gì?",
      "options": [
-      "Những mảnh thiên thạch rơi xuống Trái Đất",
-      "Những tảng băng trôi trên đại dương",
-      "Những mảng lớn nhỏ do vỏ Trái Đất và phần trên của man-ti bị nứt vỡ tạo thành",
-      "Những bức tường do con người xây dựng"
+      "Những mảnh thiên thạch từ vũ trụ rơi xuống và gắn vào bề mặt Trái Đất",
+      "Những tảng băng lớn bị nứt ra ở hai cực và trôi dạt trên đại dương",
+      "Những mảng do vỏ Trái Đất và phần trên của man-ti bị nứt vỡ tạo thành",
+      "Những bức tường lớn do con người xây dựng để ngăn động đất, sóng thần"
      ],
      "answer": 2,
      "recall": true,
@@ -4283,10 +4283,10 @@
      "id": "t11-q11",
      "q": "Ở những nơi hai mảng kiến tạo xô vào nhau thường xảy ra hiện tượng gì?",
      "options": [
-      "Hình thành sa mạc cát",
-      "Hình thành núi, hay xảy ra động đất, núi lửa",
-      "Tạo ra các dòng sông băng",
-      "Không có hiện tượng gì"
+      "Hình thành các sa mạc cát rộng lớn, khô nóng",
+      "Hình thành núi, hay có động đất, núi lửa",
+      "Tạo ra các dòng sông băng trôi rất chậm",
+      "Không có hiện tượng gì, mặt đất đứng yên"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Hiện tượng ở ranh giới hai mảng xô vào nhau.\nDấu hiệu nhận biết: “xô vào nhau” -> hai khối đá khổng lồ chèn ép nhau với lực rất lớn.\nCách nghĩ: con đẩy hai tấm thảm trên sàn vào nhau: chỗ gặp nhau bị nhô lên hay lõm xuống? Lực mạnh như thế làm mặt đất rung chuyển không?\nTự kiểm tra: nơi các mảng va chạm luôn có biến động – loại lựa chọn “không có hiện tượng gì”."
@@ -4334,10 +4334,10 @@
      "id": "t11-q15",
      "q": "Tác động chủ yếu của quá trình nội sinh đến địa hình là gì?",
      "options": [
-      "San bằng, hạ thấp địa hình",
-      "Bồi đắp phù sa tạo đồng bằng",
-      "Làm bề mặt Trái Đất gồ ghề hơn, tạo ra các dạng địa hình lớn",
-      "Hoà tan đá vôi tạo hang động"
+      "San bằng, hạ thấp các vùng núi cao",
+      "Bồi đắp phù sa tạo thành đồng bằng",
+      "Làm bề mặt Trái Đất gồ ghề hơn",
+      "Hoà tan đá vôi tạo thành hang động"
      ],
      "answer": 2,
      "recall": true,
@@ -4397,10 +4397,10 @@
      "id": "t11-q20",
      "q": "Quá trình hình thành núi diễn ra như thế nào?",
      "options": [
-      "Gió thổi cát chất đống thành núi trong vài ngày",
-      "Hai mảng kiến tạo xô vào nhau, các lớp đá bị nén ép, uốn nếp và bị đẩy lên cao",
-      "Con người đắp đất lên thành núi",
-      "Nước mưa bồi đắp phù sa thành núi"
+      "Gió thổi cát từ nhiều nơi về, chất đống thành núi chỉ trong vài ngày",
+      "Hai mảng kiến tạo xô vào nhau, các lớp đá bị uốn nếp, đẩy lên cao",
+      "Con người qua nhiều đời đào đất ở đồng bằng rồi đắp lên thành núi",
+      "Nước mưa và nước sông bồi đắp phù sa mỗi năm một lớp thành núi"
      ],
      "answer": 1,
      "recall": true,
@@ -4422,9 +4422,9 @@
      "id": "t11-q22",
      "q": "Tác nhân nào sau đây KHÔNG phải là tác nhân của quá trình ngoại sinh?",
      "options": [
-      "Nước chảy",
-      "Gió",
-      "Sự thay đổi nhiệt độ",
+      "Dòng chảy của nước sông, nước mưa",
+      "Gió thổi cát bụi đi nơi khác",
+      "Sự thay đổi nhiệt độ giữa ngày và đêm",
       "Sự di chuyển của các mảng kiến tạo"
      ],
      "answer": 3,
@@ -4447,10 +4447,10 @@
      "id": "t11-q24",
      "q": "Vì sao các nhà khoa học không thể khoan xuống tận nhân Trái Đất để nghiên cứu trực tiếp?",
      "options": [
-      "Vì nhân Trái Đất ở trên bầu trời",
-      "Vì nhân Trái Đất rỗng không có gì",
-      "Vì nhiệt độ và áp suất trong lòng Trái Đất quá cao, độ sâu quá lớn",
-      "Vì vỏ Trái Đất bằng kim cương"
+      "Vì nhân Trái Đất nằm ở trên cao, ngoài bầu khí quyển",
+      "Vì nhân Trái Đất rỗng, không có gì để nghiên cứu",
+      "Vì nhiệt độ và áp suất trong lòng Trái Đất quá cao",
+      "Vì vỏ Trái Đất làm bằng kim cương nên không khoan được"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do không khoan tới được nhân Trái Đất.\nDấu hiệu nhận biết: nhân ở sâu hàng nghìn km, nhiệt độ lên tới khoảng 5 000°C.\nCách nghĩ: mũi khoan bằng kim loại có chịu được nhiệt độ hàng nghìn độ không? Khoan sâu vài nghìn km có dễ không, khi lớp vỏ đã dày hàng chục km?\nTự kiểm tra: nhân ở tâm Trái Đất, không ở trên trời – loại."
@@ -4552,10 +4552,10 @@
      "id": "t12-q1",
      "q": "Núi lửa là gì?",
      "options": [
-      "Ngọn núi có nhiều cây cháy vào mùa khô",
-      "Ngọn núi cao nhất của mỗi nước",
-      "Hiện tượng phun trào mắc-ma từ trong lòng đất lên bề mặt Trái Đất",
-      "Hiện tượng sét đánh trên đỉnh núi"
+      "Hiện tượng cây trên núi bị khô và bốc cháy vào mùa nắng nóng",
+      "Ngọn núi cao nhất của mỗi nước, quanh năm có mây khói che phủ",
+      "Hiện tượng mắc-ma phun trào từ lòng đất lên bề mặt Trái Đất",
+      "Hiện tượng sét đánh vào đỉnh núi, làm đất đá nóng chảy ra"
      ],
      "answer": 2,
      "recall": true,
@@ -4630,10 +4630,10 @@
      "id": "t12-q7",
      "q": "Động đất là gì?",
      "options": [
-      "Hiện tượng rung chuyển đột ngột, mạnh mẽ của vỏ Trái Đất",
-      "Hiện tượng mưa lớn kéo dài nhiều ngày",
-      "Hiện tượng gió xoáy rất mạnh",
-      "Hiện tượng nước biển dâng do thuỷ triều"
+      "Hiện tượng rung chuyển đột ngột của vỏ Trái Đất",
+      "Hiện tượng mưa lớn kéo dài nhiều ngày gây ngập lụt",
+      "Hiện tượng gió xoáy rất mạnh cuốn theo đất, cát",
+      "Hiện tượng nước biển dâng lên cao do thuỷ triều"
      ],
      "answer": 0,
      "recall": true,
@@ -4671,7 +4671,7 @@
      "options": [
       "Chấn tâm",
       "Miệng núi lửa",
-      "Tâm động đất (chấn tiêu)",
+      "Chấn tiêu",
       "Lò mắc-ma"
      ],
      "answer": 2,
@@ -4706,10 +4706,10 @@
      "id": "t12-q13",
      "q": "Độ cao tuyệt đối của một điểm là gì?",
      "options": [
-      "Khoảng cách theo chiều thẳng đứng từ điểm đó đến mực nước biển trung bình",
-      "Khoảng cách từ đỉnh núi đến chân núi",
-      "Khoảng cách từ điểm đó đến tâm Trái Đất",
-      "Khoảng cách từ điểm đó đến Xích đạo"
+      "Khoảng cách thẳng đứng từ điểm đó đến mực nước biển trung bình",
+      "Khoảng cách thẳng đứng từ đỉnh núi xuống đến chân của ngọn núi đó",
+      "Khoảng cách từ điểm đó đến tâm Trái Đất, đo xuyên qua lòng đất",
+      "Khoảng cách từ điểm đó đến Xích đạo, đo dọc theo kinh tuyến"
      ],
      "answer": 0,
      "recall": true,
@@ -4770,10 +4770,10 @@
      "id": "t12-q18",
      "q": "Cao nguyên có đặc điểm gì?",
      "options": [
-      "Bề mặt tương đối bằng phẳng hoặc gợn sóng, sườn dốc, độ cao tuyệt đối từ 500 m trở lên",
-      "Đỉnh nhọn, sườn rất dốc, cao trên 2 000 m",
-      "Thấp, bằng phẳng, độ cao dưới 200 m",
-      "Đỉnh tròn, sườn thoải, cao không quá 200 m"
+      "Bề mặt khá bằng phẳng, sườn dốc, độ cao từ 500 m trở lên",
+      "Đỉnh nhọn, sườn rất dốc, độ cao tuyệt đối trên 2 000 m",
+      "Địa hình thấp, bằng phẳng, độ cao tuyệt đối dưới 200 m",
+      "Đỉnh tròn, sườn thoải, cao không quá 200 m so với xung quanh"
      ],
      "answer": 0,
      "recall": true,
@@ -4809,10 +4809,10 @@
      "id": "t12-q21",
      "q": "Khoáng sản là gì?",
      "options": [
-      "Các loại đất dùng để trồng trọt",
-      "Những khoáng vật và đá có ích, được con người khai thác, sử dụng",
-      "Những loại cây quý hiếm trong rừng",
-      "Nước mưa được tích trữ trong hồ"
+      "Các loại đất màu mỡ được con người dùng để trồng trọt",
+      "Những khoáng vật và đá có ích được con người khai thác",
+      "Những loại cây quý hiếm mọc lâu năm ở trong rừng sâu",
+      "Nước mưa được tích trữ trong hồ để dùng vào mùa khô"
      ],
      "answer": 1,
      "recall": true,
@@ -4825,7 +4825,7 @@
       "Khoáng sản kim loại đen",
       "Khoáng sản kim loại màu",
       "Khoáng sản phi kim loại",
-      "Khoáng sản năng lượng (nhiên liệu)"
+      "Khoáng sản năng lượng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nhóm của than, dầu, khí.\nDấu hiệu nhận biết: khoáng sản được chia nhóm theo công dụng.\nCách nghĩ: than, dầu mỏ, khí đốt thường được dùng để làm gì: đốt cháy lấy nhiệt, chạy máy, phát điện hay làm đồ vật bằng kim loại?\nTự kiểm tra: than, dầu, khí không dùng để luyện thành sắt thép – loại nhóm kim loại đen."
@@ -4846,10 +4846,10 @@
      "id": "t12-q24",
      "q": "Vì sao phải khai thác và sử dụng khoáng sản tiết kiệm, hợp lí?",
      "options": [
-      "Vì khoáng sản mọc lại rất nhanh",
-      "Vì khoáng sản không có ích cho con người",
-      "Vì khoáng sản hình thành trong hàng triệu năm, phần lớn không tái tạo được",
-      "Vì khoáng sản có ở khắp mọi nơi, vô tận"
+      "Vì khoáng sản mọc lại rất nhanh sau khi được khai thác",
+      "Vì khoáng sản không có ích nhiều cho đời sống con người",
+      "Vì khoáng sản phải mất hàng triệu năm mới hình thành",
+      "Vì khoáng sản có ở khắp mọi nơi, khai thác mãi không hết"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do phải dùng khoáng sản tiết kiệm.\nDấu hiệu nhận biết: “tiết kiệm” chỉ cần khi thứ đó có hạn, dùng hết thì khó có lại.\nCách nghĩ: nhớ lại phần khoáng sản ở Bài 13: khoáng sản hình thành trong bao lâu? Một mỏ than nếu khai thác hết trong vài chục năm thì con người có chờ được đến khi nó có lại không?\nTự kiểm tra: nếu khoáng sản vô tận thì không cần tiết kiệm – lựa chọn đó tự mâu thuẫn với câu hỏi."
@@ -4883,14 +4883,14 @@
      "id": "t12-q27",
      "q": "Dấu hiệu nào sau đây có thể báo trước một trận động đất?",
      "options": [
-      "Trời nắng đẹp, có cầu vồng",
-      "Mực nước giếng thay đổi bất thường, động vật hoảng loạn",
+      "Trời nắng đẹp, có cầu vồng sau mưa",
+      "Mực nước giếng thay đổi bất thường",
       "Lá cây chuyển sang màu vàng vào mùa thu",
-      "Gà gáy vào buổi sáng"
+      "Gà trống gáy vào mỗi buổi sáng sớm"
      ],
      "answer": 1,
      "recall": true,
-     "hint": "Đề hỏi gì? Dấu hiệu báo trước động đất.\nDấu hiệu nhận biết: trước động đất, trong lòng đất đã có những biến đổi nhỏ mà con người khó nhận ra.\nCách nghĩ: những biến đổi dưới lòng đất có thể ảnh hưởng đến nguồn nước ngầm không? Loài vật có giác quan nhạy hơn người có nhận ra sớm không?\nTự kiểm tra: gà gáy buổi sáng là việc bình thường hằng ngày – không phải dấu hiệu bất thường, loại."
+     "hint": "Đề hỏi gì? Dấu hiệu báo trước động đất.\nDấu hiệu nhận biết: trước động đất, trong lòng đất đã có những biến đổi nhỏ mà con người khó nhận ra.\nCách nghĩ: những biến đổi dưới lòng đất có thể ảnh hưởng đến nguồn nước ngầm không? Điều gì đang diễn ra khác hẳn ngày thường?\nTự kiểm tra: gà gáy buổi sáng là việc bình thường hằng ngày – không phải dấu hiệu bất thường, loại."
     }
    ],
    "videos": [

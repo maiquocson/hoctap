@@ -56,10 +56,10 @@
      "id": "t1-q1",
      "q": "Vùng Bắc Trung Bộ và Nam Trung Bộ nằm ở đâu trên lãnh thổ nước ta?",
      "options": [
-      "Ở cực bắc của đất nước",
-      "Ở giữa lãnh thổ, là cầu nối miền Bắc và miền Nam",
-      "Ở cực nam của đất nước",
-      "Ở ngoài khơi Biển Đông"
+      "Ở cực bắc của đất nước, giáp Trung Quốc",
+      "Ở giữa lãnh thổ, nối miền Bắc với miền Nam",
+      "Ở cực nam của đất nước, giáp Cam-pu-chia",
+      "Ở ngoài khơi Biển Đông, gồm các đảo nhỏ"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Vị trí của vùng trên bản đồ Việt Nam.\nCách nghĩ: phía bắc vùng là Đồng bằng Bắc Bộ, phía nam vùng là Nam Bộ. Vậy vùng nằm ở khoảng nào của đất nước?"
@@ -129,9 +129,9 @@
      "id": "t1-q7",
      "q": "Phía tây của vùng có dạng địa hình chủ yếu nào?",
      "options": [
-      "Đồng bằng rộng lớn",
-      "Cồn cát và đầm phá",
-      "Bãi bồi ven sông",
+      "Đồng bằng rộng lớn, bằng phẳng",
+      "Cồn cát và đầm phá nối tiếp nhau",
+      "Bãi bồi ven sông, đất phù sa mới",
       "Đồi núi và các cao nguyên xếp tầng"
      ],
      "answer": 3,
@@ -190,10 +190,10 @@
      "id": "t1-q12",
      "q": "Các cao nguyên ở phía tây của vùng được gọi là \"xếp tầng\" vì:",
      "options": [
-      "Các cao nguyên đều cao bằng nhau",
-      "Các cao nguyên nằm chồng lên nhau",
-      "Các cao nguyên nằm dưới mặt nước biển",
-      "Các cao nguyên có độ cao khác nhau, nối tiếp nhau như những bậc thang"
+      "Các cao nguyên đều cao bằng nhau, nối liền nhau",
+      "Các cao nguyên nằm chồng hẳn lên nhau",
+      "Các cao nguyên chìm dưới mặt nước biển",
+      "Các cao nguyên cao thấp khác nhau"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý nghĩa của từ \"xếp tầng\".\nCách nghĩ: con so sánh độ cao Kon Tum (500 m), Pleiku (800 m), Di Linh (1000 m), Lâm Viên (1500 m). Các số này giống nhau hay khác nhau? Hình dung chúng như bậc gì?"
@@ -215,10 +215,10 @@
      "id": "t1-q14",
      "q": "Vì sao Bắc Trung Bộ có 1–2 tháng nhiệt độ dưới 20°C?",
      "options": [
-      "Vì nằm trên núi rất cao",
+      "Vì toàn vùng nằm trên những ngọn núi cao",
       "Vì chịu ảnh hưởng của gió mùa Đông Bắc",
-      "Vì giáp với Nam Bộ",
-      "Vì không giáp biển"
+      "Vì giáp với vùng Nam Bộ ở phía nam",
+      "Vì không giáp biển nên không khí rất lạnh"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nguyên nhân làm Bắc Trung Bộ có tháng lạnh.\nCách nghĩ: ở miền Bắc, mùa đông lạnh là do loại gió nào thổi tới? Gió này bị dãy Bạch Mã chặn lại nên phía nam ít lạnh."
@@ -227,10 +227,10 @@
      "id": "t1-q15",
      "q": "Khí hậu Nam Trung Bộ (phía nam dãy Bạch Mã) có đặc điểm gì?",
      "options": [
-      "Có mùa đông rất lạnh, có tuyết",
-      "Mát mẻ quanh năm, mưa đều",
-      "Nóng quanh năm, có mùa mưa và mùa khô rõ rệt",
-      "Có 1–2 tháng dưới 20°C"
+      "Mùa đông rất lạnh, trên núi có tuyết",
+      "Mát mẻ quanh năm, mưa đều các tháng",
+      "Nóng quanh năm, có mùa mưa và mùa khô",
+      "Có 1–2 tháng lạnh dưới 20°C trong năm"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Khí hậu phía nam dãy Bạch Mã.\nCách nghĩ: gió mùa Đông Bắc bị dãy Bạch Mã chặn lại, nên phía nam có lạnh không? Khí hậu chia làm mấy mùa?"
@@ -301,10 +301,10 @@
      "id": "t1-q21",
      "q": "Vào mùa mưa, sông ngòi ở vùng này dễ gây ra hiện tượng gì?",
      "options": [
-      "Cát bay",
-      "Hạn hán",
+      "Cát bay, cát lấn ruộng",
+      "Hạn hán, cháy rừng",
       "Lũ quét và sạt lở đất",
-      "Xâm nhập mặn"
+      "Xâm nhập mặn ven biển"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Thiên tai do sông gây ra vào mùa mưa.\nCách nghĩ: sông ngắn, dốc, mưa lớn thì nước lên nhanh và mạnh. Nước chảy xiết từ núi xuống sẽ gây ra gì?\nTự kiểm tra: hạn hán xảy ra khi trời khô, không phải mùa mưa."
@@ -339,21 +339,21 @@
      "q": "Kiểu rừng nào KHÔNG được sách nêu trong vùng Bắc Trung Bộ và Nam Trung Bộ?",
      "options": [
       "Rừng rậm nhiệt đới",
-      "Rừng tre trúc ôn đới có tuyết phủ",
+      "Rừng phủ tuyết",
       "Rừng khộp",
       "Rừng ngập mặn"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm kiểu rừng không có trong bài.\nCách nghĩ: vùng có khí hậu nhiệt đới, nóng. Kiểu rừng nào cần khí hậu rất lạnh, có tuyết?"
+     "hint": "Đề hỏi gì? Tìm kiểu rừng không có trong bài.\nCách nghĩ: vùng này nóng, có biển, có mùa khô kéo dài. Với từng kiểu rừng, con hỏi: \"Rừng này có hợp với khí hậu ở đây không?\""
     },
     {
      "id": "t1-q25",
      "q": "Rừng có vai trò gì đối với vùng Bắc Trung Bộ và Nam Trung Bộ?",
      "options": [
-      "Giảm lũ lụt, chống xói mòn, sạt lở và cung cấp gỗ, dược liệu",
-      "Làm tăng bão và lũ quét",
-      "Gây ra cát bay ven biển",
-      "Làm đất bị nhiễm mặn"
+      "Giảm lũ lụt, chống xói mòn, cung cấp gỗ",
+      "Làm cho bão và lũ quét xảy ra nhiều hơn",
+      "Gây ra cát bay, cát lấn ở vùng ven biển",
+      "Làm cho đất trồng bị nhiễm mặn, khô cằn"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lợi ích của rừng.\nCách nghĩ: rễ cây giữ đất, tán cây giữ nước mưa. Vậy có rừng thì thiên tai tăng lên hay giảm đi?"
@@ -362,10 +362,10 @@
      "id": "t1-q26",
      "q": "Hoạt động nào sau đây tận dụng thuận lợi của vùng biển rộng, bờ biển dài?",
      "options": [
-      "Trồng chè trên núi",
-      "Trồng cà phê trên cao nguyên",
-      "Làm muối, đánh bắt và nuôi trồng hải sản",
-      "Khai thác gỗ trong rừng"
+      "Trồng chè, trồng rừng trên vùng núi cao",
+      "Trồng cà phê, hồ tiêu trên cao nguyên",
+      "Làm muối, đánh bắt hải sản",
+      "Khai thác gỗ, lấy mật ong ở trong rừng"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Hoạt động gắn với biển.\nCách nghĩ: con tìm hoạt động phải dùng đến nước biển, cá tôm biển. Cà phê, chè trồng trên đất đồi núi."
@@ -375,9 +375,9 @@
      "q": "Vì sao vùng Bắc Trung Bộ và Nam Trung Bộ có tiềm năng phát triển điện gió và điện mặt trời?",
      "options": [
       "Vì có mùa đông lạnh kéo dài",
-      "Vì có nhiều nắng, nhiều gió, nhất là ở ven biển",
-      "Vì có nhiều tuyết",
-      "Vì có đồng bằng rộng nhất nước"
+      "Vì có nhiều nắng, nhiều gió",
+      "Vì trên núi có nhiều tuyết rơi",
+      "Vì có đồng bằng rộng nhất cả nước"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Điều kiện để làm điện gió, điện mặt trời.\nCách nghĩ: điện mặt trời cần gì từ bầu trời? Điện gió cần gì? Phía nam của vùng có khí hậu nóng quanh năm."
@@ -398,10 +398,10 @@
      "id": "t1-q29",
      "q": "Vào mùa khô, vùng Bắc Trung Bộ và Nam Trung Bộ thường gặp khó khăn gì?",
      "options": [
-      "Lũ quét, sạt lở đất",
-      "Ngập lụt ở đồng bằng",
-      "Mưa đá, tuyết rơi",
-      "Hạn hán, thiếu nước sinh hoạt và sản xuất"
+      "Lũ quét, sạt lở đất ở vùng núi",
+      "Ngập lụt ở các đồng bằng ven biển",
+      "Mưa đá, tuyết rơi trên cao nguyên",
+      "Hạn hán, thiếu nước sinh hoạt"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Khó khăn của mùa khô.\nCách nghĩ: mùa khô thì mưa nhiều hay ít? Ít mưa kéo dài thì ruộng đồng và nhà dân thiếu gì?"
@@ -410,10 +410,10 @@
      "id": "t1-q30",
      "q": "Biện pháp nào giúp phòng, chống thiên tai ở vùng Bắc Trung Bộ và Nam Trung Bộ?",
      "options": [
-      "Chặt phá rừng đầu nguồn để làm nương",
-      "Trồng và bảo vệ rừng, dự báo thiên tai kịp thời, làm thuỷ lợi",
-      "Xây nhà sát bờ sông dốc",
-      "Bỏ qua các bản tin dự báo bão"
+      "Chặt rừng đầu nguồn để lấy đất làm nương",
+      "Trồng rừng, dự báo thiên tai kịp thời",
+      "Xây nhà sát bờ sông dốc để tiện lấy nước",
+      "Bỏ qua các bản tin dự báo bão vì hay báo sai"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách giảm thiệt hại do thiên tai.\nCách nghĩ: việc nào làm thiên tai nhẹ đi và giúp người dân chủ động? Việc nào làm thiên tai nặng thêm thì loại."
@@ -422,10 +422,10 @@
      "id": "t1-q31",
      "q": "Bạn Lan ở vùng bị lũ lụt mất hết sách vở. Con nên làm gì để chia sẻ với bạn?",
      "options": [
-      "Không quan tâm vì bạn ở xa",
-      "Chê bạn không giữ gìn sách vở",
-      "Quyên góp sách vở, đồ dùng học tập và viết thư động viên bạn",
-      "Chờ bạn tự mua sách mới"
+      "Không làm gì cả vì bạn ở xa, con không quen",
+      "Nhắc bạn lần sau phải giữ gìn sách vở hơn",
+      "Quyên góp sách vở và viết thư động viên bạn",
+      "Chờ khi nào bạn tự mua được sách vở mới"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Việc làm đúng để giúp bạn vùng thiên tai.\nCách nghĩ: nếu con là bạn Lan, con mong được mọi người giúp những gì? Việc nào thể hiện tình thương và sự sẻ chia?"
@@ -533,10 +533,10 @@
      "id": "t2-q4",
      "q": "Kinh tế biển của vùng gồm những hoạt động nào?",
      "options": [
-      "Trồng lúa nước, đắp đê sông Hồng",
-      "Khai thác than đá, trồng chè",
-      "Làm muối, đánh bắt – nuôi trồng hải sản, du lịch biển đảo, giao thông đường biển",
-      "Dệt thổ cẩm, làm ruộng bậc thang"
+      "Trồng lúa nước, đắp đê, làm đồ gốm",
+      "Khai thác than đá, trồng chè, nuôi trâu",
+      "Làm muối, đánh bắt hải sản, du lịch biển",
+      "Dệt thổ cẩm, làm ruộng bậc thang, nuôi ong"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Các hoạt động kinh tế biển (sơ đồ tư duy Luyện tập 1).\nCách nghĩ: chọn nhóm mà hoạt động nào cũng gắn với biển: muối, cá tôm, bãi biển, tàu thuyền."
@@ -545,10 +545,10 @@
      "id": "t2-q5",
      "q": "Điều kiện nào giúp vùng Bắc Trung Bộ và Nam Trung Bộ phát triển kinh tế biển?",
      "options": [
-      "Có nhiều núi cao trên 3000 m",
-      "Có mùa đông lạnh, có tuyết",
-      "Đường bờ biển dài, vùng biển rộng, nhiều đảo và quần đảo",
-      "Có đồng bằng rộng lớn nhất cả nước"
+      "Nhiều núi cao trên 3000 m, nhiều rừng",
+      "Mùa đông lạnh, có tuyết, ít nắng gió",
+      "Bờ biển dài, vùng biển rộng, nhiều đảo",
+      "Đồng bằng rộng nhất cả nước, nhiều phù sa"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Điều kiện thuận lợi cho kinh tế biển.\nCách nghĩ: muốn làm nghề biển thì cần có biển như thế nào? Núi cao và tuyết không liên quan đến biển."
@@ -669,10 +669,10 @@
      "id": "t2-q15",
      "q": "Ở vùng đồi núi và cao nguyên, người dân trồng chủ yếu:",
      "options": [
-      "Lúa, mía, lạc",
-      "Rau muống, sen, súng",
+      "Lúa nước, mía, lạc, vừng, đậu xanh",
+      "Rau muống, sen, súng, rau cần",
       "Cà phê, cao su, chè, hồ tiêu, điều",
-      "Đước, sú, vẹt"
+      "Đước, sú, vẹt, bần, dừa nước, cói"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cây trồng ở đồi núi, cao nguyên.\nCách nghĩ: đất feralit trên cao nguyên hợp với cây công nghiệp lâu năm. Đước, sú mọc ở rừng ngập mặn ven biển."
@@ -681,10 +681,10 @@
      "id": "t2-q16",
      "q": "Vì sao vùng đồi núi và cao nguyên thích hợp trồng cây công nghiệp lâu năm?",
      "options": [
-      "Vì có đất feralit diện tích lớn và khí hậu thuận lợi",
-      "Vì có nhiều đất phù sa ven sông",
-      "Vì có nhiều cồn cát",
-      "Vì có nước biển mặn"
+      "Vì có nhiều đất feralit, khí hậu thuận lợi",
+      "Vì có nhiều đất phù sa do sông bồi đắp",
+      "Vì có nhiều cồn cát và đầm phá ven biển",
+      "Vì có nước biển mặn tưới cho cây quanh năm"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do cây công nghiệp lâu năm phát triển trên cao nguyên.\nCách nghĩ: nhớ lại Bài 15: loại đất nào chiếm diện tích lớn ở đồi núi, cao nguyên?"
@@ -745,10 +745,10 @@
      "id": "t2-q21",
      "q": "Điều kiện nào giúp chăn nuôi gia súc ở vùng phát triển?",
      "options": [
-      "Mùa đông có tuyết rơi dày",
-      "Có nhiều cồn cát ven biển",
-      "Nguồn thức ăn dồi dào, khí hậu thuận lợi, khoa học – công nghệ phát triển",
-      "Có nhiều đầm phá nước mặn"
+      "Mùa đông có tuyết rơi dày, cỏ đóng băng",
+      "Có nhiều cồn cát, ít đồng cỏ tự nhiên",
+      "Thức ăn dồi dào, khí hậu thuận lợi",
+      "Có nhiều đầm phá nước mặn, nhiều rừng đước"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Điều kiện cho chăn nuôi gia súc.\nCách nghĩ: con vật lớn nhanh cần ăn no, thời tiết dễ chịu và cách chăm sóc tốt. Tuyết và cát không giúp con vật lớn."
@@ -783,9 +783,9 @@
      "q": "Vì sao vùng có khả năng phát triển thuỷ điện?",
      "options": [
       "Vì sông dài, chảy chậm qua đồng bằng",
-      "Vì sông chảy qua nhiều bậc địa hình, độ dốc lớn, nhiều thác ghềnh",
+      "Vì sông dốc, nhiều thác ghềnh",
       "Vì có nhiều cồn cát ven biển",
-      "Vì có mùa đông lạnh"
+      "Vì có mùa đông lạnh, nước đóng băng"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lí do phát triển thuỷ điện.\nCách nghĩ: muốn quay tua-bin làm điện, dòng nước phải chảy mạnh hay yếu? Nước chảy mạnh khi lòng sông bằng phẳng hay dốc?"
@@ -794,10 +794,10 @@
      "id": "t2-q25",
      "q": "Nhận xét nào sau đây là SAI?",
      "options": [
-      "Sông ở vùng dốc, nhiều thác ghềnh nên rất thuận lợi cho giao thông đường thuỷ",
-      "Vùng có điều kiện phát triển kinh tế biển",
+      "Sông ở vùng rất thuận lợi cho giao thông đường thuỷ",
+      "Vùng có điều kiện thuận lợi để phát triển kinh tế biển",
       "Vùng trồng nhiều cây công nghiệp như cà phê, cao su",
-      "Vùng có tiềm năng phát triển thuỷ điện"
+      "Vùng có tiềm năng phát triển thuỷ điện, điện gió"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tìm câu nói sai (giống bài Luyện tập 2).\nCách nghĩ: con hình dung tàu thuyền đi trên khúc sông có thác ghềnh, nước chảy xiết: đi dễ hay khó? Sông dốc có lợi cho việc gì hơn?"
@@ -830,10 +830,10 @@
      "id": "t2-q28",
      "q": "Cảng biển có vai trò gì đối với kinh tế của vùng?",
      "options": [
-      "Giúp trồng cà phê tốt hơn",
-      "Giúp chống rét cho vật nuôi",
-      "Giúp ngăn lũ quét trên núi",
-      "Giúp giao thông đường biển, chở hàng hoá đi trong nước và nước ngoài"
+      "Giúp cây cà phê trên cao nguyên tốt hơn",
+      "Giúp chống rét cho vật nuôi vào mùa đông",
+      "Giúp ngăn lũ quét, sạt lở đất trên núi",
+      "Giúp chở hàng trong nước và ra nước ngoài"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lợi ích của cảng biển.\nCách nghĩ: cảng là nơi tàu thuyền ra vào, bốc dỡ hàng. Nó thuộc nhóm hoạt động nào của kinh tế biển?"
@@ -937,8 +937,8 @@
      "q": "Di sản nào sau đây là di sản THIÊN NHIÊN của vùng?",
      "options": [
       "Vườn quốc gia Phong Nha – Kẻ Bàng",
-      "Thành nhà Hồ",
-      "Nhã nhạc cung đình Huế",
+      "Thành nhà Hồ ở tỉnh Thanh Hoá",
+      "Nhã nhạc, âm nhạc cung đình Huế",
       "Mộc bản triều Nguyễn"
      ],
      "answer": 0,
@@ -948,10 +948,10 @@
      "id": "t3-q4",
      "q": "Nhã nhạc cung đình Huế là loại di sản nào?",
      "options": [
-      "Một điệu múa dân gian của người Chăm",
-      "Một làn điệu dân ca của ngư dân",
-      "Âm nhạc dùng trong các nghi lễ của triều đình nhà Nguyễn",
-      "Một hang động ở núi đá vôi"
+      "Điệu múa dân gian của người Chăm ở ven biển",
+      "Làn điệu dân ca của ngư dân khi đi đánh cá",
+      "Âm nhạc trong nghi lễ của triều đình nhà Nguyễn",
+      "Hang động nổi tiếng nằm trong núi đá vôi"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nhã nhạc cung đình Huế là gì.\nDấu hiệu nhận biết: \"cung đình\" là nơi vua và triều đình làm việc, sinh hoạt.\nCách nghĩ: \"nhã nhạc\" là thứ nhạc trang trọng. Thứ nhạc ấy được dùng ở đâu, trong những dịp nào?"
@@ -960,10 +960,10 @@
      "id": "t3-q5",
      "q": "Di sản nào sau đây gắn với các dân tộc ở cao nguyên phía tây của vùng?",
      "options": [
-      "Thành nhà Hồ",
-      "Phố cổ Hội An",
-      "Không gian văn hoá Cồng chiêng Tây Nguyên",
-      "Mộc bản triều Nguyễn"
+      "Thành nhà Hồ xây bằng đá ở Thanh Hoá",
+      "Phố cổ Hội An bên bờ sông Thu Bồn",
+      "Không gian văn hoá Cồng chiêng",
+      "Mộc bản triều Nguyễn khắc chữ trên gỗ"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Di sản của đồng bào cao nguyên.\nCách nghĩ: người Ê Đê, Gia Rai, Ba Na thường dùng nhạc cụ bằng đồng gì trong lễ hội?"
@@ -984,10 +984,10 @@
      "id": "t3-q7",
      "q": "Mộc bản triều Nguyễn là gì?",
      "options": [
-      "Một bài hát dân ca",
-      "Một cây cầu gỗ",
-      "Một loại nhà sàn",
-      "Những tấm gỗ khắc chữ để in sách của triều Nguyễn"
+      "Những bài hát dân ca cổ ở xứ Huế",
+      "Những cây cầu gỗ có mái che ở Huế",
+      "Những ngôi nhà sàn làm bằng gỗ quý",
+      "Những tấm gỗ khắc chữ để in sách"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý nghĩa của \"mộc bản\".\nCách nghĩ: \"mộc\" nghĩa là gỗ, \"bản\" là tấm để in. Ghép lại thì mộc bản là gì?"
@@ -996,10 +996,10 @@
      "id": "t3-q8",
      "q": "Vì sao nói vùng Bắc Trung Bộ và Nam Trung Bộ là vùng đất của nhiều di sản?",
      "options": [
-      "Vì vùng có nhiều núi cao nhất nước",
-      "Vì vùng có nhiều di sản được UNESCO ghi danh là di sản thế giới",
-      "Vì vùng có đồng bằng rộng nhất",
-      "Vì vùng có nhiều mỏ than"
+      "Vì có nhiều ngọn núi cao nhất cả nước",
+      "Vì có nhiều di sản được UNESCO ghi danh",
+      "Vì có đồng bằng rộng nhất, nhiều lúa gạo",
+      "Vì có nhiều mỏ than, nhà máy thuỷ điện"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lí do vùng được gọi là \"vùng đất của nhiều di sản\".\nCách nghĩ: con đếm xem bài kể bao nhiêu di sản thế giới ở vùng này. Ai đã công nhận những di sản đó?"
@@ -1058,10 +1058,10 @@
      "id": "t3-q13",
      "q": "Lễ khao lề thế lính Hoàng Sa nhằm mục đích gì?",
      "options": [
-      "Mừng lúa mới trên nương",
-      "Cầu mưa cho cây cà phê",
-      "Đón năm mới của người Chăm",
-      "Tưởng nhớ những người lính ra canh giữ quần đảo Hoàng Sa"
+      "Mừng lúa mới, cảm ơn thần Lúa trên nương rẫy",
+      "Cầu mưa cho cây cà phê, hồ tiêu tươi tốt",
+      "Đón năm mới của đồng bào Chăm ở ven biển",
+      "Tưởng nhớ người lính ra giữ Hoàng Sa"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý nghĩa của lễ khao lề thế lính.\nCách nghĩ: tên lễ có \"lính Hoàng Sa\". Ngày xưa những người lính đi ra quần đảo làm nhiệm vụ gì, và người ở nhà nhớ đến họ thế nào?"
@@ -1071,9 +1071,9 @@
      "q": "Lễ khao lề thế lính Hoàng Sa giúp con hiểu thêm điều gì?",
      "options": [
       "Ông cha ta đã trồng cà phê từ rất sớm",
-      "Ông cha ta đã ra giữ gìn biển đảo của Tổ quốc từ lâu đời",
-      "Người xưa đã xây Thành nhà Hồ",
-      "Người Chăm có lễ hội Ka-tê"
+      "Ông cha ta đã giữ gìn biển đảo từ lâu đời",
+      "Ông cha ta đã xây Thành nhà Hồ bằng đá",
+      "Ông cha ta đã cùng người Chăm mở lễ Ka-tê"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Bài học rút ra từ lễ hội.\nCách nghĩ: Hoàng Sa là quần đảo của nước ta trên Biển Đông. Việc cử lính ra Hoàng Sa cho thấy điều gì về chủ quyền biển đảo?"
@@ -1082,10 +1082,10 @@
      "id": "t3-q15",
      "q": "Các lễ hội ở vùng được tổ chức nhằm:",
      "options": [
-      "Chỉ để buôn bán hàng hoá",
-      "Chỉ để thi đấu thể thao",
-      "Tôn vinh truyền thống và các giá trị văn hoá tốt đẹp của dân tộc",
-      "Để chống bão lũ"
+      "Bán thật nhiều hàng hoá cho khách du lịch",
+      "Tuyển chọn vận động viên thi đấu quốc tế",
+      "Tôn vinh truyền thống, văn hoá của dân tộc",
+      "Ngăn bão lũ, hạn hán xảy ra trong vùng"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Mục đích chung của lễ hội trong vùng.\nCách nghĩ: lễ hội thường nhớ ơn người xưa, giữ phong tục cũ. Vậy lễ hội giữ gìn và tôn vinh điều gì?"
@@ -1106,10 +1106,10 @@
      "id": "t3-q17",
      "q": "Vì sao nhà ở truyền thống của vùng thường thấp tầng và có mái dốc?",
      "options": [
-      "Để tránh tuyết rơi",
-      "Để chống bão lũ, thích ứng với khí hậu khắc nghiệt",
-      "Để đón được nhiều gió lạnh",
-      "Để làm chợ nổi"
+      "Để tránh tuyết rơi dày",
+      "Để chống chịu bão lũ",
+      "Để đón nhiều gió lạnh",
+      "Để làm chợ nổi trên sông"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lí do nhà thấp, mái dốc.\nCách nghĩ: nhớ Bài 15: vùng hay gặp loại thiên tai gì vào tháng 9 – 12? Mái dốc giúp nước mưa thế nào, nhà thấp giúp tránh gì?"
@@ -1205,9 +1205,9 @@
      "q": "Khi đi tham quan di sản, việc làm nào là đúng?",
      "options": [
       "Giữ vệ sinh, không viết vẽ lên di tích",
-      "Khắc tên mình lên tường cổ",
-      "Vứt rác xuống sông",
-      "Bẻ cành cây làm kỉ niệm"
+      "Khắc tên mình lên tường cổ làm kỉ niệm",
+      "Vứt rác xuống sông cho đường phố sạch",
+      "Bẻ cành cây trong di tích đem về trồng"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách cư xử đúng khi đến di sản.\nCách nghĩ: việc nào giúp di sản còn đẹp mãi cho nhiều người sau đến xem? Việc nào làm hỏng di sản thì loại."
@@ -1216,10 +1216,10 @@
      "id": "t3-q26",
      "q": "Vườn quốc gia Phong Nha – Kẻ Bàng nổi tiếng với:",
      "options": [
-      "Những bãi tắm dài",
-      "Những ngôi nhà cổ",
-      "Hệ thống hang động và rừng trên núi đá vôi",
-      "Những chợ nổi trên sông"
+      "Những bãi tắm dài, cát trắng mịn",
+      "Những ngôi nhà cổ lợp ngói âm dương",
+      "Hệ thống hang động và núi đá vôi",
+      "Những chợ nổi bán trái cây trên sông"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Điểm nổi bật của Phong Nha – Kẻ Bàng.\nCách nghĩ: đây là di sản thiên nhiên, không phải công trình do con người xây. Thiên nhiên ở đây có gì kì vĩ dưới lòng núi?"
@@ -1228,10 +1228,10 @@
      "id": "t3-q27",
      "q": "Ý nào nêu đúng các nét văn hoá nổi bật của vùng Bắc Trung Bộ và Nam Trung Bộ trong bài?",
      "options": [
-      "Chợ nổi, áo bà ba, khăn rằn",
-      "Nhiều di sản, nhiều lễ hội, nhà ở và nhà sinh hoạt cộng đồng độc đáo",
-      "Ruộng bậc thang, chợ phiên vùng cao",
-      "Đê sông Hồng, làng nghề gốm"
+      "Nhiều chợ nổi, áo bà ba, khăn rằn",
+      "Nhiều di sản, nhiều lễ hội, nhà ở độc đáo",
+      "Nhiều ruộng bậc thang, chợ phiên vùng cao",
+      "Nhiều đê lớn, làng nghề gốm ven sông Hồng"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Các ý chính của bài (sơ đồ tư duy Luyện tập).\nCách nghĩ: nhớ lại các mục của bài: di sản, lễ hội, nhà ở. Nhóm nào nói đủ những ý đó?\nTự kiểm tra: chợ nổi, áo bà ba là nét văn hoá của Nam Bộ."
@@ -1252,10 +1252,10 @@
      "id": "t3-q29",
      "q": "Âm thanh của cồng chiêng thường vang lên trong dịp nào ở các buôn làng cao nguyên?",
      "options": [
-      "Khi đi chợ nổi",
-      "Khi làm muối",
-      "Khi đánh cá ngoài khơi",
-      "Các lễ hội, nghi lễ của cộng đồng"
+      "Khi đi chợ nổi mua bán hàng hoá",
+      "Khi làm muối trên cánh đồng muối",
+      "Khi đánh cá ngoài khơi xa",
+      "Khi buôn làng có lễ hội, nghi lễ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Dịp sử dụng cồng chiêng.\nCách nghĩ: cồng chiêng là nhạc cụ thiêng liêng của buôn làng, thường đánh khi cả làng tụ họp ở nhà rông."
@@ -1360,10 +1360,10 @@
      "id": "t4-q4",
      "q": "Phong trào Xô viết Nghệ – Tĩnh thể hiện điều gì?",
      "options": [
-      "Sự sợ hãi trước kẻ thù",
-      "Mong muốn làm quan cho Pháp",
-      "Tinh thần yêu nước, lòng dũng cảm và ý chí bất khuất",
-      "Mong muốn đi buôn bán xa"
+      "Sự sợ hãi trước sức mạnh của kẻ thù",
+      "Mong muốn được làm quan cho Pháp",
+      "Tinh thần yêu nước, lòng dũng cảm",
+      "Mong muốn đi xa để buôn bán, làm giàu"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ý nghĩa của phong trào.\nCách nghĩ: dù bị đàn áp, nhân dân vẫn kiên cường. Điều đó cho thấy phẩm chất gì của người dân?"
@@ -1511,10 +1511,10 @@
      "id": "t4-q16",
      "q": "Phong trào Đông Du do Phan Bội Châu phát động nhằm mục đích gì?",
      "options": [
-      "Đưa thanh niên yêu nước sang Nhật Bản học để về cứu nước",
-      "Đưa người dân sang Nhật Bản buôn bán",
-      "Mời quân Nhật sang đánh Pháp giúp",
-      "Đưa học sinh đi du lịch"
+      "Đưa thanh niên sang Nhật học để về cứu nước",
+      "Đưa người dân sang Nhật buôn bán, làm ăn",
+      "Đưa người nghèo sang Nhật sinh sống lâu dài",
+      "Đưa học sinh đi du lịch cho biết nước Nhật"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Mục đích phong trào Đông Du.\nCách nghĩ: \"Đông Du\" nghĩa là đi sang phía đông để học. Học xong thì thanh niên sẽ trở về làm gì cho đất nước?"
@@ -1535,10 +1535,10 @@
      "id": "t4-q18",
      "q": "Năm 1900, Phan Bội Châu đỗ Giải nguyên nhưng không ra làm quan vì:",
      "options": [
-      "Ông không thích học",
-      "Ông muốn đi buôn",
-      "Ông bị ốm nặng",
-      "Ông không muốn làm quan cho triều đình bù nhìn, ông muốn cứu nước"
+      "Ông không thích học hành, thi cử nữa",
+      "Ông muốn đi buôn để gia đình giàu có hơn",
+      "Ông bị ốm nặng nên phải ở nhà chữa bệnh",
+      "Ông muốn tìm đường cứu nước"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do cụ Phan không làm quan.\nCách nghĩ: lúc đó triều đình đã chịu sự sai khiến của Pháp. Người yêu nước sẽ chọn đi theo con đường nào?"
@@ -1610,7 +1610,7 @@
      "q": "Ngày 2/9/1945, tại Quảng trường Ba Đình, Chủ tịch Hồ Chí Minh đã:",
      "options": [
       "Ra đi tìm đường cứu nước",
-      "Đọc Tuyên ngôn Độc lập, khai sinh nước Việt Nam Dân chủ Cộng hoà",
+      "Đọc Tuyên ngôn Độc lập",
       "Sáng lập Duy Tân hội",
       "Đọc Luận cương của Lê-nin"
      ],
@@ -1646,9 +1646,9 @@
      "id": "t4-q27",
      "q": "Đinh Núp có công lao gì?",
      "options": [
-      "Lập phong trào Đông Du",
-      "Vận động, lãnh đạo dân buôn làng kháng chiến chống thực dân Pháp",
-      "Đọc Tuyên ngôn Độc lập",
+      "Lập phong trào Đông Du ở Nhật Bản",
+      "Lãnh đạo dân làng chống thực dân Pháp",
+      "Đọc Tuyên ngôn Độc lập ở Ba Đình",
       "Lãnh đạo phong trào Duy tân ở Trung Kì"
      ],
      "answer": 1,
@@ -1659,10 +1659,10 @@
      "id": "t4-q28",
      "q": "Vì sao nói đồng bào Bắc Trung Bộ và Nam Trung Bộ có truyền thống yêu nước, cách mạng?",
      "options": [
-      "Vì vùng có nhiều bãi biển đẹp",
-      "Vì vùng trồng nhiều cà phê",
-      "Vì vùng có nhiều cao nguyên",
-      "Vì vùng có nhiều phong trào đấu tranh và là quê hương của nhiều nhà yêu nước"
+      "Vì có nhiều bãi biển đẹp, đông khách du lịch",
+      "Vì trồng được nhiều cà phê, cao su, hồ tiêu",
+      "Vì có nhiều cao nguyên rộng, nhiều rừng khộp",
+      "Vì có nhiều phong trào đấu tranh"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do vùng có truyền thống yêu nước.\nCách nghĩ: truyền thống yêu nước thể hiện qua con người và các cuộc đấu tranh. Bãi biển, cà phê là đặc điểm tự nhiên, kinh tế."
@@ -1671,10 +1671,10 @@
      "id": "t4-q29",
      "q": "Học tập tấm gương các nhà yêu nước, học sinh lớp 4 nên làm gì?",
      "options": [
-      "Bỏ học để đi làm",
-      "Không cần quan tâm đến lịch sử",
-      "Chỉ chơi trò chơi điện tử",
-      "Chăm chỉ học tập, rèn luyện để sau này góp sức xây dựng quê hương"
+      "Nghỉ học sớm để đi làm kiếm tiền",
+      "Để việc tìm hiểu lịch sử cho người lớn",
+      "Dành cả ngày chơi trò chơi điện tử",
+      "Chăm chỉ học tập, rèn luyện bản thân"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc làm phù hợp với học sinh.\nCách nghĩ: các cụ Phan, cụ Huỳnh đều thông minh, ham học. Con có thể học theo điều gì ngay từ bây giờ?"
@@ -1683,10 +1683,10 @@
      "id": "t4-q30",
      "q": "Câu nào nói đúng về Phan Bội Châu và Huỳnh Thúc Kháng?",
      "options": [
-      "Cả hai đều là người dân tộc Ba Na",
-      "Cả hai đều đỗ đạt cao nhưng không ra làm quan, đi theo con đường cứu nước",
-      "Cả hai đều quê ở Nam Bộ",
-      "Cả hai đều sinh sau năm 1945"
+      "Cả hai đều là người Ba Na ở Tây Nguyên",
+      "Cả hai đều đỗ đạt cao nhưng không ra làm quan",
+      "Cả hai đều quê ở Nam Bộ, làm nghề trồng lúa",
+      "Cả hai đều sinh sau Cách mạng tháng Tám"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Điểm giống nhau của hai nhà yêu nước.\nCách nghĩ: cụ Phan đỗ Giải nguyên năm 1900, cụ Huỳnh đỗ Tiến sĩ năm 1904. Sau khi đỗ, cả hai đã chọn làm gì?"
@@ -1758,9 +1758,9 @@
      "q": "Quần thể di tích Cố đô Huế có điểm đặc biệt gì?",
      "options": [
       "Là di sản thiên nhiên duy nhất của Việt Nam",
-      "Là nơi có nhiều chợ nổi nhất",
-      "Là nơi có địa đạo dài nhất",
-      "Là di sản văn hoá thế giới đầu tiên của Việt Nam được UNESCO ghi danh"
+      "Là nơi có nhiều chợ nổi nhất của Việt Nam",
+      "Là nơi có địa đạo dài nhất, sâu nhất của Việt Nam",
+      "Là di sản văn hoá thế giới đầu tiên của Việt Nam"
      ],
      "answer": 3,
      "recall": true,
@@ -1807,10 +1807,10 @@
      "id": "t5-q6",
      "q": "Kiến trúc Cố đô Huế có đặc điểm nổi bật nào?",
      "options": [
-      "Kết hợp hài hoà phong cách phương Đông và phương Tây",
-      "Hoàn toàn là nhà sàn bằng tre",
-      "Toàn là nhà nổi trên sông",
-      "Chỉ có nhà cao tầng hiện đại"
+      "Kết hợp kiểu phương Đông và phương Tây",
+      "Hoàn toàn là nhà sàn làm bằng tre, gỗ, lá",
+      "Toàn là nhà nổi trên sông, lợp mái tôn",
+      "Phần lớn là nhà cao tầng bằng kính hiện đại"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nét đặc sắc trong kiến trúc Huế.\nCách nghĩ: các công trình ở Huế vừa có nét truyền thống châu Á, vừa có học hỏi kiến trúc từ châu Âu."
@@ -1859,7 +1859,7 @@
      "options": [
       "Bác Hồ đọc Tuyên ngôn Độc lập",
       "Chúa Nguyễn Hoàng xây chùa Thiên Mụ",
-      "Vua Bảo Đại đọc chiếu thoái vị, trao ấn kiếm cho chính quyền cách mạng",
+      "Vua Bảo Đại đọc chiếu thoái vị",
       "Xe tăng húc đổ cổng Dinh Độc Lập"
      ],
      "answer": 2,
@@ -1883,9 +1883,9 @@
      "q": "Sự kiện vua Bảo Đại thoái vị có ý nghĩa gì?",
      "options": [
       "Mở đầu cuộc kháng chiến chống Mỹ",
-      "Bắt đầu xây dựng Kinh thành Huế",
-      "Mở đầu phong trào Đông Du",
-      "Đánh dấu Cách mạng tháng Tám thắng lợi trọn vẹn, chấm dứt chế độ phong kiến"
+      "Bắt đầu việc xây dựng Kinh thành Huế",
+      "Mở đầu phong trào Đông Du sang Nhật Bản",
+      "Chấm dứt chế độ phong kiến ở Việt Nam"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý nghĩa của việc vua thoái vị.\nCách nghĩ: \"thoái vị\" là rời bỏ ngôi vua. Không còn vua nữa thì chế độ có vua đứng đầu sẽ ra sao?"
@@ -1894,10 +1894,10 @@
      "id": "t5-q13",
      "q": "Vì sao Cố đô Huế thu hút nhiều khách du lịch?",
      "options": [
-      "Vì có nhiều nhà máy lớn",
-      "Vì có nhiều mỏ dầu khí",
-      "Vì có tuyết rơi quanh năm",
-      "Vì chứa đựng nhiều giá trị lịch sử – văn hoá đặc sắc"
+      "Vì có nhiều nhà máy lớn, hiện đại",
+      "Vì có nhiều mỏ dầu khí ngoài khơi",
+      "Vì có tuyết rơi trắng xoá quanh năm",
+      "Vì có nhiều giá trị lịch sử"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do khách đến Huế (Luyện tập 1).\nCách nghĩ: khách đến Huế để ngắm cung điện, lăng tẩm, nghe nhã nhạc. Những thứ đó có giá trị gì?"
@@ -1981,10 +1981,10 @@
      "id": "t5-q20",
      "q": "Nhà cổ ở Hội An có hình dáng phổ biến như thế nào?",
      "options": [
-      "Nhiều tầng, rất rộng và nông",
-      "Nhà sàn cao, có cầu thang tre",
-      "Một hoặc hai tầng, chiều ngang hẹp, chiều sâu lớn",
-      "Nhà nổi trên mặt sông"
+      "Nhiều tầng, mặt tiền rất rộng, chiều sâu nhỏ",
+      "Nhà sàn cao, mái tranh, có cầu thang tre",
+      "Một hoặc hai tầng, ngang hẹp, chiều sâu lớn",
+      "Nhà nổi trên sông, buộc vào cọc gỗ ven bờ"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Hình dáng nhà cổ Hội An.\nCách nghĩ: nhà mặt phố xây sát nhau, mặt tiền ra đường nhỏ nhưng kéo dài vào phía sau. Vậy chiều ngang và chiều sâu của nhà thế nào?"
@@ -2005,10 +2005,10 @@
      "id": "t5-q22",
      "q": "Hội quán người Hoa ở Hội An là nơi để làm gì?",
      "options": [
-      "Sinh hoạt cộng đồng và thờ các vị thần của người Hoa",
-      "Buôn bán cá tôm",
-      "Nuôi gia súc",
-      "Đóng tàu thuyền"
+      "Sinh hoạt cộng đồng và thờ các vị thần",
+      "Buôn bán cá tôm do ngư dân mang về",
+      "Nuôi gia súc và cất giữ thóc lúa",
+      "Đóng tàu thuyền để đi buôn bán đường biển"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Công dụng của hội quán.\nCách nghĩ: \"hội\" là gặp gỡ, tụ họp. Người Hoa xa quê đến đây tụ họp và giữ tín ngưỡng của mình."
@@ -2067,9 +2067,9 @@
      "id": "t5-q27",
      "q": "Đặc điểm nào đúng với Chùa Cầu?",
      "options": [
-      "Cao 21 m, hình bát giác, 7 tầng",
-      "Hình vòng cung, mái lợp ngói âm dương, hai bên có hành lang",
-      "Có ba vòng thành bao quanh",
+      "Cao 21 m, hình bát giác, có 7 tầng",
+      "Hình vòng cung, hai bên có hành lang",
+      "Có ba vòng thành bao quanh, nhiều cổng",
       "Là nhà sàn dài hàng trăm mét"
      ],
      "answer": 1,
@@ -2079,10 +2079,10 @@
      "id": "t5-q28",
      "q": "Sản phẩm du lịch độc đáo nào thu hút du khách đến Hội An?",
      "options": [
-      "Chợ nổi Cái Răng",
-      "Lễ hội Cồng chiêng",
-      "Leo núi Phan-xi-păng",
-      "\"Đêm phố cổ\" và \"Lễ hội đèn lồng\""
+      "Chợ nổi Cái Răng, vườn trái cây",
+      "Lễ hội Cồng chiêng, nhà rông",
+      "Đường leo núi Phan-xi-păng",
+      "Đêm phố cổ và Lễ hội đèn lồng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Hoạt động du lịch đặc trưng của Hội An.\nCách nghĩ: buổi tối ở Hội An, phố cổ treo đầy những chiếc đèn nhiều màu. Chợ nổi Cái Răng ở Cần Thơ."
@@ -2091,10 +2091,10 @@
      "id": "t5-q29",
      "q": "Vì sao Phố cổ Hội An còn giữ được gần như nguyên vẹn các công trình kiến trúc cổ?",
      "options": [
-      "Vì mới được xây sau năm 2000",
-      "Vì làm hoàn toàn bằng sắt thép",
-      "Vì không có người ở",
-      "Vì tránh được sự tàn phá của chiến tranh và được người dân giữ gìn"
+      "Vì mới được xây dựng sau năm 2000",
+      "Vì làm hoàn toàn bằng sắt thép, không bị mục",
+      "Vì không có ai ở nên không bị hư hỏng gì",
+      "Vì tránh được chiến tranh, được dân giữ gìn"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do nhà cổ còn nguyên vẹn.\nCách nghĩ: công trình cổ thường bị hỏng do bom đạn và do bị phá đi để xây mới. Hội An đã tránh được điều gì?"
@@ -2115,9 +2115,9 @@
      "id": "t5-q31",
      "q": "Điểm giống nhau giữa Cố đô Huế và Phố cổ Hội An là gì?",
      "options": [
-      "Đều nằm bên sông Hương",
-      "Đều là kinh đô nhà Nguyễn",
-      "Đều là di sản văn hoá thế giới ở vùng Bắc Trung Bộ và Nam Trung Bộ",
+      "Đều nằm bên bờ sông Hương",
+      "Đều là kinh đô của nhà Nguyễn",
+      "Đều là di sản văn hoá thế giới",
       "Đều do thương nhân Nhật Bản xây"
      ],
      "answer": 2,
@@ -2170,10 +2170,10 @@
      "id": "t6-q1",
      "q": "Cồng chiêng có vai trò như thế nào trong đời sống đồng bào Tây Nguyên?",
      "options": [
-      "Chỉ dùng để làm đồ trang trí",
-      "Là một phần quan trọng trong đời sống tinh thần",
-      "Dùng làm dụng cụ nấu ăn",
-      "Dùng để đánh bắt cá"
+      "Dùng làm đồ trang trí trong nhà",
+      "Gắn bó với đời sống tinh thần",
+      "Dùng làm dụng cụ nấu ăn hằng ngày",
+      "Dùng để đánh bắt cá trên suối"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Vai trò của cồng chiêng.\nCách nghĩ: cồng chiêng vang lên trong lễ hội, khi em bé chào đời, khi mừng lúa mới. Vậy cồng chiêng gắn với đời sống vật chất hay tinh thần?"
@@ -2255,10 +2255,10 @@
      "id": "t6-q8",
      "q": "Lễ hội Cồng chiêng Tây Nguyên được tổ chức như thế nào?",
      "options": [
-      "Chỉ tổ chức một lần duy nhất",
-      "Luân phiên hằng năm ở các tỉnh thuộc Không gian văn hoá Cồng chiêng",
-      "Luôn tổ chức ở Hà Nội",
-      "Mười năm mới tổ chức một lần"
+      "Tổ chức một lần duy nhất rồi dừng lại",
+      "Luân phiên hằng năm ở các tỉnh",
+      "Năm nào cũng tổ chức ở Thủ đô Hà Nội",
+      "Mười năm một lần, ở một tỉnh cố định"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách tổ chức lễ hội.\nCách nghĩ: các tỉnh cùng có di sản nên lần lượt thay nhau đăng cai, năm nào cũng có."
@@ -2279,10 +2279,10 @@
      "id": "t6-q10",
      "q": "Hoạt động nào là hoạt động chính của Lễ hội Cồng chiêng Tây Nguyên?",
      "options": [
-      "Đua thuyền trên sông Hương",
-      "Thả đèn lồng trên sông Thu Bồn",
-      "Nghệ nhân các tỉnh trình diễn cồng chiêng, giới thiệu văn hoá tỉnh mình",
-      "Rước cá Ông ngoài biển"
+      "Người dân đua thuyền trên sông Hương",
+      "Du khách thả đèn lồng trên sông Thu Bồn",
+      "Nghệ nhân các tỉnh trình diễn cồng chiêng",
+      "Ngư dân rước cá Ông trên vùng biển xa bờ"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Hoạt động chính của lễ hội cồng chiêng.\nCách nghĩ: lễ hội mang tên \"Cồng chiêng\" thì hoạt động quan trọng nhất phải gắn với nhạc cụ nào?"
@@ -2342,10 +2342,10 @@
      "id": "t6-q15",
      "q": "Dệt thổ cẩm, diễn xướng sử thi trong lễ hội cho thấy điều gì?",
      "options": [
-      "Lễ hội chỉ để buôn bán vải",
-      "Người Tây Nguyên không biết làm nghề thủ công",
-      "Lễ hội giúp giới thiệu và giữ gìn nhiều nét văn hoá đặc sắc của Tây Nguyên",
-      "Lễ hội chỉ có âm nhạc"
+      "Lễ hội mở ra để bán vải cho khách du lịch",
+      "Người Tây Nguyên chưa biết làm nghề thủ công",
+      "Lễ hội giữ gìn văn hoá Tây Nguyên",
+      "Lễ hội có âm nhạc, không có hoạt động khác"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ý nghĩa của các cuộc thi trong lễ hội.\nCách nghĩ: ngoài cồng chiêng, lễ hội còn có vải thổ cẩm, có sử thi. Vậy lễ hội giới thiệu những gì của Tây Nguyên?"
@@ -2354,10 +2354,10 @@
      "id": "t6-q16",
      "q": "Sử thi là gì?",
      "options": [
-      "Những câu chuyện dài kể về các anh hùng, được hát, kể lại qua nhiều đời",
-      "Một loại vải dệt",
-      "Một loại nhạc cụ bằng đồng",
-      "Một loại cây trồng"
+      "Truyện dài kể về các anh hùng",
+      "Loại vải dệt tay có nhiều hoa văn đẹp",
+      "Loại nhạc cụ bằng đồng, đánh bằng dùi gỗ",
+      "Loại cây trồng lâu năm trên cao nguyên"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nghĩa của từ \"sử thi\".\nCách nghĩ: trong cuộc thi \"diễn xướng sử thi\", người nghệ nhân kể và hát. Vậy sử thi là thứ để kể hay để dệt?"
@@ -2379,10 +2379,10 @@
      "id": "t6-q18",
      "q": "Lễ hội Cồng chiêng Tây Nguyên giúp con hiểu thêm điều gì?",
      "options": [
-      "Cách làm muối ven biển",
-      "Cách trồng lúa nước ở đồng bằng",
-      "Cách đắp đê sông Hồng",
-      "Lịch sử và đặc trưng văn hoá của vùng đất, con người Tây Nguyên"
+      "Cách làm muối của người dân ven biển",
+      "Cách trồng lúa nước của người đồng bằng",
+      "Cách đắp đê ngăn lũ của người vùng sông Hồng",
+      "Lịch sử và văn hoá của người Tây Nguyên"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Điều học được từ lễ hội.\nCách nghĩ: lễ hội giới thiệu âm nhạc, phong tục, nghề thủ công, sử thi của các dân tộc ở cao nguyên."
@@ -2391,10 +2391,10 @@
      "id": "t6-q19",
      "q": "Vì sao gọi là \"Không gian văn hoá\" Cồng chiêng?",
      "options": [
-      "Vì di sản gồm cả nhạc cụ, người chơi, lễ hội và buôn làng nơi cồng chiêng vang lên",
-      "Vì cồng chiêng được để trong một căn phòng rộng",
-      "Vì cồng chiêng được bay lên vũ trụ",
-      "Vì chỉ có một chiếc cồng duy nhất"
+      "Vì di sản gồm cả nhạc cụ, người chơi và lễ hội",
+      "Vì cồng chiêng được để trong căn phòng rộng",
+      "Vì cồng chiêng từng được đưa lên vũ trụ",
+      "Vì cả vùng có một chiếc cồng to duy nhất"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ý nghĩa của cụm \"không gian văn hoá\".\nCách nghĩ: tiếng cồng chiêng chỉ có ý nghĩa khi gắn với ai đánh, đánh ở đâu, trong dịp nào."
@@ -2439,10 +2439,10 @@
      "id": "t6-q23",
      "q": "Bạn Hùng nói: \"Cồng chiêng chỉ là nhạc cụ để giải trí.\" Ý kiến của bạn:",
      "options": [
-      "Hoàn toàn đúng",
-      "Đúng, vì cồng chiêng chỉ dùng khi buồn chán",
-      "Đúng, vì người Tây Nguyên không có lễ hội",
-      "Chưa đúng, vì cồng chiêng còn gắn với nghi lễ, tín ngưỡng, đời sống cộng đồng"
+      "Chưa đúng, vì cồng chiêng là dụng cụ nấu ăn",
+      "Đúng, vì cồng chiêng được dùng khi buồn chán",
+      "Đúng, vì người Tây Nguyên không có nghi lễ nào",
+      "Chưa đúng, vì cồng chiêng còn dùng trong nghi lễ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Đánh giá ý kiến của bạn Hùng.\nCách nghĩ: nhớ lại các dịp đánh cồng chiêng: lễ Thổi tai, lễ Trưởng thành, lễ Mừng lúa mới. Đó chỉ là giải trí hay còn là gì?"
@@ -2451,10 +2451,10 @@
      "id": "t6-q24",
      "q": "Lễ hội Cồng chiêng có ý nghĩa gì đối với du lịch Tây Nguyên?",
      "options": [
-      "Làm giảm số khách du lịch",
-      "Thu hút du khách, quảng bá văn hoá Tây Nguyên",
-      "Không có ý nghĩa gì",
-      "Làm mất đi bản sắc văn hoá"
+      "Làm khách du lịch ngại đến hơn",
+      "Thu hút du khách, quảng bá văn hoá",
+      "Không ảnh hưởng gì đến du lịch",
+      "Làm mất dần bản sắc văn hoá vùng"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tác động của lễ hội đối với du lịch.\nCách nghĩ: lễ hội lớn, đặc sắc thì khách trong và ngoài nước sẽ muốn đến xem hay không?"
@@ -2475,10 +2475,10 @@
      "id": "t6-q26",
      "q": "Trong lễ hội, nghệ nhân là những người:",
      "options": [
-      "Đi tham quan lễ hội",
-      "Bán vé vào cửa",
-      "Giỏi một nghề hay một môn nghệ thuật, như đánh cồng chiêng, dệt thổ cẩm",
-      "Lái xe chở khách"
+      "Đi tham quan và chụp ảnh lễ hội",
+      "Bán vé và soát vé ở cửa vào lễ hội",
+      "Giỏi một nghề hay một môn nghệ thuật",
+      "Lái xe chở du khách đến dự lễ hội"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nghĩa của từ \"nghệ nhân\".\nCách nghĩ: trong lễ hội, nghệ nhân các tỉnh \"trình diễn cồng chiêng\". Muốn trình diễn được thì phải là người thế nào?"
@@ -2487,9 +2487,9 @@
      "id": "t6-q27",
      "q": "Câu nào nói đúng về cồng chiêng?",
      "options": [
-      "Cồng chiêng chỉ có ở Nam Bộ",
-      "Cồng chiêng gắn với nhiều nghi lễ trong cuộc đời mỗi người và mùa màng của buôn làng",
-      "Cồng chiêng chỉ dùng trên thuyền đánh cá",
+      "Cồng chiêng là nhạc cụ riêng của người Nam Bộ",
+      "Cồng chiêng gắn với nhiều nghi lễ của buôn làng",
+      "Cồng chiêng được dùng trên thuyền đánh cá",
       "Cồng chiêng là trang phục của người Ê Đê"
      ],
      "answer": 1,
@@ -2499,10 +2499,10 @@
      "id": "t6-q28",
      "q": "Nếu được giới thiệu Lễ hội Cồng chiêng với bạn bè, con nên nói đến những điều gì?",
      "options": [
-      "Các bãi tắm biển đẹp",
-      "Những ngôi nhà cổ ba gian",
-      "Các nhà máy thuỷ điện",
-      "Các dân tộc tham gia, tiếng cồng chiêng, các lễ dân gian và các cuộc thi"
+      "Các bãi tắm đẹp, món hải sản, làng chài",
+      "Những ngôi nhà cổ, hội quán, đèn lồng",
+      "Các nhà máy thuỷ điện, hồ nước, đập tràn",
+      "Tiếng cồng chiêng, các lễ dân gian"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nội dung phù hợp để giới thiệu lễ hội.\nCách nghĩ: con nhớ lại bảng hoạt động chính trong Luyện tập 1. Những ý nào thuộc về lễ hội?"
@@ -2511,10 +2511,10 @@
      "id": "t6-q29",
      "q": "Lễ hội Cồng chiêng là dịp để nghệ nhân các tỉnh:",
      "options": [
-      "Thi chạy đường dài",
-      "Mua bán hải sản",
-      "Học lái tàu biển",
-      "Gặp gỡ, giao lưu, giới thiệu văn hoá của tỉnh mình"
+      "Thi chạy đường dài giữa các buôn làng",
+      "Mua bán hải sản, trao đổi hàng hoá",
+      "Học lái tàu biển, học nghề đánh cá",
+      "Giao lưu, giới thiệu văn hoá tỉnh mình"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý nghĩa của lễ hội với các nghệ nhân.\nCách nghĩ: nghệ nhân nhiều tỉnh cùng về một nơi, trình diễn cho nhau xem. Đó là dịp để làm gì?"
@@ -2669,10 +2669,10 @@
      "id": "t7-q8",
      "q": "Vào mùa khô, Nam Bộ thường gặp khó khăn gì?",
      "options": [
-      "Tuyết rơi dày",
-      "Thiếu nước cho sinh hoạt và sản xuất",
-      "Có gió mùa Đông Bắc lạnh",
-      "Lũ quét trên núi cao"
+      "Tuyết rơi dày trên các cánh đồng",
+      "Thiếu nước ngọt để dùng và tưới",
+      "Gió mùa Đông Bắc làm trời rét buốt",
+      "Lũ quét, sạt lở đất trên núi cao"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Khó khăn của mùa khô.\nCách nghĩ: mùa khô thì ít mưa. Ít mưa lâu ngày thì ruộng đồng, nhà dân thiếu gì?"
@@ -2706,10 +2706,10 @@
      "id": "t7-q11",
      "q": "Sông ngòi có vai trò gì đối với Nam Bộ?",
      "options": [
-      "Chỉ gây lũ lụt, không có ích lợi",
-      "Cung cấp nước, phù sa, thuỷ sản và là đường giao thông quan trọng",
-      "Làm cho đất bị khô cằn",
-      "Chỉ dùng để làm thuỷ điện trên núi cao"
+      "Gây lũ lụt quanh năm, không có ích lợi gì",
+      "Cung cấp nước, phù sa, thuỷ sản, đường đi lại",
+      "Làm cho đất bị khô cằn, khó trồng trọt",
+      "Tạo thác ghềnh để làm thuỷ điện trên núi cao"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lợi ích của sông ngòi Nam Bộ.\nCách nghĩ: con nghĩ xem ruộng lúa, ao cá, ghe xuồng của người dân đều cần gì từ dòng sông."
@@ -2731,10 +2731,10 @@
      "id": "t7-q13",
      "q": "Đất xám và đất badan ở Đông Nam Bộ thích hợp trồng loại cây nào?",
      "options": [
-      "Lúa nước",
-      "Rau muống, rau cải",
-      "Cây đước, cây sú",
-      "Cây công nghiệp như cao su, điều, hồ tiêu"
+      "Lúa nước, sen, súng",
+      "Rau muống, rau cải, hành",
+      "Đước, sú, vẹt, bần",
+      "Cao su, điều, hồ tiêu"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cây trồng hợp với đất xám, đất badan.\nCách nghĩ: lúa và rau trồng trên đất phù sa ở đồng bằng. Trên vùng đất cao hơn ở phía bắc Đông Nam Bộ, người dân trồng cây lâu năm nào?"
@@ -2755,10 +2755,10 @@
      "id": "t7-q15",
      "q": "Khó khăn nào do thiên nhiên gây ra ở Nam Bộ?",
      "options": [
-      "Băng giá, sương muối",
-      "Cát bay trên núi cao",
-      "Đất nhiễm mặn, sạt lở ven sông, ven biển",
-      "Mùa đông rét đậm, rét hại"
+      "Băng giá, sương muối vào mùa đông",
+      "Cát bay, lũ quét trên núi cao",
+      "Đất nhiễm mặn, sạt lở ven sông",
+      "Mùa đông rét đậm, rét hại kéo dài"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Khó khăn của thiên nhiên Nam Bộ.\nCách nghĩ: Nam Bộ thấp, giáp biển, nhiều sông. Nước biển có thể tràn vào đâu? Bờ sông bị nước xói thì sao?"
@@ -2767,13 +2767,13 @@
      "id": "t7-q16",
      "q": "Biện pháp nào giúp khắc phục tình trạng đất nhiễm mặn ở Nam Bộ?",
      "options": [
-      "Dẫn nước ngọt vào ruộng để rửa mặn, trồng giống cây chịu mặn",
-      "Đổ thêm nước biển vào ruộng",
-      "Chặt bỏ rừng ngập mặn",
-      "Bỏ hoang ruộng đồng mãi mãi"
+      "Dẫn nước ngọt vào ruộng để rửa mặn",
+      "Bơm thêm nước biển vào ruộng cho đủ nước",
+      "Chặt bỏ rừng ngập mặn để lấy đất trồng",
+      "Bỏ hoang ruộng đồng, chuyển đi nơi khác"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Cách xử lí đất nhiễm mặn.\nCách nghĩ: đất bị mặn thì cần pha loãng muối bằng gì? Cây trồng nào có thể sống được nơi đất còn hơi mặn?"
+     "hint": "Đề hỏi gì? Cách xử lí đất nhiễm mặn.\nCách nghĩ: đất bị mặn vì có nhiều muối. Muốn bớt mặn thì cần làm cho muối trong đất tăng lên hay giảm đi? Việc nào làm được điều đó?"
     },
     {
      "id": "t7-q17",
@@ -2805,10 +2805,10 @@
      "id": "t7-q19",
      "q": "Cây lúa ở Nam Bộ được trồng nhiều nhất ở đâu?",
      "options": [
-      "Các tỉnh Đồng bằng sông Cửu Long",
-      "Các tỉnh Đông Nam Bộ",
-      "Vùng thềm lục địa",
-      "Trên núi Bà Đen"
+      "Đồng bằng sông Cửu Long",
+      "Vùng đất đỏ Đông Nam Bộ",
+      "Vùng thềm lục địa ven biển",
+      "Sườn núi Bà Đen ở Tây Ninh"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nơi trồng nhiều lúa ở Nam Bộ.\nCách nghĩ: lúa cần đất phù sa và nhiều nước. Đồng bằng nào do sông Tiền, sông Hậu bồi đắp?"
@@ -2889,10 +2889,10 @@
      "id": "t7-q26",
      "q": "Lúa gạo của Nam Bộ có vai trò gì?",
      "options": [
-      "Chỉ đủ cho người dân trong vùng",
-      "Chỉ dùng để làm thức ăn cho cá",
+      "Vừa đủ cho người dân trong vùng ăn hằng ngày",
+      "Làm thức ăn nuôi cá, không bán đi nơi khác",
       "Cung cấp lương thực cho cả nước và xuất khẩu",
-      "Không có giá trị kinh tế"
+      "Làm đẹp cảnh quan, không có giá trị kinh tế"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Vai trò của lúa gạo Nam Bộ.\nCách nghĩ: Nam Bộ có đồng bằng rất rộng, làm ra rất nhiều gạo. Gạo dư thừa sẽ được đưa đi đâu?"
@@ -2901,10 +2901,10 @@
      "id": "t7-q27",
      "q": "Vì sao Đồng bằng sông Cửu Long trồng được nhiều lúa và cây ăn quả?",
      "options": [
-      "Vì có nhiều núi cao và tuyết",
-      "Vì đồng bằng rộng, đất phù sa màu mỡ, nhiều nước",
-      "Vì có cao nguyên xếp tầng",
-      "Vì có mùa đông lạnh"
+      "Vì núi cao, mùa đông có tuyết",
+      "Vì đất phù sa màu mỡ, nhiều nước",
+      "Vì cao nguyên xếp tầng, mát mẻ",
+      "Vì mùa đông lạnh, ít sâu bệnh"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Điều kiện để trồng nhiều lúa, cây ăn quả.\nCách nghĩ: nhớ lại đất và sông ngòi ở Bài 22. Lúa và cây ăn quả cần loại đất nào, có cần nhiều nước không?"
@@ -2913,10 +2913,10 @@
      "id": "t7-q28",
      "q": "Ngày nay, người dân Nam Bộ trồng và thu hoạch lúa như thế nào?",
      "options": [
-      "Chỉ dùng tay, không có máy móc",
-      "Dùng voi để kéo cày",
-      "Không trồng lúa nữa",
-      "Dùng máy móc hiện đại để gieo trồng và thu hoạch"
+      "Làm hoàn toàn bằng tay, không có máy",
+      "Dùng voi kéo cày, dùng liềm cắt lúa",
+      "Không trồng lúa nữa, mua gạo nơi khác",
+      "Dùng máy móc để gieo trồng, thu hoạch"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách sản xuất lúa hiện nay.\nCách nghĩ: cánh đồng rộng mênh mông thì làm bằng tay có kịp không? Phần Vận dụng của bài nói người dân dùng gì?"
@@ -2937,10 +2937,10 @@
      "id": "t7-q30",
      "q": "Gia đình bạn Út ở Đồng Tháp Mười, đất bị chua, phèn. Gia đình bạn nên làm gì?",
      "options": [
-      "Đổ thêm phân hoá học thật nhiều",
-      "Dẫn nước ngọt vào ruộng để thau chua, rửa phèn",
-      "Bỏ ruộng, không trồng gì nữa",
-      "Đốt hết cây cỏ trên ruộng"
+      "Đổ thật nhiều phân hoá học xuống ruộng",
+      "Dẫn nước ngọt vào ruộng để rửa phèn",
+      "Bỏ ruộng hoang, chuyển sang nghề khác",
+      "Đốt hết cây cỏ trên ruộng rồi để khô"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách cải tạo đất chua phèn.\nCách nghĩ: giống như rửa mặn, muốn làm giảm chất chua trong đất thì cần dùng gì để \"rửa\"?"
@@ -3021,10 +3021,10 @@
      "id": "t8-q3",
      "q": "Chợ nổi là gì?",
      "options": [
-      "Chợ họp trên sông, hàng hoá bày bán trên ghe, xuồng",
-      "Chợ họp trên đỉnh núi",
-      "Chợ bán đồ nổi tiếng",
-      "Chợ chỉ họp vào ban đêm trong phố cổ"
+      "Chợ họp trên sông, bán hàng trên ghe",
+      "Chợ họp trên đỉnh núi vào đầu mùa xuân",
+      "Chợ bán những món đồ nổi tiếng, đắt tiền",
+      "Chợ đêm họp trong phố cổ, treo đèn lồng"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nghĩa của \"chợ nổi\".\nCách nghĩ: \"nổi\" là ở trên mặt nước. Vậy người bán, người mua đứng trên gì để mua bán?"
@@ -3072,10 +3072,10 @@
      "id": "t8-q7",
      "q": "Hàng hoá được bán ở chợ nổi chủ yếu là:",
      "options": [
-      "Ô tô, xe máy",
-      "Máy bay",
-      "Than đá",
-      "Nông sản và vật dụng thiết yếu"
+      "Ô tô, xe máy và xe đạp điện",
+      "Vàng bạc, đá quý, đồ cổ",
+      "Than đá, dầu mỏ và quặng sắt",
+      "Nông sản, đồ dùng hằng ngày"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Mặt hàng ở chợ nổi.\nCách nghĩ: người dân miệt vườn chở gì lên ghe đi bán? Hàng hoá phải vừa với chiếc ghe, xuồng."
@@ -3096,10 +3096,10 @@
      "id": "t8-q9",
      "q": "Vì sao giao thông đường thuỷ rất quan trọng với người dân Nam Bộ?",
      "options": [
-      "Vì vùng có mạng lưới sông ngòi, kênh rạch dày đặc",
-      "Vì vùng có nhiều núi cao",
-      "Vì vùng không có đường bộ nào",
-      "Vì vùng có nhiều cao nguyên"
+      "Vì có sông ngòi, kênh rạch dày đặc",
+      "Vì có nhiều núi cao, khó làm đường bộ",
+      "Vì trong vùng không có con đường bộ nào",
+      "Vì có nhiều cao nguyên, rừng rậm chắn lối đi"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do đường thuỷ quan trọng.\nCách nghĩ: nhớ Bài 22: sông ngòi Nam Bộ có đặc điểm gì?"
@@ -3145,10 +3145,10 @@
      "id": "t8-q13",
      "q": "Nhà nổi, chợ nổi, ghe xuồng cho thấy điều gì về người Nam Bộ?",
      "options": [
-      "Người Nam Bộ sợ nước",
-      "Người Nam Bộ sống trên núi cao",
-      "Người Nam Bộ không đi lại",
-      "Người Nam Bộ sống hài hoà, thích ứng với thiên nhiên sông nước"
+      "Sợ nước nên ít khi dám đi ra gần bờ sông",
+      "Quen sống trên núi cao, nhiều dốc",
+      "Thích ở yên một chỗ, không đi lại",
+      "Sống hài hoà với thiên nhiên sông nước"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý nghĩa chung của các nét văn hoá.\nCách nghĩ: những nét văn hoá này đều gắn với sông nước. Con người đã làm gì để sống tốt với môi trường đó?"
@@ -3196,8 +3196,8 @@
      "q": "Năm 1862, Trương Định đã làm gì?",
      "options": [
       "Ra đi tìm đường cứu nước",
-      "Từ chối chức Lãnh binh An Giang, ở lại cùng nhân dân chống Pháp",
-      "Đốt tàu Hy Vọng của Pháp",
+      "Ở lại cùng nhân dân chống Pháp",
+      "Đốt tàu Hy Vọng của quân Pháp",
       "Lãnh đạo phong trào Đồng khởi"
      ],
      "answer": 1,
@@ -3220,10 +3220,10 @@
      "id": "t8-q19",
      "q": "Việc Trương Định từ chối chức quan để ở lại cùng nhân dân thể hiện điều gì?",
      "options": [
-      "Lòng yêu nước, gắn bó với nhân dân",
-      "Ông không thích làm việc",
-      "Ông muốn sang nước ngoài",
-      "Ông sợ giặc Pháp"
+      "Ông yêu nước, gắn bó với nhân dân",
+      "Ông ngại khó, không thích làm việc",
+      "Ông muốn sang nước ngoài sinh sống",
+      "Ông sợ giặc Pháp nên lánh về quê"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Phẩm chất của Trương Định.\nCách nghĩ: nhận chức quan thì được an nhàn; ở lại đánh giặc thì gian khổ. Ông chọn gian khổ vì điều gì?"
@@ -3246,9 +3246,9 @@
      "q": "Nguyễn Trung Trực nổi tiếng với chiến công nào?",
      "options": [
       "Húc đổ cổng Dinh Độc Lập",
-      "Đọc Tuyên ngôn Độc lập",
-      "Đốt cháy tàu chiến Hy Vọng của Pháp trên sông Nhật Tảo",
-      "Xây chùa Thiên Mụ"
+      "Đọc Tuyên ngôn Độc lập ở Hà Nội",
+      "Đốt cháy tàu Hy Vọng của Pháp",
+      "Xây chùa Thiên Mụ bên sông Hương"
      ],
      "answer": 2,
      "recall": true,
@@ -3256,12 +3256,12 @@
     },
     {
      "id": "t8-q22",
-     "q": "Câu nói của Nguyễn Trung Trực thể hiện điều gì?",
+     "q": "Câu nói \"Bao giờ người Tây nhổ hết cỏ nước Nam thì mới hết người Nam đánh Tây\" thể hiện điều gì?",
      "options": [
-      "Ý chí kiên quyết chống giặc đến cùng của người dân Nam Bộ",
-      "Mong muốn làm cỏ cho ruộng lúa",
-      "Mong muốn hoà hoãn với giặc",
-      "Sự sợ hãi trước kẻ thù"
+      "Ý chí kiên quyết chống giặc đến cùng",
+      "Mong muốn làm sạch cỏ cho ruộng lúa",
+      "Mong muốn hoà hoãn, nhường đất cho giặc",
+      "Sự sợ hãi trước vũ khí của kẻ thù"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ý nghĩa câu nói.\nCách nghĩ: cỏ nước Nam thì nhiều vô kể, không thể nhổ hết. Vậy người Nam đánh Tây sẽ dừng lại hay tiếp tục mãi?"
@@ -3282,10 +3282,10 @@
      "id": "t8-q24",
      "q": "Nguyễn Thị Định từng giữ chức vụ nào?",
      "options": [
-      "Bộ trưởng Bộ Nội vụ",
-      "Phó Tư lệnh các lực lượng vũ trang giải phóng miền Nam Việt Nam",
-      "Lãnh binh An Giang",
-      "Chủ tịch nước"
+      "Bộ trưởng Bộ Nội vụ nước Việt Nam Dân chủ Cộng hoà",
+      "Phó Tư lệnh lực lượng vũ trang giải phóng miền Nam",
+      "Lãnh binh An Giang của triều đình nhà Nguyễn",
+      "Chủ tịch nước Cộng hoà xã hội chủ nghĩa Việt Nam"
      ],
      "answer": 1,
      "recall": true,
@@ -3307,10 +3307,10 @@
      "id": "t8-q26",
      "q": "Vì sao Nam Bộ được gọi là \"Thành đồng Tổ quốc\"?",
      "options": [
-      "Vì có nhiều thành quách bằng đồng",
-      "Vì có nhiều mỏ đồng",
-      "Vì có truyền thống yêu nước, chống ngoại xâm kiên cường",
-      "Vì có nhiều chợ nổi"
+      "Vì có nhiều thành quách xây bằng đồng",
+      "Vì có nhiều mỏ đồng lớn nhất cả nước",
+      "Vì có truyền thống yêu nước kiên cường",
+      "Vì có nhiều chợ nổi, sông ngòi, kênh rạch"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ý nghĩa danh hiệu.\nCách nghĩ: \"thành đồng\" là bức tường thành rất vững chắc, bảo vệ đất nước. Danh hiệu khen điều gì ở con người Nam Bộ?"
@@ -3331,10 +3331,10 @@
      "id": "t8-q28",
      "q": "So với Tây Nguyên, nhà ở của người Nam Bộ khác ở điểm nào?",
      "options": [
-      "Cả hai vùng đều chỉ có nhà nổi",
+      "Nam Bộ có nhà ba gian, Tây Nguyên có nhà nổi",
       "Nam Bộ có nhà rông, Tây Nguyên có nhà nổi",
-      "Hai vùng không có nhà ở",
-      "Nam Bộ có nhà nổi trên sông; Tây Nguyên có nhà rông, nhà dài của buôn làng"
+      "Nam Bộ có nhà dài, Tây Nguyên có nhà ba gian",
+      "Nam Bộ có nhà nổi, Tây Nguyên có nhà rông"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? So sánh nhà ở hai vùng (phần Vận dụng).\nCách nghĩ: nhà nổi cần sông nước; nhà chung của buôn làng thuộc vùng cao nguyên."
@@ -3343,10 +3343,10 @@
      "id": "t8-q29",
      "q": "Khi đi du lịch chợ nổi, con nên làm gì?",
      "options": [
-      "Ném rác xuống sông",
-      "Đứng chồm ra mép ghe để chụp ảnh",
-      "Trêu chọc người bán hàng",
-      "Giữ vệ sinh, không xả rác xuống sông, mặc áo phao khi đi ghe"
+      "Ném vỏ trái cây xuống sông cho gọn ghe",
+      "Đứng chồm ra mép ghe để chụp ảnh đẹp",
+      "Trêu chọc người bán hàng cho vui",
+      "Không xả rác, mặc áo phao khi đi ghe"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách cư xử đúng khi đi chợ nổi.\nCách nghĩ: việc nào giữ an toàn cho mình và giữ sạch dòng sông?"
@@ -3493,9 +3493,9 @@
      "id": "t9-q7",
      "q": "Nguyễn Tất Thành rời Tổ quốc trên con tàu nào?",
      "options": [
-      "Tàu Hy Vọng",
-      "Xe tăng 390",
-      "Tàu ngầm",
+      "Tàu Hy Vọng của thực dân Pháp",
+      "Xe tăng 390 của quân giải phóng",
+      "Tàu ngầm của hải quân nước Nga",
       "Tàu Đô đốc La-tu-sơ Tơ-rê-vin"
      ],
      "answer": 3,
@@ -3506,10 +3506,10 @@
      "id": "t9-q8",
      "q": "Trên tàu, Nguyễn Tất Thành đã làm công việc gì?",
      "options": [
-      "Thuyền trưởng",
-      "Phụ bếp và nhiều việc nặng nhọc khác",
-      "Hành khách hạng nhất",
-      "Bác sĩ của tàu"
+      "Thuyền trưởng chỉ huy con tàu",
+      "Phụ bếp và nhiều việc nặng",
+      "Nhạc công chơi đàn cho khách",
+      "Bác sĩ khám bệnh trên tàu"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Công việc của Bác trên tàu.\nCách nghĩ: Bác không có tiền mua vé, phải xin làm việc trên tàu để được đi. Đó là công việc vất vả hay sung sướng?"
@@ -3518,10 +3518,10 @@
      "id": "t9-q9",
      "q": "Vì sao Sài Gòn là nơi Nguyễn Tất Thành chọn để ra đi tìm đường cứu nước?",
      "options": [
-      "Vì Sài Gòn là thương cảng lớn, có tàu đi nhiều nước",
-      "Vì Sài Gòn là kinh đô nhà Nguyễn",
-      "Vì Sài Gòn có nhiều núi cao",
-      "Vì Sài Gòn là quê của Bác"
+      "Vì là thương cảng lớn, có tàu đi nhiều nước",
+      "Vì là kinh đô nhà Nguyễn, có nhiều quan lại",
+      "Vì có nhiều núi cao, dễ trốn tránh quân giặc",
+      "Vì là quê hương, nơi gia đình Bác sinh sống"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do Bác ra đi từ Sài Gòn.\nCách nghĩ: muốn sang các nước phương Tây thời đó phải đi bằng tàu biển. Nơi nào có nhiều tàu đi nước ngoài?\nTự kiểm tra: kinh đô nhà Nguyễn là Huế, không phải Sài Gòn."
@@ -3544,9 +3544,9 @@
      "q": "Sự kiện ngày 30/4/1975 có ý nghĩa gì?",
      "options": [
       "Bác Hồ ra đi tìm đường cứu nước",
-      "Chiến dịch Hồ Chí Minh toàn thắng, miền Nam hoàn toàn giải phóng",
-      "Thành lập Đảng Cộng sản Việt Nam",
-      "Bắt đầu kháng chiến chống Pháp"
+      "Miền Nam hoàn toàn giải phóng",
+      "Đảng Cộng sản Việt Nam ra đời",
+      "Kháng chiến chống Pháp bắt đầu"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Ý nghĩa ngày 30/4/1975.\nCách nghĩ: xe tăng quân giải phóng tiến vào Dinh Độc Lập – nơi đầu não của chính quyền Sài Gòn. Cuộc kháng chiến chống Mỹ kết thúc ra sao?"
@@ -3579,10 +3579,10 @@
      "id": "t9-q14",
      "q": "Biểu hiện nào cho thấy Thành phố Hồ Chí Minh là trung tâm kinh tế hàng đầu cả nước?",
      "options": [
-      "Có nhiều ruộng bậc thang",
-      "Có nhiều khu công nghiệp lớn, khu công nghệ cao, ngân hàng, trung tâm tài chính",
-      "Có nhiều cao nguyên xếp tầng",
-      "Có nhiều nhà rông"
+      "Có nhiều ruộng bậc thang, nương chè",
+      "Có nhiều khu công nghiệp, ngân hàng",
+      "Có nhiều cao nguyên xếp tầng, rừng rậm",
+      "Có nhiều nhà rông, lễ hội cồng chiêng"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Dấu hiệu của trung tâm kinh tế.\nCách nghĩ: kinh tế là sản xuất, buôn bán, tiền bạc. Con tìm những nơi làm ra hàng hoá và giữ tiền."
@@ -3591,10 +3591,10 @@
      "id": "t9-q15",
      "q": "Về giáo dục, khoa học và công nghệ, Thành phố Hồ Chí Minh là:",
      "options": [
-      "Nơi không có trường đại học",
-      "Trung tâm nhỏ nhất cả nước",
+      "Nơi chưa có trường đại học, viện nghiên cứu",
+      "Trung tâm nhỏ, đứng sau nhiều tỉnh miền núi",
       "Một trong hai trung tâm lớn nhất cả nước",
-      "Nơi chỉ có trường mầm non"
+      "Nơi có trường mầm non, không có trường khác"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Vị trí giáo dục của thành phố.\nCách nghĩ: thành phố có rất nhiều trường đại học, viện nghiên cứu. Cùng với Hà Nội, thành phố đứng ở vị trí nào?"
@@ -3603,10 +3603,10 @@
      "id": "t9-q16",
      "q": "Biểu hiện nào cho thấy Thành phố Hồ Chí Minh là trung tâm văn hoá?",
      "options": [
-      "Nhiều di tích lịch sử – văn hoá, bảo tàng, khu vui chơi giải trí lớn",
-      "Nhiều mỏ than",
-      "Nhiều ruộng muối",
-      "Nhiều đầm phá"
+      "Có nhiều di tích lịch sử, bảo tàng lớn",
+      "Có nhiều mỏ than, nhà máy luyện thép",
+      "Có nhiều ruộng muối, ao nuôi tôm ven biển",
+      "Có nhiều đầm phá, cồn cát, rừng ngập mặn"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Dấu hiệu của trung tâm văn hoá.\nCách nghĩ: văn hoá gắn với lịch sử, nghệ thuật, nơi tham quan, vui chơi. Mỏ than, ruộng muối là sản xuất."
@@ -3666,10 +3666,10 @@
      "id": "t9-q21",
      "q": "Trong kháng chiến chống Pháp, hệ thống hầm ngầm ở Củ Chi được dùng để:",
      "options": [
-      "Trồng lúa",
-      "Buôn bán như chợ nổi",
+      "Trồng lúa, trồng rau, nuôi cá tôm",
+      "Buôn bán hàng hoá như chợ nổi",
       "Trú ẩn, cất giấu tài liệu, vũ khí",
-      "Làm muối"
+      "Làm muối, phơi cá, đóng thuyền"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Công dụng ban đầu của hầm ngầm.\nCách nghĩ: phần Khởi động nói hầm ngầm lúc đầu dùng để bảo vệ người và giữ những thứ quan trọng khỏi bị giặc tìm thấy."
@@ -3678,10 +3678,10 @@
      "id": "t9-q22",
      "q": "Trong kháng chiến chống Mỹ, địa đạo Củ Chi có vai trò gì?",
      "options": [
-      "Trở thành công sự để tấn công và chống càn quét của địch",
-      "Trở thành khu du lịch",
-      "Trở thành chợ buôn bán",
-      "Trở thành nhà máy điện"
+      "Trở thành công sự để tấn công địch",
+      "Trở thành khu du lịch cho khách nước ngoài",
+      "Trở thành chợ buôn bán vải vóc, lương thực",
+      "Trở thành nhà máy điện dưới lòng đất"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Vai trò của địa đạo thời chống Mỹ.\nCách nghĩ: thời chống Mỹ, địa đạo được mở rộng, có bệ bắn, xưởng vũ khí. Vậy địa đạo dùng để chiến đấu hay để buôn bán?"
@@ -3715,10 +3715,10 @@
      "id": "t9-q25",
      "q": "Bếp Hoàng Cầm có tác dụng gì?",
      "options": [
-      "Làm khói tan loãng khi nấu ăn để địch không phát hiện",
-      "Nấu ăn nhanh hơn bếp ga",
-      "Sưởi ấm vào mùa đông",
-      "Làm khói bốc cao để báo hiệu"
+      "Làm khói tan loãng khi nấu ăn",
+      "Làm cơm chín nhanh hơn bếp ga",
+      "Sưởi ấm cho cả địa đạo vào mùa đông rét",
+      "Làm khói bốc cao để báo hiệu cho quân ta"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Công dụng của bếp Hoàng Cầm.\nCách nghĩ: nấu ăn thì có khói. Nếu khói bốc lên cao giữa rừng, máy bay địch sẽ thấy. Bếp có rãnh dẫn khói để làm gì?"
@@ -3776,10 +3776,10 @@
      "id": "t9-q30",
      "q": "Tinh thần \"một tấc không đi, một li không rời\" của quân dân Củ Chi có nghĩa là:",
      "options": [
-      "Không bao giờ đi đâu chơi",
-      "Quyết bám trụ, giữ từng tấc đất quê hương",
-      "Không biết đo chiều dài",
-      "Sợ hãi không dám ra khỏi nhà"
+      "Suốt đời không đi đâu chơi xa",
+      "Quyết giữ từng tấc đất quê hương",
+      "Không biết cách đo chiều dài",
+      "Sợ hãi, không dám ra khỏi nhà"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Ý nghĩa câu nói.\nCách nghĩ: \"tấc\", \"li\" là những đơn vị đo rất nhỏ. Dù chỉ một phần đất nhỏ, quân dân Củ Chi có bỏ cho giặc không?"
@@ -3788,10 +3788,10 @@
      "id": "t9-q31",
      "q": "Ngày nay, khu di tích Địa đạo Củ Chi có ý nghĩa gì?",
      "options": [
-      "Là nơi khai thác dầu khí",
-      "Là chợ nổi lớn nhất",
-      "Là nơi giáo dục truyền thống yêu nước và đạo lí \"uống nước nhớ nguồn\"",
-      "Là nơi trồng lúa xuất khẩu"
+      "Là nơi khai thác dầu khí cho cả nước",
+      "Là chợ nổi lớn nhất vùng Nam Bộ",
+      "Là nơi giáo dục lòng yêu nước",
+      "Là nơi trồng lúa gạo để xuất khẩu"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ý nghĩa của khu di tích hôm nay.\nCách nghĩ: khách đến địa đạo để tìm hiểu cuộc chiến đấu gian khổ của ông cha. Điều đó giúp thế hệ sau biết ơn và học hỏi điều gì?"

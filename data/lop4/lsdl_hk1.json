@@ -212,10 +212,10 @@
      "id": "t1-q14",
      "q": "Theo bảng số liệu năm 2024 trong sách, tỉnh, thành phố nào đông dân nhất?",
      "options": [
-      "Hà Nội (khoảng 8718 nghìn người)",
-      "Lâm Đồng (khoảng 3324 nghìn người)",
-      "Cần Thơ (khoảng 3207 nghìn người)",
-      "Thành phố Hồ Chí Minh (khoảng 13 609 nghìn người)"
+      "TP Hà Nội (khoảng 8718 nghìn người)",
+      "Tỉnh Lâm Đồng (khoảng 3324 nghìn người)",
+      "Thành phố Cần Thơ (khoảng 3207 nghìn người)",
+      "TP Hồ Chí Minh (khoảng 13 609 nghìn người)"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm số dân lớn nhất.\nCách nghĩ: so sánh các số nghìn người. Số nào có nhiều chữ số hơn thì lớn hơn; nếu cùng số chữ số, so từ hàng cao nhất.\nTự kiểm tra: đặt số con chọn cạnh từng số còn lại, xem có số nào lớn hơn nó không."
@@ -273,10 +273,10 @@
      "id": "t1-q19",
      "q": "Trục thời gian dùng để làm gì?",
      "options": [
-      "Đo chiều dài của dòng sông",
-      "Tìm hướng Bắc trên bản đồ",
-      "Sắp xếp các sự kiện lịch sử theo thứ tự trước – sau",
-      "Ghi số dân của các tỉnh"
+      "Đo chiều dài của các dòng sông, con đường",
+      "Tìm phương hướng khi xem bản đồ, lược đồ",
+      "Sắp xếp các sự kiện theo thứ tự trước – sau",
+      "So sánh số dân của các tỉnh, thành phố"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Công dụng của trục thời gian.\nDấu hiệu nhận biết: tên gọi có chữ \"thời gian\".\nCách nghĩ: trên trục có các mốc năm. Các mốc năm giúp con biết sự kiện nào xảy ra lúc nào, cái nào trước, cái nào sau."
@@ -349,9 +349,9 @@
      "q": "Hiện vật lịch sử là gì?",
      "options": [
       "Đồ vật thật của người xưa còn giữ lại được",
-      "Bức tranh do học sinh vẽ",
-      "Câu chuyện ông bà kể lại",
-      "Con số trong bảng thống kê"
+      "Bức tranh học sinh vẽ về cuộc sống ngày xưa",
+      "Câu chuyện ông bà kể lại cho con cháu nghe",
+      "Con số ghi trong bảng thống kê dân số"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hiểu nghĩa từ \"hiện vật\".\nCách nghĩ: \"vật\" là đồ vật cầm được, sờ được. Hiện vật lịch sử là đồ vật của ai, thời nào?\nTự kiểm tra: câu chuyện kể lại thì chỉ nghe, không cầm được – không phải hiện vật."
@@ -411,9 +411,9 @@
      "id": "t1-q30",
      "q": "Quan sát ảnh cánh đồng Phong Nậm, con KHÔNG thấy được điều gì?",
      "options": [
-      "Cánh đồng lúa xanh",
-      "Dòng sông uốn lượn",
-      "Núi cao có mây mù",
+      "Cánh đồng lúa xanh trải rộng",
+      "Dòng sông uốn lượn quanh đồng",
+      "Núi cao có mây mù bao phủ",
       "Số dân của cả tỉnh năm 2024"
      ],
      "answer": 3,
@@ -459,10 +459,10 @@
      "id": "t1-q34",
      "q": "Trục thời gian ghi tên gọi Thăng Long – Hà Nội qua các thời kì giúp con biết điều gì?",
      "options": [
-      "Thủ đô có bao nhiêu dân",
-      "Thủ đô rộng bao nhiêu km²",
-      "Thủ đô nằm ở hướng nào",
-      "Thủ đô đã có những tên gọi nào và vào những năm nào"
+      "Thủ đô có bao nhiêu người đang sinh sống",
+      "Thủ đô rộng bao nhiêu ki-lô-mét vuông",
+      "Thủ đô nằm ở hướng nào của đất nước",
+      "Các tên gọi của thủ đô qua các năm"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Thông tin mà một trục thời gian về tên gọi cung cấp.\nCách nghĩ: trục thời gian luôn gắn với các mốc năm. Trục này ghi tên gọi theo các mốc năm, vậy nó cho con biết điều gì thay đổi theo thời gian?\nTự kiểm tra: số dân, diện tích là thông tin của bảng số liệu."
@@ -539,9 +539,9 @@
      "q": "Để tìm hiểu thiên nhiên và con người địa phương, sách gợi ý con dùng tài liệu nào?",
      "options": [
       "Tài liệu giáo dục địa phương lớp 4",
-      "Sách Tiếng Anh lớp 4",
-      "Truyện tranh siêu nhân",
-      "Bảng cửu chương"
+      "Sách giáo khoa Tiếng Anh lớp 4",
+      "Truyện tranh phiêu lưu về siêu nhân",
+      "Bảng cửu chương in ở bìa sau vở"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nguồn tài liệu phù hợp để tìm hiểu quê hương.\nCách nghĩ: tài liệu nào được viết riêng về tỉnh, thành phố của con, dành cho học sinh lớp 4?\nTự kiểm tra: truyện tranh giải trí không cho con thông tin thật về quê mình."
@@ -575,10 +575,10 @@
      "id": "t2-q5",
      "q": "Đoạn thơ \"Núi rừng đây là của chúng ta...\" gợi cho con nghĩ đến điều gì ở địa phương?",
      "options": [
-      "Các khu chợ đông đúc",
-      "Cảnh đẹp thiên nhiên như núi đồi, sông suối, cánh đồng",
-      "Những toà nhà cao tầng",
-      "Các trò chơi điện tử"
+      "Các khu chợ, cửa hàng đông người mua bán",
+      "Cảnh đẹp thiên nhiên như núi, sông",
+      "Những toà nhà cao tầng, đường phố rộng",
+      "Các trò chơi, khu vui chơi cho trẻ em"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Ý nghĩa gợi ra từ đoạn thơ.\nCách nghĩ: núi, rừng là thiên nhiên hay do con người xây? Vậy đoạn thơ gợi con nghĩ về phần nào của quê hương?"
@@ -647,10 +647,10 @@
      "id": "t2-q11",
      "q": "Việc làm nào giúp bảo vệ thiên nhiên ở địa phương?",
      "options": [
-      "Chặt cây làm củi",
-      "Đổ rác xuống sông hồ",
-      "Săn bắt chim thú",
-      "Trồng cây xanh, không xả rác bừa bãi"
+      "Chặt cây trong rừng về làm củi đun",
+      "Đổ rác xuống sông hồ cho sạch nhà",
+      "Săn bắt chim thú, đem về nuôi làm cảnh",
+      "Trồng cây xanh, bỏ rác đúng chỗ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Chọn việc làm tốt cho thiên nhiên.\nCách nghĩ: với mỗi việc, con hỏi: \"Làm vậy thì cây, sông, chim thú tốt lên hay bị hại?\""
@@ -671,10 +671,10 @@
      "id": "t2-q13",
      "q": "Văn hoá truyền thống gồm những gì?",
      "options": [
-      "Địa hình, khí hậu, sông ngòi",
+      "Địa hình, khí hậu, sông ngòi, đất đai, rừng, khoáng sản",
       "Phong tục, tập quán, nhà ở, trang phục, món ăn, lễ hội",
-      "Diện tích và số dân",
-      "Đường cao tốc và khu công nghiệp"
+      "Diện tích, số dân, mật độ dân số, số xã, phường",
+      "Đường cao tốc, sân bay, khu công nghiệp, nhà máy"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Các thành phần của văn hoá truyền thống.\nCách nghĩ: Bài 3 gợi ý con tìm hiểu cách người dân quê mình ăn, mặc, ở, ăn Tết, mở hội ra sao. Nhóm nào nói về những điều đó?"
@@ -708,10 +708,10 @@
      "id": "t2-q16",
      "q": "Vì sao người xưa gói bánh chưng dâng cúng tổ tiên, trời đất?",
      "options": [
-      "Để bán lấy tiền mua nhà",
-      "Để thi xem ai ăn nhanh nhất",
-      "Để tỏ lòng biết ơn và cầu mưa thuận gió hoà",
-      "Vì không có món ăn nào khác"
+      "Để bán lấy tiền mua sắm đồ đạc trong nhà",
+      "Để thi xem ai gói nhanh và ăn được nhiều",
+      "Để tỏ lòng biết ơn, cầu mưa thuận gió hoà",
+      "Để dành ăn dần vì ngày Tết không có gạo"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ý nghĩa của việc dâng bánh chưng.\nCách nghĩ: người xưa sống bằng nghề trồng lúa, rất cần thời tiết thuận lợi. Khi dâng lễ vật lên tổ tiên, trời đất, họ mong điều gì?"
@@ -734,9 +734,9 @@
      "q": "Hoạt động nào thường thuộc PHẦN LỄ của lễ hội?",
      "options": [
       "Dâng hương, tế lễ",
-      "Kéo co",
-      "Đấu vật",
-      "Hát chèo"
+      "Kéo co, đẩy gậy",
+      "Đấu vật, chọi gà",
+      "Hát chèo, hát quan họ"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Phân biệt phần lễ với phần hội.\nCách nghĩ: phần lễ là lúc người dân bày tỏ lòng thành kính với thần linh, tổ tiên. Phần hội là lúc vui chơi. Hoạt động nào thể hiện lòng thành kính?"
@@ -745,9 +745,9 @@
      "id": "t2-q19",
      "q": "Hoạt động nào thường thuộc PHẦN HỘI của lễ hội?",
      "options": [
-      "Dâng hương",
-      "Tế lễ thần linh",
-      "Rước kiệu thánh",
+      "Dâng hương, đọc văn tế",
+      "Tế lễ thần linh, tổ tiên",
+      "Rước kiệu, rước sắc phong",
       "Kéo co, đấu vật, hát múa"
      ],
      "answer": 3,
@@ -782,10 +782,10 @@
      "id": "t2-q22",
      "q": "Danh nhân là người như thế nào?",
      "options": [
-      "Người có công lao lớn, được nhân dân ghi nhớ và tôn vinh",
-      "Người có nhiều tiền nhất làng",
-      "Người cao tuổi nhất làng",
-      "Người nổi tiếng vì làm điều xấu"
+      "Người có công lao lớn, được nhân dân tôn vinh",
+      "Người có nhiều ruộng đất, tiền bạc nhất làng",
+      "Người sống lâu nhất, được con cháu chăm sóc",
+      "Người được nhắc đến nhiều vì làm điều xấu"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hiểu nghĩa từ \"danh nhân\".\nCách nghĩ: danh nhân thường được lập đền thờ, đặt tên đường. Vì sao một người được nhân dân làm như vậy?"
@@ -819,10 +819,10 @@
      "id": "t2-q25",
      "q": "Câu chuyện về Ngô Quyền giúp con học được điều gì?",
      "options": [
-      "Tính ham chơi",
-      "Lòng yêu nước, dũng cảm và mưu trí",
-      "Thói quen ngủ muộn",
-      "Cách nấu ăn ngon"
+      "Tính cẩn thận khi buôn bán xa nhà",
+      "Lòng yêu nước và mưu trí",
+      "Thói quen dậy sớm, tập thể dục",
+      "Cách đóng thuyền để đi đánh cá"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Bài học từ một danh nhân đánh giặc.\nCách nghĩ: Ngô Quyền dám đánh quân xâm lược mạnh, lại biết chọn sông Bạch Đằng làm trận địa. Việc đó cho thấy những phẩm chất gì?"
@@ -831,10 +831,10 @@
      "id": "t2-q26",
      "q": "Việc làm nào thể hiện con biết gìn giữ văn hoá truyền thống của quê hương?",
      "options": [
-      "Tham gia gói bánh chưng cùng gia đình ngày Tết",
-      "Vẽ bậy lên tường di tích",
-      "Bỏ qua các ngày lễ hội của quê",
-      "Chê món ăn quê mình"
+      "Cùng gia đình gói bánh chưng ngày Tết",
+      "Vẽ tên mình lên tường di tích của làng",
+      "Ở nhà xem ti vi khi quê mở hội",
+      "Chê món ăn quê mình không ngon bằng phố"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Chọn hành động gìn giữ văn hoá.\nCách nghĩ: gìn giữ là tiếp tục làm và trân trọng những điều ông bà để lại. Việc nào làm cho phong tục được tiếp nối?"
@@ -868,10 +868,10 @@
      "id": "t2-q29",
      "q": "Trong nhà truyền thống ba gian, gian giữa dùng để làm gì?",
      "options": [
-      "Nấu ăn",
+      "Nấu ăn và cất củi",
       "Thờ cúng và tiếp khách",
-      "Chứa thóc gạo",
-      "Nuôi gia súc"
+      "Chứa thóc và nông cụ",
+      "Nuôi trâu bò và gà lợn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Công dụng của gian giữa.\nCách nghĩ: gian giữa là chỗ trang trọng nhất trong nhà. Ở đó thường đặt bàn thờ và bộ bàn ghế. Vậy gian ấy dùng vào việc gì?"
@@ -880,10 +880,10 @@
      "id": "t2-q30",
      "q": "Bạn Lan muốn giới thiệu với lớp một lễ hội của quê mình. Bạn nên nêu những ý nào?",
      "options": [
-      "Tên lễ hội, thời gian, địa điểm, các hoạt động chính",
-      "Chỉ nêu tên lễ hội",
-      "Giá vé xe đi đến lễ hội",
-      "Tên những người bạn đi cùng"
+      "Tên lễ hội, thời gian, địa điểm, hoạt động chính",
+      "Tên lễ hội, màu áo bạn mặc, món quà đã mua",
+      "Giá vé xe, quãng đường đi, giờ ngủ dậy",
+      "Tên các bạn đi cùng, chuyện vui trên đường đi"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách giới thiệu đầy đủ một lễ hội.\nCách nghĩ: người nghe muốn biết lễ hội tên gì, diễn ra khi nào, ở đâu và có những hoạt động gì. Ý nào trả lời đủ các câu hỏi ấy?"
@@ -983,9 +983,9 @@
      "q": "Đặc điểm nào về vị trí là RIÊNG của vùng Trung du và miền núi phía Bắc?",
      "options": [
       "Là vùng duy nhất của nước ta không giáp biển",
-      "Là vùng giáp biển dài nhất",
-      "Là vùng nằm ở cực nam đất nước",
-      "Là vùng giáp Cam-pu-chia"
+      "Là vùng có đường bờ biển dài nhất nước ta",
+      "Là vùng nằm ở cực nam của đất nước ta",
+      "Là vùng duy nhất của nước ta giáp Cam-pu-chia"
      ],
      "answer": 0,
      "recall": true,
@@ -1106,10 +1106,10 @@
      "id": "t3-q13",
      "q": "Ở nơi nào của vùng, mùa đông đôi khi có tuyết rơi?",
      "options": [
-      "Ở các cánh đồng trung du",
-      "Ở thành phố ven biển",
+      "Trên các cánh đồng và đồi thấp trung du",
+      "Ở các thành phố và bãi tắm ven biển",
       "Trên đỉnh Phan-xi-păng và đỉnh Mẫu Sơn",
-      "Ở mọi nơi trong vùng"
+      "Ở khắp mọi nơi trong vùng, cả thấp và cao"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nơi có tuyết.\nCách nghĩ: lên càng cao trời càng lạnh. Tuyết chỉ có thể rơi ở những nơi rất cao. Nơi nào là những đỉnh núi cao?"
@@ -1179,10 +1179,10 @@
      "id": "t3-q19",
      "q": "Điều kiện tự nhiên của vùng thuận lợi cho hoạt động nào?",
      "options": [
-      "Khai thác khoáng sản và làm thuỷ điện",
-      "Đánh bắt hải sản xa bờ",
-      "Làm muối",
-      "Nuôi tôm nước lợ ven biển"
+      "Khai thác khoáng sản, thuỷ điện",
+      "Đánh bắt hải sản ở vùng biển xa bờ",
+      "Làm muối trên những cánh đồng ven biển",
+      "Nuôi tôm nước lợ ở các đầm ven biển"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hoạt động phù hợp với thiên nhiên của vùng.\nCách nghĩ: nhớ lại vùng có những tài nguyên gì: dưới lòng đất có gì, các dòng sông dốc có gì? Vùng có giáp biển không? Hoạt động nào dùng đúng tài nguyên mà vùng có?"
@@ -1215,10 +1215,10 @@
      "id": "t3-q22",
      "q": "Vào mùa đông, thiên tai nào gây hại cho cây trồng, vật nuôi ở vùng núi phía Bắc?",
      "options": [
-      "Nắng nóng gay gắt",
+      "Nắng nóng gay gắt, gió Lào",
       "Sương muối, rét đậm, rét hại",
-      "Hạn hán kéo dài",
-      "Bão biển"
+      "Cát bay, cát lấn ruộng đồng",
+      "Bão biển, nước biển dâng cao"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Thiên tai xảy ra vào mùa đông.\nCách nghĩ: vùng này có mùa đông lạnh nhất cả nước. Khi trời quá lạnh, có hiện tượng gì xảy ra với thời tiết?"
@@ -1263,10 +1263,10 @@
      "id": "t3-q26",
      "q": "Gia đình bạn Minh muốn leo núi Phan-xi-păng. Thời gian nào là phù hợp nhất?",
      "options": [
-      "Giữa mùa đông, khi có băng tuyết",
-      "Khoảng tháng 9–11 hoặc tháng 3–4, trời mát, ít mưa",
-      "Giữa mùa mưa, đường trơn trượt",
-      "Lúc đang có rét đậm, rét hại"
+      "Tháng 12–1, khi đỉnh núi có băng tuyết",
+      "Tháng 9–11 hoặc tháng 3–4, trời ít mưa",
+      "Tháng 6–8, khi mưa nhiều, đường trơn trượt",
+      "Những ngày núi đang rét đậm, rét hại"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Chọn thời điểm leo núi an toàn.\nCách nghĩ: leo núi cao cần trời không quá lạnh, không mưa nhiều để đường không trơn. Mùa nào thoả mãn cả hai điều ấy?"
@@ -1412,10 +1412,10 @@
      "id": "t4-q4",
      "q": "Vì sao vùng núi cao có mật độ dân số thấp?",
      "options": [
-      "Vì địa hình dốc, chia cắt, đi lại và sản xuất khó khăn",
-      "Vì ở đó quá nóng quanh năm",
-      "Vì ở đó không có sông suối",
-      "Vì đất quá bằng phẳng"
+      "Vì địa hình dốc, đi lại khó khăn",
+      "Vì khí hậu ở đó nóng bức suốt cả năm",
+      "Vì ở đó không có con sông, con suối nào",
+      "Vì đất quá bằng phẳng, không có chỗ làm nương"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nguyên nhân dân cư thưa.\nCách nghĩ: con hình dung làm nhà, làm ruộng, đi chợ trên núi cao dốc. Điều gì làm cho ít người chọn sống ở đó?"
@@ -1648,10 +1648,10 @@
      "id": "t4-q23",
      "q": "Mục đích chung của các lễ hội ở vùng Trung du và miền núi phía Bắc là gì?",
      "options": [
-      "Để buôn bán kiếm lời",
+      "Bán hàng hoá, kiếm lời cho cả bản làng",
       "Cầu sức khoẻ, may mắn, mùa màng bội thu",
-      "Để thi đấu thể thao quốc tế",
-      "Để chia tay mùa hè"
+      "Thi đấu thể thao, tranh giải quốc tế",
+      "Chia tay mùa hè, chào đón năm học mới"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Ý nghĩa chung của lễ hội.\nCách nghĩ: người dân ở đây sống bằng làm ruộng, làm nương. Đầu năm mở hội, họ mong điều gì cho gia đình và mùa vụ?"
@@ -1734,10 +1734,10 @@
      "id": "t4-q30",
      "q": "Ngoài mua bán, chợ phiên còn có vai trò gì?",
      "options": [
-      "Là nơi tổ chức thi học sinh giỏi",
-      "Là nơi khám chữa bệnh",
-      "Là nơi gặp gỡ, giao lưu, thanh niên làm quen, kết bạn",
-      "Là nơi làm thủ tục giấy tờ"
+      "Là nơi tổ chức thi chọn học sinh giỏi",
+      "Là nơi khám bệnh, phát thuốc cho dân bản",
+      "Là nơi gặp gỡ, giao lưu, làm quen, kết bạn",
+      "Là nơi làm giấy tờ, thủ tục hành chính"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Vai trò khác của chợ phiên.\nCách nghĩ: người dân ở bản xa, ít gặp nhau. Mỗi phiên chợ, mọi người đến đông vui. Ngoài mua bán, họ còn làm gì với nhau?"
@@ -1746,10 +1746,10 @@
      "id": "t4-q31",
      "q": "Hàng hoá chủ yếu ở chợ phiên là gì?",
      "options": [
-      "Ô tô và xe máy đời mới",
-      "Sản phẩm của người dân địa phương như thổ cẩm, công cụ sản xuất",
-      "Hải sản tươi sống từ biển",
-      "Hàng điện tử nhập khẩu"
+      "Các loại xe như ô tô, xe máy đời mới",
+      "Thổ cẩm, nông cụ do dân làm ra",
+      "Hải sản tươi sống như tôm, cua, cá biển",
+      "Hàng điện tử nhập khẩu như ti vi, máy tính"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Loại hàng hoá ở chợ phiên.\nCách nghĩ: người dân mang đến chợ những thứ do chính họ dệt, rèn, trồng, nấu. Nhóm nào là những thứ như vậy?\nTự kiểm tra: vùng không giáp biển nên hải sản tươi không phải là hàng chủ yếu."
@@ -1830,7 +1830,7 @@
      "q": "Khu di tích Đền Hùng thuộc vùng nào của nước ta?",
      "options": [
       "Đồng bằng Bắc Bộ",
-      "Tây Nguyên",
+      "Bắc Trung Bộ và Nam Trung Bộ",
       "Nam Bộ",
       "Trung du và miền núi phía Bắc"
      ],
@@ -1878,9 +1878,9 @@
      "id": "t5-q6",
      "q": "Lễ giỗ Tổ Hùng Vương nhằm mục đích gì?",
      "options": [
-      "Mừng năm mới",
-      "Cầu mưa cho mùa khô",
-      "Chào mừng ngày Quốc khánh",
+      "Mừng năm mới, chúc nhau sức khoẻ, may mắn",
+      "Cầu trời mưa xuống ruộng đồng vào mùa khô",
+      "Chào mừng ngày Quốc khánh của đất nước",
       "Tôn vinh công lao dựng nước của các Vua Hùng"
      ],
      "answer": 3,
@@ -1952,10 +1952,10 @@
      "id": "t5-q12",
      "q": "Hoạt động nào thuộc phần LỄ của lễ giỗ Tổ Hùng Vương?",
      "options": [
-      "Đấu vật",
+      "Đấu vật, kéo co ở sân hội",
       "Rước kiệu vua và dâng hương",
-      "Hát Xoan",
-      "Thi giã bánh giầy"
+      "Hát Xoan, múa hát ngoài trời",
+      "Thi giã bánh giầy, nấu bánh"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Phân biệt phần lễ với phần hội.\nCách nghĩ: phần lễ thể hiện lòng thành kính với tổ tiên; phần hội là vui chơi, thi tài. Hoạt động nào thể hiện lòng thành kính?"
@@ -1965,9 +1965,9 @@
      "q": "Hoạt động nào thuộc phần HỘI của lễ giỗ Tổ Hùng Vương?",
      "options": [
       "Thi gói bánh chưng, giã bánh giầy",
-      "Dâng hương ở Đền Thượng",
-      "Rước kiệu vua",
-      "Đọc văn tế"
+      "Dâng hương, dâng lễ ở Đền Thượng",
+      "Rước kiệu vua từ các làng về đền",
+      "Đọc văn tế ca ngợi công đức nhà vua"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Các hoạt động vui chơi, thi tài.\nCách nghĩ: phần hội có các cuộc thi, trò chơi, hát múa. Hoạt động nào là một cuộc thi?"
@@ -2014,10 +2014,10 @@
      "id": "t5-q17",
      "q": "Theo truyền thuyết Con Rồng cháu Tiên, ai là người lên làm vua đầu tiên, gọi là Hùng Vương?",
      "options": [
-      "Người con trưởng của Lạc Long Quân và Âu Cơ",
-      "Lang Liêu",
-      "Sơn Tinh",
-      "An Dương Vương"
+      "Con trưởng của Lạc Long Quân và Âu Cơ",
+      "Lang Liêu, người làm ra bánh chưng, bánh giầy",
+      "Sơn Tinh, vị thần núi lấy được Mị Nương",
+      "An Dương Vương, người xây thành Cổ Loa"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nguồn gốc của các Vua Hùng.\nCách nghĩ: trăm người con chia nhau đi lên núi, xuống biển. Theo truyền thống, người được tôn lên làm vua thường là người con nào?"
@@ -2026,10 +2026,10 @@
      "id": "t5-q18",
      "q": "Người Việt gọi nhau là \"đồng bào\" vì sao?",
      "options": [
-      "Vì cùng học một trường",
-      "Vì cùng sống ở một tỉnh",
-      "Vì cùng làm một nghề",
-      "Vì theo truyền thuyết đều sinh ra từ cùng một bọc trứng"
+      "Vì theo lệ làng, cùng học chung một thầy đồ",
+      "Vì từ xưa đã cùng sống trong một tỉnh",
+      "Vì theo tục cũ, cùng làm một nghề trồng lúa",
+      "Vì theo truyền thuyết, cùng sinh từ một bọc"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nguồn gốc của từ \"đồng bào\".\nCách nghĩ: \"đồng\" là cùng, \"bào\" là cái bọc. Ghép lại thành \"cùng một bọc\" – liên quan đến truyền thuyết nào con vừa học?"
@@ -2087,10 +2087,10 @@
      "id": "t5-q23",
      "q": "Truyền thuyết Thánh Gióng ca ngợi điều gì?",
      "options": [
-      "Nghề trồng dưa hấu",
-      "Tình yêu đôi lứa",
+      "Nghề trồng dưa hấu ngoài đảo",
+      "Tình yêu đôi lứa thuỷ chung",
       "Tinh thần đánh giặc giữ nước",
-      "Cách làm bánh chưng"
+      "Tục làm bánh chưng ngày Tết"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ý nghĩa của truyền thuyết Thánh Gióng.\nCách nghĩ: Gióng lớn nhanh như thổi khi nghe lời kêu gọi làm gì? Câu chuyện đề cao điều gì?"
@@ -2125,8 +2125,8 @@
      "q": "Câu nói nổi tiếng của Bác Hồ khi về thăm Đền Hùng là:",
      "options": [
       "\"Không có gì quý hơn độc lập, tự do\"",
-      "\"Vì lợi ích mười năm phải trồng cây\"",
-      "\"Học, học nữa, học mãi\"",
+      "\"Vì lợi ích mười năm thì phải trồng cây, vì lợi ích trăm năm thì phải trồng người\"",
+      "\"Đoàn kết, đoàn kết, đại đoàn kết. Thành công, thành công, đại thành công\"",
       "\"Các Vua Hùng đã có công dựng nước, Bác cháu ta phải cùng nhau giữ lấy nước\""
      ],
      "answer": 3,
@@ -2137,10 +2137,10 @@
      "id": "t5-q27",
      "q": "Khi đến tham quan khu di tích Đền Hùng, con nên làm gì?",
      "options": [
-      "Khắc tên mình lên cột đền",
-      "Leo trèo lên tượng thờ",
-      "Ăn mặc lịch sự, giữ trật tự, bỏ rác đúng nơi quy định",
-      "Chạy nhảy, nói to trong đền"
+      "Khắc tên mình lên cột đền làm kỉ niệm",
+      "Leo trèo lên tượng thờ để chụp ảnh đẹp",
+      "Ăn mặc lịch sự, giữ trật tự, không xả rác",
+      "Chạy nhảy, nói to, đùa nghịch trong đền"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách cư xử đúng ở di tích.\nCách nghĩ: Đền Hùng là nơi thờ cúng tổ tiên, rất trang nghiêm. Việc nào thể hiện sự tôn trọng nơi đó?"
@@ -2149,10 +2149,10 @@
      "id": "t5-q28",
      "q": "Việc làm nào thể hiện lòng biết ơn các Vua Hùng của học sinh lớp 4?",
      "options": [
-      "Không quan tâm đến ngày giỗ Tổ",
-      "Tìm hiểu và kể lại các truyền thuyết thời Hùng Vương",
-      "Vẽ bậy lên tường đền",
-      "Chê truyền thuyết là chuyện vô ích"
+      "Coi ngày giỗ Tổ chỉ là một ngày được nghỉ",
+      "Tìm đọc truyện về thời Hùng Vương",
+      "Viết tên mình lên tường đền để nhớ ngày đến thăm",
+      "Chê truyền thuyết là chuyện cũ, vô ích"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách thể hiện lòng biết ơn phù hợp với lứa tuổi.\nCách nghĩ: biết ơn tổ tiên bắt đầu từ việc hiểu và nhớ về công lao của các Vua Hùng. Việc nào giúp con hiểu và nhớ?"
@@ -2407,10 +2407,10 @@
      "id": "t6-q15",
      "q": "Sông ngòi dày đặc mang lại lợi ích gì cho Đồng bằng Bắc Bộ?",
      "options": [
-      "Gây ra tuyết rơi",
-      "Làm đất bạc màu",
-      "Ngăn không cho trồng lúa",
-      "Cung cấp nước và phát triển giao thông đường thuỷ"
+      "Giúp mùa đông ấm hơn, không còn ngày rét",
+      "Tạo nhiều thác ghềnh để làm thuỷ điện",
+      "Cung cấp than đá và quặng sắt cho nhà máy",
+      "Cung cấp nước và là đường giao thông thuỷ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ích lợi của nhiều sông.\nCách nghĩ: sông có nước để làm gì cho đồng ruộng? Trên sông, người ta đi lại bằng gì?"
@@ -2419,10 +2419,10 @@
      "id": "t6-q16",
      "q": "Khó khăn do khí hậu ở Đồng bằng Bắc Bộ vào mùa hạ là gì?",
      "options": [
-      "Có tuyết rơi dày",
-      "Sương muối làm chết cây",
-      "Mưa nhiều, nước sông dâng cao gây ngập lụt",
-      "Không có mưa suốt mùa"
+      "Tuyết rơi dày, nước trên đồng đóng băng",
+      "Sương muối, rét hại làm chết cây trồng",
+      "Mưa nhiều, nước sông dâng gây lụt",
+      "Không có mưa, sông hồ cạn khô suốt mùa"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Khó khăn của mùa hạ.\nCách nghĩ: mùa hạ ở đây nóng và mưa nhiều. Mưa nhiều thì nước sông thế nào và gây ra điều gì?"
@@ -2431,10 +2431,10 @@
      "id": "t6-q17",
      "q": "Vấn đề môi trường nào đang được quan tâm ở Đồng bằng Bắc Bộ?",
      "options": [
-      "Băng tan trên núi",
-      "Đất bạc màu, nguồn nước ô nhiễm, sinh vật suy giảm",
-      "Sa mạc mở rộng",
-      "Núi lửa hoạt động"
+      "Băng tan trên núi, tuyết lở xuống các làng",
+      "Đất bạc màu, nước ô nhiễm, sinh vật suy giảm",
+      "Sa mạc mở rộng, cát phủ kín các làng xã",
+      "Núi lửa hoạt động, tro bụi phủ kín đồng ruộng"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Vấn đề cần bảo vệ thiên nhiên.\nCách nghĩ: vùng đông dân, sản xuất nhiều nên đất, nước và sinh vật chịu tác động mạnh. Chúng bị ảnh hưởng thế nào?"
@@ -2493,10 +2493,10 @@
      "id": "t6-q22",
      "q": "Vì sao Đồng bằng Bắc Bộ có dân cư đông đúc?",
      "options": [
-      "Vì điều kiện tự nhiên thuận lợi cho sinh sống và sản xuất",
-      "Vì có nhiều núi cao",
-      "Vì khí hậu lạnh giá quanh năm",
-      "Vì không có sông ngòi"
+      "Vì thiên nhiên thuận lợi để sống và sản xuất",
+      "Vì núi cao, rừng rậm thuận lợi để săn bắn",
+      "Vì khí hậu lạnh giá quanh năm, ít sâu bệnh",
+      "Vì không có sông ngòi nên không lo bị lũ lụt"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nguyên nhân dân đông.\nCách nghĩ: nhớ lại đặc điểm đất, nước, địa hình của vùng ở Bài 8. Những đặc điểm đó có giúp người dân dễ sinh sống không?"
@@ -2505,10 +2505,10 @@
      "id": "t6-q23",
      "q": "Điều kiện nào giúp Đồng bằng Bắc Bộ trồng lúa nước thuận lợi?",
      "options": [
-      "Đất dốc, nhiều đá",
-      "Thiếu nước quanh năm",
-      "Đất bị tuyết phủ",
-      "Đất màu mỡ, nước dồi dào, người dân giàu kinh nghiệm"
+      "Đất dốc, nhiều đá, người dân quen làm nương",
+      "Đất khô cằn, ít sông, người dân phải gánh nước",
+      "Đất phủ tuyết vào mùa đông, nhiều rừng rậm",
+      "Đất màu mỡ, nước dồi dào, dân giàu kinh nghiệm"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Điều kiện để trồng lúa nước.\nCách nghĩ: cây lúa nước cần gì để tốt? Đất thế nào, nước ra sao, và người trồng cần có gì?"
@@ -2565,10 +2565,10 @@
      "id": "t6-q28",
      "q": "Hệ thống đê sông Hồng có đặc điểm gì?",
      "options": [
-      "Là con đập thuỷ điện trên núi",
-      "Được xây hoàn toàn bằng sắt",
-      "Là hệ thống đê lớn nhất nước ta, đắp dọc hai bên bờ sông",
-      "Chỉ dài vài trăm mét"
+      "Là con đập thuỷ điện chắn ngang dòng sông",
+      "Được xây bằng sắt thép, cao như toà nhà",
+      "Là hệ thống đê lớn nhất nước ta",
+      "Dài vài trăm mét, bao quanh một ngôi làng"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Đặc điểm hệ thống đê sông Hồng.\nCách nghĩ: con sông Hồng rất dài, chảy qua nhiều tỉnh. Muốn bảo vệ cả đồng bằng, đê phải chạy dọc theo đâu và có quy mô thế nào?"
@@ -2674,10 +2674,10 @@
      "id": "t7-q1",
      "q": "Làng quê truyền thống ở Đồng bằng Bắc Bộ thường có những gì?",
      "options": [
-      "Nhà sàn, cây nêu, ruộng bậc thang",
-      "Nhà rông, cồng chiêng",
-      "Luỹ tre xanh, cổng làng, cây đa, giếng nước, sân đình",
-      "Nhà thờ, hồ sen, nhà cao tầng"
+      "Nhà sàn, cây nêu, ruộng bậc thang, chợ phiên, suối",
+      "Nhà rông, cồng chiêng, nương rẫy, rừng cà phê",
+      "Luỹ tre, cổng làng, cây đa, giếng nước, sân đình",
+      "Nhà nổi, ghe xuồng, kênh rạch, vườn trái cây"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Hình ảnh quen thuộc của làng Bắc Bộ.\nCách nghĩ: nhớ câu \"cây đa, bến nước, sân đình\". Nhóm nào có những hình ảnh đó?\nTự kiểm tra: nhà rông, cồng chiêng là của Tây Nguyên."
@@ -2686,10 +2686,10 @@
      "id": "t7-q2",
      "q": "Đình làng ở Đồng bằng Bắc Bộ dùng để làm gì?",
      "options": [
-      "Để chứa thóc của mỗi gia đình",
-      "Thờ Thành hoàng và là nơi sinh hoạt chung của làng",
-      "Để nuôi trâu bò",
-      "Để làm chợ phiên của người Mông"
+      "Cất thóc và nông cụ của từng gia đình",
+      "Thờ Thành hoàng và làm nơi sinh hoạt chung",
+      "Nuôi trâu bò và gia cầm của cả làng",
+      "Họp chợ phiên và bán thổ cẩm của người Mông"
      ],
      "answer": 1,
      "recall": true,
@@ -2723,10 +2723,10 @@
      "id": "t7-q5",
      "q": "Nhà ở truyền thống của người dân Đồng bằng Bắc Bộ thường có đặc điểm gì?",
      "options": [
-      "Nhà sàn cao, làm bằng tre nứa",
-      "Nhà ống nhiều tầng bằng bê tông",
-      "Làm bằng đất hoặc gạch, mái lá hoặc ngói, có ba gian",
-      "Nhà rông mái cao vút"
+      "Nhà sàn cao, làm bằng tre nứa, có cầu thang gỗ",
+      "Nhà ống nhiều tầng, xây bằng bê tông, cốt thép",
+      "Nhà ba gian, tường đất hoặc gạch, mái lá hoặc ngói",
+      "Nhà rông mái cao vút, nằm giữa buôn làng"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Kiểu nhà truyền thống ở đồng bằng.\nCách nghĩ: \"truyền thống\" là nhà có từ xưa. Ngày xưa người dân làng quê Bắc Bộ dùng vật liệu gì có sẵn quanh làng để làm nhà? Nhà chia mấy gian?\nTự kiểm tra: nhà rông là nhà chung của buôn làng Tây Nguyên."
@@ -2735,10 +2735,10 @@
      "id": "t7-q6",
      "q": "Nhà ở hiện nay ở Đồng bằng Bắc Bộ khác nhà truyền thống ở điểm nào?",
      "options": [
-      "Làm bằng đất, mái lợp lá",
-      "Xây kiên cố bằng gạch, bê tông, phổ biến là nhà ống nhiều tầng",
-      "Chỉ có một gian",
-      "Không có cửa sổ"
+      "Làm bằng đất trộn rơm, mái lợp lá hoặc rạ",
+      "Nhà ống nhiều tầng, xây kiên cố",
+      "Chia làm ba gian, gian giữa đặt bàn thờ",
+      "Không có cửa sổ, dựng trên những cột gỗ cao"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Đặc điểm nhà ở ngày nay.\nCách nghĩ: con nhìn quanh khu phố mình: nhà mới thường xây bằng vật liệu gì, cao mấy tầng?"
@@ -2799,9 +2799,9 @@
      "q": "Người dân tổ chức lễ hội để cầu mong điều gì?",
      "options": [
       "Mọi người khoẻ mạnh, mùa màng bội thu",
-      "Có tuyết rơi",
-      "Nước sông dâng cao",
-      "Trời không mưa suốt năm"
+      "Mùa đông có tuyết rơi để vui chơi",
+      "Nước sông dâng cao, ngập khắp xóm làng",
+      "Trời nắng khô, không mưa suốt cả năm"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Mục đích của lễ hội.\nCách nghĩ: người dân sống bằng nghề nông. Đầu năm, họ mong gì cho bản thân và cho ruộng lúa?"
@@ -2810,9 +2810,9 @@
      "id": "t7-q12",
      "q": "Trò chơi nào thường có trong các lễ hội ở Đồng bằng Bắc Bộ?",
      "options": [
-      "Trượt tuyết",
-      "Đua voi, đâm trâu",
-      "Lướt sóng",
+      "Trượt tuyết, trượt băng, ném tuyết",
+      "Đua voi, đâm trâu, đánh cồng chiêng",
+      "Lướt sóng, lặn biển, đua thuyền buồm",
       "Đánh đu, đấu vật, kéo co, cờ người"
      ],
      "answer": 3,
@@ -2860,10 +2860,10 @@
      "id": "t7-q16",
      "q": "Sông Hồng có lợi ích gì đối với Đồng bằng Bắc Bộ?",
      "options": [
-      "Gây ra tuyết và sương muối",
-      "Làm cho đất bị mặn quanh năm",
-      "Ngăn không cho người dân trồng lúa",
-      "Bồi đắp phù sa, cung cấp nước, là đường giao thông thuỷ"
+      "Mang tuyết và sương muối từ núi về đồng bằng",
+      "Đưa nước mặn vào ruộng để làm muối quanh năm",
+      "Ngăn cách các tỉnh, không cho thuyền bè qua lại",
+      "Bồi đắp phù sa, cung cấp nước, giao thông thuỷ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lợi ích của sông Hồng.\nCách nghĩ: con nhớ lại Bài 8, 9: đất của đồng bằng do đâu mà có? Nước tưới cho lúa lấy từ đâu? Thuyền bè đi lại ở đâu?"
@@ -2985,10 +2985,10 @@
      "id": "t7-q26",
      "q": "Trống đồng thời Văn Lang – Âu Lạc được dùng để làm gì?",
      "options": [
-      "Để nấu cơm",
-      "Làm nhạc cụ trong lễ hội và trống hiệu lệnh khi chiến đấu",
-      "Để đựng nước tưới ruộng",
-      "Để làm tiền mua bán"
+      "Làm nồi nấu cơm cho cả làng trong ngày hội",
+      "Làm nhạc cụ khi lễ hội, hiệu lệnh khi chiến đấu",
+      "Làm thùng đựng nước để tưới ruộng mùa khô",
+      "Làm tiền để trao đổi, mua bán hàng hoá ở chợ"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Công dụng của trống đồng.\nCách nghĩ: trống là để đánh lên phát ra âm thanh. Người xưa đánh trống trong những dịp nào – lúc vui hội và lúc nào khác?"
@@ -3058,10 +3058,10 @@
      "id": "t7-q32",
      "q": "Người Việt cổ thờ những ai?",
      "options": [
-      "Chỉ thờ các vua nhà Lý",
-      "Không thờ cúng ai",
-      "Chỉ thờ Khổng Tử",
-      "Tổ tiên và các thần tự nhiên như thần Sông, thần Núi"
+      "Các vị vua nhà Lý và nhà Trần",
+      "Các chúa và vua nhà Nguyễn ở Huế",
+      "Khổng Tử và các học trò của ông",
+      "Tổ tiên và các thần tự nhiên"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tín ngưỡng của người Việt cổ.\nCách nghĩ: người Việt cổ sống dựa vào thiên nhiên và rất nhớ ơn ông bà. Họ tôn thờ những ai và những gì?\nTự kiểm tra: nhà Lý có sau thời Văn Lang hơn một nghìn năm."
@@ -3070,10 +3070,10 @@
      "id": "t7-q33",
      "q": "Phong tục nào của người Việt cổ vẫn còn được giữ gìn đến ngày nay?",
      "options": [
-      "Xây thành Cổ Loa mới",
-      "Mọi người đều xăm mình",
+      "Xây thành hình xoáy ốc để ở",
+      "Xăm mình để tránh loài thuỷ quái",
       "Làm bánh chưng, bánh giầy ngày Tết",
-      "Đi lại chỉ bằng thuyền"
+      "Đi lại hằng ngày chỉ bằng thuyền bè"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Phong tục còn lưu truyền tới nay.\nCách nghĩ: Tết đến, nhà con thường làm gì để dâng cúng tổ tiên? Phong tục ấy có từ thời Hùng Vương."
@@ -3206,9 +3206,9 @@
      "q": "Vì sao Lý Thái Tổ chọn Đại La làm kinh đô?",
      "options": [
       "Vì nơi đó có nhiều núi cao để trốn giặc",
-      "Vì đất rộng, bằng phẳng, thuận lợi để đất nước phát triển lâu dài",
-      "Vì nơi đó gần biên giới Lào",
-      "Vì nơi đó có tuyết rơi"
+      "Vì đất rộng, bằng phẳng, tiện phát triển lâu dài",
+      "Vì nơi đó gần biên giới, tiện đi sang nước Lào",
+      "Vì nơi đó có tuyết rơi, mùa đông rất đẹp"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lí do chọn Đại La.\nCách nghĩ: khi đất nước đã yên ổn, nhà vua cần một nơi để dân đông đúc, buôn bán, làm ăn phát triển. Nơi như thế cần địa thế thế nào?"
@@ -3344,10 +3344,10 @@
      "id": "t8-q18",
      "q": "Hà Nội là trung tâm CHÍNH TRỊ của cả nước vì:",
      "options": [
-      "Có nhiều cánh đồng lúa nhất",
-      "Có nhiều núi cao nhất",
+      "Là nơi có nhiều cánh đồng lúa nhất cả nước",
+      "Là nơi có nhiều ngọn núi cao nhất cả nước",
       "Là nơi làm việc của các cơ quan Trung ương",
-      "Có bờ biển dài nhất"
+      "Là nơi có đường bờ biển dài nhất cả nước"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Biểu hiện Hà Nội là trung tâm chính trị.\nCách nghĩ: \"chính trị\" liên quan đến việc lãnh đạo, điều hành đất nước. Những cơ quan lãnh đạo cả nước làm việc ở đâu?"
@@ -3356,10 +3356,10 @@
      "id": "t8-q19",
      "q": "Biểu hiện nào cho thấy Hà Nội là trung tâm giáo dục lớn của cả nước?",
      "options": [
-      "Có nhiều ruộng bậc thang",
-      "Có nhiều trường đại học, viện nghiên cứu, thư viện",
-      "Có nhiều nhà máy thuỷ điện",
-      "Có nhiều chợ phiên"
+      "Có nhiều ruộng bậc thang, nương ngô",
+      "Có nhiều trường đại học lớn",
+      "Có nhiều nhà máy thuỷ điện, hồ chứa nước",
+      "Có nhiều chợ phiên, gian hàng bán thổ cẩm"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Dấu hiệu của trung tâm giáo dục.\nCách nghĩ: giáo dục là việc dạy và học. Nơi nào có nhiều chỗ để học tập, nghiên cứu?"
@@ -3406,10 +3406,10 @@
      "id": "t8-q23",
      "q": "Quốc Tử Giám là nơi dành cho ai học tập?",
      "options": [
-      "Chỉ dành cho trẻ em nhà nông",
-      "Hoàng tử, con nhà quý tộc, quan lại và người giỏi trong nước",
-      "Chỉ dành cho người nước ngoài",
-      "Chỉ dành cho các nhà sư"
+      "Con nhà nông, thợ thủ công và người buôn bán",
+      "Con vua, con quý tộc, quan lại và người giỏi",
+      "Con của các sứ thần và thương nhân nước ngoài",
+      "Các nhà sư và người trông coi chùa ở kinh đô"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Đối tượng học ở Quốc Tử Giám.\nCách nghĩ: \"Quốc Tử\" là con của vua, con của nước. Ngoài con vua, những ai được vào học?"
@@ -3457,10 +3457,10 @@
      "id": "t8-q27",
      "q": "Bia Tiến sĩ ở Văn Miếu khắc tên những ai?",
      "options": [
-      "Các vua nhà Lý",
-      "Những người đỗ đạt cao trong các khoa thi thời Lê, Mạc",
-      "Những người lính chống Pháp",
-      "Các nhà sư nổi tiếng"
+      "Những vị vua trị vì thời Lý, Trần",
+      "Những người đỗ đạt cao thời Lê, Mạc",
+      "Những người lính hi sinh khi chống Pháp",
+      "Những nhà sư nổi tiếng thời Lý, Trần"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nội dung khắc trên bia.\nCách nghĩ: \"tiến sĩ\" là danh hiệu của người đỗ khoa thi cao nhất thời xưa. Bia mang tên \"Tiến sĩ\" thì khắc tên những người như thế nào?"
@@ -3469,10 +3469,10 @@
      "id": "t8-q28",
      "q": "Việc khắc tên người đỗ tiến sĩ lên bia đá có ý nghĩa gì?",
      "options": [
-      "Thể hiện sự trọng dụng nhân tài và khuyến khích việc học",
-      "Để trang trí cho đẹp",
-      "Để đánh dấu đường đi",
-      "Để ghi tên người xây Văn Miếu"
+      "Trọng dụng nhân tài, khuyến khích việc học",
+      "Trang trí cho sân Văn Miếu thêm đẹp mắt",
+      "Đánh dấu đường đi cho khách đến tham quan",
+      "Ghi nhớ tên những người thợ xây Văn Miếu"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ý nghĩa của bia Tiến sĩ.\nCách nghĩ: tên người học giỏi được khắc lên đá để lưu lại mãi mãi. Việc đó khiến mọi người coi trọng ai và cố gắng làm gì?"
@@ -3481,10 +3481,10 @@
      "id": "t8-q29",
      "q": "Hoạt động nào ngày nay được tổ chức ở Văn Miếu – Quốc Tử Giám để tôn vinh truyền thống hiếu học?",
      "options": [
-      "Thi đấu vật",
-      "Hát Xoan và giã bánh giầy",
-      "Hội Lồng Tồng",
-      "Khen thưởng học sinh giỏi, tuyên dương thủ khoa"
+      "Thi đấu vật, kéo co giữa các làng",
+      "Hát Xoan, thi giã bánh giầy",
+      "Hội Lồng Tồng cầu mùa màng tươi tốt",
+      "Khen thưởng học sinh giỏi, thủ khoa"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Hoạt động tôn vinh việc học.\nCách nghĩ: \"hiếu học\" là ham học. Hoạt động nào khen ngợi những người học giỏi?"

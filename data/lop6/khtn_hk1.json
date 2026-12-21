@@ -65,9 +65,9 @@
      "q": "Khoa học tự nhiên là ngành khoa học nghiên cứu về:",
      "options": [
       "Lịch sử các triều đại và các cuộc chiến tranh",
-      "Các sự vật, hiện tượng, quy luật tự nhiên và ảnh hưởng của chúng đến con người, môi trường",
-      "Cách viết văn và sử dụng từ ngữ",
-      "Các phép tính cộng, trừ, nhân, chia"
+      "Các sự vật, hiện tượng và quy luật của tự nhiên",
+      "Cách viết văn, làm thơ và sử dụng từ ngữ",
+      "Các con số, phép tính và các bài toán có lời văn"
      ],
      "answer": 1,
      "recall": true,
@@ -77,10 +77,10 @@
      "id": "t1-q2",
      "q": "Hoạt động nào sau đây là hoạt động nghiên cứu khoa học?",
      "options": [
-      "Mẹ nấu cơm cho cả nhà",
-      "Bạn Hoa quét nhà",
-      "Nhà khoa học thử nghiệm giống lúa mới chịu được hạn hán",
-      "Bố đi chợ mua rau"
+      "Nấu cơm bằng nồi cơm điện cho cả nhà ăn",
+      "Quét nhà và lau bàn học vào buổi sáng",
+      "Thử nghiệm giống lúa mới chịu được hạn hán",
+      "Đi chợ chọn mua rau tươi cho bữa tối"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm hoạt động nhằm khám phá, tìm ra hiểu biết mới.\nDấu hiệu nhận biết: nghiên cứu khoa học là chủ động tìm tòi, quan sát, đo đạc để tìm ra tri thức mới.\nCách nghĩ: với từng hoạt động, con hỏi: \"Làm việc này xong, con người có biết thêm điều gì mới về tự nhiên không, hay chỉ là việc quen thuộc hằng ngày?\"\nTự kiểm tra: đọc lại hoạt động con chọn – kết quả của nó có phải là một hiểu biết mà trước đó chưa ai chắc chắn không?"
@@ -163,10 +163,10 @@
      "id": "t1-q9",
      "q": "Chế tạo pin mặt trời để sản xuất điện sạch, không thải khói bụi, thể hiện vai trò nào của KHTN?",
      "options": [
-      "Chăm sóc sức khoẻ con người",
+      "Chăm sóc sức khoẻ, chữa bệnh cho con người",
       "Bảo vệ môi trường và phát triển bền vững",
-      "Nghiên cứu về lịch sử",
-      "Nâng cao kĩ năng viết văn"
+      "Nghiên cứu về lịch sử các triều đại xưa",
+      "Nâng cao kĩ năng viết văn và giao tiếp"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lợi ích chính của điện sạch không thải khói bụi.\nDấu hiệu nhận biết: \"không thải khói bụi\" -> không khí, đất, nước ít bị ô nhiễm.\nCách nghĩ: nhớ lại các vai trò của KHTN. Việc giảm ô nhiễm khớp với vai trò nào?\nTự kiểm tra: lịch sử không phải đối tượng của KHTN – loại ý đó."
@@ -175,10 +175,10 @@
      "id": "t1-q10",
      "q": "Khi vào phòng thực hành, việc làm nào sau đây là ĐÚNG?",
      "options": [
-      "Mang đồ ăn vào ăn trong lúc chờ",
+      "Mang đồ ăn vào ăn trong lúc chờ thí nghiệm",
       "Tự ý trộn các hoá chất để xem có gì xảy ra",
-      "Đọc kĩ hướng dẫn và chỉ làm thí nghiệm khi thầy cô cho phép",
-      "Nếm thử hoá chất để biết vị"
+      "Chỉ làm thí nghiệm khi thầy cô cho phép",
+      "Nếm thử một chút hoá chất để biết vị"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm hành động an toàn trong phòng thực hành.\nDấu hiệu nhận biết: phòng thực hành có hoá chất, dụng cụ thuỷ tinh, lửa – có thể gây nguy hiểm.\nCách nghĩ: với mỗi hành động, con tự hỏi: \"Nếu làm vậy, mình có thể bị ngộ độc, bỏng hay gây cháy không?\"\nTự kiểm tra: hoá chất có thể độc nên tuyệt đối không đưa vào miệng – loại việc nếm thử."
@@ -250,10 +250,10 @@
      "id": "t1-q16",
      "q": "Vì sao không được ăn uống trong phòng thực hành?",
      "options": [
-      "Vì đồ ăn có thể bị dính hoá chất độc hại",
-      "Vì phòng thực hành quá nóng",
-      "Vì ăn uống làm mất thời gian",
-      "Vì thầy cô không thích"
+      "Vì đồ ăn dễ dính hoá chất độc",
+      "Vì phòng thực hành nóng, đồ ăn mau bị thiu",
+      "Vì mùi thức ăn làm hỏng các dụng cụ đo",
+      "Vì thầy cô không thích học sinh ăn quà vặt"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do an toàn của quy định không ăn uống trong phòng thực hành.\nDấu hiệu nhận biết: trong phòng thực hành có nhiều hoá chất, và tay con chạm vào rất nhiều dụng cụ.\nCách nghĩ: nếu tay con vừa cầm ống nghiệm, lọ hoá chất rồi cầm bánh ăn thì thứ gì có thể đi vào miệng con cùng với bánh?\nTự kiểm tra: quy định an toàn luôn nhằm bảo vệ sức khoẻ, không phải vì sở thích của ai – loại lí do đó."
@@ -286,10 +286,10 @@
      "id": "t1-q19",
      "q": "Sau khi làm xong thí nghiệm, việc nào sau đây con cần làm?",
      "options": [
-      "Để nguyên dụng cụ trên bàn rồi ra về",
+      "Để nguyên dụng cụ trên bàn rồi ra về ngay",
       "Đổ hết hoá chất thừa vào bồn rửa tay",
       "Mang hoá chất còn thừa về nhà để thử tiếp",
-      "Thu gom chất thải đúng nơi quy định, lau dọn và rửa tay sạch"
+      "Thu gom chất thải đúng chỗ và rửa tay sạch"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc đúng cần làm khi đã làm xong thí nghiệm.\nDấu hiệu nhận biết: sau thí nghiệm còn hoá chất thừa, dụng cụ bẩn và tay có thể dính hoá chất.\nCách nghĩ: làm thế nào để hoá chất không làm hại người khác và môi trường, và để bạn sau dùng phòng được sạch sẽ, an toàn?\nTự kiểm tra: hoá chất là đồ của phòng thực hành, không được tự ý mang ra ngoài – loại ý đó."
@@ -337,10 +337,10 @@
      "id": "t1-q23",
      "q": "Khi bị hoá chất bắn vào tay trong lúc làm thí nghiệm, việc đầu tiên con nên làm là:",
      "options": [
-      "Lấy khăn giấy lau rồi tiếp tục làm",
-      "Giấu đi để khỏi bị nhắc nhở",
+      "Lấy khăn giấy lau khô rồi tiếp tục làm",
+      "Giấu đi, không kể với ai để khỏi bị nhắc",
       "Bôi kem dưỡng da lên chỗ dính hoá chất",
-      "Báo ngay cho thầy cô và rửa tay dưới vòi nước sạch theo hướng dẫn"
+      "Báo ngay thầy cô và rửa tay dưới vòi nước"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách xử lí đầu tiên khi bị hoá chất dính vào da.\nDấu hiệu nhận biết: đây là một sự cố trong phòng thực hành, có thể gây bỏng da.\nCách nghĩ: quy định an toàn nói gì khi có sự cố? Làm sao để hoá chất trôi khỏi da nhanh nhất?\nTự kiểm tra: che giấu sự cố khiến vết thương nặng hơn và không ai giúp được con – loại ý đó."
@@ -349,10 +349,10 @@
      "id": "t1-q24",
      "q": "Hiện tượng nào sau đây được nghiên cứu trong Hoá học?",
      "options": [
-      "Chiếc đinh sắt để ngoài trời lâu ngày bị gỉ",
-      "Quả bóng lăn trên sân",
-      "Con gà mái đẻ trứng",
-      "Mặt Trăng quay quanh Trái Đất"
+      "Đinh sắt để ngoài trời lâu ngày bị gỉ",
+      "Quả bóng lăn chậm dần trên sân cỏ",
+      "Con gà mái đẻ trứng rồi ấp nở gà con",
+      "Mặt Trăng chuyển động quanh Trái Đất"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hiện tượng có liên quan đến sự biến đổi của chất.\nDấu hiệu nhận biết: Hoá học quan tâm khi chất này biến đổi thành chất khác.\nCách nghĩ: với mỗi hiện tượng, con hỏi: \"Sau hiện tượng, có xuất hiện chất mới khác chất ban đầu không?\"\nTự kiểm tra: chuyển động của thiên thể trên bầu trời thuộc Thiên văn học – loại."
@@ -386,10 +386,10 @@
      "id": "t1-q27",
      "q": "Vì sao cần đeo kính bảo hộ khi làm một số thí nghiệm?",
      "options": [
-      "Để nhìn vật rõ hơn, to hơn",
-      "Để trông đẹp hơn",
-      "Để bảo vệ mắt khỏi hoá chất hoặc mảnh vỡ bắn vào",
-      "Để không bị chói nắng"
+      "Để nhìn các vật rõ hơn và to hơn",
+      "Để trông giống một nhà khoa học thật hơn",
+      "Để hoá chất, mảnh vỡ không bắn vào mắt",
+      "Để mắt không bị chói khi trời nắng"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do an toàn của việc đeo kính bảo hộ.\nDấu hiệu nhận biết: chữ \"bảo hộ\" nghĩa là giữ cho cơ thể không bị thương.\nCách nghĩ: khi đun hoặc trộn hoá chất, thứ gì có thể bất ngờ văng lên? Mắt là bộ phận rất dễ tổn thương – cần che chắn khỏi điều gì?\nTự kiểm tra: kính bảo hộ không phóng to vật – việc đó là của kính lúp."
@@ -399,9 +399,9 @@
      "q": "Theo em, nhờ ứng dụng KHTN mà con người chế tạo được máy giặt, tủ lạnh, điện thoại. Đây là vai trò:",
      "options": [
       "Ứng dụng công nghệ vào cuộc sống, sản xuất",
-      "Bảo vệ môi trường",
-      "Chăm sóc sức khoẻ",
-      "Nghiên cứu sự sống"
+      "Bảo vệ môi trường và phát triển bền vững",
+      "Chăm sóc và bảo vệ sức khoẻ con người",
+      "Nghiên cứu sự sống của các loài sinh vật"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Máy giặt, tủ lạnh, điện thoại thể hiện mặt nào của KHTN.\nDấu hiệu nhận biết: đây là các máy móc, thiết bị phục vụ đời sống hằng ngày.\nCách nghĩ: những thiết bị này giúp chữa bệnh, giữ sạch môi trường, hay là sản phẩm kĩ thuật giúp cuộc sống tiện lợi hơn?\nTự kiểm tra: máy giặt không phải là thuốc hay thiết bị y tế – loại vai trò chăm sóc sức khoẻ."
@@ -544,10 +544,10 @@
      "id": "t2-q4",
      "q": "Trên một chiếc kính lúp có ghi 5x. Con số này cho biết:",
      "options": [
-      "Kính nặng 5 gam",
-      "Kính dài 5 cm",
-      "Kính có 5 tấm kính",
-      "Ảnh nhìn qua kính lớn gấp khoảng 5 lần so với nhìn bằng mắt thường"
+      "Kính có khối lượng khoảng 5 gam",
+      "Mặt kính có đường kính dài khoảng 5 cm",
+      "Kính được ghép từ 5 tấm kính mỏng",
+      "Kính cho ảnh lớn gấp khoảng 5 lần vật"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý nghĩa của kí hiệu ghi trên kính lúp.\nDấu hiệu nhận biết: con số đi kèm chữ \"x\" (2x, 3x, 5x) là cách ghi riêng trên các dụng cụ quang học như kính lúp, kính hiển vi.\nCách nghĩ: công dụng chính của kính lúp là gì? Vậy con số ghi trên kính nhiều khả năng nói về điều gì liên quan đến công dụng đó?\nTự kiểm tra: nếu nói về khối lượng thì phải có đơn vị gam (g) – ở đây không có đơn vị đó."
@@ -556,10 +556,10 @@
      "id": "t2-q5",
      "q": "Cách sử dụng kính lúp đúng là:",
      "options": [
-      "Đặt kính lúp sát mắt rồi đứng thật xa vật",
-      "Đặt mặt kính gần vật, mắt nhìn vào mặt kính, điều chỉnh khoảng cách giữa kính và vật đến khi thấy ảnh rõ nét",
+      "Đặt kính lúp sát mắt rồi đứng thật xa vật cần xem",
+      "Đặt kính gần vật rồi xê dịch đến khi thấy ảnh rõ nét",
       "Đặt vật lên trên mặt kính rồi nhìn từ dưới lên",
-      "Đặt kính lúp thật xa vật, càng xa càng rõ"
+      "Đưa kính ra thật xa vật, càng xa thì ảnh càng rõ"
      ],
      "answer": 1,
      "recall": true,
@@ -581,10 +581,10 @@
      "id": "t2-q7",
      "q": "Cách bảo quản kính lúp nào sau đây là đúng?",
      "options": [
-      "Lau kính bằng khăn mềm hoặc giấy lau chuyên dụng, cất nơi khô ráo",
-      "Lau kính bằng giấy nhám cho thật sạch",
-      "Để kính chung với dao, kéo trong hộp bút",
-      "Ngâm kính trong nước lâu ngày"
+      "Lau bằng khăn mềm rồi cất nơi khô ráo",
+      "Lau bằng giấy nhám cho mặt kính thật sạch",
+      "Để chung với dao, kéo trong hộp bút",
+      "Ngâm trong nước lâu ngày cho hết bụi"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách giữ kính lúp bền và sạch.\nDấu hiệu nhận biết: mặt kính rất dễ bị trầy xước; kính bị xước thì nhìn không còn rõ.\nCách nghĩ: thứ gì có thể làm xước mặt kính? Kính nên được lau bằng vật mềm hay vật cứng, nhám?\nTự kiểm tra: dao, kéo sắc nhọn đặt cạnh kính sẽ làm xước kính – loại ý đó."
@@ -744,10 +744,10 @@
      "id": "t2-q20",
      "q": "Vì sao khi hạ vật kính, ta phải nhìn từ bên ngoài để vật kính chỉ gần sát tiêu bản?",
      "options": [
-      "Để vật kính không đè vỡ tiêu bản và không bị xước",
-      "Để ảnh của vật to hơn",
-      "Để kính hiển vi sáng hơn",
-      "Để đổi màu của tiêu bản"
+      "Để vật kính không đè vỡ tiêu bản",
+      "Để ảnh của vật hiện ra to hơn",
+      "Để ánh sáng chiếu vào kính nhiều hơn",
+      "Để tiêu bản đổi sang màu khác"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do của thao tác cẩn thận khi hạ vật kính.\nDấu hiệu nhận biết: tiêu bản là tấm kính mỏng; vật kính có mặt thấu kính rất dễ hỏng.\nCách nghĩ: nếu cứ vặn vật kính đi xuống mà không nhìn thì điều gì có thể xảy ra khi nó chạm mạnh vào tiêu bản?\nTự kiểm tra: việc nhìn từ bên ngoài không làm thay đổi độ phóng đại của kính – loại ý nói ảnh to hơn."
@@ -866,10 +866,10 @@
      "id": "t2-q30",
      "q": "Bạn Bình quan sát tiêu bản qua kính hiển vi nhưng thấy rất tối, không rõ. Bạn nên kiểm tra bộ phận nào trước?",
      "options": [
-      "Chân kính",
-      "Kẹp giữ mẫu",
+      "Chân kính và bàn đặt kính",
+      "Kẹp giữ mẫu ở hai bên tiêu bản",
       "Nguồn sáng và màn chắn sáng",
-      "Thân kính"
+      "Thân kính và tay cầm"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Bộ phận liên quan đến việc ảnh bị tối.\nDấu hiệu nhận biết: \"rất tối\" -> vấn đề nằm ở lượng ánh sáng đi qua tiêu bản.\nCách nghĩ: hệ thống nào của kính hiển vi lo cung cấp và điều chỉnh ánh sáng? Hệ thống đó gồm những bộ phận nào?\nTự kiểm tra: chân kính chỉ giữ kính đứng vững, không ảnh hưởng đến độ sáng – loại."
@@ -995,10 +995,10 @@
      "id": "t3-q4",
      "q": "Độ chia nhỏ nhất (ĐCNN) của một chiếc thước là:",
      "options": [
-      "Độ dài lớn nhất ghi trên thước",
-      "Số vạch chia có trên thước",
+      "Độ dài lớn nhất được ghi ở cuối thước",
+      "Tổng số vạch chia có trên mặt thước",
       "Độ dài giữa hai vạch chia liên tiếp trên thước",
-      "Độ dài của cả chiếc thước"
+      "Độ dài của cả chiếc thước, tính từ hai đầu mép"
      ],
      "answer": 2,
      "recall": true,
@@ -1069,10 +1069,10 @@
      "id": "t3-q10",
      "q": "Khi đọc kết quả đo chiều dài, cần đặt mắt như thế nào?",
      "options": [
-      "Nhìn chéo từ phía bên trái",
-      "Nhìn theo hướng vuông góc với cạnh thước ở đầu kia của vật",
-      "Nhìn chéo từ phía bên phải",
-      "Nhìn từ xa, ở vị trí nào cũng được"
+      "Nhìn chéo từ phía bên trái của cạnh thước",
+      "Nhìn vuông góc với cạnh thước",
+      "Nhìn chéo từ phía bên phải của cạnh thước",
+      "Nhìn từ xa, đứng ở vị trí nào cũng được"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách đặt mắt để đọc đúng số chỉ trên thước.\nDấu hiệu nhận biết: nếu nhìn lệch, đầu vật như bị “dịch” sang vạch bên cạnh.\nCách nghĩ: con thử nhìn kim đồng hồ treo tường từ một bên và từ chính diện – lúc nào con đọc giờ đúng nhất?\nTự kiểm tra: đo cùng một cây bút, hai bạn đứng hai chỗ khác nhau mà đọc theo cách con chọn có ra cùng một kết quả không?"
@@ -1520,10 +1520,10 @@
      "id": "t4-q10",
      "q": "Khi dùng đồng hồ bấm giây bấm bằng tay để đo thời gian chạy, kết quả thường hơi lệch so với thực tế, chủ yếu là vì:",
      "options": [
-      "Đồng hồ bấm giây luôn chạy quá nhanh",
-      "Người chạy mặc áo màu sáng",
-      "Đường chạy được kẻ vạch trắng",
-      "Người đo cần một khoảng thời gian để phản xạ bấm nút"
+      "Đồng hồ bấm giây lúc nào cũng chạy quá nhanh",
+      "Người chạy mặc áo màu sáng nên chạy nhanh hơn",
+      "Đường chạy kẻ vạch trắng làm chậm bước chân",
+      "Người đo cần thời gian để phản xạ bấm nút"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nguyên nhân chính gây sai lệch khi đo thời gian bằng tay.\nDấu hiệu nhận biết: người đo phải nhìn thấy bạn xuất phát, về đích rồi mới thao tác trên đồng hồ.\nCách nghĩ: trong phép đo này, khâu nào phụ thuộc vào con người chứ không phụ thuộc vào máy? Con người có làm việc đó nhanh tuyệt đối được không?\nTự kiểm tra: màu áo của người chạy không làm thời gian chạy dài hay ngắn đi."
@@ -1532,10 +1532,10 @@
      "id": "t4-q11",
      "q": "Trong phòng thí nghiệm, muốn đo thời gian viên bi lăn qua một đoạn ngắn (chỉ vài phần mười giây) thật chính xác, nên dùng:",
      "options": [
-      "Đồng hồ treo tường",
-      "Đồng hồ cát",
-      "Đồng hồ đo thời gian hiện số dùng cổng quang điện",
-      "Đồng hồ mặt trời"
+      "Đồng hồ treo tường có kim giây dài",
+      "Đồng hồ cát loại nhỏ chảy thật nhanh",
+      "Đồng hồ hiện số dùng cổng quang điện",
+      "Đồng hồ mặt trời đặt ngoài sân trường"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Dụng cụ đo khoảng thời gian rất ngắn với độ chính xác cao.\nDấu hiệu nhận biết: thời gian quá ngắn, tay người bấm không kịp.\nCách nghĩ: thời gian chỉ vài phần mười giây – tay người bấm có kịp không? Vậy cần loại đồng hồ không phụ thuộc vào tay người bấm. Con nhớ lại các loại đồng hồ được giới thiệu trong bài, loại nào dùng trong phòng thí nghiệm?\nTự kiểm tra: tự hỏi – dụng cụ con chọn có cần mắt người quan sát và ước chừng không?"
@@ -1733,10 +1733,10 @@
      "id": "t4-q27",
      "q": "Khi đo thân nhiệt bằng nhiệt kế điện tử, lúc nào thì lấy nhiệt kế ra đọc kết quả?",
      "options": [
-      "Ngay khi vừa đặt vào nách",
-      "Khi màn hình đã tắt hẳn",
-      "Khi nhiệt kế phát tín hiệu (tiếng bíp) báo đã đo xong",
-      "Sau đúng 1 giây"
+      "Ngay khi vừa kẹp nhiệt kế vào nách",
+      "Khi màn hình của nhiệt kế đã tắt hẳn",
+      "Khi nhiệt kế kêu báo đo xong",
+      "Sau khi kẹp nhiệt kế được đúng 1 giây"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Thời điểm đúng để lấy nhiệt kế điện tử ra.\nDấu hiệu nhận biết: nhiệt kế cần một khoảng thời gian để nóng lên bằng nhiệt độ cơ thể.\nCách nghĩ: nhiệt kế điện tử tự nhận ra khi số đo đã ổn định và cho người dùng biết. Con nhớ lại lúc dùng ở nhà, nó cho con biết bằng cách nào?\nTự kiểm tra: đọc lại tờ hướng dẫn trong hộp nhiệt kế ở nhà để đối chiếu với lựa chọn của con."
@@ -1770,10 +1770,10 @@
      "id": "t4-q30",
      "q": "Vì sao không dùng nhiệt kế y tế để đo nhiệt độ của nước đang sôi?",
      "options": [
-      "Vì nhiệt kế y tế quá ngắn",
+      "Vì nhiệt kế y tế quá ngắn, không chạm tới nước",
       "Vì thủy ngân không nở ra khi gặp nóng",
       "Vì nước sôi không có nhiệt độ xác định",
-      "Vì nhiệt độ nước sôi vượt quá GHĐ của nhiệt kế y tế, nhiệt kế sẽ hỏng"
+      "Vì nước sôi nóng vượt quá GHĐ của nhiệt kế"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do không dùng nhiệt kế y tế cho nước đang sôi.\nDấu hiệu nhận biết: mỗi dụng cụ đo chỉ dùng được trong phạm vi thang đo của nó.\nCách nghĩ: nước sôi khoảng bao nhiêu độ C? So với số lớn nhất ghi trên nhiệt kế y tế thì thế nào? Điều gì xảy ra khi dụng cụ phải đo quá sức?\nTự kiểm tra: chất lỏng trong nhiệt kế vẫn nở ra khi nóng – đó chính là cách nhiệt kế hoạt động."
@@ -1953,7 +1953,7 @@
       "Hình dạng và thể tích đều không đổi",
       "Hình dạng và thể tích đều thay đổi",
       "Hình dạng không đổi, thể tích thay đổi",
-      "Hình dạng thay đổi theo cái bát, thể tích vẫn là 200 ml"
+      "Hình dạng thay đổi, thể tích không đổi"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Khi đổi vật chứa, chất lỏng thay đổi điều gì và giữ nguyên điều gì.\nDấu hiệu nhận biết: nước là chất ở thể lỏng.\nCách nghĩ: trong chai, nước có hình gì? Sang bát, nước có hình gì? Nếu con rót ngược lại vào chai thì có đầy lại đúng như cũ không – lượng nước có mất đi không?\nTự kiểm tra: con hình dung hai chiếc cốc khác hình dạng chứa cùng một lượng nước và nhắc lại đặc điểm thể lỏng trong bài."
@@ -2024,10 +2024,10 @@
      "id": "t5-q14",
      "q": "Điểm khác nhau giữa sự bay hơi và sự sôi là:",
      "options": [
-      "Bay hơi tạo ra chất mới, sôi thì không",
-      "Bay hơi chỉ xảy ra với nước, sôi xảy ra với mọi chất",
-      "Bay hơi xảy ra ở mặt thoáng và ở mọi nhiệt độ; sôi xảy ra cả trong lòng chất lỏng ở nhiệt độ xác định",
-      "Bay hơi là lỏng -> rắn, sôi là lỏng -> khí"
+      "Bay hơi tạo ra một chất mới, còn sôi thì không tạo ra chất mới",
+      "Bay hơi chỉ xảy ra với nước, còn sôi xảy ra với mọi chất lỏng",
+      "Sôi xảy ra cả trong lòng chất lỏng, bay hơi thì ở mặt thoáng",
+      "Bay hơi là lỏng chuyển thành rắn, còn sôi là lỏng thành khí"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? So sánh hai cách chất lỏng chuyển thành hơi.\nDấu hiệu nhận biết: hãy nghĩ tới hai cảnh quen thuộc: vũng nước trên sân khô dần, và nồi nước đang sôi sùng sục trên bếp.\nCách nghĩ: quần áo phơi trong bóng râm vẫn khô – vậy bay hơi có cần đun nóng thật nhiều không? Khi nồi nước sôi, bọt khí xuất hiện ở đâu trong nồi?\nTự kiểm tra: cả bay hơi và sôi đều là chuyển thể, nên không có chất mới nào được tạo ra."
@@ -2097,10 +2097,10 @@
      "id": "t5-q20",
      "q": "Úp một chiếc cốc thuỷ tinh lên ngọn nến đang cháy. Một lúc sau nến tắt vì:",
      "options": [
-      "Trong cốc thiếu oxygen để duy trì sự cháy",
-      "Trong cốc có quá nhiều oxygen",
-      "Cốc thuỷ tinh làm nến lạnh đi",
-      "Sáp nến bị đông đặc lại"
+      "Trong cốc thiếu oxygen",
+      "Trong cốc có quá nhiều oxygen nên lửa tắt",
+      "Cốc thuỷ tinh lạnh làm ngọn nến nguội đi",
+      "Sáp nến ở quanh bấc bị đông đặc lại"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Vì sao ngọn lửa trong cốc úp bị tắt.\nDấu hiệu nhận biết: cốc úp kín, không khí bên ngoài không vào được.\nCách nghĩ: muốn lửa cháy được cần khí nào? Khi nến cháy, khí đó trong cốc được dùng dần thì lượng của nó tăng hay giảm?\nTự kiểm tra: nến đang cháy toả nhiệt rất nóng, sáp quanh bấc đang chảy lỏng chứ không thể bị đông đặc."
@@ -2318,10 +2318,10 @@
      "id": "t6-q1",
      "q": "Vật liệu là gì?",
      "options": [
-      "Chỉ những thứ có sẵn trong tự nhiên như đá, gỗ",
-      "Chất hoặc hỗn hợp chất được con người dùng làm đầu vào để tạo ra sản phẩm",
-      "Những sản phẩm đã làm xong như cái bàn, cái ghế",
-      "Chỉ những chất do con người chế tạo ra"
+      "Những thứ có sẵn trong tự nhiên, chưa được con người chế biến",
+      "Chất hoặc hỗn hợp chất được con người dùng để tạo ra sản phẩm",
+      "Những sản phẩm đã làm xong, dùng được ngay như bàn, ghế",
+      "Những chất do con người chế tạo, không có sẵn trong tự nhiên"
      ],
      "answer": 1,
      "recall": true,
@@ -2343,10 +2343,10 @@
      "id": "t6-q3",
      "q": "Vỏ dây điện thường làm bằng nhựa vì nhựa:",
      "options": [
-      "Dẫn điện tốt",
-      "Có ánh kim",
-      "Không dẫn điện, giúp an toàn khi chạm vào",
-      "Dẫn nhiệt tốt"
+      "Dẫn điện tốt, ít hao điện",
+      "Có ánh kim sáng và đẹp",
+      "Không dẫn điện nên an toàn",
+      "Dẫn nhiệt tốt nên mau nguội"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Vì sao chọn nhựa để bọc ngoài dây điện.\nDấu hiệu nhận biết: vỏ dây là phần bên ngoài, người dùng hay cầm nắm.\nCách nghĩ: nếu vỏ dây cũng cho điện chạy qua thì khi con cầm dây sẽ xảy ra điều gì? Vậy vỏ cần tính chất gì về điện?\nTự kiểm tra: ánh kim là tính chất của kim loại, nhựa thường không có."
@@ -2368,9 +2368,9 @@
      "q": "Cửa sổ thường lắp kính làm bằng thuỷ tinh vì thuỷ tinh:",
      "options": [
       "Trong suốt, cho ánh sáng đi qua",
-      "Dẫn điện tốt",
-      "Có tính đàn hồi",
-      "Rất dẻo, dễ uốn cong"
+      "Dẫn điện tốt, giúp phòng sáng hơn",
+      "Có tính đàn hồi nên khó bị vỡ",
+      "Rất dẻo, dễ uốn cong theo khung"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tính chất của thuỷ tinh hợp với việc làm cửa sổ.\nDấu hiệu nhận biết: cửa sổ đóng lại để che gió, che mưa, nhưng người ta vẫn muốn dùng được căn phòng như lúc mở.\nCách nghĩ: nếu thay kính bằng một tấm gỗ thì căn phòng sẽ khác đi thế nào? Kính có tính chất gì mà tấm gỗ không có?\nTự kiểm tra: thuỷ tinh giòn, dễ vỡ – nhớ điều này khi xét ý nói về độ dẻo."
@@ -2392,7 +2392,7 @@
      "q": "Vì sao xoong nồi thường làm bằng kim loại?",
      "options": [
       "Vì kim loại có tính đàn hồi",
-      "Vì kim loại dẫn nhiệt tốt, giúp thức ăn chín nhanh",
+      "Vì kim loại dẫn nhiệt tốt",
       "Vì kim loại trong suốt",
       "Vì kim loại không dẫn nhiệt"
      ],
@@ -2406,7 +2406,7 @@
       "Nhựa và gỗ dẫn nhiệt tốt",
       "Nhựa và gỗ có ánh kim đẹp",
       "Nhựa và gỗ cứng hơn kim loại",
-      "Nhựa và gỗ dẫn nhiệt kém, cầm không bị bỏng tay"
+      "Nhựa và gỗ dẫn nhiệt kém"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Vì sao phần tay cầm của dụng cụ nấu không làm bằng kim loại.\nDấu hiệu nhận biết: quai, cán là phần con nắm lấy để nhấc nồi khi nồi đang nóng.\nCách nghĩ: thân nồi cần nhiệt truyền nhanh; còn tay cầm thì cần nhiệt truyền nhanh hay chậm để con nhấc nồi mà không bị đau?\nTự kiểm tra: ánh kim là tính chất của kim loại, không phải của nhựa hay gỗ."
@@ -2441,8 +2441,8 @@
      "options": [
       "Vì nhựa dẫn điện rất mạnh",
       "Vì nhựa rất đắt, khó mua",
-      "Vì nhựa rất lâu bị phân huỷ, gây ô nhiễm môi trường",
-      "Vì nhựa nặng hơn sắt"
+      "Vì nhựa rất lâu bị phân huỷ",
+      "Vì nhựa nặng hơn cả sắt"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tác hại của việc dùng nhiều đồ nhựa dùng một lần.\nDấu hiệu nhận biết: đồ dùng một lần thì dùng xong là vứt đi, trở thành rác.\nCách nghĩ: một chiếc vỏ chuối vứt ra đất thì vài tuần là mục; còn một túi nilon vứt ra đất thì sau rất nhiều năm sẽ ra sao? Rác đó ảnh hưởng gì tới đất, nước, động vật?\nTự kiểm tra: nhựa là vật liệu nhẹ – nhớ điều này khi so nhựa với sắt."
@@ -2463,10 +2463,10 @@
      "id": "t6-q13",
      "q": "Dùng hộp nhựa thông thường (không có kí hiệu dùng được cho lò vi sóng) để hâm nóng thức ăn trong lò vi sóng là:",
      "options": [
-      "An toàn, nên làm thường xuyên",
-      "Không an toàn vì nhựa có thể biến dạng, thôi ra chất độc khi nóng",
-      "An toàn vì nhựa chịu nhiệt rất tốt",
-      "Không ảnh hưởng gì vì nhựa không dẫn điện"
+      "An toàn, nên làm thường xuyên cho nhanh và tiện",
+      "Không an toàn vì nhựa nóng có thể thôi ra chất độc",
+      "An toàn vì loại nhựa nào cũng chịu nhiệt rất tốt",
+      "Không ảnh hưởng gì vì nhựa không dẫn được điện"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Đánh giá cách dùng hộp nhựa thường với nhiệt độ cao.\nDấu hiệu nhận biết: đề nhấn mạnh hộp KHÔNG có kí hiệu dùng được cho lò vi sóng.\nCách nghĩ: con đã thấy chiếc cốc nhựa mỏng khi rót nước sôi vào bị làm sao chưa? Khi nhựa bị nóng quá, thức ăn đựng trong đó có còn an toàn không?\nTự kiểm tra: việc nhựa có dẫn điện hay không chẳng liên quan gì tới việc hâm nóng thức ăn."
@@ -2488,10 +2488,10 @@
      "id": "t6-q15",
      "q": "Nguyên liệu là gì?",
      "options": [
-      "Sản phẩm đã được chế biến xong để bán",
-      "Thức ăn hằng ngày của con người",
-      "Vật liệu tự nhiên chưa qua xử lí, được khai thác để sản xuất ra sản phẩm",
-      "Chất đốt dùng để đun nấu"
+      "Sản phẩm đã được nhà máy chế biến xong, đóng gói để đem bán",
+      "Thức ăn hằng ngày của con người, dùng để cung cấp năng lượng",
+      "Vật liệu tự nhiên chưa qua xử lí, dùng để sản xuất ra sản phẩm",
+      "Chất đốt dùng để đun nấu, sưởi ấm và thắp sáng trong gia đình"
      ],
      "answer": 2,
      "recall": true,
@@ -2553,9 +2553,9 @@
      "id": "t6-q20",
      "q": "Khi nung đá vôi ở nhiệt độ cao, ta thu được:",
      "options": [
-      "Thuỷ tinh và hơi nước",
-      "Sắt và khí oxygen",
-      "Nhôm và cát",
+      "Thuỷ tinh lỏng và hơi nước nóng",
+      "Sắt kim loại và khí oxygen",
+      "Nhôm kim loại và cát trắng",
       "Vôi sống và khí carbon dioxide"
      ],
      "answer": 3,
@@ -2590,10 +2590,10 @@
      "id": "t6-q23",
      "q": "Dầu mỏ và khí tự nhiên ngoài việc làm nhiên liệu còn là nguyên liệu để sản xuất:",
      "options": [
-      "Gạch nung",
-      "Chất dẻo (nhựa), cao su tổng hợp",
-      "Vôi sống",
-      "Thuỷ tinh"
+      "Gạch nung, ngói đất sét",
+      "Chất dẻo, cao su tổng hợp",
+      "Vôi sống, vữa xây nhà",
+      "Thuỷ tinh, đồ gốm và sứ"
      ],
      "answer": 1,
      "recall": true,
@@ -2605,7 +2605,7 @@
      "options": [
       "Vì nguyên liệu có rất nhiều, dùng mãi không hết",
       "Vì nguyên liệu tự sinh ra lại sau vài ngày",
-      "Vì nguồn nguyên liệu có hạn, hình thành rất lâu và khai thác bừa bãi gây ô nhiễm",
+      "Vì nguyên liệu có hạn, lâu hình thành",
       "Vì nguyên liệu không có ích gì cho con người"
      ],
      "answer": 2,
@@ -2675,10 +2675,10 @@
      "id": "t6-q30",
      "q": "Bạn Minh làm vỡ một chiếc cốc thuỷ tinh. Cách xử lí nào an toàn nhất?",
      "options": [
-      "Dùng tay không nhặt nhanh các mảnh vỡ",
-      "Đá các mảnh vỡ vào gầm tủ",
-      "Để nguyên đó, lát nữa dọn",
-      "Đeo găng tay, dùng chổi gom mảnh vỡ, gói kĩ trước khi bỏ vào thùng rác"
+      "Dùng tay không nhặt thật nhanh các mảnh vỡ",
+      "Đá các mảnh vỡ vào gầm tủ cho khỏi vướng",
+      "Để nguyên đó, lúc nào rảnh thì quay lại dọn",
+      "Đeo găng tay, dùng chổi gom rồi gói kĩ mảnh vỡ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách dọn mảnh thuỷ tinh vỡ an toàn.\nDấu hiệu nhận biết: mảnh thuỷ tinh vỡ rất sắc, có thể làm đứt tay, đứt chân.\nCách nghĩ: con cần bảo vệ tay mình thế nào? Làm sao để mảnh vỡ không làm người khác (bạn đi chân đất, cô lao công) bị thương?\nTự kiểm tra: với cách con chọn, sau khi làm xong, còn ai có thể bị mảnh vỡ cứa vào không?"
@@ -2796,10 +2796,10 @@
      "id": "t7-q4",
      "q": "Nhiên liệu nào sau đây ở thể khí (ở điều kiện thường)?",
      "options": [
-      "Than củi",
-      "Xăng",
-      "Dầu hỏa",
-      "Gas dùng cho bếp đun nấu"
+      "Than củi dùng để sưởi",
+      "Xăng đổ cho xe máy",
+      "Dầu hỏa dùng thắp đèn",
+      "Gas dùng cho bếp đun"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm nhiên liệu ở thể khí khi ở điều kiện bình thường.\nDấu hiệu nhận biết: chất khí không có hình dạng riêng, lan ra khắp nơi, phải chứa trong bình kín có van.\nCách nghĩ: khi mở van mà chưa bật lửa, nhiên liệu nào thoát ra và bay lan trong bếp, con chỉ ngửi thấy mùi chứ không thấy chảy?\nTự kiểm tra: loại một lựa chọn là cục rắn cầm được trên tay."
@@ -2808,10 +2808,10 @@
      "id": "t7-q5",
      "q": "Vì sao khi đun nấu cần cung cấp đủ không khí cho nhiên liệu cháy?",
      "options": [
-      "Để nhiên liệu cháy hoàn toàn, tỏa nhiều nhiệt và ít sinh khí độc",
-      "Để nhiên liệu cháy chậm lại cho tiết kiệm",
-      "Để ngọn lửa đổi màu cho đẹp",
-      "Để nhiên liệu không bị cháy hết"
+      "Để nhiên liệu cháy hoàn toàn, tỏa nhiều nhiệt",
+      "Để nhiên liệu cháy chậm lại, dùng được lâu",
+      "Để ngọn lửa đổi sang màu khác cho đẹp mắt",
+      "Để nhiên liệu cháy mãi mà không bị hết"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Vai trò của không khí đối với sự cháy của nhiên liệu.\nDấu hiệu nhận biết: trong không khí có oxygen – khí duy trì sự cháy.\nCách nghĩ: khi con quạt hoặc thổi vào bếp than, lửa mạnh lên hay yếu đi? Khi bếp bị bí, con thấy khói đen bốc lên – nhiên liệu đã cháy hết hay chưa?\nTự kiểm tra: màu lửa đẹp hay xấu không phải lí do khoa học – loại ý đó."
@@ -2820,10 +2820,10 @@
      "id": "t7-q6",
      "q": "Vì sao tuyệt đối không được đốt than để sưởi ấm trong phòng đóng kín cửa?",
      "options": [
-      "Vì than sẽ không thể cháy được",
-      "Vì than cháy thiếu không khí sinh ra khí carbon monoxide (CO) rất độc, có thể gây tử vong",
+      "Vì than hoàn toàn không cháy được trong phòng kín",
+      "Vì than cháy sinh ra khí CO rất độc",
       "Vì than cháy tạo ra nhiều nước làm ướt phòng",
-      "Vì phòng sẽ bị lạnh hơn"
+      "Vì đốt than làm cho căn phòng bị lạnh hơn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nguy hiểm khi đốt than trong phòng kín.\nDấu hiệu nhận biết: phòng kín -> lượng oxygen ít dần, than cháy không hoàn toàn.\nCách nghĩ: nhớ lại những tin tức mùa đông về tai nạn sưởi than trong phòng đóng kín. Điều gì đã gây hại cho người ngủ trong phòng?\nTự kiểm tra: lúc mới đốt, than vẫn cháy bình thường trong phòng kín – vậy ý nói than không cháy được là sai."
@@ -2844,10 +2844,10 @@
      "id": "t7-q8",
      "q": "Than tổ ong được làm có nhiều lỗ nhỏ chạy dọc viên than. Mục đích chính là gì?",
      "options": [
-      "Để viên than nhẹ hơn, dễ mang vác",
-      "Để trang trí cho đẹp mắt",
-      "Để than cháy chậm và khó bắt lửa hơn",
-      "Để tăng diện tích tiếp xúc của than với không khí, giúp than cháy tốt hơn"
+      "Để viên than nhẹ hơn, dễ mang vác hơn",
+      "Để trang trí cho viên than đẹp mắt hơn",
+      "Để than cháy chậm lại và khó bắt lửa hơn",
+      "Để than tiếp xúc nhiều hơn với không khí"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do khoa học của những lỗ trên viên than tổ ong.\nDấu hiệu nhận biết: các lỗ chạy suốt từ trên xuống dưới viên than; khi đặt trong bếp, các lỗ thông với không khí bên ngoài.\nCách nghĩ: so sánh một cục than đặc với một viên than có nhiều lỗ thông. Ở viên nào, oxygen đến được nhiều chỗ của than hơn?\nTự kiểm tra: người làm than muốn bếp đỏ lửa nhanh hay khó bắt lửa? Dùng câu hỏi đó để xem lại lựa chọn của con."
@@ -2868,10 +2868,10 @@
      "id": "t7-q10",
      "q": "Nhiên liệu nào sau đây có thể tái tạo được (dùng hết có thể sản xuất lại trong thời gian ngắn)?",
      "options": [
-      "Than đá",
-      "Cồn sinh học (ethanol) làm từ ngô, sắn",
-      "Dầu mỏ",
-      "Khí thiên nhiên"
+      "Than đá khai thác dưới mỏ",
+      "Cồn sinh học làm từ ngô, sắn",
+      "Dầu mỏ bơm từ đáy biển lên",
+      "Khí thiên nhiên lấy từ mỏ khí"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tìm nhiên liệu không bị cạn kiệt vì làm lại được nhanh.\nDấu hiệu nhận biết: tái tạo = tạo ra lại được sau khi dùng.\nCách nghĩ: với mỗi nhiên liệu, con hỏi: nguồn gốc của nó có thể có lại sau một mùa, một năm không, hay thiên nhiên phải mất hàng triệu năm mới tạo ra?\nTự kiểm tra: than đá phải khai thác dưới mỏ sâu, thiên nhiên mất hàng triệu năm mới tạo ra – vậy nó không tái tạo nhanh được."
@@ -2892,10 +2892,10 @@
      "id": "t7-q12",
      "q": "Gas, dầu hỏa, xăng được dùng làm nhiên liệu chủ yếu vì tính chất nào?",
      "options": [
-      "Chúng không màu, không mùi",
-      "Chúng nặng hơn nước",
-      "Chúng tan tốt trong nước",
-      "Chúng dễ cháy và tỏa nhiều nhiệt khi cháy"
+      "Chúng không có màu và mùi",
+      "Chúng nặng hơn nước nhiều lần",
+      "Chúng tan rất tốt trong nước",
+      "Chúng dễ cháy và tỏa nhiều nhiệt"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tính chất làm cho các chất này thích hợp để làm nhiên liệu.\nDấu hiệu nhận biết: nhớ lại định nghĩa nhiên liệu.\nCách nghĩ: con dùng nhiên liệu để làm gì (nấu ăn, chạy xe)? Tính chất nào giúp làm được việc đó?\nTự kiểm tra: xăng, dầu đổ ra nước thì nổi lên trên – vậy ý nói chúng nặng hơn nước là sai."
@@ -2904,8 +2904,8 @@
      "id": "t7-q13",
      "q": "Con phát hiện có mùi gas rò rỉ trong bếp. Việc nên làm trước tiên là gì?",
      "options": [
-      "Khóa van bình gas, mở cửa cho thoáng, không bật lửa, không bật/tắt điện",
-      "Bật đèn lên để tìm chỗ rò rỉ",
+      "Khóa van bình gas và mở cửa cho thoáng",
+      "Bật đèn lên để tìm chỗ gas rò rỉ",
       "Đóng kín các cửa để gas không bay ra ngoài",
       "Dùng bật lửa soi tìm chỗ rò rỉ"
      ],
@@ -2916,8 +2916,8 @@
      "id": "t7-q14",
      "q": "Đốt quá nhiều nhiên liệu hóa thạch (than, xăng, dầu) gây ra hậu quả gì cho môi trường?",
      "options": [
-      "Làm không khí trong lành hơn",
-      "Thải nhiều khí carbon dioxide và khói bụi, gây ô nhiễm và làm Trái Đất nóng lên",
+      "Làm không khí trong lành và mát hơn",
+      "Làm Trái Đất nóng dần lên",
       "Làm tăng lượng oxygen trong không khí",
       "Không ảnh hưởng gì đến môi trường"
      ],
@@ -2940,9 +2940,9 @@
      "id": "t7-q16",
      "q": "Nhóm chất nào là nguồn cung cấp năng lượng chủ yếu cho các hoạt động của cơ thể?",
      "options": [
-      "Vitamin",
-      "Chất khoáng",
-      "Nước",
+      "Vitamin (vitamin A, B, C, D)",
+      "Chất khoáng (calcium, iodine)",
+      "Nước (nước lọc, nước canh)",
       "Carbohydrate (tinh bột, đường)"
      ],
      "answer": 3,
@@ -2953,10 +2953,10 @@
      "id": "t7-q17",
      "q": "Protein (chất đạm) có vai trò chính nào đối với cơ thể?",
      "options": [
-      "Cấu tạo nên tế bào, giúp cơ thể lớn lên và phục hồi",
-      "Giúp tiêu hóa tốt nhờ chất xơ",
-      "Làm cho thức ăn có vị ngọt",
-      "Giúp hòa tan muối ăn trong cơ thể"
+      "Cấu tạo nên tế bào, giúp cơ thể lớn lên",
+      "Cung cấp chất xơ, giúp tiêu hóa tốt hơn",
+      "Tạo vị ngọt, giúp thức ăn ngon miệng hơn",
+      "Hòa tan muối ăn có trong cơ thể người"
      ],
      "answer": 0,
      "recall": true,
@@ -2978,10 +2978,10 @@
      "id": "t7-q19",
      "q": "Thực phẩm nào sau đây giàu lipid (chất béo)?",
      "options": [
-      "Rau cải",
-      "Gạo tẻ",
-      "Dầu ăn, lạc (đậu phộng)",
-      "Nước lọc"
+      "Rau cải, cà rốt",
+      "Gạo tẻ, khoai",
+      "Dầu ăn, lạc",
+      "Nước lọc, nước đá"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm thực phẩm có nhiều chất béo.\nDấu hiệu nhận biết: chất béo không tan trong nước, sờ vào thấy trơn, để lại vết loang trên giấy.\nCách nghĩ: con thử tưởng tượng ép hoặc ấn từng thứ lên tờ giấy trắng – thứ nào để lại vết loang trong mờ không khô đi?\nTự kiểm tra: nước lọc không cung cấp chất dinh dưỡng nào nhiều – loại ý đó."
@@ -2991,9 +2991,9 @@
      "q": "Lipid (chất béo) có vai trò nào đối với cơ thể?",
      "options": [
       "Là thành phần chính tạo nên xương và răng",
-      "Chỉ làm cho thức ăn có màu đẹp",
-      "Giúp phòng bệnh bướu cổ",
-      "Dự trữ năng lượng và giúp hòa tan một số vitamin (A, D, E, K)"
+      "Làm cho thức ăn có màu sắc đẹp mắt hơn",
+      "Cung cấp iodine để phòng bệnh bướu cổ",
+      "Dự trữ năng lượng và hòa tan một số vitamin"
      ],
      "answer": 3,
      "recall": true,
@@ -3054,10 +3054,10 @@
      "id": "t7-q25",
      "q": "Rau xanh và quả tươi cung cấp cho cơ thể nhiều nhất là:",
      "options": [
-      "Vitamin, chất khoáng và chất xơ",
-      "Protein",
-      "Lipid",
-      "Tinh bột"
+      "Vitamin và chất xơ",
+      "Chất đạm (protein)",
+      "Chất béo (lipid)",
+      "Tinh bột và protein"
      ],
      "answer": 0,
      "recall": true,
@@ -3092,9 +3092,9 @@
      "q": "Bạn Nam chỉ thích ăn cơm với thịt, không chịu ăn rau và hoa quả. Lời khuyên nào phù hợp nhất cho Nam?",
      "options": [
       "Ăn thêm thật nhiều thịt cho khỏe",
-      "Bỏ cơm, chỉ ăn thịt",
-      "Uống nước ngọt thay cho rau",
-      "Ăn thêm rau, quả để cơ thể có đủ vitamin, chất khoáng và chất xơ"
+      "Bỏ cơm, mỗi bữa chỉ ăn thịt",
+      "Uống nhiều nước ngọt để thay cho rau",
+      "Ăn thêm rau, quả để có đủ vitamin"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lời khuyên giúp bữa ăn của Nam hợp lí.\nDấu hiệu nhận biết: bữa ăn của Nam đang thiếu hẳn một nhóm thực phẩm.\nCách nghĩ: một bữa ăn cân đối cần đủ những nhóm nào? So với bữa ăn của Nam, nhóm nào còn thiếu?\nTự kiểm tra: lời khuyên con chọn có làm bữa ăn của Nam đa dạng và đủ chất hơn không?"
@@ -3258,10 +3258,10 @@
      "id": "t8-q5",
      "q": "Hỗn hợp đồng nhất là hỗn hợp:",
      "options": [
-      "Có thành phần giống nhau ở mọi vị trí, không nhìn thấy các chất riêng biệt",
-      "Nhìn thấy rõ các chất khác nhau trong đó",
-      "Gồm các chất rắn không tan trong nước",
-      "Luôn tách thành hai lớp khi để yên"
+      "Có thành phần giống nhau ở mọi vị trí",
+      "Có các chất khác nhau nhìn thấy rất rõ",
+      "Có chất rắn không tan nằm ở đáy cốc",
+      "Có hai lớp tách rời nhau khi để yên"
      ],
      "answer": 0,
      "recall": true,
@@ -3394,10 +3394,10 @@
      "id": "t8-q16",
      "q": "Việc nào sau đây KHÔNG giúp muối tan nhanh hơn trong nước?",
      "options": [
-      "Khuấy đều",
-      "Đun nóng nước",
-      "Nghiền nhỏ muối",
-      "Thay cốc thủy tinh bằng cốc nhựa cùng cỡ"
+      "Khuấy đều nước và muối trong cốc",
+      "Đun nóng nước trước khi cho muối vào",
+      "Nghiền nhỏ muối trước khi hòa tan",
+      "Thay cốc thủy tinh bằng cốc nhựa"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm việc làm không ảnh hưởng đến tốc độ tan của muối.\nDấu hiệu nhận biết: đề có chữ \"KHÔNG\" – con phải tìm việc không có tác dụng.\nCách nghĩ: nhớ ba yếu tố làm chất rắn tan nhanh đã học. Việc nào không thuộc ba yếu tố đó?\nTự kiểm tra: đọc lại việc con chọn và tự hỏi: nó có làm thay đổi nước, muối hay sự chuyển động của chúng không?"
@@ -3431,10 +3431,10 @@
      "id": "t8-q19",
      "q": "Để lấy muối ăn từ nước muối, người ta dùng cách nào?",
      "options": [
-      "Lọc qua giấy lọc",
+      "Lọc nước muối qua giấy lọc",
       "Chiết bằng phễu chiết",
-      "Cô cạn (đun cho nước bay hơi hết)",
-      "Để lắng rồi gạn"
+      "Đun cho nước bay hơi hết",
+      "Để lắng rồi gạn lấy muối"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách lấy lại muối đã tan trong nước.\nDấu hiệu nhận biết: muối đã tan hết, nhìn không còn thấy hạt muối nào.\nCách nghĩ: khi muối đã tan, nó có bị giấy lọc giữ lại không? Muối và nước khác nhau thế nào khi bị đun nóng?\nTự kiểm tra: làm xong, trong dụng cụ có còn lại muối khô không? Nếu muối vẫn nằm trong nước thì chưa tách được."
@@ -3468,10 +3468,10 @@
      "id": "t8-q22",
      "q": "Phương pháp lọc dựa trên sự khác nhau nào giữa các chất trong hỗn hợp?",
      "options": [
-      "Khác nhau về nhiệt độ sôi",
-      "Khác nhau về khả năng tan trong chất lỏng",
-      "Khác nhau về màu sắc",
-      "Khác nhau về mùi vị"
+      "Khác nhau về nhiệt độ sôi của các chất",
+      "Khác nhau về khả năng tan trong nước",
+      "Khác nhau về màu sắc bên ngoài",
+      "Khác nhau về mùi và vị của các chất"
      ],
      "answer": 1,
      "recall": true,
@@ -3481,10 +3481,10 @@
      "id": "t8-q23",
      "q": "Phương pháp cô cạn dựa trên tính chất nào?",
      "options": [
-      "Chất rắn không tan trong nước",
-      "Hai chất lỏng không tan vào nhau",
-      "Dung môi dễ bay hơi khi đun nóng, còn chất tan khó bay hơi nên còn lại",
-      "Chất rắn nhẹ nổi lên trên mặt nước"
+      "Chất rắn không tan và nằm lại ở đáy cốc",
+      "Hai chất lỏng không tan vào nhau, tách thành lớp",
+      "Dung môi dễ bay hơi, chất tan khó bay hơi",
+      "Chất rắn nhẹ, nổi lên trên mặt chất lỏng"
      ],
      "answer": 2,
      "recall": true,
@@ -3494,10 +3494,10 @@
      "id": "t8-q24",
      "q": "Ở các cánh đồng muối ven biển, người dân thu muối từ nước biển dựa vào quá trình nào?",
      "options": [
-      "Lọc nước biển qua lớp cát",
-      "Chiết lấy muối bằng phễu",
+      "Lọc nước biển qua các lớp cát",
+      "Chiết lấy muối bằng phễu chiết",
       "Hòa tan thêm muối vào nước biển",
-      "Để nước biển bay hơi dưới nắng, muối kết tinh lại"
+      "Để nước biển bay hơi dưới nắng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách làm muối ở đồng muối giống phương pháp tách chất nào.\nDấu hiệu nhận biết: muối trong nước biển là chất đã tan; đồng muối là những ô ruộng rộng, nông, phơi ngoài trời.\nCách nghĩ: trong bài, phương pháp nào dùng để lấy chất rắn đã tan ra khỏi dung dịch? Ở ngoài đồng không có bếp, vậy nguồn nhiệt đến từ đâu?\nTự kiểm tra: muối đã tan thì đi qua lớp lọc cùng với nước – loại ý lọc qua cát."
@@ -3506,10 +3506,10 @@
      "id": "t8-q25",
      "q": "Đổ nước đục (lẫn đất, cát) qua bình lọc gồm các lớp sỏi, cát, than. Nước chảy ra trong hơn vì:",
      "options": [
-      "Các hạt đất, cát không tan bị các lớp lọc giữ lại",
-      "Đất, cát đã tan hết vào nước",
-      "Nước đã bay hơi hết",
-      "Than biến đất, cát thành nước"
+      "Các hạt đất, cát bị giữ lại",
+      "Các hạt đất, cát đã tan hết vào nước",
+      "Nước đã bay hơi hết khi qua lớp sỏi",
+      "Lớp than đã biến đất, cát thành nước"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Giải thích vì sao nước qua bình lọc trở nên trong.\nDấu hiệu nhận biết: đây là cách lọc với nhiều lớp vật liệu thay cho giấy lọc.\nCách nghĩ: khi nước đục đi qua các khe nhỏ giữa sỏi, cát, thứ gì đi qua được, thứ gì bị chặn lại?\nTự kiểm tra: nếu nước bay hơi hết thì sẽ không có nước chảy ra – loại ý đó."
@@ -3518,10 +3518,10 @@
      "id": "t8-q26",
      "q": "Có một hỗn hợp muối ăn lẫn cát. Cách nào giúp thu được muối sạch?",
      "options": [
-      "Chỉ cần đun nóng hỗn hợp khô",
-      "Hòa vào nước, lọc bỏ cát, rồi cô cạn nước lọc",
-      "Cho hỗn hợp vào phễu chiết",
-      "Đổ hỗn hợp khô lên giấy lọc"
+      "Đun nóng hỗn hợp khô cho muối tách ra",
+      "Hòa vào nước, lọc rồi cô cạn",
+      "Cho hỗn hợp khô vào phễu chiết rồi lắc",
+      "Đổ hỗn hợp khô lên giấy lọc rồi rung"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Các bước để lấy muối sạch khỏi cát.\nDấu hiệu nhận biết: muối và cát đều là chất rắn, trộn lẫn nên khó nhặt riêng; nhưng chúng khác nhau khi gặp nước.\nCách nghĩ: trước hết phải làm cho muối và cát tách khỏi nhau nhờ sự khác nhau đó. Sau mỗi bước, con tự hỏi: muối đang ở đâu, cát đang ở đâu, cần cách gì cho bước tiếp?\nTự kiểm tra: làm xong, muối thu được có còn lẫn hạt cát không, và có còn ướt không?"
@@ -3554,10 +3554,10 @@
      "id": "t8-q29",
      "q": "Ở áp suất thường, nước cất sôi ở 100 °C, còn nước muối sôi ở nhiệt độ cao hơn 100 °C và càng mặn thì sôi càng cao. Điều này cho thấy:",
      "options": [
-      "Chất tinh khiết có nhiệt độ sôi xác định, còn tính chất của hỗn hợp thay đổi theo thành phần",
-      "Nước muối là chất tinh khiết",
+      "Chất tinh khiết có nhiệt độ sôi xác định",
+      "Nước muối là một loại chất tinh khiết",
       "Thêm muối làm nước sôi ở nhiệt độ thấp hơn",
-      "Nước cất là hỗn hợp"
+      "Nước cất là hỗn hợp của nhiều chất"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Rút ra kết luận từ nhiệt độ sôi của nước cất và nước muối.\nDấu hiệu nhận biết: một bên là chất chỉ có nước, một bên là nước có lẫn muối với lượng muối khác nhau.\nCách nghĩ: nhiệt độ sôi của bên nào luôn cố định? Nhiệt độ sôi của bên nào thay đổi khi đổi lượng muối? Từ đó con rút ra điều gì về chất tinh khiết và hỗn hợp?\nTự kiểm tra: đọc lại số liệu trong đề – nước muối sôi ở nhiệt độ cao hơn hay thấp hơn 100 °C? Loại ý nói ngược với số liệu."
@@ -3780,8 +3780,8 @@
      "options": [
       "Không có màng tế bào",
       "Không có tế bào chất",
-      "Có nhiều nhân hơn trong mỗi tế bào",
-      "Chưa có nhân hoàn chỉnh, vật chất di truyền nằm ở vùng nhân"
+      "Có nhiều nhân trong mỗi tế bào",
+      "Chưa có nhân hoàn chỉnh"
      ],
      "answer": 3,
      "recall": true,
@@ -3905,10 +3905,10 @@
      "id": "t9-q20",
      "q": "Sự lớn lên và sinh sản của tế bào có ý nghĩa gì đối với cơ thể?",
      "options": [
-      "Chỉ giúp cơ thể sinh ra con non",
-      "Chỉ xảy ra ở thực vật, không có ở động vật",
-      "Giúp tế bào biến thành vật không sống",
-      "Giúp cơ thể lớn lên và thay thế các tế bào già, chết hoặc bị tổn thương"
+      "Giúp cơ thể sinh con non chứ không làm lớn lên",
+      "Giúp cây cao lên, còn động vật thì không cần",
+      "Giúp tế bào già đi rồi biến thành vật không sống",
+      "Giúp cơ thể lớn lên và thay tế bào già, chết"
      ],
      "answer": 3,
      "recall": true,
@@ -3956,10 +3956,10 @@
      "id": "t9-q24",
      "q": "Bạn Lan nói: \"Tế bào nào cũng nhỏ, mắt thường không thể nhìn thấy.\" Nhận xét nào đúng?",
      "options": [
-      "Lan nói đúng",
-      "Lan nói sai, vì có những tế bào như tép bưởi nhìn thấy được bằng mắt thường",
-      "Lan nói sai, vì tế bào nào cũng to",
-      "Lan nói sai, vì tế bào không có thật"
+      "Lan nói đúng, vì tế bào nào cũng phải soi kính hiển vi",
+      "Lan nói sai, vì có tế bào thấy được như tép bưởi",
+      "Lan nói sai, vì tế bào nào cũng to và dễ nhìn thấy",
+      "Lan nói sai, vì tế bào không có thật trong cơ thể"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Câu nói của Lan đúng hay sai, và vì sao.\nDấu hiệu nhận biết: câu của Lan có chữ \"nào cũng\" -> chỉ cần tìm được một ví dụ ngược lại là câu nói không còn đúng.\nCách nghĩ: nhớ lại phần kích thước tế bào: có loại tế bào nào đủ lớn để thấy ngay khi con ăn hoặc bóc trái cây không?\nTự kiểm tra: vi khuẩn rất nhỏ, nên không thể nói tế bào nào cũng to."
@@ -3993,7 +3993,7 @@
      "q": "Tế bào thần kinh có hình sao với nhiều sợi dài. Hình dạng này phù hợp với chức năng nào?",
      "options": [
       "Chứa nhiều chất dự trữ",
-      "Dẫn truyền tín hiệu đi xa trong cơ thể",
+      "Dẫn truyền tín hiệu đi xa",
       "Vận chuyển oxygen trong máu",
       "Che chở bề mặt cơ thể"
      ],
@@ -4004,10 +4004,10 @@
      "id": "t9-q28",
      "q": "Vì sao tế bào được coi là đơn vị chức năng của cơ thể sống?",
      "options": [
-      "Vì tế bào luôn có màu xanh",
-      "Vì tế bào có kích thước rất to",
-      "Vì các hoạt động sống như trao đổi chất, sinh trưởng, sinh sản đều diễn ra ở tế bào",
-      "Vì tế bào không thay đổi suốt đời"
+      "Vì tế bào nào cũng có màu xanh của lục lạp",
+      "Vì tế bào có kích thước rất to, dễ quan sát",
+      "Vì hoạt động sống diễn ra ở tế bào",
+      "Vì tế bào không thay đổi trong suốt cuộc đời"
      ],
      "answer": 2,
      "recall": true,
@@ -4136,7 +4136,7 @@
       "Trao đổi chất",
       "Sinh sản",
       "Cảm ứng",
-      "Bị mài mòn dần theo thời gian"
+      "Bị mài mòn dần"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm điều không phải dấu hiệu của sự sống.\nDấu hiệu nhận biết: chữ \"KHÔNG\" -> ba lựa chọn là đặc trưng sống, một lựa chọn thì không.\nCách nghĩ: nhớ lại các đặc trưng sống trong bài; điều nào chỉ do tác động từ bên ngoài, cơ thể không tự thực hiện?\nTự kiểm tra: điều con chọn có xảy ra với cả cái bàn, hòn đá không? Nếu có thì nó không phải dấu hiệu riêng của sự sống."
@@ -4245,9 +4245,9 @@
      "id": "t10-q11",
      "q": "Mô là:",
      "options": [
-      "Tập hợp nhiều cơ quan khác nhau",
-      "Một tế bào rất lớn",
-      "Tập hợp các hệ cơ quan",
+      "Tập hợp nhiều cơ quan khác nhau cùng thực hiện một chức năng",
+      "Một tế bào rất lớn, thực hiện được nhiều chức năng khác nhau",
+      "Tập hợp các hệ cơ quan cùng tạo nên một cơ thể hoàn chỉnh",
       "Tập hợp các tế bào giống nhau cùng thực hiện một chức năng"
      ],
      "answer": 3,
@@ -4371,10 +4371,10 @@
      "id": "t10-q21",
      "q": "Trùng roi xanh chỉ có một tế bào nhưng vẫn tự di chuyển, lấy thức ăn và sinh sản. Điều này chứng tỏ:",
      "options": [
-      "Một tế bào có thể thực hiện đủ các hoạt động sống của một cơ thể",
-      "Trùng roi là vật không sống",
-      "Trùng roi có nhiều cơ quan giống con người",
-      "Tế bào không cần chất dinh dưỡng"
+      "Một tế bào có thể làm đủ mọi hoạt động sống",
+      "Trùng roi là vật không sống dù biết di chuyển",
+      "Trùng roi có nhiều cơ quan giống như con người",
+      "Tế bào không cần chất dinh dưỡng vẫn sống được"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Rút ra kết luận từ ví dụ trùng roi xanh.\nDấu hiệu nhận biết: đề nhấn mạnh \"chỉ có một tế bào\" nhưng vẫn làm được nhiều việc.\nCách nghĩ: nhắc lại các đặc trưng của sự sống. Trùng roi có những đặc trưng ấy không? Nó dùng bao nhiêu tế bào để làm những việc đó?\nTự kiểm tra: trùng roi di chuyển, sinh sản được nên nó không thể là vật không sống."
@@ -4385,8 +4385,8 @@
      "options": [
       "Có hay không có tế bào",
       "Có hay không có sự sống",
-      "Màu sắc của cơ thể",
-      "Số lượng tế bào cấu tạo nên cơ thể"
+      "Màu sắc bên ngoài của cơ thể",
+      "Số lượng tế bào của cơ thể"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tiêu chí để chia cơ thể thành đơn bào và đa bào.\nDấu hiệu nhận biết: hai tên gọi giống nhau ở chữ \"bào\", chỉ khác ở chữ \"đơn\" và \"đa\".\nCách nghĩ: chữ \"đa\" trong \"đa số\", \"đa dạng\" có nghĩa gì? So sánh với nghĩa của chữ \"đơn\".\nTự kiểm tra: cả hai loại đều là sinh vật, đều có sự sống – nên sự sống không phải điểm khác nhau."
@@ -4443,10 +4443,10 @@
      "id": "t10-q27",
      "q": "Hệ cơ quan là:",
      "options": [
-      "Tập hợp nhiều cơ quan cùng phối hợp thực hiện một chức năng chung",
-      "Tập hợp nhiều tế bào giống nhau",
-      "Cơ quan lớn nhất trong cơ thể",
-      "Tập hợp nhiều cơ thể sống chung một chỗ"
+      "Tập hợp nhiều cơ quan cùng phối hợp thực hiện một chức năng",
+      "Tập hợp nhiều tế bào giống nhau cùng thực hiện một chức năng",
+      "Cơ quan lớn nhất trong cơ thể, điều khiển các cơ quan còn lại",
+      "Tập hợp nhiều cơ thể cùng loài sống chung với nhau ở một nơi"
      ],
      "answer": 0,
      "recall": true,

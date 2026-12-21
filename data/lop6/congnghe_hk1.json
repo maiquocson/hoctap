@@ -60,10 +60,10 @@
      "id": "t1-q1",
      "q": "Nhà ở có vai trò nào sau đây đối với con người?",
      "options": [
-      "Là nơi sản xuất hàng hoá để bán",
-      "Là nơi học tập của học sinh cả trường",
-      "Là nơi ở, bảo vệ con người trước những tác động xấu của thiên nhiên và xã hội",
-      "Là nơi trưng bày đồ cổ cho khách tham quan"
+      "Là nơi sản xuất hàng hoá với số lượng lớn để đem bán ra thị trường gần xa",
+      "Là nơi học tập, vui chơi của học sinh và thầy cô cả trường",
+      "Là nơi ở, bảo vệ con người trước tác động xấu của thiên nhiên, xã hội",
+      "Là nơi trưng bày đồ cổ, tranh quý cho khách đến tham quan"
      ],
      "answer": 2,
      "recall": true,
@@ -85,10 +85,10 @@
      "id": "t1-q3",
      "q": "Nhà ở thường có cấu tạo gồm các phần chính nào?",
      "options": [
-      "Phòng khách, phòng ngủ, nhà bếp, nhà vệ sinh",
+      "Phòng khách, phòng ngủ, nhà bếp, nhà vệ sinh, phòng học, phòng thờ",
       "Móng nhà, sàn nhà, khung nhà, tường, mái nhà, cửa ra vào, cửa sổ",
-      "Gạch, cát, xi măng, sắt thép",
-      "Bàn ghế, giường tủ, đèn, quạt"
+      "Gạch, cát, xi măng, sắt thép, đá, sơn, kính và gỗ",
+      "Bàn ghế, giường, tủ, đèn, quạt, ti vi, tủ lạnh, máy giặt"
      ],
      "answer": 1,
      "recall": true,
@@ -198,10 +198,10 @@
      "id": "t1-q12",
      "q": "Nhà mặt phố ở thành thị thường được xây nhiều tầng nhằm mục đích gì?",
      "options": [
-      "Để nhà nổi được trên mặt nước",
-      "Để tránh thú dữ",
-      "Để có nhiều gian thờ cúng",
-      "Tiết kiệm diện tích đất và tận dụng chiều cao"
+      "Để nhà nổi được trên mặt nước khi có lũ",
+      "Để tránh thú dữ và khí ẩm từ mặt đất",
+      "Để có thêm nhiều gian thờ cúng tổ tiên",
+      "Để tiết kiệm đất và tận dụng chiều cao"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do nhà phố hay xây cao nhiều tầng.\nDấu hiệu nhận biết: ở thành phố, mỗi gia đình thường chỉ có một mảnh nhỏ, hẹp và rất đắt để làm nhà.\nCách nghĩ: khi mảnh nhỏ mà gia đình cần nhiều phòng, người ta không thể mở rộng ra hai bên. Vậy phải xây thêm theo hướng nào?\nTự kiểm tra: thú dữ là nỗi lo của nhà ở vùng rừng núi ngày xưa, không phải ở phố – loại ý đó."
@@ -210,10 +210,10 @@
      "id": "t1-q13",
      "q": "Nhiều nhà mặt phố kết hợp vừa để ở vừa để buôn bán vì:",
      "options": [
-      "Nhà có ao, vườn rộng phía sau",
-      "Nhà có mặt tiền hướng ra đường, thuận lợi cho việc buôn bán",
-      "Nhà được dựng trên cột cao",
-      "Nhà có nhiều gia đình cùng ở"
+      "Nhà có ao, vườn rộng ở phía sau để trồng rau",
+      "Nhà hướng ra đường, tiện buôn bán",
+      "Nhà được dựng trên hệ thống cột cao, thoáng mát",
+      "Nhà có nhiều gia đình cùng chung sống một tầng"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Vì sao nhà phố hay mở cửa hàng.\nDấu hiệu nhận biết: “mặt phố” cho biết vị trí của ngôi nhà trong khu phố.\nCách nghĩ: muốn bán được nhiều hàng thì cửa hàng cần đặt ở chỗ đông người qua lại hay chỗ khuất? Nhà phố có lợi thế gì về vị trí?\nTự kiểm tra: ao, vườn rộng là đặc điểm của nhà ở nông thôn – loại ý đó."
@@ -273,9 +273,9 @@
      "id": "t1-q18",
      "q": "Nhà nổi có đặc điểm nào sau đây?",
      "options": [
-      "Dựng trên các cột gỗ cao",
-      "Có nhiều tầng để tiết kiệm đất",
-      "Có nhiều căn hộ cho nhiều gia đình",
+      "Được dựng trên các cột gỗ cao để tránh ẩm thấp, thú dữ",
+      "Có nhiều tầng, mặt tiền hướng ra đường để buôn bán",
+      "Có nhiều căn hộ riêng biệt cho nhiều gia đình sinh sống",
       "Có hệ thống phao dưới sàn giúp nhà nổi trên mặt nước"
      ],
      "answer": 3,
@@ -286,10 +286,10 @@
      "id": "t1-q19",
      "q": "Nhà nổi thường thấy ở vùng nào của nước ta?",
      "options": [
-      "Vùng núi cao Tây Bắc",
-      "Vùng sông nước như miền Tây Nam Bộ, vịnh Hạ Long",
-      "Trung tâm thủ đô Hà Nội",
-      "Vùng đồi cát khô hạn"
+      "Vùng núi cao, dốc như Tây Bắc",
+      "Vùng sông nước như miền Tây Nam Bộ",
+      "Trung tâm đô thị như thủ đô Hà Nội",
+      "Vùng đồi cát khô hạn ở miền Trung"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nơi phù hợp để dựng kiểu nhà nổi.\nDấu hiệu nhận biết: tên gọi “nhà nổi” cho biết ngôi nhà cần điều kiện gì để đứng được.\nCách nghĩ: con xem từng vùng trong các lựa chọn: vùng đó có đủ điều kiện để ngôi nhà nổi, nâng lên hạ xuống được không? Người dân ở đó sống bằng nghề gì?\nTự kiểm tra: vùng núi cao chỉ có suối nhỏ, dốc – loại ý đó."
@@ -358,10 +358,10 @@
      "id": "t1-q25",
      "q": "Vì sao nhà ở mang lại cho mỗi người cảm giác thân thuộc, riêng tư?",
      "options": [
-      "Vì nhà ở luôn có nhiều tầng",
-      "Vì nhà ở được làm bằng vật liệu đắt tiền",
-      "Vì nhà ở luôn nằm gần chợ",
-      "Vì đó là nơi gia đình cùng chung sống và mỗi người có không gian của riêng mình"
+      "Vì nhà ở thường được xây nhiều tầng, có nhiều cầu thang",
+      "Vì nhà ở được làm bằng những vật liệu đắt tiền, bền đẹp",
+      "Vì nhà ở thường nằm gần chợ, gần đường lớn nên thuận tiện cho việc đi lại",
+      "Vì gia đình cùng chung sống, mỗi người lại có không gian riêng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Điều gì khiến ngôi nhà trở nên gần gũi và kín đáo với mỗi người.\nDấu hiệu nhận biết: “thân thuộc” là gần gũi, quen thuộc; “riêng tư” là có chỗ của bản thân, người ngoài không tự ý vào.\nCách nghĩ: con thấy gần gũi khi ở nhà là vì nhà to, nhà đắt tiền hay vì ở đó có ai và có gì của con?\nTự kiểm tra: rất nhiều ngôi nhà chỉ có một tầng mà vẫn ấm áp – loại ý nói về số tầng."
@@ -370,10 +370,10 @@
      "id": "t1-q26",
      "q": "Vì sao nhà sàn phù hợp với vùng núi?",
      "options": [
-      "Giúp nhà nổi lên khi có lũ",
-      "Giúp việc buôn bán thuận tiện",
-      "Giúp tránh ẩm thấp, thú dữ và phù hợp với địa hình dốc",
-      "Giúp nhiều gia đình cùng ở chung"
+      "Giúp cả ngôi nhà nổi lên theo mực nước khi có lũ lớn",
+      "Giúp việc buôn bán thuận tiện vì ở sát mặt đường",
+      "Giúp tránh ẩm thấp, thú dữ và hợp với địa hình dốc",
+      "Giúp nhiều gia đình cùng ở chung trong các căn hộ"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lợi ích của việc dựng nhà trên cột ở vùng núi.\nDấu hiệu nhận biết: hãy nghĩ về nơi đồng bào vùng cao sinh sống: đất đai, rừng núi, khí hậu ở đó ra sao.\nCách nghĩ: nếu ngủ sát mặt đất giữa rừng núi thì con có thể gặp những khó khăn gì? Sàn nâng cao giúp ích ra sao?\nTự kiểm tra: buôn bán thuận tiện là lợi thế của nhà mặt phố – loại ý đó."
@@ -382,10 +382,10 @@
      "id": "t1-q27",
      "q": "Cách bố trí không gian bên trong nhà ở có đặc điểm nào?",
      "options": [
-      "Có thể khác nhau tuỳ vùng miền và nhu cầu của mỗi gia đình",
-      "Giống hệt nhau ở mọi vùng miền",
-      "Mọi ngôi nhà chỉ có một phòng duy nhất",
-      "Bếp luôn phải đặt ở tầng cao nhất"
+      "Có thể khác nhau tuỳ vùng miền và nhu cầu mỗi gia đình",
+      "Giống hệt nhau ở mọi vùng miền vì đều theo một mẫu chung",
+      "Mỗi ngôi nhà có một phòng duy nhất dùng cho mọi việc",
+      "Bếp phải được đặt ở tầng cao nhất để thoát khói nhanh"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách sắp xếp các khu trong nhà có giống nhau ở mọi nơi không.\nDấu hiệu nhận biết: so sánh nhà ở quê, nhà phố, nhà sàn mà con đã học.\nCách nghĩ: nhà quê có bếp tách riêng, nhà sàn nấu ăn ngay trên sàn, căn hộ chung cư có bếp bên trong căn hộ. Các cách sắp xếp đó giống hay khác nhau?\nTự kiểm tra: nhà ở luôn có nhiều khu (ngủ, nấu ăn, vệ sinh...) – loại ý nói chỉ có một phòng."
@@ -394,10 +394,10 @@
      "id": "t1-q28",
      "q": "Tường nhà có vai trò chính nào?",
      "options": [
-      "Đỡ toàn bộ ngôi nhà từ dưới mặt đất",
-      "Làm lối đi lên các tầng",
-      "Cung cấp điện cho ngôi nhà",
-      "Bao quanh, che chắn và ngăn chia không gian trong nhà"
+      "Đỡ toàn bộ ngôi nhà, nằm sâu ở dưới mặt đất",
+      "Làm lối đi lên, đi xuống giữa các tầng trong nhà",
+      "Cung cấp điện và nước sạch cho cả ngôi nhà",
+      "Che chắn và ngăn chia không gian trong nhà"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Công dụng của các bức tường.\nDấu hiệu nhận biết: tường đứng thẳng, nằm xung quanh ngôi nhà và giữa các phòng.\nCách nghĩ: nếu nhà không có tường, các phòng sẽ ra sao? Gió, bụi và người lạ có vào được dễ dàng không?\nTự kiểm tra: phần đỡ cả ngôi nhà nằm sâu dưới đất là móng – loại ý đó."
@@ -406,10 +406,10 @@
      "id": "t1-q29",
      "q": "Bạn An nói: “Nhà chung cư chỉ có không gian riêng của từng gia đình, không có không gian chung.” Em nhận xét thế nào?",
      "options": [
-      "Đúng, vì mỗi gia đình đều có cửa khoá riêng",
-      "Sai, vì chung cư còn có không gian chung như khu để xe, khu sinh hoạt cộng đồng",
-      "Đúng, vì chung cư chỉ gồm các căn hộ",
-      "Sai, vì chung cư không có căn hộ riêng"
+      "Đúng, vì mỗi gia đình đều có cửa khoá riêng của mình",
+      "Sai, vì chung cư còn có khu để xe, khu sinh hoạt cộng đồng",
+      "Đúng, vì chung cư chỉ gồm các căn hộ riêng xếp chồng lên nhau",
+      "Sai, vì chung cư không có căn hộ riêng cho từng gia đình"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Câu nói của An đúng hay sai và vì sao.\nDấu hiệu nhận biết: nhớ lại: trong toà chung cư, ngoài các căn hộ còn có những chỗ nào nữa.\nCách nghĩ: khi về nhà ở chung cư, trước khi vào căn hộ, người ta đi qua sảnh, hành lang, thang máy... Những chỗ đó là của riêng ai?\nTự kiểm tra: mỗi gia đình ở chung cư đều có căn hộ của mình – loại ý nói chung cư không có căn hộ riêng."
@@ -418,10 +418,10 @@
      "id": "t1-q30",
      "q": "Cửa sổ trong ngôi nhà có tác dụng chính là:",
      "options": [
-      "Đỡ mái nhà",
+      "Đỡ sức nặng của mái nhà và các tầng",
       "Lấy ánh sáng và gió cho căn phòng",
-      "Làm móng nhà",
-      "Chứa nước sinh hoạt"
+      "Làm móng giữ cho ngôi nhà đứng vững",
+      "Chứa nước sinh hoạt cho cả gia đình"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cửa sổ giúp gì cho bên trong ngôi nhà.\nDấu hiệu nhận biết: khi mở cửa sổ vào buổi sớm, con thấy trong phòng thay đổi thế nào?\nCách nghĩ: một phòng đóng kín, không có cửa sổ thì sẽ tối tăm, ngột ngạt hay dễ chịu?\nTự kiểm tra: phần chịu lực nằm dưới đất không phải cửa sổ – loại ý làm móng."
@@ -499,9 +499,9 @@
      "id": "t2-q1",
      "q": "Vật liệu xây dựng ảnh hưởng đến những yếu tố nào của ngôi nhà?",
      "options": [
-      "Chỉ màu sắc của ngôi nhà",
-      "Số người sống trong gia đình",
-      "Số con vật nuôi trong nhà",
+      "Màu sơn của ngôi nhà, không ảnh hưởng đến điều gì khác",
+      "Số người và thói quen sinh hoạt của gia đình",
+      "Số lượng và các loại vật nuôi được nuôi trong nhà",
       "Tuổi thọ, chất lượng và tính thẩm mĩ của ngôi nhà"
      ],
      "answer": 3,
@@ -524,10 +524,10 @@
      "id": "t2-q3",
      "q": "Nhóm nào sau đây gồm toàn vật liệu nhân tạo?",
      "options": [
-      "Đất, đá, cát, sỏi",
-      "Tre, nứa, lá cọ",
+      "Đất, đá, cát, sỏi, gỗ, tre",
+      "Tre, nứa, lá cọ, rơm, gỗ xẻ",
       "Gạch nung, thép, kính, thạch cao",
-      "Gỗ, đá, gạch nung"
+      "Gỗ, đá, gạch nung, thép, kính"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm nhóm mà mọi thứ đều do con người sản xuất ra.\nDấu hiệu nhận biết: vật liệu nhân tạo phải qua chế biến, sản xuất (nung, nấu chảy, trộn...) mới có.\nCách nghĩ: với từng nhóm, con hỏi: có thứ nào lấy thẳng từ thiên nhiên không? Nếu có thì nhóm đó chưa phải toàn vật liệu nhân tạo.\nTự kiểm tra: tre, nứa, lá mọc sẵn trên cây – loại nhóm đó."
@@ -560,10 +560,10 @@
      "id": "t2-q6",
      "q": "Vì sao gạch nung được xếp vào nhóm vật liệu nhân tạo?",
      "options": [
-      "Vì gạch nung có sẵn trong lòng đất",
-      "Vì gạch nung lấy trực tiếp từ thân cây",
-      "Vì con người nhào đất sét, tạo hình rồi nung ở nhiệt độ cao để làm ra",
-      "Vì gạch nung nổi được trên mặt nước"
+      "Vì gạch nung có sẵn thành từng viên ở trong lòng đất",
+      "Vì gạch nung được lấy trực tiếp từ thân cây đã sống lâu năm",
+      "Vì con người phải nhào đất sét, tạo hình rồi nung mới có",
+      "Vì gạch nung rất nhẹ, có thể nổi được trên mặt nước"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do gạch nung không phải vật liệu tự nhiên.\nDấu hiệu nhận biết: nhớ lại thế nào là vật liệu nhân tạo – do đâu mà có.\nCách nghĩ: ngoài thiên nhiên có sẵn những viên gạch vuông vức không? Muốn có viên gạch, con người phải làm những việc gì?\nTự kiểm tra: gạch là vật nặng, chìm khi thả xuống nước – loại ý nói gạch nổi."
@@ -572,10 +572,10 @@
      "id": "t2-q7",
      "q": "Ngày xưa, nhà ở của người Việt chủ yếu được làm từ loại vật liệu nào?",
      "options": [
-      "Kính cường lực",
+      "Vật liệu trong suốt như kính cường lực",
       "Vật liệu tự nhiên như tre, gỗ, đất, lá",
-      "Thép và bê tông",
-      "Tấm thạch cao"
+      "Vật liệu chắc chắn như thép và bê tông",
+      "Vật liệu nhẹ như tấm thạch cao, tấm nhựa"
      ],
      "answer": 1,
      "recall": true,
@@ -635,10 +635,10 @@
      "id": "t2-q12",
      "q": "Bản thiết kế ngôi nhà giúp ích gì cho chủ nhà?",
      "options": [
-      "Giúp sơn tường nhanh khô hơn",
-      "Giúp hình dung ngôi nhà sau khi xây, dự tính vật liệu và kinh phí",
-      "Giúp mái nhà không bao giờ dột",
-      "Giúp đồ nội thất rẻ hơn"
+      "Giúp lớp sơn tường khô nhanh và bền màu hơn",
+      "Giúp hình dung ngôi nhà và dự tính vật liệu, kinh phí",
+      "Giúp mái nhà không bị dột trong suốt nhiều năm sử dụng",
+      "Giúp mua đồ nội thất được giảm giá ở các cửa hàng"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lợi ích của việc có bản vẽ trước khi xây.\nDấu hiệu nhận biết: bản thiết kế được làm xong trước khi thợ bắt đầu xây.\nCách nghĩ: nhìn vào bản vẽ, chủ nhà biết được những gì về ngôi nhà tương lai? Biết trước như vậy thì lợi gì khi đi mua gạch, xi măng?\nTự kiểm tra: tờ bản vẽ không làm sơn khô nhanh hơn – loại ý đó."
@@ -757,10 +757,10 @@
      "id": "t2-q22",
      "q": "Vì sao thi công thô tốt thì bước hoàn thiện sẽ dễ dàng và đỡ tốn kém?",
      "options": [
-      "Vì khi đó không cần sơn tường nữa",
-      "Vì khi đó có thể bỏ qua bước thiết kế",
-      "Vì khung nhà chắc chắn, phẳng, đúng kích thước nên không phải sửa đi sửa lại",
-      "Vì thợ hoàn thiện sẽ làm miễn phí"
+      "Vì khi đó tường nhà đã đẹp sẵn, không cần trát, sơn hay lát nền nữa",
+      "Vì khi đó có thể bỏ qua bước thiết kế và bước chuẩn bị",
+      "Vì khung nhà chắc, phẳng, đúng kích thước nên ít phải sửa lại",
+      "Vì khi đó thợ hoàn thiện sẽ làm miễn phí cho chủ nhà"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Mối liên hệ giữa bước thi công thô và bước hoàn thiện.\nDấu hiệu nhận biết: bước hoàn thiện làm trên nền móng, tường, mái của bước thi công thô.\nCách nghĩ: nếu tường xây bị nghiêng, nền bị lồi lõm thì khi sơn, lát gạch có đẹp không? Có phải đập ra làm lại, tốn thêm tiền không?\nTự kiểm tra: nhà xây xong vẫn cần sơn tường để đẹp – loại ý nói không cần sơn."
@@ -793,10 +793,10 @@
      "id": "t2-q25",
      "q": "Khi đi ngang qua một công trình đang xây dựng, em nên làm gì?",
      "options": [
-      "Đứng sát chân giàn giáo để xem thợ làm",
-      "Trèo lên giàn giáo để chơi",
+      "Đứng sát chân giàn giáo để nhìn các chú thợ làm việc cho rõ hơn",
+      "Trèo lên giàn giáo chơi khi các chú thợ đã nghỉ trưa, không còn làm việc",
       "Không vào khu vực thi công, đi tránh xa nơi có giàn giáo và biển báo",
-      "Vào nhặt gạch vụn, sắt vụn để chơi"
+      "Vào nhặt gạch vụn, sắt vụn về chơi nhưng đi thật nhanh qua chỗ có máy móc"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách giữ an toàn cho bản thân ở gần công trường.\nDấu hiệu nhận biết: ở công trường có vật nặng trên cao, máy móc, sắt thép nhọn.\nCách nghĩ: nếu có viên gạch hoặc thanh sắt rơi từ trên cao xuống thì người đứng ở đâu sẽ gặp nguy hiểm?\nTự kiểm tra: trèo lên giàn giáo có thể bị ngã – loại ý đó."
@@ -817,10 +817,10 @@
      "id": "t2-q27",
      "q": "Một gia đình muốn xây nhà nhưng bỏ qua bước thiết kế. Điều gì dễ xảy ra?",
      "options": [
-      "Nhà chắc chắn hơn bình thường",
-      "Chắc chắn tiết kiệm được nhiều tiền",
-      "Không ảnh hưởng gì đến ngôi nhà",
-      "Nhà có thể không chắc chắn, dễ phát sinh chi phí vì không dự tính trước"
+      "Nhà chắc chắn hơn vì thợ được tự do xây theo ý mình",
+      "Gia đình tiết kiệm được nhiều tiền mà nhà vẫn bền đẹp",
+      "Ngôi nhà không bị ảnh hưởng gì vì thợ nào cũng biết xây",
+      "Nhà có thể không chắc chắn, dễ phát sinh thêm chi phí"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Hậu quả khi không có bản thiết kế.\nDấu hiệu nhận biết: nhớ lại: bước thiết kế giúp chủ nhà biết trước những gì về ngôi nhà, về vật liệu và tiền bạc.\nCách nghĩ: nếu không biết trước những điều đó thì khi xây, ngôi nhà và túi tiền của gia đình có thể gặp chuyện gì?\nTự kiểm tra: mỗi bước xây nhà đều có vai trò riêng, nên bỏ đi một bước thì không thể “không ảnh hưởng gì” – loại ý đó."
@@ -829,10 +829,10 @@
      "id": "t2-q28",
      "q": "Kính thường được dùng ở bộ phận nào của ngôi nhà?",
      "options": [
-      "Móng nhà",
+      "Móng nhà để đỡ toàn bộ ngôi nhà",
       "Cửa sổ, vách ngăn để lấy ánh sáng",
-      "Cột chịu lực chính",
-      "Mái lợp lá"
+      "Cột chịu lực chính của các tầng",
+      "Mái lợp lá của những ngôi nhà ở quê"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Công dụng phù hợp với tính chất của kính.\nDấu hiệu nhận biết: kính trong suốt, nhìn xuyên qua được nhưng dễ vỡ khi bị đè nặng.\nCách nghĩ: bộ phận nào cần nhìn xuyên qua được mà không phải chịu sức nặng của cả ngôi nhà?\nTự kiểm tra: móng nằm dưới đất, chịu cả ngôi nhà – kính dễ vỡ không làm được, loại ý đó."
@@ -853,10 +853,10 @@
      "id": "t2-q30",
      "q": "Thép trong công trình xây dựng chủ yếu được dùng để:",
      "options": [
-      "Làm kính cửa sổ",
-      "Làm trần trang trí nhẹ",
-      "Lợp mái lá",
-      "Làm khung, làm cốt cho bê tông giúp công trình chắc chắn"
+      "Làm kính trong suốt cho cửa sổ",
+      "Làm trần trang trí nhẹ, dễ uốn",
+      "Làm mái lá cho nhà ở nông thôn",
+      "Làm khung, làm cốt cho bê tông"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Công dụng chính của thép khi xây nhà.\nDấu hiệu nhận biết: thép rất cứng, chịu lực tốt, khó gãy.\nCách nghĩ: vật liệu cứng và chịu lực tốt nên đặt ở những phần nào phải đỡ sức nặng của ngôi nhà?\nTự kiểm tra: thép không trong suốt nên không làm kính – loại ý đó."
@@ -932,10 +932,10 @@
      "id": "t3-q1",
      "q": "Ngôi nhà thông minh là ngôi nhà:",
      "options": [
-      "Có nhiều tầng và nhiều phòng",
+      "Có nhiều tầng, nhiều phòng, phòng nào cũng rộng rãi và được bày trí theo phong cách mới",
       "Được lắp đặt hệ thống điều khiển tự động hoặc bán tự động cho các thiết bị trong gia đình",
-      "Được xây bằng vật liệu đắt tiền",
-      "Được làm hoàn toàn bằng kính"
+      "Được xây bằng những vật liệu đắt tiền, nhập từ nước ngoài, có tuổi thọ cao hơn nhà thường",
+      "Được làm hoàn toàn bằng kính để người ở trong nhà nhìn thấy mọi phía xung quanh"
      ],
      "answer": 1,
      "recall": true,
@@ -993,10 +993,10 @@
      "id": "t3-q6",
      "q": "Tủ lạnh, máy giặt, nồi cơm điện được điều khiển bằng điện thoại thuộc hệ thống nào?",
      "options": [
-      "Hệ thống chiếu sáng",
+      "Hệ thống điều khiển ánh sáng, đèn điện trong nhà",
       "Hệ thống điều khiển các thiết bị gia dụng",
-      "Hệ thống giải trí",
-      "Hệ thống an ninh, an toàn"
+      "Hệ thống giải trí của cả gia đình",
+      "Hệ thống an ninh, an toàn của ngôi nhà"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Xếp các đồ dùng này vào đúng hệ thống.\nDấu hiệu nhận biết: tủ lạnh, máy giặt, nồi cơm điện là đồ dùng phục vụ việc nhà hằng ngày.\nCách nghĩ: những đồ dùng dùng trong nấu nướng, giặt giũ, cất giữ thức ăn được gọi chung là đồ gì?\nTự kiểm tra: các đồ dùng này không dùng để chiếu sáng – loại ý đó."
@@ -1066,10 +1066,10 @@
      "id": "t3-q12",
      "q": "Ngôi nhà thông minh có thể cảnh báo chủ nhà bằng những hình thức nào?",
      "options": [
-      "Thư tay gửi qua bưu điện",
-      "Đèn báo, chuông báo, tin nhắn tự động, cuộc gọi tự động",
-      "Hàng xóm sang gõ cửa báo tin",
-      "Treo biển thông báo ở cổng"
+      "Thư tay do chủ nhà nhận được qua đường bưu điện",
+      "Đèn báo, chuông báo, tin nhắn tự động",
+      "Hàng xóm sang gõ cửa hoặc gọi to để báo tin",
+      "Biển thông báo viết tay được treo ở ngoài cổng"
      ],
      "answer": 1,
      "recall": true,
@@ -1079,10 +1079,10 @@
      "id": "t3-q13",
      "q": "Thiết bị nào sau đây là thiết bị của ngôi nhà thông minh?",
      "options": [
-      "Công tắc đèn bấm tay thông thường",
-      "Quạt nan cầm tay",
-      "Đèn dầu",
-      "Đèn tự bật khi có người đi qua nhờ cảm biến chuyển động"
+      "Đèn trần bật bằng công tắc bấm tay trên tường",
+      "Quạt nan cầm tay dùng khi trời nóng hoặc mất điện",
+      "Đèn dầu thắp sáng khi trong nhà bị mất điện",
+      "Đèn tự bật nhờ cảm biến chuyển động"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Chọn thiết bị của ngôi nhà thông minh.\nDấu hiệu nhận biết: thiết bị của nhà thông minh có thể tự hoạt động hoặc được điều khiển từ xa.\nCách nghĩ: với mỗi thiết bị, con hỏi: muốn nó hoạt động, người có phải dùng tay không?\nTự kiểm tra: quạt nan phải dùng tay phe phẩy – loại ý đó."
@@ -1103,10 +1103,10 @@
      "id": "t3-q15",
      "q": "Ngôi nhà có cửa kính lớn đón ánh sáng tự nhiên và lắp tấm pin mặt trời trên mái thể hiện đặc điểm nào?",
      "options": [
-      "An ninh, an toàn",
-      "Hệ thống giải trí hiện đại",
+      "Bảo đảm an ninh, an toàn, chống trộm cho ngôi nhà",
+      "Có hệ thống giải trí hiện đại cho cả gia đình",
       "Tiết kiệm năng lượng, thân thiện với môi trường",
-      "Kiến trúc nhà sàn truyền thống"
+      "Giữ được kiến trúc nhà sàn truyền thống"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lợi ích của việc tận dụng ánh sáng và nắng.\nDấu hiệu nhận biết: ánh sáng ban ngày và nắng là nguồn có sẵn, không mất tiền.\nCách nghĩ: khi tận dụng ánh sáng ban ngày và nắng, gia đình phải dùng điện từ lưới điện nhiều hơn hay ít hơn?\nTự kiểm tra: cửa kính, pin mặt trời không dùng để chống trộm – loại ý an ninh, an toàn."
@@ -1115,10 +1115,10 @@
      "id": "t3-q16",
      "q": "Thế nào là sử dụng năng lượng tiết kiệm, hiệu quả?",
      "options": [
-      "Không bao giờ dùng điện",
-      "Chỉ dùng điện vào ban đêm",
-      "Dùng thật nhiều cho thoải mái",
-      "Dùng đúng lúc, đúng chỗ, dùng ít năng lượng mà vẫn bảo đảm nhu cầu"
+      "Không dùng bất kì thiết bị điện nào trong nhà để khỏi tốn năng lượng",
+      "Dồn mọi việc cần dùng điện vào ban đêm, ban ngày tắt hết",
+      "Dùng thật nhiều thiết bị cùng lúc cho thoải mái, tiện lợi",
+      "Dùng đúng lúc, đúng chỗ, ít tốn năng lượng mà vẫn đủ nhu cầu"
      ],
      "answer": 3,
      "recall": true,
@@ -1128,10 +1128,10 @@
      "id": "t3-q17",
      "q": "Sử dụng năng lượng tiết kiệm, hiệu quả mang lại lợi ích gì?",
      "options": [
-      "Làm đồ dùng nhanh hỏng hơn",
-      "Tiết kiệm chi phí cho gia đình và góp phần bảo vệ môi trường",
-      "Làm tăng tiền điện hằng tháng",
-      "Làm ngôi nhà tối tăm, ngột ngạt"
+      "Làm đồ dùng điện nhanh hỏng hơn và phải thay mới nhiều",
+      "Giảm chi phí và góp phần bảo vệ môi trường",
+      "Làm tăng tiền điện hằng tháng mà gia đình phải chi trả",
+      "Làm ngôi nhà tối tăm, ngột ngạt và khó sinh hoạt hơn"
      ],
      "answer": 1,
      "recall": true,
@@ -1165,10 +1165,10 @@
      "id": "t3-q20",
      "q": "Cách nào sau đây giúp tiết kiệm chất đốt (gas) khi nấu ăn?",
      "options": [
-      "Sơ chế xong thực phẩm rồi mới bật bếp, chỉnh lửa vừa với đáy nồi",
-      "Bật bếp trước rồi mới đi rửa rau, thái thịt",
-      "Để lửa thật to tràn ra ngoài đáy nồi",
-      "Đun nước mà không đậy nắp nồi"
+      "Sơ chế xong thực phẩm rồi mới bật bếp, chỉnh lửa vừa đáy nồi",
+      "Bật bếp trước rồi mới đi rửa rau, thái thịt cho nồi kịp nóng",
+      "Để lửa thật to, tràn ra ngoài đáy nồi cho thức ăn mau chín",
+      "Đun nước không đậy nắp nồi để dễ nhìn thấy lúc nước sôi"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Thói quen dùng bếp gas không lãng phí.\nDấu hiệu nhận biết: gas chỉ có ích khi ngọn lửa đang thật sự đun nóng nồi thức ăn.\nCách nghĩ: với mỗi cách, con hỏi: lúc đó gas cháy ra có làm nóng nồi thức ăn không, hay bị phí đi?\nTự kiểm tra: đun không đậy nắp thì hơi nóng thoát ra ngoài, lâu sôi hơn – loại ý đó."
@@ -1189,10 +1189,10 @@
      "id": "t3-q22",
      "q": "Nguồn năng lượng nào sau đây thân thiện với môi trường?",
      "options": [
-      "Than đá",
-      "Năng lượng mặt trời và năng lượng gió",
-      "Dầu mỏ",
-      "Củi chặt từ rừng"
+      "Than đá khai thác từ mỏ",
+      "Năng lượng mặt trời và gió",
+      "Dầu mỏ khai thác ngoài biển",
+      "Củi chặt từ rừng tự nhiên"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Chọn nguồn năng lượng ít gây hại cho môi trường.\nDấu hiệu nhận biết: năng lượng thân thiện với môi trường không tạo ra khói bụi và không bị cạn kiệt.\nCách nghĩ: nguồn nào khi dùng phải đốt cháy, sinh ra khói? Nguồn nào có sẵn mỗi ngày mà không cần đốt?\nTự kiểm tra: chặt củi từ rừng làm mất rừng – loại ý đó."
@@ -1201,10 +1201,10 @@
      "id": "t3-q23",
      "q": "Biện pháp thiết kế nhà nào sau đây giúp tiết kiệm năng lượng?",
      "options": [
-      "Nhà đóng kín, không có cửa sổ",
-      "Sơn tường trong nhà màu tối để giảm ánh sáng",
-      "Xây tường thật mỏng, không cách nhiệt",
-      "Nhà thông thoáng, nhiều cửa sổ để tận dụng ánh sáng và gió tự nhiên"
+      "Đóng kín nhà, không làm cửa sổ để tránh bụi và tiếng ồn",
+      "Sơn tường trong nhà màu tối để giảm bớt ánh sáng chói",
+      "Xây tường thật mỏng, không cách nhiệt để đỡ tốn vật liệu",
+      "Làm nhiều cửa sổ để tận dụng ánh sáng và gió tự nhiên"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách làm nhà giúp đỡ phải dùng đèn, quạt.\nDấu hiệu nhận biết: ban ngày, bầu trời bên ngoài cho ta những thứ miễn phí giúp nhà sáng và mát.\nCách nghĩ: ngôi nhà phải được thiết kế thế nào thì mới đón được những thứ miễn phí đó vào bên trong, để ban ngày ít phải bật đèn, bật quạt?\nTự kiểm tra: nhà đóng kín thì tối và nóng, phải bật đèn, quạt nhiều – loại ý đó."
@@ -1213,10 +1213,10 @@
      "id": "t3-q24",
      "q": "Vì sao dùng vật liệu cách nhiệt tốt khi làm nhà giúp tiết kiệm năng lượng?",
      "options": [
-      "Vì vật liệu cách nhiệt làm nhà đẹp hơn",
-      "Vì vật liệu cách nhiệt làm tường nặng hơn",
-      "Vì nhà mát hơn về mùa hè, ấm hơn về mùa đông nên ít phải dùng điều hoà, máy sưởi",
-      "Vì vật liệu cách nhiệt giúp nhà nổi trên mặt nước"
+      "Vì vật liệu cách nhiệt làm tường đẹp hơn, đỡ phải sơn lại",
+      "Vì vật liệu cách nhiệt làm tường nặng hơn, đứng vững hơn",
+      "Vì nhà mát về hè, ấm về đông nên ít dùng điều hoà",
+      "Vì vật liệu cách nhiệt giúp nhà nổi được trên mặt nước"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Mối liên hệ giữa vật liệu cách nhiệt và việc dùng điện.\nDấu hiệu nhận biết: “cách nhiệt” là ngăn hơi nóng hay hơi lạnh đi qua tường, mái.\nCách nghĩ: nếu hơi nóng, hơi lạnh bên ngoài khó lọt vào trong nhà thì các thiết bị làm mát, sưởi ấm phải chạy nhiều hay ít?\nTự kiểm tra: vật liệu không giúp nhà nổi trên nước – loại ý đó."
@@ -1237,10 +1237,10 @@
      "id": "t3-q26",
      "q": "Bạn Lan bật điều hoà ở 18 °C và để mở cửa sổ cho thoáng. Em nhận xét thế nào?",
      "options": [
-      "Hợp lí vì phòng sẽ mát nhanh hơn",
-      "Tiết kiệm điện vì có gió tự nhiên",
-      "Không ảnh hưởng gì đến lượng điện dùng",
-      "Lãng phí điện; nên đóng cửa và để nhiệt độ vừa phải khoảng 26 – 28 °C"
+      "Hợp lí; để nhiệt độ thấp và mở cửa thì phòng sẽ mát nhanh hơn",
+      "Tiết kiệm điện; mở cửa sổ giúp điều hoà có thêm gió tự nhiên",
+      "Không ảnh hưởng gì; điều hoà ở mức nào cũng tốn điện như nhau",
+      "Lãng phí điện; nên đóng cửa và để nhiệt độ khoảng 26 – 28 °C"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách dùng điều hoà của Lan đúng hay chưa đúng.\nDấu hiệu nhận biết: khi cửa mở, hơi lạnh của điều hoà đi đâu? Hơi nóng bên ngoài có tràn vào không?\nCách nghĩ: nếu hơi lạnh liên tục thoát ra ngoài, điều hoà phải chạy mạnh hơn hay nhẹ hơn? Để nhiệt độ quá thấp thì sao?\nTự kiểm tra: đọc lại ý con chọn: nó có nêu được cách sửa để đỡ tốn điện không?"
@@ -1249,10 +1249,10 @@
      "id": "t3-q27",
      "q": "Cách sử dụng tủ lạnh nào sau đây giúp tiết kiệm điện?",
      "options": [
-      "Mở cửa tủ thường xuyên để kiểm tra",
-      "Không mở tủ quá lâu, không cho thức ăn còn nóng vào tủ",
-      "Cho nồi canh vừa nấu xong vào tủ ngay",
-      "Đặt tủ lạnh sát cạnh bếp nấu"
+      "Mở cửa tủ thường xuyên để kiểm tra thức ăn",
+      "Không mở tủ quá lâu, không cất thức ăn còn nóng",
+      "Cho nồi canh vừa nấu xong còn nóng vào tủ ngay",
+      "Đặt tủ lạnh sát cạnh bếp nấu cho tiện lấy đồ"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Thói quen dùng tủ lạnh ít tốn điện.\nDấu hiệu nhận biết: tủ lạnh phải chạy mạnh hơn khi bên trong bị nóng lên.\nCách nghĩ: những việc nào làm hơi nóng lọt vào trong tủ hoặc làm tủ bị nóng thêm?\nTự kiểm tra: bếp nấu toả nhiệt rất nóng – loại ý đặt tủ sát bếp."
@@ -1261,10 +1261,10 @@
      "id": "t3-q28",
      "q": "Gia đình Nam lắp bình nước nóng năng lượng mặt trời thay cho bình nóng lạnh dùng điện. Đây là biện pháp tiết kiệm năng lượng nào?",
      "options": [
-      "Sử dụng vật liệu cách nhiệt",
-      "Sử dụng năng lượng thân thiện với môi trường",
-      "Thiết kế nhà thông thoáng",
-      "Chọn đồ dùng có màu sáng"
+      "Dùng vật liệu cách nhiệt để xây nhà",
+      "Dùng năng lượng thân thiện với môi trường",
+      "Thiết kế nhà có nhiều cửa sổ, thông thoáng",
+      "Chọn đồ dùng có màu sáng để ít hút nhiệt"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Xếp việc làm của gia đình Nam vào đúng biện pháp.\nDấu hiệu nhận biết: bình nước này đun nước bằng nắng chứ không bằng điện.\nCách nghĩ: nguồn năng lượng mà bình dùng đến từ đâu? Nguồn đó có gây khói bụi, có bị cạn kiệt không?\nTự kiểm tra: màu sắc của bình không liên quan đến việc tiết kiệm – loại ý đó."
@@ -1273,10 +1273,10 @@
      "id": "t3-q29",
      "q": "Trong ngôi nhà thông minh, người dùng có thể điều khiển thiết bị từ xa thông qua:",
      "options": [
-      "Công tắc cơ gắn trên tường",
-      "Sợi dây kéo bằng tay",
-      "Chìa khoá cơ thông thường",
-      "Ứng dụng trên điện thoại thông minh có kết nối mạng"
+      "Công tắc cơ được gắn cố định trên tường",
+      "Sợi dây kéo bằng tay nối với thiết bị",
+      "Chìa khoá cơ loại thông thường của ngôi nhà",
+      "Ứng dụng trên điện thoại có kết nối mạng"
      ],
      "answer": 3,
      "recall": true,
@@ -1404,10 +1404,10 @@
      "id": "t4-q3",
      "q": "Chất đạm (protein) có vai trò chính nào?",
      "options": [
-      "Tham gia xây dựng, cấu tạo cơ thể, giúp cơ thể phát triển tốt",
-      "Hỗ trợ hệ tiêu hoá, chống táo bón",
-      "Tạo lớp mỡ dưới da để giữ ấm",
-      "Chỉ giúp món ăn ngon hơn"
+      "Xây dựng, cấu tạo cơ thể, giúp cơ thể phát triển tốt",
+      "Hỗ trợ hệ tiêu hoá, làm mềm chất thải, chống táo bón",
+      "Tạo lớp mỡ dưới da để giữ ấm và bảo vệ cơ thể",
+      "Làm món ăn thơm ngon hơn, kích thích vị giác khi ăn"
      ],
      "answer": 0,
      "recall": true,
@@ -1417,10 +1417,10 @@
      "id": "t4-q4",
      "q": "Chất béo có vai trò nào sau đây?",
      "options": [
-      "Hỗ trợ hệ tiêu hoá, chống táo bón",
-      "Giúp phát triển xương, tạo hồng cầu",
-      "Cung cấp năng lượng, tạo lớp mỡ dưới da bảo vệ cơ thể, giúp chuyển hoá một số vitamin",
-      "Tăng sức đề kháng, chống bệnh tật"
+      "Hỗ trợ hệ tiêu hoá hoạt động tốt, làm mềm chất thải, chống táo bón",
+      "Giúp phát triển xương, hoạt động của cơ bắp và cấu tạo hồng cầu",
+      "Cung cấp năng lượng, tạo lớp mỡ dưới da, giúp chuyển hoá một số vitamin",
+      "Tăng sức đề kháng, giúp cơ thể chống lại một số bệnh tật"
      ],
      "answer": 2,
      "recall": true,
@@ -1430,10 +1430,10 @@
      "id": "t4-q5",
      "q": "Vitamin có vai trò chính nào đối với cơ thể?",
      "options": [
-      "Là nguồn năng lượng chủ yếu",
-      "Tăng sức đề kháng, giúp cơ thể chuyển hoá các chất để khoẻ mạnh",
-      "Tạo lớp mỡ dưới da",
-      "Hỗ trợ tiêu hoá, chống táo bón"
+      "Là nguồn năng lượng chủ yếu cho mọi hoạt động",
+      "Tăng sức đề kháng, giúp cơ thể chuyển hoá các chất",
+      "Tạo lớp mỡ dưới da để giữ ấm và bảo vệ cơ thể",
+      "Hỗ trợ hệ tiêu hoá, làm mềm chất thải, chống táo bón"
      ],
      "answer": 1,
      "recall": true,
@@ -1443,9 +1443,9 @@
      "id": "t4-q6",
      "q": "Chất khoáng có vai trò nào sau đây?",
      "options": [
-      "Cung cấp năng lượng chủ yếu",
-      "Tạo lớp mỡ dưới da bảo vệ cơ thể",
-      "Hỗ trợ tiêu hoá, chống táo bón",
+      "Cung cấp năng lượng chủ yếu cho mọi hoạt động của cơ thể",
+      "Tạo lớp mỡ dưới da để giữ ấm, bảo vệ các cơ quan",
+      "Hỗ trợ hệ tiêu hoá, làm mềm chất thải, chống táo bón",
       "Giúp phát triển xương, hoạt động cơ bắp, cấu tạo hồng cầu"
      ],
      "answer": 3,
@@ -1456,10 +1456,10 @@
      "id": "t4-q7",
      "q": "Nhóm thực phẩm nào sau đây giàu chất tinh bột?",
      "options": [
-      "Thịt nạc, tôm",
-      "Dầu ăn, bơ",
+      "Thịt nạc, tôm, cá thu",
+      "Dầu ăn, bơ, mỡ lợn",
       "Gạo, bánh mì, khoai lang",
-      "Trứng, đậu phụ"
+      "Trứng, đậu phụ, thịt gà"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm nhóm thực phẩm có nhiều tinh bột.\nDấu hiệu nhận biết: tinh bột thường có trong các món ăn chính, ăn no lâu, làm từ hạt hoặc củ.\nCách nghĩ: trong mỗi bữa cơm, món nào là món chính giúp con no bụng? Món đó làm từ hạt hay củ gì?\nTự kiểm tra: dầu ăn, bơ là chất béo – loại ý đó."
@@ -1492,8 +1492,8 @@
      "id": "t4-q10",
      "q": "Thực phẩm có nguồn gốc thực vật nào sau đây giàu chất đạm?",
      "options": [
-      "Gạo, ngô, khoai",
-      "Các loại đậu, hạt như đậu nành, lạc, vừng",
+      "Gạo, ngô, khoai lang",
+      "Đậu nành, lạc, vừng",
       "Rau muống, bắp cải",
       "Đường mía, mật ong"
      ],
@@ -1504,10 +1504,10 @@
      "id": "t4-q11",
      "q": "Trẻ em ăn thiếu chất đạm trong thời gian dài sẽ dễ bị:",
      "options": [
-      "Béo phì",
+      "Béo phì, khó thở khi vận động",
       "Chậm lớn, gầy yếu, dễ mắc bệnh",
-      "Thừa năng lượng",
-      "Răng chắc khoẻ hơn"
+      "Thừa năng lượng, tăng cân nhanh",
+      "Răng và xương chắc khoẻ hơn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Hậu quả khi thiếu chất đạm.\nDấu hiệu nhận biết: chất đạm giúp xây dựng cơ thể, giúp trẻ lớn lên.\nCách nghĩ: nếu thiếu “vật liệu” để xây cơ thể thì việc lớn lên và sức khoẻ của trẻ sẽ ra sao?\nTự kiểm tra: thiếu chất thì không thể gây béo phì – loại ý đó."
@@ -1529,9 +1529,9 @@
      "q": "Bạn Hà ăn rất ít rau và thường bị táo bón. Hà nên ăn thêm:",
      "options": [
       "Rau xanh, trái cây giàu chất xơ",
-      "Thịt mỡ, đồ chiên rán",
-      "Bánh kẹo ngọt",
-      "Nước ngọt có ga"
+      "Thịt mỡ, đồ chiên rán nhiều dầu",
+      "Bánh kẹo ngọt có nhiều đường",
+      "Nước ngọt có ga uống kèm đá"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hà cần bổ sung loại thực phẩm nào để hết táo bón.\nDấu hiệu nhận biết: táo bón liên quan đến hệ tiêu hoá; Hà ăn rất ít một loại thực phẩm.\nCách nghĩ: chất nào hỗ trợ hệ tiêu hoá? Chất đó có nhiều trong những thực phẩm mà Hà đang ăn ít không?\nTự kiểm tra: bánh kẹo ngọt nhiều đường, không giúp tiêu hoá – loại ý đó."
@@ -1552,10 +1552,10 @@
      "id": "t4-q15",
      "q": "Bữa ăn hợp lí là bữa ăn:",
      "options": [
-      "Chỉ có thịt, cá thật nhiều",
-      "Càng nhiều món càng tốt, ăn thật no",
-      "Chỉ có rau xanh và trái cây",
-      "Có đủ các nhóm thực phẩm, theo tỉ lệ thích hợp, đủ năng lượng và chất dinh dưỡng"
+      "Có thật nhiều thịt, cá trong mọi bữa, bớt cơm và rau xanh",
+      "Có càng nhiều món càng tốt, mỗi thành viên đều phải ăn thật no",
+      "Có rau xanh và trái cây là chính, bỏ hẳn thịt, cá và cơm",
+      "Có đủ các nhóm thực phẩm theo tỉ lệ thích hợp, đủ chất dinh dưỡng"
      ],
      "answer": 3,
      "recall": true,
@@ -1616,10 +1616,10 @@
      "id": "t4-q20",
      "q": "Vì sao không nên bỏ bữa sáng?",
      "options": [
-      "Vì bỏ bữa sáng giúp giảm cân lành mạnh",
-      "Vì bữa sáng không ảnh hưởng gì đến sức khoẻ",
-      "Vì cơ thể sẽ thiếu năng lượng cho buổi sáng, dễ mệt và khó tập trung học tập",
-      "Vì bỏ bữa sáng giúp học tốt hơn"
+      "Vì ăn sáng giúp ta có thể bỏ hẳn bữa trưa mà không mệt",
+      "Vì bữa sáng là bữa duy nhất cung cấp chất dinh dưỡng",
+      "Vì cơ thể sẽ thiếu năng lượng, khó tập trung",
+      "Vì bỏ bữa sáng làm ta thừa năng lượng, khó ngồi yên học"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tác hại của việc nhịn ăn sáng.\nDấu hiệu nhận biết: từ bữa tối hôm trước đến sáng hôm sau, cơ thể đã nhịn đói rất lâu.\nCách nghĩ: nếu không nạp thêm thức ăn vào buổi sáng, con lấy sức đâu để học bài, chạy nhảy đến trưa?\nTự kiểm tra: đọc lại ý con chọn: nó có giải thích được bỏ bữa thì cơ thể bị thiếu thứ gì không?"
@@ -1628,10 +1628,10 @@
      "id": "t4-q21",
      "q": "Cách ăn uống nào sau đây là đúng cách?",
      "options": [
-      "Vừa ăn vừa xem điện thoại, ăn thật nhanh",
-      "Nhai kĩ, cảm nhận hương vị món ăn, ăn trong không khí vui vẻ",
-      "Vừa ăn vừa chạy nhảy, nô đùa",
-      "Ăn khi đang buồn bực, cãi nhau"
+      "Vừa ăn vừa xem điện thoại, ăn thật nhanh cho xong bữa",
+      "Nhai kĩ, cảm nhận hương vị món ăn, giữ không khí vui vẻ",
+      "Vừa ăn vừa chạy nhảy, nô đùa để tiêu hoá nhanh hơn",
+      "Ăn cả khi đang buồn bực, cãi nhau để quên chuyện không vui"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Chọn thói quen ăn uống tốt cho tiêu hoá.\nDấu hiệu nhận biết: thức ăn được nghiền nhỏ trong miệng thì dạ dày đỡ vất vả hơn.\nCách nghĩ: ăn chậm hay ăn vội thì tốt hơn cho dạ dày? Tâm trạng khi ăn nên thế nào?\nTự kiểm tra: chạy nhảy khi ăn dễ bị sặc, nghẹn – loại ý đó."
@@ -1652,10 +1652,10 @@
      "id": "t4-q23",
      "q": "Thói quen nào sau đây giúp đảm bảo an toàn vệ sinh thực phẩm khi ăn uống?",
      "options": [
-      "Ăn đồ ăn đường phố không rõ nguồn gốc",
-      "Để thức ăn thừa qua đêm không đậy",
+      "Ăn đồ ăn đường phố không rõ nguồn gốc, miễn là còn nóng",
+      "Để thức ăn thừa qua đêm trên bàn, không đậy rồi hôm sau ăn tiếp",
       "Lựa chọn, bảo quản và chế biến thực phẩm cẩn thận, đúng cách",
-      "Ăn rau sống chưa rửa sạch"
+      "Ăn rau sống chưa rửa sạch để giữ được nhiều vitamin hơn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Thói quen giúp thức ăn sạch, không gây bệnh.\nDấu hiệu nhận biết: thực phẩm bẩn, ôi thiu có thể gây đau bụng, ngộ độc.\nCách nghĩ: từ lúc mua thực phẩm đến lúc ăn, những khâu nào cần chú ý để thức ăn luôn sạch?\nTự kiểm tra: rau chưa rửa có thể còn đất cát, vi khuẩn – loại ý đó."
@@ -1688,10 +1688,10 @@
      "id": "t4-q26",
      "q": "Theo tháp dinh dưỡng, nhóm thực phẩm cần ăn nhiều nhất (ở đáy tháp) là:",
      "options": [
-      "Đường, bánh kẹo",
+      "Đường, bánh kẹo, nước ngọt có ga",
       "Ngũ cốc, thực phẩm giàu tinh bột",
-      "Muối ăn",
-      "Dầu, mỡ"
+      "Muối ăn và các gia vị có vị mặn",
+      "Dầu, mỡ, bơ và các món chiên rán"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nhóm thực phẩm cần ăn nhiều nhất.\nDấu hiệu nhận biết: đáy tháp rộng nhất – đó là nhóm cần nhiều nhất để có năng lượng hằng ngày.\nCách nghĩ: trong mỗi bữa cơm, món gì con ăn nhiều nhất, ăn đến hai, ba bát?\nTự kiểm tra: muối chỉ cần rất ít – loại ý đó."
@@ -1700,10 +1700,10 @@
      "id": "t4-q27",
      "q": "Bạn Tuấn bị thừa cân, rất thích ăn gà rán và uống trà sữa. Lời khuyên nào phù hợp với Tuấn?",
      "options": [
-      "Ăn thêm nhiều gà rán cho đủ chất",
-      "Giảm đồ chiên rán, đồ ngọt; ăn thêm rau xanh và tăng cường vận động",
-      "Bỏ hẳn các bữa cơm trong ngày",
-      "Uống trà sữa thay cho nước lọc"
+      "Ăn thêm nhiều gà rán cho đủ chất đạm; hạn chế ăn rau xanh",
+      "Giảm đồ chiên rán, đồ ngọt; ăn thêm rau và tăng vận động",
+      "Bỏ hẳn các bữa cơm trong ngày; chỉ uống nước cho mau gầy",
+      "Uống trà sữa thay cho nước lọc; giảm bớt việc chạy nhảy"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách ăn uống giúp Tuấn khoẻ mạnh, giảm cân hợp lí.\nDấu hiệu nhận biết: gà rán nhiều chất béo; trà sữa nhiều đường – cả hai đều nhiều năng lượng.\nCách nghĩ: Tuấn cần nạp vào ít năng lượng thừa hơn và tiêu hao năng lượng nhiều hơn. Cách nào làm được cả hai điều đó mà vẫn đủ chất?\nTự kiểm tra: bỏ bữa làm cơ thể thiếu chất, mệt mỏi – loại ý đó."
@@ -1724,10 +1724,10 @@
      "id": "t4-q29",
      "q": "Vì sao cần ăn nhiều loại thực phẩm khác nhau trong bữa ăn?",
      "options": [
-      "Vì mỗi loại thực phẩm chỉ có một số chất, không loại nào có đủ mọi chất cơ thể cần",
-      "Vì ăn nhiều món thì bữa ăn đắt tiền hơn",
-      "Vì ăn một món thì nhanh no",
-      "Vì như vậy sẽ phải rửa nhiều bát hơn"
+      "Vì không loại nào có đủ mọi chất cơ thể cần",
+      "Vì ăn nhiều món thì bữa ăn đắt tiền và sang trọng hơn",
+      "Vì ăn một món thì nhanh no, không ăn được nhiều cơm",
+      "Vì mỗi loại thực phẩm đều có đủ mọi chất như nhau"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do bữa ăn cần đa dạng thực phẩm.\nDấu hiệu nhận biết: cơm cho nhiều tinh bột, thịt cho nhiều đạm, rau cho nhiều vitamin, chất xơ.\nCách nghĩ: nếu chỉ ăn cơm trắng thì cơ thể có đủ chất đạm, vitamin không? Muốn đủ chất thì phải làm sao?\nTự kiểm tra: giá tiền bữa ăn không phải là lí do về dinh dưỡng – loại ý đó."
@@ -1823,10 +1823,10 @@
      "id": "t5-q1",
      "q": "Bảo quản thực phẩm là:",
      "options": [
-      "Xử lí thực phẩm để kéo dài thời gian sử dụng mà vẫn đảm bảo chất lượng, chất dinh dưỡng",
-      "Làm chín thực phẩm để tạo ra món ăn",
-      "Trang trí món ăn cho đẹp mắt",
-      "Đi chợ mua thực phẩm tươi"
+      "Xử lí thực phẩm để kéo dài thời gian sử dụng mà vẫn đảm bảo chất lượng",
+      "Xử lí thực phẩm bằng nhiệt để làm chín và tạo ra các món ăn ngon miệng",
+      "Trang trí món ăn cho đẹp mắt trước khi bày lên bàn mời mọi người",
+      "Lựa chọn và đi chợ mua thực phẩm tươi cho bữa ăn của gia đình"
      ],
      "answer": 0,
      "recall": true,
@@ -1836,10 +1836,10 @@
      "id": "t5-q2",
      "q": "Chế biến thực phẩm là:",
      "options": [
-      "Xử lí thực phẩm để tạo ra món ăn đủ chất dinh dưỡng, đa dạng, hấp dẫn",
+      "Xử lí thực phẩm để tạo ra món ăn đủ dinh dưỡng, hấp dẫn",
       "Xử lí thực phẩm để kéo dài thời gian sử dụng",
-      "Cất thực phẩm vào tủ lạnh",
-      "Đóng gói thực phẩm để bán"
+      "Cất thực phẩm vào tủ lạnh để giữ được tươi lâu hơn",
+      "Đóng gói, dán nhãn thực phẩm để đem bán ở chợ và cửa hàng"
      ],
      "answer": 0,
      "recall": true,
@@ -1849,10 +1849,10 @@
      "id": "t5-q3",
      "q": "Mục đích của việc đảm bảo an toàn vệ sinh thực phẩm là:",
      "options": [
-      "Làm cho món ăn có nhiều màu sắc hơn",
-      "Làm cho thực phẩm rẻ hơn",
+      "Làm cho món ăn có nhiều màu sắc, trông đẹp mắt và hấp dẫn người ăn hơn",
+      "Làm cho thực phẩm rẻ hơn để gia đình tiết kiệm được tiền đi chợ",
       "Giữ thực phẩm không bị biến chất, không nhiễm chất độc, vi khuẩn có hại",
-      "Làm cho thực phẩm nhanh chín hơn"
+      "Làm cho thực phẩm nhanh chín hơn, đỡ tốn thời gian và chất đốt"
      ],
      "answer": 2,
      "recall": true,
@@ -1874,10 +1874,10 @@
      "id": "t5-q5",
      "q": "Mẹ thái thịt sống xong rồi dùng luôn chiếc thớt đó để thái thịt luộc. Em nhận xét thế nào?",
      "options": [
-      "Đúng, vì như vậy tiết kiệm thời gian",
-      "Đúng, vì thịt luộc đã chín nên không sao",
-      "Không ảnh hưởng gì đến sức khoẻ",
-      "Chưa an toàn, vi khuẩn từ thịt sống có thể lây sang thịt đã chín"
+      "Hợp lí, vì dùng chung một chiếc thớt sẽ tiết kiệm thời gian",
+      "Hợp lí, vì thịt luộc đã chín nên vi khuẩn không bám vào được",
+      "Không ảnh hưởng gì, vì thịt sống và thịt chín là cùng một loại",
+      "Chưa an toàn, vi khuẩn từ thịt sống có thể lây sang thịt chín"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách dùng thớt của mẹ an toàn hay chưa.\nDấu hiệu nhận biết: thịt sống chưa được nấu nên còn mầm bệnh; thịt luộc sẽ được ăn ngay, không nấu lại.\nCách nghĩ: vi khuẩn còn trên mặt thớt sẽ dính vào miếng thịt luộc. Sau đó có còn bước nấu nào để diệt chúng không?\nTự kiểm tra: đọc lại ý con chọn: nó có nói đến nguy cơ cho người ăn không?"
@@ -1949,10 +1949,10 @@
      "id": "t5-q11",
      "q": "Phương pháp làm khô bảo quản thực phẩm dựa trên nguyên tắc nào?",
      "options": [
-      "Dùng nhiệt độ thấp để làm chậm vi khuẩn",
-      "Trộn muối vào thực phẩm",
-      "Cho thực phẩm lên men",
-      "Làm bay hơi nước trong thực phẩm để ngăn vi khuẩn làm hỏng thực phẩm"
+      "Hạ nhiệt độ của thực phẩm để làm chậm vi khuẩn",
+      "Trộn nhiều muối vào thực phẩm để diệt và ngăn vi khuẩn",
+      "Cho thực phẩm lên men để tạo ra vị chua dịu",
+      "Làm bay hơi nước trong thực phẩm để ngăn vi khuẩn"
      ],
      "answer": 3,
      "recall": true,
@@ -1963,9 +1963,9 @@
      "q": "Ví dụ nào sau đây là bảo quản thực phẩm bằng phương pháp làm khô?",
      "options": [
       "Phơi cá, phơi mực; sấy hoa quả",
-      "Cho thịt vào tủ đông",
-      "Muối dưa cải",
-      "Luộc rau muống"
+      "Cho thịt, cá tươi vào tủ đông",
+      "Muối dưa cải, muối cà pháo",
+      "Luộc rau muống, luộc su hào"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tìm ví dụ dùng cách làm khô.\nDấu hiệu nhận biết: làm khô là làm cho nước trong thực phẩm bay hơi đi.\nCách nghĩ: với mỗi ví dụ, con hỏi: việc này làm nước trong thực phẩm mất đi, làm thực phẩm lạnh đi, hay làm thực phẩm chua hoặc chín?\nTự kiểm tra: luộc rau là chế biến món ăn chứ không phải bảo quản – loại ý đó."
@@ -1974,10 +1974,10 @@
      "id": "t5-q13",
      "q": "Phương pháp ướp bảo quản thực phẩm là:",
      "options": [
-      "Dùng nhiệt độ dưới 0 °C",
-      "Phơi thực phẩm dưới nắng",
-      "Trộn vào thực phẩm một hoặc nhiều chất (thường là muối) để diệt và ngăn vi khuẩn gây hỏng",
-      "Làm chín thực phẩm bằng lửa"
+      "Dùng nhiệt độ dưới 0 °C làm thực phẩm đông cứng, ngăn vi khuẩn",
+      "Phơi thực phẩm dưới nắng to để làm bay hơi nước ở bên trong",
+      "Trộn vào thực phẩm một số chất như muối để diệt và ngăn vi khuẩn",
+      "Làm chín thực phẩm bằng lửa nhỏ trong thời gian dài rồi cất đi"
      ],
      "answer": 2,
      "recall": true,
@@ -2038,9 +2038,9 @@
      "q": "Nướng là phương pháp làm chín thực phẩm:",
      "options": [
       "Bằng sức nóng trực tiếp của nguồn nhiệt",
-      "Trong nước sôi",
-      "Trong nhiều dầu mỡ",
-      "Bằng cách lên men"
+      "Trong nước sôi với lượng nước vừa đủ ngập",
+      "Trong nhiều dầu mỡ ở nhiệt độ cao",
+      "Bằng cách lên men trong nhiều ngày"
      ],
      "answer": 0,
      "recall": true,
@@ -2087,10 +2087,10 @@
      "id": "t5-q22",
      "q": "Khi nướng thịt, cần chú ý điều gì?",
      "options": [
-      "Để lửa thật to cho nhanh chín",
-      "Không cần trở mặt thịt",
-      "Canh lửa vừa phải, trở đều tay để thịt không bị cháy vì phần cháy khét dễ gây hại",
-      "Nướng thật lâu đến khi thịt đen lại"
+      "Để lửa thật to cho thịt nhanh chín, đỡ tốn thời gian chờ",
+      "Để yên một mặt, không trở miếng thịt cho đến khi chín hẳn",
+      "Canh lửa vừa phải, trở đều tay để thịt không bị cháy khét",
+      "Nướng thật lâu đến khi thịt đen lại để diệt hết vi khuẩn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lưu ý để món nướng an toàn.\nDấu hiệu nhận biết: hạn chế của phương pháp nướng là thực phẩm dễ bị cháy, biến chất.\nCách nghĩ: để lửa quá to hoặc để một mặt thịt áp lửa quá lâu thì miếng thịt sẽ ra sao? Người nướng cần làm gì để tránh điều đó?\nTự kiểm tra: thịt cháy đen là đã bị biến chất – loại ý nướng đến khi thịt đen lại."
@@ -2100,9 +2100,9 @@
      "q": "Nhóm nào sau đây gồm các phương pháp chế biến KHÔNG sử dụng nhiệt?",
      "options": [
       "Trộn hỗn hợp, muối chua",
-      "Luộc, kho",
-      "Rán, nướng",
-      "Kho, rán"
+      "Luộc, kho, hấp, nấu",
+      "Rán, nướng, xào, rang",
+      "Kho, rán, trộn hỗn hợp"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tìm nhóm cách chế biến không cần đun nấu.\nDấu hiệu nhận biết: không sử dụng nhiệt nghĩa là không cần bật bếp, không cần lửa.\nCách nghĩ: với mỗi nhóm, con hỏi: làm món này có phải đặt lên bếp không?\nTự kiểm tra: luộc phải đun nước sôi trên bếp – loại nhóm có luộc."
@@ -2135,10 +2135,10 @@
      "id": "t5-q26",
      "q": "Muối chua là phương pháp:",
      "options": [
-      "Trộn thực phẩm với gia vị rồi ăn ngay",
+      "Trộn thực phẩm với các loại gia vị rồi dùng ăn ngay khi vừa làm",
       "Làm thực phẩm lên men vi sinh trong thời gian cần thiết",
-      "Làm chín thực phẩm trong nước",
-      "Làm bay hơi nước trong thực phẩm"
+      "Làm chín thực phẩm trong nước ở nhiệt độ sôi",
+      "Làm bay hơi nước trong thực phẩm bằng nắng hoặc gió"
      ],
      "answer": 1,
      "recall": true,
@@ -2148,10 +2148,10 @@
      "id": "t5-q27",
      "q": "Ưu điểm của phương pháp trộn hỗn hợp (làm nộm, salad) là:",
      "options": [
-      "Thực phẩm giòn, béo ngậy",
-      "Thực phẩm mềm, đậm đà",
-      "Để được lâu hàng năm",
-      "Dễ làm, giữ được màu sắc, mùi vị và chất dinh dưỡng của thực phẩm"
+      "Thực phẩm giòn, béo ngậy và có màu vàng đẹp mắt",
+      "Thực phẩm mềm nhừ, đậm đà, thấm đều gia vị mặn ngọt",
+      "Để được lâu hàng năm mà không cần cất trong tủ lạnh",
+      "Dễ làm, giữ được màu sắc, mùi vị và chất dinh dưỡng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Điểm mạnh của món trộn.\nDấu hiệu nhận biết: món trộn không qua đun nấu nên rau củ vẫn gần như lúc còn tươi.\nCách nghĩ: khi không bị đun nóng, rau củ có bị biến đổi như khi nấu lâu trên bếp không?\nTự kiểm tra: giòn, béo ngậy là ưu điểm của món rán – loại ý đó."
@@ -2160,10 +2160,10 @@
      "id": "t5-q28",
      "q": "Vì sao không nên ăn quá nhiều dưa muối, cà muối?",
      "options": [
-      "Vì chứa nhiều muối có hại cho cơ thể, quá chua không tốt cho dạ dày",
-      "Vì chứa quá nhiều chất béo",
-      "Vì chứa quá nhiều chất đạm",
-      "Vì gây thiếu muối cho cơ thể"
+      "Vì nhiều muối, quá chua, có hại cho dạ dày",
+      "Vì nhiều chất béo, dễ gây thừa cân và béo phì ở trẻ em",
+      "Vì nhiều chất đạm, khiến dạ dày khó tiêu hoá thức ăn",
+      "Vì ít muối, ăn nhiều sẽ gây thiếu muối cho cơ thể"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tác hại khi ăn nhiều đồ muối chua.\nDấu hiệu nhận biết: dưa, cà muối có vị rất mặn và vị gắt của đồ lên men.\nCách nghĩ: vị mặn đến từ chất gì? Ăn nhiều đồ lên men có vị gắt thì bộ phận tiêu hoá nào bị ảnh hưởng?\nTự kiểm tra: dưa muối không dùng dầu mỡ – loại ý nhiều chất béo."
@@ -2172,10 +2172,10 @@
      "id": "t5-q29",
      "q": "Khi xây dựng thực đơn cho bữa ăn gia đình, cần chú ý điều gì?",
      "options": [
-      "Chỉ chọn những món đắt tiền",
-      "Chỉ chọn những món mình thích ăn",
-      "Có đủ các nhóm thực phẩm, phù hợp sở thích, sức khoẻ và số tiền của gia đình",
-      "Chọn càng nhiều món rán càng tốt"
+      "Toàn những món đắt tiền, vì món càng đắt thì càng nhiều chất",
+      "Toàn những món mình thích ăn, không cần hỏi ý kiến cả nhà",
+      "Đủ các nhóm thực phẩm, hợp sở thích, sức khoẻ, kinh tế gia đình",
+      "Càng nhiều món rán càng tốt, vì món rán ngon và dễ làm"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Điều cần cân nhắc khi lên thực đơn cho cả nhà.\nDấu hiệu nhận biết: bữa ăn gia đình là của mọi thành viên.\nCách nghĩ: khi lên thực đơn, con cần nghĩ đến những gì về các món ăn, về từng người trong nhà và về việc đi chợ?\nTự kiểm tra: nhiều món rán thì nhiều chất béo, không tốt – loại ý đó."
@@ -2266,9 +2266,9 @@
      "q": "Trang phục bao gồm:",
      "options": [
       "Quần áo và một số vật dụng đi kèm như mũ, giày, tất, khăn",
-      "Quần áo, không tính mũ, giày, tất, khăn",
-      "Giày dép, túi xách và ví tiền",
-      "Đồ trang sức như vòng, nhẫn, dây chuyền"
+      "Quần áo mặc hằng ngày, không tính các loại mũ, giày, tất, khăn",
+      "Giày dép, túi xách, ví tiền và các loại thắt lưng",
+      "Đồ trang sức như vòng, nhẫn, dây chuyền, hoa tai"
      ],
      "answer": 0,
      "recall": true,
@@ -2305,9 +2305,9 @@
      "q": "Mùa đông, bạn Minh mặc áo khoác dày, đội mũ len, quàng khăn. Điều này thể hiện vai trò nào của trang phục?",
      "options": [
       "Cho biết nghề nghiệp của người mặc",
-      "Thể hiện sở thích chơi thể thao",
-      "Phân biệt trang phục nam và nữ",
-      "Bảo vệ cơ thể khỏi tác động có hại của thời tiết"
+      "Thể hiện sở thích chơi thể thao mùa đông",
+      "Giúp phân biệt trang phục nam và trang phục nữ",
+      "Bảo vệ cơ thể khỏi tác động của thời tiết"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Trang phục mùa đông giúp gì cho Minh.\nDấu hiệu nhận biết: “mùa đông”, “áo khoác dày”, “mũ len”.\nCách nghĩ: nếu không mặc áo khoác, đội mũ len giữa trời rét, cơ thể Minh sẽ ra sao?\nTự kiểm tra: áo khoác dày không cho biết Minh làm nghề gì – loại ý nghề nghiệp."
@@ -2316,10 +2316,10 @@
      "id": "t6-q5",
      "q": "Nhìn thấy một người mặc áo blouse trắng, đeo ống nghe, em biết người đó có thể là bác sĩ. Đây là vai trò nào của trang phục?",
      "options": [
-      "Che chở cơ thể khỏi giá rét",
-      "Giúp người mặc chạy nhanh hơn",
-      "Cho biết thông tin về người mặc (nghề nghiệp)",
-      "Phân loại theo thời tiết"
+      "Che chở cơ thể người mặc khỏi giá rét",
+      "Giúp người mặc đi lại, chạy nhanh hơn",
+      "Cho biết nghề nghiệp của người mặc",
+      "Phân loại trang phục theo thời tiết"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Trang phục giúp em nhận ra điều gì về người khác.\nDấu hiệu nhận biết: chỉ cần nhìn trang phục, em đã đoán được người đó làm việc gì.\nCách nghĩ: trang phục ở đây đang “nói” cho em biết điều gì về người mặc?\nTự kiểm tra: áo blouse mỏng, không phải để chống rét – loại ý đó."
@@ -2340,9 +2340,9 @@
      "id": "t6-q7",
      "q": "Trang phục có thể được phân loại theo những tiêu chí nào?",
      "options": [
-      "Chỉ theo màu sắc",
-      "Theo giá tiền và cửa hàng bán",
-      "Theo ngày mua và người mua",
+      "Màu sắc, vì mỗi màu là một loại riêng",
+      "Giá tiền, cửa hàng bán và cách trưng bày",
+      "Ngày mua, người mua và số lần đã mặc",
       "Giới tính, lứa tuổi, thời tiết, công dụng"
      ],
      "answer": 3,
@@ -2428,10 +2428,10 @@
      "id": "t6-q14",
      "q": "Đường nét, hoạ tiết trên trang phục có tác dụng gì?",
      "options": [
-      "Giữ ấm cho cơ thể",
+      "Giữ ấm cho cơ thể người mặc vào mùa đông",
       "Trang trí, làm tăng vẻ đẹp cho trang phục",
-      "Giúp vải thấm mồ hôi tốt hơn",
-      "Làm cho vải bền hơn"
+      "Giúp vải thấm mồ hôi tốt và nhanh khô hơn",
+      "Làm cho sợi vải bền hơn, lâu bị rách"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Công dụng của đường nét, hoạ tiết.\nDấu hiệu nhận biết: hoạ tiết là những hình hoa lá, kẻ sọc, chấm bi trên áo.\nCách nghĩ: một chiếc áo trơn và một chiếc áo có hình hoa lá – chiếc nào trông bắt mắt hơn? Hình vẽ đó dùng để làm gì?\nTự kiểm tra: hình in trên áo không làm áo ấm hơn – loại ý giữ ấm."
@@ -2492,10 +2492,10 @@
      "id": "t6-q19",
      "q": "Vải sợi tổng hợp có đặc điểm nào sau đây?",
      "options": [
-      "Hút ẩm cao, thoáng mát, dễ nhàu",
+      "Hút ẩm cao, thoáng mát, dễ nhàu, giặt lâu khô",
       "Bền, nhanh khô, không nhàu, hút ẩm thấp, mặc bí",
-      "Hút ẩm cao, thoáng mát, ít nhàu",
-      "Rất dễ rách, lâu khô"
+      "Hút ẩm cao, thoáng mát, ít nhàu, mặc dễ chịu",
+      "Rất dễ rách, lâu khô, hút nhiều mồ hôi, dễ nhàu"
      ],
      "answer": 1,
      "recall": true,
@@ -2591,9 +2591,9 @@
      "q": "Trang phục thể thao nên có đặc điểm nào?",
      "options": [
       "Co giãn, thấm mồ hôi, thoải mái khi vận động",
-      "Bó chặt, dày cộm",
-      "Đính nhiều đá, kim sa trang trí",
-      "Dày như áo khoác mùa đông"
+      "Bó chặt, dày cộm để giữ cho cơ thể khỏi lạnh",
+      "Đính nhiều đá, kim sa để trang trí cho nổi bật",
+      "Dày và ấm như áo khoác mặc trong mùa đông"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Đặc điểm của trang phục khi chơi thể thao.\nDấu hiệu nhận biết: khi chạy, nhảy, đá bóng, cơ thể cử động liên tục, nóng lên và người ướt đẫm.\nCách nghĩ: quần áo cần thế nào để không cản trở cử động và không bị ướt dính vào người?\nTự kiểm tra: áo dày như áo khoác sẽ rất nóng khi vận động – loại ý đó."
@@ -2602,10 +2602,10 @@
      "id": "t6-q28",
      "q": "Phát biểu nào sau đây đúng về màu sắc của trang phục?",
      "options": [
-      "Màu sắc không ảnh hưởng gì đến vẻ đẹp của trang phục",
-      "Trang phục chỉ được dùng một màu, không được phối màu",
-      "Có thể một màu hoặc phối hợp nhiều màu; là yếu tố quan trọng tạo nên vẻ đẹp",
-      "Màu sắc là thành phần cơ bản tạo nên trang phục"
+      "Không ảnh hưởng gì đến vẻ đẹp của trang phục khi mặc",
+      "Được dùng một màu duy nhất, không được phối nhiều màu",
+      "Có thể một màu hoặc phối nhiều màu, góp phần tạo nên vẻ đẹp",
+      "Là thành phần cơ bản nhất để tạo nên trang phục, thay cho vải"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Điều đúng về màu sắc của trang phục.\nDấu hiệu nhận biết: màu sắc là một trong các đặc điểm của trang phục, bên cạnh chất liệu, kiểu dáng, đường nét, hoạ tiết.\nCách nghĩ: nhìn quần áo của các bạn trong lớp: có những cách dùng màu nào? Khi chọn áo, màu sắc có làm con thấy chiếc áo đẹp hơn hay kém đi không?\nTự kiểm tra: thành phần cơ bản tạo nên trang phục là chất liệu – loại ý đó."
@@ -2614,10 +2614,10 @@
      "id": "t6-q29",
      "q": "Trang phục của trẻ em nhỏ thường có đặc điểm nào?",
      "options": [
-      "Màu tối, kiểu dáng bó sát người",
-      "Vải cứng, dày, khó thấm mồ hôi",
-      "Nhiều chi tiết sắc nhọn để trang trí",
-      "Màu sắc tươi sáng, kiểu dáng rộng rãi, vải mềm, thấm hút tốt"
+      "Màu tối, kiểu dáng bó sát người, vải dày để giữ ấm",
+      "Vải cứng, dày, khó thấm mồ hôi, kiểu dáng cầu kì",
+      "Có nhiều chi tiết sắc nhọn, cứng để trang trí cho lạ",
+      "Màu tươi sáng, kiểu rộng rãi, vải mềm, thấm hút tốt"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Trang phục phù hợp với trẻ nhỏ.\nDấu hiệu nhận biết: trẻ nhỏ hiếu động, hay chạy nhảy, da mềm, dễ ra mồ hôi.\nCách nghĩ: quần áo cho trẻ nên làm sao cho bé thoải mái, vui mắt và an toàn?\nTự kiểm tra: chi tiết sắc nhọn có thể làm bé bị thương – loại ý đó."
@@ -2626,10 +2626,10 @@
      "id": "t6-q30",
      "q": "Vì sao áo len thường được dùng để mặc vào mùa đông?",
      "options": [
-      "Vì len không thấm nước",
+      "Vì len không thấm nước mưa, mau khô khi giặt",
       "Vì len là sợi thiên nhiên giữ nhiệt tốt",
-      "Vì len rất mỏng và mát",
-      "Vì len làm từ dầu mỏ"
+      "Vì len rất mỏng, nhẹ và mát khi mặc",
+      "Vì len làm từ dầu mỏ nên bền và ấm"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lí do len hợp với mùa đông.\nDấu hiệu nhận biết: mùa đông cần trang phục giữ cho cơ thể không bị mất hơi ấm.\nCách nghĩ: len lấy từ lông cừu – con cừu sống ở nơi lạnh nhờ bộ lông. Vậy sợi len có khả năng gì?\nTự kiểm tra: len lấy từ lông cừu chứ không từ dầu mỏ – loại ý đó."

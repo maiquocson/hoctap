@@ -96,10 +96,10 @@
      "id": "t1-q3",
      "q": "Nhân vật trong truyện đồng thoại có đặc điểm nào sau đây?",
      "options": [
-      "Chỉ có đặc điểm của loài vật",
-      "Vừa mang đặc tính loài vật, vừa biết suy nghĩ, nói năng như con người",
-      "Chỉ có đặc điểm của con người",
-      "Không có tính cách riêng"
+      "Giống hệt loài vật ngoài đời, không biết nói hay suy nghĩ",
+      "Vừa có nét của loài vật, vừa biết nói năng như con người",
+      "Giống hệt con người, không còn nét nào của loài vật",
+      "Không có tính cách riêng, nhân vật nào cũng như nhau"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nhân vật đồng thoại mang những đặc điểm gì.\nDấu hiệu nhận biết: nhân vật là con vật nhưng lại “sống” trong truyện như một nhân vật biết suy nghĩ.\nCách nghĩ: Dế Mèn có những bộ phận, thói quen nào của một con dế thật? Dế Mèn lại có những suy nghĩ, cảm xúc nào giống con người?\nTự kiểm tra: đáp án đúng phải giải thích được cả hai điều con vừa tìm ra ở trên về Dế Mèn."
@@ -132,10 +132,10 @@
      "id": "t1-q6",
      "q": "Cốt truyện là gì?",
      "options": [
-      "Tên của nhân vật chính",
+      "Tên gọi, tuổi tác và lai lịch của nhân vật chính trong truyện",
       "Chuỗi các sự việc được sắp xếp theo một trình tự nhất định",
-      "Lời nói của các nhân vật",
-      "Cảnh vật nơi câu chuyện xảy ra"
+      "Những lời nói qua lại giữa các nhân vật trong truyện",
+      "Khung cảnh thiên nhiên, nơi chốn mà câu chuyện xảy ra"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Khái niệm “cốt truyện”.\nDấu hiệu nhận biết: “cốt” giống như bộ khung xương của câu chuyện.\nCách nghĩ: khi con kể lại vắn tắt một truyện cho bạn nghe (đầu tiên..., sau đó..., cuối cùng...), con đang kể cái gì của truyện?\nTự kiểm tra: con thử kể vắn tắt truyện Dế Mèn chỉ bằng thứ con đã chọn – người nghe có nắm được câu chuyện từ đầu đến cuối không?"
@@ -312,10 +312,10 @@
      "id": "t1-q21",
      "q": "Sau cái chết của Dế Choắt, Dế Mèn vô cùng hối hận. Từ “hối hận” có nghĩa là:",
      "options": [
-      "Vui mừng vì thoát khỏi nguy hiểm",
-      "Lo lắng về việc sắp xảy ra",
-      "Lấy làm tiếc và đau lòng vì điều sai mình đã làm",
-      "Tức giận với người khác"
+      "Vui mừng vì mình đã thoát khỏi nguy hiểm",
+      "Lo lắng về một việc không hay sắp xảy ra",
+      "Day dứt, đau lòng vì điều sai mình đã làm",
+      "Tức giận với người khác vì họ làm hại mình"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Giải thích nghĩa của từ “hối hận”.\nDấu hiệu nhận biết: Dế Mèn đã gây ra lỗi lầm, nay đứng trước nấm mồ bạn.\nCách nghĩ: khi biết việc mình làm đã gây hại cho bạn, lòng mình cảm thấy thế nào? Cảm xúc ấy hướng về lỗi của mình hay về người khác?\nTự kiểm tra: thay nghĩa con chọn vào câu “Dế Mèn ... vì đã trêu chị Cốc” – câu phải hợp với tâm trạng cuối truyện."
@@ -324,10 +324,10 @@
      "id": "t1-q22",
      "q": "Con cáo than rằng cuộc sống của nó rất “đơn điệu”. Từ “đơn điệu” có nghĩa là:",
      "options": [
-      "Vui vẻ, nhộn nhịp",
-      "Nguy hiểm, đáng sợ",
-      "Giàu có, đầy đủ",
-      "Buồn tẻ, lặp đi lặp lại một kiểu, nhàm chán"
+      "Vui vẻ, nhộn nhịp cả ngày lẫn đêm",
+      "Nguy hiểm, đáng sợ đến nghẹt thở",
+      "Giàu có, đầy đủ, chẳng thiếu thứ gì",
+      "Buồn tẻ, lặp đi lặp lại một kiểu"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Giải thích nghĩa từ “đơn điệu”.\nDấu hiệu nhận biết: cáo kể ngày nào cũng vậy: nó săn gà, người săn nó – chẳng có gì mới.\nCách nghĩ: “đơn” là một, “điệu” là kiểu, giọng. Chỉ có một kiểu, lặp mãi thì cảm giác ra sao?\nTự kiểm tra: nghĩa con chọn phải giải thích được vì sao cáo muốn có một người bạn để đổi khác cuộc sống."
@@ -336,10 +336,10 @@
      "id": "t1-q23",
      "q": "Bài học đường đời đầu tiên mà Dế Mèn rút ra sau cái chết của Dế Choắt là gì?",
      "options": [
-      "Không được kiêu căng, hung hăng; làm việc gì cũng phải suy nghĩ trước",
-      "Phải luyện tập cho thật khoẻ",
-      "Gặp nguy hiểm thì nên trốn thật kĩ",
-      "Không nên chơi với bạn yếu hơn mình"
+      "Không được kiêu căng; làm gì cũng phải suy nghĩ trước",
+      "Phải ăn uống, luyện tập cho thật khoẻ để không sợ ai",
+      "Gặp nguy hiểm thì nên trốn thật kĩ, mặc kệ người khác",
+      "Không nên chơi với bạn yếu hơn vì sẽ bị liên luỵ"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Dế Mèn học được điều gì từ lỗi lầm của mình.\nDấu hiệu nhận biết: nhớ lại nguyên nhân dẫn đến cái chết của Dế Choắt – tính cách nào của Dế Mèn đã gây ra chuyện?\nCách nghĩ: Dế Mèn trêu chị Cốc vì thích ra oai và không nghĩ đến hậu quả. Bài học phải sửa đúng hai điều đó.\nTự kiểm tra: bài học phải giúp Dế Mèn không gây hại cho người khác nữa."
@@ -360,9 +360,9 @@
      "id": "t1-q25",
      "q": "Truyện đồng thoại thường gửi gắm điều gì đến người đọc?",
      "options": [
-      "Kiến thức toán học",
-      "Các sự kiện lịch sử có thật",
-      "Cách nấu một món ăn",
+      "Những kiến thức về số và phép tính toán học",
+      "Những sự kiện lịch sử có thật của dân tộc",
+      "Những công thức nấu các món ăn truyền thống",
       "Những bài học về cách sống, cách cư xử"
      ],
      "answer": 3,
@@ -373,7 +373,7 @@
      "q": "Bài văn kể lại một trải nghiệm của bản thân thường dùng ngôi kể nào?",
      "options": [
       "Ngôi thứ ba",
-      "Ngôi thứ nhất (xưng tôi hoặc em)",
+      "Ngôi thứ nhất",
       "Ngôi thứ hai",
       "Không cần ngôi kể"
      ],
@@ -384,10 +384,10 @@
      "id": "t1-q27",
      "q": "Phần thân bài của bài văn kể lại một trải nghiệm cần làm gì?",
      "options": [
-      "Chỉ nêu tên trải nghiệm",
-      "Nêu bài học rồi kết thúc ngay",
-      "Kể diễn biến sự việc theo trình tự hợp lí, kết hợp cảm xúc",
-      "Liệt kê các đồ vật trong nhà"
+      "Giới thiệu tên trải nghiệm và lí do em chọn kể trải nghiệm ấy",
+      "Nêu ý nghĩa của trải nghiệm rồi kết thúc bài viết ngay",
+      "Kể lại diễn biến theo trình tự hợp lí, kết hợp nêu cảm xúc",
+      "Liệt kê và tả thật kĩ từng đồ vật có mặt trong nhà em"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Thân bài của bài kể trải nghiệm phải viết gì.\nDấu hiệu nhận biết: bài văn có 3 phần: mở bài giới thiệu, thân bài ..., kết bài nêu ý nghĩa.\nCách nghĩ: thân bài là phần dài nhất. Để người đọc hiểu chuyện đã xảy ra như thế nào, con cần kể những gì, theo thứ tự ra sao, có nói cảm xúc của mình không?\nTự kiểm tra: mở bài lo phần giới thiệu, kết bài lo phần ý nghĩa; điều con chọn cho thân bài có giúp người đọc biết chuyện đã xảy ra thế nào từ đầu đến cuối không?"
@@ -432,10 +432,10 @@
      "id": "t1-q31",
      "q": "Bài thơ “Bắt nạt” (Nguyễn Thế Hoàng Linh) muốn nhắn nhủ các bạn nhỏ điều gì?",
      "options": [
-      "Phải trả thù khi bị bắt nạt",
+      "Phải tìm cách trả thù ngay khi mình bị bắt nạt",
       "Không nên bắt nạt người khác, hãy sống thân thiện",
-      "Nên trêu chọc bạn nhỏ hơn mình",
-      "Không cần quan tâm đến bạn bè"
+      "Nên trêu chọc bạn nhỏ hơn để mình được nể sợ",
+      "Hãy lo cho mình, không cần quan tâm đến bạn bè"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Thông điệp chính của bài thơ.\nDấu hiệu nhận biết: nhân vật “tớ” nói thẳng với các bạn hay bắt nạt, giọng dí dỏm nhưng rõ ràng.\nCách nghĩ: tên bài thơ và lời khuyên lặp lại nhiều lần đều nói về một việc. “Tớ” đồng tình hay phản đối việc ấy?\nTự kiểm tra: thông điệp phải giúp trường lớp vui vẻ, an toàn hơn."
@@ -444,10 +444,10 @@
      "id": "t1-q32",
      "q": "Qua câu chuyện về hoàng tử bé và con cáo (Nếu cậu muốn có một người bạn), để có một người bạn thật sự, chúng ta cần:",
      "options": [
-      "Mua thật nhiều quà tặng bạn",
-      "Kiên nhẫn dành thời gian, quan tâm để gắn bó với nhau",
-      "Bắt người khác phải nghe lời mình",
-      "Chỉ cần gặp nhau một lần"
+      "Mua thật nhiều quà đẹp tặng bạn mỗi khi gặp",
+      "Kiên nhẫn dành thời gian và quan tâm đến nhau",
+      "Bắt người khác phải nghe theo ý muốn của mình",
+      "Gặp nhau một lần rồi tự nhiên sẽ thành bạn thân"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Muốn có một người bạn thật sự thì cần làm gì.\nDấu hiệu nhận biết: nhớ lời con cáo nói với hoàng tử bé về việc “cảm hoá”, làm quen dần dần.\nCách nghĩ: con cáo muốn hoàng tử bé đến gặp nó một lần hay nhiều lần, mỗi ngày ngồi gần hơn một chút? Vì sao cáo lại muốn làm quen dần dần như vậy?\nTự kiểm tra: đáp án đúng phải giải thích được vì sao con cáo dặn hoàng tử bé hãy đến đều đặn vào cùng một giờ."
@@ -468,10 +468,10 @@
      "id": "t1-q34",
      "q": "Trong “Nếu cậu muốn có một người bạn”, khi hoàng tử bé và con cáo đã “cảm hoá” nhau thì điều gì sẽ xảy ra?",
      "options": [
-      "Hai bạn không bao giờ cần gặp lại nhau",
-      "Con cáo sẽ đi săn hoàng tử bé",
-      "Hai bạn sẽ quên nhau ngay hôm sau",
-      "Hai bạn cần đến nhau, mỗi bạn là duy nhất trên đời đối với bạn kia"
+      "Hai bạn đã hiểu hết về nhau nên không cần gặp lại nữa",
+      "Con cáo sẽ quay lại săn đuổi và làm hại hoàng tử bé",
+      "Hai bạn sẽ quên nhau ngay hôm sau như chưa từng gặp",
+      "Hai bạn cần đến nhau, trở thành duy nhất đối với nhau"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Kết quả của việc “cảm hoá” theo lời con cáo.\nDấu hiệu nhận biết: lúc chưa quen, cáo chỉ là một con cáo giống trăm nghìn con cáo khác.\nCách nghĩ: khi đã gắn bó, người bạn còn “giống mọi người khác” không? Hai bạn sẽ thấy nhau thế nào?\nTự kiểm tra: nghĩa con chọn phải nói về sự gắn bó, không phải sự xa cách."
@@ -480,10 +480,10 @@
      "id": "t1-q35",
      "q": "Vì sao con cáo nói sau này nhìn cánh đồng lúa mì nó sẽ nhớ đến hoàng tử bé?",
      "options": [
-      "Vì màu vàng của lúa mì giống màu tóc vàng của hoàng tử bé",
-      "Vì con cáo rất thích ăn bánh mì",
-      "Vì hoàng tử bé trồng cánh đồng lúa mì ấy",
-      "Vì hai bạn gặp nhau lần đầu ở ruộng lúa"
+      "Vì lúa mì có màu vàng giống mái tóc hoàng tử bé",
+      "Vì con cáo rất thích ăn bánh mì làm từ lúa mì",
+      "Vì chính hoàng tử bé đã trồng cánh đồng lúa mì ấy",
+      "Vì hai bạn gặp nhau lần đầu ở giữa ruộng lúa mì"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do cánh đồng lúa mì trở nên có ý nghĩa với con cáo.\nDấu hiệu nhận biết: lúc đầu cáo nói lúa mì chẳng gợi cho nó điều gì cả.\nCách nghĩ: một sự vật bình thường trở nên đáng nhớ khi nó gợi đến người bạn. Lúa mì và hoàng tử bé có chung đặc điểm gì về màu sắc?\nTự kiểm tra: cáo không ăn lúa mì, nên lí do không thể là chuyện ăn uống."
@@ -629,10 +629,10 @@
      "id": "t2-q6",
      "q": "Đặc điểm của thơ tự do là gì?",
      "options": [
-      "Không giới hạn số tiếng trong mỗi dòng và số dòng trong bài",
-      "Mỗi dòng có đúng 5 tiếng",
-      "Gồm các cặp câu 6 – 8 tiếng",
-      "Mỗi dòng có đúng 7 tiếng"
+      "Không giới hạn số tiếng trong dòng và số dòng trong bài",
+      "Mỗi dòng có đúng 5 tiếng, mỗi khổ thường có bốn dòng",
+      "Gồm các cặp câu, dòng trên có 6 tiếng, dòng dưới có 8 tiếng",
+      "Mỗi dòng có đúng 7 tiếng, cả bài có số dòng cố định"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Thơ tự do có đặc điểm gì.\nDấu hiệu nhận biết: chữ “tự do” nghĩa là không bị bó buộc.\nCách nghĩ: các thể thơ khác bị gò bó ở số tiếng trong dòng (5 tiếng, 7 tiếng, 6–8 tiếng). Thơ “tự do” thì có bị gò bó như vậy không?\nTự kiểm tra: đáp án đúng phải cho phép một bài thơ có dòng 3 tiếng đứng cạnh dòng 9 tiếng."
@@ -665,10 +665,10 @@
      "id": "t2-q9",
      "q": "Nhân hoá là biện pháp tu từ:",
      "options": [
-      "Đối chiếu sự vật này với sự vật khác có nét tương đồng",
-      "Lặp lại một từ ngữ để nhấn mạnh",
-      "Gọi hoặc tả con vật, cây cối, đồ vật bằng từ ngữ vốn dùng để gọi hoặc tả con người",
-      "Gọi tên sự vật này bằng tên sự vật khác có nét tương đồng"
+      "Đối chiếu sự vật này với sự vật khác có nét tương đồng để làm tăng sức gợi hình",
+      "Lặp lại một từ ngữ hoặc cả câu nhiều lần để nhấn mạnh điều người viết muốn nói",
+      "Gọi hoặc tả con vật, cây cối, đồ vật bằng từ ngữ vốn dùng để gọi hoặc tả người",
+      "Gọi tên sự vật, hiện tượng này bằng tên sự vật, hiện tượng khác có nét tương đồng"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Định nghĩa biện pháp nhân hoá.\nDấu hiệu nhận biết: chữ “nhân” nghĩa là người (như “nhân dân”, “nhân loại”).\nCách nghĩ: nhân hoá là “hoá thành người”. Vậy khi nhân hoá, ta làm cho con vật, cây cối, đồ vật trở nên giống ai? Bằng cách dùng từ ngữ vốn của ai?\nTự kiểm tra: thử định nghĩa con chọn với câu “Chị gió chạy nhảy trên cánh đồng” – định nghĩa có giải thích đúng cách viết này không?"
@@ -702,9 +702,9 @@
      "q": "Điệp ngữ là biện pháp tu từ:",
      "options": [
       "Lặp lại một từ ngữ hoặc cả câu để nhấn mạnh, tạo nhịp điệu",
-      "Đối chiếu hai sự vật có nét giống nhau",
-      "Gọi tên sự vật bằng tên sự vật khác",
-      "Dùng các từ trái nghĩa đặt cạnh nhau"
+      "Đối chiếu hai sự vật có nét giống nhau để gợi hình ảnh",
+      "Gọi tên sự vật bằng tên sự vật khác có nét tương đồng với nó",
+      "Đặt các từ trái nghĩa cạnh nhau để làm nổi bật sự đối lập"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Định nghĩa điệp ngữ.\nDấu hiệu nhận biết: chữ “điệp” có nghĩa là lặp lại, chồng lên nhau (như “trùng điệp”).\nCách nghĩ: ví dụ “Học, học nữa, học mãi” – từ nào xuất hiện nhiều lần? Người viết làm vậy để làm gì?\nTự kiểm tra: thử định nghĩa con chọn với câu “Nhớ sông, nhớ núi, nhớ người” – định nghĩa có giải thích được câu này không?"
@@ -725,10 +725,10 @@
      "id": "t2-q14",
      "q": "Điệp ngữ “Từ” trong các dòng “Từ cái bống cái bang / Từ cái hoa rất thơm / Từ cánh cò rất trắng” có tác dụng gì?",
      "options": [
-      "Tả màu sắc của bông hoa",
-      "Kể lại một trận bão lớn",
-      "Nhấn mạnh những hình ảnh phong phú trong lời ru của mẹ, thể hiện tình yêu thương mẹ dành cho trẻ",
-      "Giải thích nghĩa của từ “cánh cò”"
+      "Tả thật tỉ mỉ màu sắc, hương thơm của từng bông hoa",
+      "Kể lại một trận bão lớn đã làm cánh cò phải bay đi xa",
+      "Nhấn mạnh những hình ảnh phong phú trong lời ru của mẹ",
+      "Giải thích nghĩa của các từ “cánh cò”, “cái bống”, “cái bang”"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Điệp ngữ giúp làm nổi bật điều gì.\nDấu hiệu nhận biết: các dòng thơ này nói về những gì mẹ mang đến cho trẻ qua lời ru.\nCách nghĩ: lặp lại “Từ...” rồi kể ra lần lượt cái bống, bông hoa, cánh cò – như vậy là đang liệt kê nhiều hay ít hình ảnh? Những hình ảnh đó cho thấy tình cảm gì của mẹ?\nTự kiểm tra: tác dụng phải gắn với lời ru của mẹ, không chỉ tả một sự vật."
@@ -737,9 +737,9 @@
      "id": "t2-q15",
      "q": "Ẩn dụ là biện pháp tu từ:",
      "options": [
-      "Gọi hoặc tả vật bằng từ ngữ vốn dùng cho người",
-      "Lặp lại một từ ngữ nhiều lần",
-      "Đối chiếu hai sự vật bằng từ “như”",
+      "Gọi hoặc tả con vật, cây cối, đồ vật bằng những từ ngữ vốn dùng để gọi hoặc tả con người",
+      "Lặp lại một từ ngữ hoặc cả câu nhiều lần để nhấn mạnh, tạo nhịp điệu cho lời văn, lời thơ",
+      "Đối chiếu hai sự vật, hiện tượng có nét tương đồng, nối với nhau bằng từ so sánh “như”",
       "Gọi tên sự vật, hiện tượng này bằng tên sự vật, hiện tượng khác có nét tương đồng với nó"
      ],
      "answer": 3,
@@ -749,10 +749,10 @@
      "id": "t2-q16",
      "q": "Điểm khác nhau giữa ẩn dụ và so sánh là:",
      "options": [
-      "Ẩn dụ ẩn đi vế A (sự vật được nói tới), chỉ còn vế B",
-      "Ẩn dụ luôn có từ “như”",
-      "Ẩn dụ luôn có đủ hai vế A và B",
-      "Ẩn dụ chỉ dùng cho con vật"
+      "Ẩn dụ giấu đi vế A, chỉ còn vế B",
+      "Ẩn dụ cần có từ “như” để nối hai vế",
+      "Ẩn dụ có đủ cả vế A và vế B",
+      "Ẩn dụ chỉ dùng để nói về con vật"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ẩn dụ khác so sánh ở điểm nào.\nDấu hiệu nhận biết: so sánh có đủ vế A và vế B; chữ “ẩn” nghĩa là giấu đi.\nCách nghĩ: so sánh: “Em bé như búp non”. Ẩn dụ: “Búp non ngủ ngon trong nôi”. Trong câu ẩn dụ, vế nào còn, vế nào bị giấu?\nTự kiểm tra: so lại hai câu “Em bé như búp non” và “Búp non ngủ ngon trong nôi” – điều con chọn phải đúng với câu thứ hai mà sai với câu thứ nhất."
@@ -761,10 +761,10 @@
      "id": "t2-q17",
      "q": "Trong “Mây và sóng”, hình ảnh “mây” và “sóng” (cùng những người sống trên mây, trong sóng) là ẩn dụ gợi điều gì?",
      "options": [
-      "Thời tiết xấu sắp xảy ra",
-      "Những người bạn cùng lớp của em bé",
-      "Công việc nặng nhọc của người mẹ",
-      "Những niềm vui, trò chơi hấp dẫn ở thế giới bên ngoài có sức cám dỗ em bé"
+      "Những dấu hiệu cho biết thời tiết xấu, mưa bão sắp đến",
+      "Những người bạn học cùng lớp với em bé trong bài thơ",
+      "Những công việc nặng nhọc người mẹ phải làm hằng ngày",
+      "Những niềm vui, trò chơi hấp dẫn ở thế giới bên ngoài"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý nghĩa ẩn sau hình ảnh mây và sóng.\nDấu hiệu nhận biết: những người trên mây, trong sóng rủ em đi chơi, kể về những cuộc vui suốt ngày.\nCách nghĩ: lời mời ấy làm em bé thấy thế nào – thích thú hay sợ hãi? Nhưng em lại chọn ở với mẹ. Vậy mây, sóng tượng trưng cho điều gì đang kéo em bé đi?\nTự kiểm tra: ý nghĩa con chọn phải giải thích được vì sao việc em bé từ chối là đáng khen."
@@ -785,10 +785,10 @@
      "id": "t2-q19",
      "q": "Lời dẫn trực tiếp thường được đặt sau dấu hai chấm và:",
      "options": [
-      "Trong dấu ngoặc kép, hoặc sau dấu gạch ngang đầu dòng",
-      "Trong dấu ngoặc đơn",
-      "Sau dấu chấm phẩy",
-      "Sau dấu chấm hỏi"
+      "Trong dấu ngoặc kép hoặc sau dấu gạch ngang",
+      "Trong dấu ngoặc đơn hoặc sau dấu chấm phẩy",
+      "Sau dấu chấm phẩy hoặc sau dấu chấm lửng",
+      "Sau dấu chấm hỏi hoặc trong dấu ngoặc vuông"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lời dẫn trực tiếp được đánh dấu bằng dấu câu nào.\nDấu hiệu nhận biết: lời dẫn trực tiếp là nhắc lại nguyên văn lời người khác nói.\nCách nghĩ: nhớ lại cách con viết lời nhân vật trong bài văn: sau dấu hai chấm, con dùng dấu gì bao quanh lời nói? Còn khi viết hội thoại xuống dòng thì đầu dòng có dấu gì?\nTự kiểm tra: mở một trang truyện bất kì có nhân vật nói chuyện, xem lời nhân vật được đánh dấu thế nào rồi so với đáp án của con."
@@ -821,10 +821,10 @@
      "id": "t2-q22",
      "q": "Nhóm từ nào gồm toàn đại từ ngôi thứ nhất số nhiều?",
      "options": [
-      "tôi, tao, tớ, mình",
-      "bạn, cậu, các bạn",
-      "chúng tôi, chúng ta, chúng mình, chúng em",
-      "nó, hắn, họ, chúng nó"
+      "tôi, tao, tớ, mình, em, cháu",
+      "bạn, cậu, các bạn, các cậu",
+      "chúng tôi, chúng ta, chúng em",
+      "nó, hắn, họ, chúng nó, bọn họ"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nhóm toàn đại từ ngôi thứ nhất số nhiều.\nDấu hiệu nhận biết: ngôi thứ nhất = người nói tự xưng; số nhiều = nhiều người.\nCách nghĩ: khi con và các bạn cùng tự xưng về nhóm mình, con nói thế nào? Từ đó chỉ một người hay nhiều người?\nTự kiểm tra: kiểm tra TỪNG từ trong nhóm con chọn – từ nào cũng phải vừa là người nói tự xưng, vừa chỉ nhiều người."
@@ -833,10 +833,10 @@
      "id": "t2-q23",
      "q": "Điểm khác nhau giữa “chúng ta” và “chúng tôi” là:",
      "options": [
-      "“Chúng ta” gồm cả người nói và người nghe; “chúng tôi” không gồm người nghe",
-      "Hai từ hoàn toàn giống nhau",
+      "“Chúng ta” gồm cả người nghe; “chúng tôi” thì không",
+      "Hai từ có nghĩa giống hệt nhau, dùng từ nào cũng được",
       "“Chúng tôi” gồm cả người nghe; “chúng ta” thì không",
-      "Hai từ đều là đại từ ngôi thứ ba"
+      "“Chúng ta” là ngôi thứ nhất; “chúng tôi” là ngôi thứ ba"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hai đại từ này khác nhau ở điểm nào.\nDấu hiệu nhận biết: để ý người nghe có được tính vào hay không.\nCách nghĩ: tưởng tượng lớp con nói với lớp bên cạnh: “... sẽ đá bóng với các bạn”. Lớp bên cạnh có nằm trong nhóm đá bóng đó không? Còn khi nói “... cùng đi chơi nhé!” với bạn đang nghe thì sao?\nTự kiểm tra: hai từ đều là ngôi thứ nhất và không hoàn toàn giống nhau – loại các lựa chọn nói ngược lại điều này."
@@ -869,9 +869,9 @@
      "id": "t2-q26",
      "q": "Trong “Bức tranh của em gái tôi”, khi đứng trước bức tranh em gái vẽ mình, người anh có tâm trạng như thế nào?",
      "options": [
-      "Tức giận, ghen tị",
-      "Hoàn toàn thờ ơ",
-      "Sợ hãi, muốn bỏ chạy",
+      "Tức giận, ghen tị với tài của em gái",
+      "Thờ ơ, coi như không có gì đặc biệt",
+      "Sợ hãi, lo lắng rồi muốn bỏ chạy",
       "Ngỡ ngàng, hãnh diện rồi xấu hổ"
      ],
      "answer": 3,
@@ -893,10 +893,10 @@
      "id": "t2-q28",
      "q": "Bài thơ “Chuyện cổ tích về loài người” muốn gửi gắm điều gì?",
      "options": [
-      "Trẻ em phải tự lo cho bản thân",
-      "Mọi thứ trên đời đều được tạo ra vì trẻ em; trẻ em cần được yêu thương, chăm sóc",
-      "Loài người xuất hiện từ cây cối",
-      "Người lớn không cần quan tâm trẻ em"
+      "Trẻ em sinh ra trước nên phải tự lo cho bản thân mình",
+      "Mọi thứ sinh ra là vì trẻ em, trẻ em cần được yêu thương",
+      "Loài người đã xuất hiện từ cây cối, hoa cỏ và chim muông",
+      "Người lớn rất bận rộn nên không cần quan tâm đến trẻ em"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Thông điệp của bài thơ “Chuyện cổ tích về loài người”.\nDấu hiệu nhận biết: bài thơ kể mọi thứ lần lượt ra đời: mặt trời, cây cỏ, mẹ, bà, bố, thầy giáo...\nCách nghĩ: mỗi thứ ấy được sinh ra để làm gì, cho ai? Điều đó cho thấy người lớn và thế giới đối xử với trẻ em thế nào?\nTự kiểm tra: nhớ lại hai dòng “Trời sinh ra trước nhất / Chỉ toàn là trẻ con” – thông điệp con chọn có giải thích được vì sao mọi thứ khác ra đời sau trẻ con không?"
@@ -905,10 +905,10 @@
      "id": "t2-q29",
      "q": "Trong bài thơ “Mây và sóng” (Ta-go), vì sao em bé từ chối lời rủ đi chơi của những người trên mây, trong sóng?",
      "options": [
-      "Vì em bé sợ nước",
-      "Vì em bé không biết bay",
+      "Vì em bé sợ nước, sợ bị sóng cuốn đi",
+      "Vì em bé không biết cách bay lên mây",
       "Vì em bé thương mẹ, muốn ở bên mẹ",
-      "Vì mẹ cấm em đi"
+      "Vì mẹ cấm em bé đi chơi với người lạ"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do em bé không đi chơi với người trên mây, trong sóng.\nDấu hiệu nhận biết: chú ý câu em bé trả lời những người trên mây, trong sóng, và trò chơi em nghĩ ra sau đó.\nCách nghĩ: khi được rủ đi chơi, em bé nghĩ tới ai? Sau khi từ chối, em bé nghĩ ra trò chơi gì và chơi cùng ai? Điều đó nói lên tình cảm gì của em?\nTự kiểm tra: lí do đúng phải hợp với việc em bé tự nghĩ ra trò chơi mới để chơi ngay tại nhà."
@@ -917,10 +917,10 @@
      "id": "t2-q30",
      "q": "Câu mở đoạn của đoạn văn ghi lại cảm xúc về một bài thơ cần:",
      "options": [
-      "Kể lại toàn bộ bài thơ",
+      "Kể lại toàn bộ nội dung bài thơ theo từng khổ",
       "Giới thiệu tên bài thơ, tác giả và cảm xúc chung",
-      "Nêu tiểu sử chi tiết của tác giả",
-      "Viết lời chào tạm biệt"
+      "Nêu thật chi tiết tiểu sử, năm sinh của tác giả",
+      "Viết lời cảm ơn và chào tạm biệt người đọc"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Câu mở đoạn của đoạn văn cảm xúc về bài thơ cần viết gì.\nDấu hiệu nhận biết: câu mở đoạn = câu giới thiệu, mở đầu.\nCách nghĩ: khi giới thiệu một bài thơ cho bạn, câu đầu tiên con cần cho bạn biết những thông tin gì? Có nên nói luôn cảm nhận chung của mình không?\nTự kiểm tra: câu mở đoạn chỉ là MỘT câu – điều con chọn có viết gọn được trong một câu mà người đọc vẫn biết đang nói về bài thơ nào không?"
@@ -941,10 +941,10 @@
      "id": "t2-q32",
      "q": "Trong bài Thực hành tiếng Việt, cụm “mặt trời nhô cao” (Chuyện cổ tích về loài người) dùng từ “nhô”. Từ “nhô” gợi tả điều gì?",
      "options": [
-      "Mặt trời ló lên, vượt cao hơn những vật xung quanh",
-      "Mặt trời lặn xuống sau núi",
-      "Mặt trời bị mây che kín",
-      "Mặt trời đứng yên một chỗ"
+      "Mặt trời ló lên, vượt cao hơn vật xung quanh",
+      "Mặt trời lặn dần xuống phía sau dãy núi xa",
+      "Mặt trời bị những đám mây dày che kín mất",
+      "Mặt trời đứng yên một chỗ ở giữa bầu trời"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nghĩa của từ “nhô” trong câu thơ.\nDấu hiệu nhận biết: “nhô” là động từ chỉ một vật trồi lên, ló ra (ví dụ khác: “mỏm đá nhô ra biển”).\nCách nghĩ: khi một vật “nhô” lên thì nó cao hơn hay thấp hơn những vật quanh nó? Mặt trời đang lên hay đang lặn?\nTự kiểm tra: “nhô” khác “lên” – nó gợi hình ảnh vượt lên khỏi những vật xung quanh."
@@ -1089,10 +1089,10 @@
      "id": "t3-q2",
      "q": "Người kể chuyện ngôi thứ ba là người kể:",
      "options": [
-      "Giấu mình, gọi nhân vật bằng tên hoặc bằng đại từ như “nó, cậu ấy, họ”",
-      "Xưng “tôi” và tham gia vào câu chuyện",
-      "Xưng “bạn” để nói với người đọc",
-      "Là nhân vật chính tự kể chuyện mình"
+      "Giấu mình, gọi nhân vật bằng tên hoặc bằng “nó, cậu ấy, họ”",
+      "Xưng “tôi”, vừa kể vừa tham gia vào các sự việc trong truyện",
+      "Xưng “bạn”, trò chuyện trực tiếp với người đọc trong truyện",
+      "Là nhân vật chính, tự kể lại câu chuyện của bản thân mình"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Người kể ngôi thứ ba kể như thế nào.\nDấu hiệu nhận biết: ngôi thứ ba = người được nói tới (nó, họ), không phải người đang nói (tôi).\nCách nghĩ: trong “Gió lạnh đầu mùa”, người kể có xuất hiện, có xưng “tôi” không? Người kể gọi nhân vật bằng gì (Sơn, chị Lan, Hiên...)?\nTự kiểm tra: đối chiếu với “Cô bé bán diêm” – người kể ở đó có đúng như đáp án con chọn không?"
@@ -1149,10 +1149,10 @@
      "id": "t3-q7",
      "q": "Trong “Gió lạnh đầu mùa”, chiếc áo bông cũ mà chị em Sơn đem cho Hiên vốn là của ai?",
      "options": [
-      "Của chị Lan",
-      "Của Sơn",
-      "Của em Duyên – em gái Sơn đã mất",
-      "Của mẹ Sơn"
+      "Của chị Lan, chị gái Sơn",
+      "Của Sơn, từ mùa đông trước",
+      "Của em Duyên, em gái Sơn",
+      "Của mẹ Sơn, từ thời còn trẻ"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nguồn gốc chiếc áo bông cũ.\nDấu hiệu nhận biết: chiếc áo được cất trong nhà vì người từng mặc nó không còn nữa.\nCách nghĩ: Sơn nhớ ra trong nhà có chiếc áo bông cũ không ai mặc. Con nhớ lại đoạn Sơn nghĩ về người em nhỏ của mình.\nTự kiểm tra: áo của người đang mặc hằng ngày thì không phải “áo cũ cất đi”."
@@ -1161,10 +1161,10 @@
      "id": "t3-q8",
      "q": "Trong truyện “Cô bé bán diêm”, những hình ảnh em bé thấy khi quẹt diêm (lò sưởi, bàn ăn, cây thông Nô-en, người bà) thể hiện điều gì?",
      "options": [
-      "Em bé rất thích chơi với lửa",
-      "Em bé đang ngủ say",
-      "Ước mơ được sưởi ấm, no đủ, vui vẻ và được yêu thương",
-      "Em bé muốn bán được nhiều diêm"
+      "Sở thích chơi với lửa, với diêm của em bé",
+      "Giấc ngủ say của em bé trong ngôi nhà ấm áp",
+      "Ước mơ được sưởi ấm, no đủ và được yêu thương",
+      "Mong muốn bán được hết diêm để có nhiều tiền"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Những hình ảnh em bé thấy khi quẹt diêm nói lên điều gì.\nDấu hiệu nhận biết: em bé đang đói, rét, cô đơn trong đêm giao thừa.\nCách nghĩ: em đang thiếu những gì? Lò sưởi giúp em hết gì? Bàn ăn giúp em hết gì? Người bà mang lại cho em điều gì? Những thứ em thấy là thật hay là điều em mong muốn?\nTự kiểm tra: ý con chọn phải giải thích được cả bốn hình ảnh (lò sưởi, bàn ăn, cây thông, người bà), không chỉ một hình ảnh."
@@ -1173,10 +1173,10 @@
      "id": "t3-q9",
      "q": "Trong truyện “Gió lạnh đầu mùa” (Thạch Lam), việc chị em Sơn mang chiếc áo bông cũ cho bé Hiên thể hiện điều gì?",
      "options": [
-      "Sơn muốn khoe áo đẹp",
-      "Hai chị em muốn bỏ đi áo cũ",
-      "Hai chị em bị mẹ bắt phải cho",
-      "Lòng nhân hậu, biết thương và chia sẻ với người nghèo khổ"
+      "Ý muốn khoe với các bạn rằng nhà mình có áo đẹp",
+      "Ý muốn bỏ bớt áo cũ để được mẹ may áo mới",
+      "Sự vâng lời, vì mẹ bắt hai chị em phải cho áo",
+      "Lòng nhân hậu, biết chia sẻ với người nghèo khổ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc cho áo bông cũ thể hiện điều gì ở chị em Sơn.\nDấu hiệu nhận biết: bé Hiên là em bé nghèo, mặc áo rách, run vì rét.\nCách nghĩ: thấy Hiên lạnh, chị em Sơn nghĩ gì? Các em tự nghĩ ra việc cho áo hay bị ai bắt? Việc làm ấy xuất phát từ tấm lòng thế nào?\nTự kiểm tra: đọc lại chi tiết Sơn thấy Hiên co ro vì rét, rồi hai chị em bàn nhau mang áo cho Hiên – ý con chọn có giải thích được cảm xúc và lí do khiến các em làm vậy không?"
@@ -1185,10 +1185,10 @@
      "id": "t3-q10",
      "q": "Cụm danh từ là:",
      "options": [
-      "Tổ hợp từ do danh từ với một số từ ngữ phụ thuộc nó tạo thành",
-      "Một danh từ đứng riêng một mình",
-      "Tổ hợp từ có động từ làm trung tâm",
-      "Một câu hoàn chỉnh có chủ ngữ và vị ngữ"
+      "Tổ hợp từ do danh từ và những từ ngữ phụ thuộc nó tạo thành",
+      "Một danh từ đứng riêng một mình, không có từ nào đi kèm với nó",
+      "Tổ hợp từ do động từ và những từ ngữ phụ thuộc nó tạo thành",
+      "Một câu hoàn chỉnh, có đủ cả hai thành phần chủ ngữ và vị ngữ"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Định nghĩa cụm danh từ.\nDấu hiệu nhận biết: “cụm” = nhiều từ đi với nhau; “danh từ” là phần chính.\nCách nghĩ: ví dụ “những quyển vở mới”: từ nào là danh từ chính? Các từ còn lại đứng quanh để làm gì cho nó?\nTự kiểm tra: thử định nghĩa con chọn với “những quyển vở mới” – có đúng không? Thử tiếp với “đang tưới cây” – nếu định nghĩa cũng đúng với cụm này thì con chọn chưa chính xác."
@@ -1284,7 +1284,7 @@
       "rất nghèo",
       "chiếc áo bông cũ",
       "trong hơn mọi hôm",
-      "chơi cỏ gà ở ngoài cánh đồng"
+      "chơi cỏ gà"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm cụm có động từ làm trung tâm.\nDấu hiệu nhận biết: động từ chỉ hoạt động (chạy, nhìn, lật...); tính từ chỉ đặc điểm (nghèo, cũ, trong...); danh từ chỉ sự vật.\nCách nghĩ: con tìm từ chính của từng cụm và hỏi: từ đó chỉ hoạt động, đặc điểm hay sự vật?\nTự kiểm tra: cụm có “rất” đứng trước thường là cụm tính từ."
@@ -1329,9 +1329,9 @@
      "id": "t3-q22",
      "q": "Theo bài Thực hành tiếng Việt (Cô bé bán diêm), câu nào dưới đây mở rộng chủ ngữ “gió” thành một cụm danh từ?",
      "options": [
-      "Gió thổi rất mạnh.",
-      "Gió đang thổi.",
-      "Gió thổi qua phố.",
+      "Gió thổi rất mạnh ngoài đường phố.",
+      "Gió đang thổi ào ào ngoài sân.",
+      "Gió thổi qua phố suốt cả đêm.",
       "Từng cơn gió lạnh thổi qua phố."
      ],
      "answer": 3,
@@ -1353,10 +1353,10 @@
      "id": "t3-q24",
      "q": "Trong “Cô bé bán diêm”, chủ ngữ “em bé” được mở rộng thành “em bé đáng thương, bụng đói rét”. Việc mở rộng ấy có tác dụng gì?",
      "options": [
-      "Làm câu ngắn gọn hơn",
-      "Cho biết thêm tình cảnh đói rét của em bé, gợi lòng thương cảm",
-      "Cho biết em bé bao nhiêu tuổi",
-      "Làm câu sai ngữ pháp"
+      "Làm cho câu văn ngắn gọn và dễ nhớ hơn trước",
+      "Cho biết tình cảnh khổ sở, gợi lòng thương cảm",
+      "Cho biết em bé trong truyện bao nhiêu tuổi",
+      "Làm cho câu văn bị sai ngữ pháp, khó hiểu hơn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tác dụng của việc mở rộng chủ ngữ bằng cụm danh từ.\nDấu hiệu nhận biết: các từ thêm vào nói về tình trạng và cảm xúc của người kể với em bé.\nCách nghĩ: đọc “em bé” rồi đọc “em bé đáng thương, bụng đói rét” – câu nào cho con biết nhiều hơn? Con cảm thấy thế nào với em bé?\nTự kiểm tra: câu dài thêm thì không thể “ngắn gọn hơn”."
@@ -1377,9 +1377,9 @@
      "id": "t3-q26",
      "q": "Vị ngữ “lật cái vỉ buồm, lục đống quần áo rét” (Gió lạnh đầu mùa) được tạo bởi:",
      "options": [
-      "Hai cụm danh từ",
-      "Hai cụm tính từ",
-      "Một từ láy",
+      "Hai cụm danh từ nối tiếp nhau",
+      "Hai cụm tính từ nối tiếp nhau",
+      "Một từ láy và một cụm danh từ",
       "Hai cụm động từ nối tiếp nhau"
      ],
      "answer": 3,
@@ -1413,10 +1413,10 @@
      "id": "t3-q29",
      "q": "Lời nhân vật trong truyện thường được đánh dấu bằng:",
      "options": [
-      "Dấu ngoặc đơn",
-      "Dấu chấm lửng",
-      "Dấu chấm phẩy",
-      "Dấu ngoặc kép, hoặc dấu gạch ngang đầu dòng"
+      "Dấu ngoặc đơn hoặc dấu ngoặc vuông",
+      "Dấu chấm lửng hoặc dấu chấm than",
+      "Dấu chấm phẩy hoặc dấu chấm hỏi",
+      "Dấu ngoặc kép hoặc dấu gạch ngang"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lời nhân vật được đánh dấu bằng dấu câu nào.\nDấu hiệu nhận biết: nhớ lại cuối truyện “Cô bé bán diêm”: lời mọi người bảo nhau được viết thế nào?\nCách nghĩ: câu “Chắc nó muốn sưởi cho ấm!” nằm giữa hai dấu gì? Còn khi truyện viết hội thoại xuống dòng thì đầu mỗi dòng có dấu gì?\nTự kiểm tra: mở một truyện có hội thoại, xem lời nhân vật được đánh dấu thế nào rồi so với đáp án của con."
@@ -1437,10 +1437,10 @@
      "id": "t3-q31",
      "q": "Ở cuối truyện “Gió lạnh đầu mùa”, khi biết hai con đem áo cho Hiên, mẹ Sơn đã làm gì?",
      "options": [
-      "Mắng hai con rồi bắt đi đòi áo",
-      "Không nói gì và bỏ đi",
-      "Không mắng con, còn cho mẹ Hiên vay tiền để may áo cho Hiên",
-      "Bắt Hiên phải trả tiền chiếc áo"
+      "Mắng hai con một trận rồi bắt hai con đi đòi áo về",
+      "Không nói gì, lặng lẽ cất áo rồi bỏ vào trong nhà",
+      "Không mắng con, còn cho mẹ Hiên vay tiền may áo",
+      "Bắt mẹ con Hiên phải trả tiền cho chiếc áo bông"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách mẹ Sơn đối xử khi biết chuyện.\nDấu hiệu nhận biết: mẹ Hiên mang áo đến trả; mẹ Sơn là người nhân hậu.\nCách nghĩ: một người mẹ tốt bụng khi biết con thương bạn nghèo sẽ trách con hay hiểu con? Mẹ còn nghĩ cách giúp Hiên có áo ấm thế nào?\nTự kiểm tra: cách xử sự đúng phải hợp với chủ đề “yêu thương và chia sẻ” của bài."
@@ -1497,10 +1497,10 @@
      "id": "t3-q36",
      "q": "Trong bài thơ “Con chào mào”, cuối cùng nhân vật “tôi” nhận ra điều gì?",
      "options": [
-      "Phải nhốt chào mào vào lồng thật đẹp",
-      "Chào mào hót không hay bằng các loài chim khác",
-      "Nên chặt cây cao để chim không đậu nữa",
-      "Chào mào sống tự do giữa thiên nhiên mới là đẹp nhất, không cần giữ làm của riêng"
+      "Chào mào phải được nhốt trong chiếc lồng thật đẹp mới quý",
+      "Chào mào hót không hay bằng các loài chim khác trong rừng",
+      "Chào mào sẽ ở lại nếu người ta chặt hết những cây cao",
+      "Chào mào đẹp nhất khi được sống tự do giữa thiên nhiên"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Sự thay đổi trong suy nghĩ của nhân vật “tôi”.\nDấu hiệu nhận biết: lúc đầu “tôi” vội vẽ chiếc lồng trong ý nghĩ, muốn giữ chim cho riêng mình.\nCách nghĩ: sau khi đuổi theo mà chim bay mất, “tôi” vẫn nghe tiếng hót trong lòng. Vậy “tôi” hiểu ra yêu cái đẹp là giữ chặt hay để nó được tự do?\nTự kiểm tra: ý con chọn phải là một suy nghĩ đã thay đổi so với lúc muốn có chiếc lồng."
@@ -1599,10 +1599,10 @@
      "id": "t4-q1",
      "q": "Thơ lục bát được tạo thành từ:",
      "options": [
-      "Các dòng thơ đều có 5 tiếng",
+      "Các khổ bốn dòng, dòng nào cũng có 5 tiếng",
       "Các cặp câu gồm dòng 6 tiếng và dòng 8 tiếng",
-      "Các dòng thơ đều có 7 tiếng",
-      "Các dòng dài ngắn tự do"
+      "Các cặp câu gồm hai dòng đều có 7 tiếng",
+      "Các dòng dài ngắn tự do, không theo quy định nào"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Thơ lục bát gồm những dòng thơ như thế nào.\nDấu hiệu nhận biết: “lục” là sáu, “bát” là tám (như trong “bát giác” – hình tám cạnh).\nCách nghĩ: tên thể thơ có hai con số. Hai con số đó ứng với số tiếng của mấy loại dòng thơ? Hai loại dòng đó đi với nhau thế nào?\nTự kiểm tra: con đếm số tiếng của hai dòng “Công cha như núi Thái Sơn / Nghĩa mẹ như nước trong nguồn chảy ra” để thử lại lựa chọn của mình."
@@ -1661,7 +1661,7 @@
      "options": [
       "Thanh sắc và thanh hỏi",
       "Thanh ngã và thanh nặng",
-      "Thanh ngang (không dấu) và thanh huyền",
+      "Thanh ngang và thanh huyền",
       "Thanh hỏi và thanh huyền"
      ],
      "answer": 2,
@@ -1671,10 +1671,10 @@
      "id": "t4-q7",
      "q": "Thơ lục bát thường được ngắt nhịp như thế nào?",
      "options": [
-      "Nhịp lẻ 3/2",
-      "Nhịp 1/4",
-      "Nhịp 3/3/1",
-      "Nhịp chẵn như 2/2/2, 4/4"
+      "1/5 ở dòng lục, 3/5 ở dòng bát",
+      "5/1 ở dòng lục, 1/7 ở dòng bát",
+      "3/2/1 ở dòng lục, 5/3 ở dòng bát",
+      "2/2/2 ở dòng lục, 4/4 ở dòng bát"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Thơ lục bát thường ngắt nhịp ra sao.\nDấu hiệu nhận biết: dòng lục có 6 tiếng, dòng bát có 8 tiếng.\nCách nghĩ: con đọc to “Công cha / như núi / Thái Sơn”: mỗi nhịp có mấy tiếng? Số đó chẵn hay lẻ?\nTự kiểm tra: ngắt thử dòng “Nghĩa mẹ như nước trong nguồn chảy ra” theo cách đã chọn – đọc lên có tự nhiên không, có chia hết 8 tiếng không?"
@@ -1683,10 +1683,10 @@
      "id": "t4-q8",
      "q": "Theo Tri thức ngữ văn, lục bát biến thể là:",
      "options": [
-      "Thơ không có vần",
-      "Thơ mỗi dòng 5 tiếng",
-      "Thơ mỗi dòng 7 tiếng",
-      "Lục bát không hoàn toàn tuân theo luật thơ lục bát thông thường, có thể biến đổi số tiếng, vần, thanh"
+      "Lục bát được viết liền như văn xuôi, không có vần và không chia dòng",
+      "Thể thơ có 5 tiếng ở mỗi dòng, mỗi khổ thường gồm bốn dòng",
+      "Thể thơ có 7 tiếng ở mỗi dòng, cả bài thường gồm tám dòng",
+      "Lục bát có thay đổi về số tiếng, vần, thanh so với thông thường"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Thế nào là lục bát biến thể.\nDấu hiệu nhận biết: “biến thể” nghĩa là có sự thay đổi so với dạng thông thường.\nCách nghĩ: lục bát thông thường có cặp 6 – 8 tiếng, vần, thanh theo luật. Nếu một bài vẫn là lục bát nhưng có chỗ “thay đổi” thì thay đổi ở đâu?\nTự kiểm tra: lục bát biến thể vẫn là lục bát, nên không thể là thơ năm chữ hay bảy chữ."
@@ -1695,10 +1695,10 @@
      "id": "t4-q9",
      "q": "Ca dao là:",
      "options": [
-      "Truyện kể về các vị thần",
-      "Bài văn nghị luận của nhà văn",
-      "Những bài thơ dân gian, thường ngắn, phần lớn viết theo thể lục bát",
-      "Văn bản thông tin về khoa học"
+      "Truyện dân gian kể về các vị thần và người anh hùng",
+      "Bài văn của nhà văn, nêu ý kiến về một vấn đề đời sống",
+      "Thơ dân gian, thường ngắn, phần lớn theo thể lục bát",
+      "Văn bản cung cấp thông tin về một hiện tượng khoa học"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ca dao là gì.\nDấu hiệu nhận biết: nhớ các câu như “Công cha như núi Thái Sơn...”, “Trâu ơi ta bảo trâu này...”.\nCách nghĩ: những câu này là thơ hay truyện? Do một nhà văn viết hay do nhân dân sáng tác, truyền miệng? Chúng dài hay ngắn, viết theo thể thơ nào?\nTự kiểm tra: thử với câu “Trâu ơi ta bảo trâu này...” – câu ấy có hợp với định nghĩa con chọn không (ngắn hay dài, có vần không, ai sáng tác)?"
@@ -1719,10 +1719,10 @@
      "id": "t4-q11",
      "q": "Từ đa nghĩa là từ:",
      "options": [
-      "Chỉ có một nghĩa duy nhất",
-      "Có nghĩa gốc và một hay nhiều nghĩa chuyển có liên quan với nhau",
-      "Giống âm nhưng nghĩa khác xa nhau",
-      "Có nghĩa trái ngược với từ khác"
+      "Có một nghĩa duy nhất, dùng trong câu nào cũng như nhau",
+      "Có nghĩa gốc và các nghĩa chuyển liên quan với nhau",
+      "Có âm giống với từ khác nhưng nghĩa lại khác xa nhau",
+      "Có nghĩa trái ngược hẳn với nghĩa của một từ khác"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Định nghĩa từ đa nghĩa.\nDấu hiệu nhận biết: “đa” = nhiều (như “đa dạng”).\nCách nghĩ: ví dụ “chân” người, “chân” bàn, “chân” núi: các nghĩa này có chung ý “phần ở dưới cùng” không? Nghĩa nào có trước, nghĩa nào sinh ra sau?\nTự kiểm tra: định nghĩa con chọn phải giải thích được vì sao “chân người”, “chân bàn”, “chân núi” cùng dùng chung một từ “chân”."
@@ -1756,8 +1756,8 @@
      "q": "Cặp từ nào dưới đây (bài Thực hành tiếng Việt, Bài 4) là từ đồng âm?",
      "options": [
       "“cổ” (con cò có cái cổ cao) và “cổ” (chiếc bình cao cổ)",
-      "“trái” (trái xoài) và “trái” (trái núi)",
-      "“bóng” (Lờ đờ bóng ngả trăng chênh) và “bóng” (quả bóng lăn ra khỏi đường biên)",
+      "“trái” (trái xoài trên cây) và “trái” (trái núi)",
+      "“bóng” (bóng ngả trăng chênh) và “bóng” (quả bóng lăn)",
       "“nặng” (túi hoa quả nặng) và “nặng” (bà bị ốm nặng)"
      ],
      "answer": 2,
@@ -1779,10 +1779,10 @@
      "id": "t4-q16",
      "q": "Theo Tri thức ngữ văn, hoán dụ là:",
      "options": [
-      "Biện pháp tu từ dùng từ ngữ vốn chỉ sự vật, hiện tượng này để gọi tên sự vật, hiện tượng khác có quan hệ gần gũi với nó",
-      "Gọi tên sự vật bằng tên sự vật khác có nét tương đồng",
-      "Đối chiếu hai sự vật bằng từ “như”",
-      "Lặp lại một từ nhiều lần"
+      "Gọi tên sự vật, hiện tượng này bằng tên sự vật, hiện tượng khác có quan hệ gần gũi với nó",
+      "Gọi tên sự vật, hiện tượng này bằng tên sự vật, hiện tượng khác có nét tương đồng với nó",
+      "Đối chiếu sự vật, hiện tượng này với sự vật, hiện tượng khác, nối bằng từ so sánh “như”",
+      "Lặp lại một từ ngữ hoặc một cụm từ nhiều lần để nhấn mạnh ý và tạo nhịp điệu cho câu"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Định nghĩa biện pháp hoán dụ.\nDấu hiệu nhận biết: hoán dụ dựa vào mối quan hệ “đi liền”, gần gũi giữa hai sự vật.\nCách nghĩ: “mái nhà tranh, đồng lúa chín” được dùng để chỉ làng quê – hai thứ này giống làng quê hay luôn gắn liền với làng quê?\nTự kiểm tra: dựa vào nét tương đồng là ẩn dụ, không phải hoán dụ."
@@ -1827,10 +1827,10 @@
      "id": "t4-q20",
      "q": "Cụm từ “áo cơm cửa nhà” (bài Thực hành tiếng Việt, Bài 4) là hoán dụ, dùng để chỉ:",
      "options": [
-      "Một cửa hàng bán quần áo",
-      "Bữa cơm trong gia đình",
-      "Cánh cửa của ngôi nhà",
-      "Của cải vật chất, cuộc sống ăn mặc, nhà ở"
+      "Một cửa hàng bán quần áo, đồ ăn",
+      "Bữa cơm sum họp của một gia đình",
+      "Cánh cửa chính của một ngôi nhà",
+      "Đời sống vật chất của con người"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý nghĩa khái quát của cụm “áo cơm cửa nhà”.\nDấu hiệu nhận biết: hoán dụ dùng cái cụ thể, quen thuộc để nói cái khái quát hơn.\nCách nghĩ: áo để mặc, cơm để ăn, nhà để ở. Gộp những thứ ấy lại là nói về điều gì của cuộc sống?\nTự kiểm tra: nghĩa con chọn phải rộng hơn từng thứ riêng lẻ (không chỉ cái áo hay cánh cửa)."
@@ -1839,10 +1839,10 @@
      "id": "t4-q21",
      "q": "Thành ngữ là:",
      "options": [
-      "Một câu hỏi tu từ",
-      "Tổ hợp từ cố định, biểu thị một ý nghĩa hoàn chỉnh, thường có tính hình tượng",
-      "Một từ đơn có nhiều nghĩa",
-      "Một bài thơ lục bát ngắn"
+      "Câu hỏi không cần trả lời, dùng để bộc lộ cảm xúc",
+      "Tổ hợp từ cố định, có nghĩa hoàn chỉnh, giàu hình ảnh",
+      "Từ đơn có một nghĩa gốc và nhiều nghĩa chuyển khác nhau",
+      "Bài thơ lục bát ngắn do nhân dân sáng tác, truyền miệng"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Thành ngữ là gì.\nDấu hiệu nhận biết: nhớ các ví dụ “chân lấm tay bùn”, “một nắng hai sương”.\nCách nghĩ: các ví dụ trên là một từ hay nhiều từ ghép lại? Con có thể đổi chỗ các từ tuỳ ý không (“tay lấm chân bùn”)? Chúng nói một ý trọn vẹn và gợi ra hình ảnh không?\nTự kiểm tra: thử lại định nghĩa con chọn với “một nắng hai sương” – có đúng không?"
@@ -1851,10 +1851,10 @@
      "id": "t4-q22",
      "q": "Thành ngữ “tre già măng mọc” (bài Thực hành tiếng Việt, sau “Cây tre Việt Nam”) có nghĩa là:",
      "options": [
-      "Thế hệ sau nối tiếp, thay thế thế hệ trước",
-      "Cây tre già thì chết",
-      "Măng mọc nhanh hơn tre",
-      "Người già phải trồng tre"
+      "Lớp người sau nối tiếp lớp người trước",
+      "Cây tre già chết thì cả rừng tre lụi tàn",
+      "Cây măng non lớn nhanh hơn cây tre già",
+      "Người già phải trồng tre cho con cháu"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nghĩa bóng của thành ngữ.\nDấu hiệu nhận biết: thành ngữ thường mang nghĩa bóng, phải hiểu cả cụm, không hiểu từng chữ.\nCách nghĩ: măng là tre non. Tre già đi thì có măng mọc lên thay. Hình ảnh ấy giống chuyện gì giữa ông bà, cha mẹ và con cháu?\nTự kiểm tra: nghĩa con chọn phải nói về con người, không chỉ về cây cối."
@@ -1863,10 +1863,10 @@
      "id": "t4-q23",
      "q": "Dòng thơ “Đẽo cày theo ý người ta” (Chuyện cổ nước mình) gợi đến thành ngữ “đẽo cày giữa đường”. Thành ngữ này phê phán điều gì?",
      "options": [
-      "Người chăm chỉ làm ruộng",
-      "Người không có chính kiến, ai bảo gì làm nấy nên chẳng làm nên việc gì",
-      "Người khéo tay làm đồ gỗ",
-      "Người hay đi đường xa"
+      "Người chỉ chăm chỉ làm ruộng mà quên nghỉ ngơi",
+      "Người không có chính kiến, ai bảo gì cũng làm theo",
+      "Người khéo tay làm đồ gỗ mà không chịu dạy ai",
+      "Người hay đi đường xa, bỏ bê công việc trong nhà"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Bài học trong thành ngữ “đẽo cày giữa đường”.\nDấu hiệu nhận biết: anh chàng trong truyện cứ đẽo cày theo lời góp ý của mỗi người qua đường.\nCách nghĩ: nghe theo tất cả mọi người, không tự suy nghĩ thì cái cày cuối cùng ra sao? Thành ngữ chê tính cách gì?\nTự kiểm tra: thành ngữ này dùng để chê, nên nghĩa không thể là một lời khen."
@@ -1911,10 +1911,10 @@
      "id": "t4-q27",
      "q": "Trong văn bản “Cây tre Việt Nam” (Thép Mới), cây tre tượng trưng cho điều gì?",
      "options": [
-      "Sự giàu có của nhà nông",
-      "Những phẩm chất cao quý của con người Việt Nam: cần cù, ngay thẳng, thuỷ chung, bất khuất",
-      "Vẻ đẹp của mùa xuân",
-      "Thành phố hiện đại"
+      "Cuộc sống giàu sang, sung túc của các nhà nông",
+      "Những phẩm chất cao quý của con người Việt Nam",
+      "Vẻ đẹp tươi tắn của mùa xuân trên đất nước ta",
+      "Sự hiện đại, nhộn nhịp của các thành phố lớn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cây tre tượng trưng cho điều gì.\nDấu hiệu nhận biết: tác giả gọi tre là “người bạn thân”, ca ngợi tre thẳng, dẻo dai, gắn bó với người dân.\nCách nghĩ: tre mọc ở đâu cũng xanh tốt, thân thẳng, gắn bó với làng quê, giúp người đánh giặc. Những đức tính đó giống với ai? Tác giả muốn ca ngợi ai qua cây tre?\nTự kiểm tra: điều con chọn phải vừa đúng với cây tre (thân thẳng, dẻo dai, gắn bó với làng, cùng đánh giặc), vừa đúng với con người."
@@ -1923,10 +1923,10 @@
      "id": "t4-q28",
      "q": "Bài thơ lục bát “Chuyện cổ nước mình” (Lâm Thị Mỹ Dạ) thể hiện tình cảm gì?",
      "options": [
-      "Chán ghét những câu chuyện cũ",
-      "Muốn quên đi quá khứ",
-      "Yêu truyện cổ, trân trọng những bài học quý báu ông cha gửi gắm",
-      "Thích truyện nước ngoài hơn"
+      "Chán những câu chuyện cũ, muốn tìm đọc truyện mới",
+      "Buồn vì quá khứ, muốn quên hết những chuyện ngày xưa",
+      "Yêu truyện cổ, trân trọng bài học ông cha gửi gắm",
+      "Thích truyện nước ngoài hơn truyện cổ nước mình"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tình cảm của nhà thơ trong bài “Chuyện cổ nước mình”.\nDấu hiệu nhận biết: câu mở đầu “Tôi yêu truyện cổ nước tôi”.\nCách nghĩ: từ “yêu” ở câu đầu cho biết thái độ của nhà thơ với truyện cổ thế nào? Truyện cổ chứa đựng điều gì mà ông cha để lại cho con cháu?\nTự kiểm tra: tình cảm con chọn phải hợp với câu mở đầu bài thơ và giải thích được vì sao nhà thơ quý những câu chuyện ông cha để lại."
@@ -1959,10 +1959,10 @@
      "id": "t4-q31",
      "q": "Khi viết đoạn văn ghi lại cảm xúc về một bài thơ lục bát, phần thân đoạn nên tập trung vào:",
      "options": [
-      "Chép lại toàn bộ bài thơ",
-      "Kể về cuộc sống hằng ngày của em",
-      "Liệt kê tên các bài thơ khác",
-      "Cảm nhận về nội dung và nét đặc sắc nghệ thuật (vần, nhịp, hình ảnh, biện pháp tu từ)"
+      "Chép lại toàn bộ bài thơ rồi giải nghĩa từng từ",
+      "Kể về cuộc sống hằng ngày của em và gia đình",
+      "Liệt kê tên những bài thơ lục bát khác em đã đọc",
+      "Cảm nhận về nội dung và nghệ thuật của bài thơ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Thân đoạn văn cảm xúc về bài thơ nên viết gì.\nDấu hiệu nhận biết: đoạn văn “ghi lại cảm xúc” – trọng tâm là cảm nhận của con về bài thơ.\nCách nghĩ: sau câu mở đoạn giới thiệu, con cần nói bài thơ hay ở đâu: nói về điều gì, có hình ảnh nào đẹp, vần nhịp ra sao, dùng biện pháp tu từ gì? Những điều đó thuộc phần nào của bài thơ?\nTự kiểm tra: đọc lại tên kiểu bài “ghi lại cảm xúc về một bài thơ” – điều con chọn có phải là cảm nhận, nhận xét của chính con về bài thơ ấy không?"
@@ -1983,10 +1983,10 @@
      "id": "t4-q33",
      "q": "Bài ca dao “Đò từ Đông Ba, đò qua Đập Đá / Đò về Vĩ Dạ, thẳng ngã ba Sình...” được xếp là lục bát biến thể vì:",
      "options": [
-      "Bài không có vần nào",
-      "Mỗi dòng chỉ có 5 tiếng",
-      "Dòng đầu có 8 tiếng chứ không phải 6 tiếng như lục bát thông thường",
-      "Bài được viết bằng văn xuôi"
+      "Các dòng trong bài không hề có vần với nhau",
+      "Mỗi dòng trong bài đều chỉ có 5 tiếng",
+      "Dòng đầu có 8 tiếng chứ không phải 6 tiếng",
+      "Cả bài được viết bằng văn xuôi, không chia dòng"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Điểm khác của bài ca dao so với lục bát thông thường.\nDấu hiệu nhận biết: lục bát thông thường mở đầu bằng dòng 6 tiếng.\nCách nghĩ: con đếm số tiếng của dòng “Đò từ Đông Ba, đò qua Đập Đá”. Có đúng 6 tiếng không?\nTự kiểm tra: bài vẫn có vần và vẫn được viết thành dòng thơ, nên chỗ khác nằm ở số tiếng."
@@ -2020,9 +2020,9 @@
      "q": "Thép Mới viết “Tre là cánh tay của người nông dân”. Câu văn ấy muốn nói điều gì?",
      "options": [
       "Người nông dân có cánh tay làm bằng tre",
-      "Tre giúp người nông dân rất nhiều trong lao động, sản xuất",
-      "Tre mọc ở bờ ruộng của nông dân",
-      "Người nông dân không cần làm việc"
+      "Tre giúp nông dân rất nhiều trong lao động",
+      "Tre mọc rất nhiều ở bờ ruộng của nông dân",
+      "Nhờ có tre, nông dân không cần làm việc nữa"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Ý nghĩa của hình ảnh “cánh tay”.\nDấu hiệu nhận biết: cánh tay là bộ phận giúp con người làm việc.\nCách nghĩ: gọi tre là “cánh tay” của người nông dân thì tre có vai trò gì trong công việc đồng áng? Con nghĩ đến cối xay tre, đòn gánh tre...\nTự kiểm tra: đây là cách nói hình ảnh, không phải nghĩa đen."
@@ -2031,10 +2031,10 @@
      "id": "t4-q37",
      "q": "Hai dòng thơ “Chỉ còn chuyện cổ thiết tha / Cho tôi nhận mặt ông cha của mình” (Chuyện cổ nước mình) thể hiện điều gì?",
      "options": [
-      "Truyện cổ có in hình ông cha",
-      "Nhà thơ không thích truyện cổ",
-      "Truyện cổ giúp con cháu hiểu được tâm hồn, cách sống của ông cha",
-      "Ông cha đã viết ra mọi truyện cổ"
+      "Truyện cổ có in hình khuôn mặt của ông cha",
+      "Nhà thơ thấy truyện cổ không còn hợp với mình",
+      "Truyện cổ giúp con cháu hiểu tâm hồn ông cha",
+      "Mọi truyện cổ đều do ông của nhà thơ viết ra"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ý nghĩa của truyện cổ với nhà thơ.\nDấu hiệu nhận biết: “nhận mặt” ở đây không phải nhìn thấy khuôn mặt, mà là hiểu được con người.\nCách nghĩ: ông cha đã đi xa, nhưng những câu chuyện họ để lại kể về lòng nhân hậu, lẽ công bằng... Đọc truyện cổ, con hiểu thêm điều gì về ông cha?\nTự kiểm tra: “thiết tha” cho thấy nhà thơ rất yêu truyện cổ."
@@ -2100,10 +2100,10 @@
      "id": "t5-q1",
      "q": "Theo Tri thức ngữ văn (Bài 5), kí là:",
      "options": [
-      "Tác phẩm chú trọng ghi chép sự thực, có thể kể sự việc, tả người, tả cảnh, cung cấp thông tin và bộc lộ cảm xúc",
-      "Truyện tưởng tượng về loài vật biết nói",
-      "Thơ có vần, có nhịp",
-      "Truyện cổ do nhân dân sáng tác"
+      "Tác phẩm chú trọng ghi chép sự thực, có kể, tả, bộc lộ cảm xúc",
+      "Tác phẩm tưởng tượng, có nhân vật là loài vật biết nói, biết nghĩ",
+      "Tác phẩm có vần, có nhịp, số tiếng mỗi dòng theo luật nhất định",
+      "Tác phẩm do nhân dân sáng tác, kể về thần tiên và phép lạ"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Định nghĩa thể loại kí.\nDấu hiệu nhận biết: điều quan trọng nhất của kí là viết về những điều có thật.\nCách nghĩ: “Cô Tô”, “Hang Én” kể về nơi có thật, chuyến đi có thật của tác giả. Định nghĩa nào nói đến “sự thực”?\nTự kiểm tra: truyện về loài vật biết nói là truyện đồng thoại, có hư cấu."
@@ -2112,10 +2112,10 @@
      "id": "t5-q2",
      "q": "Du kí là:",
      "options": [
-      "Bài thơ viết về chuyến đi",
-      "Truyện kể về các vị thần",
-      "Thể kí ghi lại những điều mắt thấy tai nghe trong chuyến đi đến một vùng đất",
-      "Bản tin dự báo thời tiết"
+      "Thể thơ bộc lộ nỗi nhớ quê hương của người đang đi xa nhà",
+      "Thể loại truyện kể chuyến phiêu lưu tưởng tượng của các vị thần",
+      "Thể kí ghi lại những điều mắt thấy tai nghe trong chuyến đi",
+      "Bản tin dự báo thời tiết cho những người sắp đi du lịch"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Du kí là gì.\nDấu hiệu nhận biết: “du” trong “du lịch”, “du ngoạn”; “kí” là ghi chép điều có thật.\nCách nghĩ: ghép hai chữ lại: “du kí” là ghi chép về điều gì? Người viết ghi lại những thứ mình làm sao mà biết được?\nTự kiểm tra: thử với bài “Hang Én” – bài ấy có đúng với định nghĩa con chọn không?"
@@ -2184,10 +2184,10 @@
      "id": "t5-q8",
      "q": "Yếu tố miêu tả và biểu cảm trong kí có tác dụng gì?",
      "options": [
-      "Làm cho bài kí dài hơn",
-      "Giúp người đọc hình dung rõ cảnh vật, con người và cảm nhận được tình cảm của tác giả",
-      "Biến bài kí thành truyện cổ tích",
-      "Không có tác dụng gì"
+      "Giúp bài kí dài hơn, dù không thêm được ý nghĩa nào cho bài",
+      "Giúp người đọc hình dung ra cảnh và hiểu tình cảm tác giả",
+      "Biến những sự việc có thật thành chuyện cổ tích có phép lạ",
+      "Giúp người viết không cần kể lại các sự việc đã xảy ra"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Miêu tả và biểu cảm giúp gì cho bài kí.\nDấu hiệu nhận biết: miêu tả = vẽ ra cảnh bằng lời; biểu cảm = nói ra tình cảm.\nCách nghĩ: khi đọc “Mặt biển phẳng lặng như tấm lụa xanh”, con có “thấy” được cảnh không? Khi đọc “lòng trào dâng niềm yêu mến”, con có hiểu tác giả cảm thấy gì không? Vậy hai yếu tố đó giúp người đọc điều gì?\nTự kiểm tra: đáp án đúng phải nói được tác dụng của cả hai yếu tố: miêu tả và biểu cảm."
@@ -2196,10 +2196,10 @@
      "id": "t5-q9",
      "q": "Điểm khác biệt quan trọng nhất giữa kí và truyện là:",
      "options": [
-      "Kí luôn viết bằng thơ",
-      "Kí không có người kể",
-      "Kí ghi lại sự việc, con người có thật, không hư cấu",
-      "Kí chỉ viết về loài vật"
+      "Kí được viết bằng thơ, truyện viết bằng văn xuôi",
+      "Kí không có người kể, còn truyện có người kể",
+      "Kí ghi lại người và việc có thật, không hư cấu",
+      "Kí viết về loài vật, còn truyện viết về con người"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Kí khác truyện ở điểm quan trọng nhất nào.\nDấu hiệu nhận biết: truyện có thể do tác giả tưởng tượng ra (hư cấu).\nCách nghĩ: Dế Mèn biết nói là chuyện tưởng tượng hay chuyện thật? Còn bài “Cô Tô” Nguyễn Tuân ghi lại chuyến ra đảo của chính ông là chuyện tưởng tượng hay chuyện thật?\nTự kiểm tra: điểm khác biệt con chọn phải đúng với “Cô Tô” nhưng sai với truyện Dế Mèn."
@@ -2208,10 +2208,10 @@
      "id": "t5-q10",
      "q": "Văn bản “Cô Tô” (Nguyễn Tuân) viết về điều gì?",
      "options": [
-      "Cuộc sống ở thủ đô Hà Nội",
-      "Một khu rừng nhiệt đới",
-      "Hang động ở Quảng Bình",
-      "Vẻ đẹp của vùng đảo Cô Tô và cuộc sống của người dân trên đảo"
+      "Phố phường Hà Nội và nếp sống của người dân thủ đô",
+      "Một khu rừng nhiệt đới và các loài thú quý hiếm",
+      "Một hang động ở Quảng Bình và chuyến thám hiểm ở đó",
+      "Vùng đảo Cô Tô và cuộc sống của người dân trên đảo"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Bài “Cô Tô” viết về điều gì.\nDấu hiệu nhận biết: nhan đề “Cô Tô” chính là tên một địa danh.\nCách nghĩ: Cô Tô là thành phố, khu rừng hay một vùng đảo ngoài biển? Bài kí tả cảnh vật nơi đó, và còn nói tới ai sống ở đó?\nTự kiểm tra: nhớ một chi tiết trong bài, như cảnh mặt trời mọc trên biển hay cảnh người dân gánh nước ở giếng ngọt – đáp án con chọn có bao gồm được những cảnh ấy không?"
@@ -2233,8 +2233,8 @@
      "q": "“Cửu Long Giang” là tên gọi của dòng sông nào?",
      "options": [
       "Sông Hồng",
-      "Sông Đà",
-      "Sông Cửu Long (sông Mê Công)",
+      "Sông Đồng Nai",
+      "Sông Mê Công",
       "Sông Hương"
      ],
      "answer": 2,
@@ -2256,10 +2256,10 @@
      "id": "t5-q14",
      "q": "Trong “Hang Én”, từ “sảnh chờ” (chỉ khoảng không gian rộng ở cửa hang) được đặt trong dấu ngoặc kép để:",
      "options": [
-      "Đánh dấu lời dẫn trực tiếp",
+      "Đánh dấu lời nói được dẫn trực tiếp của nhân vật",
       "Đánh dấu từ ngữ được hiểu theo nghĩa đặc biệt",
-      "Đánh dấu tên tác phẩm",
-      "Đánh dấu bộ phận giải thích"
+      "Đánh dấu tên của một tác phẩm được nhắc đến",
+      "Đánh dấu bộ phận giải thích cho từ đứng trước"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Công dụng của dấu ngoặc kép ở từ “sảnh chờ”.\nDấu hiệu nhận biết: “sảnh chờ” vốn là nơi đợi trong nhà ga, sân bay, khách sạn – nay lại dùng để gọi một phần của hang động.\nCách nghĩ: từ này có được dùng đúng nghĩa thông thường của nó không? Khi một từ được dùng với nghĩa khác thường, ta đánh dấu nó để làm gì?\nTự kiểm tra: “sảnh chờ” không phải câu nói của ai, nên không phải lời dẫn trực tiếp."
@@ -2280,10 +2280,10 @@
      "id": "t5-q16",
      "q": "Trong “Cô Tô”, câu “Đi ra khơi, xa lắm mà.” được đặt trong dấu ngoặc kép để:",
      "options": [
-      "Đánh dấu tên tác phẩm",
-      "Đánh dấu từ ngữ có hàm ý mỉa mai",
-      "Đánh dấu lời dẫn trực tiếp (lời nói của nhân vật)",
-      "Nối hai địa danh"
+      "Đánh dấu tên của một tác phẩm khác",
+      "Đánh dấu từ ngữ có hàm ý mỉa mai, chê bai",
+      "Đánh dấu lời nói được dẫn trực tiếp",
+      "Nối hai địa danh trong một liên danh"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Công dụng của dấu ngoặc kép trong câu trích.\nDấu hiệu nhận biết: câu trong ngoặc kép có giọng nói tự nhiên như của một người đang trò chuyện.\nCách nghĩ: đây là lời của tác giả kể, hay lời của một người dân trên đảo được nhắc lại nguyên văn?\nTự kiểm tra: tên tác phẩm thường là tên bài, tên sách, không phải một câu nói."
@@ -2304,10 +2304,10 @@
      "id": "t5-q18",
      "q": "Trong “Hang Én”, dấu gạch ngang đặt trước phần nói về “dấu tích của bao nhiêu thế hệ leo vách đá” có tác dụng gì?",
      "options": [
-      "Nối các từ trong một liên danh",
-      "Đánh dấu lời nói trực tiếp",
-      "Đánh dấu từ ngữ mỉa mai",
-      "Đánh dấu bộ phận giải thích, chú thích thêm"
+      "Nối các từ ngữ nằm trong một liên danh",
+      "Đánh dấu lời nói trực tiếp của nhân vật",
+      "Đánh dấu từ ngữ có hàm ý mỉa mai",
+      "Đánh dấu bộ phận giải thích, chú thích"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Công dụng của dấu gạch ngang trong câu văn.\nDấu hiệu nhận biết: phần đứng sau dấu gạch ngang nói rõ thêm về những người leo vách đá.\nCách nghĩ: phần ấy là lời nhân vật, là tên ghép hai địa danh, hay là phần nói thêm cho rõ ý trước nó?\nTự kiểm tra: liên danh là kiểu “Hà Nội – Hải Phòng”, ở đây không có hai tên riêng đặt cạnh nhau."
@@ -2316,10 +2316,10 @@
      "id": "t5-q19",
      "q": "Trong tên riêng “Hô-oắt Lim-bơ” (Hang Én), dấu “-” dùng để:",
      "options": [
-      "Nối các tiếng trong tên riêng nước ngoài được phiên âm",
-      "Đánh dấu lời đối thoại",
-      "Đánh dấu bộ phận giải thích",
-      "Làm dấu trừ trong phép tính"
+      "Nối các tiếng trong tên nước ngoài phiên âm",
+      "Đánh dấu lời đối thoại giữa các nhân vật",
+      "Đánh dấu bộ phận giải thích trong câu văn",
+      "Làm dấu trừ để thực hiện một phép tính"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Công dụng của dấu “-” trong tên người nước ngoài.\nDấu hiệu nhận biết: tên này là tên nước ngoài được viết theo cách đọc tiếng Việt.\nCách nghĩ: tên An-đéc-xen, Ta-go cũng viết như vậy. Dấu “-” giúp ta biết các tiếng nào thuộc cùng một tên?\nTự kiểm tra: trong tên riêng không có phép tính hay lời thoại nào."
@@ -2364,10 +2364,10 @@
      "id": "t5-q23",
      "q": "Bài văn tả cảnh sinh hoạt là bài văn tả:",
      "options": [
-      "Một đồ vật quen thuộc",
-      "Quang cảnh có con người đang hoạt động (phiên chợ, giờ ra chơi, bữa cơm...)",
-      "Cảnh thiên nhiên hoang vắng không có người",
-      "Một câu chuyện tưởng tượng"
+      "Một đồ vật quen thuộc, gắn bó với em",
+      "Quang cảnh có con người đang hoạt động",
+      "Cảnh thiên nhiên hoang vắng, không có người",
+      "Một nhân vật trong câu chuyện tưởng tượng"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tả cảnh sinh hoạt là tả gì.\nDấu hiệu nhận biết: “sinh hoạt” = các hoạt động hằng ngày của con người.\nCách nghĩ: cảnh giờ ra chơi, cảnh phiên chợ, cảnh bữa cơm có điểm gì chung? Trong những cảnh đó có ai, họ đang làm gì?\nTự kiểm tra: thử với đề “Tả giờ ra chơi ở trường em” – đề ấy có hợp với định nghĩa con chọn không?"
@@ -2388,10 +2388,10 @@
      "id": "t5-q25",
      "q": "Khi tả cảnh sinh hoạt, người viết có thể sắp xếp ý theo trình tự nào?",
      "options": [
-      "Theo bảng chữ cái",
-      "Không cần trình tự",
-      "Theo không gian (xa – gần) hoặc theo thời gian (trước – trong – sau)",
-      "Theo số trang trong sách"
+      "Theo thứ tự của bảng chữ cái tiếng Việt",
+      "Viết tuỳ ý, không cần trình tự nào cả",
+      "Theo không gian hoặc theo thời gian",
+      "Theo số trang của bài đọc trong sách"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách sắp xếp ý khi tả cảnh sinh hoạt.\nDấu hiệu nhận biết: khi tả cảnh, ta có thể đi theo vị trí hoặc theo thứ tự thời gian.\nCách nghĩ: nếu tả giờ ra chơi, con có thể tả từ cổng trường vào sân, từ xa lại gần không? Hay tả lúc trống vừa đánh, lúc chơi vui nhất, lúc sắp vào lớp? Hai cách đó là theo gì?\nTự kiểm tra: trình tự con chọn phải giúp người đọc dễ hình dung cảnh – đọc lại hai cách tả giờ ra chơi ở trên xem có khớp không."
@@ -2412,10 +2412,10 @@
      "id": "t5-q27",
      "q": "Để bài văn tả cảnh sinh hoạt sinh động, người viết nên:",
      "options": [
-      "Chỉ liệt kê tên người tham gia",
-      "Dùng từ ngữ gợi tả, biện pháp so sánh, nhân hoá và bộc lộ cảm xúc",
-      "Viết thật ngắn trong một câu",
-      "Chép lại bài văn của bạn"
+      "Liệt kê thật đầy đủ họ tên những người tham gia",
+      "Dùng từ ngữ gợi tả, so sánh, nhân hoá và nêu cảm xúc",
+      "Viết thật ngắn, gói toàn bộ khung cảnh trong một câu",
+      "Chép lại những câu văn hay từ bài làm của bạn khác"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Làm sao để bài tả cảnh sinh hoạt sinh động.\nDấu hiệu nhận biết: “sinh động” = như đang sống, đang diễn ra trước mắt.\nCách nghĩ: so sánh “Chợ có nhiều người.” với “Chợ đông như hội, tiếng rao lanh lảnh, các cô bán hàng tươi cười...”. Câu sau hay hơn nhờ những gì?\nTự kiểm tra: cách con chọn phải giúp người đọc thấy mình như đang đứng giữa khung cảnh ấy."
@@ -2424,10 +2424,10 @@
      "id": "t5-q28",
      "q": "Trong du kí, nội dung nào thường được người viết ghi lại?",
      "options": [
-      "Hành trình, cảnh vật, con người và phong tục nơi đến",
-      "Công thức toán học",
-      "Chuyện tưởng tượng về thần tiên",
-      "Bảng giá các mặt hàng"
+      "Hành trình, cảnh vật và con người nơi đến",
+      "Công thức, phép tính và cách giải bài toán",
+      "Thần tiên, phép lạ và chuyện tưởng tượng",
+      "Tên hàng, giá tiền và số lượng hàng bán ra"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Du kí thường ghi lại những nội dung gì.\nDấu hiệu nhận biết: du kí = ghi chép về chuyến đi.\nCách nghĩ: khi đi du lịch về kể cho bạn nghe, con thường kể những gì: mình đã đi qua đâu, thấy cảnh gì, gặp người như thế nào, họ có tập quán gì?\nTự kiểm tra: nội dung con chọn có phải là những điều người viết tận mắt thấy, tận tai nghe trên đường đi không?"
@@ -2436,10 +2436,10 @@
      "id": "t5-q29",
      "q": "Trong “Cô Tô”, cảnh cái giếng nước ngọt ở đảo Thanh Luân buổi sáng gợi lên điều gì?",
      "options": [
-      "Cuộc sống lao động đông vui, bình yên của người dân trên đảo",
-      "Cơn bão dữ dội đang đến gần",
-      "Hòn đảo vắng vẻ, không có người ở",
-      "Cảnh mặt trời lặn trên biển"
+      "Cuộc sống lao động đông vui, bình yên trên đảo",
+      "Không khí lo sợ khi cơn bão dữ dội đang đến gần",
+      "Sự vắng vẻ của một hòn đảo không có người ở",
+      "Vẻ đẹp của cảnh mặt trời lặn trên biển chiều"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ý nghĩa của cảnh sinh hoạt quanh cái giếng.\nDấu hiệu nhận biết: quanh giếng có người gánh nước, thuyền hợp tác xã đến lấy nước, chuẩn bị ra khơi.\nCách nghĩ: nhiều người cùng làm việc quanh một cái giếng thì không khí ấy vui hay buồn, đông hay vắng? Điều đó nói gì về cuộc sống trên đảo sau bão?\nTự kiểm tra: đoạn này tả con người sinh hoạt, không tả bão hay hoàng hôn."
@@ -2460,10 +2460,10 @@
      "id": "t5-q31",
      "q": "Đoạn văn nào dưới đây mang đặc điểm của thể kí?",
      "options": [
-      "Ngày xửa ngày xưa, có một con rồng sống dưới biển sâu.",
-      "Chú Dế Mèn vươn vai, rung râu rồi cất tiếng nói.",
-      "Hè vừa rồi, tôi cùng bố ra thăm đảo Lý Sơn. Những cánh đồng tỏi xanh mướt trải dài làm tôi ngỡ ngàng.",
-      "Mây ơi, mây bay đi đâu thế?"
+      "Ngày xửa ngày xưa, có một con rồng sống dưới biển sâu, ngày đêm canh giữ kho ngọc quý.",
+      "Chú Dế Mèn vươn vai, rung râu rồi cất tiếng chào chị Cỏ Non vừa mới thức dậy bên hang.",
+      "Hè vừa rồi, tôi cùng bố ra thăm đảo Lý Sơn, ngỡ ngàng trước cánh đồng tỏi xanh mướt.",
+      "Mây ơi, mây bay đi đâu thế? Cho em theo với, về quê thăm bà, thăm cánh diều chiều gió!"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Đoạn nào có đặc điểm của thể kí.\nDấu hiệu nhận biết: kí ghi lại chuyện CÓ THẬT, người viết thường xưng “tôi”, có thời gian, địa điểm cụ thể.\nCách nghĩ: với mỗi đoạn, con hỏi: đây là chuyện tưởng tượng hay chuyện thật? Có thời gian, địa danh thật không? Người viết có kể điều chính mình thấy không?\nTự kiểm tra: đoạn con chọn phải có đủ ba dấu hiệu: chuyện thật, có thời gian hoặc địa danh cụ thể, người viết xưng “tôi” kể điều mình thấy."
@@ -2496,10 +2496,10 @@
      "id": "t5-q34",
      "q": "Trong bài thơ “Cửu Long Giang ta ơi”, hình ảnh “Chín nhánh sông vàng” gợi điều gì về dòng Mê Kông?",
      "options": [
-      "Dòng sông bị khô cạn",
-      "Dòng sông có chín cây cầu vàng",
-      "Nước sông rất trong và lạnh",
-      "Sự giàu có, trù phú mà dòng sông mang lại cho miền Nam"
+      "Cảnh dòng sông bị khô cạn, đồng ruộng nứt nẻ",
+      "Hình ảnh chín cây cầu vàng bắc ngang sông",
+      "Dòng nước sông rất trong và lạnh quanh năm",
+      "Sự giàu có, trù phú mà dòng sông mang lại"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý nghĩa của hình ảnh “Chín nhánh sông vàng”.\nDấu hiệu nhận biết: “vàng” ở đây gợi màu phù sa và cả sự quý giá; “chín nhánh” gợi tên Cửu Long.\nCách nghĩ: sông mang nặng phù sa thì đồng ruộng hai bên thế nào? Màu “vàng” thường gợi sự nghèo khó hay sự sung túc?\nTự kiểm tra: dòng sông khô cạn thì không thể có “chín nhánh” chảy về biển."
@@ -2790,9 +2790,9 @@
      "q": "Trong dòng ca dao “Lờ đờ bóng ngả trăng chênh”, từ “bóng” có nghĩa là:",
      "options": [
       "Hình ảnh của sự vật in lại, phản chiếu",
-      "Quả bóng để chơi thể thao",
-      "Bề mặt nhẵn, sáng loáng",
-      "Một loại đèn"
+      "Quả bóng tròn dùng để chơi thể thao",
+      "Bề mặt nhẵn, sáng loáng như được đánh kĩ",
+      "Loại đèn điện dùng để thắp sáng ban đêm"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nghĩa của từ “bóng” trong dòng ca dao.\nDấu hiệu nhận biết: dòng ca dao tả cảnh đêm trăng trên sông; “bóng” đi cùng “ngả” và “trăng chênh”.\nCách nghĩ: dưới ánh trăng nghiêng, cái gì của cây cối, con thuyền ngả dài trên mặt nước?\nTự kiểm tra: “bóng” trong câu này là từ đồng âm với “bóng” trong “quả bóng”."
@@ -2825,9 +2825,9 @@
      "id": "t6-q21",
      "q": "Trong câu “Chúng em xin hứa sẽ học tập thật tốt.” (học sinh nói với thầy cô), từ “chúng em” là:",
      "options": [
-      "Đại từ ngôi thứ ba số nhiều",
-      "Đại từ ngôi thứ nhất số ít",
-      "Đại từ ngôi thứ hai số nhiều",
+      "Đại từ ngôi thứ ba số nhiều, không gồm người nghe",
+      "Đại từ ngôi thứ nhất số ít, không gồm người nghe",
+      "Đại từ ngôi thứ hai số nhiều, gồm tất cả người nghe",
       "Đại từ ngôi thứ nhất số nhiều, không gồm người nghe"
      ],
      "answer": 3,
@@ -2837,10 +2837,10 @@
      "id": "t6-q22",
      "q": "Thành ngữ “ăn xổi ở thì” (bài Thực hành tiếng Việt, Bài 1) có nghĩa là:",
      "options": [
-      "Ăn uống đúng giờ giấc",
-      "Sống ở một nơi rất lâu",
-      "Chỉ lo cái trước mắt, không tính chuyện lâu dài",
-      "Chăm chỉ làm ăn"
+      "Ăn uống điều độ, đúng giờ giấc mỗi ngày",
+      "Sống gắn bó rất lâu ở cùng một nơi",
+      "Chỉ lo cái trước mắt, không tính lâu dài",
+      "Chăm chỉ làm ăn để dành dụm cho mai sau"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nghĩa của thành ngữ.\nDấu hiệu nhận biết: “ăn xổi” là món muối ăn ngay, chưa kịp ngấu; “ở thì” là ở tạm một thời gian.\nCách nghĩ: ăn vội, ở tạm thì người đó có tính chuyện lâu dài không? Nếu ai đó làm nhà, đào hang thật sơ sài cho xong thì người đó đang sống ra sao?\nTự kiểm tra: thành ngữ mang ý chê, nên nghĩa không phải một lời khen."
@@ -2921,10 +2921,10 @@
      "id": "t6-q29",
      "q": "Từ láy “véo von” (bài Thực hành tiếng Việt, Bài 1) gợi tả điều gì?",
      "options": [
-      "Dáng đi khệnh khạng",
-      "Màu sắc sặc sỡ",
-      "Mùi thơm ngào ngạt",
-      "Âm thanh cao, trong, nghe êm tai"
+      "Dáng đi chậm chạp, khệnh khạng",
+      "Màu sắc tươi, nổi, sặc sỡ",
+      "Mùi thơm nồng nàn, ngào ngạt",
+      "Âm thanh cao, trong, êm tai"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nghĩa gợi tả của từ láy “véo von”.\nDấu hiệu nhận biết: “véo von” thuộc nhóm từ láy mô phỏng âm thanh trong bài.\nCách nghĩ: ta hay dùng “véo von” khi nói về tiếng gì – tiếng chim hót, tiếng sáo hay tiếng sấm? Âm thanh ấy cao hay trầm, dễ nghe hay chói tai?\nTự kiểm tra: từ mô phỏng âm thanh thì không tả màu sắc hay mùi."
@@ -2969,10 +2969,10 @@
      "id": "t6-q33",
      "q": "Văn bản “Cây tre Việt Nam” (Thép Mới) ca ngợi điều gì?",
      "options": [
-      "Cách trồng và chăm sóc cây tre",
-      "Vẻ đẹp của các thành phố hiện đại",
-      "Một chuyến đi khám phá hang động",
-      "Cây tre gắn bó với con người, tượng trưng cho phẩm chất cao quý của dân tộc Việt Nam"
+      "Cây tre, với cách trồng, chăm sóc và thu hoạch hằng năm",
+      "Vẻ đẹp của các thành phố hiện đại trên đất Việt Nam",
+      "Một chuyến đi khám phá hang động lớn nhất Việt Nam",
+      "Cây tre, biểu tượng cho phẩm chất của người Việt Nam"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nội dung chính của “Cây tre Việt Nam”.\nDấu hiệu nhận biết: tác giả gọi tre là “cánh tay của người nông dân”, tả tre “xung phong” chống giặc.\nCách nghĩ: tre được nhân hoá, mang những đức tính như con người. Vậy tác giả mượn hình ảnh tre để ca ngợi ai, điều gì?\nTự kiểm tra: văn bản không phải bài hướng dẫn trồng cây."

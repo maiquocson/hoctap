@@ -390,10 +390,10 @@
      "id": "t1-q29",
      "q": "A: What's on TV tonight?\nB: ______",
      "options": [
-      "There's a good film on VTV3 at 8 p.m.",
-      "I watch TV every day.",
-      "Yes, I do.",
-      "Because it's funny."
+      "There's a good film on VTV3.",
+      "I watch TV with my family.",
+      "Yes, I do. I like films.",
+      "Because it's very funny."
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Chọn câu trả lời phù hợp cho câu hỏi của A.\nDấu hiệu nhận biết: \"What's on TV tonight?\" = Tối nay trên tivi có (chiếu) gì?\nCách nghĩ: A hỏi về TỐI NAY và hỏi \"cái gì\" đang chiếu. Câu trả lời đúng phải cho A biết thông tin đó, không nói về thói quen hay lí do.\nTự kiểm tra: Câu hỏi bắt đầu bằng \"What\" nên không trả lời Yes / No – loại câu đó.\nTừ vựng: What's on? (phr) = đang chiếu gì?; tonight (adv) = tối nay."
@@ -1219,9 +1219,9 @@
      "id": "t3-q26",
      "q": "A: Which city did you visit last year?\nB: ______",
      "options": [
-      "I visited Singapore. It was clean and beautiful.",
+      "I visited Singapore.",
       "I visit Singapore every year.",
-      "Yes, I did.",
+      "Yes, I did. It was fun.",
       "It's in Asia."
      ],
      "answer": 0,
@@ -1603,10 +1603,10 @@
      "id": "t4-q23",
      "q": "A: What will your future house look like?\nB: ______",
      "options": [
-      "It looks very old.",
-      "I lived in a flat.",
-      "It will be a big house with a garden.",
-      "Yes, it will."
+      "It looks very old now.",
+      "I lived in a small flat.",
+      "It will be a big house.",
+      "Yes, it will be big."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Chọn câu trả lời phù hợp.\nDấu hiệu nhận biết: \"What will ... look like?\" = (nó) sẽ trông như thế nào? – hỏi về tương lai.\nCách nghĩ: Câu trả lời cần miêu tả ngôi nhà và dùng cùng thì với câu hỏi.\nTự kiểm tra: Câu hỏi bắt đầu bằng \"What\" nên không trả lời Yes / No – loại.\nTừ vựng: future (adj) = tương lai; look like (phr) = trông như thế nào."
@@ -1615,13 +1615,13 @@
      "id": "t4-q24",
      "q": "A: Will you have a robot in your future house?\nB: ______",
      "options": [
-      "Yes, I do. It helps me.",
-      "No, I didn't.",
-      "Yes, I will. It will help me with the housework.",
-      "Yes, it is."
+      "Yes, I do. It helps me a lot.",
+      "No, I didn't have a robot.",
+      "Yes, I will. It will help me.",
+      "Yes, it is. It's a robot."
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Chọn câu trả lời phù hợp.\nDấu hiệu nhận biết: Câu hỏi bắt đầu bằng \"Will you...?\"\nCách nghĩ: Câu hỏi Will...? trả lời ngắn bằng Yes / No + chủ ngữ + trợ động từ nào?\nTự kiểm tra: \"No, I didn't\" dùng cho câu hỏi Did you...? – loại.\nTừ vựng: robot (n) = người máy; future (adj) = tương lai; housework (n) = việc nhà."
+     "hint": "Đề hỏi gì? Chọn câu trả lời phù hợp.\nDấu hiệu nhận biết: Câu hỏi bắt đầu bằng \"Will you...?\"\nCách nghĩ: Câu hỏi Will...? trả lời ngắn bằng Yes / No + chủ ngữ + trợ động từ nào?\nTự kiểm tra: \"No, I didn't\" dùng cho câu hỏi Did you...? – loại.\nTừ vựng: robot (n) = người máy; future (adj) = tương lai; help (v) = giúp đỡ."
     },
     {
      "id": "t4-q25",
@@ -2016,10 +2016,10 @@
      "id": "t5-q23",
      "q": "A: What should we do to save energy?\nB: ______",
      "options": [
-      "Yes, we should.",
+      "Yes, we should save energy.",
       "We saved energy yesterday.",
-      "We should turn off the lights when we leave a room.",
-      "It's very green."
+      "We should turn off the lights.",
+      "It's very green and clean."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Chọn câu trả lời phù hợp.\nDấu hiệu nhận biết: \"What should we do...?\" = Chúng ta nên làm gì...? -> câu trả lời là một lời khuyên.\nCách nghĩ: Câu trả lời cần nêu một việc cụ thể giúp tiết kiệm năng lượng, dùng \"should\".\nTự kiểm tra: Câu hỏi bắt đầu bằng \"What\" nên không trả lời Yes / No – loại.\nTừ vựng: should (modal) = nên; save (v) = tiết kiệm; energy (n) = năng lượng."
@@ -2393,10 +2393,10 @@
      "id": "t6-q19",
      "q": "A: What can your robot do?\nB: ______",
      "options": [
-      "It can do the washing and water the plants.",
-      "Yes, it can.",
+      "It can water the plants.",
+      "Yes, it can. It's strong.",
       "It is the biggest robot.",
-      "It is in the kitchen."
+      "It is in the kitchen now."
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Chọn câu trả lời phù hợp.\nDấu hiệu nhận biết: \"What can your robot do?\" = Người máy của bạn có thể làm gì?\nCách nghĩ: Câu hỏi hỏi về những VIỆC người máy làm được. Câu trả lời nên có \"can\" + việc làm.\nTự kiểm tra: Câu hỏi bắt đầu bằng \"What\" nên không trả lời Yes / No – loại.\nTừ vựng: robot (n) = người máy; do (v) = làm."

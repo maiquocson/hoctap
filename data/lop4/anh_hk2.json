@@ -232,9 +232,9 @@
      "id": "t1-q15",
      "q": "A: Where do you live?\nB: ___",
      "options": [
-      "It's a busy street.",
-      "I'm nine years old.",
-      "I'm from Viet Nam.",
+      "It's a busy street in the city.",
+      "I'm nine years old today.",
+      "I'm from Viet Nam, not Japan.",
       "I live at 9 Quang Trung Street."
      ],
      "answer": 3,
@@ -1170,10 +1170,10 @@
      "id": "t3-q24",
      "q": "A: What does your grandfather look like?\nB: ___",
      "options": [
-      "He's seventy.",
-      "He's big. He has short hair.",
+      "He's seventy years old.",
+      "He's tall and slim.",
       "He's a farmer.",
-      "She's slim."
+      "She's short and slim."
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Chọn câu tả ngoại hình của ông.\nDấu hiệu nhận biết: 'look like' hỏi ngoại hình; 'grandfather' là nam.\nCách nghĩ: câu trả lời phải dùng đại từ đúng và tả dáng người / mái tóc, không nói tuổi hay nghề.\nTự kiểm tra: ông là nam nên không dùng She.\nTừ vựng: grandfather (n) = ông; look like (v) = trông như."
@@ -2417,9 +2417,9 @@
      "id": "t6-q23",
      "q": "A: We want to buy some books. How can we get to the bookshop?\nB: ___",
      "options": [
-      "It says 'stop'.",
-      "It was sunny.",
-      "Great! Let's go.",
+      "It says 'stop' on the sign.",
+      "It was sunny and hot.",
+      "Great! Let's go there now.",
       "Go straight and turn left."
      ],
      "answer": 3,

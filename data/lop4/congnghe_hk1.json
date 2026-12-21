@@ -99,9 +99,9 @@
      "id": "t1-q5",
      "q": "Vì sao người ta trồng hoa, cây cảnh ở công viên, đường phố?",
      "options": [
-      "Để làm đẹp cảnh quan, tạo không gian xanh mát",
-      "Để lấy gỗ làm nhà",
-      "Để thu hoạch lương thực bán",
+      "Để cảnh quan đẹp, xanh mát hơn",
+      "Để lấy gỗ làm nhà, đóng bàn ghế",
+      "Để thu hoạch lương thực đem bán",
       "Để làm nơi chăn thả trâu bò"
      ],
      "answer": 0,
@@ -185,8 +185,8 @@
      "options": [
       "Khí oxygen (O₂)",
       "Khí carbon dioxide (CO₂)",
-      "Hơi nước nóng",
-      "Khói bụi"
+      "Khí nitrogen (N₂)",
+      "Khói bụi từ xe cộ, nhà máy"
      ],
      "answer": 1,
      "recall": true
@@ -221,8 +221,8 @@
      "options": [
       "Khí oxygen (O₂)",
       "Khí carbon dioxide (CO₂)",
-      "Hơi nước hoa",
-      "Khí trong lành"
+      "Khí hydrogen (H₂)",
+      "Khí trong lành giàu oxygen"
      ],
      "answer": 1,
      "recall": true
@@ -255,10 +255,10 @@
      "id": "t1-q18",
      "q": "Hoa, cây cảnh giúp con người thể hiện tình cảm bằng cách nào?",
      "options": [
-      "Dùng làm quà tặng trong các dịp đặc biệt",
-      "Dùng làm thức ăn hằng ngày",
-      "Dùng làm nhiên liệu đun nấu",
-      "Dùng làm vật liệu xây nhà"
+      "Dùng làm quà tặng dịp đặc biệt",
+      "Dùng làm thức ăn hằng ngày cho gia đình",
+      "Dùng làm nhiên liệu đun nấu trong bếp",
+      "Dùng làm vật liệu xây nhà, đóng tủ"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách hoa, cây cảnh giúp ta bày tỏ tình cảm.\nDấu hiệu nhận biết: “thể hiện tình cảm” là cho người khác biết mình yêu quý, biết ơn họ.\nCách nghĩ: Ngày 20/11 hay sinh nhật bạn, con mang hoa đến để làm gì?\nTự kiểm tra: cách con chọn phải làm người nhận thấy vui và được quan tâm."
@@ -315,10 +315,10 @@
      "id": "t1-q23",
      "q": "Nhà bác Minh mở cửa hàng mới. Món quà nào phù hợp để chúc mừng ngày khai trương?",
      "options": [
-      "Một bao xi măng",
+      "Một bao xi măng để sửa cửa hàng",
       "Một chậu cây cảnh hoặc lẵng hoa",
-      "Một chiếc xẻng cũ",
-      "Một túi trấu hun"
+      "Một chiếc xẻng cũ đã dùng nhiều năm",
+      "Một túi trấu hun để trồng cây"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Chọn quà phù hợp ngày khai trương.\nDấu hiệu nhận biết: “khai trương” là một dịp vui, sách có nêu là dịp tặng hoa, cây cảnh.\nCách nghĩ: Món quà chúc mừng nên đẹp, mang ý nghĩa tốt lành. Con nghĩ xem món nào trong bốn món người ta thường mang đến cửa hàng mới?\nTự kiểm tra: Món quà con chọn có làm người nhận vui và cửa hàng đẹp hơn không?"
@@ -339,10 +339,10 @@
      "id": "t1-q25",
      "q": "Hoa hướng dương thường được tặng với ý nghĩa gì (theo phần Vận dụng)?",
      "options": [
-      "Sự buồn bã, chia li",
-      "Sự giận dữ",
-      "Sự chân thành, sức sống mạnh mẽ, hướng về phía trước",
-      "Sự lười biếng"
+      "Nỗi buồn khi phải chia li, xa cách",
+      "Sự giận dữ, không muốn gặp lại nhau",
+      "Sự chân thành và sức sống mạnh mẽ",
+      "Lời nhắc bạn bớt lười biếng"
      ],
      "answer": 2,
      "recall": true
@@ -352,9 +352,9 @@
      "q": "Việc nào sau đây KHÔNG phải là lợi ích của hoa, cây cảnh?",
      "options": [
       "Cung cấp lương thực chính cho con người",
-      "Trang trí cảnh quan",
-      "Làm sạch không khí",
-      "Thể hiện tình cảm"
+      "Trang trí, làm đẹp cảnh quan xung quanh",
+      "Hấp thụ khí CO₂, làm sạch không khí",
+      "Làm quà tặng để thể hiện tình cảm"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tìm ý không phải lợi ích của hoa, cây cảnh.\nDấu hiệu nhận biết: chữ “KHÔNG” → ba ý là lợi ích đã học, một ý thì không.\nCách nghĩ: Con nhắc lại 4 lợi ích trong 4 mục của bài. Ý nào không nằm trong 4 mục đó?\nTự kiểm tra: Hoa, cây cảnh trồng để ngắm, không phải cây như lúa, ngô."
@@ -375,10 +375,10 @@
      "id": "t1-q28",
      "q": "Hoa, cây cảnh giúp tinh thần con người như thế nào?",
      "options": [
-      "Làm con người mệt mỏi hơn",
-      "Tạo không gian xanh mát, giúp con người thư giãn, gần gũi thiên nhiên",
-      "Làm phòng ở chật chội, tối tăm",
-      "Làm con người xa rời thiên nhiên"
+      "Làm con người mệt mỏi, căng thẳng hơn",
+      "Giúp con người thư giãn, thoải mái",
+      "Làm phòng ở chật chội, tối tăm, khó chịu",
+      "Khiến con người xa rời thiên nhiên, bạn bè"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Hoa, cây cảnh tác động thế nào đến tinh thần.\nDấu hiệu nhận biết: “tinh thần” là cảm giác vui, buồn, thoải mái hay mệt mỏi.\nCách nghĩ: Khi ngồi trong căn phòng có chậu cây xanh, con cảm thấy thế nào?\nTự kiểm tra: lợi ích phải là điều tốt cho con người."
@@ -387,10 +387,10 @@
      "id": "t1-q29",
      "q": "Bạn Hoa nói: “Cây cảnh chỉ để làm đẹp, không có ích gì khác.” Theo con, ý kiến đó thế nào?",
      "options": [
-      "Chưa đúng, vì cây cảnh còn làm sạch không khí và cung cấp oxygen",
-      "Đúng, cây cảnh chỉ để làm đẹp",
+      "Chưa đúng, vì cây cảnh còn làm sạch không khí",
+      "Đúng, vì cây cảnh trồng ra để ngắm cho vui",
       "Đúng, vì cây cảnh làm không khí bẩn hơn",
-      "Chưa đúng, vì cây cảnh dùng để làm lương thực"
+      "Chưa đúng, vì cây cảnh còn dùng làm lương thực"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nhận xét ý kiến của bạn Hoa.\nDấu hiệu nhận biết: bài học có 4 lợi ích, không chỉ một.\nCách nghĩ: Ngoài trang trí, con nhớ lại các mục 2 và 3 của bài nói về không khí và khí oxygen. Ý kiến của Hoa đã nói đủ chưa?\nTự kiểm tra: Lí do con chọn phải đúng với nội dung bài, không phải một lợi ích sai."
@@ -471,9 +471,9 @@
      "q": "Hoa hồng có những màu nào?",
      "options": [
       "Nhiều màu như trắng, hồng, đỏ",
-      "Chỉ có màu đỏ",
-      "Chỉ có màu trắng",
-      "Chỉ có màu xanh lá"
+      "Chỉ có một màu đỏ thắm",
+      "Chỉ có hai màu đỏ và trắng",
+      "Màu xanh lá giống như thân cây"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Màu sắc của hoa hồng.\nDấu hiệu nhận biết: con đã thấy hoa hồng ở chợ hoa, trong vườn.\nCách nghĩ: Có phải mọi bông hồng con từng thấy đều cùng một màu không?\nTự kiểm tra: đọc kĩ chữ “chỉ” trong các lựa chọn."
@@ -494,10 +494,10 @@
      "id": "t2-q4",
      "q": "Ngoài làm quà tặng, hoa hồng còn được dùng làm gì?",
      "options": [
-      "Làm lương thực",
+      "Làm lương thực thay cho gạo, ngô",
       "Làm nguyên liệu sản xuất nước hoa",
-      "Làm gỗ đóng bàn ghế",
-      "Làm giá thể trồng cây"
+      "Làm gỗ đóng bàn ghế, giường tủ",
+      "Làm giá thể để trồng cây trong chậu"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Một công dụng khác của hoa hồng.\nDấu hiệu nhận biết: hoa hồng có mùi thơm dễ chịu.\nCách nghĩ: Mùi thơm của hoa có thể được lấy ra để làm sản phẩm gì con hay thấy?\nTự kiểm tra: công dụng con chọn phải dùng đến bông hoa thơm."
@@ -542,9 +542,9 @@
      "id": "t2-q8",
      "q": "Đào phai có đặc điểm gì?",
      "options": [
-      "Hoa màu đỏ thắm",
-      "Hoa màu vàng tươi",
-      "Thân mọng nước, có gai",
+      "Hoa màu đỏ thắm, cánh dày và cứng",
+      "Hoa màu vàng tươi, có năm cánh to",
+      "Thân mọng nước, có nhiều gai nhọn",
       "Hoa màu hồng nhạt, trông mỏng manh"
      ],
      "answer": 3,
@@ -663,9 +663,9 @@
      "q": "Đặc điểm nào giúp cây xương rồng sống được ở nơi khô hạn?",
      "options": [
       "Thân mọng nước, lá biến thành gai",
-      "Lá to, bản rộng",
-      "Rễ sống dưới nước",
-      "Thân rỗng, nhẹ"
+      "Lá to, bản rộng, mọc thành tán dày",
+      "Rễ sống ngập trong nước ao hồ",
+      "Thân rỗng, nhẹ, nổi được trên nước"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tìm đặc điểm giúp xương rồng chịu hạn.\nDấu hiệu nhận biết: nơi khô hạn rất ít nước, cây phải giữ nước trong mình.\nCách nghĩ: Cây giữ nước ở đâu? Lá to hay lá nhỏ thì bốc hơi nước nhiều hơn? Lá của xương rồng trông như thế nào?\nTự kiểm tra: Đặc điểm con chọn phải giúp cây tiết kiệm nước."
@@ -908,10 +908,10 @@
      "id": "t3-q5",
      "q": "Vì sao đáy chậu trồng cây cần có lỗ thoát nước?",
      "options": [
-      "Để nước thừa chảy ra, rễ cây không bị úng",
-      "Để chậu nhẹ hơn khi bê",
-      "Để giá thể trôi ra ngoài",
-      "Để côn trùng chui vào chậu"
+      "Để nước thừa chảy ra ngoài",
+      "Để chậu nhẹ hơn, dễ bê đi chỗ khác",
+      "Để giá thể theo nước trôi bớt ra ngoài",
+      "Để côn trùng có lối chui vào chậu"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hỏi tác dụng của lỗ ở đáy chậu.\nDấu hiệu nhận biết: lỗ ở đáy → nước đi ra.\nCách nghĩ: Nếu tưới nhiều mà nước không có đường ra thì nước đọng ở đâu? Rễ ngâm nước lâu ngày sẽ ra sao?\nTự kiểm tra: Tác dụng con chọn phải có lợi cho rễ cây."
@@ -956,10 +956,10 @@
      "id": "t3-q9",
      "q": "Con có thể làm chậu trồng cây từ vật liệu tái chế nào?",
      "options": [
-      "Sách giáo khoa mới",
-      "Ổ cắm điện",
+      "Sách giáo khoa mới mua đầu năm",
+      "Ổ cắm điện còn dính dây điện",
       "Chai nhựa, hộp cũ đã qua sử dụng",
-      "Bóng đèn đang sáng"
+      "Bóng đèn thuỷ tinh đang thắp sáng"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm vật liệu tái chế làm được chậu.\nDấu hiệu nhận biết: “tái chế” là dùng lại đồ cũ không cần nữa.\nCách nghĩ: Đồ cũ nào có thể cắt, khoét lỗ để đựng giá thể mà an toàn? Đồ dùng điện có an toàn không?\nTự kiểm tra: Vật liệu con chọn phải là đồ bỏ đi và không gây nguy hiểm."
@@ -980,9 +980,9 @@
      "id": "t3-q11",
      "q": "Giá thể là gì?",
      "options": [
-      "Dụng cụ để tưới nước",
-      "Loại chậu làm bằng sứ",
-      "Phân bón hoá học",
+      "Dụng cụ đựng nước để tưới cây trong chậu",
+      "Loại chậu bằng sứ dùng để trồng cây cảnh",
+      "Loại phân bón hoá học rắc quanh gốc cây mỗi tháng",
       "Vật liệu dùng thay đất để trồng cây trong chậu"
      ],
      "answer": 3,
@@ -1016,10 +1016,10 @@
      "id": "t3-q14",
      "q": "Giá thể trấu hun được làm từ đâu?",
      "options": [
-      "Vỏ quả dừa",
-      "Vụn gỗ khi cưa",
-      "Vỏ hạt thóc (trấu) đem hun",
-      "Đá xay nhỏ"
+      "Vỏ quả dừa đem xé nhỏ",
+      "Vụn gỗ rơi ra khi cưa",
+      "Vỏ hạt thóc đem hun",
+      "Đá núi đem xay nhỏ"
      ],
      "answer": 2,
      "recall": true
@@ -1028,10 +1028,10 @@
      "id": "t3-q15",
      "q": "Giá thể mùn cưa là gì?",
      "options": [
-      "Vỏ hạt thóc đem hun",
+      "Vỏ hạt thóc đem hun cháy đen",
       "Vụn gỗ nhỏ tạo ra khi cưa gỗ",
-      "Sợi vỏ quả dừa",
-      "Cát mịn ở biển"
+      "Sợi xơ tách từ vỏ quả dừa",
+      "Cát mịn lấy từ bờ biển"
      ],
      "answer": 1,
      "recall": true
@@ -1100,10 +1100,10 @@
      "id": "t3-q21",
      "q": "Găng tay làm vườn có tác dụng gì?",
      "options": [
-      "Bảo vệ tay và giữ tay sạch khi làm việc",
-      "Giúp cây mau lớn",
-      "Dùng để đựng nước tưới",
-      "Dùng để cắt cành"
+      "Bảo vệ tay và giữ tay sạch",
+      "Giúp cây mau lớn, ra nhiều hoa",
+      "Đựng nước để tưới cho cây",
+      "Cắt tỉa cành khô, lá úa"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tác dụng của găng tay làm vườn.\nDấu hiệu nhận biết: găng tay đeo vào tay khi làm việc với đất, giá thể, cành có gai.\nCách nghĩ: Nếu không đeo găng, tay con có thể bị bẩn, bị xước không?\nTự kiểm tra: tác dụng con chọn phải liên quan đến đôi tay của người làm vườn."
@@ -1124,10 +1124,10 @@
      "id": "t3-q23",
      "q": "Cào đất dùng để làm gì?",
      "options": [
-      "Tưới nước phun sương",
-      "Làm tơi, san phẳng đất, dọn cỏ và lá khô",
-      "Cắt tỉa cành cây",
-      "Treo chậu hoa"
+      "Tưới nước phun sương cho cây",
+      "Làm tơi đất, dọn cỏ và lá khô",
+      "Cắt tỉa cành khô và hoa tàn",
+      "Treo chậu hoa lên giàn cao"
      ],
      "answer": 1,
      "recall": true
@@ -1136,9 +1136,9 @@
      "id": "t3-q24",
      "q": "Bạn Hà muốn tưới cây ở ban công nhà mình. Dụng cụ nào phù hợp nhất?",
      "options": [
-      "Xẻng nhỏ",
-      "Kéo cắt tỉa",
-      "Cào đất",
+      "Xẻng nhỏ xúc giá thể",
+      "Kéo cắt tỉa cành, lá",
+      "Cào đất có cán cầm tay",
       "Bình tưới nước cầm tay"
      ],
      "answer": 3,
@@ -1280,9 +1280,9 @@
      "q": "Bước đầu tiên khi gieo hạt trong chậu là gì?",
      "options": [
       "Chuẩn bị vật liệu, vật dụng và dụng cụ",
-      "Tưới nước phun sương",
-      "Lấp giá thể kín hạt",
-      "Bón phân cho cây con"
+      "Tưới nước phun sương lên mặt giá thể",
+      "Lấp giá thể kín hạt giống vừa gieo",
+      "Bón phân cho cây con mới nảy mầm"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Việc làm đầu tiên khi gieo hạt.\nDấu hiệu nhận biết: “đầu tiên” – việc phải có trước thì các việc khác mới làm được.\nCách nghĩ: Chưa có chậu, giá thể, hạt giống, dụng cụ trong tay thì con có tưới hay lấp hạt được không?\nTự kiểm tra: tưởng tượng bắt đầu bằng bước con chọn: có làm được ngay không?"
@@ -1291,10 +1291,10 @@
      "id": "t4-q3",
      "q": "Bước cuối cùng khi gieo hạt trong chậu là gì?",
      "options": [
-      "Chuẩn bị chậu và hạt giống",
-      "Cho giá thể vào chậu",
-      "Đặt lưới che lỗ thoát nước",
-      "Tưới nhẹ nước dạng phun sương lên mặt giá thể"
+      "Chuẩn bị chậu, giá thể và hạt giống",
+      "Cho giá thể vào chậu đến gần miệng chậu",
+      "Đặt lưới che lỗ thoát nước ở đáy chậu",
+      "Tưới nhẹ dạng phun sương"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc làm sau cùng khi gieo hạt.\nDấu hiệu nhận biết: “cuối cùng” – mọi việc khác đã xong.\nCách nghĩ: Khi hạt đã nằm trong chậu và được lấp kín, hạt còn cần thêm gì để nảy mầm?\nTự kiểm tra: những việc chuẩn bị chậu, giá thể phải làm trước khi gieo."
@@ -1339,10 +1339,10 @@
      "id": "t4-q7",
      "q": "Vì sao không nên đổ giá thể đầy tràn miệng chậu?",
      "options": [
-      "Để chậu nặng hơn",
-      "Để khi tưới, nước và giá thể không tràn ra ngoài",
-      "Để hạt không bao giờ nảy mầm",
-      "Để tiết kiệm hạt giống"
+      "Để chậu nặng hơn, gió thổi không đổ",
+      "Để khi tưới, nước không tràn ra ngoài",
+      "Để hạt giống không thể nảy mầm được",
+      "Để tiết kiệm hạt giống cho lần gieo sau"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tìm lí do chừa khoảng trống ở miệng chậu.\nDấu hiệu nhận biết: nghĩ đến lúc tưới nước.\nCách nghĩ: Nếu giá thể đầy tới miệng chậu, khi con tưới thì nước đọng ở đâu? Nước có cuốn giá thể ra ngoài không?\nTự kiểm tra: Lí do con chọn phải liên quan đến việc tưới nước."
@@ -1399,10 +1399,10 @@
      "id": "t4-q12",
      "q": "Vì sao phải lấp giá thể kín hạt?",
      "options": [
-      "Để hạt không bao giờ nảy mầm",
-      "Để hạt giữ ẩm, không bị chim, kiến ăn hay trôi khi tưới",
-      "Để chậu nặng hơn",
-      "Để không cần tưới nước nữa"
+      "Để hạt nằm yên, không nảy mầm nữa",
+      "Để hạt giữ ẩm, không bị trôi",
+      "Để chậu nặng hơn, đứng vững hơn",
+      "Để sau khi gieo không cần tưới nước nữa"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tìm lí do lấp kín hạt.\nDấu hiệu nhận biết: hạt nằm trơ trên mặt giá thể dễ gặp chuyện gì?\nCách nghĩ: Hạt để lộ ra ngoài thì nắng làm khô, chim kiến có thể ăn, nước tưới có thể cuốn trôi. Lấp kín giúp gì?\nTự kiểm tra: Lí do con chọn phải giúp hạt nảy mầm tốt hơn."
@@ -1411,10 +1411,10 @@
      "id": "t4-q13",
      "q": "Sau khi gieo hạt, tưới nước như thế nào là đúng?",
      "options": [
-      "Tưới nhẹ dạng phun sương lên mặt giá thể",
-      "Dội mạnh cả xô nước",
-      "Không bao giờ tưới",
-      "Đổ ngập nước cho chậu"
+      "Tưới nhẹ dạng phun sương",
+      "Dội mạnh cả xô nước vào chậu",
+      "Để khô, chờ cây lớn mới tưới",
+      "Đổ nước cho ngập cả chậu"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách tưới chậu hạt vừa gieo.\nDấu hiệu nhận biết: hạt nằm nông dưới lớp giá thể mỏng.\nCách nghĩ: Tưới mạnh thì hạt và giá thể có bị xô đi không? Tia nước nên to hay nhỏ, mịn?\nTự kiểm tra: hạt cần ẩm, không cần ngập nước."
@@ -1423,10 +1423,10 @@
      "id": "t4-q14",
      "q": "Vì sao sau khi gieo hạt nên tưới dạng phun sương?",
      "options": [
-      "Để tưới thật nhiều nước",
-      "Để hạt bị lộ ra ngoài",
-      "Để không làm trôi hạt và xói giá thể",
-      "Để làm chậu sạch hơn"
+      "Để tưới được thật nhiều nước một lúc",
+      "Để hạt lộ ra ngoài cho dễ nảy mầm",
+      "Để hạt không bị trôi đi",
+      "Để rửa sạch bụi bám quanh chậu"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm lí do tưới phun sương.\nDấu hiệu nhận biết: hạt nằm nông, ngay dưới lớp giá thể mỏng.\nCách nghĩ: Nếu dội nước mạnh, lớp giá thể mỏng phía trên có bị xói không? Hạt có bị đẩy đi không?\nTự kiểm tra: Cách tưới nhẹ phải giữ hạt nằm yên chỗ cũ."
@@ -1459,10 +1459,10 @@
      "id": "t4-q17",
      "q": "Vì sao không nên tưới cây lúc giữa trưa nắng gắt?",
      "options": [
-      "Vì buổi trưa không có nước",
-      "Vì cây ngủ vào buổi trưa",
-      "Vì nước bốc hơi nhanh, cây dễ bị hại bởi nhiệt",
-      "Vì tưới buổi trưa hạt sẽ bay mất"
+      "Vì buổi trưa nước trong vòi rất yếu",
+      "Vì cây ngủ trưa, không hút được nước",
+      "Vì nước bốc hơi nhanh, cây dễ bị hại",
+      "Vì nước làm hạt bay mất vào buổi trưa"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm lí do tránh tưới giữa trưa.\nDấu hiệu nhận biết: buổi trưa trời nóng nhất.\nCách nghĩ: Nước tưới lúc trời nóng sẽ bốc hơi nhanh hay chậm? Cây đang nóng mà bị tưới thì có tốt không?\nTự kiểm tra: Lí do con chọn phải nói về nắng nóng."
@@ -1471,10 +1471,10 @@
      "id": "t4-q18",
      "q": "Trong ví dụ gieo hạt hoa hồng, ta tạo lỗ gieo hạt bằng cách nào?",
      "options": [
-      "Dùng ngón tay trỏ ấn xuống đất tạo lỗ sâu khoảng 6 mm",
-      "Dùng xẻng đào hố sâu 50 cm",
-      "Dùng búa đập đất",
-      "Không cần tạo lỗ, rắc hạt lên mặt"
+      "Dùng ngón tay trỏ ấn lỗ sâu khoảng 6 mm",
+      "Dùng xẻng đào hố sâu khoảng 50 cm",
+      "Dùng búa đập cho đất lõm xuống",
+      "Không tạo lỗ, rắc hạt lên mặt giá thể"
      ],
      "answer": 0,
      "recall": true
@@ -1483,10 +1483,10 @@
      "id": "t4-q19",
      "q": "Theo ví dụ gieo hạt hoa hồng, nên đặt chậu ở đâu?",
      "options": [
-      "Trong tủ quần áo tối",
-      "Dưới gầm giường",
-      "Ngoài trời nắng gắt cả ngày",
-      "Nơi có khoảng 6 giờ nắng mỗi ngày, tránh nắng gắt"
+      "Trong tủ quần áo kín và tối",
+      "Dưới gầm giường, rất ít ánh sáng",
+      "Ngoài trời nắng gắt cả ngày, không che",
+      "Nơi có khoảng 6 giờ nắng mỗi ngày"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Chỗ đặt chậu hạt hoa hồng.\nDấu hiệu nhận biết: cây con cần ánh sáng để lớn, nhưng nắng quá gắt lại làm cây khô héo.\nCách nghĩ: Con nghĩ xem cây ở chỗ không có ánh sáng sẽ thế nào, và cây bị nắng chiếu gắt cả ngày sẽ thế nào.\nTự kiểm tra: đọc lại lựa chọn của con: cây có đủ ánh sáng mà không bị khô héo không?"
@@ -1507,10 +1507,10 @@
      "id": "t4-q21",
      "q": "Bạn Mai gieo hạt rồi để mặt giá thể bằng miệng chậu. Khi tưới, điều gì dễ xảy ra?",
      "options": [
-      "Nước cuốn giá thể tràn ra ngoài chậu",
-      "Hạt nảy mầm nhanh gấp đôi",
-      "Chậu nhẹ hơn",
-      "Cây ra hoa ngay"
+      "Nước cuốn giá thể ra ngoài",
+      "Hạt hút đủ nước, nảy mầm nhanh gấp đôi",
+      "Chậu nhẹ dần rồi bị gió thổi bay",
+      "Cây ra hoa ngay trong tuần đầu"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Dự đoán hậu quả khi giá thể đầy miệng chậu.\nDấu hiệu nhận biết: không còn khoảng trống cho nước đọng lại.\nCách nghĩ: Nhớ lại quy định 2–5 cm trong sách. Khoảng trống đó giữ nước tưới lại trước khi thấm xuống. Không có khoảng trống thì nước đi đâu?\nTự kiểm tra: Hậu quả con chọn phải liên quan đến nước và giá thể khi tưới."
@@ -1531,10 +1531,10 @@
      "id": "t4-q23",
      "q": "Bạn Lan dùng xô dội mạnh nước vào chậu hạt vừa gieo. Con khuyên Lan thế nào?",
      "options": [
-      "Dội thêm nhiều nước nữa",
+      "Nên dội thêm vài xô nước nữa",
       "Nên dùng bình phun sương tưới nhẹ",
-      "Không cần tưới gì cả",
-      "Tưới bằng nước nóng"
+      "Nên ngừng tưới, chờ cây tự mọc",
+      "Nên đổi sang tưới bằng nước nóng"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Khuyên bạn cách tưới đúng.\nDấu hiệu nhận biết: chậu hạt vừa gieo cần tưới nhẹ nhàng.\nCách nghĩ: Dội mạnh có làm trôi hạt không? Dụng cụ nào cho tia nước nhỏ, mịn như sương?\nTự kiểm tra: Lời khuyên phải giúp hạt nằm yên và đủ ẩm."
@@ -1568,9 +1568,9 @@
      "q": "Vì sao khi gieo hạt nên đeo găng tay làm vườn?",
      "options": [
       "Để bảo vệ tay và giữ tay sạch",
-      "Để hạt mau nảy mầm",
-      "Để tưới nước tốt hơn",
-      "Để giá thể nặng hơn"
+      "Để hạt giống mau nảy mầm hơn",
+      "Để tưới nước được đều hơn",
+      "Để giá thể ấm lên, tơi xốp hơn"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do đeo găng tay khi gieo hạt.\nDấu hiệu nhận biết: khi gieo hạt, tay con phải bốc giá thể, cầm xẻng.\nCách nghĩ: Nếu không đeo găng, tay con có bị bẩn, bị xước không?\nTự kiểm tra: găng tay đeo trên tay người, không đeo cho hạt hay cho chậu."
@@ -1579,10 +1579,10 @@
      "id": "t4-q27",
      "q": "Thẻ nào mô tả đúng Bước 2 khi gieo hạt?",
      "options": [
-      "Tưới nhẹ dạng phun sương",
-      "Gieo hạt rồi lấp kín",
-      "Chuẩn bị vật liệu, dụng cụ",
-      "Cho giá thể vào chậu, mặt giá thể cách miệng chậu 2–5 cm"
+      "Tưới nhẹ dạng phun sương lên mặt giá thể",
+      "Gieo hạt giống vào chậu rồi lấp kín hạt",
+      "Chuẩn bị vật liệu, vật dụng và dụng cụ",
+      "Cho giá thể vào chậu, cách miệng 2–5 cm"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Bước thứ hai khi gieo hạt.\nDấu hiệu nhận biết: gieo hạt có 4 bước nối tiếp nhau.\nCách nghĩ: Sau khi đã chuẩn bị đủ đồ, muốn gieo được hạt thì trong chậu phải có gì trước?\nTự kiểm tra: tưởng tượng làm theo thứ tự: bước con chọn có làm được ngay sau khi chuẩn bị không?"
@@ -1591,10 +1591,10 @@
      "id": "t4-q28",
      "q": "Thẻ nào mô tả đúng Bước 3 khi gieo hạt?",
      "options": [
-      "Tưới nhẹ dạng phun sương",
-      "Gieo hạt giống đã xử lí vào chậu, lấp giá thể kín hạt",
-      "Cho giá thể vào chậu",
-      "Chuẩn bị vật liệu, dụng cụ"
+      "Tưới nhẹ dạng phun sương lên giá thể",
+      "Gieo hạt vào chậu, lấp giá thể kín hạt",
+      "Cho giá thể vào chậu, cách miệng 2–5 cm",
+      "Chuẩn bị vật liệu, vật dụng và dụng cụ"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Bước thứ ba khi gieo hạt.\nDấu hiệu nhận biết: gieo hạt có 4 bước nối tiếp nhau.\nCách nghĩ: Khi chậu đã có giá thể, việc tiếp theo là làm gì với hạt giống?\nTự kiểm tra: tưới nước là việc làm khi mọi bước khác đã xong."
@@ -1615,10 +1615,10 @@
      "id": "t4-q30",
      "q": "Khi làm gieo hạt ở trường, điều nào cần ghi nhớ?",
      "options": [
-      "Ném đất vào bạn cho vui",
-      "Nếm thử hạt giống",
-      "Làm việc an toàn, theo hướng dẫn của thầy cô",
-      "Dùng xẻng đùa nghịch"
+      "Ném đất trêu bạn cho giờ học vui",
+      "Nếm thử hạt giống xem có ngọt không",
+      "Làm theo hướng dẫn của thầy cô",
+      "Cầm xẻng đùa nghịch với các bạn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Chọn việc cần nhớ khi thực hành.\nDấu hiệu nhận biết: thực hành có dụng cụ, đất, hạt giống.\nCách nghĩ: Việc nào có thể gây nguy hiểm, mất vệ sinh? Việc nào giúp cả lớp làm tốt và an toàn?\nTự kiểm tra: Hỏi lại: thầy cô có đồng ý với việc con chọn không?"
@@ -1687,9 +1687,9 @@
      "q": "Bước đầu tiên khi trồng cây trong chậu là gì?",
      "options": [
       "Chuẩn bị vật liệu, vật dụng và dụng cụ",
-      "Tưới nước quanh gốc",
-      "Đặt cây vào giữa chậu",
-      "Cho giá thể vào chậu"
+      "Tưới nhẹ nước quanh gốc cây vừa trồng",
+      "Đặt cây đứng thẳng vào giữa chậu",
+      "Cho một lớp giá thể vào đáy chậu"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Việc làm đầu tiên khi trồng cây trong chậu.\nDấu hiệu nhận biết: “đầu tiên” – việc phải có trước thì các việc khác mới làm được.\nCách nghĩ: Chưa có cây giống, chậu, giá thể, dụng cụ thì con có đặt cây hay tưới nước được không?\nTự kiểm tra: tưởng tượng bắt đầu bằng bước con chọn: có làm được ngay không?"
@@ -1698,10 +1698,10 @@
      "id": "t5-q3",
      "q": "Bước thứ hai khi trồng cây trong chậu là gì?",
      "options": [
-      "Tưới nhẹ nước quanh gốc",
-      "Đặt cây đứng thẳng giữa chậu",
-      "Bón phân cho cây",
-      "Đặt lưới nhỏ hoặc viên sỏi lên lỗ thoát nước ở đáy chậu"
+      "Tưới nhẹ nước quanh gốc cây vừa trồng",
+      "Đặt cây đứng thẳng vào giữa chậu",
+      "Bón phân, lấp kín gốc và rễ cây trong chậu",
+      "Đặt lưới nhỏ hoặc sỏi lên lỗ thoát nước"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc làm thứ hai khi trồng cây.\nDấu hiệu nhận biết: con nghĩ từ dưới đáy chậu lên trên.\nCách nghĩ: Đáy chậu có lỗ thoát nước. Nếu đổ giá thể vào ngay thì giá thể có lọt qua lỗ không? Phải làm gì trước?\nTự kiểm tra: tưởng tượng làm theo: bước con chọn có làm được ngay sau khi chuẩn bị không?"
@@ -1758,10 +1758,10 @@
      "id": "t5-q8",
      "q": "Vì sao cần che lỗ thoát nước bằng lưới hoặc sỏi?",
      "options": [
-      "Để nước không thoát ra được",
-      "Để chậu nặng hơn cho đẹp",
-      "Để rễ cây mọc ra ngoài chậu",
-      "Để giá thể không lọt ra ngoài mà nước vẫn thoát được"
+      "Để giữ nước lại, không cho thoát ra",
+      "Để chậu nặng hơn, trông đẹp mắt hơn",
+      "Để rễ cây dễ mọc xuyên ra ngoài chậu",
+      "Để giữ giá thể mà nước vẫn thoát được"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm tác dụng của lưới, sỏi ở đáy chậu.\nDấu hiệu nhận biết: lưới, sỏi có khe hở nhỏ.\nCách nghĩ: Khe hở nhỏ cho nước đi qua hay chặn nước? Còn giá thể (đất) có lọt qua dễ không?\nTự kiểm tra: Ta vẫn cần lỗ thoát nước hoạt động – ý nào làm mất tác dụng đó thì sai."
@@ -1842,10 +1842,10 @@
      "id": "t5-q15",
      "q": "Những thứ nào cần chuẩn bị khi trồng cây con trong chậu?",
      "options": [
-      "Quạt điện, ti vi, đèn học",
-      "Cây giống, chậu, giá thể, sỏi, xẻng, bình tưới, găng tay",
-      "Kéo, giấy màu, hồ dán",
-      "Bút, thước, tẩy"
+      "Quạt điện, ti vi, đèn học, ổ cắm, dây điện",
+      "Cây giống, chậu, giá thể, xẻng, bình tưới",
+      "Kéo, giấy màu, hồ dán, bút chì, thước kẻ",
+      "Bút mực, thước kẻ, tẩy, vở, hộp màu"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Những thứ cần chuẩn bị để trồng cây con.\nDấu hiệu nhận biết: nhớ lại Bài 3 – vật liệu và dụng cụ trồng cây trong chậu.\nCách nghĩ: Nhóm nào có đủ cây, chỗ trồng, thứ thay đất và dụng cụ làm vườn?\nTự kiểm tra: mọi thứ trong nhóm con chọn đều phải dùng được khi trồng cây."
@@ -1854,10 +1854,10 @@
      "id": "t5-q16",
      "q": "Sau khi trồng cây, theo vở bài tập cần chú ý điều gì?",
      "options": [
-      "Để đất cát bừa bãi",
-      "Bỏ dụng cụ ngoài mưa",
-      "Không cần rửa tay",
-      "Đảm bảo an toàn lao động và vệ sinh môi trường"
+      "Để đất cát lại cho bạn trực nhật quét dọn",
+      "Để dụng cụ ngoài mưa cho nước rửa sạch",
+      "Về lớp ngay, không cần rửa tay chân",
+      "Giữ an toàn và vệ sinh nơi làm"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Điều cần chú ý sau khi trồng cây.\nDấu hiệu nhận biết: trồng cây phải dùng dụng cụ sắc, đất cát dễ làm bẩn.\nCách nghĩ: Con cần làm gì để không ai bị thương và chỗ làm sạch sẽ?\nTự kiểm tra: điều con chọn phải là việc tốt nên làm."
@@ -1866,10 +1866,10 @@
      "id": "t5-q17",
      "q": "Bước 4 khi trồng cây trong chậu gồm những việc gì?",
      "options": [
-      "Che lỗ thoát nước bằng sỏi",
-      "Tưới nhẹ quanh gốc cây",
-      "Đặt cây đứng thẳng giữa chậu, lấp kín gốc và rễ, ấn nhẹ quanh gốc",
-      "Chuẩn bị cây giống và chậu"
+      "Che lỗ thoát nước bằng sỏi, rồi cho giá thể vào",
+      "Tưới nước quanh gốc cây, rồi dọn vệ sinh",
+      "Đặt cây giữa chậu, lấp kín rễ, ấn nhẹ quanh gốc",
+      "Chuẩn bị cây giống, chậu, giá thể và dụng cụ"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Những việc làm ở Bước 4.\nDấu hiệu nhận biết: Bước 3 vừa cho giá thể vào chậu.\nCách nghĩ: Sau khi chậu đã có một lớp giá thể, con đưa thứ gì vào chậu và làm gì để nó đứng vững?\nTự kiểm tra: che lỗ thoát nước phải làm trước khi có giá thể."
@@ -1890,10 +1890,10 @@
      "id": "t5-q19",
      "q": "Bạn Hùng đổ giá thể vào chậu ngay, quên che lỗ thoát nước. Điều gì có thể xảy ra?",
      "options": [
-      "Cây lớn nhanh gấp đôi",
-      "Chậu nhẹ đi",
-      "Nước không bao giờ chảy ra",
-      "Giá thể bị trôi ra ngoài qua lỗ khi tưới"
+      "Cây hút được nhiều nước, lớn nhanh gấp đôi",
+      "Chậu nhẹ đi, dễ bị gió thổi bay",
+      "Nước đọng lại, không chảy ra được",
+      "Giá thể trôi ra ngoài qua lỗ khi tưới"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Dự đoán hậu quả khi không che lỗ thoát nước.\nDấu hiệu nhận biết: lỗ đáy chậu để trống, không có gì chắn.\nCách nghĩ: Khi tưới, nước chảy xuống đáy và ra qua lỗ. Nếu không có lưới, sỏi chắn thì nước sẽ mang theo cái gì ra ngoài?\nTự kiểm tra: Hậu quả con chọn phải liên quan đến lỗ thoát nước."
@@ -1902,10 +1902,10 @@
      "id": "t5-q20",
      "q": "Bạn Lan đặt cây sát thành chậu và hơi nghiêng. Con góp ý thế nào?",
      "options": [
-      "Đặt như vậy là đúng nhất",
+      "Đặt như vậy là đúng, không cần sửa",
       "Nên đặt cây đứng thẳng ở giữa chậu",
-      "Nên đặt cây nằm ngang",
-      "Nên đặt cây lộn ngược"
+      "Nên đặt cây nằm ngang trên giá thể",
+      "Nên đặt cây nghiêng hẳn ra ngoài chậu"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Góp ý cách đặt cây.\nDấu hiệu nhận biết: so sánh với Bước 4 trong sách.\nCách nghĩ: Sách dặn đặt cây ở vị trí nào trong chậu và tư thế ra sao? Đặt như thế thì cây có cân đối, vững không?\nTự kiểm tra: Lời góp ý phải giống điều sách hướng dẫn."
@@ -1926,10 +1926,10 @@
      "id": "t5-q22",
      "q": "Bạn Hoa trồng cây xong, thấy cây lung lay. Hoa nên làm gì?",
      "options": [
-      "Nhổ cây vứt đi",
-      "Lắc mạnh cây cho rễ mọc",
+      "Nhổ cây lên, bỏ đi trồng cây khác",
+      "Lắc mạnh thân cây cho rễ mọc nhanh",
       "Ấn nhẹ giá thể quanh gốc cho chắc",
-      "Đổ thêm nước ngập chậu"
+      "Đổ thêm nước cho ngập cả chậu"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Giúp cây đứng vững.\nDấu hiệu nhận biết: cây lung lay vì giá thể quanh gốc còn xốp.\nCách nghĩ: Ở Bước 4, sau khi lấp giá thể ta dùng tay làm gì quanh gốc? Làm vậy giúp gì?\nTự kiểm tra: Việc con chọn có làm cây chắc hơn mà không hại cây không?"
@@ -1938,10 +1938,10 @@
      "id": "t5-q23",
      "q": "Vì sao sau khi trồng nên tưới nhẹ nước quanh gốc?",
      "options": [
-      "Để rửa sạch lá cây",
-      "Để giá thể ẩm, ôm chặt rễ, cây mau bén rễ",
-      "Để giá thể trôi đi",
-      "Để cây bị úng"
+      "Để rửa sạch bụi bám trên lá cây",
+      "Để giá thể ẩm, ôm chặt lấy rễ cây",
+      "Để giá thể trôi bớt ra ngoài chậu",
+      "Để cây ngập nước, không cần tưới nữa"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tìm lí do tưới nước sau khi trồng.\nDấu hiệu nhận biết: cây vừa chuyển chỗ, rễ cần nước.\nCách nghĩ: Giá thể khô thì rễ có hút được nước không? Khi giá thể ẩm, nó bám vào rễ như thế nào?\nTự kiểm tra: Lí do con chọn phải có lợi cho rễ cây."
@@ -1998,10 +1998,10 @@
      "id": "t5-q28",
      "q": "Gieo hạt và trồng cây con trong chậu khác nhau ở điểm nào?",
      "options": [
-      "Gieo hạt dùng cây giống; trồng cây dùng hạt",
-      "Gieo hạt dùng hạt giống; trồng cây dùng cây giống đã có rễ, lá",
-      "Hai việc hoàn toàn giống nhau",
-      "Trồng cây không cần chậu"
+      "Gieo hạt dùng cây giống; trồng cây dùng hạt giống",
+      "Gieo hạt dùng hạt giống; trồng cây dùng cây giống",
+      "Gieo hạt cần giá thể; trồng cây không cần giá thể",
+      "Gieo hạt cần chậu; trồng cây không cần chậu"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? So sánh gieo hạt với trồng cây.\nDấu hiệu nhận biết: nhìn vào thứ ta đặt vào chậu.\nCách nghĩ: Bài 4 ta cho vào chậu cái gì? Bài 5 ta cho vào chậu cái gì? Cái nào đã có rễ, lá?\nTự kiểm tra: Đọc lại ý con chọn, kiểm tra đúng với cả Bài 4 và Bài 5."
@@ -2010,10 +2010,10 @@
      "id": "t5-q29",
      "q": "Sau khi trồng, các nhóm cần làm gì với cây?",
      "options": [
-      "Theo dõi và chăm sóc cây theo hướng dẫn của thầy cô",
-      "Bỏ mặc cây",
-      "Nhổ cây lên xem rễ mỗi ngày",
-      "Đặt cây vào tủ kín"
+      "Chăm sóc cây thường xuyên",
+      "Để cây tự lớn, không cần tưới nữa",
+      "Nhổ cây lên mỗi ngày xem rễ mọc chưa",
+      "Cất cây vào tủ kín cho khỏi bụi bẩn"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Việc làm với cây sau khi trồng.\nDấu hiệu nhận biết: cây mới trồng còn yếu, cần được quan tâm để sống khoẻ.\nCách nghĩ: Muốn cây lớn tốt, con cần làm gì hằng ngày? Ai hướng dẫn con cách chăm sóc?\nTự kiểm tra: việc con chọn phải giúp cây sống khoẻ."
@@ -2022,10 +2022,10 @@
      "id": "t5-q30",
      "q": "Vì sao chậu trồng cây cần có lỗ thoát nước rồi mới che bằng sỏi, lưới?",
      "options": [
-      "Để cây không cần tưới",
-      "Để chậu đẹp hơn",
-      "Để nước thừa thoát ra, rễ không bị úng, giá thể không bị trôi",
-      "Để côn trùng vào ở"
+      "Để giữ hết nước lại, cây không cần tưới nữa",
+      "Để chậu nhẹ hơn mà trông vẫn đẹp mắt",
+      "Để thoát nước thừa mà vẫn giữ được giá thể",
+      "Để côn trùng dễ vào ở trong giá thể"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Hiểu tác dụng chung của lỗ thoát nước và lớp che.\nDấu hiệu nhận biết: đề nói đến hai thứ: cái lỗ và lớp che – mỗi thứ có một việc riêng.\nCách nghĩ: Không có lỗ thì nước thừa đọng lại làm hại rễ thế nào? Không che thì giá thể ra sao?\nTự kiểm tra: ý đúng phải nói được cả hai tác dụng."
@@ -2082,10 +2082,10 @@
      "id": "t6-q1",
      "q": "Bài 6 nêu những công việc chăm sóc hoa, cây cảnh trong chậu nào?",
      "options": [
-      "Lắp ghép mô hình, làm đèn lồng",
-      "Gieo hạt, xử lí hạt giống",
-      "Cung cấp ánh sáng, tưới nước, bón phân, cắt tỉa và vệ sinh cây",
-      "Làm chậu, chọn giá thể"
+      "Chọn mô hình, lắp ghép, kiểm tra, cất dụng cụ",
+      "Chọn hạt giống, xử lí hạt, gieo hạt, lấp kín hạt",
+      "Cấp ánh sáng, tưới nước, bón phân, cắt tỉa, vệ sinh",
+      "Làm chậu, trang trí chậu, chọn và trộn giá thể"
      ],
      "answer": 2,
      "recall": true
@@ -2094,10 +2094,10 @@
      "id": "t6-q2",
      "q": "Cây thiếu ánh sáng thường có biểu hiện gì?",
      "options": [
-      "Cây yếu, vươn dài, lá nhạt màu hoặc vàng úa",
-      "Lá xanh đậm, cây mập khoẻ",
-      "Cây ra rất nhiều hoa",
-      "Thân cây to ra nhanh"
+      "Cây yếu, vươn dài, lá nhạt màu",
+      "Lá xanh đậm, cây mập và cứng cáp",
+      "Cây ra rất nhiều hoa, nhiều nụ",
+      "Thân to ra nhanh, lá dày hơn"
      ],
      "answer": 0,
      "recall": true
@@ -2106,10 +2106,10 @@
      "id": "t6-q3",
      "q": "Cây nhận ánh sáng quá mạnh thì lá thường thế nào?",
      "options": [
-      "Lá xanh mướt hơn",
-      "Lá to gấp đôi",
-      "Lá mọc ra hoa",
-      "Lá chuyển sang vàng, có thể bị cháy lá"
+      "Lá xanh mướt, bóng đẹp hơn",
+      "Lá to gấp đôi, dày và cứng",
+      "Lá mọc thêm nhiều chồi, nụ hoa",
+      "Lá vàng đi, có thể bị cháy"
      ],
      "answer": 3,
      "recall": true
@@ -2130,10 +2130,10 @@
      "id": "t6-q5",
      "q": "Nếu trong phòng thiếu ánh sáng tự nhiên, có thể làm gì cho cây?",
      "options": [
-      "Đặt cây ở nơi có đèn chiếu sáng",
-      "Tưới thật nhiều nước",
-      "Bón phân hằng ngày",
-      "Cắt hết lá cây"
+      "Đặt cây dưới đèn chiếu sáng",
+      "Tưới thật nhiều nước để thay ánh sáng",
+      "Bón thêm phân cho cây hằng ngày",
+      "Cắt hết lá để cây khỏi cần sáng"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tìm cách bù ánh sáng cho cây.\nDấu hiệu nhận biết: “thiếu ánh sáng tự nhiên” → không có nắng chiếu vào.\nCách nghĩ: Cây cần ánh sáng. Ngoài ánh nắng mặt trời, trong nhà còn có nguồn sáng nào?\nTự kiểm tra: Tưới nước hay bón phân có thay được ánh sáng không?"
@@ -2154,10 +2154,10 @@
      "id": "t6-q7",
      "q": "Cây được tưới đủ nước có biểu hiện thế nào?",
      "options": [
-      "Lá nhăn, héo rũ",
+      "Lá nhăn lại, héo rũ xuống chậu",
       "Lá xanh tốt, cây phát triển đều",
-      "Lá rụng dần hết",
-      "Thân khô, nứt nẻ"
+      "Lá vàng úa rồi rụng dần hết",
+      "Thân khô, nứt nẻ, cành dễ gãy"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cây đủ nước trông thế nào.\nDấu hiệu nhận biết: nước giúp lá căng, cây sống khoẻ.\nCách nghĩ: Thiếu nước thì lá héo, rụng. Vậy đủ nước thì lá và cây trông ra sao?\nTự kiểm tra: biểu hiện con chọn phải là dấu hiệu cây khoẻ."
@@ -2178,10 +2178,10 @@
      "id": "t6-q9",
      "q": "Thiếu nước hoặc thừa nước gây ra điều gì cho cây?",
      "options": [
-      "Giúp cây lớn nhanh hơn",
-      "Không ảnh hưởng gì",
-      "Ảnh hưởng đến sự sống và phát triển của cây",
-      "Làm cây ra hoa nhiều hơn"
+      "Cây lớn nhanh hơn, rễ mọc dài hơn",
+      "Cây vẫn lớn bình thường như trước",
+      "Cây kém phát triển, dễ chết",
+      "Cây ra hoa nhiều hơn, màu đẹp hơn trước"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tác hại của thiếu hoặc thừa nước.\nDấu hiệu nhận biết: “thiếu” hoặc “thừa” đều là không vừa đủ.\nCách nghĩ: Thiếu nước thì lá héo; thừa nước thì rễ úng. Cả hai điều đó có tốt cho cây không?\nTự kiểm tra: tác hại phải là điều không tốt cho cây."
@@ -2190,10 +2190,10 @@
      "id": "t6-q10",
      "q": "Tưới nước cho cây trong chậu như thế nào là đúng?",
      "options": [
-      "Tưới nhẹ, đều, đủ ẩm toàn bộ giá thể trong chậu",
-      "Đổ ngập nước mỗi giờ một lần",
-      "Chỉ tưới lên hoa",
-      "Tưới thật mạnh vào một chỗ"
+      "Tưới nhẹ, đều, đủ ẩm giá thể",
+      "Đổ ngập nước vào chậu mỗi giờ một lần",
+      "Tưới lên hoa và nụ, để giá thể khô",
+      "Tưới thật mạnh dồn vào một chỗ"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách tưới cây trong chậu đúng.\nDấu hiệu nhận biết: rễ cây nằm khắp giá thể trong chậu.\nCách nghĩ: Tưới mạnh một chỗ thì giá thể có bị xói không, chỗ khác có ẩm không? Đổ ngập liên tục thì rễ thế nào?\nTự kiểm tra: cách con chọn phải làm mọi chỗ trong chậu đều ẩm vừa đủ."
@@ -2238,10 +2238,10 @@
      "id": "t6-q14",
      "q": "Bón phân đúng cách giúp cây thế nào?",
      "options": [
-      "Héo úa nhanh",
-      "Ngừng lớn",
-      "Phát triển tốt, tươi đẹp, ra nhiều hoa, lá",
-      "Rụng hết lá"
+      "Sống được mà không cần tưới nước",
+      "Lớn nhanh mà không cần ánh sáng",
+      "Phát triển tốt, ra nhiều hoa, lá",
+      "Rụng hết lá già chỉ sau một ngày"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lợi ích của bón phân đúng cách.\nDấu hiệu nhận biết: phân bón cung cấp chất dinh dưỡng cho cây.\nCách nghĩ: Được ăn uống đủ chất, con lớn lên thế nào? Cây được bón đủ chất cũng vậy.\nTự kiểm tra: lợi ích phải là điều tốt cho cây."
@@ -2250,10 +2250,10 @@
      "id": "t6-q15",
      "q": "Các cách bón phân trong Hình 5 của bài gồm những cách nào?",
      "options": [
-      "Rắc phân lên hoa, ngâm cây vào phân",
-      "Pha nước tưới gốc, pha nước phun lên lá, rải đều quanh gốc",
-      "Bón phân hằng giờ, bón thật nhiều",
-      "Trộn phân vào nước uống"
+      "Rắc lên hoa, ngâm cả cây vào phân đậm đặc",
+      "Tưới vào gốc, phun lên lá, rải quanh gốc",
+      "Bón hằng giờ, bón thật dày sát thân cây",
+      "Trộn phân với nước uống, đổ đầy miệng chậu"
      ],
      "answer": 1,
      "recall": true
@@ -2286,10 +2286,10 @@
      "id": "t6-q18",
      "q": "Những việc trong Hình 6 của bài là gì?",
      "options": [
-      "Cắt tỉa hoa tàn, vệ sinh lá cây, bắt sâu bằng tay",
-      "Gieo hạt, lấp đất, tưới phun sương",
-      "Che lỗ thoát nước, cho giá thể",
-      "Làm chậu, trang trí chậu"
+      "Cắt tỉa hoa tàn, vệ sinh lá, bắt sâu",
+      "Gieo hạt, lấp giá thể, tưới phun sương",
+      "Che lỗ thoát nước, cho giá thể vào chậu",
+      "Làm chậu, trang trí chậu, chọn giá thể"
      ],
      "answer": 0,
      "recall": true
@@ -2298,10 +2298,10 @@
      "id": "t6-q19",
      "q": "Vì sao cần cắt tỉa hoa tàn, lá già cho cây?",
      "options": [
-      "Để cây chết nhanh hơn",
-      "Để không cần tưới nước",
-      "Để cây không ra hoa nữa",
-      "Để cây gọn gàng, đẹp và loại bỏ nơi trú của sâu bệnh"
+      "Để cây mau tàn, sớm được thay cây mới",
+      "Để cây sống khoẻ mà không cần tưới nước",
+      "Để cây không ra thêm hoa và lá mới nữa",
+      "Để cây gọn đẹp, mất chỗ trú của sâu bệnh"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm lợi ích của việc cắt tỉa.\nDấu hiệu nhận biết: hoa tàn, lá già là phần không còn đẹp, không còn có ích.\nCách nghĩ: Để lại hoa tàn lá úa thì cây trông thế nào? Sâu bệnh có thích ẩn trong lá héo không?\nTự kiểm tra: Lợi ích con chọn phải giúp cây đẹp, khoẻ hơn."
@@ -2310,10 +2310,10 @@
      "id": "t6-q20",
      "q": "Vệ sinh lá cây có tác dụng gì?",
      "options": [
-      "Làm lá bẩn hơn",
-      "Giúp lá sạch bụi, cây tươi đẹp, thông thoáng",
-      "Làm cây thiếu nước",
-      "Làm lá rụng hết"
+      "Giúp cây không cần tưới nước nữa",
+      "Giúp lá sạch bụi, cây thông thoáng",
+      "Làm lá già đi và rụng nhanh hơn",
+      "Làm lá đổi sang màu khác đẹp hơn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tác dụng của lau, rửa lá cây.\nDấu hiệu nhận biết: lá cây trong nhà hay bị bám bụi.\nCách nghĩ: Lá phủ bụi thì cây trông thế nào? Lau sạch bụi thì lá ra sao?\nTự kiểm tra: tác dụng con chọn phải làm cây đẹp, khoẻ hơn."
@@ -2334,10 +2334,10 @@
      "id": "t6-q22",
      "q": "Con mèo nhà Nam hay cào, cắn chậu cây cảnh. Nam nên làm gì?",
      "options": [
-      "Để mèo cắn tiếp",
-      "Nhổ cây vứt đi",
-      "Đặt chậu cây ở chỗ cao hoặc nơi mèo không tới được",
-      "Bón thêm phân cho cây"
+      "Để yên cho mèo cắn, cây sẽ tự mọc lại",
+      "Nhổ cây vứt đi cho mèo khỏi nghịch",
+      "Đặt chậu ở nơi mèo không tới",
+      "Bón thêm phân cho chỗ bị cắn mau lành"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Bảo vệ cây khỏi vật nuôi.\nDấu hiệu nhận biết: sách dặn bảo vệ cây khỏi vật nuôi trong nhà.\nCách nghĩ: Làm thế nào để con mèo không với tới cây? Có cần bỏ cây đi không?\nTự kiểm tra: Cách con chọn có giữ được cả cây và không làm hại mèo không?"
@@ -2358,10 +2358,10 @@
      "id": "t6-q24",
      "q": "Chậu cây đặt ngoài nắng gắt cả ngày có lá vàng, bị cháy. Con nên làm gì?",
      "options": [
-      "Để thêm ra nắng cả ngày",
-      "Cất vào tủ tối",
-      "Bón phân thật nhiều",
-      "Chuyển chậu tới nơi thoáng mát, có ánh sáng vừa phải"
+      "Để nguyên ngoài nắng cho cây quen dần",
+      "Cất chậu vào tủ tối cho lá xanh lại",
+      "Bón thật nhiều phân cho lá xanh lại",
+      "Đưa chậu tới nơi có nắng vừa phải"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Xử lí cây bị cháy lá vì nắng.\nDấu hiệu nhận biết: lá vàng, cháy do ánh sáng quá mạnh.\nCách nghĩ: Nguyên nhân là ánh sáng nhiều quá hay ít quá? Vậy cần đặt cây ở đâu cho vừa?\nTự kiểm tra: Chỗ mới phải vẫn có ánh sáng – để cây trong tối thì cây lại thiếu sáng."
@@ -2382,10 +2382,10 @@
      "id": "t6-q26",
      "q": "Theo Hình 7, việc chăm sóc hoa, cây cảnh gồm những việc nào?",
      "options": [
-      "Đặt cây nơi thoáng mát có ánh sáng, tưới nước, bón phân, cắt tỉa lá héo",
-      "Đặt cây nơi tối, không tưới, không bón phân",
-      "Chỉ tưới nước, không làm gì khác",
-      "Chỉ bón phân hằng ngày"
+      "Đặt nơi đủ sáng, tưới nước, bón phân, cắt lá héo",
+      "Đặt nơi tối, tưới ít nước, bón phân hằng ngày",
+      "Chỉ tưới nước mỗi ngày, các việc khác để cây tự lo",
+      "Chỉ bón phân và cắt tỉa, không cần tưới nước"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Các việc chăm sóc hoa, cây cảnh.\nDấu hiệu nhận biết: Bài 6 có các mục: ánh sáng, nước, phân bón, cắt tỉa – vệ sinh.\nCách nghĩ: Con kiểm tra từng lựa chọn: có đủ các việc đã học không? Có việc nào trái với bài học không?\nTự kiểm tra: chữ “chỉ” trong lựa chọn thường cho biết còn thiếu việc."
@@ -2418,10 +2418,10 @@
      "id": "t6-q29",
      "q": "Vì sao không nên tưới quá nhiều nước cho cây trong chậu?",
      "options": [
-      "Vì cây bị thừa nước sẽ úng rễ, ảnh hưởng đến sự sống của cây",
+      "Vì nước thừa làm rễ cây bị úng",
       "Vì nước làm cây ra quá nhiều hoa",
-      "Vì chậu sẽ nhẹ đi",
-      "Vì cây không bao giờ cần nước"
+      "Vì nước làm chậu nhẹ đi, dễ đổ",
+      "Vì cây trong chậu không cần nước"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hiểu tác hại của tưới quá nhiều.\nDấu hiệu nhận biết: sách nói thiếu hoặc thừa nước đều ảnh hưởng đến cây.\nCách nghĩ: Rễ ngâm trong nước lâu ngày thì có bị thối, úng không? Như vậy cây có khoẻ không?\nTự kiểm tra: Lí do con chọn phải nói tới tác hại cho cây."
@@ -2430,10 +2430,10 @@
      "id": "t6-q30",
      "q": "Bạn Bình muốn chăm sóc chậu hoa cúc ở nhà cho tươi tốt. Kế hoạch nào hợp lí nhất?",
      "options": [
-      "Đặt trong tủ, tưới mỗi tháng một lần",
-      "Bón phân mỗi ngày, phun phân lên hoa",
-      "Đặt gần cửa sổ, tưới đều đặn, bón phân theo hướng dẫn, ngắt lá úa",
-      "Để ngoài nắng gắt, không tưới"
+      "Đặt trong tủ, tưới mỗi tháng một lần, không bón phân",
+      "Đặt trong nhà tối, bón phân mỗi ngày, phun phân lên hoa",
+      "Đặt gần cửa sổ, tưới đều, bón đúng cách, ngắt lá úa",
+      "Để ngoài nắng gắt, không tưới, không cắt tỉa lá"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lập kế hoạch chăm sóc cây đầy đủ.\nDấu hiệu nhận biết: kế hoạch tốt phải gồm cả ánh sáng, nước, phân, cắt tỉa.\nCách nghĩ: Con kiểm tra từng kế hoạch: có đủ ánh sáng không? Tưới có đều không? Bón phân có đúng cách không?\nTự kiểm tra: Kế hoạch con chọn không được có việc nào trái với bài học."

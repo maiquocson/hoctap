@@ -1669,10 +1669,10 @@
      "id": "t4-q7",
      "q": "Rô-bốt ghi số chữ cái trong tên các bạn tổ 1: 4; 3; 2; 3; 4; 5; 3; 5. Vì sao trong tổ 1 không có bạn nào tên là \"Nguyệt\"?",
      "options": [
-      "Vì tên \"Nguyệt\" có 6 chữ cái, nhiều hơn mọi số trong dãy",
+      "Vì tên \"Nguyệt\" có 6 chữ cái",
       "Vì tên \"Nguyệt\" có 5 chữ cái",
       "Vì tên \"Nguyệt\" có 2 chữ cái",
-      "Vì dãy có 8 số"
+      "Vì dãy số liệu chỉ có 8 số"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do không có tên Nguyệt trong tổ.\nDấu hiệu nhận biết: so sánh số chữ cái của tên với dãy số liệu.\nCách nghĩ: đếm số chữ cái N-g-u-y-ê-t. Số đó có xuất hiện trong dãy không?\nTự kiểm tra: số lớn nhất trong dãy là bao nhiêu?"

@@ -1540,10 +1540,10 @@
      "id": "t3-q28",
      "q": "Số 1 là:",
      "options": [
-      "số nguyên tố",
-      "hợp số",
-      "không là số nguyên tố, không là hợp số",
-      "số nguyên tố nhỏ nhất"
+      "số nguyên tố vì chỉ chia hết cho chính nó",
+      "hợp số vì chia hết cho 1 và cho chính nó",
+      "số không phải nguyên tố cũng không phải hợp số",
+      "số nguyên tố nhỏ nhất trong các số tự nhiên"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Số 1 thuộc loại nào.\nDấu hiệu nhận biết: số nguyên tố cần đúng 2 ước; hợp số cần nhiều hơn 2 ước; cả hai đều phải lớn hơn 1.\nCách nghĩ: số 1 có mấy ước? Số đó có đủ điều kiện làm số nguyên tố không? Có đủ điều kiện làm hợp số không?\nTự kiểm tra: số nguyên tố nhỏ nhất là 2, nên số nhỏ hơn 2 không thể là số nguyên tố."
@@ -1571,9 +1571,9 @@
      "id": "t3-q30",
      "q": "Số 2 × 3 × 5 + 7 là:",
      "options": [
-      "số chia hết cho 2",
-      "số chia hết cho 3",
-      "số chia hết cho 5",
+      "số chia hết cho 2 nhưng không cho 3",
+      "số chia hết cho 3 nhưng không cho 5",
+      "số chia hết cho 5 nhưng không cho 2",
       "số không chia hết cho 2, 3 và 5"
      ],
      "answer": 3,
@@ -3394,7 +3394,7 @@
      "options": [
       "–12 không chia hết cho 3",
       "Số 0 là ước của mọi số nguyên",
-      "Nếu 3 là ước của 12 thì –3 cũng là ước của 12",
+      "Số –3 cũng là một ước của 12",
       "Mỗi số nguyên chỉ có ước dương"
      ],
      "answer": 2,
@@ -3535,7 +3535,7 @@
      "q": "Tam giác đều có đặc điểm nào?",
      "options": [
       "Có một góc vuông",
-      "Ba cạnh bằng nhau, ba góc bằng nhau",
+      "Ba cạnh bằng nhau",
       "Chỉ hai cạnh bằng nhau",
       "Ba góc đều bằng 90°"
      ],
@@ -3630,10 +3630,10 @@
      "id": "t7-q9",
      "q": "Trong hình bình hành, hai đường chéo:",
      "options": [
-      "luôn bằng nhau",
-      "cắt nhau tại trung điểm của mỗi đường",
-      "luôn vuông góc",
-      "song song"
+      "luôn bằng nhau như ở hình chữ nhật",
+      "cắt nhau tại trung điểm mỗi đường",
+      "luôn vuông góc như ở hình thoi",
+      "song song và không cắt nhau"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tính chất hai đường chéo của hình bình hành.\nDấu hiệu nhận biết: hình bình hành có các cạnh đối song song và bằng nhau.\nCách nghĩ: vẽ hình bình hành \"nghiêng\", kẻ hai đường chéo. Đo từ giao điểm tới bốn đỉnh: đoạn nào bằng đoạn nào? Hai đường chéo có bằng nhau không, có vuông góc không?\nTự kiểm tra: hai đường chéo luôn cắt nhau nên không thể song song."
@@ -3642,10 +3642,10 @@
      "id": "t7-q10",
      "q": "Hình thang cân có đặc điểm nào?",
      "options": [
-      "Bốn cạnh bằng nhau",
+      "Bốn cạnh dài bằng nhau",
       "Hai cạnh bên song song",
-      "Hai cạnh bên bằng nhau, hai đường chéo bằng nhau",
-      "Bốn góc vuông"
+      "Hai đường chéo bằng nhau",
+      "Bốn góc đều là góc vuông"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Đặc điểm của hình thang cân.\nDấu hiệu nhận biết: hình thang có hai đáy song song; \"cân\" -> hai phía trái phải giống nhau.\nCách nghĩ: hai cạnh bên của hình thang cân dài thế nào với nhau? Hai đường chéo có liên hệ gì? Nếu hai cạnh bên cũng song song thì nó thành hình gì rồi?\nTự kiểm tra: tưởng tượng gấp hình thang cân theo đường nối trung điểm hai đáy: những cạnh, những đường nào chồng khít lên nhau?"
@@ -4121,10 +4121,10 @@
      "id": "t8-q2",
      "q": "Một hình có tâm đối xứng O nếu:",
      "options": [
-      "gấp đôi qua O thì hai nửa trùng nhau",
-      "O là một đỉnh của hình",
-      "quay hình nửa vòng quanh O thì hình trùng với chính nó",
-      "O nằm ngoài hình"
+      "gấp đôi hình qua O thì hai nửa chồng khít lên nhau",
+      "O là một đỉnh của hình và cách đều hai đỉnh khác",
+      "quay hình nửa vòng quanh O thì hình trùng chính nó",
+      "O nằm ở ngoài hình và cách đều các đỉnh của hình"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Khi nào điểm O là tâm đối xứng của một hình.\nDấu hiệu nhận biết: \"tâm\" đối xứng gắn với việc QUAY hình quanh một điểm; \"trục\" gắn với GẤP.\nCách nghĩ: thử với hình chữ nhật và điểm giữa của nó: nếu con xoay tờ giấy quanh điểm đó một nửa vòng (180°) thì hình mới có trùng hình cũ không?\nTự kiểm tra: thử điều con chọn với chữ N in hoa và điểm chính giữa của nó – điều đó có đúng không?"
@@ -4252,10 +4252,10 @@
      "id": "t8-q10",
      "q": "Hình nào KHÔNG có trục đối xứng?",
      "options": [
-      "Hình chữ nhật",
-      "Hình thang cân",
-      "Hình bình hành (không phải chữ nhật, không phải thoi)",
-      "Tam giác đều"
+      "Hình chữ nhật (có chiều dài gấp đôi chiều rộng)",
+      "Hình thang cân (có hai đáy không bằng nhau)",
+      "Hình bình hành (khác hình chữ nhật và hình thoi)",
+      "Tam giác đều (có ba cạnh cùng dài 5 cm)"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Hình nào KHÔNG gấp được để hai nửa chồng khít.\nDấu hiệu nhận biết: chú ý chữ \"KHÔNG\"; có trục đối xứng = gấp theo một đường thì hai nửa chồng khít.\nCách nghĩ: với từng hình, tìm thử một nếp gấp làm hai nửa chồng khít (gấp dọc, gấp ngang, gấp theo đường chéo). Hình nào con không tìm được nếp gấp nào?\nTự kiểm tra: với hình con chọn, thử gấp theo mọi đường có thể (đường chéo, đường nối trung điểm hai cạnh đối) – không đường nào được làm hai nửa chồng khít."
@@ -4317,10 +4317,10 @@
      "id": "t8-q15",
      "q": "Hình nào có tâm đối xứng nhưng không có trục đối xứng?",
      "options": [
-      "Hình bình hành (không phải chữ nhật, không phải thoi)",
-      "Hình vuông",
-      "Hình thang cân",
-      "Tam giác đều"
+      "Hình bình hành (khác hình chữ nhật và hình thoi)",
+      "Hình vuông (cũng là hình thoi có một góc vuông)",
+      "Hình thang cân (có hai đáy không bằng nhau)",
+      "Tam giác đều (có ba cạnh cùng dài 5 cm)"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hình có tâm đối xứng nhưng KHÔNG có trục đối xứng.\nDấu hiệu nhận biết: quay nửa vòng thì trùng, nhưng gấp kiểu nào cũng không chồng khít.\nCách nghĩ: với từng hình, kiểm tra lần lượt: quay nửa vòng có trùng không? Gấp theo một đường nào đó có chồng khít không? Hình cần tìm phải \"có\" ở câu quay và \"không\" ở câu gấp.\nTự kiểm tra: kiểm tra hai điều kiện với hình con chọn: có tâm – đúng; không có trục – đúng."
@@ -4517,10 +4517,10 @@
      "id": "t8-q31",
      "q": "Hình nào sau đây có đúng một trục đối xứng?",
      "options": [
-      "Hình chữ nhật",
+      "Hình chữ nhật (không vuông)",
       "Tam giác cân (không đều)",
-      "Hình tròn",
-      "Hình vuông"
+      "Hình tròn (bán kính 3 cm)",
+      "Hình vuông (cạnh 3 cm)"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Hình nào có ĐÚNG MỘT trục đối xứng.\nDấu hiệu nhận biết: \"đúng một\" -> không nhiều hơn, không ít hơn.\nCách nghĩ: hình chữ nhật có mấy trục? Hình vuông có mấy trục? Hình tròn có bao nhiêu? Tam giác có hai cạnh bằng nhau (không đều) gấp được theo đường nào?\nTự kiểm tra: đếm trục của từng hình; chỉ giữ lại hình có số trục bằng đúng một."

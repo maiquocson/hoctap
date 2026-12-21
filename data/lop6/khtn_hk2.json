@@ -63,10 +63,10 @@
      "id": "t1-q1",
      "q": "Phân loại sinh vật là:",
      "options": [
-      "Đặt tên mới cho từng con vật, cây cối",
-      "Sắp xếp sinh vật vào các nhóm dựa trên những đặc điểm giống nhau",
-      "Đếm số lượng cá thể của mỗi loài",
-      "Xếp sinh vật theo kích thước từ nhỏ đến lớn"
+      "Đặt tên mới cho từng con vật, từng loài cây tìm thấy được",
+      "Sắp xếp sinh vật vào các nhóm theo đặc điểm giống nhau",
+      "Đếm số lượng cá thể của mỗi loài sống trong một khu vực",
+      "Xếp sinh vật theo kích thước cơ thể từ nhỏ đến lớn"
      ],
      "answer": 1,
      "recall": true,
@@ -166,7 +166,7 @@
      "q": "Quả dứa ở miền Nam còn gọi là quả thơm, quả khóm. Những tên gọi này là:",
      "options": [
       "Tên khoa học",
-      "Tên địa phương (tên thông thường)",
+      "Tên địa phương",
       "Tên chi",
       "Tên giới"
      ],
@@ -177,10 +177,10 @@
      "id": "t1-q10",
      "q": "Vì sao các nhà khoa học cần dùng tên khoa học cho sinh vật?",
      "options": [
-      "Vì tên khoa học ngắn hơn tên thông thường",
+      "Vì tên khoa học ngắn hơn và dễ đọc hơn",
       "Vì tên thông thường không được phép sử dụng",
-      "Vì tên khoa học dùng chung trên toàn thế giới, tránh nhầm lẫn giữa các vùng, các nước",
-      "Vì tên khoa học cho biết kích thước của sinh vật"
+      "Vì tên khoa học dùng chung trên toàn thế giới",
+      "Vì tên khoa học cho biết kích thước sinh vật"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lợi ích của tên khoa học.\nDấu hiệu nhận biết: một loài có thể có nhiều tên địa phương khác nhau (lợn – heo).\nCách nghĩ: nếu nhà khoa học Việt Nam và nhà khoa học Pháp nói về cùng một loài nhưng mỗi người dùng tên địa phương, chuyện gì có thể xảy ra?\nTự kiểm tra: tên thông thường vẫn được dùng hằng ngày – không có chuyện bị cấm."
@@ -224,12 +224,12 @@
     },
     {
      "id": "t1-q14",
-     "q": "Nấm rơm, nấm men, nấm mốc được xếp vào giới riêng là giới Nấm vì:",
+     "q": "Nấm rơm, nấm men, nấm mốc không được xếp vào giới Thực vật vì:",
      "options": [
-      "Chúng có tế bào nhân thực, không có lục lạp, sống dị dưỡng",
-      "Chúng có lục lạp và tự quang hợp",
-      "Chúng có tế bào nhân sơ",
-      "Chúng di chuyển được như động vật"
+      "Chúng không có lục lạp và sống dị dưỡng",
+      "Chúng có lục lạp và tự quang hợp được",
+      "Chúng có tế bào nhân sơ như vi khuẩn",
+      "Chúng di chuyển được giống như động vật"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Đặc điểm khiến nấm không thuộc giới Thực vật hay Động vật.\nDấu hiệu nhận biết: nấm không có màu xanh lục, mọc trên rơm rạ, bánh mì mốc…\nCách nghĩ: nấm có tự làm ra thức ăn bằng ánh sáng như cây không? Nấm có tự đi lại như con vật không? Vậy nấm lấy thức ăn theo cách nào?\nTự kiểm tra: nấm không có màu xanh lục nên không thể có lục lạp để quang hợp."
@@ -238,10 +238,10 @@
      "id": "t1-q15",
      "q": "Con mèo, con hổ, con báo được xếp chung vào họ Mèo. Điều đó cho thấy:",
      "options": [
-      "Chúng là cùng một loài",
-      "Chúng không có quan hệ họ hàng",
+      "Chúng là những con vật cùng một loài",
+      "Chúng không có quan hệ họ hàng nào",
       "Chúng thuộc ba giới khác nhau",
-      "Chúng có nhiều đặc điểm giống nhau và có quan hệ họ hàng gần"
+      "Chúng có quan hệ họ hàng gần"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý nghĩa của việc xếp các con vật vào cùng một họ.\nDấu hiệu nhận biết: họ là bậc phân loại lớn hơn loài, nhỏ hơn bộ.\nCách nghĩ: các nhà khoa học xếp sinh vật vào cùng nhóm dựa vào điều gì? Mèo nhà và hổ có thể là cùng một loài không?\nTự kiểm tra: đã cùng một họ thì chắc chắn cùng một giới – loại ý \"ba giới khác nhau\"."
@@ -250,10 +250,10 @@
      "id": "t1-q16",
      "q": "Khoá lưỡng phân là cách phân loại sinh vật dựa trên:",
      "options": [
-      "Kích thước to hay nhỏ của sinh vật",
-      "Một đôi đặc điểm đối lập để chia sinh vật thành hai nhóm",
+      "Số lượng nhiều hay ít của sinh vật",
+      "Một đôi đặc điểm đối lập của sinh vật",
       "Màu sắc đẹp hay xấu của sinh vật",
-      "Nơi mua bán sinh vật"
+      "Nơi người ta nuôi trồng, mua bán sinh vật"
      ],
      "answer": 1,
      "recall": true,
@@ -371,8 +371,8 @@
      "id": "t1-q26",
      "q": "Bạn An xây dựng khoá lưỡng phân cho: cây rêu, cây lúa, con gà, con cá. Bước 1 nên chọn cặp đặc điểm nào để chia thành hai nhóm thực vật và động vật?",
      "options": [
-      "Có lá xanh, tự quang hợp – không có lá xanh, không tự quang hợp",
-      "Sống ở nước – sống trên cạn",
+      "Tự quang hợp – không tự quang hợp",
+      "Sống ở dưới nước – sống ở trên cạn",
       "Có lông – không có lông",
       "Có hoa – không có hoa"
      ],
@@ -419,7 +419,7 @@
      "id": "t1-q30",
      "q": "Cây rêu và cây dương xỉ khác giới hay cùng giới? Vì sao?",
      "options": [
-      "Cùng giới Thực vật, vì đều đa bào, nhân thực, có lục lạp và tự quang hợp",
+      "Cùng giới Thực vật, vì đều tự quang hợp",
       "Khác giới, vì rêu nhỏ còn dương xỉ to",
       "Cùng giới Nấm, vì đều sống nơi ẩm ướt",
       "Khác giới, vì chúng có tên gọi khác nhau"
@@ -542,10 +542,10 @@
      "id": "t2-q4",
      "q": "Vi khuẩn sống ở đâu?",
      "options": [
-      "Chỉ sống trong nước",
-      "Ở khắp nơi: trong đất, nước, không khí và cơ thể sinh vật",
-      "Chỉ sống trong cơ thể người",
-      "Chỉ sống ở nơi có ánh sáng"
+      "Ở trong nước, không có ở trên cạn",
+      "Ở rất nhiều môi trường khác nhau",
+      "Ở trong cơ thể người, không có trong đất",
+      "Chỉ sống ở nơi có ánh sáng chiếu vào"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Môi trường sống của vi khuẩn.\nDấu hiệu nhận biết: vi khuẩn phân giải xác sinh vật trong đất, làm hỏng thức ăn trong nhà, sống trong ruột người.\nCách nghĩ: từ những ví dụ đó, con thấy vi khuẩn chỉ sống ở một nơi hay ở nhiều nơi khác nhau?\nTự kiểm tra: vi khuẩn trong ruột người sống trong bóng tối – nên ý \"chỉ sống nơi có ánh sáng\" không hợp lí."
@@ -567,10 +567,10 @@
      "id": "t2-q6",
      "q": "Vai trò của vi khuẩn sống trong nốt sần ở rễ cây họ Đậu là:",
      "options": [
-      "Gây bệnh thối rễ",
-      "Làm cây chết nhanh",
-      "Hút hết nước của cây",
-      "Cố định đạm, làm giàu đạm cho cây và đất"
+      "Gây bệnh thối rễ cho cây",
+      "Làm cây chết nhanh hơn",
+      "Hút hết nước có trong rễ cây",
+      "Cố định đạm cho cây và đất"
      ],
      "answer": 3,
      "recall": true,
@@ -580,10 +580,10 @@
      "id": "t2-q7",
      "q": "Vi khuẩn trong đất phân giải xác động vật, thực vật thành chất khoáng. Việc này có lợi gì?",
      "options": [
-      "Làm sạch môi trường và cung cấp chất khoáng cho cây",
-      "Làm đất bị chua, cây khó mọc",
-      "Gây bệnh cho cây trồng",
-      "Làm tăng lượng rác thải"
+      "Làm sạch môi trường, thêm chất khoáng cho cây",
+      "Làm cho đất bị chua, khiến cây trồng khó mọc",
+      "Gây thêm nhiều loại bệnh cho cây trồng",
+      "Làm tăng lượng rác thải có ở trong đất"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ích lợi của việc vi khuẩn phân huỷ xác sinh vật.\nDấu hiệu nhận biết: xác sinh vật được biến thành chất khoáng hoà vào đất.\nCách nghĩ: nếu không có vi khuẩn, lá rụng, xác con vật sẽ ra sao sau nhiều năm? Chất khoáng trong đất được ai sử dụng?\nTự kiểm tra: khi xác sinh vật bị phân huỷ hết thì rác thải tăng lên hay giảm đi?"
@@ -617,10 +617,10 @@
      "id": "t2-q10",
      "q": "Cách nào sau đây KHÔNG giúp bảo quản thực phẩm, hạn chế vi khuẩn phát triển?",
      "options": [
-      "Phơi khô hoặc sấy khô",
-      "Ướp lạnh trong tủ lạnh",
-      "Ướp muối",
-      "Để thức ăn đã nấu ở nơi ấm, không đậy nắp"
+      "Phơi khô hoặc sấy khô thức ăn",
+      "Ướp lạnh thức ăn trong ngăn mát tủ lạnh",
+      "Ướp muối cho thịt, cá thật mặn",
+      "Để thức ăn ở nơi ấm, không đậy nắp"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm việc làm khiến vi khuẩn dễ phát triển.\nDấu hiệu nhận biết: vi khuẩn phát triển mạnh khi có nước, nhiệt độ ấm và có đường xâm nhập vào thức ăn.\nCách nghĩ: với mỗi cách, con hỏi: cách này làm mất nước, làm lạnh hay làm mặn thức ăn? Hay nó lại tạo điều kiện ấm và để mở cho vi khuẩn bám vào?\nTự kiểm tra: tủ lạnh làm vi khuẩn hoạt động rất chậm – đó là cách bảo quản tốt."
@@ -630,7 +630,7 @@
      "q": "Khi làm sữa chua, hộp sữa chua cho vào sữa có vai trò:",
      "options": [
       "Làm cho sữa ngọt hơn",
-      "Cung cấp vi khuẩn lactic (làm men) cho sữa",
+      "Cung cấp vi khuẩn lactic",
       "Làm nguội sữa nhanh hơn",
       "Tạo màu trắng cho sữa"
      ],
@@ -641,9 +641,9 @@
      "id": "t2-q12",
      "q": "Vì sao sữa sau khi ủ lại đông và có vị chua?",
      "options": [
-      "Vì sữa bị lạnh nên đông lại",
-      "Vì nước trong sữa bay hơi hết",
-      "Vì vi khuẩn lactic biến đổi đường trong sữa thành acid lactic",
+      "Vì sữa bị lạnh nên tự đông cứng lại",
+      "Vì nước trong sữa đã bay hơi hết",
+      "Vì vi khuẩn tạo ra acid lactic",
       "Vì sữa bị vi khuẩn gây bệnh làm hỏng"
      ],
      "answer": 2,
@@ -666,9 +666,9 @@
      "id": "t2-q14",
      "q": "Bạn Lan đổ nước sôi trực tiếp vào hũ sữa đã trộn men rồi đem ủ. Kết quả sữa không đông. Nguyên nhân là:",
      "options": [
-      "Sữa quá ít đường",
-      "Hũ đựng sữa không đẹp",
-      "Thời gian ủ quá dài",
+      "Sữa có quá ít đường nên không đông",
+      "Hũ đựng sữa không đẹp, không đều",
+      "Thời gian ủ sữa kéo dài quá lâu",
       "Nước sôi làm chết vi khuẩn lactic"
      ],
      "answer": 3,
@@ -678,10 +678,10 @@
      "id": "t2-q15",
      "q": "Virus có kích thước như thế nào?",
      "options": [
-      "To hơn tế bào vi khuẩn",
-      "Vô cùng nhỏ, chỉ quan sát được bằng kính hiển vi điện tử",
-      "Có thể nhìn thấy bằng mắt thường",
-      "Quan sát rõ được bằng kính lúp"
+      "To hơn tế bào vi khuẩn rất nhiều lần",
+      "Chỉ thấy được bằng kính hiển vi điện tử",
+      "Đủ to để nhìn thấy bằng mắt thường",
+      "Quan sát rõ được bằng kính lúp cầm tay"
      ],
      "answer": 1,
      "recall": true,
@@ -691,10 +691,10 @@
      "id": "t2-q16",
      "q": "Cấu tạo của virus gồm:",
      "options": [
-      "Thành tế bào, màng tế bào, chất tế bào, nhân",
+      "Màng tế bào, chất tế bào và nhân hoàn chỉnh",
       "Màng tế bào, chất tế bào, vùng nhân",
-      "Vỏ protein và lõi là vật chất di truyền (một số có thêm vỏ ngoài)",
-      "Nhiều tế bào xếp thành mô"
+      "Vỏ protein và lõi là vật chất di truyền",
+      "Nhiều tế bào xếp lại với nhau thành mô"
      ],
      "answer": 2,
      "recall": true,
@@ -704,10 +704,10 @@
      "id": "t2-q17",
      "q": "Vì sao virus được gọi là sống kí sinh bắt buộc?",
      "options": [
-      "Vì virus chỉ nhân lên được khi ở bên trong tế bào sống",
+      "Vì virus chỉ nhân lên trong tế bào sống",
       "Vì virus tự tạo được chất dinh dưỡng",
-      "Vì virus sống tự do trong đất",
-      "Vì virus có lục lạp"
+      "Vì virus sống tự do trong đất, nước",
+      "Vì virus có lục lạp để tự quang hợp"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ý nghĩa của cụm từ \"kí sinh bắt buộc\".\nDấu hiệu nhận biết: \"kí sinh\" là sống nhờ trên cơ thể sinh vật khác; \"bắt buộc\" là không có cách nào khác.\nCách nghĩ: virus chưa có cấu tạo tế bào, nó có tự lấy thức ăn và tự sinh sản được không? Muốn tạo ra virus mới, nó phải xâm nhập vào đâu?\nTự kiểm tra: tự tạo được chất dinh dưỡng là sống tự dưỡng – trái với kí sinh."
@@ -743,8 +743,8 @@
      "q": "Bạn Nam bị cúm và định tự mua thuốc kháng sinh để uống. Lời khuyên đúng là:",
      "options": [
       "Uống kháng sinh thật nhiều để diệt virus cúm",
-      "Không cần làm gì, bệnh cúm không lây",
-      "Kháng sinh không diệt được virus; nên nghỉ ngơi và đi khám theo hướng dẫn của bác sĩ",
+      "Không cần làm gì, vì bệnh cúm không lây",
+      "Nên đi khám, vì kháng sinh không diệt virus",
       "Uống kháng sinh của người khác cho nhanh khỏi"
      ],
      "answer": 2,
@@ -802,10 +802,10 @@
      "id": "t2-q25",
      "q": "Một bạn khẳng định: \"Mọi vi khuẩn đều có hại.\" Nhận xét đúng là:",
      "options": [
-      "Đúng, vì vi khuẩn luôn gây bệnh",
-      "Đúng, vì vi khuẩn làm hỏng thức ăn",
+      "Đúng, vì vi khuẩn nào cũng gây bệnh cho con người",
+      "Đúng, vì vi khuẩn làm hỏng thức ăn để ngoài",
       "Sai, vì vi khuẩn không sống được trong cơ thể người",
-      "Sai, vì nhiều vi khuẩn có lợi như vi khuẩn lactic, vi khuẩn nốt sần, vi khuẩn phân giải"
+      "Sai, vì nhiều vi khuẩn có lợi như vi khuẩn lactic"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Đánh giá câu nói về vai trò của vi khuẩn.\nDấu hiệu nhận biết: chữ \"mọi\" – chỉ cần một ví dụ ngược lại là câu nói sai.\nCách nghĩ: con nhớ lại phần vai trò có lợi của vi khuẩn. Có ví dụ nào về vi khuẩn giúp ích cho con người hay cây trồng không?\nTự kiểm tra: đọc kĩ lí do đi kèm: trong ruột người có rất nhiều vi khuẩn sống – lí do nào trái với điều này thì loại."
@@ -839,10 +839,10 @@
      "id": "t2-q28",
      "q": "Vì sao cần rửa tay bằng xà phòng trước khi ăn và sau khi đi vệ sinh?",
      "options": [
-      "Để tay thơm hơn",
-      "Để tay mềm mại hơn",
-      "Để loại bỏ vi khuẩn, virus bám trên tay, tránh chúng vào cơ thể qua đường ăn uống",
-      "Để tay có màu trắng hơn"
+      "Để tay có mùi thơm dễ chịu hơn",
+      "Để da tay mềm mại, không bị khô",
+      "Để rửa sạch vi khuẩn, virus",
+      "Để da tay trắng sáng và đẹp hơn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Mục đích chính của việc rửa tay đúng lúc.\nDấu hiệu nhận biết: hai thời điểm \"trước khi ăn\" và \"sau khi đi vệ sinh\".\nCách nghĩ: tay chạm vào nhiều đồ vật, nhà vệ sinh có nhiều mầm bệnh. Khi cầm thức ăn đưa vào miệng, mầm bệnh trên tay sẽ đi đâu?\nTự kiểm tra: mùi thơm hay độ mềm của tay không liên quan đến việc phòng bệnh."
@@ -863,10 +863,10 @@
      "id": "t2-q30",
      "q": "Cà chua bị bệnh xoăn lá do virus. Người nông dân nên làm gì để hạn chế bệnh lây lan?",
      "options": [
-      "Phun thuốc kháng sinh cho cây",
-      "Nhổ bỏ, tiêu huỷ cây bệnh và diệt côn trùng truyền bệnh",
-      "Tưới thật nhiều nước cho cây bệnh",
-      "Bón thêm phân cho cây bệnh"
+      "Phun thuốc kháng sinh để diệt virus trong cây",
+      "Nhổ bỏ cây bệnh, diệt côn trùng truyền bệnh",
+      "Tưới thật nhiều nước cho các cây bị bệnh",
+      "Bón thêm phân để cây bệnh khoẻ trở lại"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách ngăn bệnh do virus lây sang cây khoẻ.\nDấu hiệu nhận biết: bệnh do virus, virus sống bên trong tế bào cây và có thể được côn trùng mang sang cây khác.\nCách nghĩ: ở người, khi có bệnh lây, ta cách li người bệnh và diệt muỗi. Với cây trồng, con áp dụng cách tương tự như thế nào?\nTự kiểm tra: kháng sinh không diệt được virus – loại ý phun kháng sinh."
@@ -983,10 +983,10 @@
      "id": "t3-q3",
      "q": "Trùng biến hình có đặc điểm hình dạng là:",
      "options": [
-      "Hình chiếc giày",
-      "Không có hình dạng ổn định, luôn thay đổi",
-      "Hình cầu cố định",
-      "Hình xoắn lò xo"
+      "Giống hình chiếc giày",
+      "Luôn thay đổi hình dạng",
+      "Hình cầu, không thay đổi",
+      "Hình xoắn như lò xo"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Hình dạng của trùng biến hình.\nDấu hiệu nhận biết: tên của loài trùng này được đặt theo đặc điểm hình dạng của nó.\nCách nghĩ: trùng biến hình di chuyển và bắt mồi nhờ chân giả. Mỗi lần thò chân giả ra, hình dạng cơ thể nó có giữ nguyên không?\nTự kiểm tra: hình chiếc giày là của một loài trùng khác có tên gọi theo hình dạng đó."
@@ -995,10 +995,10 @@
      "id": "t3-q4",
      "q": "Bệnh sốt rét do tác nhân nào gây ra?",
      "options": [
-      "Vi khuẩn",
-      "Virus",
-      "Nấm",
-      "Trùng sốt rét (một loại nguyên sinh vật)"
+      "Một loại vi khuẩn đường ruột",
+      "Một loại virus gây sốt",
+      "Một loại nấm kí sinh",
+      "Một loại nguyên sinh vật"
      ],
      "answer": 3,
      "recall": true,
@@ -1021,10 +1021,10 @@
      "id": "t3-q6",
      "q": "Biện pháp nào giúp phòng bệnh kiết lị?",
      "options": [
-      "Ngủ màn",
-      "Phát quang bụi rậm",
-      "Ăn chín, uống sôi, rửa tay trước khi ăn",
-      "Mặc áo dài tay"
+      "Ngủ trong màn, kể cả ban ngày",
+      "Phát quang bụi rậm quanh nhà",
+      "Ăn chín, uống sôi, rửa tay sạch",
+      "Mặc quần áo dài tay khi ra ngoài"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách phòng bệnh kiết lị.\nDấu hiệu nhận biết: trùng kiết lị vào cơ thể qua đường ăn uống và gây bệnh ở ruột.\nCách nghĩ: muốn chặn mầm bệnh đi theo thức ăn, nước uống, con cần làm gì với thức ăn, nước uống và đôi tay?\nTự kiểm tra: ngủ màn để tránh muỗi đốt – dùng cho bệnh lây qua muỗi."
@@ -1033,10 +1033,10 @@
      "id": "t3-q7",
      "q": "Vai trò có lợi của tảo trong ao hồ là:",
      "options": [
-      "Gây bệnh sốt rét cho người",
-      "Quang hợp tạo oxygen và làm thức ăn cho động vật dưới nước",
-      "Làm nước ao luôn bị ô nhiễm",
-      "Hút hết oxygen trong nước"
+      "Gây bệnh sốt rét cho người dân",
+      "Tạo oxygen và thức ăn cho động vật",
+      "Làm nước ao hồ luôn bị ô nhiễm",
+      "Hút hết khí oxygen có trong nước"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lợi ích của tảo đối với ao hồ.\nDấu hiệu nhận biết: tảo có lục lạp, quang hợp giống cây xanh.\nCách nghĩ: cây xanh khi quang hợp thải ra khí gì? Cá, tôm nhỏ trong ao ăn gì để sống?\nTự kiểm tra: gây sốt rét là trùng sốt rét – không phải tảo."
@@ -1045,10 +1045,10 @@
      "id": "t3-q8",
      "q": "Hiện tượng \"tảo nở hoa\" (tảo phát triển quá nhiều) gây hậu quả gì?",
      "options": [
-      "Làm nước trong hơn",
-      "Giúp cá lớn nhanh hơn",
-      "Không ảnh hưởng gì",
-      "Làm ô nhiễm nước, có thể làm chết cá và sinh vật khác"
+      "Làm nước ao hồ trong và sạch hơn",
+      "Giúp cá, tôm lớn nhanh hơn",
+      "Không ảnh hưởng gì đến ao hồ",
+      "Làm ô nhiễm nước, cá có thể chết"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tác hại khi tảo sinh sôi quá mức.\nDấu hiệu nhận biết: cụm từ \"quá nhiều\" – cái gì quá mức cũng có thể gây hại.\nCách nghĩ: khi mặt nước phủ kín tảo rồi tảo chết, phân huỷ hàng loạt, lượng oxygen trong nước sẽ thế nào? Cá có thở được không?\nTự kiểm tra: tảo phủ kín mặt nước thì nước không thể trong hơn."
@@ -1057,10 +1057,10 @@
      "id": "t3-q9",
      "q": "Khi thực hành quan sát nguyên sinh vật, nên lấy mẫu nước ở đâu?",
      "options": [
-      "Nước máy đã đun sôi",
-      "Nước khoáng đóng chai",
-      "Lớp váng của nước ao hoặc nước ngâm rơm vài ngày",
-      "Nước đá trong tủ lạnh"
+      "Nước máy đã được đun sôi kĩ",
+      "Nước khoáng đóng chai mới mở",
+      "Nước ao hoặc nước ngâm rơm vài ngày",
+      "Nước đá để trong ngăn đông tủ lạnh"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nơi lấy mẫu có nhiều nguyên sinh vật nhất.\nDấu hiệu nhận biết: nguyên sinh vật cần nước tự nhiên có chất hữu cơ để sống.\nCách nghĩ: nước đã đun sôi hay đóng chai đã được làm sạch, còn sinh vật sống không? Nơi nào giàu thức ăn cho các loài trùng?\nTự kiểm tra: đun sôi giết chết các sinh vật nhỏ – loại nước đun sôi."
@@ -1069,10 +1069,10 @@
      "id": "t3-q10",
      "q": "Trình tự đúng khi làm tiêu bản quan sát nguyên sinh vật là:",
      "options": [
-      "Nhỏ giọt nước lên lam kính -> đậy lamen -> quan sát bằng kính hiển vi",
-      "Đậy lamen -> quan sát -> nhỏ giọt nước",
-      "Quan sát bằng mắt thường -> nhỏ nước lên lamen",
-      "Nhỏ giọt nước lên kính lúp -> quan sát"
+      "Nhỏ nước lên lam kính -> đậy lamen -> soi kính hiển vi",
+      "Đậy lamen -> soi kính hiển vi -> nhỏ nước lên lam kính",
+      "Quan sát bằng mắt thường -> nhỏ nước lên lamen -> đậy lam kính",
+      "Nhỏ nước lên kính lúp -> đậy lamen -> soi bằng mắt thường"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Thứ tự các bước làm tiêu bản.\nDấu hiệu nhận biết: lam kính là tấm kính để đặt mẫu, lamen là tấm kính mỏng đậy lên mẫu.\nCách nghĩ: phải có mẫu trước thì mới đậy lên được. Sau khi làm xong tiêu bản mới đưa lên dụng cụ nào để quan sát vật rất nhỏ?\nTự kiểm tra: nguyên sinh vật rất nhỏ nên không quan sát được bằng mắt thường."
@@ -1107,10 +1107,10 @@
      "id": "t3-q13",
      "q": "Một cây nấm rơm gồm các phần:",
      "options": [
-      "Rễ, thân, lá",
-      "Mũ nấm, cuống nấm, chân nấm (sợi nấm)",
-      "Đầu, mình, chân",
-      "Hoa, quả, hạt"
+      "Rễ nấm, thân nấm, lá nấm",
+      "Mũ nấm, cuống nấm, chân nấm",
+      "Đầu nấm, mình nấm, đuôi nấm",
+      "Hoa nấm, quả nấm, hạt nấm"
      ],
      "answer": 1,
      "recall": true,
@@ -1159,8 +1159,8 @@
      "q": "Nấm nào sau đây được dùng để sản xuất thuốc kháng sinh penicillin?",
      "options": [
       "Nấm rơm",
-      "Nấm Penicillium (một loại nấm mốc)",
-      "Nấm men",
+      "Nấm Penicillium",
+      "Nấm men bánh mì",
       "Nấm độc đỏ"
      ],
      "answer": 1,
@@ -1196,10 +1196,10 @@
      "id": "t3-q20",
      "q": "Để phòng bệnh nấm da, con nên:",
      "options": [
-      "Mặc quần áo ẩm cho mát",
-      "Dùng chung khăn tắm với bạn",
-      "Giữ cơ thể sạch sẽ, mặc quần áo khô thoáng, không dùng chung đồ cá nhân",
-      "Ít tắm rửa để giữ ấm cơ thể"
+      "Mặc quần áo còn ẩm để cơ thể được mát",
+      "Dùng chung khăn tắm với bạn cho tiết kiệm",
+      "Giữ cơ thể sạch, quần áo khô",
+      "Ít tắm rửa để giữ ấm cho cơ thể"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Thói quen giúp phòng bệnh nấm ngoài da.\nDấu hiệu nhận biết: nấm phát triển mạnh ở nơi ẩm ướt và lây qua đồ dùng chung.\nCách nghĩ: muốn nấm khó sống trên da, con làm cho da và quần áo khô hay ẩm? Muốn bào tử nấm không lây từ người này sang người khác thì cần tránh điều gì?\nTự kiểm tra: dùng chung khăn tắm giúp nấm lây lan – loại ý đó."
@@ -1220,9 +1220,9 @@
      "id": "t3-q22",
      "q": "Vì sao bánh mì, quần áo để ở nơi ẩm thấp lâu ngày hay bị mốc?",
      "options": [
-      "Vì bào tử nấm mốc gặp nơi ẩm, có chất hữu cơ thì phát triển",
-      "Vì ánh nắng chiếu vào quá nhiều",
-      "Vì nơi đó quá khô",
+      "Vì nấm mốc phát triển ở nơi ẩm",
+      "Vì ánh nắng chiếu vào đó quá nhiều",
+      "Vì nơi đó quá khô và thiếu hơi nước",
       "Vì bánh mì và quần áo tự biến đổi màu"
      ],
      "answer": 0,
@@ -1246,7 +1246,7 @@
      "options": [
       "Đều có lục lạp",
       "Đều di chuyển được",
-      "Đều sống dị dưỡng, không tự tạo chất hữu cơ",
+      "Đều sống dị dưỡng",
       "Đều có tế bào nhân sơ"
      ],
      "answer": 2,
@@ -1256,10 +1256,10 @@
      "id": "t3-q25",
      "q": "Vì sao nấm không được xếp vào giới Thực vật dù cũng mọc cố định một chỗ?",
      "options": [
-      "Vì nấm có kích thước nhỏ",
-      "Vì nấm không có lục lạp, không quang hợp được, sống dị dưỡng",
-      "Vì nấm có tế bào nhân sơ",
-      "Vì nấm sống ở nơi ẩm"
+      "Vì nấm có kích thước nhỏ hơn thực vật",
+      "Vì nấm không có lục lạp để quang hợp",
+      "Vì nấm có tế bào nhân sơ như vi khuẩn",
+      "Vì nấm sống ở những nơi ẩm ướt"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lí do nấm thuộc giới riêng chứ không thuộc giới Thực vật.\nDấu hiệu nhận biết: giới Thực vật có đặc điểm quan trọng là tự tạo chất hữu cơ nhờ ánh sáng.\nCách nghĩ: con so nấm với cây xanh ở cách lấy chất dinh dưỡng. Nấm có làm được việc như cây xanh không?\nTự kiểm tra: rêu cũng sống nơi ẩm nhưng vẫn là thực vật – nên nơi sống không phải lí do."
@@ -1271,7 +1271,7 @@
       "Trùng giày đa bào, trùng roi xanh đơn bào",
       "Trùng giày nhân sơ, trùng roi xanh nhân thực",
       "Trùng giày có lục lạp, trùng roi xanh không có",
-      "Trùng roi xanh có lục lạp tự quang hợp, trùng giày không có lục lạp"
+      "Trùng roi xanh có lục lạp, trùng giày không có"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Điểm khác biệt giữa hai loài trùng.\nDấu hiệu nhận biết: cả hai đều là nguyên sinh vật nhưng cách lấy thức ăn khác nhau.\nCách nghĩ: so sánh cách lấy thức ăn của hai loài: loài nào tự làm ra chất hữu cơ, loài nào phải ăn sinh vật khác? Bào quan nào giúp tự làm ra chất hữu cơ?\nTự kiểm tra: cả hai đều thuộc giới Nguyên sinh nên đều là nhân thực – loại ý nói về nhân sơ."
@@ -1292,10 +1292,10 @@
      "id": "t3-q28",
      "q": "Gia đình bạn Hùng sống gần rừng, nơi nhiều muỗi. Việc làm nào giúp phòng bệnh sốt rét?",
      "options": [
-      "Uống nước lã cho mát",
-      "Ăn nhiều rau sống",
-      "Ngủ màn, phát quang bụi rậm, khơi thông cống rãnh",
-      "Không rửa tay trước khi ăn"
+      "Uống nước lã cho mát người",
+      "Ăn nhiều rau sống mỗi ngày",
+      "Ngủ màn, phát quang bụi rậm",
+      "Ăn cơm mà không cần rửa tay"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách phòng bệnh sốt rét cho gia đình ở vùng nhiều muỗi.\nDấu hiệu nhận biết: bệnh sốt rét lây qua muỗi đốt.\nCách nghĩ: muỗi sống ở đâu và đẻ trứng ở đâu? Làm sao để muỗi không đốt được người khi ngủ?\nTự kiểm tra: uống nước lã, ăn rau sống liên quan đến bệnh đường ruột chứ không chặn được muỗi."
@@ -1316,10 +1316,10 @@
      "id": "t3-q30",
      "q": "Nhà bạn Mai trồng nấm rơm. Để nấm mọc tốt, cần chọn điều kiện nào?",
      "options": [
-      "Phơi đống rơm ngoài nắng gắt, khô ráo",
-      "Rơm ẩm, nhiều chất hữu cơ, nơi thoáng mát, có độ ẩm cao",
-      "Đặt rơm trong tủ lạnh",
-      "Tưới thuốc diệt nấm lên đống rơm"
+      "Rơm khô, phơi ngoài nắng gắt",
+      "Rơm ẩm, để ở nơi thoáng mát",
+      "Rơm ẩm, để trong tủ lạnh",
+      "Rơm đã tưới thuốc diệt nấm"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Điều kiện sống phù hợp cho nấm rơm.\nDấu hiệu nhận biết: nấm sống dị dưỡng, thường mọc ở nơi ẩm ướt có nhiều chất hữu cơ.\nCách nghĩ: ngoài tự nhiên, con hay thấy nấm mọc ở nơi khô nắng hay nơi ẩm mát? Nấm rơm lấy thức ăn từ đâu?\nTự kiểm tra: thuốc diệt nấm sẽ làm chết chính cây nấm con muốn trồng."
@@ -1476,10 +1476,10 @@
      "id": "t4-q6",
      "q": "Đặc điểm nào giúp nhận biết cây dương xỉ?",
      "options": [
-      "Có hoa màu sặc sỡ",
-      "Có nón mang hạt",
-      "Lá non cuộn tròn ở đầu, mặt dưới lá có các đốm túi bào tử",
-      "Có quả chứa nhiều hạt"
+      "Hoa to màu sặc sỡ, quả mọng chứa nhiều nước",
+      "Nón mọc ở đầu cành, bên trong nón mang hạt",
+      "Lá non cuộn tròn, dưới lá có túi bào tử",
+      "Quả có vỏ bao bọc, bên trong chứa nhiều hạt"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Dấu hiệu bên ngoài để nhận ra dương xỉ.\nDấu hiệu nhận biết: dương xỉ là nhóm thực vật có mạch dẫn nhưng sinh sản bằng bào tử.\nCách nghĩ: nhớ lại cách nhận biết dương xỉ trong bài thực hành: nhìn vào lá non và mặt dưới lá thấy gì? So với từng lựa chọn.\nTự kiểm tra: nón mang hạt là đặc điểm của cây Hạt trần như thông."
@@ -1538,10 +1538,10 @@
      "id": "t4-q11",
      "q": "Vì sao cây rêu chỉ sống được ở nơi ẩm ướt?",
      "options": [
-      "Vì rêu thích bóng tối",
-      "Vì rêu sinh sản bằng hạt",
-      "Vì rêu có hoa cần nước để nở",
-      "Vì rêu chưa có rễ thật và mạch dẫn, khó hút và vận chuyển nước"
+      "Vì rêu thích sống ở nơi bóng tối",
+      "Vì rêu sinh sản bằng hạt cần ẩm",
+      "Vì rêu có hoa cần nhiều nước để nở",
+      "Vì rêu chưa có rễ thật và mạch dẫn"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do rêu phụ thuộc vào nơi ẩm.\nDấu hiệu nhận biết: cấu tạo rêu còn đơn giản: rễ giả, chưa có mạch dẫn.\nCách nghĩ: cây cần nước. Cây cao lớn hút nước từ đất sâu nhờ rễ thật và đưa lên nhờ mạch dẫn. Rêu thiếu những bộ phận nào nên phải lấy nước trực tiếp từ nơi ẩm?\nTự kiểm tra: rêu sinh sản bằng bào tử chứ không bằng hạt – loại lí do nói về hạt."
@@ -1586,10 +1586,10 @@
      "id": "t4-q15",
      "q": "Vì sao cần trồng rừng đầu nguồn?",
      "options": [
-      "Để lấy gỗ bán ngay",
-      "Để làm tăng lũ lụt",
-      "Để giữ đất, giữ nước, hạn chế lũ lụt và sạt lở",
-      "Để làm đất khô cằn hơn"
+      "Để có gỗ khai thác và đem bán ngay",
+      "Để làm tăng lũ lụt ở vùng đồng bằng",
+      "Để giữ đất, giữ nước và hạn chế lũ lụt",
+      "Để làm cho đất khô cằn và ít nước hơn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Vai trò của rừng ở vùng đầu nguồn sông suối.\nDấu hiệu nhận biết: \"đầu nguồn\" là nơi nước mưa bắt đầu chảy xuống các dòng sông.\nCách nghĩ: khi mưa lớn, nếu có nhiều cây, rễ cây và lớp lá rụng sẽ làm gì với dòng nước và đất? Nếu đồi trọc thì sao?\nTự kiểm tra: không ai trồng rừng để làm tăng lũ lụt."
@@ -1598,10 +1598,10 @@
      "id": "t4-q16",
      "q": "Vai trò của thực vật đối với động vật là:",
      "options": [
-      "Gây bệnh cho động vật",
-      "Làm động vật không có nơi ở",
-      "Làm giảm lượng oxygen động vật cần",
-      "Cung cấp thức ăn, nơi ở và nơi sinh sản cho động vật"
+      "Gây ra nhiều bệnh cho các loài động vật",
+      "Làm động vật bị mất nơi ở, nơi sinh sản",
+      "Làm giảm lượng oxygen động vật cần để thở",
+      "Cung cấp thức ăn, nơi ở và nơi sinh sản"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lợi ích của cây xanh đối với các con vật.\nDấu hiệu nhận biết: trâu bò ăn cỏ, chim làm tổ trên cây, sóc sống trong hốc cây.\nCách nghĩ: từ các ví dụ đó, con rút ra những lợi ích chung mà cây đem lại cho động vật.\nTự kiểm tra: cây quang hợp thải oxygen nên làm tăng chứ không làm giảm oxygen."
@@ -1670,10 +1670,10 @@
      "id": "t4-q22",
      "q": "Vì sao cây Hạt kín đa dạng và phân bố rộng hơn các nhóm khác?",
      "options": [
-      "Vì chúng không cần nước",
-      "Vì chúng không có mạch dẫn",
-      "Vì chúng có mạch dẫn phát triển, có hoa, quả bảo vệ hạt và giúp phát tán hạt",
-      "Vì chúng sinh sản bằng bào tử"
+      "Vì chúng không cần nước nên sống được ở mọi nơi",
+      "Vì chúng không có mạch dẫn nên cơ thể rất nhẹ",
+      "Vì chúng có mạch dẫn, hoa và quả bảo vệ hạt",
+      "Vì chúng sinh sản bằng bào tử bay theo gió"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ưu thế giúp nhóm Hạt kín phát triển mạnh.\nDấu hiệu nhận biết: so với các nhóm khác, Hạt kín có thêm những bộ phận mới.\nCách nghĩ: hạt được quả bao bọc sẽ an toàn hơn hay dễ hỏng hơn? Quả còn được chim, thú ăn và mang hạt đi xa – điều đó giúp gì cho cây?\nTự kiểm tra: mọi cây đều cần nước – loại ý \"không cần nước\"."
@@ -1706,10 +1706,10 @@
      "id": "t4-q25",
      "q": "Việc làm nào sau đây góp phần bảo vệ thực vật?",
      "options": [
-      "Chặt phá rừng làm nương rẫy",
-      "Đốt rừng để săn bắt thú",
-      "Trồng cây gây rừng, không bẻ cành, ngắt hoa nơi công cộng",
-      "Khai thác gỗ quý bừa bãi"
+      "Chặt phá rừng để làm nương rẫy",
+      "Đốt rừng để săn bắt thú hoang dã",
+      "Trồng rừng, không bẻ cành, ngắt hoa",
+      "Khai thác gỗ quý bừa bãi trong rừng"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Việc làm có ích cho thực vật.\nDấu hiệu nhận biết: \"bảo vệ\" là giữ gìn, làm cho cây xanh nhiều thêm, không bị phá hoại.\nCách nghĩ: với mỗi việc, con hỏi: sau việc này, số cây xanh tăng lên hay giảm đi?\nTự kiểm tra: đốt rừng làm cháy cả khu rừng – chắc chắn có hại."
@@ -1742,10 +1742,10 @@
      "id": "t4-q28",
      "q": "Lá cây xanh trồng ven đường giúp giảm ô nhiễm không khí vì:",
      "options": [
-      "Lá cản bớt bụi và cây hấp thụ một số khí độc",
-      "Lá cây thải ra khói",
-      "Lá cây làm nóng không khí",
-      "Lá cây hút hết khí oxygen"
+      "Lá cản bụi, hấp thụ khí độc",
+      "Lá cây thải ra khói đẩy bụi bay đi",
+      "Lá cây làm không khí nóng và khô hơn",
+      "Lá cây hút hết khí oxygen trong không khí"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách cây xanh làm không khí sạch hơn.\nDấu hiệu nhận biết: lá cây ven đường thường bám một lớp bụi.\nCách nghĩ: nếu bụi bám trên lá, thì lượng bụi bay trong không khí nhiều lên hay ít đi? Cây còn hấp thụ khí gì khi quang hợp?\nTự kiểm tra: cây quang hợp thải ra oxygen – nên không thể hút hết oxygen."
@@ -1890,10 +1890,10 @@
      "id": "t5-q4",
      "q": "Đặc điểm của nhóm Chân khớp là:",
      "options": [
-      "Cơ thể mềm, có vỏ đá vôi",
-      "Da trần, luôn ẩm ướt",
-      "Có lông vũ, đẻ trứng",
-      "Có bộ xương ngoài bằng kitin, chân phân đốt, có khớp động"
+      "Cơ thể mềm, có vỏ đá vôi bao bọc bên ngoài",
+      "Có da trần luôn ẩm ướt, đẻ trứng trong nước",
+      "Có lông vũ bao phủ, đẻ trứng và biết bay",
+      "Có bộ xương ngoài bằng kitin, chân phân đốt"
      ],
      "answer": 3,
      "recall": true,
@@ -2100,10 +2100,10 @@
      "id": "t5-q21",
      "q": "Vì sao lưỡng cư (ếch, cóc) thường sống ở nơi ẩm ướt, gần nước?",
      "options": [
-      "Vì chúng thở bằng mang suốt đời",
-      "Vì da trần cần luôn ẩm, và chúng đẻ trứng trong nước",
-      "Vì chúng có vảy sừng cần giữ ẩm",
-      "Vì chúng không có chân"
+      "Vì chúng thở bằng mang trong suốt cuộc đời",
+      "Vì da trần cần ẩm và trứng đẻ trong nước",
+      "Vì chúng có vảy sừng cần được giữ ẩm",
+      "Vì chúng không có chân nên phải bơi"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lí do lưỡng cư phải sống gần nước.\nDấu hiệu nhận biết: lưỡng cư có da trần, không có vảy hay lông che phủ.\nCách nghĩ: da trần ra chỗ khô nắng lâu sẽ thế nào? Mùa sinh sản, ếch đẻ trứng ở đâu và nòng nọc sống ở đâu?\nTự kiểm tra: ếch có bốn chân, nhảy rất xa – ý \"không có chân\" sai."
@@ -2124,10 +2124,10 @@
      "id": "t5-q23",
      "q": "Khi đi quan sát động vật ngoài thiên nhiên, việc làm nào là đúng?",
      "options": [
-      "Chọc tổ ong để xem ong bay ra",
-      "Bắt chim non mang về nhà nuôi",
-      "Bắt rắn bằng tay để quan sát cho rõ",
-      "Quan sát, ghi chép, chụp ảnh; không trêu chọc và thả động vật về nơi sống"
+      "Chọc vào tổ ong để xem ong bay ra thế nào",
+      "Bắt chim non mang về nhà nuôi cho dễ xem",
+      "Bắt rắn bằng tay để quan sát cho thật rõ",
+      "Quan sát, chụp ảnh, không trêu chọc con vật"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách quan sát vừa an toàn vừa bảo vệ động vật.\nDấu hiệu nhận biết: có hai yêu cầu: an toàn cho bản thân và không làm hại động vật.\nCách nghĩ: với mỗi việc làm, con hỏi: việc này có nguy hiểm cho con không? Có làm hại con vật hay tổ của nó không?\nTự kiểm tra: bắt rắn bằng tay rất nguy hiểm vì có thể bị cắn."
@@ -2172,10 +2172,10 @@
      "id": "t5-q27",
      "q": "Vì sao chim bay được?",
      "options": [
-      "Vì chim có lông mao dày",
-      "Vì chim có da trần ẩm",
-      "Vì chim có vảy sừng",
-      "Vì chi trước biến thành cánh, có lông vũ, cơ thể nhẹ"
+      "Vì chim có lông mao dày để giữ không khí",
+      "Vì chim có da trần ẩm, không cản gió",
+      "Vì chim có lớp vảy sừng cứng ở khắp người",
+      "Vì có cánh, lông vũ, thân nhẹ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Những đặc điểm giúp chim bay.\nDấu hiệu nhận biết: muốn bay cần có bộ phận vỗ tạo lực và cơ thể nhẹ.\nCách nghĩ: so chim với con người: tay của người tương ứng với bộ phận nào của chim? Lông của chim khác lông của chó, mèo ở điểm nào?\nTự kiểm tra: lông mao là của thú (chó, mèo) – chó mèo không bay được."
@@ -2185,7 +2185,7 @@
      "q": "Con mối gây hại như thế nào?",
      "options": [
       "Truyền bệnh sốt rét",
-      "Ăn gỗ, phá hoại đồ đạc và công trình bằng gỗ",
+      "Ăn gỗ, làm hỏng đồ đạc",
       "Sống kí sinh trong máu người",
       "Đốt người gây sốt xuất huyết"
      ],
@@ -2293,9 +2293,9 @@
      "q": "Đa dạng sinh học là sự phong phú về:",
      "options": [
       "Số lượng loài, số cá thể trong mỗi loài và môi trường sống",
-      "Chỉ số lượng cây trong rừng",
-      "Chỉ số lượng động vật nuôi trong nhà",
-      "Số lượng nhà máy trong một vùng"
+      "Các loại cây gỗ mọc trong một khu rừng, không kể động vật",
+      "Các giống vật nuôi được con người chăm sóc trong gia đình",
+      "Các nhà máy, công trình và con đường có trong một vùng"
      ],
      "answer": 0,
      "recall": true,
@@ -2318,9 +2318,9 @@
      "id": "t6-q3",
      "q": "Vì sao đa dạng sinh học ở hoang mạc thấp?",
      "options": [
-      "Vì có quá nhiều nước",
-      "Vì khí hậu khô hạn, khắc nghiệt, ít sinh vật sống được",
-      "Vì có quá nhiều cây cối",
+      "Vì có quá nhiều nước quanh năm",
+      "Vì khí hậu khô hạn, rất khắc nghiệt",
+      "Vì có quá nhiều cây cối che phủ",
       "Vì nhiệt độ luôn ổn định, dễ chịu"
      ],
      "answer": 1,
@@ -2333,7 +2333,7 @@
       "Quang hợp mạnh hơn",
       "Hút được nhiều nước hơn",
       "Thu hút côn trùng thụ phấn",
-      "Giảm thoát hơi nước, thích nghi với môi trường khô hạn"
+      "Giảm thoát hơi nước"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý nghĩa của việc lá biến thành gai ở xương rồng.\nDấu hiệu nhận biết: xương rồng sống ở hoang mạc, nơi rất thiếu nước.\nCách nghĩ: nước trong cây bay hơi chủ yếu qua lá. Nếu lá to bản, nước mất nhiều hay ít? Biến thành gai nhỏ thì sao?\nTự kiểm tra: gai nhọn không có tác dụng hút nước – rễ mới làm việc hút nước."
@@ -2342,7 +2342,7 @@
      "id": "t6-q5",
      "q": "Lạc đà sống được lâu ngày ở hoang mạc nhờ đặc điểm nào?",
      "options": [
-      "Có bướu dự trữ mỡ, chịu khát giỏi",
+      "Có bướu dự trữ mỡ",
       "Có lớp lông vũ dày",
       "Có mang để thở",
       "Có vảy sừng giữ ẩm"
@@ -2354,8 +2354,8 @@
      "id": "t6-q6",
      "q": "Gấu trắng Bắc Cực có lớp mỡ dày dưới da và bộ lông rậm. Đặc điểm này giúp gấu:",
      "options": [
-      "Bơi nhanh hơn",
-      "Giữ ấm cơ thể trong môi trường băng giá",
+      "Bơi nhanh hơn dưới nước",
+      "Giữ ấm trong băng giá",
       "Ngụy trang trong rừng rậm",
       "Chịu được nắng nóng"
      ],
@@ -2391,10 +2391,10 @@
      "id": "t6-q9",
      "q": "Sách Đỏ Việt Nam ghi lại:",
      "options": [
-      "Các loài sinh vật quý hiếm, có nguy cơ tuyệt chủng cần được bảo vệ",
-      "Các loài cây ăn quả ngon",
-      "Các món ăn đặc sản",
-      "Các loài vật nuôi trong nhà"
+      "Các loài có nguy cơ tuyệt chủng",
+      "Các loài cây ăn quả ngon được trồng nhiều",
+      "Các món ăn đặc sản của từng vùng miền",
+      "Các loài vật nuôi quen thuộc trong nhà"
      ],
      "answer": 0,
      "recall": true,
@@ -2404,10 +2404,10 @@
      "id": "t6-q10",
      "q": "Vai trò của đa dạng sinh học đối với con người là:",
      "options": [
-      "Gây ra lũ lụt",
-      "Làm ô nhiễm không khí",
-      "Cung cấp lương thực, thực phẩm, dược liệu, nguyên liệu",
-      "Làm tăng bệnh tật"
+      "Gây ra lũ lụt và làm sạt lở đất",
+      "Làm không khí bị ô nhiễm nặng hơn",
+      "Cung cấp lương thực và dược liệu",
+      "Làm tăng nhiều loại bệnh tật"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lợi ích đa dạng sinh học mang lại cho con người.\nDấu hiệu nhận biết: \"vai trò\" ở đây là những điều có ích.\nCách nghĩ: bữa cơm, thuốc chữa bệnh, bàn ghế, quần áo của con được làm từ đâu? Phần lớn có nguồn gốc từ sinh vật không?\nTự kiểm tra: rừng giúp hạn chế lũ lụt chứ không gây ra lũ lụt."
@@ -2428,10 +2428,10 @@
      "id": "t6-q12",
      "q": "Việc làm nào của học sinh góp phần bảo vệ đa dạng sinh học?",
      "options": [
-      "Bắt chim non về nuôi",
-      "Bẻ cành, hái hoa trong công viên",
-      "Mua đồ làm từ ngà voi",
-      "Trồng và chăm sóc cây xanh, không xả rác bừa bãi"
+      "Bắt chim non trong vườn về nhà nuôi",
+      "Bẻ cành, hái hoa đẹp trong công viên",
+      "Mua vòng tay, đồ trang trí làm từ ngà voi",
+      "Chăm sóc cây xanh, không xả rác"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc làm tốt cho thiên nhiên mà học sinh làm được.\nDấu hiệu nhận biết: bảo vệ đa dạng sinh học là giữ cho sinh vật và nơi sống của chúng không bị phá hại.\nCách nghĩ: với mỗi việc làm, con hỏi: sinh vật hay môi trường được lợi hay bị hại?\nTự kiểm tra: mua đồ từ ngà voi khuyến khích người ta săn voi – có hại."
@@ -2440,10 +2440,10 @@
      "id": "t6-q13",
      "q": "Một khu vực có đa dạng sinh học cao khi:",
      "options": [
-      "Chỉ có một loài sinh vật nhưng rất nhiều cá thể",
-      "Có nhiều loài, mỗi loài có nhiều cá thể, nhiều kiểu môi trường sống",
-      "Có ít loài và ít cá thể",
-      "Không có sinh vật nào sống"
+      "Có duy nhất một loài nhưng rất nhiều cá thể",
+      "Có nhiều loài và nhiều kiểu môi trường sống",
+      "Có ít loài và mỗi loài lại có ít cá thể",
+      "Có nhiều đất trống, không có sinh vật nào"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Dấu hiệu của đa dạng sinh học cao.\nDấu hiệu nhận biết: đa dạng sinh học được đánh giá theo ba mặt: loài, cá thể, môi trường sống.\nCách nghĩ: một cánh đồng chỉ trồng một loại lúa có đa dạng không, dù có hàng triệu cây lúa? Vậy cần thêm điều gì?\nTự kiểm tra: nơi không có sinh vật nào thì không thể có đa dạng sinh học."
@@ -2452,9 +2452,9 @@
      "id": "t6-q14",
      "q": "Rạn san hô ở biển được ví như \"rừng mưa nhiệt đới dưới nước\" vì:",
      "options": [
-      "Có rất nhiều loài sinh vật sinh sống",
-      "Có nhiều cây gỗ lớn",
-      "Có mưa rất nhiều",
+      "Có rất nhiều loài sinh vật",
+      "Có rất nhiều cây gỗ lớn",
+      "Có mưa rất nhiều quanh năm",
       "Có nhiệt độ rất lạnh"
      ],
      "answer": 0,
@@ -2476,7 +2476,7 @@
      "id": "t6-q16",
      "q": "Khi tìm hiểu sinh vật ngoài thiên nhiên, để xếp một loài vào đúng nhóm, con nên dùng:",
      "options": [
-      "Khoá lưỡng phân hoặc sách tra cứu",
+      "Khoá lưỡng phân",
       "Cân đồng hồ",
       "Nhiệt kế",
       "Đồng hồ bấm giây"
@@ -2500,10 +2500,10 @@
      "id": "t6-q18",
      "q": "Biến đổi khí hậu làm suy giảm đa dạng sinh học vì:",
      "options": [
-      "Làm sinh vật lớn nhanh hơn",
-      "Không ảnh hưởng đến sinh vật",
-      "Làm tăng số loài ở mọi nơi",
-      "Làm thay đổi môi trường sống, nhiều loài không thích nghi kịp và bị chết"
+      "Nhiều loài lớn nhanh và sinh sản mạnh hơn",
+      "Không loài nào bị ảnh hưởng bởi khí hậu",
+      "Số loài ở mọi nơi trên Trái Đất đều tăng",
+      "Nhiều loài không thích nghi kịp"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách biến đổi khí hậu ảnh hưởng đến sinh vật.\nDấu hiệu nhận biết: biến đổi khí hậu làm nhiệt độ tăng, hạn hán, lũ lụt, băng tan bất thường.\nCách nghĩ: mỗi loài thích nghi với một môi trường nhất định. Nếu môi trường thay đổi quá nhanh, loài đó sẽ gặp khó khăn gì?\nTự kiểm tra: đề hỏi vì sao đa dạng sinh học bị suy giảm – nên ý \"không ảnh hưởng\" không trả lời đúng câu hỏi."
@@ -2512,10 +2512,10 @@
      "id": "t6-q19",
      "q": "Vì sao rừng mưa nhiệt đới có đa dạng sinh học cao?",
      "options": [
-      "Vì khí hậu nóng ẩm, mưa nhiều, có nhiều tầng cây tạo nhiều nơi sống",
-      "Vì khí hậu khô hạn",
-      "Vì quanh năm băng tuyết",
-      "Vì không có ánh sáng"
+      "Vì nóng ẩm, rừng có nhiều tầng cây",
+      "Vì khí hậu khô hạn, gần như không có mưa",
+      "Vì quanh năm băng tuyết, rất ít người đến",
+      "Vì tán cây che kín, không có ánh sáng"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do rừng mưa nhiệt đới có rất nhiều loài.\nDấu hiệu nhận biết: tên gọi \"rừng mưa nhiệt đới\" đã gợi đặc điểm khí hậu.\nCách nghĩ: điều kiện nóng ẩm, nhiều nước có thuận lợi cho cây cối và động vật không? Rừng có nhiều tầng cây thì có nhiều chỗ ở hay ít?\nTự kiểm tra: băng tuyết là đặc điểm của vùng cực – trái với \"nhiệt đới\"."
@@ -2536,10 +2536,10 @@
      "id": "t6-q21",
      "q": "Vườn quốc gia và khu bảo tồn thiên nhiên được xây dựng nhằm mục đích chính là:",
      "options": [
-      "Khai thác gỗ để bán",
-      "Xây dựng nhà máy",
-      "Bảo vệ các loài sinh vật và môi trường sống của chúng",
-      "Săn bắt thú rừng"
+      "Khai thác gỗ quý để bán lấy tiền",
+      "Lấy đất xây dựng nhà máy, nhà ở",
+      "Bảo vệ sinh vật và nơi sống của chúng",
+      "Săn bắt thú rừng để lấy thịt và da lông"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Mục đích của vườn quốc gia, khu bảo tồn.\nDấu hiệu nhận biết: chữ \"bảo tồn\" nghĩa là giữ gìn, không để mất đi.\nCách nghĩ: ở những nơi này người ta cấm chặt cây, cấm săn bắt. Điều đó nhằm giữ gìn cái gì?\nTự kiểm tra: săn bắt thú rừng là việc bị cấm ở vườn quốc gia."
@@ -2560,10 +2560,10 @@
      "id": "t6-q23",
      "q": "Du nhập loài ngoại lai (như ốc bươu vàng) có thể gây hại cho đa dạng sinh học vì:",
      "options": [
-      "Loài ngoại lai sinh sản nhanh, cạnh tranh và tiêu diệt các loài bản địa",
-      "Loài ngoại lai luôn có ích",
-      "Loài ngoại lai không ăn gì",
-      "Loài ngoại lai làm tăng số loài bản địa"
+      "Chúng lấn át các loài bản địa",
+      "Chúng luôn có ích cho cây trồng, vật nuôi",
+      "Chúng không ăn gì nên không lớn lên được",
+      "Chúng làm tăng số loài bản địa ở nơi đó"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tác hại của loài từ nơi khác đưa đến.\nDấu hiệu nhận biết: ốc bươu vàng được đưa vào nước ta rồi phá hại lúa, lấn át ốc bản địa.\nCách nghĩ: ở nơi mới, loài ngoại lai thường không có kẻ thù tự nhiên. Khi đó số lượng của nó tăng nhanh hay chậm? Các loài sẵn có ở đó bị ảnh hưởng thế nào?\nTự kiểm tra: ví dụ ốc bươu vàng phá lúa cho thấy loài ngoại lai không phải lúc nào cũng có ích."
@@ -2584,7 +2584,7 @@
      "id": "t6-q25",
      "q": "Nhóm việc làm nào đều góp phần bảo vệ đa dạng sinh học?",
      "options": [
-      "Trồng rừng, lập khu bảo tồn, cấm săn bắt động vật hoang dã",
+      "Trồng rừng, lập khu bảo tồn, cấm săn thú",
       "Đốt rừng, xây khu bảo tồn, trồng cây",
       "Săn bắt thú, trồng rừng, giữ vệ sinh",
       "Xả rác xuống sông, trồng cây, bảo vệ rừng"
@@ -2596,10 +2596,10 @@
      "id": "t6-q26",
      "q": "Vì sao Việt Nam có đa dạng sinh học cao?",
      "options": [
-      "Vì Việt Nam là sa mạc",
-      "Vì Việt Nam quanh năm băng giá",
-      "Vì Việt Nam không có biển",
-      "Vì Việt Nam có khí hậu nhiệt đới gió mùa, nhiều rừng, sông, biển và nhiều dạng địa hình"
+      "Vì phần lớn nước ta là sa mạc khô nóng",
+      "Vì nước ta quanh năm băng giá, ít người ở",
+      "Vì nước ta không có biển, chỉ có đồng bằng",
+      "Vì có khí hậu nhiệt đới và nhiều dạng địa hình"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Điều kiện tự nhiên giúp nước ta có nhiều loài sinh vật.\nDấu hiệu nhận biết: đa dạng sinh học cao khi có điều kiện sống thuận lợi và nhiều kiểu môi trường.\nCách nghĩ: nghĩ về nước ta: khí hậu nóng hay lạnh, có mưa nhiều không? Có những môi trường nào (núi, rừng, sông, biển)?\nTự kiểm tra: Việt Nam có bờ biển dài – loại ý \"không có biển\"."
@@ -2608,10 +2608,10 @@
      "id": "t6-q27",
      "q": "Rừng có vai trò bảo vệ đất vì:",
      "options": [
-      "Rễ cây giữ đất, tán cây và thảm lá hạn chế nước mưa làm trôi đất",
-      "Cây làm đất bị khô cứng",
-      "Cây hút hết chất dinh dưỡng của đất",
-      "Rừng làm tăng xói mòn"
+      "Rễ cây giữ đất khỏi bị trôi",
+      "Cây làm cho đất khô cứng lại như đá",
+      "Cây hút hết chất dinh dưỡng có trong đất",
+      "Rừng làm tăng xói mòn ở vùng đồi núi"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách rừng giữ cho đất không bị rửa trôi.\nDấu hiệu nhận biết: đồi trọc khi mưa lớn hay bị sạt lở, đất bị trôi.\nCách nghĩ: so sánh một sườn đồi có rừng và một sườn đồi trọc khi trời mưa. Rễ cây và lớp lá rụng làm gì với đất và dòng nước?\nTự kiểm tra: đề nói rừng bảo vệ đất, nên ý \"làm tăng xói mòn\" ngược nghĩa."
@@ -2644,10 +2644,10 @@
      "id": "t6-q30",
      "q": "Một loài cây quý chỉ còn vài cây trong rừng tự nhiên. Biện pháp bảo vệ phù hợp là:",
      "options": [
-      "Chặt về làm cảnh",
-      "Đưa vào Sách Đỏ, bảo vệ nơi sống và nhân giống để trồng thêm",
-      "Bán cho người buôn gỗ",
-      "Không cần làm gì"
+      "Chặt vài cây mang về nhà để làm cảnh",
+      "Bảo vệ và nhân giống trồng thêm",
+      "Bán cho người buôn gỗ để lấy tiền",
+      "Không cần làm gì, cứ để cây tự sinh sôi"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách bảo vệ một loài đang có nguy cơ biến mất.\nDấu hiệu nhận biết: \"chỉ còn vài cây\" – loài này rất quý hiếm.\nCách nghĩ: muốn loài không mất đi, con cần làm gì để mọi người biết nó quý hiếm, giữ an toàn cho những cây còn lại và làm tăng số cây?\nTự kiểm tra: bán cho người buôn gỗ làm số cây còn lại giảm thêm."
@@ -2721,9 +2721,9 @@
      "q": "Lực là:",
      "options": [
       "Sự đẩy hoặc sự kéo của vật này lên vật khác",
-      "Khối lượng của một vật",
-      "Quãng đường vật đi được",
-      "Nhiệt độ của vật"
+      "Khối lượng của một vật đo được bằng cân",
+      "Quãng đường vật đi được trong một giờ",
+      "Nhiệt độ của vật này so với nhiệt độ vật khác"
      ],
      "answer": 0,
      "recall": true,
@@ -2783,8 +2783,8 @@
      "id": "t7-q6",
      "q": "Quả bóng đang bay về phía cầu thủ, cầu thủ đánh đầu làm bóng bay chếch vào khung thành. Lực của đầu cầu thủ đã:",
      "options": [
-      "Làm bóng biến dạng mãi mãi",
-      "Làm thay đổi hướng chuyển động của bóng",
+      "Làm bóng méo mãi mãi",
+      "Làm bóng đổi hướng",
       "Làm bóng dừng lại",
       "Làm bóng nặng hơn"
      ],
@@ -2795,9 +2795,9 @@
      "id": "t7-q7",
      "q": "Lực nào sau đây là lực không tiếp xúc?",
      "options": [
-      "Lực của tay đẩy chiếc xe",
-      "Lực của chân đá quả bóng",
-      "Lực hút của nam châm lên cây đinh sắt đặt cách nó một khoảng",
+      "Lực của tay đẩy chiếc xe đi tới",
+      "Lực của chân đá vào quả bóng",
+      "Lực nam châm hút đinh sắt ở gần nó",
       "Lực của gió thổi căng cánh buồm"
      ],
      "answer": 2,
@@ -2808,9 +2808,9 @@
      "q": "Quả táo rơi từ trên cây xuống đất là do:",
      "options": [
       "Lực đẩy của gió",
-      "Lực của tay người",
+      "Lực kéo của tay người",
       "Lực đàn hồi của lò xo",
-      "Lực hút của Trái Đất (lực không tiếp xúc)"
+      "Lực hút của Trái Đất"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lực làm quả táo rơi xuống.\nDấu hiệu nhận biết: dù không có gió hay ai chạm vào, quả táo chín vẫn rơi xuống đất.\nCách nghĩ: mọi vật buông tay ra đều rơi xuống phía mặt đất. Vật nào đang \"kéo\" chúng xuống dù không chạm vào?\nTự kiểm tra: không có lò xo nào trên cây táo."
@@ -2834,7 +2834,7 @@
      "options": [
       "Phương của lực",
       "Điểm đặt của lực",
-      "Độ lớn của lực (theo tỉ xích)",
+      "Độ lớn của lực",
       "Chiều của lực"
      ],
      "answer": 2,
@@ -2929,10 +2929,10 @@
      "id": "t7-q18",
      "q": "Trường hợp nào sau đây lực vừa làm vật biến dạng, vừa làm thay đổi chuyển động của vật?",
      "options": [
-      "Bóp nhẹ một quả bóng nằm yên trong tay",
-      "Cầm sách đứng yên",
-      "Đặt cốc nước lên bàn",
-      "Cầu thủ sút mạnh vào quả bóng đang nằm yên, quả bóng bị méo và bay đi"
+      "Bóp nhẹ quả bóng đang nằm yên trong tay",
+      "Cầm quyển sách đứng yên trên tay",
+      "Đặt nhẹ cốc nước đầy lên mặt bàn",
+      "Sút mạnh quả bóng, bóng méo và bay đi"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tình huống có cùng lúc hai tác dụng của lực.\nDấu hiệu nhận biết: cần cả hai điều: vật thay đổi hình dạng VÀ vật thay đổi chuyển động.\nCách nghĩ: xét từng tình huống: vật có bị méo không? Vật có bắt đầu chuyển động, đổi tốc độ, đổi hướng không? Tình huống nào có cả hai?\nTự kiểm tra: bóp quả bóng nằm yên chỉ làm bóng méo, bóng không chuyển động."
@@ -2941,10 +2941,10 @@
      "id": "t7-q19",
      "q": "Lực nào sau đây là lực kéo?",
      "options": [
-      "Lực của tay đẩy cánh cửa",
-      "Lực của tay khi mở ngăn kéo bàn ra phía mình",
-      "Lực của chân đạp xe",
-      "Lực của tay ấn chuông cửa"
+      "Lực của tay đẩy cánh cửa ra xa",
+      "Lực của tay mở ngăn bàn ra phía mình",
+      "Lực của chân đạp lên bàn đạp xe",
+      "Lực của ngón tay ấn vào chuông cửa"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Phân biệt lực kéo với lực đẩy.\nDấu hiệu nhận biết: lực kéo làm vật đi về phía người tác dụng lực; lực đẩy làm vật đi ra xa.\nCách nghĩ: với từng việc làm, con hình dung vật đi lại gần con hay đi ra xa con?\nTự kiểm tra: ấn chuông là ấn nút đi vào trong, ra xa ngón tay."
@@ -2989,9 +2989,9 @@
      "id": "t7-q23",
      "q": "Khi đẩy chiếc xe đang đứng yên, xe bắt đầu chuyển động. Lực đẩy đã:",
      "options": [
-      "Làm xe biến dạng",
-      "Làm thay đổi tốc độ của xe (từ đứng yên sang chuyển động)",
-      "Không có tác dụng",
+      "Làm xe bị biến dạng",
+      "Làm xe thay đổi tốc độ",
+      "Không có tác dụng gì",
       "Làm xe nhẹ đi"
      ],
      "answer": 1,
@@ -3037,10 +3037,10 @@
      "id": "t7-q27",
      "q": "Để biểu diễn một lực, người ta cần biết những yếu tố nào?",
      "options": [
-      "Màu sắc và khối lượng của vật",
-      "Điểm đặt, phương, chiều và độ lớn của lực",
-      "Chỉ cần biết độ lớn của lực",
-      "Tên người tác dụng lực"
+      "Màu sắc, hình dạng và khối lượng vật",
+      "Điểm đặt, phương, chiều và độ lớn",
+      "Độ lớn, không cần biết phương, chiều",
+      "Tên người và tên vật tác dụng lực"
      ],
      "answer": 1,
      "recall": true,
@@ -3048,12 +3048,12 @@
     },
     {
      "id": "t7-q28",
-     "q": "Trường hợp nào sau đây có lực không tiếp xúc?",
+     "q": "Trong tình huống nào, lực làm vật chuyển động là lực không tiếp xúc?",
      "options": [
-      "Viên bi sắt lăn về phía nam châm đặt gần nó",
-      "Bạn Lan kéo dây diều",
-      "Bố đẩy chiếc xe máy",
-      "Em bé ném quả bóng"
+      "Viên bi sắt lăn về phía nam châm",
+      "Bạn Lan nắm dây kéo chiếc diều",
+      "Bố đẩy chiếc xe máy vào trong nhà",
+      "Em bé dùng tay ném quả bóng"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tìm tình huống mà vật gây lực không chạm vào vật chịu lực.\nDấu hiệu nhận biết: lực không tiếp xúc thường gặp: lực hút của nam châm, lực hấp dẫn.\nCách nghĩ: với mỗi tình huống, con hỏi: tay/vật gây lực có chạm vào vật chịu lực không?\nTự kiểm tra: kéo dây diều thì tay phải nắm vào dây – đó là tiếp xúc."
@@ -3074,10 +3074,10 @@
      "id": "t7-q30",
      "q": "Vì sao không nên dùng lực kế có GHĐ 5 N để đo lực 20 N?",
      "options": [
-      "Vì lực kế sẽ chỉ số quá nhỏ",
-      "Vì kim sẽ quay ngược",
-      "Vì lò xo có thể bị kéo quá mức, hỏng lực kế và không đo được",
-      "Vì lực kế sẽ nặng hơn"
+      "Vì lực kế sẽ chỉ số quá nhỏ, khó đọc",
+      "Vì kim của lực kế sẽ quay ngược lại",
+      "Vì lò xo bị kéo quá mức",
+      "Vì lực kế sẽ nặng hơn trong lúc đo"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do không đo lực lớn hơn GHĐ.\nDấu hiệu nhận biết: GHĐ là giá trị lớn nhất ghi trên lực kế.\nCách nghĩ: thang đo chỉ đến 5 N. Nếu lực kéo lớn gấp nhiều lần, lò xo sẽ bị kéo dài thế nào? Sau đó lò xo có trở lại như cũ không?\nTự kiểm tra: khối lượng của lực kế không thay đổi khi đo."
@@ -3251,10 +3251,10 @@
      "id": "t8-q9",
      "q": "Trọng lượng của vật là:",
      "options": [
-      "Lượng chất chứa trong vật",
-      "Thể tích của vật",
+      "Lượng chất chứa trong vật, đo bằng kilôgam",
+      "Phần không gian mà vật chiếm chỗ, đo bằng lít",
       "Độ lớn lực hút của Trái Đất tác dụng lên vật",
-      "Chiều cao của vật"
+      "Chiều cao của vật tính từ mặt đất trở lên"
      ],
      "answer": 2,
      "recall": true,
@@ -3400,10 +3400,10 @@
      "id": "t8-q21",
      "q": "Vì sao một nhà du hành vũ trụ cảm thấy nhẹ hơn khi ở trên Mặt Trăng?",
      "options": [
-      "Vì khối lượng của nhà du hành giảm đi",
-      "Vì Mặt Trăng không có không khí",
-      "Vì lực hút của Mặt Trăng nhỏ hơn lực hút của Trái Đất nên trọng lượng nhỏ hơn",
-      "Vì nhà du hành mặc bộ đồ đặc biệt"
+      "Vì khối lượng của nhà du hành bị giảm đi",
+      "Vì trên Mặt Trăng không có không khí để thở",
+      "Vì Mặt Trăng hút yếu hơn Trái Đất",
+      "Vì nhà du hành mặc bộ đồ đặc biệt rất nhẹ"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do trọng lượng giảm trên Mặt Trăng.\nDấu hiệu nhận biết: cảm giác \"nặng, nhẹ\" phụ thuộc vào lực hút lên cơ thể.\nCách nghĩ: trọng lượng là lực hút của thiên thể lên vật. Mặt Trăng nhỏ hơn Trái Đất rất nhiều – lực hút của nó mạnh hơn hay yếu hơn?\nTự kiểm tra: lượng chất trong cơ thể nhà du hành không thay đổi khi đi lên Mặt Trăng."
@@ -3424,10 +3424,10 @@
      "id": "t8-q23",
      "q": "Kéo một lò xo quá mạnh, thả tay ra lò xo không trở lại chiều dài ban đầu. Nguyên nhân là:",
      "options": [
-      "Lò xo đã bị kéo quá giới hạn đàn hồi",
-      "Lò xo bị nóng lên",
-      "Lò xo bị hút bởi nam châm",
-      "Lò xo quá nhẹ"
+      "Lò xo bị kéo quá giới hạn đàn hồi",
+      "Lò xo bị nóng lên khi tay ta kéo",
+      "Lò xo bị nam châm ở gần hút lại",
+      "Lò xo quá nhẹ so với tay người kéo"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Vì sao lò xo mất khả năng trở lại hình dạng cũ.\nDấu hiệu nhận biết: \"kéo quá mạnh\".\nCách nghĩ: tính đàn hồi của lò xo chỉ giữ được khi lực kéo không vượt quá một mức nhất định. Khi vượt mức đó thì sao?\nTự kiểm tra: không có nam châm nào trong tình huống – loại ý đó."
@@ -3632,10 +3632,10 @@
      "id": "t9-q4",
      "q": "Trường hợp nào sau đây lực ma sát có lợi?",
      "options": [
-      "Ma sát làm mòn xích xe đạp",
-      "Ma sát làm nóng trục máy",
-      "Ma sát làm mòn đế giày",
-      "Ma sát giữa đế giày và mặt đường giúp ta đi không bị trượt"
+      "Ma sát làm mòn dần xích xe đạp",
+      "Ma sát làm nóng trục quay của máy",
+      "Ma sát làm mòn đế giày sau nhiều tháng",
+      "Ma sát giúp chân không bị trượt khi đi"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tình huống ma sát giúp ích cho con người.\nDấu hiệu nhận biết: ma sát có lợi là ma sát giúp ta làm được việc gì đó dễ dàng, an toàn hơn.\nCách nghĩ: với mỗi tình huống, con hỏi: ma sát ở đây gây hư hỏng hay giúp ích?\nTự kiểm tra: mòn xích xe là hư hỏng – đó là ma sát có hại."
@@ -3668,10 +3668,10 @@
      "id": "t9-q7",
      "q": "Vì sao lốp xe và đế giày thường có khía rãnh?",
      "options": [
-      "Để làm giảm ma sát",
-      "Để lốp và giày nhẹ hơn",
-      "Để tăng ma sát, giúp không bị trơn trượt",
-      "Để trang trí cho đẹp"
+      "Để giảm ma sát, đi cho nhẹ nhàng",
+      "Để lốp và giày nhẹ hơn khi di chuyển",
+      "Để tăng ma sát, tránh trơn trượt",
+      "Để trang trí cho lốp và giày đẹp hơn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tác dụng của khía rãnh trên lốp xe, đế giày.\nDấu hiệu nhận biết: khía rãnh làm bề mặt nhám hơn.\nCách nghĩ: bề mặt càng nhám thì ma sát càng lớn hay càng nhỏ? Ma sát giữa lốp, đế giày với mặt đường có lợi hay có hại?\nTự kiểm tra: lốp mòn hết khía rãnh thì xe dễ trượt – vậy khía rãnh không có tác dụng làm giảm ma sát."
@@ -3680,10 +3680,10 @@
      "id": "t9-q8",
      "q": "Khi trời mưa, mặt đường trơn, người lái xe cần:",
      "options": [
-      "Tăng tốc độ để về nhà nhanh",
-      "Đi sát xe phía trước",
-      "Phanh gấp liên tục",
-      "Giảm tốc độ và giữ khoảng cách an toàn với xe phía trước"
+      "Tăng tốc độ để về đến nhà nhanh hơn",
+      "Đi thật sát phía sau xe phía trước",
+      "Phanh gấp liên tục trên suốt đoạn đường",
+      "Giảm tốc độ, giữ khoảng cách"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách lái xe an toàn khi đường trơn.\nDấu hiệu nhận biết: đường trơn -> ma sát giữa lốp và mặt đường giảm.\nCách nghĩ: khi ma sát giảm, xe cần quãng đường dài hơn hay ngắn hơn để dừng lại? Vậy tốc độ và khoảng cách nên thế nào?\nTự kiểm tra: đi nhanh trên đường trơn rất dễ trượt ngã – không an toàn."
@@ -3692,10 +3692,10 @@
      "id": "t9-q9",
      "q": "Vì sao sàn nhà vừa lau ướt dễ bị trượt ngã?",
      "options": [
-      "Vì lớp nước làm giảm ma sát giữa bàn chân và sàn",
-      "Vì sàn ướt làm tăng ma sát",
-      "Vì nước làm chân nặng hơn",
-      "Vì sàn ướt có lực hút mạnh hơn"
+      "Vì lớp nước làm giảm ma sát",
+      "Vì lớp nước làm tăng ma sát với sàn",
+      "Vì nước bám vào làm bàn chân nặng hơn",
+      "Vì sàn ướt có lực hút mạnh hơn sàn khô"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nguyên nhân dễ trượt trên sàn ướt.\nDấu hiệu nhận biết: lớp nước nằm giữa bàn chân và mặt sàn.\nCách nghĩ: lớp nước làm bề mặt trơn hơn hay nhám hơn? Khi đó ma sát giúp chân bám sàn lớn lên hay nhỏ đi?\nTự kiểm tra: nếu ma sát tăng thì chân bám chắc hơn, không thể dễ trượt."
@@ -3704,8 +3704,8 @@
      "id": "t9-q10",
      "q": "Quả bóng lăn trên sân cỏ chậm dần rồi dừng lại là do:",
      "options": [
-      "Lực đàn hồi",
-      "Lực ma sát giữa quả bóng và mặt sân",
+      "Lực đàn hồi của quả bóng",
+      "Lực ma sát của mặt sân",
       "Lực đẩy của chân",
       "Lực hút của nam châm"
      ],
@@ -3728,10 +3728,10 @@
      "id": "t9-q12",
      "q": "Nếu không có lực ma sát, điều gì sẽ xảy ra?",
      "options": [
-      "Con người đi lại dễ dàng hơn",
-      "Xe phanh dừng lại nhanh hơn",
-      "Ta cầm nắm đồ vật chắc hơn",
-      "Ta không đi lại được vì chân bị trượt, xe không phanh được"
+      "Con người đi lại dễ dàng, nhanh hơn",
+      "Xe đạp phanh và dừng lại nhanh hơn",
+      "Ta cầm nắm đồ vật chắc chắn hơn",
+      "Chân bị trượt, ta không đi lại được"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tưởng tượng thế giới không có ma sát.\nDấu hiệu nhận biết: hãy nghĩ đến lúc đi trên mặt băng hoặc sàn đổ dầu.\nCách nghĩ: ma sát giúp ta đi, giúp xe phanh, giúp tay cầm đồ. Nếu mất ma sát, những việc đó trở nên dễ hơn hay khó hơn?\nTự kiểm tra: phanh xe cần ma sát – không có ma sát thì xe không thể dừng nhanh hơn."
@@ -3753,7 +3753,7 @@
      "q": "Thân cá có hình thoi, thuôn hai đầu giúp cá:",
      "options": [
       "Tăng lực cản của nước",
-      "Giảm lực cản của nước, bơi nhanh hơn",
+      "Giảm lực cản của nước",
       "Nặng hơn để chìm xuống",
       "Không chịu lực nào"
      ],
@@ -3788,10 +3788,10 @@
      "id": "t9-q17",
      "q": "Người nhảy dù rơi chậm và an toàn là nhờ:",
      "options": [
-      "Lực ma sát giữa dù và mặt đất",
-      "Lực đẩy của nam châm",
-      "Lực đàn hồi của lò xo",
-      "Lực cản của không khí lên chiếc dù có diện tích lớn"
+      "Lực ma sát giữa chiếc dù và mặt đất",
+      "Lực đẩy của nam châm gắn trên dù",
+      "Lực đàn hồi của lò xo trong dù",
+      "Lực cản của không khí lên chiếc dù"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lực giúp người nhảy dù rơi chậm.\nDấu hiệu nhận biết: dù bung ra rất rộng khi đang rơi trong không khí.\nCách nghĩ: vật chuyển động trong không khí cũng chịu lực cản giống trong nước. Diện tích mặt cản lớn thì lực cản lớn hay nhỏ?\nTự kiểm tra: khi đang rơi, dù chưa chạm đất nên chưa có ma sát với mặt đất."
@@ -3800,10 +3800,10 @@
      "id": "t9-q18",
      "q": "Vịt bơi được nhanh trong nước nhờ chân có màng. Màng chân giúp:",
      "options": [
-      "Làm chân nhẹ hơn",
-      "Tăng diện tích đẩy nước khi quạt chân về sau, giúp vịt tiến lên",
-      "Giảm ma sát với mặt đất",
-      "Giữ ấm cho chân"
+      "Làm chân vịt nhẹ hơn khi ở dưới nước",
+      "Đẩy nước về sau mạnh hơn",
+      "Giảm ma sát giữa chân và mặt đất",
+      "Giữ ấm cho chân khi trời lạnh giá"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Vai trò của màng chân vịt khi bơi.\nDấu hiệu nhận biết: màng chân giống như mái chèo của thuyền.\nCách nghĩ: khi chèo thuyền, mái chèo bản to đẩy nước về phía sau thì thuyền đi về phía nào? Bản càng to thì đẩy được nhiều nước hơn hay ít hơn?\nTự kiểm tra: khi bơi, chân vịt ở trong nước chứ không chạm mặt đất."
@@ -3812,9 +3812,9 @@
      "id": "t9-q19",
      "q": "Tra dầu vào bản lề cửa bị kêu cọt kẹt nhằm:",
      "options": [
-      "Tăng ma sát",
+      "Tăng ma sát ở bản lề",
       "Làm cửa nặng hơn",
-      "Giảm ma sát, cửa đóng mở nhẹ nhàng",
+      "Giảm ma sát ở bản lề",
       "Làm cửa đẹp hơn"
      ],
      "answer": 2,
@@ -3836,10 +3836,10 @@
      "id": "t9-q21",
      "q": "Vì sao lốp xe bị mòn hết khía rãnh cần được thay?",
      "options": [
-      "Vì lốp mòn làm xe chạy nhanh quá",
-      "Vì lốp mòn có màu xấu",
-      "Vì lốp mòn làm xe nặng hơn",
-      "Vì lốp mòn làm giảm ma sát với mặt đường, xe dễ trượt, khó phanh"
+      "Vì lốp mòn làm xe chạy nhanh quá mức",
+      "Vì lốp mòn có màu xấu, nhìn rất cũ",
+      "Vì lốp mòn làm xe nặng hơn khi chạy",
+      "Vì lốp mòn làm xe dễ trượt"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do an toàn khi thay lốp mòn.\nDấu hiệu nhận biết: khía rãnh trên lốp có tác dụng làm tăng ma sát.\nCách nghĩ: mất khía rãnh thì bề mặt lốp nhẵn hơn – ma sát tăng hay giảm? Điều đó ảnh hưởng thế nào khi phanh, nhất là trên đường ướt?\nTự kiểm tra: lốp mòn thì nhẹ đi chứ không nặng hơn."
@@ -3874,8 +3874,8 @@
      "options": [
       "Trục quay của quạt điện",
       "Bản lề cửa bị kêu",
-      "Xích xe đạp khô",
-      "Bậc thềm đá trơn nhẵn, dễ trượt ngã"
+      "Xích xe đạp bị khô dầu",
+      "Bậc thềm đá trơn nhẵn"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tình huống mà ma sát lớn hơn sẽ có lợi.\nDấu hiệu nhận biết: tăng ma sát khi cần chống trơn trượt, cần bám chắc.\nCách nghĩ: ở mỗi tình huống, con hỏi: nếu ma sát lớn hơn thì việc ở đó trở nên tốt hơn hay tệ hơn?\nTự kiểm tra: trục quạt cần quay trơn tru – ma sát lớn sẽ làm quạt nóng, quay chậm."
@@ -3908,10 +3908,10 @@
      "id": "t9-q27",
      "q": "Khi viết bảng, viên phấn để lại nét chữ trên bảng là nhờ:",
      "options": [
-      "Lực ma sát giữa phấn và mặt bảng",
-      "Lực hấp dẫn của bảng",
-      "Lực cản của không khí",
-      "Lực đàn hồi của phấn"
+      "Lực ma sát giữa phấn và bảng",
+      "Lực hấp dẫn giữa phấn và bảng",
+      "Lực cản của không khí quanh bảng",
+      "Lực đàn hồi của viên phấn"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lực giúp phấn để lại vết trên bảng.\nDấu hiệu nhận biết: viết lên tấm kính trơn bằng phấn thì rất khó ra nét.\nCách nghĩ: khi viết, phấn cọ lên mặt bảng. Mặt bảng ráp giúp phấn bị mài ra thành nét chữ – đó là tác dụng của lực gì?\nTự kiểm tra: phấn rất giòn, không có tính đàn hồi như lò xo."
@@ -3921,9 +3921,9 @@
      "q": "Ô tô đua và máy bay thường có hình dạng thuôn, khí động học nhằm:",
      "options": [
       "Tăng lực cản của không khí",
-      "Làm xe nặng hơn",
+      "Làm xe và máy bay nặng hơn",
       "Tăng ma sát với mặt đường",
-      "Giảm lực cản của không khí để đi nhanh hơn"
+      "Giảm lực cản của không khí"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Mục đích của hình dạng thuôn ở xe đua, máy bay.\nDấu hiệu nhận biết: giống thân cá, mũi tàu khi chuyển động trong nước.\nCách nghĩ: không khí cũng cản vật chuyển động. Hình dạng thuôn làm lực cản lớn lên hay nhỏ đi? Điều đó giúp xe đua thế nào?\nTự kiểm tra: xe đua cần chạy thật nhanh, nên không ai muốn tăng lực cản."
@@ -3932,10 +3932,10 @@
      "id": "t9-q29",
      "q": "Một bạn đạp xe đến gần ngã tư thì bóp phanh, xe dừng lại. Lực giúp xe dừng lại là:",
      "options": [
-      "Lực đàn hồi của yên xe",
-      "Lực ma sát giữa má phanh và vành bánh xe (và giữa lốp với mặt đường)",
-      "Lực hút của nam châm",
-      "Lực cản của nước"
+      "Lực đàn hồi của lò xo ở dưới yên xe",
+      "Lực ma sát giữa má phanh và vành xe",
+      "Lực hút của nam châm gắn ở bánh xe",
+      "Lực cản của nước lên hai bánh xe"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lực làm xe đạp dừng lại khi phanh.\nDấu hiệu nhận biết: khi bóp phanh, má phanh ép chặt vào vành bánh xe.\nCách nghĩ: hai bề mặt bị ép vào nhau và cọ xát – lực nào xuất hiện, cản trở bánh xe quay?\nTự kiểm tra: không có nước trong tình huống – loại lực cản của nước."
@@ -4165,10 +4165,10 @@
      "id": "t10-q12",
      "q": "Khi đun nấu bằng bếp gas, năng lượng hoá học của gas chuyển hoá thành:",
      "options": [
-      "Điện năng",
-      "Thế năng đàn hồi",
-      "Năng lượng nhiệt và năng lượng ánh sáng",
-      "Năng lượng hạt nhân"
+      "Điện năng chạy trong dây dẫn",
+      "Thế năng đàn hồi của ngọn lửa",
+      "Năng lượng nhiệt và ánh sáng",
+      "Năng lượng hạt nhân của gas"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Năng lượng sinh ra khi gas cháy.\nDấu hiệu nhận biết: nhiên liệu khi cháy toả nhiệt và phát sáng.\nCách nghĩ: khi bật bếp gas, con thấy ngọn lửa xanh (nhìn thấy được) và nồi nóng lên. Đó là những dạng năng lượng nào?\nTự kiểm tra: bếp gas không sinh ra dòng điện."
@@ -4189,9 +4189,9 @@
      "id": "t10-q14",
      "q": "Định luật bảo toàn năng lượng phát biểu rằng:",
      "options": [
-      "Năng lượng tự sinh ra khi cần",
-      "Năng lượng mất đi sau khi sử dụng",
-      "Năng lượng chỉ tồn tại ở một dạng duy nhất",
+      "Năng lượng tự sinh ra khi con người cần dùng, rồi chuyển từ dạng này sang dạng khác hoặc truyền từ vật này sang vật khác",
+      "Năng lượng không tự sinh ra nhưng tự mất đi sau khi sử dụng, nên tổng năng lượng trong tự nhiên giảm dần theo thời gian",
+      "Năng lượng không tự sinh ra hoặc tự mất đi, nhưng chỉ tồn tại ở một dạng duy nhất và không truyền được sang vật khác",
       "Năng lượng không tự sinh ra hoặc tự mất đi, chỉ chuyển từ dạng này sang dạng khác hoặc truyền từ vật này sang vật khác"
      ],
      "answer": 3,
@@ -4226,10 +4226,10 @@
      "id": "t10-q17",
      "q": "Năng lượng từ Mặt Trời truyền đến Trái Đất dưới dạng:",
      "options": [
-      "Năng lượng ánh sáng và năng lượng nhiệt",
+      "Ánh sáng và nhiệt",
       "Năng lượng âm thanh",
       "Thế năng đàn hồi",
-      "Năng lượng hoá học của xăng"
+      "Năng lượng hoá học"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Dạng năng lượng Mặt Trời truyền đến chúng ta.\nDấu hiệu nhận biết: ban ngày trời sáng, đứng ngoài nắng thấy nóng.\nCách nghĩ: con nhìn thấy gì và cảm nhận gì từ Mặt Trời? Mỗi điều ứng với một dạng năng lượng.\nTự kiểm tra: trong không gian không có không khí nên âm thanh từ Mặt Trời không truyền đến được."
@@ -4298,10 +4298,10 @@
      "id": "t10-q23",
      "q": "Quả bóng nảy trên sàn, mỗi lần nảy lại thấp hơn lần trước. Điều này có trái với định luật bảo toàn năng lượng không?",
      "options": [
-      "Có, vì năng lượng của quả bóng đã mất đi",
-      "Có, vì năng lượng tự sinh ra",
-      "Không, vì quả bóng không có năng lượng",
-      "Không, vì một phần năng lượng đã chuyển thành nhiệt và âm thanh khi va chạm"
+      "Có, vì năng lượng của quả bóng đã tự mất đi dần dần",
+      "Có, vì năng lượng mới tự sinh ra sau mỗi lần nảy",
+      "Không, vì quả bóng đang nảy không có năng lượng",
+      "Không, vì một phần đã chuyển thành nhiệt và âm thanh"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Giải thích vì sao bóng nảy thấp dần mà vẫn đúng định luật bảo toàn.\nDấu hiệu nhận biết: mỗi lần chạm sàn, con nghe tiếng \"bịch\" và sàn, bóng hơi nóng lên.\nCách nghĩ: theo định luật, năng lượng không tự mất đi. Vậy phần năng lượng bóng không dùng để nảy lên đã đi đâu?\nTự kiểm tra: bóng đang nảy lên xuống, tức là đang chuyển động – không thể nói bóng không có năng lượng."
@@ -4358,10 +4358,10 @@
      "id": "t10-q28",
      "q": "Ví dụ nào sau đây cho thấy năng lượng được truyền từ vật này sang vật khác?",
      "options": [
-      "Quyển sách nằm yên trên giá",
-      "Hòn bi đang lăn va vào hòn bi khác đang đứng yên, làm hòn bi đó lăn đi",
-      "Cái cốc đặt trên bàn",
-      "Bức tường đứng yên"
+      "Quyển sách nằm yên trên giá sách trong tủ",
+      "Hòn bi này va làm bi khác lăn đi",
+      "Cái cốc rỗng đặt yên trên mặt bàn gỗ",
+      "Bức tường gạch đứng yên ở cuối sân"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tình huống năng lượng đi từ vật này sang vật khác.\nDấu hiệu nhận biết: có một vật đang có năng lượng và một vật nhận được năng lượng, biến đổi theo.\nCách nghĩ: trong mỗi tình huống, có vật nào làm cho vật khác thay đổi trạng thái (từ đứng yên sang chuyển động) không?\nTự kiểm tra: quyển sách nằm yên, không có gì thay đổi – không thể hiện sự truyền năng lượng."
@@ -4382,10 +4382,10 @@
      "id": "t10-q30",
      "q": "Người ta nói \"năng lượng đã bị tiêu thụ hết\" khi đèn pin hết pin. Theo định luật bảo toàn năng lượng, cách hiểu đúng là:",
      "options": [
-      "Năng lượng hoá học trong pin đã chuyển hoá thành ánh sáng và nhiệt toả ra môi trường",
-      "Năng lượng trong pin đã biến mất hoàn toàn",
-      "Pin tự sinh ra năng lượng mới",
-      "Pin chưa bao giờ có năng lượng"
+      "Năng lượng của pin đã chuyển thành ánh sáng và nhiệt",
+      "Năng lượng của pin đã biến mất hoàn toàn, không còn nữa",
+      "Pin đã tự sinh ra năng lượng mới cho bóng đèn",
+      "Pin từ lúc mới mua chưa bao giờ có năng lượng"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Giải thích \"hết pin\" theo định luật bảo toàn năng lượng.\nDấu hiệu nhận biết: năng lượng không tự mất đi, chỉ chuyển dạng hoặc truyền sang vật khác.\nCách nghĩ: khi đèn pin còn sáng, năng lượng trong pin đã biến thành những dạng gì? Những dạng đó đi đâu?\nTự kiểm tra: lúc mới mua, đèn pin sáng được – nên pin chắc chắn đã từng có năng lượng."
@@ -4457,8 +4457,8 @@
      "id": "t11-q1",
      "q": "Năng lượng hao phí là:",
      "options": [
-      "Phần năng lượng dùng đúng mục đích",
-      "Phần năng lượng không mong muốn, không dùng đúng mục đích",
+      "Phần năng lượng được dùng đúng mục đích",
+      "Phần năng lượng không dùng đúng mục đích",
       "Toàn bộ năng lượng cung cấp cho thiết bị",
       "Năng lượng được tạo ra từ hư không"
      ],
@@ -4472,7 +4472,7 @@
      "options": [
       "Năng lượng hạt nhân",
       "Năng lượng hoá học",
-      "Năng lượng nhiệt hoặc âm thanh",
+      "Nhiệt hoặc âm thanh",
       "Thế năng hấp dẫn"
      ],
      "answer": 2,
@@ -4543,10 +4543,10 @@
      "id": "t11-q8",
      "q": "Vì sao than đá, dầu mỏ được gọi là năng lượng không tái tạo?",
      "options": [
-      "Vì chúng không cháy được",
-      "Vì chúng phải mất hàng triệu năm mới hình thành, dùng hết sẽ cạn kiệt",
-      "Vì chúng có ở khắp mọi nơi",
-      "Vì chúng không gây ô nhiễm"
+      "Vì chúng không cháy được khi ta đốt",
+      "Vì chúng mất hàng triệu năm để hình thành",
+      "Vì chúng có ở khắp mọi nơi trên Trái Đất",
+      "Vì chúng không gây ô nhiễm môi trường"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lí do than đá, dầu mỏ không tái tạo được.\nDấu hiệu nhận biết: than đá, dầu mỏ hình thành từ xác sinh vật bị vùi lấp rất lâu trong lòng đất.\nCách nghĩ: con người khai thác chúng rất nhanh, còn tự nhiên tạo ra chúng rất chậm. Điều gì sẽ xảy ra với lượng than, dầu trong lòng đất?\nTự kiểm tra: than đá và dầu mỏ là nhiên liệu – chúng cháy được."
@@ -4555,10 +4555,10 @@
      "id": "t11-q9",
      "q": "Ưu điểm của năng lượng tái tạo so với năng lượng từ than đá, dầu mỏ là:",
      "options": [
-      "Gây ô nhiễm nhiều hơn",
-      "Sẽ sớm bị cạn kiệt",
-      "Không cạn kiệt và ít gây ô nhiễm môi trường",
-      "Phải đào sâu trong lòng đất"
+      "Khi dùng gây ô nhiễm nhiều hơn",
+      "Sẽ sớm bị cạn kiệt hơn than đá",
+      "Không cạn kiệt, ít gây ô nhiễm",
+      "Phải đào sâu trong lòng đất để lấy"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Điểm tốt của năng lượng tái tạo.\nDấu hiệu nhận biết: \"tái tạo\" nghĩa là được tạo lại liên tục.\nCách nghĩ: gió, nắng có bao giờ hết không? Pin mặt trời, tua bin gió có thải khói như nhà máy đốt than không?\nTự kiểm tra: \"sớm bị cạn kiệt\" là nhược điểm của than, dầu – không phải ưu điểm."
@@ -4579,10 +4579,10 @@
      "id": "t11-q11",
      "q": "Vì sao nên dùng đèn LED thay cho đèn sợi đốt?",
      "options": [
-      "Vì đèn LED ít hao phí năng lượng nhiệt hơn, tiết kiệm điện hơn",
-      "Vì đèn LED toả nhiều nhiệt hơn",
-      "Vì đèn LED tốn nhiều điện hơn",
-      "Vì đèn LED không phát sáng"
+      "Vì đèn LED ít hao phí hơn",
+      "Vì đèn LED toả ra nhiều nhiệt hơn",
+      "Vì đèn LED tiêu tốn nhiều điện hơn",
+      "Vì đèn LED không hề phát ra ánh sáng"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lợi ích của đèn LED.\nDấu hiệu nhận biết: chạm vào đèn sợi đốt đang sáng thấy rất nóng, chạm vào đèn LED chỉ hơi ấm.\nCách nghĩ: phần nhiệt toả ra ở bóng đèn là năng lượng có ích hay hao phí? Đèn nào toả ít nhiệt hơn thì tiết kiệm hơn?\nTự kiểm tra: đèn LED vẫn dùng để chiếu sáng – chắc chắn có phát sáng."
@@ -4628,7 +4628,7 @@
      "q": "Khí sinh học (biogas) từ phân chuồng được xếp vào nguồn năng lượng nào?",
      "options": [
       "Năng lượng hạt nhân",
-      "Năng lượng sinh khối (tái tạo)",
+      "Năng lượng sinh khối",
       "Nhiên liệu hoá thạch",
       "Năng lượng địa nhiệt"
      ],
@@ -4675,10 +4675,10 @@
      "id": "t11-q19",
      "q": "Khi đốt than đá, dầu mỏ để lấy năng lượng, môi trường bị ảnh hưởng như thế nào?",
      "options": [
-      "Thải nhiều khí gây ô nhiễm và hiệu ứng nhà kính",
+      "Thải nhiều khí gây ô nhiễm",
       "Không khí trong lành hơn",
-      "Không ảnh hưởng gì",
-      "Làm tăng số lượng cây xanh"
+      "Không bị ảnh hưởng gì cả",
+      "Số lượng cây xanh tăng lên"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tác hại của việc đốt nhiên liệu hoá thạch.\nDấu hiệu nhận biết: ống khói nhà máy nhiệt điện, ống xả xe thải ra khói đen.\nCách nghĩ: khói thải đó chứa những khí gì? Chúng làm không khí sạch hơn hay bẩn hơn, Trái Đất mát hơn hay nóng lên?\nTự kiểm tra: khói đen chắc chắn không làm không khí trong lành hơn."
@@ -4725,8 +4725,8 @@
      "options": [
       "Làm tăng tiền điện hằng tháng",
       "Làm tăng khí thải ra môi trường",
-      "Tạo ra điện từ nguồn năng lượng tái tạo, giảm tiền điện",
-      "Làm mái nhà nóng hơn"
+      "Tạo ra điện, giảm tiền điện",
+      "Làm mái nhà nóng hơn trước"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lợi ích của pin mặt trời cho gia đình.\nDấu hiệu nhận biết: pin mặt trời chuyển hoá năng lượng ánh sáng thành điện năng.\nCách nghĩ: nếu tự làm ra điện từ ánh nắng, gia đình phải mua ít điện hơn hay nhiều hơn? Pin mặt trời có đốt nhiên liệu không?\nTự kiểm tra: pin mặt trời không thải khói – loại ý tăng khí thải."
@@ -4735,10 +4735,10 @@
      "id": "t11-q24",
      "q": "Vì sao nên rút phích cắm của sạc điện thoại khi không dùng?",
      "options": [
-      "Vì sạc cắm điện vẫn tiêu thụ một ít điện năng, gây lãng phí",
-      "Vì sạc sẽ sạc nhanh hơn",
-      "Vì sạc sẽ phát sáng",
-      "Vì sạc sẽ tạo ra điện"
+      "Vì sạc vẫn tiêu thụ một ít điện",
+      "Vì lần sau sạc sẽ sạc nhanh hơn",
+      "Vì sạc sẽ phát sáng làm chói mắt",
+      "Vì sạc sẽ tự tạo ra thêm điện"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do rút sạc khi không dùng.\nDấu hiệu nhận biết: sờ vào cục sạc đang cắm điện (không nối điện thoại) đôi khi thấy hơi ấm.\nCách nghĩ: cục sạc ấm lên chứng tỏ nó đang nhận năng lượng gì và biến thành dạng gì? Năng lượng đó có ích cho ai không?\nTự kiểm tra: cục sạc không tự tạo ra điện – nó chỉ lấy điện từ ổ cắm."
@@ -4760,7 +4760,7 @@
      "q": "Nhà máy thuỷ điện Hoà Bình sử dụng nguồn năng lượng nào?",
      "options": [
       "Năng lượng của than đá",
-      "Năng lượng của dòng nước (tái tạo)",
+      "Năng lượng của dòng nước",
       "Năng lượng hạt nhân",
       "Năng lượng của dầu mỏ"
      ],
@@ -4772,8 +4772,8 @@
      "q": "Bạn Hùng nói: \"Năng lượng hao phí là năng lượng đã biến mất hoàn toàn.\" Nhận xét đúng là:",
      "options": [
       "Đúng, vì năng lượng hao phí không đo được",
-      "Đúng, vì hao phí nghĩa là mất đi",
-      "Sai, vì năng lượng hao phí vẫn tồn tại ở dạng khác như nhiệt, âm thanh toả ra môi trường",
+      "Đúng, vì hao phí nghĩa là mất đi hoàn toàn",
+      "Sai, vì nó vẫn tồn tại ở dạng khác như nhiệt",
       "Sai, vì năng lượng hao phí là năng lượng có ích"
      ],
      "answer": 2,
@@ -4783,10 +4783,10 @@
      "id": "t11-q28",
      "q": "Vì sao cần tận dụng ánh sáng tự nhiên trong lớp học vào ban ngày?",
      "options": [
-      "Để mắt mỏi hơn",
-      "Để tiết kiệm điện năng dùng cho đèn chiếu sáng",
-      "Để tăng nhiệt độ phòng",
-      "Để tăng tiền điện"
+      "Để mắt nhanh mỏi hơn khi đọc",
+      "Để tiết kiệm điện thắp sáng",
+      "Để tăng nhiệt độ trong phòng",
+      "Để tăng tiền điện hằng tháng"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lợi ích của việc dùng ánh sáng tự nhiên.\nDấu hiệu nhận biết: ban ngày có ánh sáng Mặt Trời chiếu qua cửa sổ, miễn phí.\nCách nghĩ: nếu đủ sáng từ cửa sổ, lớp học có cần bật nhiều đèn không? Điều đó ảnh hưởng thế nào đến lượng điện sử dụng?\nTự kiểm tra: tận dụng ánh sáng tự nhiên làm tiền điện giảm chứ không tăng."
@@ -4893,9 +4893,9 @@
      "q": "Thiên thể là:",
      "options": [
       "Các vật thể tự nhiên tồn tại trong không gian vũ trụ",
-      "Các máy bay bay trên trời",
-      "Các đám mây trên bầu trời",
-      "Các con chim bay cao"
+      "Các loại máy bay do con người chế tạo, bay trên bầu trời",
+      "Các đám mây trắng trôi trên bầu trời vào ban ngày",
+      "Các loài chim bay cao và di cư qua nhiều vùng"
      ],
      "answer": 0,
      "recall": true,
@@ -4943,10 +4943,10 @@
      "id": "t12-q5",
      "q": "Hiện tượng ngày và đêm xảy ra là do:",
      "options": [
-      "Mặt Trời tắt vào ban đêm",
-      "Mặt Trăng che khuất Mặt Trời mỗi tối",
-      "Trái Đất hình cầu và tự quay quanh trục nên các nơi lần lượt được chiếu sáng",
-      "Mây che kín bầu trời vào buổi tối"
+      "Mặt Trời tắt vào ban đêm, sáng vào ban ngày",
+      "Mặt Trăng che khuất Mặt Trời mỗi buổi tối",
+      "Trái Đất tự quay quanh trục",
+      "Mây dày che kín cả bầu trời vào buổi tối"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nguyên nhân có ngày và đêm.\nDấu hiệu nhận biết: Mặt Trời luôn phát sáng, không bao giờ \"tắt\".\nCách nghĩ: lấy đèn pin chiếu vào quả bóng: một nửa sáng, một nửa tối. Nếu xoay quả bóng, một điểm trên quả bóng sẽ lần lượt ở phần sáng rồi phần tối thế nào?\nTự kiểm tra: Mặt Trời là ngôi sao luôn phát sáng – ý \"Mặt Trời tắt\" sai."
@@ -5006,9 +5006,9 @@
      "id": "t12-q10",
      "q": "Vì sao hình dạng nhìn thấy của Mặt Trăng thay đổi trong tháng?",
      "options": [
-      "Vì Mặt Trăng chuyển động quanh Trái Đất nên phần được chiếu sáng mà ta thấy thay đổi",
-      "Vì Mặt Trăng bị vỡ ra rồi liền lại",
-      "Vì mây che một phần Mặt Trăng",
+      "Vì Mặt Trăng chuyển động quanh Trái Đất",
+      "Vì Mặt Trăng bị vỡ ra rồi liền lại như cũ",
+      "Vì mây che mất một phần của Mặt Trăng",
       "Vì Mặt Trăng tự phát sáng lúc mạnh lúc yếu"
      ],
      "answer": 0,
@@ -5157,10 +5157,10 @@
      "id": "t12-q22",
      "q": "Ngân Hà là:",
      "options": [
-      "Một con sông lớn trên Trái Đất",
-      "Một hành tinh trong hệ Mặt Trời",
-      "Một thiên hà gồm hàng trăm tỉ ngôi sao, trong đó có hệ Mặt Trời",
-      "Một vệ tinh của Sao Mộc"
+      "Một con sông rất lớn trên Trái Đất",
+      "Một hành tinh nằm trong hệ Mặt Trời",
+      "Một thiên hà có hàng trăm tỉ ngôi sao",
+      "Một vệ tinh quay quanh Sao Mộc"
      ],
      "answer": 2,
      "recall": true,
@@ -5183,10 +5183,10 @@
      "id": "t12-q24",
      "q": "Muốn quan sát dải Ngân Hà rõ nhất, nên chọn điều kiện nào?",
      "options": [
-      "Đêm trời trong, không trăng, ở nơi xa ánh đèn thành phố",
-      "Giữa trưa nắng",
+      "Đêm không trăng, xa ánh đèn thành phố",
+      "Giữa trưa nắng to, trời không có mây",
       "Đêm trăng tròn giữa thành phố đông đèn",
-      "Đêm nhiều mây mù"
+      "Đêm nhiều mây mù ở vùng núi cao"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Điều kiện thuận lợi để nhìn thấy dải Ngân Hà.\nDấu hiệu nhận biết: dải Ngân Hà là một dải sáng rất mờ.\nCách nghĩ: một ánh sáng mờ sẽ bị \"lấn át\" bởi những nguồn sáng nào khác? Cần bầu trời tối và trong hay sáng và mù?\nTự kiểm tra: ban ngày ánh sáng Mặt Trời quá mạnh, không thấy được các ngôi sao."
@@ -5219,10 +5219,10 @@
      "id": "t12-q27",
      "q": "Bạn Nam nói: \"Mặt Trời quay quanh Trái Đất nên ta thấy Mặt Trời mọc rồi lặn.\" Nhận xét đúng là:",
      "options": [
-      "Đúng, Mặt Trời quay quanh Trái Đất",
+      "Đúng, vì Mặt Trời quay quanh Trái Đất mỗi ngày",
       "Đúng, vì ta nhìn thấy Mặt Trời di chuyển",
-      "Sai, Trái Đất tự quay quanh trục nên ta thấy Mặt Trời như chuyển động",
-      "Sai, vì Mặt Trời đứng yên còn Mặt Trăng quay"
+      "Sai, vì Trái Đất tự quay quanh trục",
+      "Sai, vì Mặt Trời mọc, lặn là do Mặt Trăng kéo"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Đánh giá cách giải thích của Nam.\nDấu hiệu nhận biết: chuyển động của Mặt Trời mà ta thấy là \"chuyển động nhìn thấy\".\nCách nghĩ: nhớ ví dụ ngồi trên tàu: ta thấy hàng cây chạy, nhưng thật ra cái gì đang chuyển động? Áp dụng vào Trái Đất và Mặt Trời.\nTự kiểm tra: \"nhìn thấy di chuyển\" chưa chắc là di chuyển thật – giống hàng cây bên đường."

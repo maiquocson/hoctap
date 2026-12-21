@@ -12,6 +12,9 @@ const MIN_QUESTIONS_PER_LESSON = 25;
 const OPTION_COUNT = 4;
 const MIN_HINT_LENGTH = 40;
 const MIN_MEMORIZE = 3;
+// Đáp án đúng dài hơn hẳn mọi lựa chọn sai thì bé đoán được mà không cần hiểu bài.
+const GUESSABLE_RATIO = 1.4;
+const GUESSABLE_EXTRA_CHARS = 8;
 // Đáp án bị xáo trộn khi hiển thị nên không được nhắc tới vị trí/chữ cái.
 const POSITIONAL_OPTION = /(đáp án|ý) (trên|dưới)|\bcả [abcd] (và|,) [abcd]\b|^[abcd]\s*(và|,)\s*[abcd]\s*$|all of the above|none of the above|tất cả (các )?(đáp án|ý)/iu;
 const ID_PATTERN = /^[a-z0-9_-]+$/;
@@ -128,9 +131,19 @@ export function hintRevealsAnswer(q) {
   return true;
 }
 
+/** True when the correct option is so much longer than every wrong one that its length gives it away. */
+export function answerStandsOutByLength(q) {
+  if (!Array.isArray(q.options) || !Number.isInteger(q.answer)) return false;
+  const lengths = q.options.map((o) => String(o).length);
+  const longestWrong = Math.max(...lengths.filter((_, i) => i !== q.answer));
+  const correct = lengths[q.answer];
+  return correct > longestWrong * GUESSABLE_RATIO && correct - longestWrong > GUESSABLE_EXTRA_CHARS;
+}
+
 function validateQuestion(q, where, seenIds, errors, warnings) {
   validateFigure(q.figure, where, errors);
   if (hintRevealsAnswer(q)) warnings.push(`${where}: LỘ ĐÁP ÁN – gợi ý chứa nguyên văn đáp án đúng "${q.options[q.answer]}"`);
+  if (answerStandsOutByLength(q)) warnings.push(`${where}: DỄ ĐOÁN – đáp án đúng dài hơn hẳn các lựa chọn khác`);
   if (typeof q.hint === 'string' && /(chọn|đáp án( đúng)? là|đáp án)\s+[ABCD]\b/u.test(q.hint)) {
     warnings.push(`${where}: LỘ ĐÁP ÁN – gợi ý nhắc tới chữ cái đáp án (đáp án bị xáo trộn, và không được nói đáp án)`);
   }

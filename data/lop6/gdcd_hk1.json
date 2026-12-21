@@ -61,10 +61,10 @@
      "id": "t1-q1",
      "q": "Truyền thống gia đình, dòng họ là:",
      "options": [
-      "những thói quen mà mỗi người trong gia đình tự đặt ra cho riêng mình",
-      "tài sản, nhà cửa, đất đai mà ông bà để lại cho con cháu",
+      "những thói quen mà mỗi người trong gia đình tự đặt ra cho riêng mình, không cần truyền lại cho con cháu",
+      "những tài sản như nhà cửa, đất đai, tiền bạc mà ông bà tích góp được rồi chia lại cho con cháu",
       "những giá trị tốt đẹp mà các thế hệ trong gia đình, dòng họ tạo ra và được lưu truyền qua các thế hệ",
-      "những quy định mà nhà nước đặt ra cho mỗi gia đình, dòng họ"
+      "những quy định mà Nhà nước đặt ra để mọi gia đình, dòng họ trong cả nước cùng phải làm theo"
      ],
      "answer": 2,
      "recall": true,
@@ -161,10 +161,10 @@
      "id": "t1-q9",
      "q": "Câu \"Con hơn cha là nhà có phúc\" có ý nghĩa gì?",
      "options": [
-      "Con cái được phép coi thường cha mẹ",
-      "Con phải giỏi hơn cha mẹ thì mới được yêu thương",
-      "Gia đình giàu có thì con sẽ giỏi hơn cha",
-      "Con cháu phát huy, làm tốt hơn thế hệ trước là điều đáng mừng của gia đình"
+      "Con cái giỏi giang rồi thì được phép coi thường cha mẹ mình",
+      "Con phải giỏi hơn cha mẹ thì mới đáng được cha mẹ yêu thương",
+      "Gia đình giàu có thì con cái sẽ tự nhiên giỏi hơn cha mẹ",
+      "Con cháu làm tốt hơn thế hệ trước là niềm vui của cả gia đình"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Giải thích ý nghĩa câu \"Con hơn cha là nhà có phúc\".\nDấu hiệu nhận biết: \"Có phúc\" chỉ điều may mắn của cả gia đình.\nCách nghĩ: \"Hơn\" ở đây là hơn về tài năng, thành tích. Con tưởng tượng một gia đình có con cái giỏi giang hơn bố mẹ – bố mẹ sẽ cảm thấy thế nào?\nTự kiểm tra: Câu này không khuyên con cháu coi thường người lớn – loại ý trái với lòng hiếu thảo."
@@ -185,10 +185,10 @@
      "id": "t1-q11",
      "q": "Thấy bạn chê nghề bán bánh đa của gia đình mình là \"nghề thấp kém\", Lan nên làm gì?",
      "options": [
-      "Xấu hổ, từ đó không nhắc đến nghề của gia đình nữa",
-      "Cãi nhau và chê lại nghề của gia đình bạn",
-      "Bình tĩnh kể cho bạn nghe về công sức và giá trị của nghề làm bánh đa của gia đình",
-      "Im lặng và nói với bố mẹ nên bỏ nghề"
+      "Xấu hổ và từ đó không nhắc đến nghề của gia đình nữa",
+      "Cãi nhau với bạn và chê lại nghề của gia đình bạn cho hả giận",
+      "Bình tĩnh kể cho bạn nghe về công sức và giá trị của nghề",
+      "Im lặng rồi về nói với bố mẹ nên bỏ nghề làm bánh đa"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm cách ứng xử đúng khi bạn coi thường nghề của gia đình mình.\nDấu hiệu nhận biết: Mọi nghề lương thiện đều đáng trân trọng.\nCách nghĩ: Bạn nói vậy có thể vì chưa hiểu về nghề. Cách ứng xử nào khiến bạn thay đổi suy nghĩ, còn Lan vẫn giữ được niềm tự hào?\nTự kiểm tra: Chê lại nghề của người khác cũng là coi thường người khác – không phải cách tốt."
@@ -209,10 +209,10 @@
      "id": "t1-q13",
      "q": "Để tìm hiểu về truyền thống dòng họ, cách nào sau đây phù hợp nhất với học sinh lớp 6?",
      "options": [
-      "Hỏi chuyện ông bà, cha mẹ và xem gia phả của dòng họ",
-      "Tự đoán theo suy nghĩ của mình",
-      "Chỉ nghe theo lời đồn của người lạ",
-      "Đợi khi lớn lên rồi mới tìm hiểu"
+      "Hỏi chuyện ông bà và xem gia phả của dòng họ",
+      "Tự đoán theo suy nghĩ của mình rồi kể lại cho bạn",
+      "Nghe theo lời đồn của những người lạ trong vùng",
+      "Đợi khi lớn lên, đi làm rồi mới bắt đầu tìm hiểu"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Học sinh nên tìm hiểu truyền thống dòng họ bằng cách nào?\nDấu hiệu nhận biết: Thông tin về dòng họ cần đúng, đáng tin cậy.\nCách nghĩ: Với từng cách, con hỏi: thông tin có được từ cách đó có chắc chắn đúng không, và con có làm được ngay bây giờ không?\nTự kiểm tra: Việc tự đoán thì không chắc đúng – loại cách đó."
@@ -221,10 +221,10 @@
      "id": "t1-q14",
      "q": "Câu \"Uống nước nhớ nguồn\" khuyên chúng ta điều gì?",
      "options": [
-      "Phải uống nước sạch để giữ gìn sức khoẻ",
-      "Phải tiết kiệm nước trong sinh hoạt",
-      "Biết ơn những người đi trước đã tạo dựng cho mình cuộc sống hôm nay",
-      "Phải tìm hiểu nơi nước sông bắt nguồn"
+      "Uống nước sạch, đun sôi để giữ gìn sức khoẻ cho bản thân",
+      "Tiết kiệm nước trong sinh hoạt để nguồn nước không bị cạn",
+      "Biết ơn những người đi trước đã tạo dựng cuộc sống cho mình",
+      "Tìm hiểu xem nước sông, nước suối bắt nguồn từ nơi nào"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Hiểu nghĩa bóng của câu \"Uống nước nhớ nguồn\".\nDấu hiệu nhận biết: Thành ngữ thường mượn hình ảnh quen thuộc để nói về cách sống, cách cư xử.\nCách nghĩ: \"Nước\" là thứ ta được hưởng, \"nguồn\" là nơi tạo ra nó. Vậy trong cuộc sống, ai là \"nguồn\" tạo ra những gì con được hưởng?\nTự kiểm tra: Ghép nghĩa con chọn vào tình huống: \"Ngày 20/11, học sinh về thăm thầy cô cũ\" – nghĩa đó có giải thích được việc làm này không?"
@@ -245,10 +245,10 @@
      "id": "t1-q16",
      "q": "Bạn K nói: \"Nhà tớ nghèo, chẳng có truyền thống gì để tự hào cả.\" Nhận định đúng về ý kiến này là:",
      "options": [
-      "Đúng, vì chỉ gia đình giàu có mới có truyền thống",
-      "Đúng, vì truyền thống chỉ là nghề nghiệp nổi tiếng",
-      "Chưa đúng, vì truyền thống là tài sản ông bà để lại",
-      "Chưa đúng, vì gia đình nào cũng có thể có truyền thống tốt như cần cù, hiếu thảo, thật thà"
+      "Đúng, vì phải là gia đình giàu có thì mới tạo ra được truyền thống",
+      "Đúng, vì truyền thống là những nghề nghiệp nổi tiếng, được nhiều người biết",
+      "Chưa đúng, vì truyền thống là nhà cửa, tiền bạc ông bà để lại",
+      "Chưa đúng, vì nhà nghèo vẫn có thể có truyền thống hiếu thảo, cần cù"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Đánh giá ý kiến \"nhà nghèo thì không có truyền thống\".\nDấu hiệu nhận biết: Nhớ lại khái niệm: truyền thống là những giá trị tốt đẹp được lưu truyền qua các thế hệ.\nCách nghĩ: Truyền thống là tiền bạc hay là những giá trị tốt đẹp? Một gia đình nghèo có thể có những giá trị tốt đẹp nào?\nTự kiểm tra: Con phải xem cả kết luận (đúng / chưa đúng) và lí do đi kèm; lí do cũng phải khớp với khái niệm truyền thống."
@@ -257,10 +257,10 @@
      "id": "t1-q17",
      "q": "Việc nào sau đây KHÔNG phải là biểu hiện giữ gìn truyền thống gia đình, dòng họ?",
      "options": [
-      "Cùng bố mẹ về quê dự lễ giỗ tổ",
-      "Học làm bánh chưng theo cách bà dạy",
-      "Chê nghề truyền thống của gia đình là lạc hậu, không muốn tìm hiểu",
-      "Cố gắng học tốt để xứng đáng với ông bà"
+      "Cùng bố mẹ về quê dự lễ giỗ tổ của dòng họ",
+      "Học làm bánh chưng theo cách bà dạy mỗi dịp Tết",
+      "Chê nghề truyền thống của gia đình là lạc hậu",
+      "Cố gắng học tốt để xứng đáng với ông bà, tổ tiên"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm việc làm trái với việc giữ gìn truyền thống.\nDấu hiệu nhận biết: Chú ý chữ \"KHÔNG\" trong đề.\nCách nghĩ: Với mỗi việc, con hỏi: việc này làm truyền thống được giữ lại hay dần bị mất đi?\nTự kiểm tra: Vì đề có chữ KHÔNG, việc con chọn phải là việc làm truyền thống bị mai một – đọc lại để chắc chắn."
@@ -269,10 +269,10 @@
      "id": "t1-q18",
      "q": "Hằng năm, dòng họ của Hà tổ chức trao học bổng cho con cháu học giỏi. Việc làm đó có tác dụng gì?",
      "options": [
-      "Khoe với các dòng họ khác là họ mình giàu",
-      "Bắt con cháu phải học nghề của dòng họ",
-      "Chia đều tiền cho mọi người trong họ",
-      "Khuyến khích con cháu chăm học, tiếp nối truyền thống hiếu học"
+      "Cho các dòng họ khác thấy họ mình giàu có hơn",
+      "Bắt con cháu phải học theo nghề của dòng họ mình",
+      "Chia đều số tiền chung cho tất cả mọi người trong họ",
+      "Khuyến khích con cháu tiếp nối truyền thống hiếu học"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Vì sao dòng họ thưởng cho con cháu học giỏi?\nDấu hiệu nhận biết: Học bổng chỉ trao cho những người học giỏi, và được trao đều đặn hằng năm.\nCách nghĩ: Khi được thưởng vì học giỏi, các bạn nhỏ trong họ sẽ có thêm mong muốn làm gì?\nTự kiểm tra: Học bổng chỉ trao cho người học giỏi, không phải chia cho tất cả – loại ý đó."
@@ -305,10 +305,10 @@
      "id": "t1-q21",
      "q": "Bố mẹ Nam muốn Nam học tiếp nghề mộc của gia đình nhưng Nam thích trở thành bác sĩ. Nam nên làm gì?",
      "options": [
-      "Bỏ ước mơ, nghe theo bố mẹ dù không thích",
-      "Tâm sự với bố mẹ về ước mơ của mình, đồng thời vẫn trân trọng và tìm hiểu nghề mộc của gia đình",
-      "Chê nghề mộc là vất vả để bố mẹ đổi ý",
-      "Bỏ nhà đi để theo đuổi ước mơ"
+      "Bỏ ước mơ, nghe theo bố mẹ rồi giấu chuyện mình không thích nghề mộc",
+      "Tâm sự với bố mẹ về ước mơ, đồng thời vẫn trân trọng nghề mộc",
+      "Chê nghề mộc vất vả, ít tiền để bố mẹ đổi ý cho mình học bác sĩ",
+      "Bỏ nhà đi một thời gian để bố mẹ phải cho mình theo đuổi ước mơ"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Chọn cách ứng xử vừa tôn trọng ước mơ của mình, vừa tôn trọng truyền thống gia đình.\nDấu hiệu nhận biết: Có hai mong muốn khác nhau: của bố mẹ và của Nam; Nam vẫn cần lễ phép, tôn trọng bố mẹ.\nCách nghĩ: Cách nào giúp bố mẹ hiểu Nam mà không làm bố mẹ buồn hay coi thường nghề của gia đình?\nTự kiểm tra: Chê bai nghề của gia đình là thiếu tôn trọng – không chọn cách đó."
@@ -329,10 +329,10 @@
      "id": "t1-q23",
      "q": "Vì sao chúng ta cần tự hào về truyền thống gia đình, dòng họ?",
      "options": [
-      "Vì để chứng tỏ gia đình mình hơn các gia đình khác",
-      "Vì nhờ đó mình không cần phải cố gắng",
-      "Vì đó là quy định bắt buộc của nhà trường",
-      "Vì đó là những giá trị tốt đẹp do nhiều thế hệ tạo dựng, giúp ta sống tốt hơn"
+      "Vì điều đó chứng tỏ gia đình mình hơn hẳn các gia đình khác",
+      "Vì có truyền thống rồi thì mình không cần phải cố gắng nữa",
+      "Vì đó là quy định bắt buộc của nhà trường với học sinh",
+      "Vì đó là những giá trị tốt đẹp giúp ta sống tốt hơn"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm lí do đúng của việc tự hào về truyền thống.\nDấu hiệu nhận biết: Nhớ lại khái niệm và ý nghĩa của truyền thống gia đình, dòng họ.\nCách nghĩ: Truyền thống do ai tạo ra, mất bao lâu, và giúp gì cho con cháu?\nTự kiểm tra: Tự hào không phải để so bì hơn thua với người khác – loại ý đó."
@@ -353,10 +353,10 @@
      "id": "t1-q25",
      "q": "Nhóm bạn trêu chọc Bình vì bố mẹ Bình làm nghề thu gom rác. Nếu là bạn cùng lớp, em nên làm gì?",
      "options": [
-      "Cùng trêu cho vui với các bạn",
-      "Không quan tâm vì không phải chuyện của mình",
-      "Khuyên Bình giấu nghề của bố mẹ đi",
-      "Nhắc các bạn rằng nghề nào lương thiện cũng đáng quý và động viên Bình"
+      "Cùng trêu vài câu cho vui để hoà đồng với các bạn",
+      "Không quan tâm vì đó không phải là chuyện của mình",
+      "Khuyên Bình giấu nghề của bố mẹ để khỏi bị trêu",
+      "Nhắc các bạn rằng nghề lương thiện nào cũng đáng quý"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Chọn cách ứng xử đúng khi bạn bị trêu vì nghề của bố mẹ.\nDấu hiệu nhận biết: Nghề thu gom rác giữ cho phố phường sạch đẹp – đó là công việc có ích cho mọi người.\nCách nghĩ: Nếu con là Bình, con mong các bạn trong lớp làm gì?\nTự kiểm tra: Giấu nghề của bố mẹ cũng là xấu hổ về gia đình – không phải cách tốt."
@@ -377,10 +377,10 @@
      "id": "t1-q27",
      "q": "Bạn H thường nói dối bố mẹ để đi chơi điện tử, kết quả học tập sa sút. Việc làm của H:",
      "options": [
-      "không liên quan gì đến gia đình",
-      "làm ảnh hưởng xấu đến truyền thống và danh dự của gia đình",
-      "là chuyện bình thường của tuổi học sinh",
-      "giúp H phát huy truyền thống gia đình"
+      "là việc riêng của H, không liên quan đến gia đình",
+      "làm ảnh hưởng xấu đến danh dự của gia đình",
+      "là chuyện bình thường ở tuổi học sinh, không cần sửa",
+      "giúp H thông minh hơn và phát huy truyền thống gia đình"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Đánh giá việc làm của bạn H.\nDấu hiệu nhận biết: Nói dối, ham chơi, học sa sút là những biểu hiện xấu.\nCách nghĩ: Khi con cái có những việc làm như vậy, người ngoài sẽ nhận xét gì về gia đình đó?\nTự kiểm tra: Việc làm xấu không thể giúp phát huy truyền thống – loại ý đó."
@@ -413,10 +413,10 @@
      "id": "t1-q30",
      "q": "Câu \"Giấy rách phải giữ lấy lề\" khuyên chúng ta điều gì?",
      "options": [
-      "Phải giữ gìn sách vở sạch sẽ, không để rách",
-      "Dù khó khăn, nghèo khổ vẫn phải giữ gìn nề nếp, phẩm chất tốt đẹp",
-      "Giấy rách thì phải vứt đi",
-      "Phải tiết kiệm giấy trong học tập"
+      "Phải giữ gìn sách vở sạch sẽ, không để bị rách hay quăn mép",
+      "Dù nghèo khổ vẫn phải giữ gìn nề nếp, phẩm chất tốt đẹp",
+      "Giấy đã rách thì nên vứt đi để thay bằng giấy mới, đẹp hơn",
+      "Phải tiết kiệm giấy trong học tập để bảo vệ môi trường"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Hiểu nghĩa bóng của câu \"Giấy rách phải giữ lấy lề\".\nDấu hiệu nhận biết: \"Giấy rách\" và \"lề\" là hình ảnh ví von: tờ giấy rách giống hoàn cảnh nào của con người, cái lề giống điều gì trong cách sống?\nCách nghĩ: Câu này khuyên con người giữ gìn điều gì khi gặp hoàn cảnh không may?\nTự kiểm tra: Ghép nghĩa con chọn vào tình huống: \"Nhà bạn A rất nghèo nhưng bạn không bao giờ lấy của ai\" – nghĩa đó có hợp không?"
@@ -494,10 +494,10 @@
      "id": "t2-q1",
      "q": "Yêu thương con người là:",
      "options": [
-      "chỉ quan tâm, chăm sóc những người thân trong gia đình mình",
+      "quan tâm, chăm sóc những người thân trong gia đình mình, còn người ngoài thì không cần để ý đến",
       "quan tâm, giúp đỡ và làm những điều tốt đẹp cho người khác, nhất là người gặp khó khăn, hoạn nạn",
-      "giúp đỡ người khác để sau này được người đó trả ơn",
-      "cho người khác tiền bạc mỗi khi họ cần"
+      "giúp đỡ người khác thật nhiều để sau này khi mình gặp khó khăn, hoạn nạn thì được người đó trả ơn",
+      "cho người khác tiền bạc, của cải mỗi khi họ hỏi xin, dù họ có thật sự gặp khó khăn hay không"
      ],
      "answer": 1,
      "recall": true,
@@ -556,10 +556,10 @@
      "id": "t2-q6",
      "q": "Câu \"Một miếng khi đói bằng một gói khi no\" có ý nghĩa gì?",
      "options": [
-      "Khi đói chỉ nên ăn một miếng nhỏ",
-      "Giúp đỡ người khác đúng lúc họ khó khăn thì rất quý giá",
-      "Khi no thì không nên ăn thêm",
-      "Cần chuẩn bị thật nhiều đồ ăn để dự trữ"
+      "Khi đói thì nên ăn từng miếng nhỏ cho đỡ đau bụng",
+      "Giúp đỡ đúng lúc người khác khó khăn thì rất quý",
+      "Khi đã ăn no thì không nên cố ăn thêm một gói nữa",
+      "Cần chuẩn bị thật nhiều đồ ăn để dự trữ lúc đói"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Hiểu nghĩa bóng của câu tục ngữ.\nDấu hiệu nhận biết: \"Một miếng\" và \"một gói\" chỉ ít và nhiều; \"đói\" và \"no\" là hai hoàn cảnh trái ngược.\nCách nghĩ: Cùng là đồ ăn, nhận ít lúc đang đói hay nhận nhiều lúc đã no – lúc nào người nhận thấy quý hơn? Nói về con người thì câu này khuyên gì?\nTự kiểm tra: Ghép nghĩa con chọn vào tình huống: \"Bạn cho em mượn bút đúng lúc em quên bút trong giờ kiểm tra\" – nghĩa đó có hợp không?"
@@ -580,10 +580,10 @@
      "id": "t2-q8",
      "q": "Ý nghĩa của lòng yêu thương con người là:",
      "options": [
-      "giúp người gặp khó khăn có thêm sức mạnh vượt qua hoạn nạn và làm xã hội tốt đẹp hơn",
-      "giúp người yêu thương người khác trở nên giàu có",
-      "giúp mình không bao giờ gặp khó khăn",
-      "giúp mình có quyền ra lệnh cho người khác"
+      "giúp người gặp khó khăn có thêm sức mạnh vượt qua hoạn nạn",
+      "giúp người biết yêu thương nhanh chóng trở nên giàu có, sung sướng",
+      "giúp mình tránh được tất cả mọi khó khăn, rủi ro trong cuộc sống",
+      "giúp mình có quyền ra lệnh cho những người đã nhận sự giúp đỡ"
      ],
      "answer": 0,
      "recall": true,
@@ -593,10 +593,10 @@
      "id": "t2-q9",
      "q": "Câu ca dao \"Nhiễu điều phủ lấy giá gương / Người trong một nước phải thương nhau cùng\" khuyên chúng ta:",
      "options": [
-      "người cùng một nước phải biết yêu thương, đùm bọc lẫn nhau",
-      "phải giữ gìn gương soi cho sạch sẽ",
-      "chỉ yêu thương người cùng gia đình",
-      "phải dùng vải nhiễu để trang trí nhà"
+      "người cùng một nước phải biết yêu thương nhau",
+      "nhà nào cũng phải giữ gương soi cho sạch sẽ",
+      "yêu thương người trong gia đình mình là đủ rồi",
+      "nên dùng vải nhiễu đỏ để trang trí nhà cho đẹp"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Câu ca dao khuyên điều gì?\nDấu hiệu nhận biết: Đọc kĩ câu thứ hai – câu đó nói thẳng ra lời khuyên.\nCách nghĩ: \"Người trong một nước\" là những ai? Họ cần đối xử với nhau thế nào?\nTự kiểm tra: \"Nhiễu điều\" và \"giá gương\" chỉ là hình ảnh mượn để nói về con người – loại ý chỉ nói về trang trí nhà."
@@ -665,9 +665,9 @@
      "id": "t2-q15",
      "q": "Vì sao nói yêu thương con người là truyền thống quý báu của dân tộc Việt Nam?",
      "options": [
-      "Vì từ xưa đến nay, người Việt luôn đùm bọc, giúp đỡ nhau, nhất là lúc khó khăn",
-      "Vì đó là quy định của pháp luật bắt mọi người phải làm",
-      "Vì chỉ người Việt Nam mới biết yêu thương",
+      "Vì từ xưa đến nay, người Việt luôn đùm bọc, giúp đỡ nhau",
+      "Vì pháp luật bắt buộc mọi người phải thương yêu nhau",
+      "Vì trên thế giới chỉ có người Việt Nam biết yêu thương",
       "Vì người Việt Nam ai cũng giàu có nên dễ giúp nhau"
      ],
      "answer": 0,
@@ -689,10 +689,10 @@
      "id": "t2-q17",
      "q": "Bạn Hưng thường xuyên trêu chọc một bạn khuyết tật trong lớp. Em nên làm gì?",
      "options": [
-      "Cùng trêu theo cho vui",
-      "Khuyên Hưng dừng lại, giải thích để Hưng biết cảm thông với bạn",
-      "Mặc kệ vì không liên quan đến mình",
-      "Trêu lại Hưng cho Hưng biết cảm giác"
+      "Cùng trêu vài câu cho vui rồi thôi, không trêu nữa",
+      "Khuyên Hưng dừng lại và biết cảm thông với bạn",
+      "Mặc kệ hai bạn vì chuyện đó không liên quan đến mình",
+      "Trêu lại Hưng thật nhiều cho Hưng biết cảm giác"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Chọn cách ứng xử đúng khi thấy bạn trêu chọc người khuyết tật.\nDấu hiệu nhận biết: Bạn khuyết tật đang bị tổn thương; Hưng đang có hành vi thiếu tình thương.\nCách nghĩ: Nếu con là bạn bị trêu, con mong các bạn khác làm gì? Còn Hưng cần hiểu ra điều gì?\nTự kiểm tra: Trêu lại Hưng thì lại tạo thêm một người bị tổn thương – không giải quyết được gì."
@@ -701,10 +701,10 @@
      "id": "t2-q18",
      "q": "Câu \"Bầu ơi thương lấy bí cùng / Tuy rằng khác giống nhưng chung một giàn\" khuyên điều gì?",
      "options": [
-      "Những người sống chung một cộng đồng, một đất nước phải đoàn kết, thương yêu nhau",
-      "Nên trồng bầu và bí chung một giàn",
-      "Chỉ thương những người giống mình",
-      "Bầu và bí là hai loại cây khác nhau"
+      "Người sống chung một đất nước phải thương yêu nhau",
+      "Nên trồng bầu và bí chung một giàn cho đỡ tốn đất",
+      "Nên thương những người giống mình hơn những người khác mình",
+      "Bầu và bí là hai loại cây khác nhau nhưng đều leo giàn"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hiểu nghĩa bóng của câu ca dao.\nDấu hiệu nhận biết: \"Khác giống\" – khác nhau; \"chung một giàn\" – cùng sống chung một nơi.\nCách nghĩ: Bầu và bí tượng trưng cho ai? \"Giàn\" tượng trưng cho điều gì?\nTự kiểm tra: Ca dao mượn hình ảnh cây cối để nói về con người – loại ý chỉ bàn về cách trồng cây."
@@ -750,10 +750,10 @@
      "id": "t2-q22",
      "q": "Câu \"Một con ngựa đau, cả tàu bỏ cỏ\" nói lên điều gì?",
      "options": [
-      "Ngựa đau thì phải cho nghỉ ăn cỏ",
-      "Cả đàn ngựa đều bị bệnh",
-      "Sự đồng cảm, chia sẻ với nỗi đau của người khác trong một tập thể",
-      "Nên nuôi ít ngựa để dễ chăm sóc"
+      "Con ngựa bị đau thì phải cho nghỉ ăn cỏ vài ngày",
+      "Cả đàn ngựa đều bị lây bệnh nên không con nào ăn được",
+      "Sự đồng cảm với nỗi đau của người khác trong tập thể",
+      "Người chăn nuôi nên nuôi ít ngựa để dễ chăm sóc hơn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Hiểu nghĩa bóng của câu tục ngữ.\nDấu hiệu nhận biết: \"Tàu\" là chuồng ngựa, nơi cả đàn ngựa sống chung.\nCách nghĩ: Khi một con đau, những con còn lại \"bỏ cỏ\" (không ăn) – điều đó cho thấy tình cảm gì giữa chúng? Nói về con người thì sao?\nTự kiểm tra: Ghép nghĩa con chọn vào tình huống: \"Một bạn trong lớp bị ốm nặng, cả lớp ai cũng lo lắng, buồn theo\" – nghĩa đó có hợp không?"
@@ -786,10 +786,10 @@
      "id": "t2-q25",
      "q": "Em thấy một em bé đứng khóc vì bị lạc mẹ ở chợ. Cách xử lí phù hợp nhất là:",
      "options": [
-      "Dỗ em bé, nhờ bảo vệ chợ hoặc người lớn tin cậy giúp tìm mẹ",
-      "Bỏ đi vì sợ bị làm phiền",
-      "Dẫn em bé về nhà mình mà không báo ai",
-      "Đứng nhìn chờ mẹ em bé tự quay lại"
+      "Dỗ em bé, nhờ bảo vệ chợ giúp tìm mẹ",
+      "Bỏ đi thật nhanh vì sợ mình bị làm phiền",
+      "Dẫn em bé về nhà mình mà không báo cho ai",
+      "Đứng nhìn từ xa, chờ mẹ em bé tự quay lại"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Chọn cách giúp em bé bị lạc vừa có tình thương, vừa an toàn.\nDấu hiệu nhận biết: Em bé đang hoảng sợ và cần gặp lại mẹ; cách giúp phải an toàn cho cả em bé và con.\nCách nghĩ: Con còn nhỏ – con nên một mình xử lí, hay cần nhờ thêm ai? Em bé nên ở lại khu chợ hay được mang đi chỗ khác?\nTự kiểm tra: Đưa em bé đi nơi khác mà không báo ai sẽ làm mẹ em càng khó tìm."
@@ -798,10 +798,10 @@
      "id": "t2-q26",
      "q": "Hành vi nào sau đây biểu hiện sự vô cảm?",
      "options": [
-      "Gọi cấp cứu khi thấy người bị tai nạn",
-      "Thấy người bị tai nạn giao thông vẫn thản nhiên đi qua, không giúp",
+      "Gọi xe cấp cứu khi thấy người bị tai nạn",
+      "Thấy người bị tai nạn vẫn thản nhiên đi qua",
       "Giúp cụ già mang đồ nặng lên cầu thang",
-      "Chia sẻ đồ dùng học tập cho bạn"
+      "Chia sẻ đồ dùng học tập cho bạn bị thiếu"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tìm hành vi vô cảm.\nDấu hiệu nhận biết: \"Vô cảm\" là không có cảm xúc, không động lòng trước nỗi đau của người khác.\nCách nghĩ: Trong các hành vi, ở đâu có người đang gặp nạn mà không được giúp?\nTự kiểm tra: Đọc lại hành vi đã chọn: người đó có quan tâm đến người đang gặp khó khăn không?"
@@ -927,9 +927,9 @@
      "id": "t3-q1",
      "q": "Siêng năng là:",
      "options": [
-      "sự quyết tâm làm đến cùng dù gặp khó khăn, gian khổ",
-      "sự tự làm lấy mọi việc mà không cần ai giúp đỡ",
-      "sự nói đúng sự thật, không che giấu điều gì",
+      "sự quyết tâm theo đuổi mục tiêu, làm đến cùng dù gặp khó khăn, gian khổ, thất bại",
+      "sự tự làm lấy mọi việc của mình trong cuộc sống mà không trông chờ người khác",
+      "sự suy nghĩ, nói và làm theo đúng sự thật, không gian dối, không che giấu điều gì",
       "sự cần cù, tự giác, miệt mài trong công việc, làm việc thường xuyên, đều đặn"
      ],
      "answer": 3,
@@ -977,7 +977,7 @@
      "id": "t3-q5",
      "q": "Trái với siêng năng, kiên trì là:",
      "options": [
-      "lười biếng, ngại khó, ngại khổ",
+      "lười biếng, ngại khó",
       "cần cù, chịu khó",
       "bền bỉ, nhẫn nại",
       "chăm chỉ, tự giác"
@@ -1001,10 +1001,10 @@
      "id": "t3-q7",
      "q": "Câu \"Kiến tha lâu cũng đầy tổ\" khuyên chúng ta điều gì?",
      "options": [
-      "Phải chăm sóc, bảo vệ loài kiến",
-      "Làm việc đều đặn, bền bỉ thì dù từng chút một cũng sẽ có kết quả lớn",
-      "Muốn thành công phải làm thật nhanh",
-      "Làm việc một mình thì không bao giờ thành công"
+      "Phải chăm sóc, bảo vệ loài kiến và không phá tổ của chúng",
+      "Làm việc bền bỉ, mỗi ngày một chút rồi sẽ có kết quả lớn",
+      "Muốn thành công thì phải làm thật nhanh, xong càng sớm càng tốt",
+      "Làm việc một mình thì dù cố gắng đến mấy cũng không thành công"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Hiểu nghĩa bóng của câu tục ngữ.\nDấu hiệu nhận biết: Con kiến rất nhỏ, mỗi lần chỉ tha được một chút; \"lâu\" là thời gian dài.\nCách nghĩ: Nếu ngày nào con cũng học thêm một ít, sau một năm kết quả sẽ thế nào?\nTự kiểm tra: Tục ngữ mượn chuyện con vật để nói về con người – đừng hiểu theo nghĩa đen."
@@ -1075,10 +1075,10 @@
      "id": "t3-q13",
      "q": "Câu \"Nước chảy đá mòn\" có ý nghĩa gì?",
      "options": [
-      "Nước chảy mạnh làm hỏng đường đi",
-      "Kiên trì bền bỉ thì việc khó đến mấy cũng có thể làm được",
-      "Đá cứng hơn nước nên không bao giờ mòn",
-      "Không nên đứng gần dòng nước chảy"
+      "Nước mưa chảy mạnh, chảy lâu ngày sẽ làm hỏng đường đi",
+      "Kiên trì, bền bỉ thì việc khó mấy cũng có thể làm được",
+      "Đá cứng hơn nước rất nhiều nên chẳng bao giờ bị bào mòn",
+      "Khi đi suối, không nên đứng gần chỗ dòng nước chảy xiết"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Hiểu nghĩa bóng của câu \"Nước chảy đá mòn\".\nDấu hiệu nhận biết: Nước rất mềm, đá rất cứng – nhưng nước chảy qua đá liên tục rất lâu.\nCách nghĩ: Điều gì sẽ xảy ra với tảng đá sau nhiều năm? Nói về con người, câu này khuyên gì?\nTự kiểm tra: Ghép nghĩa con chọn vào tình huống: \"Bạn yếu Toán, mỗi ngày làm thêm vài bài, cuối năm đạt điểm khá\" – nghĩa đó có hợp không?"
@@ -1087,10 +1087,10 @@
      "id": "t3-q14",
      "q": "Bạn Tuấn ngày nào cũng ngồi chơi điện tử đến khuya để \"cày\" lên cấp cao nhất. Ý kiến nào đúng?",
      "options": [
-      "Đây không phải kiên trì đáng khen, vì việc đó có hại cho sức khoẻ và học tập",
-      "Tuấn rất kiên trì, cần học tập Tuấn",
-      "Tuấn rất siêng năng vì chơi đều đặn mỗi ngày",
-      "Đây là kiên trì vì Tuấn làm việc đến cùng"
+      "Đây không phải kiên trì đáng khen, vì việc đó có hại cho Tuấn",
+      "Tuấn rất kiên trì vì không bỏ cuộc, cả lớp cần học tập Tuấn",
+      "Tuấn rất siêng năng vì ngày nào cũng chơi đều đặn, không nghỉ",
+      "Đây là kiên trì đáng khen, vì Tuấn quyết tâm lên cấp cao nhất"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nhận xét việc Tuấn chơi điện tử đến khuya mỗi ngày.\nDấu hiệu nhận biết: Siêng năng, kiên trì là đức tính tốt khi hướng tới việc có ích.\nCách nghĩ: Việc Tuấn làm có ích hay không có ích cho Tuấn?\nTự kiểm tra: Thử nghĩ: bố mẹ và thầy cô của Tuấn có vui khi thấy Tuấn làm vậy mỗi đêm không?"
@@ -1111,10 +1111,10 @@
      "id": "t3-q16",
      "q": "Câu \"Tay làm hàm nhai, tay quai miệng trễ\" có ý nghĩa gì?",
      "options": [
-      "Khi ăn phải nhai thật kĩ",
-      "Tay và miệng phải làm việc cùng lúc",
-      "Có chăm chỉ làm việc thì mới có cái ăn, lười biếng thì sẽ đói khổ",
-      "Làm việc nhiều sẽ bị đau tay"
+      "Khi ăn phải nhai thật kĩ để không bị đau bụng",
+      "Tay và miệng phải làm việc cùng lúc mới nhanh",
+      "Có chăm chỉ làm việc thì mới có cái ăn",
+      "Làm việc bằng tay quá nhiều thì sẽ bị đau tay"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Hiểu nghĩa câu tục ngữ.\nDấu hiệu nhận biết: \"Tay làm\" là chịu làm việc; \"tay quai\" là khoanh tay không làm; \"miệng trễ\" là không có gì để ăn.\nCách nghĩ: Người chịu làm và người không chịu làm sẽ có cuộc sống khác nhau thế nào?\nTự kiểm tra: Câu tục ngữ không dạy cách nhai khi ăn – loại ý đó."
@@ -1135,10 +1135,10 @@
      "id": "t3-q18",
      "q": "Nhà bác học Ê-đi-xơn làm hàng nghìn thí nghiệm thất bại mới chế tạo được bóng đèn điện. Điều đó cho thấy:",
      "options": [
-      "Ê-đi-xơn là người không thông minh",
-      "làm thí nghiệm nhiều lần là lãng phí",
+      "Ê-đi-xơn không thông minh nên mới thất bại nhiều lần như vậy",
+      "làm đi làm lại một thí nghiệm nhiều lần là lãng phí thời gian",
       "kiên trì là một yếu tố quan trọng dẫn tới thành công",
-      "thành công chỉ đến do may mắn"
+      "thành công của các nhà bác học chủ yếu là do gặp may mắn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Câu chuyện của Ê-đi-xơn dạy chúng ta điều gì?\nDấu hiệu nhận biết: Chú ý: \"hàng nghìn thí nghiệm thất bại\" nhưng cuối cùng vẫn thành công.\nCách nghĩ: Nếu Ê-đi-xơn bỏ cuộc sau vài lần thất bại thì sao? Điều gì đã giúp ông thành công?\nTự kiểm tra: Thất bại nhiều lần không có nghĩa là không thông minh – loại ý đó."
@@ -1159,10 +1159,10 @@
      "id": "t3-q20",
      "q": "Câu \"Siêng làm thì có, siêng học thì hay\" khuyên điều gì?",
      "options": [
-      "Chăm chỉ làm việc sẽ có của cải, chăm chỉ học tập sẽ giỏi giang",
-      "Chỉ cần chăm học, không cần chăm làm",
-      "Làm nhiều thì không còn thời gian học",
-      "Học hay thì không cần làm việc"
+      "Chăm làm thì có của cải, chăm học thì giỏi giang",
+      "Chăm học là đủ rồi, không cần phải chăm làm nữa",
+      "Làm việc nhiều thì sẽ không còn thời gian để học",
+      "Người đã học giỏi thì không cần phải làm việc gì"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Câu tục ngữ khuyên điều gì?\nDấu hiệu nhận biết: Câu có hai vế: một vế nói về \"làm\", một vế nói về \"học\".\nCách nghĩ: Mỗi vế cho biết siêng năng sẽ mang lại kết quả gì?\nTự kiểm tra: Thử nghĩ một bạn chỉ chăm học mà không bao giờ chịu làm việc: câu tục ngữ có khen bạn ấy đầy đủ không?"
@@ -1184,12 +1184,12 @@
      "q": "Biểu hiện nào thể hiện sự kiên trì?",
      "options": [
       "Tập đi xe đạp bị ngã một lần thì không tập nữa",
-      "Tập đi xe đạp bị ngã nhiều lần nhưng vẫn tiếp tục tập đến khi đi được",
-      "Nhờ bố chở đi học để khỏi phải tập xe",
-      "Mua xe đạp mới thật đẹp nhưng để trong nhà"
+      "Tập đi xe đạp bị ngã nhiều lần nhưng vẫn tập tiếp",
+      "Nhờ bố chở đi học hằng ngày để khỏi phải tập xe",
+      "Mua xe đạp mới thật đẹp nhưng để trong nhà cả năm"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tìm biểu hiện của sự kiên trì.\nDấu hiệu nhận biết: Kiên trì là quyết tâm làm đến cùng dù gặp khó khăn.\nCách nghĩ: Khó khăn khi tập xe đạp là gì? Người kiên trì phản ứng thế nào trước khó khăn đó?\nTự kiểm tra: Đọc lại việc đã chọn: người đó có đạt được mục tiêu cuối cùng không?"
+     "hint": "Đề hỏi gì? Tìm biểu hiện của sự kiên trì.\nDấu hiệu nhận biết: Kiên trì là quyết tâm làm đến cùng dù gặp khó khăn.\nCách nghĩ: Khó khăn khi tập xe đạp là gì? Người kiên trì phản ứng thế nào trước khó khăn đó?\nTự kiểm tra: Đọc lại việc đã chọn: gặp khó khăn rồi, người đó dừng lại hay vẫn cố gắng?"
     },
     {
      "id": "t3-q23",
@@ -1208,10 +1208,10 @@
      "id": "t3-q24",
      "q": "Câu \"Cần cù bù thông minh\" có nghĩa là:",
      "options": [
-      "người thông minh thì không cần cần cù",
-      "người cần cù thì không thông minh",
-      "chỉ người thông minh mới thành công",
-      "chăm chỉ, chịu khó có thể giúp bù đắp cho những hạn chế về năng khiếu"
+      "người thông minh sẵn thì không cần phải cần cù làm gì",
+      "người nào phải cần cù thì chắc chắn là người không thông minh",
+      "phải là người thông minh thì mới có thể thành công được",
+      "chăm chỉ có thể bù đắp cho những hạn chế về năng khiếu"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Giải thích nghĩa câu \"Cần cù bù thông minh\".\nDấu hiệu nhận biết: \"Bù\" là bổ sung vào phần còn thiếu.\nCách nghĩ: Nếu một bạn tiếp thu chậm hơn các bạn khác, bạn có thể làm gì để theo kịp?\nTự kiểm tra: Câu này động viên người chăm chỉ, không chê ai – loại ý mang nghĩa chê bai."
@@ -1220,10 +1220,10 @@
      "id": "t3-q25",
      "q": "Bạn Bình nói: \"Học giỏi là do thông minh bẩm sinh, chăm chỉ mấy cũng vô ích.\" Ý kiến của Bình:",
      "options": [
-      "đúng, vì thông minh mới là điều quan trọng nhất",
-      "đúng, vì người chăm chỉ thường không giỏi",
-      "chưa đúng, vì siêng năng, kiên trì giúp mỗi người tiến bộ và thành công",
-      "chưa đúng, vì chỉ cần may mắn là học giỏi"
+      "đúng, vì thông minh bẩm sinh là điều duy nhất giúp ta học giỏi",
+      "đúng, vì những người phải chăm chỉ thường là người học không giỏi",
+      "chưa đúng, vì siêng năng, kiên trì giúp mỗi người tiến bộ",
+      "chưa đúng, vì muốn học giỏi thì cần may mắn hơn là chăm chỉ"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Đánh giá ý kiến của Bình.\nDấu hiệu nhận biết: Nhớ lại các tấm gương trong bài: thầy Nguyễn Ngọc Ký, nhà bác học Ê-đi-xơn.\nCách nghĩ: Những người đó có sẵn mọi thứ hay đã phải bỏ ra rất nhiều công sức? Chăm chỉ có thật sự vô ích không?\nTự kiểm tra: Con phải xem cả lí do đi kèm – lí do cũng phải đúng với bài học."
@@ -1232,10 +1232,10 @@
      "id": "t3-q26",
      "q": "Để rèn luyện siêng năng, kiên trì, học sinh cần:",
      "options": [
-      "lập kế hoạch học tập và thực hiện đều đặn, không nản khi gặp khó",
-      "chỉ học những môn mình thích",
-      "học thật nhiều vào một ngày rồi nghỉ cả tuần",
-      "chờ có hứng thú mới bắt đầu học"
+      "lập kế hoạch học tập và thực hiện đều đặn",
+      "học những môn mình thích, bỏ qua những môn mình ngại",
+      "học thật nhiều trong một ngày rồi nghỉ cả tuần",
+      "chờ đến khi có hứng thú rồi mới bắt đầu học bài"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Học sinh rèn luyện siêng năng, kiên trì bằng cách nào?\nDấu hiệu nhận biết: Nhớ lại khái niệm siêng năng và kiên trì đã học.\nCách nghĩ: Cách nào giúp con học thường xuyên và vượt qua những lúc chán nản?\nTự kiểm tra: Chờ có hứng mới học thì sẽ không đều đặn – loại ý đó."
@@ -1256,10 +1256,10 @@
      "id": "t3-q28",
      "q": "Bạn Hùng làm bài tập về nhà rất nhanh nhưng thường sai vì làm ẩu cho xong. Hùng cần sửa:",
      "options": [
-      "thói nói dối",
-      "thói làm việc qua loa, đại khái",
-      "thói ích kỉ",
-      "thói khoe khoang"
+      "thói nói dối, gian lận",
+      "thói qua loa, đại khái",
+      "thói ích kỉ, nhỏ nhen",
+      "thói khoe khoang, tự cao"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Hùng có thói quen chưa tốt nào cần sửa?\nDấu hiệu nhận biết: Chú ý: \"làm ẩu cho xong\", \"thường sai\".\nCách nghĩ: Hùng làm nhanh nhưng sai nhiều – vấn đề nằm ở thái độ khi làm bài hay ở cách đối xử với người khác?\nTự kiểm tra: Đề không nói Hùng nói dối – loại ý đó."
@@ -1280,10 +1280,10 @@
      "id": "t3-q30",
      "q": "Ngọc gặp bài toán khó, loay hoay mãi chưa giải được. Cách làm nào thể hiện sự kiên trì đúng đắn?",
      "options": [
-      "Bỏ bài đó, coi như không biết làm",
-      "Xem lời giải trên mạng rồi chép lại",
-      "Cố ngồi làm đến 2 giờ sáng dù rất buồn ngủ",
-      "Đọc lại lí thuyết, thử nhiều cách; nếu vẫn chưa được thì hỏi thầy cô để hiểu"
+      "Bỏ hẳn bài đó, coi như không biết làm và chuyển sang việc khác",
+      "Xem lời giải trên mạng rồi chép lại vào vở cho đủ bài tập",
+      "Cố ngồi làm bằng được đến 2 giờ sáng dù đã rất buồn ngủ",
+      "Đọc lại lí thuyết, thử nhiều cách; chưa được thì hỏi thầy cô"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ngọc nên làm gì khi gặp bài khó để thể hiện kiên trì đúng cách?\nDấu hiệu nhận biết: Kiên trì đúng đắn là không bỏ cuộc và có cách làm hợp lí.\nCách nghĩ: Có những cách nào giúp Ngọc tự tìm ra lời giải và thực sự hiểu bài?\nTự kiểm tra: Chép lời giải thì Ngọc không tự hiểu được bài – loại ý đó."
@@ -1368,9 +1368,9 @@
      "q": "Sự thật là:",
      "options": [
       "những gì có thật trong cuộc sống và phản ánh đúng hiện thực cuộc sống",
-      "những điều mà nhiều người cùng tin là đúng",
-      "những điều do mình tưởng tượng ra",
-      "những điều được đăng nhiều lần trên mạng xã hội"
+      "những điều được nhiều người cùng tin và truyền tai nhau trong cuộc sống",
+      "những điều do mình tưởng tượng ra và mong muốn sẽ xảy ra trong cuộc sống",
+      "những điều được đăng đi đăng lại nhiều lần trên báo chí và mạng xã hội"
      ],
      "answer": 0,
      "recall": true,
@@ -1429,10 +1429,10 @@
      "id": "t4-q6",
      "q": "Câu \"Mất lòng trước, được lòng sau\" khuyên chúng ta điều gì?",
      "options": [
-      "Nên nói những lời dễ nghe để được lòng mọi người",
-      "Không nên góp ý cho ai để tránh mất lòng",
-      "Làm người khác buồn trước thì sau sẽ được thưởng",
-      "Nói thật có thể làm người khác buồn lúc đầu nhưng về sau họ sẽ hiểu và quý trọng mình"
+      "Nên nói những lời dễ nghe, tránh nói lỗi sai để được lòng mọi người",
+      "Không nên góp ý cho ai điều gì để tránh làm mất lòng người đó",
+      "Làm người khác buồn trước thì về sau sẽ được họ thưởng cho",
+      "Nói thật có thể làm người khác buồn nhưng về sau họ sẽ quý mình"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Hiểu ý nghĩa câu tục ngữ.\nDấu hiệu nhận biết: \"Mất lòng\" là làm người khác không vui; \"được lòng\" là được người khác quý mến.\nCách nghĩ: Khi bạn góp ý thật lòng chỉ ra lỗi sai của con, con thấy thế nào ngay lúc đó? Còn khi đã sửa được lỗi nhờ bạn, con nghĩ gì về bạn?\nTự kiểm tra: Câu tục ngữ không hứa hẹn phần thưởng – loại ý nói về được thưởng."
@@ -1441,10 +1441,10 @@
      "id": "t4-q7",
      "q": "Ý nghĩa của tôn trọng sự thật là:",
      "options": [
-      "giúp nâng cao phẩm giá bản thân và được mọi người tin yêu, kính trọng",
-      "giúp mình luôn được lợi trong mọi việc",
-      "giúp mình không bao giờ bị ai trách",
-      "giúp mình được mọi người sợ hãi"
+      "giúp nâng cao phẩm giá bản thân và được mọi người tin yêu",
+      "giúp mình được lợi nhiều hơn người khác trong mọi công việc",
+      "giúp mình không bao giờ bị trách hay phải chịu thiệt thòi",
+      "giúp mình có uy, khiến mọi người xung quanh phải sợ hãi"
      ],
      "answer": 0,
      "recall": true,
@@ -1466,10 +1466,10 @@
      "id": "t4-q9",
      "q": "Câu chuyện \"Cậu bé chăn cừu\" nhiều lần nói dối \"Sói đến!\" để trêu mọi người. Bài học rút ra là:",
      "options": [
-      "Chăn cừu là công việc nguy hiểm",
+      "Chăn cừu là công việc nguy hiểm đối với trẻ em",
       "Người nói dối sẽ đánh mất lòng tin của mọi người",
-      "Không nên chăn cừu ở gần rừng",
-      "Khi gặp sói nên chạy thật nhanh"
+      "Không nên chăn cừu ở gần rừng vì dễ gặp chó sói",
+      "Khi gặp sói phải chạy thật nhanh về phía có người"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Câu chuyện dạy ta điều gì về việc nói dối?\nDấu hiệu nhận biết: Cuối câu chuyện, khi sói đến thật, cậu bé kêu cứu nhưng không ai đến.\nCách nghĩ: Vì sao lần cuối mọi người không tin cậu bé nữa?\nTự kiểm tra: Bài học phải giải thích được vì sao cuối cùng không ai đến cứu cậu bé – đọc lại ý con chọn."
@@ -1490,10 +1490,10 @@
      "id": "t4-q11",
      "q": "Câu \"Một lần bất tín, vạn lần bất tin\" có nghĩa là:",
      "options": [
-      "Phải nói dối một vạn lần mới bị phát hiện",
-      "Không nên tin bất kì ai",
-      "Chỉ cần nói thật một lần là đủ",
-      "Chỉ một lần không giữ chữ tín, nói sai sự thật thì sẽ khó được người khác tin lại"
+      "Phải nói dối đến một vạn lần thì mới bị người khác phát hiện",
+      "Trong cuộc sống, tốt nhất là không nên tin bất kì ai cả",
+      "Người ta cần nói thật một lần là đủ để được tin mãi mãi",
+      "Một lần nói sai sự thật thì sẽ rất khó được tin lại"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Giải thích nghĩa câu tục ngữ.\nDấu hiệu nhận biết: \"Bất tín\" là không giữ lời, không đáng tin; \"bất tin\" là không tin.\nCách nghĩ: Khi một người đã từng lừa con, lần sau người đó nói gì con có tin ngay không?\nTự kiểm tra: Câu này không khuyên con nghi ngờ tất cả mọi người – đọc lại ý con chọn."
@@ -1502,10 +1502,10 @@
      "id": "t4-q12",
      "q": "Thấy bạn Hoà bị nghi oan lấy bút của Lan, trong khi em biết rõ Lan để quên bút ở nhà. Em nên:",
      "options": [
-      "Im lặng vì sợ mất lòng Lan",
-      "Cùng các bạn trách Hoà cho vui",
-      "Nói lại với cô và các bạn những điều mình biết để minh oan cho Hoà",
-      "Bảo Hoà mua bút khác trả Lan cho xong chuyện"
+      "Im lặng, coi như không biết gì vì sợ làm mất lòng Lan",
+      "Cùng các bạn trách Hoà vài câu cho vui rồi bỏ qua chuyện này",
+      "Nói với cô và các bạn điều mình biết để minh oan cho Hoà",
+      "Bảo Hoà mua một chiếc bút khác trả Lan cho xong chuyện"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Em nên làm gì khi biết bạn bị nghi oan?\nDấu hiệu nhận biết: Em là người biết rõ sự việc thật.\nCách nghĩ: Em đang biết điều gì mà người khác chưa biết? Nói ra điều đó sẽ giúp ai?\nTự kiểm tra: Bảo Hoà mua bút trả là thừa nhận một việc Hoà không làm."
@@ -1514,10 +1514,10 @@
      "id": "t4-q13",
      "q": "Câu \"Thật thà là cha quỷ quái\" có ý nghĩa gì?",
      "options": [
-      "Người thật thà thường bị quỷ quái bắt nạt",
-      "Người thật thà là người rất tinh quái",
-      "Quỷ quái thì mạnh hơn người thật thà",
-      "Sự thật thà, ngay thẳng có sức mạnh hơn mọi mưu mẹo gian dối"
+      "Người hiền lành thường bị kẻ quỷ quái bắt nạt, lừa gạt",
+      "Người thật thà thật ra cũng là người rất tinh quái",
+      "Kẻ quỷ quái, ranh ma bao giờ cũng mạnh hơn người thật thà",
+      "Sự ngay thẳng có sức mạnh hơn mọi mưu mẹo gian dối"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Hiểu nghĩa câu tục ngữ.\nDấu hiệu nhận biết: \"Cha\" ở đây chỉ cái lớn hơn, đứng trên; \"quỷ quái\" chỉ những kẻ xảo trá, ranh ma.\nCách nghĩ: Khi đặt thật thà lên trên quỷ quái, câu tục ngữ muốn nói cái nào thắng?\nTự kiểm tra: \"Cha\" ở đây không có nghĩa người thật thà cũng tinh quái – loại ý đó."
@@ -1526,10 +1526,10 @@
      "id": "t4-q14",
      "q": "Biểu hiện nào sau đây là a dua theo cái sai?",
      "options": [
-      "Bày tỏ ý kiến khác khi thấy bạn nói sai",
-      "Hỏi lại thầy cô khi chưa rõ điều nào đúng",
-      "Biết bạn nói sai nhưng thấy nhiều người đồng tình nên cũng nói theo",
-      "Kiểm tra thông tin trước khi tin"
+      "Mạnh dạn bày tỏ ý kiến khác khi thấy số đông bạn bè nói sai",
+      "Hỏi lại thầy cô khi cả nhóm chưa rõ điều nào đúng, điều nào sai",
+      "Biết bạn nói sai nhưng thấy nhiều người theo nên cũng nói theo",
+      "Kiểm tra thông tin từ nhiều nguồn trước khi tin và kể lại"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm biểu hiện \"a dua\".\nDấu hiệu nhận biết: \"A dua\" là hùa theo người khác mà không suy nghĩ đúng sai.\nCách nghĩ: Trong các ý, người nào biết điều sai nhưng vẫn làm theo đám đông?\nTự kiểm tra: Đọc lại ý con chọn: người đó có giữ được ý kiến đúng của mình không?"
@@ -1587,10 +1587,10 @@
      "id": "t4-q19",
      "q": "Hà rất thích hát nhưng hát còn sai nhịp. Hà hỏi em: \"Tớ hát thế nào?\". Cách trả lời nào vừa tôn trọng sự thật vừa tế nhị?",
      "options": [
-      "Nói to trước cả lớp rằng Hà hát dở nhất lớp",
-      "Khen Hà hát hay nhất lớp để Hà vui",
-      "Nhẹ nhàng nói riêng với Hà chỗ hát chưa đúng nhịp và động viên Hà tập thêm",
-      "Im lặng, không trả lời để khỏi mất lòng Hà"
+      "Nói thẳng trước cả lớp rằng Hà hát dở nhất lớp",
+      "Khen Hà hát hay nhất lớp để Hà vui và tự tin hơn",
+      "Nói riêng với Hà chỗ chưa đúng nhịp và động viên Hà",
+      "Im lặng rồi nói sang chuyện khác để khỏi mất lòng Hà"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Chọn cách trả lời vừa nói đúng sự thật, vừa không làm bạn tổn thương.\nDấu hiệu nhận biết: Hà hỏi thật lòng muốn biết, và Hà rất yêu thích việc hát.\nCách nghĩ: Với từng cách, con hỏi: lời nói có đúng với điều con nghe thấy không? Nói ở đâu, bằng giọng thế nào? Sau đó Hà có biết mình cần sửa gì không?\nTự kiểm tra: Khen \"hay nhất lớp\" trong khi Hà còn hát sai nhịp là nói không đúng sự thật – loại cách đó."
@@ -1611,10 +1611,10 @@
      "id": "t4-q21",
      "q": "Câu \"Nói gần nói xa chẳng qua nói thật\" khuyên chúng ta:",
      "options": [
-      "Nên nói chuyện với người ở gần",
-      "Nói chuyện phải thật to",
+      "Nên nói chuyện với người ở gần hơn người ở xa",
+      "Nói chuyện phải thật to để người ở xa nghe được",
       "Nói vòng vo thế nào cũng không bằng nói thật",
-      "Nên nói nhiều để người khác tin"
+      "Nên nói thật nhiều lời để người khác tin mình"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Hiểu ý nghĩa câu tục ngữ.\nDấu hiệu nhận biết: \"Nói gần nói xa\" là cách nói không đi thẳng vào vấn đề.\nCách nghĩ: So với việc nói thật thì cách nói ấy có hơn được không? Câu tục ngữ khuyên ta cuối cùng nên nói thế nào?\nTự kiểm tra: \"Gần\", \"xa\" ở đây không phải là khoảng cách giữa hai người – loại cách hiểu theo nghĩa đen đó."
@@ -1635,10 +1635,10 @@
      "id": "t4-q23",
      "q": "Khi bị bạn nói xấu sai sự thật, cách ứng xử phù hợp là:",
      "options": [
-      "Nói xấu lại bạn cho bằng",
-      "Đánh bạn để bạn chừa",
-      "Khóc và không đi học nữa",
-      "Bình tĩnh nói chuyện với bạn, giải thích rõ sự thật; nếu cần thì nhờ thầy cô giúp"
+      "Nói xấu lại bạn vài điều cho bằng rồi mới thôi",
+      "Đánh bạn một trận để bạn chừa thói nói xấu người khác",
+      "Khóc và xin bố mẹ cho nghỉ học để khỏi gặp bạn",
+      "Bình tĩnh nói chuyện, giải thích rõ sự thật với bạn"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Chọn cách ứng xử đúng khi bị nói xấu sai sự thật.\nDấu hiệu nhận biết: Mục tiêu là làm rõ sự thật về mình.\nCách nghĩ: Cách nào giúp mọi người hiểu đúng về con mà không gây thêm chuyện?\nTự kiểm tra: Đánh nhau là bạo lực, không làm rõ được sự thật – loại ý đó."
@@ -1647,9 +1647,9 @@
      "id": "t4-q24",
      "q": "Trái với tôn trọng sự thật là:",
      "options": [
-      "trung thực, thẳng thắn",
-      "nói dối, bịa đặt, che giấu, đổ lỗi cho người khác",
-      "dũng cảm nhận lỗi",
+      "trung thực, thẳng thắn với mọi người",
+      "nói dối, bịa đặt, đổ lỗi cho người khác",
+      "dũng cảm nhận lỗi khi mình làm sai",
       "bảo vệ người nói đúng sự thật"
      ],
      "answer": 1,
@@ -1671,10 +1671,10 @@
      "id": "t4-q26",
      "q": "Hành vi nào sau đây thể hiện sự phản đối việc làm sai lệch sự thật?",
      "options": [
-      "Bấm thích và chia sẻ bài đăng vì thấy vui",
-      "Bình luận thêm chuyện bịa vào bài đăng",
-      "Đọc bài đăng rồi kể lại cho người khác nghe",
-      "Không chia sẻ và nhắc bạn gỡ bài đăng bịa đặt về một bạn cùng lớp"
+      "Bấm thích và chia sẻ bài đăng bịa đặt vì thấy vui",
+      "Bình luận thêm vài chuyện bịa vào bài đăng của bạn",
+      "Đọc bài đăng bịa đặt rồi kể lại cho người khác nghe",
+      "Nhắc bạn gỡ bài đăng bịa đặt về một bạn cùng lớp"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm hành vi phản đối việc làm sai lệch sự thật.\nDấu hiệu nhận biết: Tin sai sự thật về một người có thể làm người đó bị tổn thương.\nCách nghĩ: Hành vi nào giúp tin bịa đặt KHÔNG lan rộng thêm?\nTự kiểm tra: Đọc lại hành vi con chọn: tin bịa đặt có tiếp tục được lan truyền không?"
@@ -1683,9 +1683,9 @@
      "id": "t4-q27",
      "q": "Bạn Phong nói: \"Nói dối một chút cũng không sao, miễn là không ai phát hiện.\" Ý kiến của Phong:",
      "options": [
-      "sai, vì nói dối dù nhỏ cũng làm mất lòng tin và hạ thấp phẩm giá bản thân",
+      "sai, vì nói dối dù nhỏ cũng làm mất lòng tin",
       "đúng, vì không ai biết thì không ảnh hưởng gì",
-      "đúng, vì ai cũng có lúc nói dối",
+      "đúng, vì trên đời ai cũng có lúc nói dối",
       "sai, vì nói dối thì chắc chắn bị phạt ngay"
      ],
      "answer": 0,
@@ -1707,10 +1707,10 @@
      "id": "t4-q29",
      "q": "Câu \"Ăn ngay nói thật, mọi tật mọi lành\" có nghĩa là:",
      "options": [
-      "Ăn uống đúng giờ thì không bị bệnh",
-      "Nói thật thì sẽ bị mọi người ghét",
-      "Phải ăn nhanh và nói nhanh",
-      "Sống ngay thẳng, thật thà thì mọi việc sẽ tốt đẹp, bình an"
+      "Ăn uống đúng giờ giấc thì sẽ không bị bệnh tật",
+      "Nói thật quá nhiều thì sẽ bị mọi người ghét bỏ",
+      "Phải ăn thật nhanh và nói thật nhanh thì mới khoẻ",
+      "Sống ngay thẳng thì mọi việc sẽ tốt đẹp, bình an"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Hiểu nghĩa câu tục ngữ.\nDấu hiệu nhận biết: \"Ăn ngay nói thật\" chỉ cách sống của con người; \"tật\" là điều không hay, \"lành\" là điều tốt.\nCách nghĩ: Câu này cho biết người sống thật thà sẽ gặp điều tốt hay điều xấu?\nTự kiểm tra: Câu tục ngữ khen người ngay thẳng – loại ý nói người nói thật bị ghét."
@@ -1720,9 +1720,9 @@
      "q": "Nhóm em làm thí nghiệm đo nhiệt độ nhưng kết quả không giống sách. Bạn trưởng nhóm muốn sửa số liệu cho \"đẹp\" để được điểm cao. Em nên:",
      "options": [
       "Đồng ý sửa số liệu vì cả nhóm đều muốn điểm cao",
-      "Đề nghị ghi đúng số liệu đo được và cùng tìm hiểu nguyên nhân sai khác",
-      "Không nói gì, để trưởng nhóm tự quyết",
-      "Bỏ hẳn phần số liệu ra khỏi báo cáo"
+      "Đề nghị ghi đúng số liệu rồi cùng tìm nguyên nhân",
+      "Không nói gì, để bạn trưởng nhóm tự quyết định",
+      "Bỏ hẳn phần số liệu đo được ra khỏi bản báo cáo"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Em nên làm gì khi nhóm muốn sửa số liệu thí nghiệm?\nDấu hiệu nhận biết: Số liệu thí nghiệm phải phản ánh đúng những gì nhóm đã thật sự quan sát.\nCách nghĩ: Nếu sửa số liệu, thầy cô có biết nhóm đã làm thí nghiệm thế nào không? Cách nào vừa trung thực, vừa giúp nhóm học được điều mới?\nTự kiểm tra: Đọc lại cách con chọn: báo cáo của nhóm có còn đúng với những gì đã xảy ra không?"
@@ -1806,10 +1806,10 @@
      "id": "t5-q1",
      "q": "Tự lập là:",
      "options": [
-      "làm mọi việc theo ý mình, không cần nghe ý kiến ai",
-      "sống một mình, không giao tiếp với ai",
+      "tự làm mọi việc theo ý thích của mình, không cần nghe ý kiến của ông bà, bố mẹ",
+      "tự sống một mình, không giao tiếp, không kết bạn và không hợp tác với bất kì ai",
       "tự làm lấy, tự giải quyết công việc, tự lo liệu, tạo dựng cho cuộc sống của mình",
-      "nhờ người khác làm giúp những việc khó"
+      "tự chọn những việc dễ để làm, còn những việc khó thì nhờ người khác làm giúp"
      ],
      "answer": 2,
      "recall": true,
@@ -1819,10 +1819,10 @@
      "id": "t5-q2",
      "q": "Trái với tự lập là:",
      "options": [
-      "tự tin, bản lĩnh",
-      "chủ động, tự giác",
+      "tự tin, bản lĩnh trước đám đông",
+      "chủ động, tự giác trong công việc",
       "dám đương đầu với khó khăn",
-      "ỷ lại, dựa dẫm, phụ thuộc vào người khác"
+      "ỷ lại, dựa dẫm vào người khác"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm biểu hiện NGƯỢC với tự lập.\nDấu hiệu nhận biết: \"Trái với\" – con tìm thái độ đối lập.\nCách nghĩ: Người không tự lập thường làm gì khi có việc cần làm?\nTự kiểm tra: Thử đặt nhóm từ đã chọn vào câu \"Lớn rồi mà bạn ấy vẫn còn …\" – có hợp nghĩa không?"
@@ -1831,10 +1831,10 @@
      "id": "t5-q3",
      "q": "Biểu hiện nào sau đây thể hiện tính tự lập?",
      "options": [
-      "Tự chuẩn bị sách vở, đồ dùng học tập trước khi đến lớp",
-      "Nhờ mẹ soạn cặp sách mỗi tối",
-      "Chờ bạn nhắc mới làm bài tập",
-      "Gọi anh trai làm hộ bài khó"
+      "Tự chuẩn bị sách vở trước khi đến lớp",
+      "Nhờ mẹ soạn cặp sách giúp vào mỗi buổi tối",
+      "Chờ bạn nhắc rồi mới làm bài tập về nhà",
+      "Gọi anh trai làm hộ những bài tập khó"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tìm biểu hiện của tính tự lập.\nDấu hiệu nhận biết: Tự lập là tự làm lấy việc của mình.\nCách nghĩ: Với mỗi việc, con hỏi: việc của mình do chính mình làm hay do người khác làm?\nTự kiểm tra: Đọc lại việc con chọn và tự hỏi: nếu hôm nay không có ai ở bên, người đó vẫn tự làm được việc ấy không?"
@@ -1855,10 +1855,10 @@
      "id": "t5-q5",
      "q": "Câu \"Há miệng chờ sung\" phê phán điều gì?",
      "options": [
-      "Thói ăn uống không đúng giờ",
-      "Thói lười biếng, ỷ lại, chỉ trông chờ vào người khác hoặc may mắn",
-      "Thói nói dối",
-      "Thói khoe khoang"
+      "Thói ăn uống không đúng giờ, đúng bữa",
+      "Thói lười biếng, trông chờ vào may mắn",
+      "Thói nói dối để người khác tin mình",
+      "Thói khoe khoang những gì mình có"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Câu \"Há miệng chờ sung\" chê thói xấu nào?\nDấu hiệu nhận biết: Hình ảnh: nằm há miệng chờ quả sung tự rụng vào miệng.\nCách nghĩ: Người đó có tự làm gì để có cái ăn không? Đó là thói xấu trái với đức tính nào trong bài?\nTự kiểm tra: Câu này không nói về giờ giấc ăn uống – hãy nghĩ theo nghĩa bóng."
@@ -1867,10 +1867,10 @@
      "id": "t5-q6",
      "q": "Ý nghĩa của tính tự lập là:",
      "options": [
-      "giúp con người tự tin, vượt qua khó khăn và thành công trong cuộc sống",
-      "giúp con người không bao giờ cần đến ai",
-      "giúp con người sống tách biệt với mọi người",
-      "giúp con người được người khác làm hộ mọi việc"
+      "giúp con người tự tin, vượt qua khó khăn trong cuộc sống",
+      "giúp con người không bao giờ cần đến sự giúp đỡ của ai",
+      "giúp con người sống tách biệt, không bị ai làm phiền",
+      "giúp con người được người khác làm hộ mọi việc trong nhà"
      ],
      "answer": 0,
      "recall": true,
@@ -1917,10 +1917,10 @@
      "id": "t5-q10",
      "q": "Gặp bài toán khó, cách làm nào thể hiện tính tự lập đúng đắn?",
      "options": [
-      "Chép ngay lời giải của bạn",
-      "Bỏ qua, chờ cô chữa bài trên lớp",
-      "Tự đọc lại lí thuyết, thử nhiều cách; vẫn chưa làm được thì hỏi thầy cô hướng dẫn",
-      "Nhờ bố mẹ làm hộ để kịp nộp bài"
+      "Chép ngay lời giải của bạn học giỏi để kịp nộp bài",
+      "Bỏ qua bài đó, chờ cô chữa trên lớp rồi chép vào vở",
+      "Tự thử nhiều cách, chưa được thì hỏi thầy cô hướng dẫn",
+      "Nhờ bố mẹ làm hộ để có bài đúng và được điểm cao"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Gặp bài khó, làm thế nào là tự lập đúng cách?\nDấu hiệu nhận biết: Đề hỏi tự lập \"đúng đắn\" – nhớ lại phần lưu ý trong bài: người tự lập có được hỏi người khác không, và hỏi vào lúc nào?\nCách nghĩ: Cách nào giúp con tự hiểu bài, không phụ thuộc vào bài làm của người khác?\nTự kiểm tra: Nhờ người làm hộ là dựa dẫm – loại ý đó."
@@ -1929,10 +1929,10 @@
      "id": "t5-q11",
      "q": "Biểu hiện nào sau đây KHÔNG thể hiện tính tự lập?",
      "options": [
-      "Tự giặt quần áo của mình",
-      "Lúc nào cũng chờ bạn nhắc mới biết hôm nay có bài tập gì",
-      "Tự lập thời gian biểu học tập",
-      "Tự dọn dẹp góc học tập"
+      "Tự giặt quần áo của mình vào ngày nghỉ cuối tuần",
+      "Ngày nào cũng chờ bạn nhắc mới biết có bài tập gì",
+      "Tự lập thời gian biểu học tập cho cả tuần của mình",
+      "Tự dọn dẹp góc học tập gọn gàng sau khi học xong"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tìm biểu hiện không phải tự lập.\nDấu hiệu nhận biết: Chú ý chữ \"KHÔNG\" trong đề.\nCách nghĩ: Với mỗi việc, con hỏi: người này tự chủ động hay phải trông chờ người khác?\nTự kiểm tra: Đọc lại việc con chọn: người đó có tự lo được việc của mình không?"
@@ -1941,10 +1941,10 @@
      "id": "t5-q12",
      "q": "Bạn Tâm nói: \"Tự lập là không cần nhờ ai giúp đỡ bất cứ việc gì.\" Ý kiến này:",
      "options": [
-      "chưa đúng, vì khi gặp việc quá sức, người tự lập vẫn có thể hỏi ý kiến, nhờ hướng dẫn",
-      "đúng, vì nhờ người khác là ỷ lại",
-      "đúng, vì người tự lập phải làm mọi việc một mình",
-      "chưa đúng, vì tự lập là nhờ người khác làm hộ"
+      "chưa đúng, vì khi gặp việc quá sức vẫn có thể nhờ hướng dẫn",
+      "đúng, vì hễ nhờ người khác giúp một việc là đã ỷ lại rồi",
+      "đúng, vì người tự lập phải làm mọi việc một mình, dù quá sức",
+      "chưa đúng, vì tự lập là biết nhờ người khác làm hộ việc của mình"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Đánh giá ý kiến của Tâm về tự lập.\nDấu hiệu nhận biết: Nhớ phần lưu ý trong bài: tự lập khác với cô lập bản thân.\nCách nghĩ: Một bạn tự lập gặp bài quá khó so với sức mình, sau khi đã cố gắng hết sức, bạn ấy nên làm gì?\nTự kiểm tra: Con phải xem cả lí do đi kèm – lí do cũng phải đúng với bài học."
@@ -1977,9 +1977,9 @@
      "id": "t5-q15",
      "q": "Biểu hiện nào sau đây là tự ý, KHÔNG phải tự lập?",
      "options": [
-      "Tự học bài và làm bài tập",
-      "Tự sắp xếp góc học tập",
-      "Bỏ buổi học thêm để đi chơi mà không hỏi ý kiến bố mẹ",
+      "Tự học bài và làm bài tập trước giờ đi ngủ",
+      "Tự sắp xếp góc học tập của mình cho gọn",
+      "Bỏ học thêm đi chơi mà không hỏi bố mẹ",
       "Tự chuẩn bị đồ dùng cho buổi dã ngoại"
      ],
      "answer": 2,
@@ -1989,10 +1989,10 @@
      "id": "t5-q16",
      "q": "Ở lứa tuổi học sinh lớp 6, việc làm nào phù hợp để rèn tính tự lập?",
      "options": [
-      "Tự đi làm thuê kiếm tiền trang trải học phí",
-      "Tự đi du lịch xa một mình",
-      "Tự quyết định mọi việc trong gia đình",
-      "Tự dậy đúng giờ, tự vệ sinh cá nhân và tự chuẩn bị đồ dùng học tập"
+      "Tự đi làm thuê kiếm tiền để trang trải học phí",
+      "Tự đi du lịch xa một mình mà không cần người lớn",
+      "Tự quyết định mọi việc lớn nhỏ trong gia đình",
+      "Tự dậy đúng giờ và tự chuẩn bị đồ dùng học tập"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Học sinh lớp 6 rèn tính tự lập bằng việc gì là phù hợp?\nDấu hiệu nhận biết: Chú ý cụm \"ở lứa tuổi học sinh lớp 6\" và chữ \"phù hợp\".\nCách nghĩ: Những việc nào hằng ngày con có thể tự làm mà không nguy hiểm, không quá sức?\nTự kiểm tra: Đi xa một mình ở tuổi lớp 6 là không an toàn – loại ý đó."
@@ -2013,10 +2013,10 @@
      "id": "t5-q18",
      "q": "Câu \"Có làm thì mới có ăn / Không dưng ai dễ đem phần đến cho\" khuyên chúng ta:",
      "options": [
-      "phải tự lao động thì mới có cuộc sống đầy đủ, không nên trông chờ người khác",
-      "nên chờ người khác mang đồ ăn đến cho mình",
-      "ăn uống phải đúng giờ giấc",
-      "nên chia sẻ phần ăn của mình cho người khác"
+      "phải tự lao động, không nên trông chờ người khác",
+      "nên chờ người khác mang đồ ăn đến tận nhà cho mình",
+      "phải ăn uống đúng giờ giấc để giữ gìn sức khoẻ",
+      "nên chia sẻ phần ăn của mình cho những người khác"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hiểu lời khuyên của câu ca dao.\nDấu hiệu nhận biết: Câu thứ hai: \"Không dưng\" – tự nhiên không có lí do; \"ai dễ\" – có ai dễ dàng.\nCách nghĩ: Câu ca dao nói: có ai tự nhiên mang phần đến cho mình không? Vậy muốn có cái ăn thì phải làm gì?\nTự kiểm tra: Câu ca dao không nói về việc chia sẻ – đọc lại ý con chọn."
@@ -2025,10 +2025,10 @@
      "id": "t5-q19",
      "q": "Để rèn luyện tính tự lập, học sinh cần:",
      "options": [
-      "chờ lớn lên mới cần tự lập",
-      "không bao giờ hỏi ý kiến bố mẹ, thầy cô",
-      "chỉ tự làm những việc mình thích",
-      "tự giác thực hiện nhiệm vụ của mình trong học tập và sinh hoạt hằng ngày"
+      "chờ đến khi lớn lên, đi làm rồi mới tập tự lập",
+      "tự quyết mọi việc, không hỏi ý kiến bố mẹ, thầy cô",
+      "tự làm những việc mình thích, bỏ qua việc mình ngại",
+      "tự giác thực hiện nhiệm vụ của mình hằng ngày"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Học sinh rèn tính tự lập bằng cách nào?\nDấu hiệu nhận biết: Rèn luyện là làm thường xuyên, bắt đầu từ việc của mình.\nCách nghĩ: Tự lập là tự làm lấy việc của mình. Ở tuổi con, \"việc của mình\" là những việc gì, và nên làm chúng khi nào?\nTự kiểm tra: Không hỏi ý kiến ai bao giờ là tự ý, không phải tự lập – loại ý đó."
@@ -2049,10 +2049,10 @@
      "id": "t5-q21",
      "q": "Bạn Tuấn nhờ em làm hộ bài tập về nhà vì \"bận chơi bóng\". Em nên:",
      "options": [
-      "Làm hộ vì Tuấn là bạn thân",
-      "Từ chối và khuyên Tuấn sắp xếp thời gian để tự làm bài",
-      "Làm hộ nếu Tuấn trả công",
-      "Đưa vở cho Tuấn chép"
+      "Làm hộ Tuấn lần này vì Tuấn là bạn thân của mình",
+      "Từ chối và khuyên Tuấn sắp xếp thời gian tự làm bài",
+      "Nhận làm hộ nếu Tuấn hứa trả công cho mình đầy đủ",
+      "Không làm hộ nhưng đưa vở của mình cho Tuấn chép"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Em nên làm gì khi bạn nhờ làm hộ bài tập?\nDấu hiệu nhận biết: Tuấn có thời gian chơi bóng nhưng lại nhờ người khác làm việc của mình.\nCách nghĩ: Nếu em làm hộ, Tuấn có học được gì không? Em có thể nói gì để Tuấn tự thay đổi?\nTự kiểm tra: Đọc lại cách con chọn: sau đó Tuấn có tự làm bài không?"
@@ -2073,10 +2073,10 @@
      "id": "t5-q23",
      "q": "Ý kiến nào sau đây là ĐÚNG về tự lập?",
      "options": [
-      "Tự lập cần được rèn luyện từ khi còn nhỏ, bắt đầu từ những việc đơn giản",
-      "Chỉ người lớn mới cần tự lập",
-      "Con nhà giàu thì không cần tự lập",
-      "Tự lập là không cần học hỏi ai"
+      "Tự lập cần được rèn luyện từ khi còn nhỏ",
+      "Người lớn đã đi làm rồi mới cần phải tự lập",
+      "Con nhà giàu có thì không cần rèn tính tự lập",
+      "Người tự lập thì không cần học hỏi thêm ai"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Chọn ý kiến đúng về tự lập.\nDấu hiệu nhận biết: Nhớ lại khái niệm và cách rèn luyện tính tự lập trong bài.\nCách nghĩ: Tự lập là đức tính cần cho những ai, và nên bắt đầu rèn từ lúc nào?\nTự kiểm tra: Người tự lập vẫn học hỏi người khác – loại ý nói không cần học hỏi."
@@ -2085,10 +2085,10 @@
      "id": "t5-q24",
      "q": "Khi được giao làm trưởng nhóm, Hà lo lắng vì chưa làm bao giờ. Hà nên làm gì?",
      "options": [
-      "Từ chối ngay vì sợ làm không tốt",
-      "Nhận nhưng để các bạn khác làm hết",
-      "Nhận nhiệm vụ, tìm hiểu cách làm và cố gắng hoàn thành, khi cần thì hỏi thầy cô",
-      "Nhờ mẹ đến lớp làm giúp"
+      "Từ chối ngay vì sợ mình làm không tốt sẽ bị các bạn chê",
+      "Nhận nhiệm vụ nhưng để các bạn khác trong nhóm làm hết",
+      "Nhận nhiệm vụ, tìm hiểu cách làm và cố gắng hoàn thành",
+      "Nhờ mẹ đến lớp nói với cô và làm giúp phần việc của mình"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Hà nên làm gì với nhiệm vụ mới?\nDấu hiệu nhận biết: Người tự lập dám đương đầu với thử thách.\nCách nghĩ: Lần đầu làm việc gì cũng lo lắng – cách nào giúp Hà vượt qua và trưởng thành hơn?\nTự kiểm tra: Nhận việc mà để người khác làm hết là dựa dẫm – loại ý đó."
@@ -2097,10 +2097,10 @@
      "id": "t5-q25",
      "q": "Người thiếu tính tự lập sẽ:",
      "options": [
-      "được mọi người tôn trọng, kính nể",
-      "luôn thành công trong cuộc sống",
-      "tự tin hơn mọi người",
-      "khó vượt qua khó khăn khi không có người khác bên cạnh giúp đỡ"
+      "được mọi người xung quanh tôn trọng, kính nể",
+      "dễ thành công hơn vì có nhiều người làm hộ",
+      "tự tin hơn mọi người khi gặp việc khó khăn",
+      "khó vượt qua khó khăn khi không có ai giúp đỡ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Thiếu tính tự lập gây ra hậu quả gì?\nDấu hiệu nhận biết: Người thiếu tự lập luôn dựa dẫm vào người khác.\nCách nghĩ: Nếu một ngày không còn ai làm hộ, người đó sẽ ra sao?\nTự kiểm tra: Đọc lại ý con chọn: đó là điều tốt hay hậu quả không tốt?"
@@ -2109,10 +2109,10 @@
      "id": "t5-q26",
      "q": "Bố mẹ Nam rất chiều Nam, làm hết mọi việc cho Nam. Nam đã học lớp 6 nhưng không biết tự làm việc gì. Theo em, Nam nên:",
      "options": [
-      "Tiếp tục để bố mẹ làm hộ vì bố mẹ thích vậy",
-      "Xin bố mẹ cho tự làm những việc vừa sức như gấp quần áo, rửa bát, soạn sách vở",
-      "Chờ đến khi học đại học mới tập tự làm",
-      "Nhờ người giúp việc làm thay bố mẹ"
+      "Tiếp tục để bố mẹ làm hộ vì bố mẹ thích như vậy",
+      "Xin bố mẹ cho tự làm những việc vừa sức mình",
+      "Chờ đến khi vào đại học rồi mới tập tự làm",
+      "Nhờ người giúp việc làm thay bố mẹ mọi việc"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nam nên làm gì để rèn tính tự lập?\nDấu hiệu nhận biết: Nam đã đủ lớn để tự làm nhiều việc của mình.\nCách nghĩ: Nam có thể bắt đầu bằng những việc nhỏ nào hằng ngày?\nTự kiểm tra: Chờ đến khi lớn mới tập là quá muộn – loại ý đó."
@@ -2133,10 +2133,10 @@
      "id": "t5-q28",
      "q": "Biểu hiện nào thể hiện tự lập trong học tập?",
      "options": [
-      "Tự lập kế hoạch ôn tập và thực hiện theo kế hoạch",
-      "Đợi cô giao bài cụ thể mới học",
-      "Chỉ học khi có gia sư kèm",
-      "Chép bài giải từ sách giải để nộp"
+      "Lên kế hoạch ôn tập và thực hiện theo kế hoạch",
+      "Đợi cô giao bài cụ thể rồi mới bắt đầu ngồi học",
+      "Học bài những hôm có gia sư đến kèm, còn lại thì nghỉ",
+      "Chép bài giải từ sách giải ra vở để nộp cho cô"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tìm biểu hiện tự lập trong học tập.\nDấu hiệu nhận biết: Tự lập trong học tập là tự giác, chủ động học.\nCách nghĩ: Ai là người đứng ra sắp xếp việc học trong mỗi ý?\nTự kiểm tra: Chép sách giải là không tự làm – loại ý đó."
@@ -2157,10 +2157,10 @@
      "id": "t5-q30",
      "q": "Vì sao học sinh cần rèn luyện tính tự lập?",
      "options": [
-      "Vì bố mẹ không còn muốn chăm sóc các em",
-      "Vì tự lập giúp các em không phải đi học",
-      "Vì tự lập giúp các em trưởng thành, tự tin và chuẩn bị cho cuộc sống sau này",
-      "Vì tự lập giúp các em không phải nghe lời ai"
+      "Vì bố mẹ không còn muốn chăm sóc các em nữa",
+      "Vì người biết tự lập thì không phải đi học nữa",
+      "Vì tự lập giúp các em trưởng thành và tự tin hơn",
+      "Vì tự lập giúp các em không phải nghe lời ai cả"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm lí do đúng vì sao học sinh cần tự lập.\nDấu hiệu nhận biết: Nhớ phần ý nghĩa của tự lập.\nCách nghĩ: Khi lớn lên, con sẽ phải tự lo cho cuộc sống của mình. Tự lập từ bây giờ giúp con điều gì?\nTự kiểm tra: Tự lập không có nghĩa là không nghe lời khuyên đúng – loại ý đó."
@@ -2248,10 +2248,10 @@
      "id": "t6-q2",
      "q": "Khi tự nhận thức bản thân, chúng ta cần nhìn nhận về những mặt nào của mình?",
      "options": [
-      "Khả năng, hiểu biết, tính cách, sở thích, điểm mạnh, điểm yếu",
-      "Chỉ ngoại hình và trang phục",
-      "Chỉ điểm mạnh để tự hào",
-      "Chỉ điểm yếu để biết sửa"
+      "Khả năng, tính cách, sở thích, điểm mạnh, điểm yếu",
+      "Ngoại hình, trang phục, kiểu tóc, đồ dùng đang có",
+      "Những điểm mạnh để tự hào, còn điểm yếu thì bỏ qua",
+      "Những điểm yếu để sửa, còn điểm mạnh thì không cần biết"
      ],
      "answer": 0,
      "recall": true,
@@ -2261,10 +2261,10 @@
      "id": "t6-q3",
      "q": "Bạn Nam học Toán kém nhưng luôn nghĩ mình giỏi nhất lớp, không chịu học thêm. Nam đang:",
      "options": [
-      "tự nhận thức đúng về bản thân",
-      "tự ti về bản thân",
+      "tự nhận thức đúng về khả năng của bản thân",
+      "tự ti, đánh giá bản thân quá thấp",
       "khiêm tốn, biết người biết ta",
-      "đánh giá bản thân quá cao, chưa tự nhận thức đúng"
+      "đánh giá bản thân quá cao so với thực tế"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nhận xét cách Nam đánh giá bản thân.\nDấu hiệu nhận biết: So sánh suy nghĩ của Nam với kết quả thật của Nam.\nCách nghĩ: Nam nghĩ mình thế nào? Thực tế Nam ra sao? Hai điều đó có khớp nhau không?\nTự kiểm tra: Tự ti là đánh giá mình thấp – có đúng với Nam không? Hãy đọc lại đề."
@@ -2273,10 +2273,10 @@
      "id": "t6-q4",
      "q": "Ý nghĩa của việc tự nhận thức bản thân là:",
      "options": [
-      "giúp ta luôn hơn người khác",
-      "giúp ta không cần nghe góp ý của ai",
-      "giúp ta phát huy điểm mạnh, khắc phục điểm yếu để ngày càng tiến bộ",
-      "giúp ta che giấu điểm yếu của mình"
+      "giúp ta hơn người khác trong tất cả mọi việc",
+      "giúp ta không cần nghe lời góp ý của ai nữa",
+      "giúp ta phát huy điểm mạnh, khắc phục điểm yếu",
+      "giúp ta che giấu điểm yếu để không ai biết"
      ],
      "answer": 2,
      "recall": true,
@@ -2310,10 +2310,10 @@
      "id": "t6-q7",
      "q": "Hà biết mình nhút nhát nên đăng kí tham gia câu lạc bộ thuyết trình. Việc làm của Hà thể hiện:",
      "options": [
-      "Hà muốn khoe khoang với các bạn",
-      "Hà tự nhận thức được điểm yếu và tìm cách khắc phục",
-      "Hà tự ti về bản thân",
-      "Hà làm theo ý thích nhất thời"
+      "Hà muốn khoe khoang tài thuyết trình với các bạn",
+      "Hà biết điểm yếu của mình và tìm cách khắc phục",
+      "Hà tự ti, cho rằng mình kém cỏi hơn các bạn",
+      "Hà làm theo ý thích nhất thời, chưa suy nghĩ kĩ"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Việc làm của Hà thể hiện điều gì?\nDấu hiệu nhận biết: Chú ý: \"biết mình nhút nhát\" và việc Hà chọn làm sau đó.\nCách nghĩ: Hà đã nhận ra điều gì về mình? Việc tham gia câu lạc bộ giúp Hà thay đổi điều đó thế nào?\nTự kiểm tra: Người tự ti thường né tránh, không dám thử – đọc lại việc Hà làm."
@@ -2322,10 +2322,10 @@
      "id": "t6-q8",
      "q": "Biểu hiện nào sau đây là tự ti?",
      "options": [
-      "Luôn nghĩ mình kém cỏi, không dám phát biểu dù biết câu trả lời",
+      "Hay nghĩ mình kém cỏi, không dám phát biểu",
       "Mạnh dạn nhận nhiệm vụ phù hợp với khả năng",
       "Biết mình còn yếu môn Toán nên học thêm",
-      "Vui vẻ khi được bạn góp ý"
+      "Vui vẻ lắng nghe khi được bạn bè góp ý"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tìm biểu hiện của sự tự ti.\nDấu hiệu nhận biết: Tự ti là đánh giá mình quá thấp so với khả năng thật.\nCách nghĩ: Trong các ý, người nào đang nhìn mình thấp hơn khả năng thật của mình?\nTự kiểm tra: Đọc lại ý con chọn: người đó đánh giá mình thấp hơn hay đúng với thực tế?"
@@ -2346,10 +2346,10 @@
      "id": "t6-q10",
      "q": "Được bạn góp ý là hay nói leo trong giờ học, Tú nên làm gì?",
      "options": [
-      "Giận bạn vì bạn dám chê mình",
-      "Cảm ơn bạn, xem lại mình và cố gắng giơ tay trước khi phát biểu",
-      "Bỏ ngoài tai vì cho rằng mình không sai",
-      "Chê lại bạn để bạn biết cảm giác"
+      "Giận bạn, không chơi với bạn nữa vì bạn dám chê mình",
+      "Cảm ơn bạn và tập giơ tay trước khi phát biểu",
+      "Bỏ ngoài tai vì cho rằng mình hăng hái, không có gì sai",
+      "Tìm lỗi của bạn để chê lại cho bạn biết cảm giác bị chê"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tú nên phản ứng thế nào trước lời góp ý?\nDấu hiệu nhận biết: Lắng nghe góp ý là một cách tự nhận thức bản thân.\nCách nghĩ: Lời góp ý có giúp Tú nhận ra điều mình chưa thấy không? Tú nên làm gì với điều đó?\nTự kiểm tra: Chê lại bạn chỉ gây mâu thuẫn – loại ý đó."
@@ -2382,10 +2382,10 @@
      "id": "t6-q13",
      "q": "Vì sao chúng ta cần lắng nghe nhận xét của người khác khi tự nhận thức bản thân?",
      "options": [
-      "Vì người khác luôn đúng hơn mình",
-      "Vì phải làm theo mọi lời người khác nói",
-      "Vì người khác có thể thấy những điều về ta mà ta chưa nhận ra",
-      "Vì như vậy mình không cần tự suy nghĩ"
+      "Vì người khác bao giờ cũng hiểu đúng về ta hơn chính ta",
+      "Vì ta phải sửa mình theo tất cả những lời người khác nói",
+      "Vì người khác có thể thấy những điều mà ta chưa nhận ra",
+      "Vì có người khác nhận xét thì ta không cần tự suy nghĩ nữa"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Giải thích vì sao cần nghe nhận xét của người khác.\nDấu hiệu nhận biết: Mỗi người tự nhìn mình có thể chưa đầy đủ.\nCách nghĩ: Khi tự nhìn mình, có điều gì con dễ bỏ sót không? Nghe người khác nhận xét giúp gì cho con?\nTự kiểm tra: Nghe góp ý không có nghĩa là bỏ việc tự suy nghĩ – loại ý đó."
@@ -2395,9 +2395,9 @@
      "q": "Lan biết mình vẽ đẹp nhưng hát chưa hay. Khi lớp chuẩn bị văn nghệ, Lan nên:",
      "options": [
       "Nhận phần trang trí sân khấu và vẫn tập hát cùng các bạn",
-      "Đòi hát đơn ca để chứng tỏ mình",
-      "Không tham gia gì vì hát không hay",
-      "Nhận hết mọi việc để được khen"
+      "Đòi hát đơn ca để chứng tỏ mình hát không thua kém ai",
+      "Xin cô cho không tham gia gì cả vì mình hát không hay",
+      "Nhận hết mọi việc của lớp về mình để được cô giáo khen"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lan nên tham gia văn nghệ thế nào cho phù hợp?\nDấu hiệu nhận biết: Lan đã biết điểm mạnh và điểm yếu của mình.\nCách nghĩ: Lan có thể phát huy điểm mạnh vào việc gì? Còn điểm yếu, Lan có nên tránh hẳn không?\nTự kiểm tra: Không tham gia gì là tự ti – loại ý đó."
@@ -2406,10 +2406,10 @@
      "id": "t6-q15",
      "q": "Nếu không tự nhận thức đúng về bản thân, con người dễ:",
      "options": [
-      "luôn thành công trong mọi việc",
-      "được mọi người tôn trọng",
-      "hiểu rõ điểm mạnh, điểm yếu của mình",
-      "tự cao hoặc tự ti, đặt mục tiêu không phù hợp với khả năng"
+      "thành công trong mọi việc mà không cần cố gắng",
+      "được mọi người xung quanh tôn trọng, tin tưởng",
+      "hiểu rõ điểm mạnh, điểm yếu của chính mình",
+      "tự cao hoặc tự ti, chọn mục tiêu không vừa sức"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Không tự nhận thức đúng gây ra hậu quả gì?\nDấu hiệu nhận biết: Chú ý chữ \"không\" trong đề: câu hỏi nói về lúc con người hiểu sai về chính mình.\nCách nghĩ: Nhớ lại hai thái cực đã học trong bài. Khi hiểu sai về mình, con có chọn được việc vừa sức với mình không?\nTự kiểm tra: Thử ghép ý con chọn vào câu \"Vì hiểu sai về mình, bạn ấy dễ …\" – nghe có hợp lí không?"
@@ -2418,10 +2418,10 @@
      "id": "t6-q16",
      "q": "Bạn Minh thấy mình thấp hơn các bạn nên lúc nào cũng buồn, không dám chơi với ai. Em sẽ khuyên Minh:",
      "options": [
-      "Nên tránh xa các bạn cao hơn mình",
-      "Mỗi người có điểm mạnh riêng, hãy tìm và phát huy điểm mạnh của mình",
-      "Nên ở nhà, không cần đi học",
-      "Phải bằng mọi cách cao hơn các bạn"
+      "Nên tránh xa các bạn cao hơn mình để không thấy buồn nữa",
+      "Mỗi người có điểm mạnh riêng, hãy tìm điểm mạnh của mình",
+      "Nên ở nhà một thời gian, khi nào cao lên thì đi học lại",
+      "Phải tìm mọi cách để cao hơn các bạn thì mới hết buồn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lời khuyên nào giúp Minh hết tự ti?\nDấu hiệu nhận biết: Minh đang chỉ nhìn vào một đặc điểm ngoại hình mà đánh giá thấp cả bản thân.\nCách nghĩ: Ngoài chiều cao, Minh còn có những điều gì khác? Điều gì giúp Minh tự tin hơn?\nTự kiểm tra: Tránh xa bạn bè chỉ làm Minh buồn thêm – loại ý đó."
@@ -2430,10 +2430,10 @@
      "id": "t6-q17",
      "q": "Một trong những cách tự nhận thức bản thân là:",
      "options": [
-      "chờ người khác đánh giá mình rồi mới làm",
-      "tự đặt câu hỏi về sở thích, khả năng, điểm mạnh, điểm yếu của mình",
-      "chỉ quan tâm đến ngoại hình",
-      "học thuộc lời khen của người khác"
+      "chờ người khác đánh giá mình xong rồi mới làm",
+      "tự đặt câu hỏi về điểm mạnh, điểm yếu của mình",
+      "ngắm mình trong gương và chú ý đến ngoại hình",
+      "học thuộc những lời khen của người khác về mình"
      ],
      "answer": 1,
      "recall": true,
@@ -2467,10 +2467,10 @@
      "id": "t6-q20",
      "q": "Bạn Quân thường xuyên không làm bài tập nhưng khi bị cô nhắc lại cho rằng \"bài quá khó\". Quân chưa:",
      "options": [
-      "có lòng yêu thương con người",
-      "tự hào về truyền thống gia đình",
-      "tự nhận thức đúng về những hạn chế của bản thân",
-      "biết tôn trọng người khác"
+      "có lòng yêu thương, giúp đỡ mọi người",
+      "tự hào về truyền thống của gia đình, dòng họ",
+      "tự nhận thức đúng về hạn chế của bản thân",
+      "biết tiết kiệm tiền bạc, đồ dùng của gia đình"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Quân còn thiếu điều gì?\nDấu hiệu nhận biết: Quân không nhìn vào lỗi của mình mà đổ cho bài khó.\nCách nghĩ: Nếu nhìn nhận đúng, Quân sẽ thấy nguyên nhân thật nằm ở đâu?\nTự kiểm tra: Đề không nói gì về gia đình của Quân – loại ý đó."
@@ -2491,10 +2491,10 @@
      "id": "t6-q22",
      "q": "Viết nhật kí hằng ngày giúp ích gì cho việc tự nhận thức bản thân?",
      "options": [
-      "Giúp mình viết chữ đẹp hơn",
-      "Giúp nhìn lại suy nghĩ, việc làm của mình để rút kinh nghiệm",
-      "Giúp mình nhớ chuyện của người khác",
-      "Giúp mình có nhiều thời gian chơi hơn"
+      "Giúp mình viết chữ đẹp hơn và ít sai chính tả hơn",
+      "Giúp nhìn lại suy nghĩ, việc làm của mình mỗi ngày",
+      "Giúp mình nhớ rõ những chuyện riêng của người khác",
+      "Giúp mình có thêm nhiều thời gian để vui chơi hơn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nhật kí giúp gì cho việc tự nhận thức?\nDấu hiệu nhận biết: Nhật kí là nơi ta ghi lại những việc mình đã làm, đã nghĩ.\nCách nghĩ: Khi đọc lại nhật kí, con nhìn thấy điều gì về chính mình?\nTự kiểm tra: Câu hỏi đang hỏi về tự nhận thức, không hỏi về viết chữ – loại ý đó."
@@ -2503,10 +2503,10 @@
      "id": "t6-q23",
      "q": "Em được cô khen bài văn hay nhưng bị chê chữ viết cẩu thả. Em nên:",
      "options": [
-      "Chỉ vui vì được khen, không để ý lời chê",
-      "Buồn và nghĩ mình học kém",
-      "Tiếp tục phát huy cách viết văn và luyện chữ cho cẩn thận hơn",
-      "Nghĩ rằng chữ viết không quan trọng"
+      "Vui vì được khen và không để ý đến lời chê của cô",
+      "Buồn vì bị chê và nghĩ rằng mình học kém môn Văn",
+      "Phát huy cách viết văn và luyện chữ cho cẩn thận",
+      "Giữ nguyên chữ viết vì nghĩ rằng chữ không quan trọng"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Em nên làm gì sau khi nghe cả lời khen và lời chê?\nDấu hiệu nhận biết: Lời khen cho biết điểm mạnh, lời chê cho biết điểm yếu.\nCách nghĩ: Với điểm mạnh, con nên làm gì? Với điểm yếu, con nên làm gì?\nTự kiểm tra: Buồn và nghĩ mình kém là tự ti, bỏ qua cả điểm mạnh – loại ý đó."
@@ -2515,10 +2515,10 @@
      "id": "t6-q24",
      "q": "Tham gia các hoạt động tập thể giúp ích gì cho việc tự nhận thức bản thân?",
      "options": [
-      "Giúp khám phá những khả năng mới của bản thân",
-      "Giúp mình được nghỉ học",
-      "Giúp mình không phải làm bài tập",
-      "Giúp mình hơn các bạn khác"
+      "Giúp khám phá những khả năng mới của mình",
+      "Giúp mình được nghỉ học nhiều buổi hơn",
+      "Giúp mình không phải làm bài tập về nhà",
+      "Giúp mình thắng và hơn hẳn các bạn khác"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hoạt động tập thể giúp gì cho việc tự nhận thức?\nDấu hiệu nhận biết: Khi làm nhiều việc khác nhau, ta có dịp thử sức mình.\nCách nghĩ: Có khi nào con tham gia một hoạt động rồi bất ngờ thấy mình làm được điều trước đây chưa từng làm không?\nTự kiểm tra: Hoạt động tập thể không nhằm hơn thua với bạn – loại ý đó."
@@ -2527,10 +2527,10 @@
      "id": "t6-q25",
      "q": "Câu \"Biết người biết ta, trăm trận trăm thắng\" cho thấy:",
      "options": [
-      "Hiểu rõ bản thân và người khác giúp ta dễ thành công",
-      "Phải đánh nhau mới thắng được",
-      "Chỉ cần biết người khác là đủ",
-      "Phải thắng tất cả mọi người"
+      "Hiểu rõ mình và hiểu người khác giúp ta dễ thành công",
+      "Phải dùng sức mạnh đánh nhau thì mới thắng được người khác",
+      "Cần hiểu rõ người khác, còn hiểu bản thân thì không quan trọng",
+      "Phải tìm cách thắng tất cả mọi người trong mọi cuộc thi"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hiểu ý nghĩa câu nói.\nDấu hiệu nhận biết: Câu có hai vế: \"biết người\" và \"biết ta\".\nCách nghĩ: Muốn làm tốt một việc, con cần hiểu những ai? Chỉ hiểu một bên có đủ không?\nTự kiểm tra: Câu này dùng hình ảnh trận đánh để nói về cách làm việc thành công – không khuyên đánh nhau."
@@ -2539,10 +2539,10 @@
      "id": "t6-q26",
      "q": "Bạn Hoa hát hay nhưng lúc nào cũng khoe và chê các bạn hát dở. Lời khuyên nào phù hợp với Hoa?",
      "options": [
-      "Tiếp tục khoe để mọi người biết mình giỏi",
-      "Thôi không hát nữa cho các bạn khỏi buồn",
-      "Biết khiêm tốn, tôn trọng các bạn, vì ai cũng có điểm mạnh riêng",
-      "Chỉ chơi với những bạn hát hay"
+      "Cứ tiếp tục khoe để mọi người trong lớp biết mình hát giỏi",
+      "Thôi không hát nữa để các bạn hát chưa hay khỏi thấy buồn",
+      "Nên khiêm tốn, tôn trọng bạn, vì ai cũng có điểm mạnh riêng",
+      "Nên chơi với những bạn hát hay, tránh xa những bạn hát dở"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Hoa cần thay đổi điều gì?\nDấu hiệu nhận biết: Hoa có điểm mạnh nhưng đang có biểu hiện tự cao.\nCách nghĩ: Hoa nên giữ điểm mạnh của mình và sửa thái độ nào với các bạn?\nTự kiểm tra: Bỏ hát là bỏ luôn điểm mạnh của mình – loại ý đó."
@@ -2563,10 +2563,10 @@
      "id": "t6-q28",
      "q": "Để rèn luyện khả năng tự nhận thức bản thân, học sinh cần:",
      "options": [
-      "chỉ nghe lời khen, bỏ qua lời chê",
-      "so bì, ganh tị với bạn bè",
-      "tránh mọi lời nhận xét về mình",
-      "thường xuyên tự nhìn nhận mình và bình tĩnh tiếp nhận góp ý để sửa đổi"
+      "ghi nhớ những lời khen, còn lời chê thì bỏ qua",
+      "so bì, ganh tị với những bạn học giỏi hơn mình",
+      "tránh mọi lời nhận xét của người khác về mình",
+      "thường xuyên nhìn lại mình và lắng nghe góp ý"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Học sinh rèn luyện tự nhận thức bằng cách nào?\nDấu hiệu nhận biết: Rèn luyện là làm thường xuyên, trung thực với chính mình.\nCách nghĩ: Lời chê có giúp con nhận ra điểm cần sửa không? Con nên đón nhận nó ra sao?\nTự kiểm tra: So bì, ganh tị không giúp hiểu mình hơn – loại ý đó."

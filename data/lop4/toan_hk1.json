@@ -1079,7 +1079,7 @@
     },
     {
      "id": "t2-q27",
-     "q": "Cũng với ba giỏ quả ở câu trên (12 quả sầu riêng, bưởi gấp đôi sầu riêng, xoài nhiều hơn bưởi 13 quả), cả ba giỏ có bao nhiêu quả?",
+     "q": "Có ba giỏ quả: 12 quả sầu riêng, số quả bưởi gấp đôi số quả sầu riêng, số quả xoài nhiều hơn số quả bưởi 13 quả. Hỏi cả ba giỏ có bao nhiêu quả?",
      "figure": {
       "type": "bar",
       "rows": [
@@ -1278,10 +1278,10 @@
      "id": "t3-q5",
      "q": "Góc tù là góc:",
      "options": [
-      "bé hơn góc vuông",
-      "bằng góc bẹt",
+      "bé hơn góc vuông và lớn hơn góc nhọn",
+      "bằng hai góc vuông ghép lại với nhau",
       "lớn hơn góc vuông và bé hơn góc bẹt",
-      "lớn hơn góc bẹt"
+      "lớn hơn góc bẹt và lớn hơn góc vuông"
      ],
      "answer": 2,
      "recall": true,
@@ -1541,7 +1541,7 @@
     },
     {
      "id": "t3-q24",
-     "q": "Cũng tứ giác ABCD ở câu trên (90°, 60°, 90°, 120°), tứ giác có mấy góc vuông?",
+     "q": "Tứ giác ABCD có bốn góc lần lượt là 90°, 60°, 90°, 120°. Tứ giác đó có mấy góc vuông?",
      "options": [
       "1 góc",
       "3 góc",
@@ -3470,10 +3470,10 @@
      "id": "t7-q8",
      "q": "Không có ê ke, làm thế nào để vẽ một đường thẳng vuông góc với đường thẳng AB trên tờ giấy?",
      "options": [
-      "Kẻ một đường thẳng bất kì cắt AB",
-      "Kẻ theo mép thước một đường không cắt AB",
-      "Dùng thước dây đo độ dài AB",
-      "Gấp tờ giấy sao cho đường thẳng AB trùng khít lên chính nó, rồi kẻ theo nếp gấp"
+      "Đặt thước nghiêng tuỳ ý rồi kẻ một đường thẳng cắt AB",
+      "Đặt thước dọc theo AB rồi kẻ theo mép thước một đường không cắt AB",
+      "Dùng thước dây đo độ dài AB rồi đánh dấu hai đầu",
+      "Gấp giấy cho AB trùng khít lên chính nó, kẻ theo nếp gấp"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách tạo đường vuông góc khi không có ê ke.\nDấu hiệu nhận biết: nếp gấp chia đôi một đường thẳng tạo ra hai góc bằng nhau.\nCách nghĩ: khi gấp để hai nửa của AB chồng khít lên nhau, hai góc ở hai bên nếp gấp bằng nhau và cộng lại thành góc bẹt. Mỗi góc là góc gì?\nTự kiểm tra: một đường cắt AB bất kì chưa chắc tạo góc vuông."
@@ -3511,9 +3511,9 @@
      "id": "t7-q11",
      "q": "Hình bình hành có đặc điểm:",
      "options": [
-      "Bốn góc đều là góc vuông",
-      "Chỉ có một cặp cạnh song song",
-      "Ba cạnh bằng nhau",
+      "Bốn góc đều là góc vuông, bốn cạnh bằng nhau",
+      "Có một cặp cạnh song song, cặp kia cắt nhau",
+      "Ba cạnh bằng nhau, cạnh còn lại ngắn hơn",
       "Hai cặp cạnh đối diện song song và bằng nhau"
      ],
      "answer": 3,
@@ -3524,10 +3524,10 @@
      "id": "t7-q12",
      "q": "Hình thoi có đặc điểm:",
      "options": [
-      "Bốn góc đều là góc vuông",
-      "Hai cặp cạnh đối diện song song và bốn cạnh bằng nhau",
-      "Hai cạnh dài, hai cạnh ngắn",
-      "Không có cạnh nào song song"
+      "Các cạnh đối diện song song, bốn góc đều vuông",
+      "Các cạnh đối diện song song, bốn cạnh bằng nhau",
+      "Hai cạnh dài bằng nhau, hai cạnh ngắn bằng nhau",
+      "Bốn cạnh bằng nhau, không có cạnh nào song song"
      ],
      "answer": 1,
      "recall": true,
@@ -3715,7 +3715,7 @@
      "id": "t7-q25",
      "q": "Hình nào có hai cặp cạnh đối diện song song nhưng KHÔNG có góc vuông?",
      "options": [
-      "Hình bình hành (không phải hình chữ nhật)",
+      "Hình bình hành",
       "Hình chữ nhật",
       "Hình vuông",
       "Hình tam giác"
@@ -3803,7 +3803,7 @@
      },
      "options": [
       "Vuông góc với nhau",
-      "Thẳng hàng, tạo thành góc bẹt",
+      "Tạo thành góc bẹt",
       "Song song với nhau",
       "Tạo thành góc nhọn"
      ],

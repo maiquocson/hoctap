@@ -2128,8 +2128,8 @@
      "id": "t4-q1",
      "q": "Phân số thập phân là phân số có tử là số nguyên và mẫu là:",
      "options": [
-      "một luỹ thừa của 10 (10; 100; 1000...)",
-      "một số chẵn",
+      "một luỹ thừa của 10",
+      "một số chẵn bất kì",
       "một số chia hết cho 5",
       "một số lớn hơn 10"
      ],
@@ -3584,9 +3584,9 @@
      "q": "Tia Ox là hình gồm:",
      "options": [
       "điểm O và một phần đường thẳng bị chia ra bởi điểm O",
-      "hai điểm O và x",
-      "đoạn thẳng nối O và x",
-      "đường thẳng đi qua O"
+      "hai điểm O và x, không có điểm nào khác ở giữa",
+      "điểm O, điểm x và tất cả các điểm nằm giữa O và x",
+      "điểm O và cả hai phần đường thẳng ở hai phía của O"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Định nghĩa tia.\nDấu hiệu nhận biết: tia có một đầu là gốc O, đầu kia kéo dài mãi (không có điểm cuối).\nCách nghĩ: một điểm O chia đường thẳng thành hai phần. Tia gồm điểm O và mấy phần đó?\nTự kiểm tra: hình con chọn phải có đúng một điểm đầu là O và kéo dài mãi về một phía."
@@ -4149,7 +4149,7 @@
      "options": [
       "Không có độ dài",
       "Hai độ dài",
-      "Một độ dài, là một số dương",
+      "Một độ dài",
       "Vô số độ dài"
      ],
      "answer": 2,
@@ -4205,9 +4205,9 @@
      "id": "t7-q6",
      "q": "Trung điểm M của đoạn thẳng AB là điểm:",
      "options": [
-      "nằm giữa A và B",
-      "cách đều A và B",
-      "thuộc đường thẳng AB",
+      "nằm giữa A và B nhưng gần A hơn",
+      "cách đều A, B và ở ngoài đường thẳng AB",
+      "thuộc đường thẳng AB, ở vị trí bất kì",
       "nằm giữa A, B và cách đều A, B"
      ],
      "answer": 3,
@@ -4387,7 +4387,7 @@
       "Com-pa",
       "Thước đo góc",
       "Ê-ke",
-      "Thước thẳng có vạch chia"
+      "Thước thẳng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Dụng cụ đo độ dài.\nDấu hiệu nhận biết: đo độ dài cần dụng cụ có vạch chia theo đơn vị cm, mm.\nCách nghĩ: nhớ công dụng của từng dụng cụ trong hộp đồ dùng học tập: dụng cụ nào vẽ đường tròn, dụng cụ nào đo góc, dụng cụ nào kiểm tra góc vuông?\nTự kiểm tra: thước đo góc có vạch chia độ, đo góc chứ không đo độ dài."
@@ -5469,10 +5469,10 @@
      "id": "t9-q3",
      "q": "Để biết các bạn trong lớp thích môn thể thao nào nhất, cách thu thập dữ liệu phù hợp là:",
      "options": [
-      "Đo chiều cao các bạn",
+      "Đo chiều cao các bạn trong lớp",
       "Tra cứu trong sách giáo khoa",
-      "Lập phiếu hỏi (khảo sát) các bạn trong lớp",
-      "Làm thí nghiệm"
+      "Lập phiếu hỏi các bạn trong lớp",
+      "Làm thí nghiệm ở phòng thực hành"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách thu thập dữ liệu về sở thích của các bạn.\nDấu hiệu nhận biết: \"sở thích\" là ý kiến riêng của từng người – chỉ chính người đó trả lời được.\nCách nghĩ: muốn biết ý kiến của từng bạn, con phải làm gì với các bạn?\nTự kiểm tra: cách con chọn phải cho biết ý kiến của chính các bạn trong lớp."
@@ -5785,9 +5785,9 @@
      "id": "t9-q13",
      "q": "Khi vẽ biểu đồ cột đứng, trục ngang thường dùng để ghi:",
      "options": [
-      "các số liệu",
-      "đơn vị đo",
-      "tiêu đề biểu đồ",
+      "số liệu của từng đối tượng",
+      "đơn vị đo của số liệu",
+      "tiêu đề của biểu đồ",
       "tên các đối tượng thống kê"
      ],
      "answer": 3,
@@ -6137,10 +6137,10 @@
      "id": "t9-q20",
      "q": "Bạn Mai muốn biết nhiệt độ ở Hà Nội trong tuần vừa qua. Cách thu thập dữ liệu phù hợp nhất là:",
      "options": [
-      "Phỏng vấn các bạn trong lớp",
-      "Tra cứu trên trang web khí tượng, dự báo thời tiết",
-      "Đếm số người đi đường",
-      "Phát phiếu hỏi cho bố mẹ"
+      "Phỏng vấn các bạn ở trong lớp",
+      "Tra cứu trên trang web khí tượng",
+      "Đếm số người đi trên đường phố",
+      "Phát phiếu hỏi cho bố mẹ, thầy cô"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nguồn dữ liệu đáng tin cậy về nhiệt độ đã qua.\nDấu hiệu nhận biết: nhiệt độ là số đo do cơ quan chuyên môn đo và công bố, không phải ý kiến cá nhân.\nCách nghĩ: ai đo và ghi lại nhiệt độ mỗi ngày? Con có thể tìm thông tin đó ở đâu?\nTự kiểm tra: nguồn con chọn phải cho được số đo nhiệt độ cụ thể của từng ngày đã qua."
@@ -6149,9 +6149,9 @@
      "id": "t9-q21",
      "q": "Dữ liệu \"Xếp loại học lực: Tốt, Khá, Đạt, Chưa đạt\" thuộc loại nào?",
      "options": [
-      "Số liệu",
-      "Dữ liệu không phải là số, có thể sắp thứ tự",
-      "Số đo",
+      "Dữ liệu là số (số liệu)",
+      "Dữ liệu không phải là số",
+      "Dữ liệu là số đo độ dài",
       "Không phải là dữ liệu"
      ],
      "answer": 1,
@@ -6199,9 +6199,9 @@
      "q": "Ưu điểm nổi bật của biểu đồ cột so với bảng thống kê là:",
      "options": [
       "cho biết số liệu chính xác hơn",
-      "không cần ghi tiêu đề",
-      "dễ so sánh, nhìn vào thấy ngay đối tượng nào nhiều, ít",
-      "không cần ghi đơn vị"
+      "không cần ghi tiêu đề ở trên",
+      "nhìn vào dễ so sánh nhiều, ít",
+      "không cần ghi đơn vị đo"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Biểu đồ cột giúp ta điều gì tốt hơn bảng?\nDấu hiệu nhận biết: biểu đồ là \"hình ảnh\" của số liệu.\nCách nghĩ: nhìn một bảng toàn số với nhìn các cột cao thấp khác nhau, cách nào giúp con biết nhanh hơn đâu là nhiều nhất?\nTự kiểm tra: biểu đồ nào cũng cần có tiêu đề."
@@ -6210,10 +6210,10 @@
      "id": "t9-q24",
      "q": "Khi vẽ biểu đồ tranh, mỗi biểu tượng ứng với 10 đơn vị. Giá trị 35 được biểu diễn bằng:",
      "options": [
-      "3 biểu tượng và nửa biểu tượng",
+      "3 biểu tượng rưỡi",
       "35 biểu tượng",
       "3 biểu tượng",
-      "4 biểu tượng"
+      "4 biểu tượng rưỡi"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Số biểu tượng cần vẽ cho giá trị 35.\nDấu hiệu nhận biết: lấy giá trị chia cho giá trị một biểu tượng; phần lẻ bằng một nửa thì vẽ nửa biểu tượng.\nCách nghĩ: 35 : 10 được bao nhiêu biểu tượng nguyên? Còn lại 5 đơn vị bằng mấy phần của một biểu tượng?\nTự kiểm tra: nhân ngược số biểu tượng với 10 phải ra đúng 35."

@@ -1564,8 +1564,8 @@
      "options": [
       "Minh has maths only on Mondays.",
       "Minh has Vietnamese on Saturdays.",
-      "Minh has Vietnamese and maths from Monday to Friday.",
-      "Minh doesn't have maths."
+      "Minh has maths from Monday to Friday.",
+      "Minh has Vietnamese, but not maths."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Câu nào đúng với câu Minh viết.\nDấu hiệu nhận biết: 'every school day' = mọi ngày đi học.\nCách nghĩ: Minh đi học những ngày nào trong tuần? Nếu môn nào cũng có 'mọi ngày đi học' thì có vào những ngày nào?\nTự kiểm tra: thứ Bảy không phải ngày đi học của Minh.\nTừ vựng: every (det) = mỗi, mọi; school day (n) = ngày đi học."
@@ -1807,7 +1807,7 @@
      "q": "\"PE\" means:",
      "options": [
       "Mĩ thuật",
-      "Thể dục (Giáo dục thể chất)",
+      "Thể dục",
       "Tin học",
       "Âm nhạc"
      ],
@@ -2082,10 +2082,10 @@
      "id": "t5-q26",
      "q": "\"favourite\" means:",
      "options": [
-      "khó",
-      "mới",
-      "yêu thích nhất",
-      "dễ"
+      "khó hiểu",
+      "mới lạ",
+      "yêu thích",
+      "dễ dàng"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Chọn nghĩa của từ 'favourite'.\nDấu hiệu nhận biết: Từ này hay đi trong cụm 'favourite subject'.\nCách nghĩ: Câu hỏi 'What's your favourite subject?' hỏi về môn học mà con thích hơn tất cả các môn khác.\nTự kiểm tra: Đặt nghĩa con chọn vào 'môn học ... của bạn' – có hợp với câu hỏi trong sách không?\nTừ vựng: means (v) = có nghĩa là."
@@ -2094,9 +2094,9 @@
      "id": "t5-q27",
      "q": "A: Why do you like science? – B: ___",
      "options": [
-      "It's science.",
-      "Because I want to be a scientist.",
-      "Yes, I do.",
+      "It's a science book.",
+      "Because it's interesting.",
+      "Yes, I do. I like it a lot.",
       "I have it on Mondays."
      ],
      "answer": 1,
@@ -2288,10 +2288,10 @@
      "id": "t6-q7",
      "q": "Read: \"Our sports day is in November. It is in the school playground.\" Where is the sports day?",
      "options": [
-      "In the gym.",
-      "In the city.",
+      "In the school gym.",
+      "In the city park.",
       "On the beach.",
-      "In the school playground."
+      "In the playground."
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ngày hội thể thao tổ chức ở đâu.\nDấu hiệu nhận biết: 'Where' hỏi nơi chốn; tìm câu có 'It is in the ...'.\nCách nghĩ: Câu đầu nói tháng, câu thứ hai nói nơi chốn. Đọc phần sau 'in the' ở câu thứ hai.\nTự kiểm tra: 'gym' (nhà thi đấu) không có trong đoạn đọc.\nTừ vựng: playground (n) = sân chơi, sân trường; November (n) = tháng Mười Một."
@@ -2540,9 +2540,9 @@
      "id": "t6-q28",
      "q": "Review: Why do you like music? – ___",
      "options": [
-      "It's music.",
-      "I have it on Fridays.",
-      "Yes, I do.",
+      "It's music, my new subject.",
+      "I have it on Fridays at school.",
+      "Yes, I do. I like it very much.",
       "Because I want to be a singer."
      ],
      "answer": 3,
@@ -2552,10 +2552,10 @@
      "id": "t6-q29",
      "q": "Review: What subjects do you have today? – ___",
      "options": [
-      "I was at the zoo.",
+      "I was at the zoo today.",
       "It's in October.",
-      "I have Vietnamese and English.",
-      "There are two."
+      "I have maths and art.",
+      "There are two classrooms."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Trả lời câu hỏi 'Hôm nay bạn học những môn gì?'.\nDấu hiệu nhận biết: 'subjects' = môn học.\nCách nghĩ: Mẫu: I have + môn + and + môn. Câu nào có tên môn học?\nTự kiểm tra: Ghép câu con chọn với câu hỏi, đọc lại xem có tự nhiên không.\nTừ vựng: subjects (n) = môn học; today (n) = hôm nay."

@@ -66,10 +66,10 @@
      "id": "t1-q1",
      "q": "Theo bài đọc “Hải Thượng Lãn Ông”, vì sao ông quyết học nghề y?",
      "options": [
-      "Vì gia đình ông nhiều đời làm thầy thuốc.",
-      "Vì ông từng ốm nặng, được thầy giỏi chữa khỏi và thấy biết chữa bệnh sẽ cứu được người.",
-      "Vì ông muốn làm quan ở kinh đô.",
-      "Vì ông muốn trở nên giàu có."
+      "Vì gia đình ông nhiều đời làm thầy thuốc, muốn ông nối nghiệp.",
+      "Vì ông từng ốm nặng và thấy biết chữa bệnh sẽ cứu được người.",
+      "Vì ông muốn vào kinh đô làm quan, chữa bệnh cho nhà vua.",
+      "Vì ông thấy nghề thuốc dễ kiếm tiền và mau trở nên giàu có."
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lí do khiến ông chọn nghề chữa bệnh.\nDấu hiệu nhận biết: đầu bài đọc kể chuyện ông khi còn trẻ.\nCách nghĩ: hồi trẻ ông đã gặp chuyện gì với sức khoẻ của mình? Ai đã giúp ông? Từ đó ông nghĩ gì?\nTự kiểm tra: lí do đúng phải gắn với việc cứu người, không phải chuyện tiền bạc hay chức tước."
@@ -90,10 +90,10 @@
      "id": "t1-q3",
      "q": "Chi tiết nào cho thấy Hải Thượng Lãn Ông thương người nghèo?",
      "options": [
-      "Ông chỉ chữa bệnh cho người giàu.",
-      "Ông khám bệnh, cho thuốc không lấy tiền và còn cho nhà thuyền chài gạo, củi.",
-      "Ông viết sách để bán lấy tiền.",
-      "Ông đóng cửa không tiếp ai."
+      "Ông chỉ nhận chữa bệnh cho những nhà giàu có ở trong vùng.",
+      "Ông chữa bệnh không lấy tiền, còn cho nhà thuyền chài gạo, củi.",
+      "Ông viết sách thuốc để bán lấy tiền nuôi gia đình mình.",
+      "Ông đóng cửa ở nhà đọc sách, không tiếp người đến xin chữa bệnh."
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Việc làm thể hiện lòng thương người nghèo.\nDấu hiệu nhận biết: câu chuyện về người thuyền chài có con bị bệnh nặng.\nCách nghĩ: với người nghèo, ông có lấy tiền thuốc không? Ngoài chữa bệnh, ông còn giúp gia đình ấy những gì?\nTự kiểm tra: loại các việc làm vì lợi ích của bản thân ông."
@@ -115,10 +115,10 @@
      "id": "t1-q5",
      "q": "Vì sao Hải Thượng Lãn Ông được coi là bậc danh y của Việt Nam?",
      "options": [
-      "Vì ông sống lâu nhất trong các thầy thuốc.",
-      "Vì ông được vua phong chức quan to.",
-      "Vì ông có nhiều tiền của.",
-      "Vì ông chữa bệnh giỏi, thương người và viết nhiều sách có giá trị về y học, văn hoá, lịch sử."
+      "Vì ông sống lâu hơn tất cả các thầy thuốc cùng thời với ông.",
+      "Vì ông được vua phong chức quan to ở trong kinh thành.",
+      "Vì ông có nhiều tiền của và xây được nhiều nhà thuốc lớn.",
+      "Vì ông chữa bệnh giỏi, thương người và viết nhiều sách quý."
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do ông được tôn vinh là thầy thuốc giỏi, nổi tiếng.\nDấu hiệu nhận biết: đoạn cuối bài nói về những việc ông để lại cho đời sau.\nCách nghĩ: ngoài chữa bệnh, ông còn làm gì giúp ích cho nhiều thế hệ?\nTự kiểm tra: lí do đúng phải nói về tài năng và đóng góp của ông."
@@ -128,9 +128,9 @@
      "q": "Từ “danh y” có nghĩa là gì?",
      "options": [
       "thầy thuốc giỏi và nổi tiếng",
-      "người bán thuốc",
-      "người bệnh nặng",
-      "sách dạy làm thuốc"
+      "người bán thuốc ở chợ quê",
+      "người bệnh nặng lâu ngày",
+      "quyển sách dạy cách làm thuốc"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nghĩa của từ “danh y”.\nDấu hiệu nhận biết: “y” liên quan đến nghề chữa bệnh (nghề y); “danh” có trong “nổi danh”, “danh tiếng”.\nCách nghĩ: ghép nghĩa hai tiếng lại: người làm nghề y mà có danh tiếng thì là người thế nào?\nTự kiểm tra: đặt vào câu “Hải Thượng Lãn Ông là bậc danh y” xem có hợp không."
@@ -139,10 +139,10 @@
      "id": "t1-q7",
      "q": "Trong bài “Vệt phấn trên mặt bàn”, điều gì khiến Minh bực mình khi ngồi cạnh Thi Ca?",
      "options": [
-      "Thi Ca hay nói chuyện riêng trong giờ học.",
-      "Thi Ca lấy bút của Minh.",
-      "Thi Ca viết tay trái nên cùi chỏ hay đụng vào tay Minh, làm chữ của Minh nhảy khỏi dòng.",
-      "Thi Ca không chịu cho Minh mượn vở."
+      "Thi Ca hay nói chuyện riêng làm Minh không nghe được cô giảng.",
+      "Thi Ca lấy bút của Minh để viết mà không hỏi mượn.",
+      "Thi Ca viết tay trái nên hay đụng vào tay Minh khi viết.",
+      "Thi Ca không chịu cho Minh mượn vở để chép bài."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nguyên nhân Minh khó chịu với bạn mới.\nDấu hiệu nhận biết: Thi Ca có một điểm khác các bạn khi cầm bút.\nCách nghĩ: Minh ngồi một bên, Thi Ca ngồi bên kia và viết bằng tay nào? Hai cánh tay hai bạn sẽ va vào nhau ra sao?\nTự kiểm tra: lí do đúng phải liên quan đến việc viết bài."
@@ -151,10 +151,10 @@
      "id": "t1-q8",
      "q": "Minh đã làm gì để Thi Ca không đụng vào tay mình nữa?",
      "options": [
-      "Minh xin cô đổi chỗ ngồi.",
+      "Minh xin cô giáo cho mình đổi sang ngồi ở bàn khác.",
       "Minh kẻ một đường phấn chia đôi mặt bàn làm ranh giới.",
-      "Minh mách mẹ Thi Ca.",
-      "Minh ngồi xích ra mép bàn."
+      "Minh kể chuyện với mẹ Thi Ca để mẹ nhắc nhở bạn ấy.",
+      "Minh ngồi xích ra tận mép bàn để tránh tay của bạn."
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Việc Minh làm để giữ phần bàn của mình.\nDấu hiệu nhận biết: tên bài đọc có nhắc đến một vật ở trên mặt bàn.\nCách nghĩ: “vệt phấn” xuất hiện trên mặt bàn là do ai vạch, để làm gì?\nTự kiểm tra: đáp án phải giải thích được tên bài đọc."
@@ -175,10 +175,10 @@
      "id": "t1-q10",
      "q": "Câu chuyện “Vệt phấn trên mặt bàn” muốn nhắn nhủ điều gì?",
      "options": [
-      "Cần biết cảm thông, quan tâm đến bạn bè trước khi trách móc.",
-      "Nên ngồi một mình cho thoải mái.",
-      "Không nên viết bằng tay trái.",
-      "Phải giữ bàn học sạch sẽ."
+      "Cần cảm thông, quan tâm đến bạn trước khi trách móc.",
+      "Nên ngồi học một mình để được thoải mái, yên tĩnh.",
+      "Không nên viết bằng tay trái vì dễ làm phiền bạn.",
+      "Phải giữ gìn mặt bàn học sạch sẽ, không vẽ bậy lên bàn."
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Bài học rút ra từ câu chuyện.\nDấu hiệu nhận biết: Minh chỉ hiểu bạn khi biết hoàn cảnh của bạn.\nCách nghĩ: nếu Minh tìm hiểu vì sao Thi Ca viết tay trái sớm hơn, Minh có kẻ vệt phấn không?\nTự kiểm tra: bài học đúng phải nói về cách đối xử giữa bạn bè."
@@ -211,10 +211,10 @@
      "id": "t1-q13",
      "q": "Chi tiết nào cho thấy Mai rất yêu hoa?",
      "options": [
-      "Mai hái hoa về cắm trong quán.",
-      "Mai không bao giờ nhìn hoa.",
-      "Mai bán hoa cho khách.",
-      "Sáng nào Mai cũng ngắm cây, lo xem có sâu không và mong hoa nở."
+      "Mai hái những bông hoa đẹp nhất về cắm ở trong quán.",
+      "Mai đi qua chậu hoa mỗi ngày mà không để ý hoa đã nở.",
+      "Mai đem những chậu hoa đẹp ra bán cho khách đến quán.",
+      "Sáng nào Mai cũng ngắm cây và mong hoa nở."
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Biểu hiện tình yêu hoa của Mai.\nDấu hiệu nhận biết: đầu truyện kể Mai làm gì mỗi buổi sáng.\nCách nghĩ: người yêu hoa sẽ chăm chú quan sát, lo lắng, mong chờ điều gì ở cây?\nTự kiểm tra: loại việc làm khiến cây hoa bị hại."
@@ -235,10 +235,10 @@
      "id": "t1-q15",
      "q": "Vì sao ông nhạc sĩ mua chậu lan mới?",
      "options": [
-      "Vì ông muốn bán lại chậu lan.",
-      "Vì chậu lan cũ bị sâu ăn hết.",
+      "Vì ông muốn mua chậu lan đẹp hơn để đem bán lại lấy tiền.",
+      "Vì chậu lan cũ của ông bị sâu ăn hết lá, không nở hoa nữa.",
       "Vì ông nghe thấy lời thì thầm và nhìn thấy nước mắt của Mai.",
-      "Vì mẹ Mai nhờ ông mua."
+      "Vì mẹ của Mai sang nhà nhờ ông mua chậu hoa mới cho con gái."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do ông nhạc sĩ thay chậu lan.\nDấu hiệu nhận biết: khi Mai đứng khóc trước cửa, cửa không mở nhưng người trong nhà vẫn biết chuyện.\nCách nghĩ: ông đã biết được gì về nỗi buồn của cô bé? Ông muốn giúp ai?\nTự kiểm tra: lí do đúng thể hiện tấm lòng thương trẻ của ông."
@@ -247,10 +247,10 @@
      "id": "t1-q16",
      "q": "Hai câu thơ “Bà như quả ngọt chín rồi / Càng thêm tuổi tác càng tươi lòng vàng” muốn nói gì?",
      "options": [
-      "Bà rất thích ăn quả chín.",
-      "Bà già rồi nên không còn làm được gì.",
-      "Bà trồng được nhiều cây ăn quả.",
-      "Bà càng nhiều tuổi, tấm lòng yêu thương con cháu càng ngọt ngào, đáng quý."
+      "Bà rất thích ăn những quả chín ngọt do con cháu mang biếu.",
+      "Bà đã già yếu rồi nên không còn làm được việc gì cho con cháu.",
+      "Bà trồng được nhiều cây ăn quả ngon trong khu vườn nhà mình.",
+      "Bà càng nhiều tuổi, lòng yêu thương con cháu càng đáng quý."
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý nghĩa của hình ảnh so sánh bà với quả ngọt.\nDấu hiệu nhận biết: từ “như” – đây là phép so sánh.\nCách nghĩ: quả chín càng lâu thì càng thế nào? Đem điều đó so với “lòng” của bà theo năm tháng.\nTự kiểm tra: đáp án đúng nói về tình cảm của bà, không nói về cây trái thật."
@@ -355,9 +355,9 @@
      "id": "t1-q25",
      "q": "Vị ngữ trong câu “Nhạc sĩ là người sáng tác nhạc.” có tác dụng gì?",
      "options": [
-      "chỉ hoạt động",
-      "chỉ đặc điểm",
-      "chỉ trạng thái",
+      "kể hoạt động, việc làm của chủ ngữ",
+      "miêu tả đặc điểm của chủ ngữ",
+      "nêu trạng thái, cảm xúc của chủ ngữ",
       "giới thiệu, nhận xét về chủ ngữ"
      ],
      "answer": 3,
@@ -379,10 +379,10 @@
      "id": "t1-q27",
      "q": "Chọn vị ngữ thích hợp điền vào chỗ trống: “Chú chim sơn ca ...”",
      "options": [
-      "đang hót líu lo trên cành.",
-      "và chim sẻ",
-      "nhỏ bé ấy",
-      "trên cành cây"
+      "đang hót líu lo trên cành",
+      "và những chú chim sẻ nâu",
+      "nhỏ bé, lông nâu xinh xắn ấy",
+      "trên cành cây cao trước nhà"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tìm vị ngữ phù hợp cho chủ ngữ “Chú chim sơn ca”.\nDấu hiệu nhận biết: vị ngữ trả lời câu hỏi “làm gì?” hoặc “thế nào?”.\nCách nghĩ: hỏi “Chú chim sơn ca làm gì?” – phần điền vào phải trả lời được câu này.\nTự kiểm tra: đọc cả câu, câu phải trọn ý và kết thúc bằng dấu chấm."
@@ -416,10 +416,10 @@
      "id": "t1-q30",
      "q": "Phần triển khai của đoạn văn nêu tình cảm, cảm xúc về người thân nên viết gì?",
      "options": [
-      "Chỉ ghi tên và tuổi của người đó.",
-      "Chép lại một bài thơ về người đó.",
+      "Ghi họ tên, tuổi và nghề nghiệp của người thân đó.",
+      "Chép lại một bài thơ hay viết về người thân trong gia đình.",
       "Kể kỉ niệm, việc làm cụ thể và bày tỏ cảm xúc của em.",
-      "Viết lời chào tạm biệt."
+      "Viết lời chào tạm biệt và lời chúc sức khoẻ người đó."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nội dung phần giữa của đoạn văn.\nDấu hiệu nhận biết: “triển khai” là phần làm rõ tình cảm của em.\nCách nghĩ: muốn người đọc tin tình cảm của em là thật, em cần đưa ra những gì cụ thể?\nTự kiểm tra: phần mở đầu đã giới thiệu người, phần triển khai không chỉ lặp lại tên tuổi."
@@ -428,10 +428,10 @@
      "id": "t1-q31",
      "q": "Câu nào phù hợp làm câu kết thúc cho đoạn văn nêu tình cảm với bà?",
      "options": [
-      "Bà em năm nay bảy mươi tuổi.",
-      "Nhà bà ở gần chợ.",
-      "Hôm qua trời mưa to.",
-      "Em mong bà luôn mạnh khoẻ để sống thật lâu với con cháu."
+      "Bà em năm nay bảy mươi tuổi nhưng tóc vẫn còn đen.",
+      "Nhà bà em ở gần chợ, trước sân có một giàn trầu xanh.",
+      "Hôm qua trời mưa to nên em không sang nhà bà chơi được.",
+      "Em mong bà luôn mạnh khoẻ, sống thật lâu với con cháu."
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Câu kết thúc đoạn văn.\nDấu hiệu nhận biết: phần kết thúc khẳng định tình cảm hoặc nêu mong ước.\nCách nghĩ: câu nào thể hiện tình cảm, mong ước của em dành cho bà?\nTự kiểm tra: câu giới thiệu tuổi, nơi ở thường đặt ở phần mở đầu."
@@ -440,10 +440,10 @@
      "id": "t1-q32",
      "q": "Trong đoạn văn nêu tình cảm về một nhân vật trong văn học (vd ông nhạc sĩ trong “Ông Bụt đã đến”), em nên nêu điều gì ở phần triển khai?",
      "options": [
-      "đặc điểm, hành động của nhân vật gây ấn tượng và cảm xúc của em",
-      "tên tác giả và số trang của bài",
-      "tóm tắt toàn bộ các bài trong chủ điểm",
-      "những nhân vật không có trong truyện"
+      "đặc điểm, hành động của nhân vật và cảm xúc của em",
+      "tên tác giả, tên nhà xuất bản và số trang của bài đọc",
+      "phần tóm tắt tất cả các bài đọc trong cùng chủ điểm",
+      "những nhân vật em thích nhưng không có trong truyện đó"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nội dung chính khi bày tỏ cảm xúc về nhân vật.\nDấu hiệu nhận biết: đề yêu cầu nêu tình cảm, cảm xúc với một nhân vật cụ thể.\nCách nghĩ: điều gì ở nhân vật khiến em yêu quý? Em cảm thấy thế nào trước điều đó?\nTự kiểm tra: nội dung phải xoay quanh nhân vật em đã chọn."
@@ -515,10 +515,10 @@
      "id": "t2-q1",
      "q": "Trong bài “Tờ báo tường của tôi”, trên đường đến nhà bạn Eng, cậu bé đã gặp chuyện gì?",
      "options": [
-      "Cậu bị lạc đường trong rừng.",
+      "Cậu bị lạc đường trong rừng khi trời đã tối.",
       "Cậu thấy một người bị nạn nằm bên chiếc xe máy.",
-      "Cậu nhặt được một chiếc ví.",
-      "Cậu gặp một con thú dữ."
+      "Cậu nhặt được một chiếc ví rơi ở bên đường.",
+      "Cậu gặp một con thú dữ chặn ngang lối đi trong rừng."
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Sự việc bất ngờ cậu bé gặp trên đường.\nDấu hiệu nhận biết: có tiếng kêu “Cháu ơi, gọi người cứu bác với!”.\nCách nghĩ: ai đang cần được cứu? Người ấy ở cạnh vật gì?\nTự kiểm tra: sự việc đúng phải dẫn đến việc cậu chạy đi báo tin."
@@ -539,10 +539,10 @@
      "id": "t2-q3",
      "q": "Trên đường chạy đi báo tin, cậu bé đã vượt qua khó khăn nào?",
      "options": [
-      "Trời mưa to, nước lũ dâng cao.",
-      "Trời nắng gắt, đường bụi mù.",
-      "Trời tối, rừng âm u, chân đau vì giẫm phải đá răng mèo.",
-      "Xe đạp bị thủng lốp."
+      "Trời mưa to, nước lũ dâng cao, cây cầu gỗ bị cuốn trôi.",
+      "Trời nắng gắt, đường bụi mù, cổ họng khô vì khát.",
+      "Trời tối, rừng âm u, chân đau vì giẫm đá răng mèo.",
+      "Xe đạp bị thủng lốp, phải dắt bộ suốt quãng đường dài."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Những trở ngại trên đường cậu chạy.\nDấu hiệu nhận biết: cậu đi đường gần nhất xuyên qua rừng khi chiều đã muộn.\nCách nghĩ: lúc ấy trời thế nào? Trong rừng có gì đáng sợ? Bàn chân cậu bị sao?\nTự kiểm tra: khó khăn đúng phải hợp với đường rừng lúc chạng vạng."
@@ -565,9 +565,9 @@
      "q": "Vì sao cậu bé đặt tên tờ báo tường là “Trăng Rằm yêu thương”?",
      "options": [
       "Vì cậu muốn lan toả tình yêu thương đến các bạn.",
-      "Vì cậu thích ngắm trăng.",
-      "Vì cô giáo bắt đặt tên như vậy.",
-      "Vì tên đó ngắn nhất."
+      "Vì cậu thích ngắm trăng tròn vào đêm Trung thu.",
+      "Vì cô giáo đã chọn sẵn và bắt cả lớp dùng tên đó.",
+      "Vì tên đó ngắn, dễ viết to ở đầu tờ báo tường."
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ý nghĩa của tên tờ báo tường.\nDấu hiệu nhận biết: tờ báo làm để đón Tết Trung thu, sau câu chuyện cứu người.\nCách nghĩ: “Trăng Rằm” gắn với dịp gì? Còn “yêu thương” gợi nhớ câu chuyện nào cậu vừa trải qua? Cậu muốn gửi gì đến mọi người?\nTự kiểm tra: lí do đúng phải gắn với điều cậu muốn chia sẻ cho các bạn."
@@ -588,10 +588,10 @@
      "id": "t2-q7",
      "q": "Khổ thơ đầu bài “Tiếng ru” khuyên con điều gì?",
      "options": [
-      "Phải học thật giỏi để làm quan.",
-      "Phải chăm làm vườn.",
+      "Cần học thật giỏi để sau này được làm quan to.",
+      "Cần chăm chỉ làm vườn, nuôi ong để có mật ngọt.",
       "Cần gắn bó với cộng đồng, yêu thương mọi người.",
-      "Không nên đi xa nhà."
+      "Cần ở gần nhà, không nên đi chơi quá xa một mình."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lời khuyên trong khổ thơ đầu.\nDấu hiệu nhận biết: câu thơ “Phải yêu đồng chí, yêu người anh em”.\nCách nghĩ: con ong cần hoa, con cá cần nước, con chim cần trời – vậy con người cần gì để sống?\nTự kiểm tra: lời khuyên đúng nói về quan hệ giữa một người với mọi người."
@@ -600,9 +600,9 @@
      "id": "t2-q8",
      "q": "Hình ảnh “Một ngôi sao, chẳng sáng đêm” trong bài “Tiếng ru” muốn nói điều gì?",
      "options": [
-      "Ban đêm chỉ có một ngôi sao.",
-      "Ngôi sao chỉ sáng vào ban ngày.",
-      "Cần đi ngủ sớm khi có sao.",
+      "Ban đêm trời nhiều mây nên chỉ nhìn thấy một ngôi sao.",
+      "Ngôi sao chỉ sáng vào ban ngày, ban đêm thì tắt hết.",
+      "Khi trên trời đã có sao, trẻ em cần đi ngủ thật sớm.",
       "Một người riêng lẻ không làm nên việc lớn; cần đoàn kết."
      ],
      "answer": 3,
@@ -613,9 +613,9 @@
      "q": "Khổ thơ thứ ba bài “Tiếng ru” (núi – đất bồi, biển – sông) khuyên con điều gì?",
      "options": [
       "Phải khiêm tốn, không tự cao tự đại.",
-      "Nên đi leo núi.",
-      "Phải biết bơi giỏi.",
-      "Không nên ra biển."
+      "Phải chăm leo núi để có sức khoẻ tốt.",
+      "Phải biết bơi giỏi thì mới được ra biển.",
+      "Phải tránh xa núi cao và biển sâu nguy hiểm."
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lời khuyên từ hình ảnh núi và biển.\nDấu hiệu nhận biết: núi cao nhờ có đất bồi, biển lớn nhờ có nước sông đổ về.\nCách nghĩ: núi có nên chê đất thấp không? Biển có nên chê sông nhỏ không? Con người cũng vậy thì cần sống thế nào?\nTự kiểm tra: lời khuyên đúng là về cách cư xử, không phải về địa lí."
@@ -649,10 +649,10 @@
      "id": "t2-q12",
      "q": "Bum có kỉ niệm gì với cây ổi ở sân nhà cũ?",
      "options": [
-      "Bum hay trèo lên cây ngủ trưa.",
-      "Bum bán ổi ở chợ.",
-      "Bum cùng ông bắt sâu cho cây và cùng bạn chia nhau ổi chín.",
-      "Bum chặt cành ổi làm đồ chơi."
+      "Bum hay trèo lên cành cây cao nhất để ngủ trưa một mình.",
+      "Bum hái ổi chín đem ra chợ bán để lấy tiền mua sách.",
+      "Bum cùng ông bắt sâu cho cây, cùng bạn chia nhau ổi chín.",
+      "Bum chặt cành ổi để làm súng gỗ và nhiều đồ chơi khác."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Những kỉ niệm của Bum với cây ổi.\nDấu hiệu nhận biết: lúc ba, bốn tuổi và những buổi chiều mát dưới gốc ổi.\nCách nghĩ: Bum làm gì với ông khi còn nhỏ? Bum làm gì với các bạn khi ổi chín?\nTự kiểm tra: kỉ niệm đúng phải đẹp, gắn với ông và bạn bè."
@@ -661,10 +661,10 @@
      "id": "t2-q13",
      "q": "Vì sao Bum muốn làm cây ổi trong sân nhà cũ?",
      "options": [
-      "Vì Bum muốn được ở bên bạn bè và thấy ông cười hiền dưới gốc ổi.",
-      "Vì Bum thích ăn ổi nhất.",
-      "Vì cây ổi rất cao.",
-      "Vì nhà mới không có sân."
+      "Vì Bum muốn được ở bên bạn bè và thấy ông cười.",
+      "Vì Bum thích ăn ổi chín hơn tất cả các loại quả khác.",
+      "Vì cây ổi rất cao, đứng trên đó nhìn được thật xa.",
+      "Vì nhà mới của Bum chật, không có sân để chơi."
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do của ước mơ lạ “làm một cái cây”.\nDấu hiệu nhận biết: Bum đã chuyển nhà ba năm nhưng vẫn nhớ như mới hôm qua.\nCách nghĩ: nếu là cây ổi ở sân cũ, Bum sẽ luôn được ở gần những ai?\nTự kiểm tra: lí do đúng phải nói về nỗi nhớ người thân, bạn bè."
@@ -673,9 +673,9 @@
      "id": "t2-q14",
      "q": "Khi biết ước mơ của Bum, ba mẹ Bum đã làm gì?",
      "options": [
-      "Ba mẹ đưa Bum về sống ở nhà cũ.",
-      "Ba mẹ mua cho Bum thật nhiều ổi.",
-      "Ba mẹ không nói gì.",
+      "Ba mẹ đưa Bum quay về sống ở ngôi nhà cũ với ông.",
+      "Ba mẹ ra chợ mua cho Bum thật nhiều ổi chín thơm.",
+      "Ba mẹ khuyên Bum chọn một ước mơ khác lớn hơn.",
       "Ba mẹ bàn nhau trồng một cây ổi trong sân nhà mới."
      ],
      "answer": 3,
@@ -709,10 +709,10 @@
      "id": "t2-q17",
      "q": "Đoạn kết bài “Trên khóm tre đầu ngõ” (năm sau nhiều cặp cò kéo đến) muốn nói điều gì?",
      "options": [
-      "Cò là loài chim rất đông.",
-      "Khóm tre mọc rất nhanh.",
-      "Mùa hè nào cũng có bão.",
-      "Cho đi yêu thương, chúng ta sẽ nhận lại được yêu thương."
+      "Cò là loài chim sinh sản nhanh nên có số lượng rất đông.",
+      "Khóm tre ở đầu ngõ mọc rất nhanh, che mát cả khu vườn.",
+      "Mùa hè nào cũng có bão lớn nên cò phải đi tìm chỗ trú.",
+      "Cho đi yêu thương, ta sẽ nhận lại được yêu thương."
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý nghĩa của đoạn kết.\nDấu hiệu nhận biết: vợ chồng cò rủ thêm nhiều cặp cò bạn đến khu vườn nhà Bua Kham.\nCách nghĩ: vì sao cò tin tưởng quay lại và rủ thêm bạn? Bua Kham đã cho chúng điều gì trước đó?\nTự kiểm tra: ý nghĩa đúng gắn với việc làm tốt của Bua Kham."
@@ -769,10 +769,10 @@
      "id": "t2-q22",
      "q": "Trong câu “Cầu Thê Húc đỏ thắm dưới ánh bình minh.”, vị ngữ là:",
      "options": [
-      "Cầu Thê Húc",
+      "Cầu Thê Húc đỏ thắm",
       "đỏ thắm dưới ánh bình minh",
-      "ánh bình minh",
-      "Thê Húc đỏ thắm"
+      "dưới ánh bình minh",
+      "Thê Húc đỏ thắm dưới ánh bình minh"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tìm vị ngữ.\nDấu hiệu nhận biết: vị ngữ trả lời “Thế nào?”, đứng sau chủ ngữ.\nCách nghĩ: hỏi “Cầu Thê Húc thế nào?” – phần trả lời là vị ngữ.\nTự kiểm tra: tên riêng của cây cầu là sự vật được nói đến, thuộc chủ ngữ."
@@ -829,10 +829,10 @@
      "id": "t2-q27",
      "q": "Bài viết hướng dẫn sử dụng một sản phẩm cần có những gì?",
      "options": [
-      "Tên sản phẩm, các bước sử dụng theo thứ tự và những lưu ý.",
-      "Chỉ cần giá tiền của sản phẩm.",
-      "Một câu chuyện về người làm ra sản phẩm.",
-      "Một bài thơ khen sản phẩm."
+      "Tên sản phẩm, các bước sử dụng theo thứ tự và lưu ý.",
+      "Giá tiền, nơi bán và lời khen của người đã mua sản phẩm.",
+      "Một câu chuyện dài kể về người đã làm ra sản phẩm.",
+      "Một bài thơ khen sản phẩm, có vần và có hình minh hoạ."
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nội dung cần có trong bài hướng dẫn.\nDấu hiệu nhận biết: “hướng dẫn” là chỉ cho người khác biết cách làm.\nCách nghĩ: người đọc cần biết gì để dùng sản phẩm đúng và an toàn?\nTự kiểm tra: bài hướng dẫn không phải bài kể chuyện hay bài quảng cáo."
@@ -853,10 +853,10 @@
      "id": "t2-q29",
      "q": "Trong bài hướng dẫn, nên dùng những từ ngữ nào để chỉ thứ tự các bước?",
      "options": [
-      "ôi, chao ôi, trời ơi",
+      "ôi, chao ôi, trời ơi, ối chà",
       "bước 1, bước 2, sau đó, cuối cùng",
-      "rất, quá, lắm",
-      "và, với, cùng"
+      "rất, quá, lắm, cực kì, hơi, khá",
+      "và, với, cùng, hay, nhưng, hoặc là"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Từ ngữ giúp người đọc biết bước nào làm trước, bước nào làm sau.\nDấu hiệu nhận biết: bài hướng dẫn chia việc thành các bước theo trình tự.\nCách nghĩ: nhóm từ nào cho biết trước – sau, đầu – cuối?\nTự kiểm tra: từ bộc lộ cảm xúc hay từ chỉ mức độ không chỉ thứ tự."
@@ -865,9 +865,9 @@
      "id": "t2-q30",
      "q": "Trong hướng dẫn dùng nồi cơm điện, vì sao không nên mở nắp khi đang nấu?",
      "options": [
-      "Vì nắp nồi sẽ bị đổi màu.",
-      "Vì nồi sẽ tự tắt mãi mãi.",
-      "Vì gạo sẽ biến mất.",
+      "Vì mở nắp làm hơi nước bám vào khiến nắp nồi đổi màu.",
+      "Vì mở nắp làm nồi tự tắt và không bao giờ nấu được nữa.",
+      "Vì mở nắp làm hạt gạo bay theo hơi nước ra ngoài hết.",
       "Vì mở nắp làm thoát hơi, cơm không chín đều, dễ bị bỏng."
      ],
      "answer": 3,
@@ -963,10 +963,10 @@
      "id": "t3-q1",
      "q": "Trong “Sự tích con Rồng cháu Tiên”, Lạc Long Quân được giới thiệu thế nào?",
      "options": [
-      "là nàng tiên ở vùng núi cao",
-      "là vị thần mình rồng, ở dưới nước, sức khoẻ vô địch, có nhiều phép lạ",
-      "là một ông vua ở kinh đô",
-      "là một người nông dân nghèo"
+      "là nàng tiên xinh đẹp, sống ở vùng núi cao phương Bắc",
+      "là vị thần mình rồng, sống dưới nước, có nhiều phép lạ",
+      "là một ông vua già, sống trong cung điện ở kinh đô",
+      "là một người nông dân nghèo, quanh năm cày cấy ngoài đồng"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lời giới thiệu về Lạc Long Quân.\nDấu hiệu nhận biết: câu “Ta vốn nòi rồng ở miền nước thẳm...”.\nCách nghĩ: “nòi rồng” cho biết ông có hình dạng gì? “Miền nước thẳm” là nơi ông sống ở đâu?\nTự kiểm tra: đáp án đúng phải nói về Lạc Long Quân, không phải về Âu Cơ."
@@ -988,10 +988,10 @@
      "id": "t3-q3",
      "q": "Chi tiết bọc trăm trứng nở ra trăm người con có ý nghĩa gì?",
      "options": [
-      "Người Việt rất thích ăn trứng.",
-      "Gia đình Lạc Long Quân rất giàu có.",
-      "Người Việt đều cùng một mẹ sinh ra, là anh em một nhà, phải đoàn kết.",
-      "Ngày xưa người ta nuôi nhiều gà."
+      "Người Việt xưa rất thích ăn trứng và các món làm từ trứng.",
+      "Gia đình Lạc Long Quân giàu có nên nuôi được nhiều con.",
+      "Người Việt cùng một mẹ sinh ra, phải đoàn kết như anh em.",
+      "Ngày xưa người Việt đã biết nuôi nhiều gà để lấy trứng."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ý nghĩa của chi tiết kì lạ.\nDấu hiệu nhận biết: trăm người con cùng chung một bọc, một mẹ.\nCách nghĩ: những người sinh ra từ cùng một bọc thì quan hệ với nhau thế nào? Người Việt ngày nay học được điều gì?\nTự kiểm tra: ý nghĩa đúng nói về nguồn gốc chung và tình đoàn kết."
@@ -1000,9 +1000,9 @@
      "id": "t3-q4",
      "q": "Lạc Long Quân và Âu Cơ chia các con như thế nào?",
      "options": [
-      "Tất cả các con theo cha xuống biển.",
-      "Tất cả các con theo mẹ lên núi.",
-      "Mỗi người con tự đi một nơi.",
+      "Tất cả các con theo cha xuống biển, mẹ trở về núi một mình.",
+      "Tất cả các con theo mẹ lên núi, cha trở về biển một mình.",
+      "Mỗi người con tự đi một nơi, không theo cha cũng không theo mẹ.",
       "Năm mươi con theo cha xuống biển, năm mươi con theo mẹ lên núi."
      ],
      "answer": 3,
@@ -1050,10 +1050,10 @@
      "id": "t3-q8",
      "q": "Hình ảnh “Đoá san hô kiêu hãnh / Vẫn nở hoa bốn mùa” muốn nói điều gì?",
      "options": [
-      "San hô ở Trường Sa có nhiều màu.",
-      "Ở Trường Sa chỉ có mùa xuân.",
-      "Người ta trồng hoa trên san hô.",
-      "Người lính đảo kiên cường, thầm lặng bảo vệ biển đảo dù gian khó."
+      "San hô ở Trường Sa có nhiều màu và nở hoa thật sự.",
+      "Ở Trường Sa chỉ có mùa xuân nên hoa nở suốt cả năm trời.",
+      "Người dân trồng nhiều loài hoa đẹp trên rặng san hô.",
+      "Người lính đảo kiên cường bảo vệ biển đảo dù gian khó."
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý nghĩa của hình ảnh đoá san hô.\nDấu hiệu nhận biết: “kiêu hãnh”, “vẫn nở hoa bốn mùa” – dù sóng gió vẫn vươn lên.\nCách nghĩ: ai trên đảo cũng ngày đêm vững vàng trước sóng gió như san hô?\nTự kiểm tra: đây là hình ảnh ẩn ý về con người, không chỉ tả cảnh vật."
@@ -1063,9 +1063,9 @@
      "q": "Khổ thơ cuối bài “Cảm xúc Trường Sa” (mỗi hạt cát Trường Sa) khẳng định điều gì?",
      "options": [
       "Quần đảo Trường Sa thuộc chủ quyền thiêng liêng của Tổ quốc.",
-      "Cát ở Trường Sa rất mịn.",
-      "Trường Sa là nơi du lịch đẹp nhất.",
-      "Trường Sa có rất nhiều cát."
+      "Cát ở Trường Sa mịn và trắng hơn cát ở các vùng biển khác.",
+      "Trường Sa là nơi du lịch đẹp nhất, ai cũng nên đến một lần.",
+      "Trường Sa có rất nhiều cát nên đảo ngày càng rộng thêm ra."
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ý nghĩa khổ thơ cuối.\nDấu hiệu nhận biết: hạt cát Trường Sa được nói là đã thành “máu thịt”.\nCách nghĩ: thứ gì là “máu thịt” của mình thì có thể tách rời không? Trường Sa có quan hệ thế nào với đất nước?\nTự kiểm tra: ý nghĩa đúng nói về chủ quyền biển đảo."
@@ -1111,9 +1111,9 @@
      "q": "Trong bài “Chàng trai làng Phù Ủng”, Phạm Ngũ Lão đang làm gì khi đoàn quân của Trần Hưng Đạo đi qua?",
      "options": [
       "ngồi đan sọt bên đường, mải nghĩ về binh thư",
-      "cày ruộng ngoài đồng",
-      "đọc sách trong nhà",
-      "luyện võ trên bãi cát"
+      "cày ruộng ngoài đồng, mải ngắm đàn trâu ăn cỏ",
+      "đọc sách trong nhà, mải chép lại từng trang binh thư",
+      "luyện võ trên bãi cát, mải tập những đường gươm mới"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Việc Phạm Ngũ Lão đang làm.\nDấu hiệu nhận biết: ông ở ngay bên đường nên đoàn quân đi qua chỗ ông.\nCách nghĩ: tay ông đang làm việc gì, còn đầu óc ông đang nghĩ về chuyện gì mà không hay biết xung quanh?\nTự kiểm tra: đáp án phải giải thích vì sao ông không tránh đường."
@@ -1134,9 +1134,9 @@
      "id": "t3-q15",
      "q": "Phạm Ngũ Lão đã có đóng góp gì cho đất nước?",
      "options": [
-      "xây dựng kinh đô Phong Châu",
-      "viết bài thơ Sông núi nước Nam",
-      "đọc Tuyên ngôn Độc lập",
+      "chọn đất Phong Châu để xây dựng kinh đô đầu tiên",
+      "viết bài thơ Sông núi nước Nam để khích lệ quân sĩ",
+      "đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình",
       "hai lần chỉ huy binh sĩ đánh tan giặc Nguyên"
      ],
      "answer": 3,
@@ -1182,10 +1182,10 @@
      "id": "t3-q19",
      "q": "Trong câu “Bài thơ được xem như bản Tuyên ngôn Độc lập đầu tiên của nước ta.”, vị ngữ là:",
      "options": [
-      "Bài thơ",
-      "bản Tuyên ngôn Độc lập",
+      "Bài thơ được xem như bản Tuyên ngôn Độc lập đầu tiên",
+      "bản Tuyên ngôn Độc lập đầu tiên của nước ta",
       "được xem như bản Tuyên ngôn Độc lập đầu tiên của nước ta",
-      "nước ta"
+      "đầu tiên của nước ta"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm vị ngữ.\nDấu hiệu nhận biết: vị ngữ nêu nhận xét, đánh giá về chủ ngữ, đứng sau chủ ngữ.\nCách nghĩ: tìm chủ ngữ trước (Cái gì?), phần còn lại phía sau là vị ngữ.\nTự kiểm tra: vị ngữ phải là một cụm dài, nói trọn ý về chủ ngữ."
@@ -1267,10 +1267,10 @@
      "id": "t3-q26",
      "q": "Câu nào sau đây có trạng ngữ chỉ thời gian?",
      "options": [
-      "Ở quê em, cánh đồng lúa rất rộng.",
-      "Để học giỏi, em chăm chỉ làm bài.",
+      "Ở quê em, cánh đồng lúa rộng mênh mông, thẳng cánh cò bay.",
+      "Để học giỏi, em chăm chỉ làm bài và đọc nhiều sách hay.",
       "Ngày nay, đền thờ Ngô Quyền vẫn được nhân dân chăm sóc.",
-      "Trên cành cây, chim hót líu lo."
+      "Trên cành cây, những chú chim nhỏ cất tiếng hót líu lo."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm câu có trạng ngữ trả lời câu hỏi “Khi nào?”.\nDấu hiệu nhận biết: trạng ngữ chỉ thời gian thường là các từ chỉ ngày, tháng, năm, lúc, bây giờ...\nCách nghĩ: tìm trạng ngữ ở đầu mỗi câu rồi hỏi: nó trả lời Khi nào? hay Ở đâu? hay Để làm gì?\nTự kiểm tra: thử hỏi “... khi nào?” với câu con chọn, trạng ngữ phải trả lời được."
@@ -1292,10 +1292,10 @@
      "id": "t3-q28",
      "q": "Khi lập dàn ý kể lại câu chuyện về một nhân vật lịch sử, phần thân bài cần làm gì?",
      "options": [
-      "Chỉ nêu tên nhân vật.",
-      "Liệt kê thật nhiều nhân vật khác.",
-      "Chép lại câu chuyện của bạn.",
-      "Kể các sự việc theo đúng trình tự, chọn chi tiết tiêu biểu về hành động, lời nói của nhân vật."
+      "Nêu tên nhân vật và lí do em chọn kể câu chuyện về người đó.",
+      "Liệt kê thật nhiều nhân vật lịch sử khác sống cùng thời với họ.",
+      "Chép lại đúng từng chữ câu chuyện mà bạn em đã viết trước đó.",
+      "Kể các sự việc theo trình tự, chọn chi tiết tiêu biểu về nhân vật."
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nội dung phần thân bài khi kể chuyện.\nDấu hiệu nhận biết: thân bài là phần dài nhất, kể diễn biến câu chuyện.\nCách nghĩ: muốn người nghe hiểu câu chuyện, con kể thế nào: lộn xộn hay theo thứ tự? Chọn chi tiết nào để thấy nhân vật đáng khâm phục?\nTự kiểm tra: phần giới thiệu tên nhân vật thuộc mở bài."
@@ -1304,10 +1304,10 @@
      "id": "t3-q29",
      "q": "Kết bài của bài văn kể lại câu chuyện về anh Kim Đồng nên viết gì?",
      "options": [
-      "Nêu cảm nghĩ, khẳng định anh Kim Đồng là tấm gương anh hùng đáng học tập.",
-      "Kể lại từ đầu toàn bộ câu chuyện.",
-      "Giới thiệu một nhân vật mới.",
-      "Liệt kê tên các bạn trong lớp."
+      "Nêu cảm nghĩ, khẳng định anh là tấm gương đáng học tập.",
+      "Kể lại từ đầu đến cuối toàn bộ câu chuyện một lần nữa.",
+      "Giới thiệu một nhân vật lịch sử mới chưa có trong chuyện.",
+      "Liệt kê tên các bạn trong lớp cũng thích anh Kim Đồng."
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nội dung phần kết bài.\nDấu hiệu nhận biết: kết bài khép lại câu chuyện.\nCách nghĩ: sau khi kể xong, người viết thường bày tỏ điều gì về nhân vật?\nTự kiểm tra: kết bài không kể lại diễn biến, cũng không mở ra nhân vật mới."
@@ -1316,10 +1316,10 @@
      "id": "t3-q30",
      "q": "Trong đoạn văn nêu lí do em yêu thích một câu chuyện, mỗi lí do cần có gì đi kèm?",
      "options": [
-      "một bài hát",
-      "dẫn chứng (chi tiết) từ câu chuyện",
-      "một câu hỏi",
-      "một lời chào"
+      "một bài hát nói về câu chuyện",
+      "dẫn chứng lấy từ câu chuyện",
+      "một câu hỏi dành cho bạn đọc",
+      "một lời chào gửi tới tác giả"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Điều làm cho lí do thuyết phục.\nDấu hiệu nhận biết: đoạn văn nêu ý kiến cần làm người đọc tin vào ý kiến của mình.\nCách nghĩ: khi con nói “Em thích nhân vật này vì cậu ấy dũng cảm”, người nghe sẽ hỏi “Dũng cảm thế nào?”. Con cần đưa ra gì?\nTự kiểm tra: ví dụ – cậu bé vượt nỗi sợ rừng tối để cứu người."
@@ -1340,10 +1340,10 @@
      "id": "t3-q32",
      "q": "Câu “Dù ai đi ngược về xuôi” trong ca dao về Giỗ Tổ nhắc nhở người Việt điều gì?",
      "options": [
-      "Phải đi du lịch nhiều nơi.",
-      "Dù ở đâu cũng phải nhớ về cội nguồn, nhớ ngày Giỗ Tổ.",
-      "Không được đi xa quê.",
-      "Phải về quê mỗi tuần."
+      "Dù bận đến mấy cũng nên đi du lịch thật nhiều nơi.",
+      "Dù ở đâu cũng phải nhớ cội nguồn, nhớ ngày Giỗ Tổ.",
+      "Dù có việc gì cũng không được rời xa quê hương.",
+      "Dù ở xa hay gần cũng phải về thăm quê mỗi tuần một lần."
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lời nhắc nhở của câu ca dao.\nDấu hiệu nhận biết: câu tiếp theo là “Nhớ ngày Giỗ Tổ...”; chủ điểm tên là “Uống nước nhớ nguồn”.\nCách nghĩ: “đi ngược về xuôi” là đi nhiều nơi. Dù đi đâu, người Việt cần nhớ điều gì?\nTự kiểm tra: lời nhắc đúng gắn với lòng biết ơn tổ tiên."
@@ -1440,10 +1440,10 @@
      "id": "t4-q3",
      "q": "Vì sao hình bóng ông không phai nhạt trong lòng bạn nhỏ và cả nhà?",
      "options": [
-      "Vì có ảnh ông treo khắp nhà.",
-      "Vì ông vẫn còn sống ở thành phố.",
-      "Vì bạn nhỏ hay viết thư cho ông.",
-      "Vì vườn cây ông trồng vẫn xanh tươi, cây nào chết đều được trồng lại như ông từng làm."
+      "Vì trong nhà treo rất nhiều ảnh ông ở khắp các phòng.",
+      "Vì ông vẫn còn sống và thường gọi điện về từ thành phố.",
+      "Vì bạn nhỏ hay viết thư và ông luôn trả lời thư của bạn.",
+      "Vì vườn cây ông trồng vẫn xanh tươi như khi ông còn sống."
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Điều giữ cho kỉ niệm về ông còn mãi.\nDấu hiệu nhận biết: câu “bóng hình ông không thể phai nhạt khi vườn cây còn mãi xanh tươi”.\nCách nghĩ: thứ gì ông để lại vẫn còn đó? Bà đã làm gì để giữ nó như cũ?\nTự kiểm tra: ông đã mất, nên loại các đáp án cho rằng ông còn sống."
@@ -1512,10 +1512,10 @@
      "id": "t4-q9",
      "q": "Hành động bố bỏ mũ ra khi chào thầy nói lên điều gì?",
      "options": [
-      "Bố bị nóng.",
-      "Bố muốn khoe chiếc mũ mới.",
+      "Bố đi đường xa dưới nắng nên thấy nóng.",
+      "Bố muốn khoe với thầy chiếc mũ mới mua.",
       "Bố rất lễ phép, kính trọng thầy giáo cũ.",
-      "Bố quên đội mũ."
+      "Bố vội quá nên quên đội mũ khi vào nhà."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ý nghĩa của cử chỉ bỏ mũ.\nDấu hiệu nhận biết: bố là người lớn nhưng vẫn chào “Con chào thầy ạ!”.\nCách nghĩ: khi gặp người mình kính trọng, người lịch sự thường có cử chỉ gì? Vì sao?\nTự kiểm tra: đáp án đúng nói về tình cảm, thái độ của bố."
@@ -1525,9 +1525,9 @@
      "q": "Việc làm nào của thầy giáo cũ khiến bố xúc động rưng rưng?",
      "options": [
       "Thầy lấy ra bài chính tả cũ của bố mà thầy vẫn giữ.",
-      "Thầy tặng bố một cuốn sách mới.",
-      "Thầy mời bố ở lại ăn cơm.",
-      "Thầy kể chuyện về các học trò khác."
+      "Thầy tặng bố một cuốn sách mới vừa mua ở hiệu sách.",
+      "Thầy mời hai bố con ở lại nhà cùng ăn bữa cơm trưa.",
+      "Thầy kể cho bố nghe chuyện về các học trò khác của thầy."
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Việc làm của thầy khiến bố cảm động nhất.\nDấu hiệu nhận biết: thầy lục giá sách, tìm ra một tờ giấy đã ngả vàng.\nCách nghĩ: tờ giấy ấy là gì? Vì sao bố cảm động khi thấy thầy còn giữ nó sau nhiều năm?\nTự kiểm tra: chi tiết đúng cho thấy thầy vẫn nhớ đến học trò cũ."
@@ -1536,10 +1536,10 @@
      "id": "t4-q11",
      "q": "Câu chuyện “Người thầy đầu tiên của bố tôi” ca ngợi điều gì?",
      "options": [
-      "tình bạn giữa hai bố con",
-      "vẻ đẹp của làng quê",
-      "sự giàu có của thầy giáo",
-      "truyền thống tôn sư trọng đạo, tình thầy trò thiêng liêng"
+      "tình cảm thân thiết như bạn bè giữa hai bố con",
+      "vẻ đẹp yên bình của làng quê nơi bố lớn lên",
+      "cuộc sống giàu có, sung túc của thầy giáo cũ",
+      "truyền thống tôn sư trọng đạo và tình thầy trò"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý nghĩa câu chuyện.\nDấu hiệu nhận biết: bố đã lớn tuổi vẫn tìm về thăm thầy giáo lớp Một.\nCách nghĩ: “tôn sư” là kính trọng thầy; câu chuyện cho thấy tình cảm của học trò với thầy ra sao?\nTự kiểm tra: ý nghĩa phải phù hợp chủ điểm Uống nước nhớ nguồn."
@@ -1548,10 +1548,10 @@
      "id": "t4-q12",
      "q": "Trong bài thơ “Ngựa biên phòng”, chú bộ đội cưỡi ngựa để làm gì?",
      "options": [
-      "đi chợ",
+      "đi chợ phiên vùng cao",
       "đi tuần tra biên giới",
-      "đi du lịch",
-      "đi thi chạy"
+      "đi du lịch khắp nơi",
+      "đi thi chạy ở lễ hội"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nhiệm vụ của chú bộ đội.\nDấu hiệu nhận biết: “biên phòng” là phòng giữ, bảo vệ vùng biên giới.\nCách nghĩ: bộ đội biên phòng ngày đêm làm gì ở vùng núi rừng biên giới?\nTự kiểm tra: công việc ấy vất vả trong sương mù, giá rét."
@@ -1560,10 +1560,10 @@
      "id": "t4-q13",
      "q": "Chi tiết nào cho thấy các bạn nhỏ trong bản yêu quý ngựa biên phòng?",
      "options": [
-      "Các bạn cưỡi ngựa đi học.",
-      "Các bạn đặt tên cho ngựa.",
+      "Các bạn thay nhau cưỡi ngựa đi học mỗi ngày.",
+      "Các bạn sợ ngựa nên nép sau cửa đứng nhìn.",
       "Các bạn phơi cỏ thơm để mùa đông tặng ngựa.",
-      "Các bạn vẽ tranh ngựa."
+      "Các bạn nhờ ngựa chở củi, chở ngô về bản."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Việc làm thể hiện tình cảm của các bạn nhỏ với ngựa.\nDấu hiệu nhận biết: mùa đông vùng núi rất lạnh, cỏ tươi khan hiếm.\nCách nghĩ: các bạn chuẩn bị thứ gì để ngựa có cái ăn khi trời rét?\nTự kiểm tra: việc làm phải là chăm lo cho ngựa."
@@ -1584,10 +1584,10 @@
      "id": "t4-q15",
      "q": "Ý nghĩa của bài thơ “Ngựa biên phòng” là gì?",
      "options": [
-      "Ngựa là con vật chạy nhanh nhất.",
-      "Biên giới có nhiều cỏ thơm.",
-      "Nên nuôi ngựa ở nhà.",
-      "Nhắc chúng ta không quên công lao của những chú ngựa biên phòng cùng chú bộ đội bảo vệ biên giới."
+      "Khen ngựa là con vật chạy nhanh nhất ở vùng núi cao.",
+      "Tả vùng biên giới có nhiều đồng cỏ thơm quanh năm.",
+      "Khuyên mọi nhà nên nuôi ngựa để chở hàng và đi lại.",
+      "Nhắc ta nhớ công lao của ngựa và bộ đội biên phòng."
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Thông điệp của bài thơ.\nDấu hiệu nhận biết: bài nằm trong chủ điểm Uống nước nhớ nguồn.\nCách nghĩ: ngựa đã giúp chú bộ đội làm việc gì quan trọng? Chúng ta cần nhớ điều gì?\nTự kiểm tra: ý nghĩa đúng phải gắn với lòng biết ơn."
@@ -1728,10 +1728,10 @@
      "id": "t4-q27",
      "q": "Câu hỏi đúng cho trạng ngữ: “Vì đã cống hiến đời mình cho Tổ quốc, các liệt sĩ được nhân dân đời đời ghi ơn.” là:",
      "options": [
-      "Các liệt sĩ được ghi ơn ở đâu?",
+      "Các liệt sĩ được nhân dân đời đời ghi ơn ở đâu?",
       "Vì sao các liệt sĩ được nhân dân đời đời ghi ơn?",
-      "Khi nào các liệt sĩ được ghi ơn?",
-      "Các liệt sĩ được ghi ơn để làm gì?"
+      "Khi nào các liệt sĩ được nhân dân đời đời ghi ơn?",
+      "Các liệt sĩ được nhân dân đời đời ghi ơn để làm gì?"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Đặt câu hỏi cho trạng ngữ.\nDấu hiệu nhận biết: trạng ngữ bắt đầu bằng “Vì”.\nCách nghĩ: trạng ngữ cho biết lí do, vậy câu hỏi phải hỏi về điều gì?\nTự kiểm tra: câu hỏi “Ở đâu?”, “Khi nào?” không hỏi về lí do."
@@ -1753,9 +1753,9 @@
      "q": "Phần thân bài của bài văn thuật lại một sự việc cần trình bày thế nào?",
      "options": [
       "Thuật lại diễn biến theo trình tự thời gian, có chi tiết cụ thể.",
-      "Chỉ nêu cảm xúc, không cần kể diễn biến.",
-      "Kể lộn xộn, việc nào nhớ trước kể trước.",
-      "Chỉ ghi tên sự việc."
+      "Nêu cảm xúc của người viết, bỏ qua phần diễn biến của sự việc.",
+      "Kể tự do, việc nào nhớ trước thì kể trước, không cần thứ tự.",
+      "Ghi tên sự việc, thời gian và địa điểm rồi chuyển sang kết bài."
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách viết phần thân bài.\nDấu hiệu nhận biết: “thuật lại” là kể lại cho người khác hình dung được sự việc.\nCách nghĩ: để người đọc hiểu rõ việc gì xảy ra trước, việc gì xảy ra sau, con phải sắp xếp các ý thế nào?\nTự kiểm tra: cảm xúc chung thường đặt ở kết bài."
@@ -1764,10 +1764,10 @@
      "id": "t4-q30",
      "q": "Câu nào phù hợp làm mở bài cho bài văn thuật lại chuyến viếng lăng Bác?",
      "options": [
-      "Em rất tự hào và biết ơn Bác Hồ.",
-      "Sau đó, chúng em đi thăm nhà sàn của Bác.",
-      "Các chú bộ đội gác lăng đứng nghiêm trang.",
-      "Tháng Năm vừa qua, trường em tổ chức cho học sinh đi viếng lăng Bác Hồ."
+      "Em rất tự hào, biết ơn Bác Hồ và hứa sẽ chăm ngoan, học giỏi.",
+      "Sau đó, chúng em đi thăm nhà sàn, vườn cây và ao cá của Bác.",
+      "Các chú bộ đội gác lăng đứng nghiêm trang trong bộ quân phục trắng.",
+      "Tháng Năm vừa qua, trường em tổ chức cho học sinh viếng lăng Bác."
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Chọn câu mở bài.\nDấu hiệu nhận biết: mở bài giới thiệu sự việc: khi nào, ở đâu, ai tham gia.\nCách nghĩ: câu nào cho người đọc biết ngay sự việc sẽ được kể là gì?\nTự kiểm tra: câu có “Sau đó” là thân bài; câu nêu cảm xúc chung thường là kết bài."
@@ -1788,10 +1788,10 @@
      "id": "t4-q32",
      "q": "Trong câu “Vó ngựa như có mắt”, sự vật “vó ngựa” được so sánh với gì?",
      "options": [
-      "sắt thép",
-      "gió bay",
-      "một vật có mắt (biết nhìn đường)",
-      "mặt đường"
+      "thanh sắt thép cứng, chắc",
+      "làn gió bay qua núi rừng",
+      "vật có mắt, biết nhìn đường",
+      "mặt đường bằng phẳng, êm"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Vế được so sánh với “vó ngựa”.\nDấu hiệu nhận biết: phần đứng sau từ “như”.\nCách nghĩ: câu thơ muốn nói vó ngựa bước đi chắc chắn, không vấp ngã giống như thế nào?\nTự kiểm tra: “sắt thép” được so sánh với chân ngựa ở câu thơ khác."
@@ -1896,10 +1896,10 @@
      "id": "t5-q4",
      "q": "Vì sao cây đa được gọi là “cây đa nghìn năm”?",
      "options": [
-      "Vì cây có nghìn cái lá.",
-      "Vì cây cao nghìn mét.",
-      "Vì cây đã có từ rất lâu đời, gắn với tuổi thơ nhiều thế hệ.",
-      "Vì cây được trồng năm nghìn."
+      "Vì người trong làng đếm được trên cây có đúng nghìn cái lá.",
+      "Vì cây cao tới nghìn mét, đứng ở xa vẫn nhìn thấy ngọn.",
+      "Vì cây có từ rất lâu đời, gắn với tuổi thơ nhiều thế hệ.",
+      "Vì cây được dân làng trồng vào đúng năm một nghìn."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ý nghĩa của tên gọi “cây đa nghìn năm”.\nDấu hiệu nhận biết: “nghìn năm” nói về thời gian.\nCách nghĩ: một cây được gọi như vậy vì đã tồn tại bao lâu? Bao nhiêu thế hệ đã chơi dưới gốc cây?\nTự kiểm tra: đáp án đúng nói về tuổi của cây, không phải số lá hay độ cao."
@@ -1909,9 +1909,9 @@
      "q": "Cây đa gắn bó với tuổi thơ của tác giả như thế nào?",
      "options": [
       "Chiều chiều, tác giả cùng bạn bè ra gốc đa hóng mát.",
-      "Tác giả trồng cây đa này.",
-      "Tác giả hay chặt cành đa.",
-      "Tác giả chưa bao giờ đến gốc đa."
+      "Hồi nhỏ, tác giả cùng ông nội trồng cây đa này ở đầu làng.",
+      "Mùa hè, tác giả hay trèo lên chặt cành đa về làm củi.",
+      "Tác giả nghe kể về cây đa chứ chưa từng đến gốc cây."
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Kỉ niệm tuổi thơ bên cây đa.\nDấu hiệu nhận biết: đoạn cuối bài tả cảnh buổi chiều ở gốc đa.\nCách nghĩ: lũ trẻ trong xóm thường làm gì ở gốc đa vào những buổi chiều hè?\nTự kiểm tra: cây đa nghìn năm nên tác giả không thể là người trồng."
@@ -1944,10 +1944,10 @@
      "id": "t5-q8",
      "q": "Nhan đề “Bước mùa xuân” muốn nói điều gì?",
      "options": [
-      "Mùa xuân là mùa đi bộ.",
-      "Mọi người đi chơi xuân.",
-      "Những thay đổi của cảnh vật khi mùa xuân đến.",
-      "Mùa xuân rất ngắn."
+      "Mùa xuân là mùa thích hợp để mọi người đi bộ.",
+      "Mọi người rủ nhau đi chơi xuân khắp mọi nơi.",
+      "Cảnh vật có những thay đổi khi mùa xuân đến.",
+      "Mùa xuân rất ngắn, vừa mới đến đã vội đi mất."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ý nghĩa nhan đề bài thơ.\nDấu hiệu nhận biết: bài thơ tả mưa, nắng, gió, hoa, chim... đổi khác khi xuân về.\nCách nghĩ: “bước” ở đây gợi mùa xuân đang làm gì? Khi mùa xuân “bước” tới, cảnh vật ra sao?\nTự kiểm tra: ý nghĩa đúng phải bao quát nội dung bài thơ."
@@ -1980,10 +1980,10 @@
      "id": "t5-q11",
      "q": "Trong bài “Đi hội chùa Hương”, khi mùa xuân về, rừng mơ được tả thế nào?",
      "options": [
-      "Rừng mơ trụi lá.",
-      "Rừng mơ khô héo.",
-      "Rừng mơ bị chặt hết.",
-      "Rừng mơ “thay áo mới”, hoa nở rộ."
+      "Rừng mơ rụng hết lá, cành trơ trụi.",
+      "Rừng mơ khô héo vì nắng hạn kéo dài.",
+      "Rừng mơ bị chặt hết để làm đường đi.",
+      "Rừng mơ như thay áo mới, hoa nở rộ."
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Hình ảnh rừng mơ mùa xuân.\nDấu hiệu nhận biết: câu thơ dùng nhân hoá, coi rừng mơ như con người.\nCách nghĩ: ngày Tết, con người thường mặc gì? Rừng mơ cũng “làm” như vậy khi hoa nở.\nTự kiểm tra: mùa xuân cây cối tươi tốt, không khô héo."
@@ -2004,10 +2004,10 @@
      "id": "t5-q13",
      "q": "Khổ thơ cuối bài “Đi hội chùa Hương” muốn nói điều gì?",
      "options": [
-      "Người đi hội chỉ để mua đồ.",
-      "Đi hội rất mệt.",
-      "Người Việt đi chùa không chỉ để lễ Phật mà còn để thăm đất nước, thêm yêu quê hương.",
-      "Chùa Hương rất xa."
+      "Người đi hội chủ yếu để mua sắm đồ lưu niệm và các món ăn ngon.",
+      "Đi hội chùa Hương rất mệt vì phải leo núi và chen chúc cả ngày.",
+      "Đi hội không chỉ để lễ Phật mà còn để thăm và thêm yêu đất nước.",
+      "Chùa Hương ở rất xa nên mỗi người nên đi một lần trong đời."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Thông điệp của khổ thơ cuối.\nDấu hiệu nhận biết: câu thơ “Người đi thăm đất nước”.\nCách nghĩ: ngoài việc lễ chùa, người đi hội còn được ngắm cảnh gì, hiểu thêm gì về đất nước?\nTự kiểm tra: đáp án đúng thể hiện tình yêu, niềm tự hào về đất nước."
@@ -2088,10 +2088,10 @@
      "id": "t5-q20",
      "q": "Trạng ngữ chỉ phương tiện thường trả lời câu hỏi nào?",
      "options": [
-      "Khi nào?",
-      "Ở đâu?",
+      "Khi nào? Lúc mấy giờ?",
+      "Ở đâu? Chỗ nào?",
       "Bằng gì? Với cái gì?",
-      "Vì sao?"
+      "Vì sao? Do đâu?"
      ],
      "answer": 2,
      "recall": true,
@@ -2186,10 +2186,10 @@
      "id": "t5-q28",
      "q": "Trong bài “Cây cà chua” (Ngô Văn Phú), tác giả tả cây theo trình tự nào?",
      "options": [
-      "từ ngọn xuống gốc",
-      "từ xa đến gần",
-      "theo từng thời kì phát triển của cây (vươn ngọn, toả tán, nở hoa, ra quả, quả chín)",
-      "theo màu sắc từ đậm đến nhạt"
+      "theo từng bộ phận của cây, từ ngọn xuống gốc",
+      "theo khoảng cách, từ xa đến gần",
+      "theo từng thời kì phát triển của cây",
+      "theo màu sắc của lá, từ đậm đến nhạt"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Trình tự miêu tả trong bài Cây cà chua.\nDấu hiệu nhận biết: bài kể cây lớn dần lên, rồi có hoa, có quả.\nCách nghĩ: các ý trong bài được sắp xếp theo vị trí các bộ phận hay theo thời gian cây lớn lên?\nTự kiểm tra: có hai cách tả cây: theo bộ phận và theo thời kì phát triển."
@@ -2309,10 +2309,10 @@
      "id": "t6-q1",
      "q": "Trong bài “Những cánh buồm”, khi nghĩ về làng quê, hình ảnh đẹp nhất với tác giả là gì?",
      "options": [
-      "những cánh diều",
+      "những cánh diều trên đê",
       "những cánh buồm trên sông",
-      "những luỹ tre",
-      "những mái đình"
+      "những luỹ tre đầu làng",
+      "những mái đình cổ trong làng"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Hình ảnh đẹp nhất với tác giả.\nDấu hiệu nhận biết: tên bài đọc.\nCách nghĩ: bài văn tả kĩ sự vật gì trên con sông quê?\nTự kiểm tra: hình ảnh đúng phải được tả qua nhiều thời điểm khác nhau."
@@ -2334,9 +2334,9 @@
      "q": "Khi có dông bão, những cánh buồm như thế nào?",
      "options": [
       "được hạ xuống, cuộn tròn trên mui thuyền",
-      "căng phồng đẩy thuyền đi xa",
-      "bay lên trời",
-      "đổi sang màu đỏ"
+      "được căng phồng lên, đẩy thuyền đi thật xa",
+      "bị gió giật tung, bay vút lên trời cao",
+      "bị ướt sũng, đổi dần sang màu đỏ thẫm"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cánh buồm lúc dông bão.\nDấu hiệu nhận biết: dông bão gió rất mạnh, nguy hiểm.\nCách nghĩ: nếu vẫn căng buồm trong bão, thuyền có an toàn không? Người lái thuyền sẽ làm gì với cánh buồm?\nTự kiểm tra: buồm căng phồng là lúc gió lộng vừa phải."
@@ -2345,10 +2345,10 @@
      "id": "t6-q4",
      "q": "Bài “Những cánh buồm” chủ yếu ca ngợi điều gì?",
      "options": [
-      "sự giàu có của làng chài",
-      "nghề đánh cá",
-      "những cơn dông bão",
-      "vẻ đẹp của những cánh buồm trên dòng sông quê hương"
+      "sự giàu có của những làng chài ở ven sông",
+      "nghề đánh cá vất vả của người dân trên sông nước",
+      "sức mạnh đáng sợ của những cơn dông bão trên sông",
+      "vẻ đẹp của những cánh buồm trên dòng sông quê"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nội dung chính của bài.\nDấu hiệu nhận biết: bài tả buồm lúc nắng, lúc gió, lúc bão và nói buồm “chung thuỷ cùng con người”.\nCách nghĩ: tác giả yêu, khen ngợi hình ảnh nào suốt bài?\nTự kiểm tra: nội dung chính phải bao quát cả bài."
@@ -2393,9 +2393,9 @@
      "id": "t6-q8",
      "q": "Trong bài “Cái cầu”, cầu tre được so sánh với gì?",
      "options": [
-      "sợi tơ",
-      "ngọn gió",
-      "lá tre",
+      "sợi tơ giăng qua sông",
+      "ngọn gió trên sông",
+      "chiếc lá tre trôi sông",
       "chiếc võng trên sông"
      ],
      "answer": 3,
@@ -2405,22 +2405,22 @@
      "id": "t6-q9",
      "q": "Trong bài “Đường đi Sa Pa”, cụm từ “thoắt cái” được lặp lại nhằm nhấn mạnh điều gì?",
      "options": [
-      "Đường đi Sa Pa rất ngắn.",
-      "Một ngày ở Sa Pa như trải qua nhiều mùa, thật bất ngờ, thú vị.",
-      "Ở Sa Pa trời luôn mưa.",
-      "Tác giả đi rất nhanh."
+      "Đường đi Sa Pa rất ngắn, đi một lúc là đã đến nơi.",
+      "Cảnh Sa Pa đổi thay nhanh trong một ngày, thật bất ngờ.",
+      "Ở Sa Pa trời mưa suốt ngày, cảnh vật mờ mịt hơi nước.",
+      "Tác giả đi xe rất nhanh nên không kịp ngắm cảnh vật."
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Tác dụng của từ “thoắt cái”.\nDấu hiệu nhận biết: sau mỗi “thoắt cái” là một cảnh của một mùa khác nhau (lá vàng rơi, mưa tuyết, hoa nở...).\nCách nghĩ: “thoắt cái” nghĩa là rất nhanh. Cảnh đổi mùa nhanh như vậy gợi cảm giác gì?\nTự kiểm tra: ý đúng nói về sự thay đổi của thiên nhiên Sa Pa."
+     "hint": "Đề hỏi gì? Tác dụng của từ “thoắt cái”.\nDấu hiệu nhận biết: sau mỗi “thoắt cái” là một cảnh của một mùa khác nhau (lá vàng rơi, mưa tuyết, hoa nở...).\nCách nghĩ: “thoắt cái” gợi điều gì về thời gian? Nhiều cảnh như thế nối tiếp nhau thì người ngắm cảnh cảm thấy ra sao?\nTự kiểm tra: tác giả có dừng lại ngắm lá, ngắm tuyết, ngắm hoa không? Loại ý không khớp với điều đó."
     },
     {
      "id": "t6-q10",
      "q": "Tác giả gọi Sa Pa là gì?",
      "options": [
-      "thành phố sương mù",
-      "nóc nhà Đông Dương",
+      "thành phố sương mù đẹp nhất trên vùng núi của nước ta",
+      "nóc nhà Đông Dương, nơi có đỉnh núi cao nhất nước ta",
       "món quà tặng diệu kì mà thiên nhiên dành cho đất nước ta",
-      "thủ đô gió ngàn"
+      "thủ đô gió ngàn, nơi Bác Hồ từng sống và làm việc"
      ],
      "answer": 2,
      "recall": true,
@@ -2430,10 +2430,10 @@
      "id": "t6-q11",
      "q": "Cảnh nào được tả trên đường đi Sa Pa?",
      "options": [
-      "mây trắng lướt qua cửa kính ô tô, hoa chuối đỏ, ngựa ăn cỏ trong vườn đào",
-      "sóng biển vỗ bờ, cát trắng",
-      "toà nhà cao tầng, đèn điện sáng",
-      "sa mạc cát vàng"
+      "mây trắng lướt qua cửa kính ô tô, ngựa ăn cỏ trong vườn đào",
+      "sóng biển vỗ bờ cát trắng, đoàn thuyền đánh cá trở về bến",
+      "toà nhà cao tầng sáng ánh đèn, xe cộ đi lại đông như nước chảy",
+      "sa mạc cát vàng trải dài, đàn lạc đà chậm rãi bước đi"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cảnh vật trên đường lên Sa Pa.\nDấu hiệu nhận biết: Sa Pa là vùng núi cao ở Tây Bắc.\nCách nghĩ: đường lên núi cao có thể thấy mây sát bên, cây rừng, thác nước... Lựa chọn nào hợp với vùng núi?\nTự kiểm tra: loại cảnh biển và cảnh thành phố lớn."
@@ -2454,10 +2454,10 @@
      "id": "t6-q13",
      "q": "Mẹ kể cho Ki-a kỉ niệm nào ở làng Chùa?",
      "options": [
-      "mẹ đi học bằng thuyền",
-      "thuở nhỏ mẹ được ông ngoại đưa ra đê thả diều, làm chong chóng từ lá dứa dại",
-      "mẹ trồng cây đa ở đầu làng",
-      "mẹ đi hội chùa Hương"
+      "mẹ đi học bằng thuyền cùng các bạn trong mùa nước lũ",
+      "mẹ được ông ngoại đưa ra đê thả diều, làm chong chóng",
+      "mẹ cùng bà ngoại trồng cây đa ở ngay đầu làng Chùa",
+      "mẹ theo cả nhà đi hội chùa Hương vào dịp đầu năm mới"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Kỉ niệm tuổi thơ của mẹ.\nDấu hiệu nhận biết: kỉ niệm có ông ngoại, con đê và lá dứa dại.\nCách nghĩ: trẻ con ở làng quê ngày xưa thường chơi trò gì trên đê lộng gió? Lá dứa dại dùng làm đồ chơi gì?\nTự kiểm tra: kỉ niệm đúng phải gắn với làng Chùa."
@@ -2466,10 +2466,10 @@
      "id": "t6-q14",
      "q": "Việc Ki-a thường mơ thấy quê ngoại nói lên điều gì?",
      "options": [
-      "Ki-a không thích sống ở Mỹ.",
-      "Ki-a muốn đi du lịch khắp nơi.",
-      "Ki-a có tình cảm sâu đậm, tha thiết, luôn nhớ thương quê hương.",
-      "Ki-a sợ đi máy bay."
+      "Ki-a không thích sống ở Mỹ vì không có bạn bè thân.",
+      "Ki-a muốn được đi du lịch khắp nơi trên thế giới.",
+      "Ki-a có tình cảm sâu đậm, luôn nhớ thương quê hương.",
+      "Ki-a sợ đi máy bay nên chưa dám về thăm quê ngoại."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ý nghĩa của giấc mơ về quê ngoại.\nDấu hiệu nhận biết: Ki-a mơ thấy người làng Chùa, cánh đồng, dòng sông.\nCách nghĩ: người ta thường mơ về những nơi, những người mình như thế nào?\nTự kiểm tra: ý đúng nói về tình cảm với quê hương."
@@ -2502,10 +2502,10 @@
      "id": "t6-q17",
      "q": "Dấu ngoặc đơn dùng để làm gì?",
      "options": [
-      "đánh dấu lời đối thoại",
-      "kết thúc câu hỏi",
-      "đánh dấu phần chú thích (giải thích, bổ sung thông tin)",
-      "ngăn cách các từ cùng loại"
+      "đánh dấu lời đối thoại của nhân vật",
+      "kết thúc một câu hỏi hoặc câu cảm",
+      "đánh dấu phần chú thích trong câu",
+      "ngăn cách các từ ngữ cùng loại"
      ],
      "answer": 2,
      "recall": true,
@@ -2588,10 +2588,10 @@
      "id": "t6-q24",
      "q": "Mở bài gián tiếp trong bài văn tả cây cối là cách mở bài:",
      "options": [
-      "nói về cảnh vật, không gian xung quanh rồi mới dẫn đến cây định tả",
-      "giới thiệu ngay cây định tả",
-      "tả ngay lá cây",
-      "nêu tình cảm với cây"
+      "nói về cảnh vật xung quanh rồi mới dẫn đến cây định tả",
+      "giới thiệu ngay tên cây định tả và nơi cây được trồng",
+      "tả ngay hình dáng, màu sắc của lá cây trong câu đầu tiên",
+      "nêu ngay tình cảm yêu quý của em dành cho cây định tả"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Đặc điểm của mở bài gián tiếp.\nDấu hiệu nhận biết: “gián tiếp” là không đi thẳng vào vấn đề.\nCách nghĩ: “trực tiếp” là giới thiệu ngay; vậy “gián tiếp” là bắt đầu từ đâu rồi mới đến cây?\nTự kiểm tra: tả lá cây thuộc phần thân bài."
@@ -2612,9 +2612,9 @@
      "id": "t6-q26",
      "q": "Kết bài mở rộng trong bài văn tả cây cối là:",
      "options": [
-      "chỉ nhận xét ngắn gọn về cây",
-      "tả thêm thân cây",
-      "giới thiệu tên cây",
+      "nhận xét thật ngắn gọn về cây, không nói thêm điều gì khác",
+      "tả thêm thân cây, cành cây mà phần thân bài chưa tả hết",
+      "giới thiệu tên cây, nơi trồng cây và người đã trồng cây",
       "bày tỏ tình cảm, kỉ niệm hoặc suy nghĩ của người viết về cây"
      ],
      "answer": 3,
@@ -2624,10 +2624,10 @@
      "id": "t6-q27",
      "q": "Câu nào là kết bài mở rộng cho bài văn tả cây bàng ở sân trường?",
      "options": [
-      "Cây bàng có tán lá xanh.",
-      "Cây bàng ở giữa sân trường.",
-      "Dù sau này xa trường, em vẫn sẽ nhớ mãi cây bàng thân thuộc ấy.",
-      "Lá bàng to như bàn tay."
+      "Cây bàng có tán lá xanh um, xoè rộng như một chiếc ô khổng lồ.",
+      "Cây bàng đứng ở giữa sân trường, ngay trước cửa lớp em học.",
+      "Dù sau này xa trường, em vẫn nhớ mãi cây bàng thân thuộc ấy.",
+      "Lá bàng to như bàn tay người lớn, mặt trên xanh bóng và nhẵn."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Chọn câu kết bài mở rộng.\nDấu hiệu nhận biết: kết bài mở rộng nêu tình cảm, kỉ niệm, suy nghĩ của người viết.\nCách nghĩ: câu nào bày tỏ tình cảm lâu dài của em với cây?\nTự kiểm tra: câu tả tán lá, lá cây là câu của thân bài."
@@ -2636,10 +2636,10 @@
      "id": "t6-q28",
      "q": "Khi lập dàn ý bài văn tả cây phượng, phần thân bài nên tả gì?",
      "options": [
-      "tả bao quát cây rồi tả từng bộ phận: rễ, thân, cành, lá, hoa",
-      "chỉ kể tên các bạn trong lớp",
-      "tả ngôi trường và lớp học",
-      "kể chuyện đi chơi ngày hè"
+      "tả bao quát cây rồi tả từng bộ phận của cây",
+      "kể tên các bạn trong lớp hay ngồi chơi dưới gốc cây",
+      "tả ngôi trường, lớp học và khoảng sân quanh cây",
+      "kể chuyện đi chơi ngày hè khi hoa phượng đã nở"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nội dung thân bài khi tả cây.\nDấu hiệu nhận biết: thân bài là phần miêu tả chính.\nCách nghĩ: muốn người đọc hình dung cây phượng, con cần tả những gì của cây? Tả theo thứ tự nào?\nTự kiểm tra: nội dung thân bài phải xoay quanh cây phượng."
@@ -2660,10 +2660,10 @@
      "id": "t6-q30",
      "q": "Trong bài “Đường đi Sa Pa”, cảnh buổi chiều ở thị trấn nhỏ có gì?",
      "options": [
-      "trẻ em các dân tộc mặc trang phục sặc sỡ chơi đùa, phiên chợ đông vui lúc hoàng hôn",
-      "đoàn tàu hoả chạy qua",
-      "những con thuyền buồm trên sông",
-      "đàn cò bay trên đồng lúa"
+      "trẻ em các dân tộc chơi đùa, phiên chợ đông vui lúc hoàng hôn",
+      "đoàn tàu hoả chạy qua, hành khách vẫy tay chào người dân",
+      "những con thuyền buồm nối nhau trên sông về bến lúc trời tối",
+      "đàn cò trắng bay trên đồng lúa, trâu thong thả về làng"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cảnh thị trấn Sa Pa lúc chiều.\nDấu hiệu nhận biết: Sa Pa là nơi có nhiều dân tộc như Mông, Tu Dí, Phù Lá.\nCách nghĩ: ở phố huyện miền núi lúc chiều, ai đang vui chơi? Hoàng hôn có hoạt động gì đông người?\nTự kiểm tra: thuyền buồm là hình ảnh của bài Những cánh buồm."
@@ -2672,10 +2672,10 @@
      "id": "t6-q31",
      "q": "Câu nào dùng dấu ngoặc đơn đúng?",
      "options": [
-      "Bạn (Lan) nói: “Mình đi nhé!”",
-      "(Hôm nay) trời đẹp.",
+      "(Bạn Lan) nói với em: “Mình đi trước nhé, hẹn gặp lại!”",
+      "(Cả nhà em) cùng nhau đi dã ngoại vì hôm nay trời đẹp.",
       "Hà Giang (một tỉnh miền núi phía Bắc) có nhiều cảnh đẹp.",
-      "Em thích (đọc) sách."
+      "Em thích (đọc) sách và truyện tranh vào mỗi buổi tối."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Chọn câu dùng dấu ngoặc đơn đúng công dụng.\nDấu hiệu nhận biết: phần trong ngoặc đơn là chú thích, giải thích thêm cho từ đứng trước.\nCách nghĩ: ở câu nào, phần trong ngoặc giải thích thêm một thông tin mới cho người đọc?\nTự kiểm tra: bỏ phần trong ngoặc, câu vẫn phải đủ ý; nếu bỏ mà câu mất bộ phận chính thì dùng ngoặc là sai."
@@ -2793,9 +2793,9 @@
      "id": "t7-q4",
      "q": "Chi tiết nào cho thấy động vật ở Ngô-rông-gô-rô sống tự do, không sợ bị săn bắn?",
      "options": [
-      "Động vật trốn sâu trong rừng.",
-      "Động vật bị nhốt trong chuồng.",
-      "Động vật bỏ chạy khi thấy người.",
+      "Voi trốn sâu trong rừng mỗi khi nghe tiếng xe chạy.",
+      "Voi bị nhốt trong chuồng sắt cho du khách đến xem.",
+      "Voi bỏ chạy thật nhanh khi nhìn thấy du khách.",
       "Voi đi qua đường ngay trước mũi xe của du khách."
      ],
      "answer": 3,
@@ -2817,10 +2817,10 @@
      "id": "t7-q6",
      "q": "Bức thư trong bài “Ngôi nhà của yêu thương” được gửi cho ai?",
      "options": [
-      "bố của người viết",
+      "bố đang đi công tác xa nhà",
       "một bạn nhỏ không có nhà ở",
-      "cô giáo chủ nhiệm",
-      "một nhà báo"
+      "cô giáo chủ nhiệm của mình",
+      "nhà báo viết bài báo ấy"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Người nhận bức thư.\nDấu hiệu nhận biết: người viết đã đọc một bài báo bố đưa cho.\nCách nghĩ: bài báo nói về những bạn nhỏ có hoàn cảnh thế nào? Người viết thương ai?\nTự kiểm tra: người nhận thư có liên quan đến tên bài “Ngôi nhà...”."
@@ -2829,10 +2829,10 @@
      "id": "t7-q7",
      "q": "Người viết thư trong bài “Ngôi nhà của yêu thương” mơ ước điều gì?",
      "options": [
-      "có thật nhiều đồ chơi",
-      "được đi du lịch khắp thế giới",
-      "cùng xây những ngôi nhà rất to cho tất cả các bạn trên thế giới sống chung",
-      "có một khu vườn riêng"
+      "có thật nhiều đồ chơi đẹp để chơi cùng các bạn trong lớp",
+      "được đi du lịch khắp thế giới cùng bố mẹ và bạn bè",
+      "cùng xây những ngôi nhà to cho các bạn trên thế giới",
+      "có một khu vườn riêng để trồng những loài hoa mình thích"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ước mơ của người viết thư.\nDấu hiệu nhận biết: câu “những ngôi nhà rất to, triệu triệu gian”.\nCách nghĩ: người viết thương bạn không có nhà, vậy người viết muốn làm gì cho các bạn ấy?\nTự kiểm tra: ước mơ đúng là ước mơ cho mọi người, không chỉ cho riêng mình."
@@ -2841,10 +2841,10 @@
      "id": "t7-q8",
      "q": "Các câu hỏi trong bức thư (vd “Bạn ơi, thế bạn ăn cơm ở đâu?”) thể hiện điều gì?",
      "options": [
-      "sự cảm thông, quan tâm đến cuộc sống khó khăn của bạn nhỏ",
-      "người viết muốn mời bạn đến ăn cơm",
-      "người viết không biết gì",
-      "người viết đang trách bạn"
+      "sự cảm thông, quan tâm đến cuộc sống khó khăn của bạn",
+      "ý khoe với bạn nhỏ về bữa cơm ngon ở nhà mình",
+      "sự ngạc nhiên vì bạn nhỏ không chịu về nhà ăn cơm",
+      "ý trách bạn nhỏ hay đi chơi xa, không ở nhà"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tình cảm ẩn sau những câu hỏi.\nDấu hiệu nhận biết: người viết hỏi về chỗ ăn, chỗ ngủ của bạn không có nhà.\nCách nghĩ: khi ta hỏi han người gặp khó khăn như vậy, ta đang lo lắng hay vui đùa?\nTự kiểm tra: lời hỏi han nhẹ nhàng không phải là trách móc."
@@ -2877,10 +2877,10 @@
      "id": "t7-q11",
      "q": "Hậu quả nào của băng tan ảnh hưởng đến con người?",
      "options": [
-      "Mực nước biển dâng, đất ven biển nhiễm mặn, một số đảo có thể bị nhấn chìm.",
-      "Trời có nhiều tuyết hơn.",
-      "Cây cối mọc nhanh hơn.",
-      "Biển rút ra xa."
+      "Nước biển dâng, đất nhiễm mặn, đảo có thể bị ngập.",
+      "Trời có nhiều tuyết hơn, mùa đông kéo dài suốt cả năm.",
+      "Cây cối mọc nhanh hơn, mùa màng năm nào cũng bội thu.",
+      "Biển rút ra xa, đất liền rộng thêm, có thêm chỗ ở mới."
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tác hại của băng tan với con người.\nDấu hiệu nhận biết: băng tan thành nước chảy ra biển.\nCách nghĩ: nước biển nhiều thêm thì mực nước biển sẽ thế nào? Vùng đất thấp ven biển, các đảo nhỏ sẽ ra sao?\nTự kiểm tra: băng tan làm nước biển nhiều lên, không thể làm biển rút."
@@ -2889,10 +2889,10 @@
      "id": "t7-q12",
      "q": "Bài “Băng tan” muốn nhắn nhủ con người điều gì?",
      "options": [
-      "Nên đến Bắc Cực du lịch.",
-      "Nên nuôi gấu Bắc Cực.",
-      "Cần chung tay bảo vệ môi trường, đó cũng là bảo vệ sự sống của chính mình.",
-      "Nên làm nhiều nước đá."
+      "Nên đến Bắc Cực du lịch trước khi băng ở đó tan hết.",
+      "Nên đưa gấu Bắc Cực về nuôi ở nơi có khí hậu mát mẻ.",
+      "Chung tay bảo vệ môi trường cũng là bảo vệ chính mình.",
+      "Nên làm thật nhiều nước đá để thả xuống biển cho mát."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Thông điệp của bài đọc.\nDấu hiệu nhận biết: phần cuối bài nêu giải pháp.\nCách nghĩ: muốn Trái Đất không nóng lên, băng không tan, mọi người phải cùng làm gì?\nTự kiểm tra: thông điệp đúng gắn với chủ điểm Vì một thế giới bình yên."
@@ -3093,10 +3093,10 @@
      "id": "t7-q29",
      "q": "Khi viết đoạn văn tưởng tượng (vd một kết thúc khác cho câu chuyện), điều quan trọng nhất là gì?",
      "options": [
-      "Chép lại nguyên văn câu chuyện.",
-      "Chi tiết tưởng tượng phải hợp lí, phù hợp với nội dung câu chuyện và tính cách nhân vật.",
-      "Thay đổi hết tên nhân vật.",
-      "Viết càng ngắn càng tốt."
+      "Câu chuyện phải được chép lại đúng nguyên văn từng chữ một.",
+      "Chi tiết phải hợp lí, phù hợp với câu chuyện và nhân vật.",
+      "Tên nhân vật và nơi chốn trong chuyện phải được thay đổi hết.",
+      "Đoạn văn phải viết càng ngắn càng tốt cho người đọc đỡ mệt."
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Yêu cầu quan trọng của đoạn văn tưởng tượng.\nDấu hiệu nhận biết: tưởng tượng nhưng vẫn dựa trên câu chuyện đã có.\nCách nghĩ: nếu tưởng tượng ra chi tiết không liên quan hoặc trái ngược tính cách nhân vật, người đọc có thấy hợp lí không?\nTự kiểm tra: chép nguyên văn thì không còn là tưởng tượng."
@@ -3129,10 +3129,10 @@
      "id": "t7-q32",
      "q": "Bài “Khu bảo tồn động vật hoang dã Ngô-rông-gô-rô” có nội dung chính là gì?",
      "options": [
-      "Giới thiệu khu bảo tồn Ngô-rông-gô-rô và các loài động vật sống tự do ở đó.",
-      "Kể chuyện một chuyến đi săn ở châu Phi.",
-      "Hướng dẫn cách nuôi sư tử.",
-      "Kể về một ngọn núi lửa đang phun."
+      "Giới thiệu khu bảo tồn và các loài động vật sống tự do ở đó.",
+      "Kể chuyện một chuyến đi săn thú dữ của du khách ở châu Phi.",
+      "Hướng dẫn cách nuôi và chăm sóc sư tử trong vườn thú.",
+      "Kể về một ngọn núi lửa đang phun khiến các con vật bỏ chạy."
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nội dung chính của bài đọc.\nDấu hiệu nhận biết: bài nói vị trí, tên gọi, các loài vật và cuộc sống của chúng.\nCách nghĩ: tóm lại, bài đọc giới thiệu về nơi nào và điều gì ở nơi đó?\nTự kiểm tra: ở khu bảo tồn, động vật không bị săn bắn."
@@ -3237,10 +3237,10 @@
      "id": "t8-q4",
      "q": "Vì sao Pa-ri được gọi là “kinh đô của ánh sáng”?",
      "options": [
-      "Vì Pa-ri ở gần Mặt Trời.",
-      "Vì buổi tối tháp Ép-phen được chiếu sáng bằng hệ thống đèn rất lớn, cả thành phố rực sáng.",
-      "Vì ở Pa-ri trời luôn nắng.",
-      "Vì người Pa-ri thích màu vàng."
+      "Vì Pa-ri nằm ở vùng đất cao, gần Mặt Trời hơn nơi khác.",
+      "Vì buổi tối, tháp Ép-phen sáng đèn, cả thành phố rực sáng.",
+      "Vì ở Pa-ri trời nắng quanh năm, không có ngày mưa.",
+      "Vì người Pa-ri thích sơn nhà cửa, đường phố màu vàng."
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lí do của tên gọi “kinh đô của ánh sáng”.\nDấu hiệu nhận biết: bà Mi-su kể về hệ thống 20 000 ngọn đèn và 336 máy chiếu sáng.\nCách nghĩ: ánh sáng ở đây đến từ thiên nhiên hay từ hệ thống đèn của con người? Khi nào nó lung linh nhất?\nTự kiểm tra: lí do đúng phải gắn với tháp Ép-phen."
@@ -3249,10 +3249,10 @@
      "id": "t8-q5",
      "q": "Vì sao Dương cảm thấy Pa-ri thân thiện hơn?",
      "options": [
-      "Vì Pa-ri có nhiều đồ ăn ngon.",
-      "Vì Dương nói giỏi tiếng Pháp.",
+      "Vì Pa-ri có nhiều món ăn ngon mà Dương rất thích.",
+      "Vì Dương nói giỏi tiếng Pháp nên kết bạn rất nhanh.",
       "Vì có bà Mi-su đi cùng, chỉ dẫn và quan tâm Dương.",
-      "Vì Pa-ri rất nhỏ."
+      "Vì Pa-ri rất nhỏ nên Dương đi đâu cũng không sợ lạc."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do Dương thấy Pa-ri gần gũi.\nDấu hiệu nhận biết: câu “Pa-ri trở nên thân thiện hơn nhờ có bà đấy ạ.”\nCách nghĩ: ở một thành phố xa lạ, điều gì làm mình thấy ấm áp, yên tâm?\nTự kiểm tra: từ “nhờ” trong câu nói của Dương chỉ ra lí do."
@@ -3262,9 +3262,9 @@
      "q": "Trong bài “Chuyến du lịch thú vị”, dấu gạch ngang ở đầu dòng được dùng để làm gì?",
      "options": [
       "đánh dấu lời nói trực tiếp của nhân vật",
-      "nối các từ trong liên danh",
-      "đánh dấu tên tác phẩm",
-      "kết thúc câu"
+      "nối các từ ngữ trong một liên danh",
+      "đánh dấu tên tác phẩm được nhắc đến",
+      "đánh dấu chỗ kết thúc của mỗi câu văn"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Công dụng của dấu gạch ngang trong bài đọc.\nDấu hiệu nhận biết: dấu gạch ngang đứng ở đầu dòng, trước câu “Ôi! Tháp Ép-phen đẹp quá!”.\nCách nghĩ: câu đứng sau dấu gạch ngang là lời của ai, nói ra thành tiếng hay chỉ là lời kể?\nTự kiểm tra: tên tác phẩm dùng dấu ngoặc kép."
@@ -3347,10 +3347,10 @@
      "id": "t8-q13",
      "q": "Hình ảnh “Thế giới thu nhỏ lại” trong bài “Ngày hội” muốn nói điều gì?",
      "options": [
-      "Trái Đất đang co lại.",
-      "Trại hè rất nhỏ, chật chội.",
-      "Các bạn ở trại hè đều rất nhỏ tuổi.",
-      "Thiếu nhi từ khắp nơi trên thế giới cùng tụ họp ở trại hè."
+      "Trái Đất đang co lại, ngày càng nhỏ hơn trước.",
+      "Trại hè rất nhỏ, chật chội, không đủ chỗ cho các bạn.",
+      "Các bạn đến trại hè đều rất nhỏ tuổi, chưa đi học.",
+      "Thiếu nhi khắp nơi trên thế giới cùng về trại hè."
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý nghĩa của hình ảnh.\nDấu hiệu nhận biết: trại hè có các bạn từ nhiều quốc gia.\nCách nghĩ: khi bạn bè của rất nhiều nước cùng có mặt ở một nơi, nơi đó giống như cả thế giới thế nào?\nTự kiểm tra: đây là cách nói hình ảnh, không phải Trái Đất co lại thật."
@@ -3395,10 +3395,10 @@
      "id": "t8-q17",
      "q": "Trong câu “Hoạ sĩ Trần Văn Cẩn (1910 – 1994) là tác giả bức tranh “Em Thuý”.”, dấu ngoặc đơn dùng để làm gì?",
      "options": [
-      "đánh dấu tên bức tranh",
-      "đánh dấu lời nói",
-      "nối liên danh",
-      "đánh dấu phần chú thích (năm sinh, năm mất)"
+      "đánh dấu tên bức tranh được nhắc đến trong câu",
+      "đánh dấu lời nói trực tiếp của hoạ sĩ",
+      "nối hai năm thành một liên danh trong câu",
+      "đánh dấu phần chú thích về năm sinh, năm mất"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Công dụng của dấu ngoặc đơn trong câu.\nDấu hiệu nhận biết: trong ngoặc đơn là hai con số chỉ năm.\nCách nghĩ: hai con số ấy giải thích thêm điều gì về hoạ sĩ?\nTự kiểm tra: tên bức tranh được đặt trong dấu câu khác."
@@ -3431,10 +3431,10 @@
      "id": "t8-q20",
      "q": "Trong thư điện tử, phần “chủ đề” (tiêu đề thư) nên viết thế nào?",
      "options": [
-      "viết thật dài, kể hết mọi chuyện",
-      "để trống",
-      "viết lời chào tạm biệt",
-      "nêu ngắn gọn nội dung chính để người nhận biết ngay thư nói về gì"
+      "viết thật dài, kể hết mọi chuyện trong thư",
+      "để trống cho người nhận thư tự đoán",
+      "viết lời chào tạm biệt và kí tên người gửi",
+      "nêu ngắn gọn nội dung chính của bức thư"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách viết chủ đề thư điện tử.\nDấu hiệu nhận biết: chủ đề hiện ra trong hộp thư trước khi người nhận mở thư.\nCách nghĩ: nhìn vào chủ đề, người nhận cần biết được điều gì? Vậy chủ đề nên dài hay ngắn?\nTự kiểm tra: ví dụ chủ đề “Thư thăm bạn”."
@@ -3443,10 +3443,10 @@
      "id": "t8-q21",
      "q": "Trong thư thăm bạn ở xa, phần mở đầu thường viết gì?",
      "options": [
-      "thăm hỏi sức khoẻ, gia đình, việc học tập của bạn",
-      "kể về trận bóng đá hôm qua",
-      "ghi họ tên và chữ kí",
-      "đính kèm ảnh"
+      "thăm hỏi sức khoẻ, việc học tập của bạn",
+      "kể tỉ mỉ về trận bóng đá hôm qua",
+      "ghi họ tên và chữ kí của người viết thư",
+      "dặn bạn xem những bức ảnh đính kèm"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nội dung phần đầu bức thư.\nDấu hiệu nhận biết: lâu ngày không gặp, điều đầu tiên ta muốn biết về bạn là gì?\nCách nghĩ: khi gặp lại một người bạn, câu đầu tiên con thường hỏi là gì?\nTự kiểm tra: chữ kí, họ tên viết ở cuối thư."
@@ -3553,9 +3553,9 @@
      "q": "Điền trạng ngữ chỉ mục đích thích hợp: “..., chúng ta cần chung tay bảo vệ môi trường.”",
      "options": [
       "Để Trái Đất mãi xanh tươi",
-      "Vì trời mưa",
-      "Bằng đôi tay",
-      "Hôm qua"
+      "Vì rác thải ngày càng nhiều",
+      "Bằng những việc làm nhỏ",
+      "Hôm qua, lúc tan học"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Chọn trạng ngữ chỉ mục đích.\nDấu hiệu nhận biết: trạng ngữ chỉ mục đích trả lời câu hỏi “Để làm gì?”.\nCách nghĩ: chúng ta bảo vệ môi trường nhằm đạt được điều gì? Lựa chọn nào mở đầu bằng từ chỉ mục đích?\nTự kiểm tra: “Hôm qua” chỉ thời gian, không chỉ mục đích."
@@ -3564,10 +3564,10 @@
      "id": "t8-q31",
      "q": "Câu nào sau đây dùng dấu gạch ngang để đánh dấu phần chú thích?",
      "options": [
-      "– Cháu chào bà ạ!",
-      "Pa-xcan thấy bố mình – một viên chức tài chính – vẫn cặm cụi làm việc.",
-      "Tuyến đường Hà Nội – Hải Phòng rất đông xe.",
-      "Nội quy lớp gồm: – giữ trật tự; – làm bài đầy đủ."
+      "– Cháu chào bà ạ! Bà đang đi đâu đấy ạ?",
+      "Bố Pa-xcan – một viên chức tài chính – vẫn cặm cụi làm việc.",
+      "Tuyến đường Hà Nội – Hải Phòng hôm nay rất đông xe cộ đi lại.",
+      "Nội quy lớp gồm: – giữ trật tự; – làm bài tập đầy đủ."
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tìm câu có dấu gạch ngang dùng để chú thích, giải thích.\nDấu hiệu nhận biết: phần chú thích nằm giữa hai dấu gạch ngang, giải thích thêm cho từ đứng trước.\nCách nghĩ: ở câu nào, phần giữa hai dấu gạch cho biết thêm người đó là ai?\nTự kiểm tra: gạch ngang đầu dòng trước lời nói là đánh dấu lời nhân vật; giữa hai tên địa danh là nối liên danh."

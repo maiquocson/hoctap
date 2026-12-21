@@ -57,9 +57,9 @@
      "id": "t1-q1",
      "q": "Theo sách, thực vật cần những yếu tố nào để sống và phát triển?",
      "options": [
-      "Chỉ cần nước và ánh sáng",
-      "Nước, thức ăn từ động vật, bóng tối",
-      "Chỉ cần đất và phân bón",
+      "Nước và ánh sáng, không cần chất khoáng hay không khí",
+      "Nước, thức ăn từ động vật, bóng tối, nhiệt độ thật thấp",
+      "Đất, phân bón, nước, không khí, không cần ánh sáng",
       "Nước, chất khoáng, không khí, ánh sáng, nhiệt độ thích hợp"
      ],
      "answer": 3,
@@ -237,10 +237,10 @@
      "id": "t1-q16",
      "q": "Hô hấp ở cây diễn ra ở những bộ phận nào?",
      "options": [
-      "Tất cả các bộ phận: rễ, thân, lá…",
-      "Chỉ ở lá",
-      "Chỉ ở hoa",
-      "Chỉ ở rễ"
+      "Ở mọi bộ phận: rễ, thân, lá…",
+      "Ở lá và hoa, không có ở rễ",
+      "Ở hoa và quả, không có ở lá",
+      "Ở rễ và thân, không có ở lá"
      ],
      "answer": 0,
      "recall": true
@@ -297,10 +297,10 @@
      "id": "t1-q21",
      "q": "Thân cây có vai trò gì trong việc trao đổi nước và chất khoáng?",
      "options": [
-      "Hút nước từ đất",
-      "Thoát hơi nước ra không khí",
-      "Tạo ra chất khoáng",
-      "Vận chuyển nước và chất khoáng lên lá và các bộ phận khác"
+      "Hút nước và chất khoáng từ trong đất",
+      "Thoát hơi nước ra ngoài không khí",
+      "Tạo ra chất khoáng để nuôi bộ rễ",
+      "Vận chuyển nước, chất khoáng lên lá"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nhiệm vụ của thân cây.\nDấu hiệu nhận biết: thân nằm giữa rễ và lá.\nCách nghĩ: Rễ hút được nước rồi, làm sao nước lên được tới lá trên cao? Bộ phận ở giữa làm nhiệm vụ gì?\nTự kiểm tra: Hút nước là việc của rễ, thoát hơi nước là việc của lá."
@@ -309,13 +309,13 @@
      "id": "t1-q22",
      "q": "Vì sao đứng dưới bóng cây vào ngày nắng thấy mát hơn?",
      "options": [
-      "Cây thải ra nhiều khí các-bô-níc",
-      "Rễ cây hút bớt nhiệt từ không khí",
-      "Tán lá che bớt nắng và cây thoát hơi nước làm giảm nhiệt độ",
-      "Cây toả ra hơi lạnh từ thân"
+      "Cây thải ra nhiều khí các-bô-níc mát",
+      "Rễ cây hút bớt hơi nóng từ không khí",
+      "Tán lá che nắng và cây thoát hơi nước",
+      "Thân cây toả hơi lạnh ra khắp xung quanh"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Lí do bóng cây mát mẻ.\nDấu hiệu nhận biết: nhớ tới hai việc: che nắng và thoát hơi nước.\nCách nghĩ: Tán lá dày có cản ánh nắng không? Khi nước bay hơi khỏi lá, không khí quanh đó nóng lên hay mát đi? (Như khi mồ hôi bay hơi làm da mát.)\nTự kiểm tra: Khí các-bô-níc không làm không khí mát hơn."
+     "hint": "Đề hỏi gì? Lí do bóng cây mát mẻ.\nDấu hiệu nhận biết: có hai lí do, đều liên quan nhiều đến lá cây.\nCách nghĩ: Đứng dưới tán lá dày, con có bị nắng chiếu thẳng vào người không? Khi mồ hôi bay hơi, da con thấy nóng hay mát? Lá cây cũng có việc giống như vậy.\nTự kiểm tra: Khí các-bô-níc không làm không khí mát hơn."
     },
     {
      "id": "t1-q23",
@@ -369,10 +369,10 @@
      "id": "t1-q27",
      "q": "Lá cây cần ánh sáng mặt trời để làm gì?",
      "options": [
-      "Để hô hấp vào ban đêm",
+      "Để hô hấp được vào ban đêm",
       "Để quang hợp tạo chất dinh dưỡng",
-      "Để hút nước từ đất",
-      "Để rễ mọc dài"
+      "Để hút nước và chất khoáng từ đất",
+      "Để làm cho bộ rễ mọc dài ra"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Vai trò của ánh sáng đối với lá.\nDấu hiệu nhận biết: \"quang\" là ánh sáng, \"hợp\" là tạo nên.\nCách nghĩ: Lá nhận ánh sáng rồi cùng với nước và khí các-bô-níc làm ra cái gì để nuôi cây?\nTự kiểm tra: Hô hấp không cần ánh sáng; hút nước là việc của rễ."
@@ -394,9 +394,9 @@
      "q": "Vì sao hằng ngày cần tưới nước cho cây trồng trong chậu?",
      "options": [
       "Vì nước giúp cây thải khí ô-xi ban đêm",
-      "Vì cây không cần chất khoáng",
-      "Vì nước làm cây không cần ánh sáng",
-      "Vì nước cần cho sự sống của cây, cây thiếu nước sẽ héo và chết"
+      "Vì nước thay được cho chất khoáng",
+      "Vì có nước thì cây không cần ánh sáng",
+      "Vì cây thiếu nước sẽ héo và chết"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do phải tưới cây.\nDấu hiệu nhận biết: cây 3 trong thí nghiệm không được tưới.\nCách nghĩ: Cây 3 không được tưới đã ra sao? Cây trong chậu có lấy được nước mưa, nước ngầm dễ như cây ngoài vườn không?\nTự kiểm tra: Tưới nước không thay được ánh sáng hay chất khoáng."
@@ -464,9 +464,9 @@
      "id": "t2-q1",
      "q": "Theo sách, động vật cần những yếu tố nào để sống và phát triển bình thường?",
      "options": [
-      "Chỉ cần thức ăn và nước",
-      "Nước, chất khoáng và khí các-bô-níc",
-      "Chỉ cần ánh sáng và nhiệt độ",
+      "Thức ăn và nước, không cần khí ô-xi hay ánh sáng",
+      "Nước, chất khoáng, khí các-bô-níc và ánh sáng mạnh",
+      "Ánh sáng, nhiệt độ, khí ô-xi, không cần thức ăn và nước",
       "Thức ăn, nước, khí ô-xi, nhiệt độ và ánh sáng thích hợp"
      ],
      "answer": 3,
@@ -560,13 +560,13 @@
      "id": "t2-q9",
      "q": "Việc làm nào giúp trâu, bò tránh rét?",
      "options": [
-      "Thả trâu, bò ra đồng cả đêm",
-      "Cho trâu, bò tắm nước lạnh",
-      "Bỏ đói để trâu, bò khoẻ hơn",
-      "Làm chuồng kín gió, sưởi ấm, dự trữ thức ăn"
+      "Thả trâu, bò ra đồng suốt cả đêm",
+      "Tắm nước lạnh cho trâu, bò quen rét",
+      "Cho ăn ít đi để trâu, bò khoẻ hơn",
+      "Làm chuồng kín gió, giữ ấm cho chúng"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Cách bảo vệ vật nuôi khi trời giá rét.\nDấu hiệu nhận biết: cần giữ ấm và cho ăn đủ.\nCách nghĩ: Việc nào giữ cho trâu, bò ấm áp và đủ sức chống rét?\nTự kiểm tra: Việc làm vật nuôi lạnh hơn hoặc đói hơn đều có hại."
+     "hint": "Đề hỏi gì? Cách bảo vệ vật nuôi khi trời giá rét.\nDấu hiệu nhận biết: trời rét, con vật dễ bị lạnh và nhanh đói.\nCách nghĩ: Khi trời rét, con làm gì để người không bị lạnh? Trâu, bò cũng cần được chăm như vậy.\nTự kiểm tra: Việc làm vật nuôi lạnh hơn hoặc đói hơn đều có hại."
     },
     {
      "id": "t2-q10",
@@ -608,9 +608,9 @@
      "id": "t2-q13",
      "q": "Theo sách, gấu đen ăn những gì?",
      "options": [
-      "Chỉ ăn cỏ",
-      "Chỉ ăn thịt",
-      "Chỉ uống nước",
+      "Cỏ, lá non, rễ cây, không ăn thịt",
+      "Thịt và cá, không ăn thực vật",
+      "Sâu bọ và nước, không ăn trái cây",
       "Trái cây, cá, thịt, mật ong, cỏ"
      ],
      "answer": 3,
@@ -620,10 +620,10 @@
      "id": "t2-q14",
      "q": "Gà, vịt thuộc nhóm động vật nào theo thức ăn?",
      "options": [
-      "Chỉ ăn động vật",
-      "Chỉ ăn thực vật",
+      "Ăn động vật, không ăn thực vật",
+      "Ăn thực vật, không ăn động vật",
       "Ăn cả thực vật và động vật",
-      "Không ăn gì"
+      "Tự tạo thức ăn như thực vật"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Xếp nhóm gà, vịt.\nDấu hiệu nhận biết: gà, vịt ăn thóc, ngô, rau và cả tôm, cá, giun.\nCách nghĩ: Thóc, ngô, rau là gì? Tôm, cá, giun là gì? Gà, vịt ăn được mấy loại đó?\nTự kiểm tra: Gà vừa mổ thóc vừa bắt giun."
@@ -656,10 +656,10 @@
      "id": "t2-q17",
      "q": "Thức ăn của động vật khác thức ăn của thực vật ở điểm nào?",
      "options": [
-      "Động vật tự tạo chất dinh dưỡng nhờ ánh sáng",
-      "Thực vật ăn động vật",
-      "Động vật chỉ cần nước và chất khoáng",
-      "Động vật ăn thực vật hoặc động vật khác; thực vật lấy nước, chất khoáng để tự tạo chất dinh dưỡng"
+      "Động vật tự tạo chất dinh dưỡng, thực vật ăn sinh vật khác",
+      "Động vật và thực vật đều ăn các sinh vật khác để sống",
+      "Động vật chỉ cần nước và chất khoáng, thực vật cần thịt cá",
+      "Động vật ăn sinh vật khác, thực vật tự tạo chất dinh dưỡng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? So sánh cách lấy thức ăn của động vật và thực vật.\nDấu hiệu nhận biết: nhớ lại quang hợp ở bài trước.\nCách nghĩ: Cây có \"ăn\" con vật khác không? Cây tự làm ra chất dinh dưỡng từ gì? Con vật có tự làm được như vậy không?\nTự kiểm tra: Chỉ thực vật có lá xanh quang hợp được."
@@ -680,10 +680,10 @@
      "id": "t2-q19",
      "q": "Động vật thải ra môi trường những gì?",
      "options": [
-      "Thức ăn, nước, khí ô-xi",
+      "Thức ăn, nước uống, khí ô-xi, ánh sáng",
       "Chất cặn bã, nước tiểu, khí các-bô-níc",
-      "Chỉ có khí ô-xi",
-      "Chất dinh dưỡng và ánh sáng"
+      "Khí ô-xi và các chất khoáng",
+      "Chất dinh dưỡng, ánh sáng, khí ô-xi"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Những thứ động vật thải ra.\nDấu hiệu nhận biết: sau khi ăn, uống, thở.\nCách nghĩ: Sau khi tiêu hoá thức ăn, con vật thải ra gì? Sau khi uống nước, thải ra gì? Khi thở ra, thải khí gì?\nTự kiểm tra: Khí ô-xi là khí được hít vào."
@@ -728,10 +728,10 @@
      "id": "t2-q23",
      "q": "Gà ăn thóc, rau. Chó ăn xương, thịt, cơm. Nhận xét nào đúng?",
      "options": [
-      "Mọi con vật ăn giống nhau",
-      "Mỗi loài động vật có nhu cầu thức ăn khác nhau",
-      "Gà chỉ ăn thịt",
-      "Chó chỉ ăn cỏ"
+      "Mọi con vật đều ăn thức ăn giống nhau",
+      "Mỗi loài cần loại thức ăn khác nhau",
+      "Gà chỉ ăn thịt, không ăn thóc, rau",
+      "Chó chỉ ăn cỏ, không ăn xương, thịt"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nhận xét về thức ăn của các con vật.\nDấu hiệu nhận biết: so sánh thức ăn của gà và chó.\nCách nghĩ: Thức ăn của gà và chó có giống hệt nhau không?\nTự kiểm tra: Đọc lại đề để loại các câu sai với thức ăn đã nêu."
@@ -895,10 +895,10 @@
      "id": "t3-q3",
      "q": "Vun xới đất quanh gốc cây có tác dụng gì?",
      "options": [
-      "Cung cấp ánh sáng cho lá",
-      "Làm đất tơi xốp, thoáng khí, hạn chế nước bốc hơi",
-      "Làm cây bị khô héo",
-      "Làm rễ cây bị đứt hết"
+      "Cung cấp thêm ánh sáng cho lá",
+      "Làm đất tơi xốp, thoáng khí",
+      "Làm cây nhanh khô héo hơn",
+      "Làm đứt hết bộ rễ của cây"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tác dụng của vun xới.\nDấu hiệu nhận biết: xới làm đất tơi ra, vun thêm đất vào gốc.\nCách nghĩ: Đất bị nén chặt thì rễ có dễ thở, dễ hút nước không? Vun đất vào gốc thì nước có ít bay hơi hơn không?\nTự kiểm tra: Vun xới không liên quan tới ánh sáng chiếu vào lá."
@@ -931,10 +931,10 @@
      "id": "t3-q6",
      "q": "Khi ruộng rau bị ngập nước sau mưa lớn, cần làm gì?",
      "options": [
-      "Tưới thêm nước",
-      "Bón thật nhiều phân",
-      "Tiêu nước, khơi rãnh cho nước thoát",
-      "Che kín ruộng rau lại"
+      "Tưới thêm nước sạch cho rau",
+      "Bón thật nhiều phân cho rau",
+      "Khơi rãnh cho nước thoát đi",
+      "Che kín cả ruộng rau lại ngay"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách xử lí khi cây bị ngập.\nDấu hiệu nhận biết: ruộng đang thừa nước.\nCách nghĩ: Cây đang thừa hay thiếu nước? Muốn rễ không bị úng thối thì phải làm nước nhiều lên hay ít đi?\nTự kiểm tra: Tưới thêm sẽ làm tình trạng tệ hơn."
@@ -991,10 +991,10 @@
      "id": "t3-q11",
      "q": "Vì sao phải chăm sóc mỗi loại cây theo cách khác nhau?",
      "options": [
-      "Vì cây nào cũng cần giống hệt nhau",
-      "Vì mỗi loại cây có nhu cầu nước, ánh sáng khác nhau",
-      "Vì cây không cần chăm sóc",
-      "Vì chỉ cần tưới nhiều là đủ"
+      "Vì cây nào cũng có nhu cầu giống hệt nhau",
+      "Vì mỗi loại cây có nhu cầu khác nhau",
+      "Vì cây tự lớn, không cần người chăm sóc",
+      "Vì chỉ cần tưới thật nhiều nước là đủ"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lí do chăm sóc khác nhau.\nDấu hiệu nhận biết: xương rồng và hoa súng.\nCách nghĩ: Xương rồng và hoa súng có cần lượng nước giống nhau không? Lan và hoa giấy có cùng thích nắng không?\nTự kiểm tra: Nếu cây nào cũng giống nhau, ta chỉ cần một cách chăm."
@@ -1015,10 +1015,10 @@
      "id": "t3-q13",
      "q": "Cho vật nuôi ăn, uống đầy đủ nhằm:",
      "options": [
-      "Giữ ấm chuồng trại",
-      "Diệt sâu bệnh cho cây",
-      "Giảm ánh sáng",
-      "Cung cấp dinh dưỡng cho vật nuôi"
+      "Giữ ấm chuồng trại vào mùa đông",
+      "Diệt sâu bệnh hại cây trồng",
+      "Giảm bớt ánh sáng chiếu vào chuồng",
+      "Cung cấp chất dinh dưỡng cho chúng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tác dụng của việc cho ăn uống.\nDấu hiệu nhận biết: thức ăn chứa chất dinh dưỡng.\nCách nghĩ: Con vật ăn uống để lấy gì nuôi cơ thể?\nTự kiểm tra: Giữ ấm là việc của che chắn, sưởi."
@@ -1123,10 +1123,10 @@
      "id": "t3-q22",
      "q": "Một kế hoạch chăm sóc cây/vật nuôi trong sách gồm những cột nào?",
      "options": [
-      "Giá tiền – nơi mua – người bán",
-      "Tên cây – màu hoa – mùi hương",
+      "Giá tiền – nơi mua cây, con giống – tên người bán",
+      "Tên cây – màu hoa, mùi hương – thời gian hoa nở",
       "Nhu cầu – công việc cần làm – lưu ý khi thực hiện",
-      "Ngày sinh – cân nặng – chiều cao"
+      "Ngày sinh – cân nặng, chiều cao – sở thích riêng"
      ],
      "answer": 2,
      "recall": true
@@ -1135,10 +1135,10 @@
      "id": "t3-q23",
      "q": "Tỉa dặm cây (nhổ bớt chỗ dày, trồng thêm chỗ thưa) nhằm mục đích gì?",
      "options": [
-      "Để cây mọc thật dày",
-      "Để cây có khoảng cách hợp lí, đủ ánh sáng và chất dinh dưỡng",
-      "Để diệt hết cây trồng",
-      "Để cây không cần tưới"
+      "Để cây mọc thật dày, che kín mặt đất",
+      "Để cây có khoảng cách hợp lí, đủ ánh sáng",
+      "Để nhổ hết cây cũ, trồng loại cây khác",
+      "Để cây tự sống, không cần tưới và bón phân"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lợi ích của tỉa dặm.\nDấu hiệu nhận biết: cây trồng quá dày thì chen chúc.\nCách nghĩ: Cây mọc quá sát nhau thì phải tranh nhau ánh sáng, nước, chất khoáng. Tỉa bớt giúp gì?\nTự kiểm tra: Tỉa dặm không làm cây mọc dày hơn."
@@ -1195,10 +1195,10 @@
      "id": "t3-q28",
      "q": "Sau khi chăm sóc cây theo kế hoạch một thời gian, con cần làm gì?",
      "options": [
-      "Quan sát, nhận xét sự thay đổi của cây",
-      "Bỏ mặc cây không theo dõi",
-      "Nhổ cây đi trồng cây khác",
-      "Ngừng tưới nước luôn"
+      "Quan sát sự thay đổi của cây",
+      "Để mặc cây, không theo dõi nữa",
+      "Nhổ cây đi để trồng cây khác",
+      "Ngừng tưới nước và bón phân"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Bước cuối của việc thực hành chăm sóc.\nDấu hiệu nhận biết: sách yêu cầu theo dõi kết quả.\nCách nghĩ: Làm sao con biết cách chăm sóc của mình có hiệu quả không?\nTự kiểm tra: Theo dõi giúp con điều chỉnh kế hoạch nếu cây chưa tốt."
@@ -1207,9 +1207,9 @@
      "id": "t3-q29",
      "q": "Ghép đúng: \"Vật nuôi bị đói, khát\" thì cần làm gì?",
      "options": [
-      "Thắp đèn sưởi",
-      "Che chắn chuồng",
-      "Đưa vào chỗ tối",
+      "Thắp đèn sưởi ấm cho cả chuồng",
+      "Che chắn chuồng cho kín gió hơn",
+      "Đưa con vật vào chỗ tối để ngủ",
       "Cho ăn và cung cấp đủ nước uống"
      ],
      "answer": 3,
@@ -1219,10 +1219,10 @@
      "id": "t3-q30",
      "q": "Bạn Minh nuôi một chú mèo. Việc nào giúp mèo khoẻ mạnh?",
      "options": [
-      "Nhốt mèo trong hộp kín cả ngày",
-      "Chỉ cho mèo uống nước, không cho ăn",
-      "Cho ăn đủ, thay nước sạch, dọn chỗ vệ sinh, cho đi tiêm phòng",
-      "Để mèo ngủ ngoài mưa"
+      "Nhốt mèo trong hộp kín suốt cả ngày",
+      "Cho mèo uống nước, không cần cho ăn",
+      "Cho ăn đủ, thay nước sạch, đi tiêm phòng",
+      "Để mèo ngủ ngoài trời, kể cả khi mưa rét"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách chăm mèo đúng.\nDấu hiệu nhận biết: mèo cần thức ăn, nước, không khí, nơi ở sạch.\nCách nghĩ: Việc nào đáp ứng đủ các nhu cầu sống của mèo và giúp phòng bệnh?\nTự kiểm tra: Hộp kín thiếu không khí; mưa làm mèo bị lạnh."
@@ -1362,10 +1362,10 @@
      "id": "t4-q8",
      "q": "Nhận xét đúng về nơi sống của nấm là:",
      "options": [
-      "Rất đa dạng, nấm sống được ở nhiều nơi",
-      "Nấm chỉ sống trong rừng",
-      "Nấm chỉ sống dưới nước",
-      "Nấm chỉ sống trên cây xanh"
+      "Nấm sống được ở nhiều nơi khác nhau",
+      "Nấm chỉ mọc trên mặt đất trong rừng",
+      "Nấm sống dưới nước, không sống trên cạn",
+      "Nấm sống trên cây xanh, không ở nơi khác"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nhận xét chung về nơi sống của nấm.\nDấu hiệu nhận biết: kể lại: gỗ mục, rơm rạ, bánh mì, góc tường, đất ẩm.\nCách nghĩ: Từ những nơi vừa kể, nấm sống ở một nơi hay rất nhiều nơi?\nTự kiểm tra: Bánh mì và góc tường không phải trong rừng."
@@ -1374,9 +1374,9 @@
      "id": "t4-q9",
      "q": "Nhiều loại nấm có những bộ phận nào?",
      "options": [
-      "Rễ, thân, lá",
-      "Hoa, quả, hạt",
-      "Đầu, mình, đuôi",
+      "Rễ nấm, thân nấm, lá nấm",
+      "Hoa nấm, quả nấm, hạt nấm",
+      "Đầu nấm, mình nấm, đuôi nấm",
       "Mũ nấm, thân nấm, chân nấm"
      ],
      "answer": 3,
@@ -1398,10 +1398,10 @@
      "id": "t4-q11",
      "q": "Điểm khác nhau dễ thấy giữa nấm và cây xanh là:",
      "options": [
-      "Nấm có lá xanh to hơn cây",
-      "Nấm không có lá xanh, không tự quang hợp được",
-      "Nấm có rễ, thân, lá như cây",
-      "Nấm luôn có hoa đẹp"
+      "Nấm có lá xanh to hơn lá của cây",
+      "Nấm không có lá xanh, không quang hợp",
+      "Nấm có rễ, thân, lá, còn cây thì không",
+      "Nấm có hoa đẹp, còn cây xanh không có hoa"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? So sánh bên ngoài của nấm và cây.\nDấu hiệu nhận biết: cây xanh có lá màu xanh để quang hợp.\nCách nghĩ: Con đã thấy cây nấm nào có lá xanh chưa? Không có lá xanh thì có quang hợp được không?\nTự kiểm tra: Nấm có mũ, thân, chân chứ không có rễ, thân, lá."
@@ -1422,9 +1422,9 @@
      "id": "t4-q13",
      "q": "Nấm rơm có đặc điểm gì theo sách?",
      "options": [
-      "Thân dài mảnh như sợi chỉ",
-      "Mũ đỏ chói, có đốm trắng",
-      "Mọc thành chùm như bậc thang",
+      "Thân dài mảnh như sợi chỉ, mũ tròn rất nhỏ",
+      "Mũ màu đỏ chói, có đốm trắng; thân nhỏ, dài",
+      "Mọc thành chùm, xếp lớp như các bậc thang",
       "Mũ rộng, mỏng, màu xám; thân to, màu trắng"
      ],
      "answer": 3,
@@ -1458,10 +1458,10 @@
      "id": "t4-q16",
      "q": "Nấm men được dùng để làm gì trong chế biến thực phẩm?",
      "options": [
-      "Làm bánh mì, bánh bao nở xốp; làm bia, rượu",
-      "Làm muối ăn",
-      "Làm nước mắm",
-      "Làm đường"
+      "Làm bánh mì, bánh bao nở xốp",
+      "Làm muối ăn từ nước biển mặn",
+      "Làm nước mắm từ cá và muối",
+      "Làm đường từ cây mía tươi"
      ],
      "answer": 0,
      "recall": true
@@ -1494,10 +1494,10 @@
      "id": "t4-q19",
      "q": "Giai đoạn ủ bột khi làm bánh mì có tác dụng gì?",
      "options": [
-      "Làm bột khô cứng lại",
-      "Giúp nấm men sinh trưởng, phát triển làm bột nở",
-      "Giết chết nấm men",
-      "Làm bột đổi màu xanh"
+      "Làm bột khô cứng lại cho dễ nướng",
+      "Giúp nấm men phát triển làm bột nở",
+      "Giết chết nấm men trước khi nướng bánh",
+      "Làm bột đổi sang màu xanh đẹp mắt"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tác dụng của bước ủ bột.\nDấu hiệu nhận biết: sau khi ủ, bột nở to hơn.\nCách nghĩ: Trong lúc ủ, nấm men làm gì? Bột thay đổi thế nào?\nTự kiểm tra: Nếu nấm men chết, bột sẽ không nở."
@@ -1530,10 +1530,10 @@
      "id": "t4-q22",
      "q": "Nấm men có kích thước thế nào?",
      "options": [
-      "To như cây nấm rơm",
-      "To bằng bàn tay",
-      "Rất nhỏ, mắt thường không nhìn rõ từng con",
-      "To như cái ô"
+      "To như cây nấm rơm bán ngoài chợ",
+      "To bằng bàn tay của một em bé",
+      "Rất nhỏ, mắt không nhìn rõ từng con",
+      "To như chiếc ô che mưa của người lớn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Kích thước của nấm men.\nDấu hiệu nhận biết: men làm bánh mua về là bột mịn.\nCách nghĩ: Gói men bánh mì trông như bột mịn. Mỗi hạt nhỏ đó chứa rất nhiều nấm men. Vậy nấm men to hay nhỏ?\nTự kiểm tra: Nấm có nhiều kích thước khác nhau, có loại rất nhỏ."
@@ -1555,9 +1555,9 @@
      "q": "Theo sách, mặt dưới mũ nấm hương có gì?",
      "options": [
       "Nhiều phiến mỏng toả từ cuống ra mép mũ",
-      "Nhiều gai nhọn",
-      "Lông vũ",
-      "Vảy cá"
+      "Nhiều gai nhọn mọc dài từ mép vào giữa mũ",
+      "Một lớp lông vũ mềm phủ kín từ cuống ra",
+      "Nhiều vảy cứng xếp chồng lên nhau như vảy cá"
      ],
      "answer": 0,
      "recall": true
@@ -1566,10 +1566,10 @@
      "id": "t4-q25",
      "q": "Bạn Hoa nói: \"Nấm cũng có lá xanh và tự quang hợp như cây.\" Ý kiến đó:",
      "options": [
-      "Đúng, nấm có lá xanh",
-      "Đúng, nấm quang hợp ban đêm",
-      "Đúng, nấm có hoa và quả",
-      "Sai, vì nấm không có lá xanh, không quang hợp"
+      "Đúng, vì mũ nấm chính là lá xanh",
+      "Đúng, vì nấm quang hợp vào ban đêm",
+      "Sai, vì nấm chỉ có hoa và quả",
+      "Sai, vì nấm không có lá xanh"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Kiểm tra ý kiến về nấm.\nDấu hiệu nhận biết: quang hợp cần lá xanh và ánh sáng.\nCách nghĩ: Nấm sống nhiều ở chỗ ẩm, tối như gỗ mục, rơm rạ. Nấm có màu xanh lá không? Có tự làm ra chất dinh dưỡng nhờ ánh sáng không?\nTự kiểm tra: Bộ phận của nấm là mũ, thân, chân."
@@ -1578,10 +1578,10 @@
      "id": "t4-q26",
      "q": "Vì sao nấm rơm hay mọc trên đống rơm rạ ẩm?",
      "options": [
-      "Vì rơm có nhiều nắng",
-      "Vì rơm khô cứng",
-      "Vì nấm thích nơi ẩm, có chất hữu cơ đang mục",
-      "Vì rơm có nhiều nước biển"
+      "Vì nơi đó có nhiều nắng chiếu suốt ngày",
+      "Vì rơm rạ khô cứng, giữ nấm đứng vững",
+      "Vì nơi đó ẩm, có chất hữu cơ đang mục",
+      "Vì rơm rạ có sẵn nhiều nước biển mặn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do nấm mọc trên rơm rạ.\nDấu hiệu nhận biết: đống rơm để lâu thì ẩm và mục.\nCách nghĩ: Nấm cần thức ăn từ đâu khi nó không quang hợp được? Rơm mục có cung cấp được không?\nTự kiểm tra: Nấm không cần nhiều nắng."
@@ -1591,7 +1591,7 @@
      "q": "Loại nấm nào thường được phơi khô, ngâm nở rồi dùng nấu miến, làm nem?",
      "options": [
       "Nấm độc đỏ",
-      "Mộc nhĩ (nấm tai mèo)",
+      "Nấm mộc nhĩ",
       "Nấm mốc",
       "Nấm men"
      ],
@@ -1710,7 +1710,7 @@
      "q": "Nấm mốc gây ra điều gì cho thực phẩm?",
      "options": [
       "Làm thực phẩm ngon và bổ hơn",
-      "Làm đổi màu sắc, hình dạng, mùi vị và tạo độc tố",
+      "Làm đổi màu, mùi vị và tạo độc tố",
       "Giúp thực phẩm để được lâu hơn",
       "Làm thực phẩm nở xốp như bánh mì"
      ],
@@ -1721,10 +1721,10 @@
      "id": "t5-q4",
      "q": "Ăn phải thực phẩm bị nấm mốc có thể gây hại gì?",
      "options": [
-      "Hại gan, thận, rối loạn tiêu hoá, nặng có thể tử vong",
-      "Giúp cơ thể khoẻ hơn",
-      "Làm tăng chiều cao",
-      "Không gây hại gì"
+      "Hại gan, thận, rối loạn tiêu hoá",
+      "Giúp cơ thể khoẻ và ăn ngon hơn",
+      "Người cao nhanh, chân tay dài ra",
+      "Nấu chín rồi thì không gây hại gì"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tác hại với sức khoẻ.\nDấu hiệu nhận biết: nấm mốc tạo ra độc tố.\nCách nghĩ: Chất độc đi vào cơ thể sẽ ảnh hưởng thế nào tới các cơ quan như gan, thận, dạ dày?\nTự kiểm tra: Độc tố không bao giờ làm cơ thể khoẻ hơn."
@@ -1817,10 +1817,10 @@
      "id": "t5-q12",
      "q": "Bạn Nam thấy góc mẩu bánh mì có chấm mốc nhỏ, bạn định cắt bỏ phần mốc rồi ăn phần còn lại. Con khuyên bạn thế nào?",
      "options": [
-      "Không nên ăn, vì độc tố nấm mốc có thể đã lan ra",
-      "Cứ ăn, vì đã cắt phần mốc",
-      "Nướng lên rồi ăn thì hết độc",
-      "Ăn nhanh thì không sao"
+      "Không nên ăn, vì độc tố có thể đã lan ra",
+      "Cứ ăn, vì phần mốc đã được cắt bỏ hết",
+      "Nướng lên rồi ăn, vì lửa làm hết độc tố",
+      "Ăn thật nhanh, vì độc tố chưa kịp vào người"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách xử lí thức ăn bị mốc một phần.\nDấu hiệu nhận biết: nấm mốc tạo độc tố.\nCách nghĩ: Sợi nấm và độc tố có thể lan sâu vào bên trong mà mắt không thấy. Ăn phần còn lại có chắc an toàn không?\nTự kiểm tra: Ăn nhanh hay chậm thì độc tố vẫn vào cơ thể."
@@ -1841,10 +1841,10 @@
      "id": "t5-q14",
      "q": "Nấm độc thường mọc ở đâu?",
      "options": [
-      "Trong tủ lạnh",
-      "Trên bàn học khô ráo",
+      "Nơi lạnh, kín như ngăn đá tủ lạnh",
+      "Nơi khô ráo, sạch sẽ như mặt bàn học",
       "Nơi ẩm ướt, hoang dại như rừng, núi",
-      "Trong nồi cơm điện"
+      "Nơi rất nóng như nồi cơm, lò nướng"
      ],
      "answer": 2,
      "recall": true
@@ -1865,10 +1865,10 @@
      "id": "t5-q16",
      "q": "Vì sao không được ăn nấm lạ?",
      "options": [
-      "Vì nấm lạ có thể chứa độc tố gây ngộ độc",
-      "Vì nấm lạ không có mùi",
-      "Vì nấm lạ quá nhỏ",
-      "Vì nấm lạ quá đắt"
+      "Vì nấm lạ có thể gây ngộ độc",
+      "Vì nấm lạ không có mùi thơm",
+      "Vì nấm lạ quá nhỏ, ăn không no",
+      "Vì nấm lạ rất đắt và khó mua"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do không ăn nấm lạ.\nDấu hiệu nhận biết: ta không biết nấm đó có độc hay không.\nCách nghĩ: Nhiều nấm độc trông rất đẹp và giống nấm ăn. Nếu ăn phải nấm độc thì sao?\nTự kiểm tra: Vấn đề không phải giá tiền hay kích thước."
@@ -1901,10 +1901,10 @@
      "id": "t5-q19",
      "q": "Bạn Hùng nói: \"Cứ cho con gà ăn thử nấm lạ, gà không sao thì người ăn được.\" Ý kiến này:",
      "options": [
-      "Đúng, gà ăn được thì người ăn được",
-      "Sai, vì có nấm động vật ăn được nhưng độc với người",
-      "Đúng, vì gà rất khoẻ",
-      "Đúng, vì nấm lạ đều ăn được"
+      "Đúng, vì gà ăn được thì người cũng ăn được",
+      "Sai, vì có nấm gà ăn được vẫn độc với người",
+      "Đúng, vì gà rất khoẻ, biết tránh nấm độc",
+      "Đúng, vì mọi loại nấm lạ đều ăn được"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Kiểm tra cách thử nấm bằng con vật.\nDấu hiệu nhận biết: điều sách đã lưu ý về nấm độc.\nCách nghĩ: Sách có nói con vật và con người phản ứng với nấm độc giống hệt nhau không? Hơn nữa, dấu hiệu ngộ độc có thể xuất hiện rất muộn.\nTự kiểm tra: Không có cách thử an toàn với nấm lạ."
@@ -1925,10 +1925,10 @@
      "id": "t5-q21",
      "q": "Vì sao thức ăn để ngoài trời vào mùa hè nóng ẩm nhanh bị mốc?",
      "options": [
-      "Vì trời lạnh",
-      "Vì không khí quá khô",
-      "Vì trời có nhiều gió mát",
-      "Vì nhiệt độ và độ ẩm cao giúp nấm mốc phát triển"
+      "Vì trời lạnh làm nấm mốc lớn nhanh",
+      "Vì không khí khô làm thức ăn bị mốc",
+      "Vì gió mát làm nấm mốc sinh sôi nhanh hơn",
+      "Vì nhiệt độ, độ ẩm cao giúp mốc phát triển"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do thức ăn nhanh mốc mùa hè.\nDấu hiệu nhận biết: mùa hè nóng ẩm.\nCách nghĩ: Điều kiện nào thuận lợi cho nấm mốc? Mùa hè có những điều kiện đó không?\nTự kiểm tra: Mùa hè không lạnh, không khô."
@@ -1937,10 +1937,10 @@
      "id": "t5-q22",
      "q": "Cách nào KHÔNG giúp bảo quản thực phẩm?",
      "options": [
-      "Phơi khô cá",
-      "Ngâm đường quả mơ",
-      "Để thịt tươi ở góc bếp ẩm nhiều ngày",
-      "Để rau trong tủ lạnh"
+      "Phơi khô cá dưới nắng to",
+      "Ngâm quả mơ với nhiều đường",
+      "Để thịt tươi ở góc bếp ẩm",
+      "Để rau xanh trong tủ lạnh"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm cách làm sai.\nDấu hiệu nhận biết: nấm mốc thích nơi ẩm, ấm.\nCách nghĩ: Cách nào tạo điều kiện cho nấm mốc phát triển thay vì ngăn nó lại?\nTự kiểm tra: đọc lại cách con chọn: nấm mốc có thích điều kiện đó không?"
@@ -1973,10 +1973,10 @@
      "id": "t5-q25",
      "q": "Một số tên nấm độc được nêu trong sách là:",
      "options": [
-      "Nấm rơm, nấm hương, nấm sò",
-      "Nấm kim châm, nấm mỡ, nấm đùi gà",
-      "Mộc nhĩ, nấm men, nấm linh chi",
-      "Nấm độc tán trắng, nấm độc trắng hình nón, nấm mũ khía nâu xám"
+      "Nấm rơm, nấm hương, nấm sò, nấm mỡ",
+      "Nấm kim châm, nấm mỡ, nấm đùi gà, nấm rơm",
+      "Mộc nhĩ, nấm men, nấm linh chi, nấm hương",
+      "Nấm độc tán trắng, nấm mũ khía nâu xám"
      ],
      "answer": 3,
      "recall": true
@@ -1997,10 +1997,10 @@
      "id": "t5-q27",
      "q": "Mẹ mua về rất nhiều tôm tươi, ăn không hết. Cách nào giúp giữ tôm được lâu?",
      "options": [
-      "Để ngoài trời nóng ẩm",
-      "Cho vào tủ lạnh hoặc phơi khô làm tôm khô",
-      "Ngâm vào nước ấm qua đêm",
-      "Để trong túi kín ở góc bếp"
+      "Để ngoài trời nóng ẩm cả ngày",
+      "Cho vào tủ lạnh hoặc phơi khô",
+      "Ngâm vào nước ấm qua một đêm",
+      "Để trong túi kín ở góc bếp ấm"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách bảo quản tôm.\nDấu hiệu nhận biết: tôm là thực phẩm tươi sống, dễ hỏng.\nCách nghĩ: Sách nêu cách bảo quản nào cho thực phẩm tươi sống? Tôm còn có thể làm khô được không?\nTự kiểm tra: đọc lại cách con chọn: tôm được giữ lạnh hoặc khô đi, hay bị để ấm và ẩm?"
@@ -2009,10 +2009,10 @@
      "id": "t5-q28",
      "q": "Câu nào đúng về nấm?",
      "options": [
-      "Có nấm có ích, có nấm gây hỏng thực phẩm hoặc gây độc",
-      "Tất cả nấm đều ăn được",
-      "Tất cả nấm đều độc",
-      "Nấm không liên quan gì tới thực phẩm"
+      "Có nấm có ích, có nấm gây độc",
+      "Nấm nào cũng ăn được và bổ dưỡng",
+      "Nấm nào cũng độc, không nên ăn",
+      "Nấm không liên quan tới thực phẩm"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nhận xét chung về nấm sau bài 19–21.\nDấu hiệu nhận biết: nhớ lại nấm ăn, nấm men, nấm mốc, nấm độc.\nCách nghĩ: Bài trước học nấm có ích (nấm ăn, nấm men). Bài này học nấm gì? Vậy nấm có lợi hay có hại?\nTự kiểm tra: Câu chỉ nói về một phía là chưa đủ."
@@ -2021,10 +2021,10 @@
      "id": "t5-q29",
      "q": "Lạc (đậu phộng) bị mốc đen có nên dùng để ép dầu, nấu ăn không?",
      "options": [
-      "Có, vì ép dầu sẽ hết mốc",
-      "Có, chỉ cần rửa nước",
-      "Có, nấu chín là an toàn",
-      "Không, vì lạc mốc chứa độc tố hại sức khoẻ"
+      "Có, vì ép dầu thì sẽ hết mốc",
+      "Có, vì rửa nước là sạch độc tố",
+      "Có, vì nấu chín là hết độc tố",
+      "Không, vì lạc mốc chứa độc tố"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Xử lí lạc bị mốc.\nDấu hiệu nhận biết: lạc có dấu hiệu nấm mốc.\nCách nghĩ: Nấm mốc tạo ra gì? Độc tố đó có mất đi khi rửa hay nấu không thì con không thể chắc chắn – vậy có nên dùng không?\nTự kiểm tra: Rửa nước chỉ làm sạch bề mặt."
@@ -2099,9 +2099,9 @@
      "id": "t6-q1",
      "q": "Thức ăn chứa bốn nhóm chất dinh dưỡng nào?",
      "options": [
-      "Nước, khí ô-xi, ánh sáng, nhiệt độ",
-      "Đường, muối, mì chính, nước mắm",
-      "Rau, thịt, cá, trứng",
+      "Nước, khí ô-xi, ánh sáng mặt trời và nhiệt độ thích hợp",
+      "Chất tạo mùi, chất tạo màu, chất tạo ngọt và chất bảo quản",
+      "Nhóm rau xanh, nhóm thịt cá, nhóm trứng sữa và nhóm quả chín",
       "Chất bột đường, chất đạm, chất béo, vi-ta-min và chất khoáng"
      ],
      "answer": 3,
@@ -2147,9 +2147,9 @@
      "id": "t6-q5",
      "q": "Súp lơ, cà rốt, đu đủ, rau cải giàu nhóm chất nào?",
      "options": [
-      "Chất béo",
-      "Chất đạm",
-      "Chất bột đường",
+      "Chất béo và chất bột đường",
+      "Chất đạm và chất béo",
+      "Chất bột đường và chất đạm",
       "Vi-ta-min và chất khoáng"
      ],
      "answer": 3,
@@ -2183,10 +2183,10 @@
      "id": "t6-q8",
      "q": "Chất béo có vai trò gì?",
      "options": [
-      "Dự trữ năng lượng, giúp hấp thụ vi-ta-min A, D, E, K",
-      "Giúp cơ thể lớn lên nhanh nhất",
-      "Chống bệnh tật nhờ vi-ta-min",
-      "Không cần cho cơ thể"
+      "Dự trữ năng lượng, giúp hấp thụ vi-ta-min",
+      "Giúp cơ thể lớn lên, thay thế cho chất đạm",
+      "Chống bệnh tật, giúp tiêu hoá tốt như rau",
+      "Làm hại cơ thể, nên bỏ hẳn khỏi bữa ăn"
      ],
      "answer": 0,
      "recall": true
@@ -2195,10 +2195,10 @@
      "id": "t6-q9",
      "q": "Vi-ta-min và chất khoáng có vai trò gì?",
      "options": [
-      "Cung cấp nhiều năng lượng nhất",
-      "Dự trữ năng lượng dưới da",
-      "Làm cơ thể béo lên",
-      "Tăng sức đề kháng, chống bệnh tật, giúp tiêu hoá tốt"
+      "Cung cấp nhiều năng lượng nhất cho cơ thể",
+      "Dự trữ năng lượng ở lớp mỡ dưới da",
+      "Làm cơ thể béo lên và tăng cân nhanh",
+      "Tăng sức đề kháng, giúp tiêu hoá tốt"
      ],
      "answer": 3,
      "recall": true
@@ -2207,9 +2207,9 @@
      "id": "t6-q10",
      "q": "Vì sao trẻ em cần ăn nhiều chất đạm?",
      "options": [
-      "Vì chất đạm làm trẻ ngủ nhiều",
-      "Vì chất đạm có vị ngọt",
-      "Vì chất đạm giúp cơ thể lớn lên và phát triển",
+      "Vì chất đạm làm trẻ ngủ nhiều hơn",
+      "Vì chất đạm có vị ngọt, dễ ăn",
+      "Vì chất đạm giúp cơ thể lớn lên",
       "Vì chất đạm không có năng lượng"
      ],
      "answer": 2,
@@ -2255,10 +2255,10 @@
      "id": "t6-q14",
      "q": "Vì sao trẻ em không nên thường xuyên ăn gà chiên, khoai tây chiên, uống nước ngọt?",
      "options": [
-      "Vì các món này không có năng lượng",
-      "Vì các món này quá nhiều rau xanh",
-      "Vì nhiều năng lượng, chất béo không tốt, ít vi-ta-min",
-      "Vì các món này rất ít muối, đường"
+      "Vì các món này không có chút năng lượng nào",
+      "Vì các món này có quá nhiều rau xanh",
+      "Vì nhiều chất béo không tốt, ít vi-ta-min",
+      "Vì các món này rất ít muối, đường, chất béo"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do hạn chế đồ chiên, nước ngọt.\nDấu hiệu nhận biết: đồ chiên nhiều dầu mỡ, nước ngọt nhiều đường.\nCách nghĩ: Đồ chiên rán chứa nhiều chất gì? Nước ngọt chứa nhiều gì? Chúng có nhiều vi-ta-min như rau quả không?\nTự kiểm tra: Đồ chiên chứa rất nhiều năng lượng."
@@ -2267,10 +2267,10 @@
      "id": "t6-q15",
      "q": "Nếu không ăn rau hằng ngày, cơ thể có thể bị gì?",
      "options": [
-      "Thừa vi-ta-min",
-      "Thiếu vi-ta-min, chất khoáng; dễ mệt mỏi, táo bón",
-      "Lớn nhanh hơn",
-      "Khoẻ mạnh hơn"
+      "Thừa vi-ta-min, dễ bị béo phì",
+      "Thiếu vi-ta-min, dễ bị táo bón",
+      "Lớn nhanh hơn, cao hơn các bạn",
+      "Khoẻ mạnh hơn, ít bị ốm hơn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Hậu quả khi không ăn rau.\nDấu hiệu nhận biết: rau giàu vi-ta-min, chất khoáng, chất xơ.\nCách nghĩ: Thiếu rau thì cơ thể thiếu nhóm chất nào? Nhóm chất đó có vai trò gì với tiêu hoá và sức đề kháng?\nTự kiểm tra: Không ăn rau không thể làm cơ thể khoẻ hơn."
@@ -2279,10 +2279,10 @@
      "id": "t6-q16",
      "q": "Vì sao cần ăn phối hợp nhiều loại thức ăn và thường xuyên đổi món?",
      "options": [
-      "Vì không có loại thức ăn nào chứa đủ mọi chất",
-      "Vì ăn một món là đủ chất",
-      "Vì đổi món để ăn ít đi",
-      "Vì thức ăn nào cũng giống nhau"
+      "Vì không thức ăn nào chứa đủ mọi chất",
+      "Vì ăn một món mỗi ngày là đủ chất",
+      "Vì đổi món thường xuyên để ăn ít đi",
+      "Vì thức ăn nào cũng có chất giống nhau"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do ăn đa dạng.\nDấu hiệu nhận biết: mỗi thực phẩm chứa lượng chất dinh dưỡng khác nhau.\nCách nghĩ: Cơm giàu bột đường, thịt giàu đạm, rau giàu vi-ta-min. Có món nào một mình chứa đủ cả bốn nhóm không?\nTự kiểm tra: Nếu thức ăn nào cũng giống nhau thì không cần đổi món."
@@ -2291,10 +2291,10 @@
      "id": "t6-q17",
      "q": "Vì sao cần ăn phối hợp đạm động vật và đạm thực vật?",
      "options": [
-      "Vì đạm thực vật có độc",
-      "Vì đạm động vật không có ích",
-      "Vì cơ thể không cần chất đạm",
-      "Vì mỗi loại có ưu điểm riêng, kết hợp thì cơ thể nhận đủ"
+      "Vì ăn riêng đạm thực vật sẽ bị ngộ độc",
+      "Vì đạm động vật không có ích cho cơ thể",
+      "Vì hai loại đạm hoàn toàn giống nhau",
+      "Vì mỗi loại đạm có ưu điểm riêng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do phối hợp hai loại đạm.\nDấu hiệu nhận biết: đạm động vật: thịt, cá, trứng; đạm thực vật: đậu, đỗ, lạc.\nCách nghĩ: Theo sách, đạm động vật có điểm mạnh gì, điểm yếu gì? Đạm thực vật thì sao? Ghép lại thì được gì?\nTự kiểm tra: Cả hai loại đạm đều có ích."
@@ -2327,10 +2327,10 @@
      "id": "t6-q20",
      "q": "Vì sao cần phối hợp chất béo động vật và chất béo thực vật?",
      "options": [
-      "Béo động vật ăn nhiều không tốt cho tim mạch; béo thực vật dễ hấp thụ nhưng thiếu một số thành phần",
-      "Vì chất béo thực vật rất độc",
-      "Vì cơ thể không cần chất béo",
-      "Vì chất béo động vật không có thành phần nào cần thiết"
+      "Vì mỗi loại có ưu điểm, nhược điểm riêng",
+      "Vì chất béo thực vật rất độc nếu ăn riêng",
+      "Vì cơ thể không cần đến chất béo",
+      "Vì chất béo động vật không có ích gì cả"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do phối hợp hai loại chất béo.\nDấu hiệu nhận biết: mỡ động vật và dầu thực vật.\nCách nghĩ: Mỗi loại có điểm mạnh, điểm yếu gì theo sách? Phối hợp thì bù trừ cho nhau ra sao?\nTự kiểm tra: Cơ thể vẫn cần chất béo để dự trữ năng lượng."
@@ -2387,10 +2387,10 @@
      "id": "t6-q25",
      "q": "Thức ăn nào chứa nhiều muối, cần hạn chế?",
      "options": [
-      "Rau cải luộc",
-      "Quả chuối",
+      "Rau cải luộc, bí luộc",
+      "Chuối chín, dưa hấu",
       "Sữa tươi không đường",
-      "Đồ hộp, thức ăn nhanh, đồ ăn vặt"
+      "Đồ hộp, thức ăn nhanh"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm thức ăn nhiều muối.\nDấu hiệu nhận biết: đồ chế biến sẵn thường được ướp mặn.\nCách nghĩ: Món nào được chế biến sẵn, đóng gói, để được lâu, ăn thấy mặn?\nTự kiểm tra: món con chọn có được chế biến sẵn, đóng gói, ăn thấy mặn không?"
@@ -2399,10 +2399,10 @@
      "id": "t6-q26",
      "q": "Khay cơm nào là bữa ăn cân bằng?",
      "options": [
-      "Cơm, thịt rán, gà chiên",
-      "Bánh ngọt, nước ngọt",
-      "Cơm, cá kho, giò, canh rau cải, bầu luộc",
-      "Chỉ có rau luộc"
+      "Cơm, thịt rán, gà chiên, trứng rán",
+      "Bánh ngọt, kẹo, nước ngọt có ga",
+      "Cơm, cá kho, giò, canh rau cải",
+      "Rau luộc, canh rau, dưa chuột"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Bữa ăn đủ bốn nhóm chất.\nDấu hiệu nhận biết: kiểm tra có đủ bột đường, đạm, béo, vi-ta-min không.\nCách nghĩ: Với mỗi khay, con đếm xem có đủ cơm (bột đường), thịt cá (đạm, béo), rau (vi-ta-min) không.\nTự kiểm tra: Khay thiếu rau xanh là chưa cân bằng."
@@ -2423,10 +2423,10 @@
      "id": "t6-q28",
      "q": "Nếu chỉ ăn thịt, cá mà không ăn rau, quả thì cơ thể sẽ:",
      "options": [
-      "Thiếu vi-ta-min và chất khoáng, tiêu hoá kém",
-      "Đủ mọi chất dinh dưỡng",
-      "Thiếu chất đạm",
-      "Thừa vi-ta-min"
+      "Thiếu vi-ta-min, tiêu hoá kém",
+      "Đủ mọi chất dinh dưỡng cần thiết",
+      "Thiếu chất đạm, chậm lớn",
+      "Thừa vi-ta-min, tiêu hoá tốt"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hậu quả của bữa ăn thiếu rau quả.\nDấu hiệu nhận biết: thịt, cá giàu đạm, béo.\nCách nghĩ: Nhóm chất nào chủ yếu có trong rau, quả? Không ăn rau quả thì thiếu nhóm đó.\nTự kiểm tra: Thịt cá có nhiều đạm nên không thể thiếu đạm."
@@ -2525,9 +2525,9 @@
      "id": "t7-q1",
      "q": "Theo sách, ba bệnh liên quan đến dinh dưỡng được học là:",
      "options": [
-      "Cảm cúm, sốt, ho",
-      "Đau mắt, đau răng, đau tai",
-      "Gãy tay, gãy chân, bong gân",
+      "Cảm cúm khi trời lạnh, sốt cao ban đêm, ho kéo dài nhiều ngày",
+      "Đau mắt đỏ lây lan, viêm họng, viêm tai giữa do nước bẩn",
+      "Gãy tay do ngã, bong gân khi chạy, trật khớp khi chơi thể thao",
       "Thừa cân béo phì, suy dinh dưỡng thấp còi, thiếu máu thiếu sắt"
      ],
      "answer": 3,
@@ -2537,10 +2537,10 @@
      "id": "t7-q2",
      "q": "Nguyên nhân chính của bệnh thừa cân béo phì là:",
      "options": [
-      "Ăn thiếu chất đạm",
-      "Ăn thiếu thực phẩm giàu sắt",
-      "Ăn thừa chất dinh dưỡng và ít vận động",
-      "Uống quá nhiều nước lọc"
+      "Ăn thiếu chất đạm, vận động nhiều",
+      "Ăn thiếu thực phẩm giàu sắt, hay mệt",
+      "Ăn thừa chất dinh dưỡng, ít vận động",
+      "Uống quá nhiều nước lọc mỗi ngày"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nguyên nhân béo phì.\nDấu hiệu nhận biết: cơ thể nhận vào nhiều năng lượng mà dùng ít.\nCách nghĩ: Năng lượng ăn vào nhiều, vận động ít thì năng lượng thừa sẽ đi đâu?\nTự kiểm tra: Ăn thiếu thì người gầy đi chứ không béo lên."
@@ -2574,9 +2574,9 @@
      "q": "Việc nào giúp phòng tránh thừa cân béo phì?",
      "options": [
       "Ăn nhiều đồ chiên rán mỗi ngày",
-      "Uống nhiều nước ngọt",
-      "Ngồi xem ti vi cả ngày",
-      "Ăn đủ bữa, không ăn thừa, vận động thường xuyên"
+      "Uống nước ngọt thay cho nước lọc",
+      "Ăn thật no rồi ngồi xem ti vi cả ngày",
+      "Ăn vừa đủ, vận động thường xuyên"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách phòng béo phì.\nDấu hiệu nhận biết: nguyên nhân là ăn thừa và ít vận động.\nCách nghĩ: Muốn phòng bệnh thì làm ngược lại với nguyên nhân. Con chọn việc nào?\nTự kiểm tra: Đồ chiên, nước ngọt làm thừa năng lượng."
@@ -2597,10 +2597,10 @@
      "id": "t7-q7",
      "q": "Nguyên nhân của suy dinh dưỡng thấp còi là:",
      "options": [
-      "Ăn quá nhiều đồ ngọt",
-      "Ăn thiếu chất bột đường, đạm, béo; mắc bệnh kéo dài",
-      "Vận động quá nhiều",
-      "Ăn quá nhiều rau"
+      "Ăn quá nhiều bánh kẹo, đồ ngọt",
+      "Ăn thiếu chất bột đường, đạm, béo",
+      "Tập thể dục đều đặn mỗi buổi sáng",
+      "Ăn nhiều rau xanh và quả chín mỗi ngày"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nguyên nhân thấp còi.\nDấu hiệu nhận biết: cơ thể không nhận đủ chất để lớn.\nCách nghĩ: Muốn lớn và tăng cân, cơ thể cần những nhóm chất nào? Nếu thiếu thì sao? Bệnh tiêu chảy, giun kéo dài có làm cơ thể mất chất không?\nTự kiểm tra: Ăn quá nhiều đồ ngọt thường gây thừa cân."
@@ -2610,9 +2610,9 @@
      "q": "Dấu hiệu của bệnh thiếu máu thiếu sắt là:",
      "options": [
       "Da xanh, chóng mặt, hay mệt, khó tập trung",
-      "Người to béo",
-      "Da đỏ hồng, rất khoẻ",
-      "Cao lớn vượt tuổi"
+      "Người to béo, tăng cân nhanh, ngại vận động",
+      "Da đỏ hồng, ăn ngon, ngủ tốt, rất khoẻ",
+      "Cao lớn vượt tuổi, chân tay to, chạy nhanh"
      ],
      "answer": 0,
      "recall": true
@@ -2621,9 +2621,9 @@
      "id": "t7-q9",
      "q": "Nên ăn thực phẩm nào để phòng thiếu máu thiếu sắt?",
      "options": [
-      "Kẹo, nước ngọt",
-      "Khoai tây chiên",
-      "Bánh quy",
+      "Kẹo mút, nước ngọt, kem lạnh",
+      "Khoai tây chiên, bim bim, kẹo",
+      "Bánh quy, nước đường, bánh kem",
       "Thịt đỏ, trứng, rau xanh đậm"
      ],
      "answer": 3,
@@ -2669,10 +2669,10 @@
      "id": "t7-q13",
      "q": "Ăn đồ chiên rán hằng ngày dễ dẫn tới điều gì?",
      "options": [
-      "Thiếu chất béo",
-      "Thiếu năng lượng",
-      "Thấp còi",
-      "Thừa chất béo, dễ thừa cân béo phì"
+      "Thiếu chất béo, da bị khô",
+      "Thiếu năng lượng, gầy đi",
+      "Thừa vi-ta-min, thấp còi",
+      "Thừa chất béo, dễ béo phì"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tác hại của đồ chiên.\nDấu hiệu nhận biết: đồ chiên dùng nhiều dầu mỡ.\nCách nghĩ: Dầu mỡ thuộc nhóm chất nào? Ăn nhiều mỗi ngày thì nhóm đó thừa hay thiếu?\nTự kiểm tra: Đồ chiên rất nhiều năng lượng."
@@ -2681,10 +2681,10 @@
      "id": "t7-q14",
      "q": "Theo dõi chiều cao, cân nặng thường xuyên giúp gì?",
      "options": [
-      "Làm cơ thể cao lên ngay",
-      "Thay thế việc ăn uống",
+      "Làm cơ thể cao lên ngay sau khi đo",
+      "Thay thế cho việc ăn uống đủ chất",
       "Phát hiện sớm dấu hiệu bất thường",
-      "Giúp không cần vận động"
+      "Giúp khoẻ mạnh mà không cần vận động"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ích lợi của việc đo, cân.\nDấu hiệu nhận biết: so sánh số đo với tiêu chuẩn.\nCách nghĩ: Nếu con biết mình đang tăng cân quá nhanh hay đứng cân lâu ngày, con và bố mẹ có thể làm gì sớm?\nTự kiểm tra: Cân đo không tự làm con cao lên."
@@ -2694,9 +2694,9 @@
      "q": "Khi nào cần đi gặp bác sĩ?",
      "options": [
       "Khi vừa ăn xong bữa sáng",
-      "Khi tăng hoặc giảm cân quá mức, hay mệt mỏi",
-      "Khi đang chơi đá cầu vui vẻ",
-      "Không bao giờ cần"
+      "Khi tăng, giảm cân quá mức",
+      "Khi đang vui chơi cùng các bạn",
+      "Khi thấy đói bụng trước bữa ăn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Dấu hiệu cần khám bác sĩ.\nDấu hiệu nhận biết: cơ thể thay đổi bất thường.\nCách nghĩ: Những dấu hiệu nào cho thấy cơ thể có thể đang mắc bệnh dinh dưỡng?\nTự kiểm tra: Ăn sáng, chơi thể thao là việc bình thường."
@@ -2705,10 +2705,10 @@
      "id": "t7-q16",
      "q": "Thực phẩm an toàn là thực phẩm như thế nào?",
      "options": [
-      "Màu sắc tươi, nguồn gốc rõ ràng, còn hạn sử dụng, chế biến và bảo quản hợp vệ sinh",
-      "Có màu sắc sặc sỡ, không rõ nguồn gốc",
-      "Đã hết hạn sử dụng nhưng còn đẹp",
-      "Bày bán ven đường, không che đậy"
+      "Tươi, rõ nguồn gốc, còn hạn, bảo quản hợp vệ sinh",
+      "Màu sắc sặc sỡ, giá rẻ, không rõ nơi sản xuất",
+      "Trông còn đẹp, mùi thơm, đã hết hạn sử dụng",
+      "Bày bán ven đường, tiện mua, không cần che đậy"
      ],
      "answer": 0,
      "recall": true
@@ -2717,10 +2717,10 @@
      "id": "t7-q17",
      "q": "Trong các thực phẩm sau, thực phẩm nào an toàn?",
      "options": [
-      "Quả táo bị thối một nửa",
-      "Bánh hamburger bị ruồi đậu",
-      "Chai nước ép không rõ nguồn gốc",
-      "Hộp sữa có ghi rõ ngày sản xuất và hạn sử dụng"
+      "Quả táo đã bị thối mất một nửa",
+      "Bánh hamburger có nhiều ruồi đậu vào",
+      "Chai nước ép không ghi rõ nguồn gốc",
+      "Hộp sữa rõ nguồn gốc, còn hạn sử dụng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm thực phẩm an toàn.\nDấu hiệu nhận biết: dấu hiệu: nguồn gốc rõ, còn hạn, sạch.\nCách nghĩ: Kiểm tra từng thực phẩm: có thối hỏng không? Có ruồi đậu không? Có ghi nguồn gốc, hạn dùng không?\nTự kiểm tra: Thực phẩm thối hoặc bị ruồi đậu đều không an toàn."
@@ -2765,10 +2765,10 @@
      "id": "t7-q21",
      "q": "Ăn thực phẩm không an toàn có thể bị gì?",
      "options": [
-      "Cao lớn nhanh hơn",
-      "Khoẻ mạnh hơn",
-      "Không bị gì",
-      "Ngộ độc thực phẩm: nôn mửa, tiêu chảy, nặng có thể tử vong"
+      "Cao lớn nhanh hơn các bạn",
+      "Da đẹp, ăn ngon, ngủ tốt hơn",
+      "No lâu hơn, không bị gì cả",
+      "Nôn mửa, tiêu chảy, ngộ độc"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tác hại của thực phẩm không an toàn.\nDấu hiệu nhận biết: thực phẩm nhiễm khuẩn, nấm mốc.\nCách nghĩ: Khi ăn phải thức ăn bẩn, ôi thiu, cơ thể thường có dấu hiệu gì ở bụng?\nTự kiểm tra: Thức ăn bẩn không làm cơ thể khoẻ hơn."
@@ -2777,10 +2777,10 @@
      "id": "t7-q22",
      "q": "Ngộ độc thực phẩm lâu dài (mãn tính) có thể gây hại gì?",
      "options": [
-      "Làm tăng chiều cao",
-      "Làm mắt sáng hơn",
-      "Hại gan, thận, hệ tiêu hoá, thần kinh; có thể gây ung thư",
-      "Không gây hại gì"
+      "Làm xương dài ra, cao quá mức",
+      "Làm mắt sáng, nhìn xa tốt hơn",
+      "Hại gan, thận, có thể gây ung thư",
+      "Đau bụng nhẹ một lúc, không gây hại gì"
      ],
      "answer": 2,
      "recall": true
@@ -2789,10 +2789,10 @@
      "id": "t7-q23",
      "q": "Vì sao cần sử dụng thực phẩm an toàn?",
      "options": [
-      "Để thức ăn có màu đẹp hơn",
-      "Để bảo đảm sức khoẻ, phòng tránh bệnh tật và ngộ độc",
-      "Để ăn được nhiều hơn",
-      "Để không cần rửa tay"
+      "Để thức ăn có màu sắc đẹp hơn",
+      "Để phòng tránh bệnh tật, ngộ độc",
+      "Để ăn được nhiều món hơn mỗi bữa",
+      "Để không cần rửa tay trước khi ăn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lí do dùng thực phẩm an toàn.\nDấu hiệu nhận biết: tác hại của thực phẩm không an toàn.\nCách nghĩ: Ăn thực phẩm không an toàn có thể bị gì? Vậy ăn thực phẩm an toàn giúp con tránh được điều gì?\nTự kiểm tra: Màu đẹp không phải mục đích chính."
@@ -2801,10 +2801,10 @@
      "id": "t7-q24",
      "q": "Khi mua thực phẩm đóng gói, con cần xem gì trên bao bì?",
      "options": [
-      "Nguồn gốc, ngày sản xuất và hạn sử dụng",
-      "Chỉ xem hình vẽ đẹp",
-      "Chỉ xem giá rẻ",
-      "Không cần xem gì"
+      "Nguồn gốc, ngày sản xuất, hạn dùng",
+      "Hình vẽ đẹp, màu sắc sặc sỡ",
+      "Giá rẻ nhất, không cần xem hạn dùng",
+      "Quà tặng kèm theo bên trong hộp"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Thông tin cần kiểm tra trên bao bì.\nDấu hiệu nhận biết: dấu hiệu thực phẩm an toàn.\nCách nghĩ: Thực phẩm an toàn cần nguồn gốc rõ và còn hạn. Thông tin đó in ở đâu?\nTự kiểm tra: Hình đẹp, giá rẻ không cho biết thực phẩm có an toàn không."
@@ -2813,10 +2813,10 @@
      "id": "t7-q25",
      "q": "Thực phẩm nào nên chọn để chế biến thức ăn?",
      "options": [
-      "Cá có mùi ươn",
-      "Thịt có màu thâm, nhớt",
-      "Quả bị thối, chảy nước",
-      "Rau tươi, không dập nát, không có ruồi muỗi bám"
+      "Cá có mùi ươn, mắt cá đục",
+      "Thịt có màu thâm, chảy nhớt",
+      "Quả chín bị thối, chảy nước",
+      "Rau tươi, không bị dập nát"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Chọn thực phẩm tươi.\nDấu hiệu nhận biết: thực phẩm an toàn có màu sắc tươi.\nCách nghĩ: Thực phẩm tươi trông thế nào? Thực phẩm hỏng có mùi và màu ra sao?\nTự kiểm tra: Mùi ươn, nhớt, thối đều là dấu hiệu hỏng."
@@ -2825,10 +2825,10 @@
      "id": "t7-q26",
      "q": "Bạn Tuấn hay mua quà vặt bán rong không rõ nguồn gốc. Con khuyên bạn:",
      "options": [
-      "Mua thật nhiều vì rẻ",
-      "Mua rồi chia cho cả lớp",
-      "Không nên mua, chọn thực phẩm rõ nguồn gốc, hợp vệ sinh",
-      "Mua rồi để dành tuần sau ăn"
+      "Mua thật nhiều một lúc vì rẻ",
+      "Mua rồi chia cho cả lớp cùng ăn",
+      "Nên chọn đồ ăn rõ nguồn gốc",
+      "Mua rồi để dành đến tuần sau ăn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lời khuyên về quà vặt.\nDấu hiệu nhận biết: thực phẩm không rõ nguồn gốc.\nCách nghĩ: Thực phẩm không rõ nguồn gốc có an toàn không? Ăn vào có thể bị gì?\nTự kiểm tra: Chia cho nhiều người thì càng nhiều người có nguy cơ."
@@ -2956,10 +2956,10 @@
      "id": "t8-q3",
      "q": "Làm hàng rào quanh ao, nơi ngập nước nhằm mục đích gì?",
      "options": [
-      "Để nuôi thêm cá",
-      "Ngăn trẻ em lại gần, phòng đuối nước",
-      "Để trang trí cho đẹp",
-      "Để nước ao sạch hơn"
+      "Nuôi thêm được nhiều cá hơn",
+      "Ngăn trẻ em lại gần mép nước",
+      "Trang trí cho bờ ao đẹp hơn",
+      "Giữ cho nước ao luôn sạch hơn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tác dụng của hàng rào.\nDấu hiệu nhận biết: trẻ nhỏ hay chơi gần ao.\nCách nghĩ: Hàng rào chắn lối đi. Nó ngăn ai lại gần mép ao?\nTự kiểm tra: Hàng rào không làm nước sạch hơn."
@@ -2992,10 +2992,10 @@
      "id": "t8-q6",
      "q": "Theo sách, nên học bơi ở đâu?",
      "options": [
-      "Ở ao làng một mình",
-      "Ở sông lúc nước lên",
-      "Nơi an toàn, có phương tiện cứu hộ và người lớn giám sát",
-      "Ở biển lúc trời tối"
+      "Ở ao làng, tự tập một mình cho quen",
+      "Ở sông lúc nước lên, có bạn đi cùng",
+      "Nơi có cứu hộ và người lớn giám sát",
+      "Ở bãi biển vắng người lúc trời tối"
      ],
      "answer": 2,
      "recall": true
@@ -3040,10 +3040,10 @@
      "id": "t8-q10",
      "q": "Vì sao phải đậy nắp chum, vại, giếng nước cẩn thận?",
      "options": [
-      "Để nước nóng lên",
-      "Để nước có màu đẹp",
-      "Để trẻ nhỏ không bị ngã vào, phòng đuối nước",
-      "Để muỗi vào đẻ trứng"
+      "Để nước ở trong nóng lên nhanh",
+      "Để nước có màu đẹp, trong hơn",
+      "Để trẻ nhỏ không bị ngã vào",
+      "Để muỗi vào đẻ trứng dễ hơn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do đậy nắp chum, giếng.\nDấu hiệu nhận biết: trẻ nhỏ tò mò hay nhìn vào chum, giếng.\nCách nghĩ: Nếu chum, giếng để hở, em bé nghiêng người nhìn vào thì có thể xảy ra chuyện gì?\nTự kiểm tra: Để hở còn làm muỗi đẻ trứng, nên đậy là đúng."
@@ -3065,9 +3065,9 @@
      "q": "Kĩ năng phán đoán tình huống có nguy cơ đuối nước gồm các bước nào?",
      "options": [
       "Quan sát, phân tích – dự đoán – thuyết phục",
-      "Nhảy xuống nước – bơi – lên bờ",
-      "Chạy – trốn – im lặng",
-      "Ăn – ngủ – chơi"
+      "Nhảy xuống nước – bơi thật nhanh – lên bờ",
+      "Chạy thật xa – trốn đi – giữ im lặng",
+      "Thử lội xuống – đo độ sâu – rủ bạn cùng bơi"
      ],
      "answer": 0,
      "recall": true
@@ -3076,9 +3076,9 @@
      "id": "t8-q13",
      "q": "Nước suối dâng cao, chảy xiết, không có người lớn, không có phao. Các bạn rủ con lội qua suối. Con dự đoán điều gì có thể xảy ra?",
      "options": [
-      "Qua suối rất an toàn",
-      "Nước sẽ rút ngay",
-      "Không có gì xảy ra",
+      "Qua suối an toàn vì đi đông bạn",
+      "Nước rút ngay khi cả nhóm lội qua",
+      "Không có gì xảy ra nếu đi nhanh",
       "Có thể bị nước cuốn, đuối nước"
      ],
      "answer": 3,
@@ -3086,7 +3086,7 @@
     },
     {
      "id": "t8-q14",
-     "q": "Trong tình huống trên, con nên làm gì?",
+     "q": "Nước suối dâng cao, chảy xiết, không có người lớn, không có phao. Các bạn rủ con lội qua suối. Con nên làm gì?",
      "options": [
       "Đi đầu lội qua cho các bạn theo",
       "Thách các bạn bơi qua",
@@ -3124,10 +3124,10 @@
      "id": "t8-q17",
      "q": "Đi qua đoạn đường bị ngập nước sau mưa lũ, con nên:",
      "options": [
-      "Lội qua thật nhanh",
-      "Đạp xe qua cho nhanh",
-      "Rủ bạn cùng lội qua",
-      "Không đi qua, chờ nước rút hoặc đi đường khác"
+      "Lội qua thật nhanh cho kịp giờ",
+      "Đạp xe qua để chân khỏi bị ướt",
+      "Rủ các bạn nắm tay cùng lội qua",
+      "Chờ nước rút hoặc đi đường khác"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách xử lí khi gặp đường ngập.\nDấu hiệu nhận biết: sách nói đi qua nơi ngập nước là không an toàn.\nCách nghĩ: Dưới nước đục có thể có hố sâu, cống hở, dòng chảy mạnh mà mắt không thấy. Vậy có nên đi qua không?\nTự kiểm tra: Đi cùng bạn không làm đoạn đường an toàn hơn."
@@ -3172,10 +3172,10 @@
      "id": "t8-q21",
      "q": "Việc nào đúng nguyên tắc an toàn ở bể bơi?",
      "options": [
-      "Xô đẩy bạn xuống nước",
+      "Xô đẩy bạn xuống nước cho vui",
       "Chạy nhảy quanh thành bể trơn",
-      "Lặn sâu một mình",
-      "Bơi ở khu vực phù hợp, nghe theo hướng dẫn của cứu hộ"
+      "Lặn sâu một mình ở cuối bể bơi",
+      "Nghe theo hướng dẫn của cứu hộ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Hành vi đúng ở bể bơi.\nDấu hiệu nhận biết: bể bơi có người cứu hộ.\nCách nghĩ: Ai là người giữ an toàn cho mọi người ở bể bơi? Con cần làm gì với hướng dẫn của họ?\nTự kiểm tra: Xô đẩy, chạy nhảy dễ gây trượt ngã."
@@ -3184,10 +3184,10 @@
      "id": "t8-q22",
      "q": "Thấy em nhỏ chơi một mình sát mép ao, con nên làm gì?",
      "options": [
-      "Đứng xem em chơi",
-      "Doạ đẩy em xuống ao",
-      "Gọi em ra xa mép ao và báo người lớn",
-      "Bỏ đi"
+      "Đứng trên bờ xem em chơi một lúc",
+      "Doạ đẩy em xuống ao cho em sợ",
+      "Gọi em ra xa ao, báo người lớn",
+      "Bỏ đi vì đó không phải em mình"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách giúp em nhỏ an toàn.\nDấu hiệu nhận biết: mép ao trơn, em nhỏ chưa biết bơi.\nCách nghĩ: Em đang ở chỗ nguy hiểm gì? Con có thể giúp em và ai nữa?\nTự kiểm tra: Đứng xem hoặc bỏ đi đều không giúp em."
@@ -3196,10 +3196,10 @@
      "id": "t8-q23",
      "q": "Biển báo \"Nước sâu – nguy hiểm\" ở bờ hồ nhắc chúng ta:",
      "options": [
-      "Đây là nơi bơi tốt nhất",
+      "Đây là nơi bơi tốt nhất trong vùng",
       "Không chơi, không bơi ở khu vực này",
-      "Được phép lặn sâu",
-      "Nên câu cá ở mép nước"
+      "Người biết bơi được phép lặn sâu",
+      "Nên ngồi câu cá ở sát ngay mép nước"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Ý nghĩa biển báo.\nDấu hiệu nhận biết: chữ \"nguy hiểm\".\nCách nghĩ: Biển nói ở đây nước thế nào và nguy hiểm. Vậy ta nên tránh xa hay lại gần?\nTự kiểm tra: Đứng sát mép nước cũng có thể trượt ngã."
@@ -3220,10 +3220,10 @@
      "id": "t8-q25",
      "q": "Sau khi học bài, bạn Minh viết bản cam kết phòng tránh đuối nước. Điều nào nên có trong bản cam kết?",
      "options": [
-      "Sẽ bơi ở sông vào buổi tối",
-      "Sẽ nhảy cắm đầu xuống bể",
-      "Sẽ đi thuyền không mặc áo phao",
-      "Không tắm ao, hồ, sông, suối khi không có người lớn"
+      "Sẽ ra sông tập bơi vào buổi tối",
+      "Sẽ nhảy cắm đầu xuống bể bơi nông",
+      "Sẽ đi thuyền mà không mặc áo phao",
+      "Không tự ý tắm ao, hồ, sông, suối"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nội dung cam kết đúng.\nDấu hiệu nhận biết: cam kết là hứa làm việc an toàn.\nCách nghĩ: Trong các điều, điều nào giúp bạn tránh xa nguy cơ đuối nước?\nTự kiểm tra: đọc lại điều con chọn: làm theo điều đó, con an toàn hơn hay nguy hiểm hơn?"
@@ -3232,10 +3232,10 @@
      "id": "t8-q26",
      "q": "Chuột rút khi đang bơi nguy hiểm vì:",
      "options": [
-      "Làm bơi nhanh hơn",
-      "Làm người nổi lên",
-      "Chân tay co cứng, khó bơi, dễ bị đuối nước",
-      "Không ảnh hưởng gì"
+      "Người bơi nhanh hơn, dễ va vào bạn",
+      "Cơ thể nổi lên, không lặn xuống được",
+      "Chân tay co cứng, khó bơi vào bờ",
+      "Da bị khô và ngứa, phải gãi nhiều"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Vì sao chuột rút dưới nước nguy hiểm.\nDấu hiệu nhận biết: chuột rút là cơ bị co cứng, đau.\nCách nghĩ: Nếu chân bị co cứng, con còn đạp nước được không? Điều gì có thể xảy ra?\nTự kiểm tra: Chuột rút không giúp bơi nhanh hay nổi lên."
@@ -3244,10 +3244,10 @@
      "id": "t8-q27",
      "q": "Mùa mưa lũ, việc nào giúp phòng tránh đuối nước?",
      "options": [
-      "Ra bờ sông xem nước lũ",
-      "Không đến gần nơi có dòng nước lớn, chảy xiết",
-      "Tắm ở suối khi nước lên",
-      "Vớt củi trôi trên sông"
+      "Ra mép sông xem nước lũ dâng cao",
+      "Tránh xa nơi nước lớn, chảy xiết",
+      "Tắm ở suối khi nước đang lên",
+      "Rủ bạn vớt củi trôi trên sông"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách an toàn mùa mưa lũ.\nDấu hiệu nhận biết: nước lũ chảy rất mạnh.\nCách nghĩ: Lại gần dòng nước lũ có thể bị gì? Vậy con nên đứng ở đâu?\nTự kiểm tra: Xem lũ ở mép sông cũng có thể bị cuốn trôi."
@@ -3257,9 +3257,9 @@
      "q": "Người lớn giám sát khi trẻ em tập bơi có vai trò gì?",
      "options": [
       "Kịp thời giúp đỡ khi có nguy hiểm",
-      "Bơi thay cho trẻ",
-      "Làm nước ấm hơn",
-      "Không có vai trò gì"
+      "Bơi thay cho trẻ khi trẻ thấy mệt",
+      "Làm cho nước trong bể ấm hơn",
+      "Đứng xem cho vui, không cần làm gì"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Vai trò người giám sát.\nDấu hiệu nhận biết: trẻ có thể bị sặc, chuột rút, mệt.\nCách nghĩ: Khi trẻ gặp khó khăn dưới nước, ai sẽ phát hiện và giúp đỡ?\nTự kiểm tra: Người lớn không bơi thay cho trẻ."
@@ -3268,10 +3268,10 @@
      "id": "t8-q29",
      "q": "Trước khi qua sông bằng đò, bạn An thấy đò chở quá đông người, không có áo phao. Bạn An nên:",
      "options": [
-      "Cứ lên đò cho kịp",
-      "Đứng ở mũi đò cho thoáng",
-      "Rủ thêm bạn lên đò",
-      "Không đi chuyến đò đó, chờ chuyến an toàn hơn"
+      "Cứ lên đò cho kịp giờ vào học",
+      "Lên đò, đứng ở mũi cho thoáng",
+      "Rủ thêm bạn lên đò cho đông vui",
+      "Chờ chuyến đò khác an toàn hơn"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Phán đoán tình huống đi đò.\nDấu hiệu nhận biết: đò quá đông, thiếu áo phao.\nCách nghĩ: Đò chở quá đông thì dễ bị gì? Không có áo phao thì nếu rơi xuống nước sẽ ra sao? Vậy có nên đi không?\nTự kiểm tra: Thêm người làm đò càng nặng."
@@ -3282,8 +3282,8 @@
      "options": [
       "Chỉ người không biết bơi mới bị đuối nước",
       "Biết bơi thì có thể bơi ở bất cứ đâu",
-      "Mọi người, kể cả trẻ em, đều cần biết và làm theo nguyên tắc an toàn khi ở gần nước",
-      "Trời mưa bơi càng mát"
+      "Ai cũng cần giữ an toàn khi ở gần nước",
+      "Trời mưa, sấm chớp vẫn nên bơi cho mát"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nhận định đúng.\nDấu hiệu nhận biết: người biết bơi vẫn có thể gặp nguy hiểm khi nước chảy xiết, chuột rút.\nCách nghĩ: Người biết bơi có an toàn ở thác nước chảy xiết không? Vậy ai cũng cần làm gì?\nTự kiểm tra: Trời mưa, sấm chớp là lúc không nên bơi."
@@ -3478,10 +3478,10 @@
      "id": "t9-q12",
      "q": "Vì sao thực vật thường đứng đầu chuỗi thức ăn?",
      "options": [
-      "Vì thực vật tự tổng hợp được chất dinh dưỡng nhờ ánh sáng",
-      "Vì thực vật ăn động vật",
-      "Vì thực vật to lớn nhất",
-      "Vì thực vật sống lâu nhất"
+      "Vì thực vật tự tổng hợp chất dinh dưỡng",
+      "Vì thực vật ăn được nhiều loài động vật",
+      "Vì thực vật to lớn nhất trong tự nhiên",
+      "Vì thực vật sống lâu hơn mọi sinh vật khác"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do thực vật đứng đầu.\nDấu hiệu nhận biết: nhớ lại quá trình quang hợp.\nCách nghĩ: Sinh vật đứng đầu chuỗi không ăn sinh vật nào khác. Vậy nó lấy chất dinh dưỡng bằng cách nào?\nTự kiểm tra: Kích thước hay tuổi thọ không quyết định vị trí trong chuỗi."
@@ -3490,10 +3490,10 @@
      "id": "t9-q13",
      "q": "Thực vật tự tổng hợp chất dinh dưỡng từ những gì?",
      "options": [
-      "Thịt và cá",
-      "Khí ô-xi trong bóng tối",
-      "Sâu bọ và côn trùng",
-      "Nước, khí các-bô-níc, chất khoáng nhờ ánh sáng mặt trời"
+      "Thịt, cá và xác động vật nhỏ",
+      "Khí ô-xi, chất béo trong bóng tối",
+      "Sâu bọ, côn trùng và lá cây khô",
+      "Nước, khí các-bô-níc, chất khoáng"
      ],
      "answer": 3,
      "recall": true
@@ -3502,10 +3502,10 @@
      "id": "t9-q14",
      "q": "Vì sao động vật và con người phải lấy thức ăn từ sinh vật khác?",
      "options": [
-      "Vì không cần chất dinh dưỡng",
-      "Vì có lá xanh để quang hợp",
+      "Vì cơ thể không cần chất dinh dưỡng để sống",
+      "Vì có lá xanh nhưng quang hợp rất chậm",
       "Vì không tự tổng hợp được chất dinh dưỡng",
-      "Vì chỉ cần uống nước"
+      "Vì uống nước là đủ chất, không cần ăn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do động vật phải ăn sinh vật khác.\nDấu hiệu nhận biết: động vật không có lá xanh.\nCách nghĩ: Động vật có quang hợp được như cây không? Vậy chất dinh dưỡng của chúng lấy từ đâu?\nTự kiểm tra: Động vật vẫn cần chất dinh dưỡng."
@@ -3550,10 +3550,10 @@
      "id": "t9-q18",
      "q": "Trên cánh đồng khoai tây, nếu khoai tây mất mùa thì:",
      "options": [
-      "Chuột tăng lên rất nhiều",
-      "Rắn tăng lên rất nhiều",
-      "Chuột thiếu thức ăn, giảm số lượng; rắn cũng giảm theo",
-      "Không ảnh hưởng gì"
+      "Chuột tăng nhanh, rắn giảm đi",
+      "Chuột giảm đi, rắn tăng rất nhiều",
+      "Chuột giảm, rắn cũng giảm theo",
+      "Chuột và rắn không bị ảnh hưởng gì"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ảnh hưởng khi mắt xích đầu bị giảm.\nDấu hiệu nhận biết: chuỗi khoai tây -> chuột -> rắn.\nCách nghĩ: Chuột ăn gì? Khi thức ăn ít đi, số chuột thế nào? Rắn ăn chuột, vậy rắn sẽ ra sao?\nTự kiểm tra: Các sinh vật trong chuỗi liên hệ chặt chẽ, nên có ảnh hưởng."
@@ -3562,10 +3562,10 @@
      "id": "t9-q19",
      "q": "Nếu rắn trên cánh đồng bị bắt quá nhiều thì điều gì xảy ra?",
      "options": [
-      "Chuột giảm đi",
-      "Chuột tăng lên, cắn phá làm khoai tây giảm",
-      "Khoai tây tăng mạnh",
-      "Không thay đổi gì"
+      "Chuột giảm đi, khoai tây giảm",
+      "Chuột tăng lên, khoai tây giảm",
+      "Chuột giảm đi, khoai tây tăng mạnh",
+      "Chuột và khoai tây đều như cũ"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Ảnh hưởng khi mất kẻ ăn thịt.\nDấu hiệu nhận biết: rắn ăn chuột.\nCách nghĩ: Không còn rắn bắt chuột thì số chuột thế nào? Chuột nhiều thì khoai tây ra sao?\nTự kiểm tra: Chuột không thể giảm khi kẻ săn nó biến mất."
@@ -3586,9 +3586,9 @@
      "id": "t9-q21",
      "q": "Trạng thái cân bằng của chuỗi thức ăn là khi:",
      "options": [
-      "Tất cả sinh vật đều tăng thật nhanh",
-      "Chỉ còn lại một loài",
-      "Thực vật bị ăn hết",
+      "Số lượng sinh vật ở các mắt xích đều tăng lên thật nhanh",
+      "Số lượng loài giảm dần cho đến khi chỉ còn lại một loài",
+      "Thực vật bị ăn hết còn động vật ăn thịt thì tăng lên mãi",
       "Số lượng sinh vật ở các mắt xích duy trì tương đối ổn định"
      ],
      "answer": 3,
@@ -3610,10 +3610,10 @@
      "id": "t9-q23",
      "q": "Vì sao đánh bắt cá bằng thuốc nổ làm mất cân bằng chuỗi thức ăn?",
      "options": [
-      "Vì chỉ bắt được một con cá",
-      "Vì giết cả cá con và nhiều sinh vật khác trong nước",
-      "Vì làm nước sạch hơn",
-      "Vì làm cá lớn nhanh hơn"
+      "Vì mỗi lần chỉ bắt được một con cá",
+      "Vì giết cả cá con và sinh vật khác",
+      "Vì làm nước sạch nên cá không có chỗ ẩn",
+      "Vì làm cá lớn nhanh hơn bình thường"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tác hại của thuốc nổ.\nDấu hiệu nhận biết: thuốc nổ ảnh hưởng cả vùng nước.\nCách nghĩ: Khi nổ, chỉ cá lớn bị chết hay mọi sinh vật xung quanh cũng chết? Cá con chết thì sau này còn cá không?\nTự kiểm tra: Thuốc nổ không làm nước sạch."
@@ -3634,10 +3634,10 @@
      "id": "t9-q25",
      "q": "Vì sao rừng có nhiều loài sinh vật hơn đất trống, đồi trọc?",
      "options": [
-      "Vì rừng có ít nước",
-      "Vì đồi trọc có nhiều cây hơn",
-      "Vì động vật không cần thức ăn",
-      "Vì rừng có nhiều thực vật – nguồn thức ăn cho động vật"
+      "Vì rừng có ít nước hơn đồi trọc",
+      "Vì đồi trọc có nhiều cây hơn rừng",
+      "Vì động vật ở rừng không cần thức ăn",
+      "Vì rừng có nhiều cây làm thức ăn"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? So sánh rừng và đồi trọc.\nDấu hiệu nhận biết: thực vật đứng đầu chuỗi thức ăn.\nCách nghĩ: Ở nơi có nhiều cây, động vật ăn cây có nhiều thức ăn không? Rồi những con ăn thịt thì sao?\nTự kiểm tra: Đồi trọc ít cây."
@@ -3646,10 +3646,10 @@
      "id": "t9-q26",
      "q": "Xây dựng khu bảo tồn thiên nhiên, vườn quốc gia nhằm mục đích gì?",
      "options": [
-      "Để chặt cây lấy gỗ",
-      "Để săn bắt thú",
-      "Bảo vệ sinh vật và môi trường sống, giữ cân bằng chuỗi thức ăn",
-      "Để xây nhà máy"
+      "Chặt cây lấy gỗ làm nhà, làm bàn ghế",
+      "Nuôi thú để săn bắt vào mùa lễ hội",
+      "Bảo vệ sinh vật và môi trường sống",
+      "Lấy đất trống để xây nhà máy lớn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Mục đích khu bảo tồn.\nDấu hiệu nhận biết: từ \"bảo tồn\" nghĩa là giữ gìn.\nCách nghĩ: Khu bảo tồn giữ gìn những gì? Điều đó ảnh hưởng thế nào tới chuỗi thức ăn?\nTự kiểm tra: Săn bắt, chặt cây là trái với bảo tồn."
@@ -3658,10 +3658,10 @@
      "id": "t9-q27",
      "q": "Gia đình bạn Hà định mua rượu rắn, mật gấu. Hà nên làm gì?",
      "options": [
-      "Rủ bố mẹ mua thêm",
-      "Vận động gia đình không dùng động vật hoang dã làm thức ăn, làm thuốc",
-      "Không quan tâm",
-      "Tự đi bắt rắn"
+      "Rủ bố mẹ mua thêm để tặng họ hàng",
+      "Khuyên gia đình không mua và sử dụng",
+      "Không quan tâm, coi như không biết",
+      "Tự đi bắt rắn để nhà đỡ tốn tiền"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách góp phần bảo vệ động vật hoang dã.\nDấu hiệu nhận biết: rắn, gấu là động vật hoang dã, là mắt xích của chuỗi thức ăn.\nCách nghĩ: Nếu nhiều người dùng rắn, gấu thì số lượng chúng thế nào? Chuỗi thức ăn có bị ảnh hưởng không?\nTự kiểm tra: Mua thêm hay tự bắt đều làm hại động vật hoang dã."
@@ -3671,9 +3671,9 @@
      "q": "Trong chuỗi \"Rau muống -> sâu -> chim sâu -> rắn\", nếu chim sâu bị bắt hết thì sâu sẽ:",
      "options": [
       "Tăng lên và phá hại rau muống",
-      "Giảm đi",
-      "Biến mất ngay",
-      "Không thay đổi"
+      "Giảm đi vì thiếu chim sâu",
+      "Biến mất ngay cùng chim sâu",
+      "Giữ nguyên số lượng như trước"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ảnh hưởng khi mất chim sâu.\nDấu hiệu nhận biết: chim sâu ăn sâu.\nCách nghĩ: Không còn chim sâu thì ai ăn sâu? Sâu nhiều lên thì rau muống thế nào?\nTự kiểm tra: Sâu không giảm khi kẻ ăn nó mất đi."

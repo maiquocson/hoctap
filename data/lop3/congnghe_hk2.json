@@ -113,9 +113,9 @@
      "q": "Băng dính, hồ dán, keo sữa thường được dùng để làm gì?",
      "options": [
       "Cắt giấy theo đường thẳng",
-      "Vẽ hình tròn",
-      "Nối, ghép các phần vật liệu với nhau",
-      "Đo độ dài"
+      "Vẽ hình tròn lên tấm bìa",
+      "Nối, ghép các phần vật liệu",
+      "Đo độ dài của tờ giấy"
      ],
      "answer": 2,
      "recall": true,
@@ -221,10 +221,10 @@
      "id": "t1-q14",
      "q": "Bạn mượn kéo, em đưa kéo cho bạn như thế nào là an toàn?",
      "options": [
-      "Ném kéo sang cho bạn bắt",
-      "Cầm cán, chĩa mũi kéo về phía bạn",
-      "Gập lưỡi kéo, cầm phần lưỡi, đưa phần cán về phía bạn",
-      "Mở rộng lưỡi kéo rồi đưa"
+      "Ném kéo sang cho bạn đưa tay bắt lấy",
+      "Cầm phần cán, chĩa mũi kéo về phía bạn",
+      "Gập lưỡi kéo, đưa phần cán về phía bạn",
+      "Mở rộng lưỡi kéo, đưa mũi kéo ra trước"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm cách đưa kéo an toàn cho người khác.\nDấu hiệu nhận biết: Phần nguy hiểm của kéo là mũi nhọn và lưỡi sắc.\nCách nghĩ: Bạn nhận kéo sẽ cầm vào phần nào? Phần đó nên hướng về phía bạn hay về phía con?\nTự kiểm tra: Ném dụng cụ sắc nhọn qua lại là việc không bao giờ được làm."
@@ -506,10 +506,10 @@
      "id": "t2-q2",
      "q": "Hộp bút dùng để làm gì?",
      "options": [
-      "Viết bài",
-      "Đựng bút, thước, tẩy cho gọn",
-      "Kẻ lề vở",
-      "Xoá chữ viết sai"
+      "Viết bài, làm toán vào vở",
+      "Đựng bút, thước và tẩy",
+      "Kẻ lề, kẻ khung trong vở",
+      "Xoá chữ viết sai trên giấy"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nêu công dụng của hộp bút.\nDấu hiệu nhận biết: Tên gọi \"hộp\" cho con biết đồ dùng này dùng để chứa đồ.\nCách nghĩ: Con thường bỏ những gì vào trong hộp bút trước khi đi học?\nTự kiểm tra: Xoá chữ viết sai là việc của cục tẩy."
@@ -530,10 +530,10 @@
      "id": "t2-q4",
      "q": "Cặp sách (ba lô) dùng để làm gì?",
      "options": [
-      "Đựng sách vở và đồ dùng học tập mang đến trường",
-      "Kẻ đường thẳng",
-      "Xoá nét bút chì",
-      "Vẽ hình tròn"
+      "Đựng sách vở mang đến trường",
+      "Kẻ đường thẳng trên trang vở",
+      "Xoá nét bút chì viết sai",
+      "Vẽ hình tròn thật đều, đẹp"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nêu công dụng của cặp sách.\nDấu hiệu nhận biết: Cặp sách to, có quai đeo.\nCách nghĩ: Mỗi sáng đi học, con cho sách vở, hộp bút vào đâu để mang theo?\nTự kiểm tra: Xoá nét bút chì là việc của cục tẩy."
@@ -567,10 +567,10 @@
      "id": "t2-q7",
      "q": "Vì sao thước kẻ cần làm bằng vật liệu cứng?",
      "options": [
-      "Để thước uốn cong được",
-      "Để thước luôn thẳng, kẻ được đường thẳng",
-      "Để thước thấm mực",
-      "Để thước nặng thật nặng"
+      "Để thước dễ uốn cong khi kẻ",
+      "Để kẻ được đường thẳng",
+      "Để thước thấm được nhiều mực",
+      "Để thước nặng, khó cầm lên"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Giải thích lí do thước kẻ phải cứng.\nDấu hiệu nhận biết: Vật liệu cứng thì ấn vào không cong, không đổi hình dạng.\nCách nghĩ: Nếu thước mềm như tờ giấy, khi con tì bút vào để kẻ thì thước sẽ thế nào? Nét kẻ ra sao?\nTự kiểm tra: Thước thấm mực sẽ làm bẩn vở."
@@ -641,10 +641,10 @@
      "id": "t2-q13",
      "q": "Để đo đúng chiều dài 17 cm trên tấm bìa, em dùng dụng cụ nào?",
      "options": [
-      "Compa",
-      "Kéo",
-      "Thước có vạch chia xăng-ti-mét",
-      "Keo dán"
+      "Compa có gắn bút chì",
+      "Kéo cắt giấy thủ công",
+      "Thước kẻ có vạch chia",
+      "Keo dán hoặc băng dính"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm dụng cụ đo độ dài.\nDấu hiệu nhận biết: Đề nói đến việc đo độ dài theo đơn vị xăng-ti-mét (cm).\nCách nghĩ: Trong các thứ, thứ nào giúp con biết một đoạn dài bao nhiêu xăng-ti-mét?\nTự kiểm tra: Kéo dùng để cắt, không đo được."
@@ -653,10 +653,10 @@
      "id": "t2-q14",
      "q": "Khi làm thước kẻ, việc nào cần làm ĐẦU TIÊN?",
      "options": [
-      "Cắt tấm bìa",
-      "Dán giấy màu",
-      "Kẻ vạch chia số",
-      "Đo và kẻ hình chữ nhật lên tấm bìa"
+      "Cắt tấm bìa theo đường kẻ",
+      "Dán giấy màu lên tấm bìa",
+      "Kẻ vạch và ghi số lên thước",
+      "Đo, kẻ hình chữ nhật lên bìa"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm bước bắt đầu khi làm thước.\nDấu hiệu nhận biết: Thước phải đúng kích thước 17 cm × 4 cm như mẫu.\nCách nghĩ: Muốn tấm bìa sau khi cắt ra đúng kích thước, con cần có gì trên tấm bìa trước đã?\nTự kiểm tra: Kẻ vạch chia là bước hoàn thiện, làm khi thước đã có hình."
@@ -677,10 +677,10 @@
      "id": "t2-q16",
      "q": "Vì sao phải kẻ vạch chia số SAU khi dán giấy màu?",
      "options": [
-      "Vì nếu kẻ trước, giấy màu dán lên sẽ che mất vạch",
-      "Vì kẻ sau thì vạch dài hơn",
-      "Vì keo dán làm vạch to ra",
-      "Vì kẻ sau thì không cần dùng thước"
+      "Vì dán giấy sau sẽ che mất vạch",
+      "Vì kẻ sau thì vạch sẽ dài hơn nhiều",
+      "Vì keo dán làm vạch kẻ to ra",
+      "Vì kẻ sau thì không cần thước"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Giải thích thứ tự dán giấy và kẻ vạch.\nDấu hiệu nhận biết: Giấy thủ công không trong suốt.\nCách nghĩ: Con thử tưởng tượng: viết chữ lên tấm bìa rồi dán một tờ giấy màu lên trên, con còn nhìn thấy chữ không?\nTự kiểm tra: Kẻ vạch lúc nào cũng cần thước để vạch thẳng."
@@ -935,10 +935,10 @@
      "id": "t3-q1",
      "q": "Biển báo giao thông đặt bên đường để làm gì?",
      "options": [
-      "Chỉ dẫn người tham gia giao thông đi đúng quy định, an toàn",
-      "Trang trí cho đường phố đẹp hơn",
-      "Để quảng cáo hàng hoá",
-      "Để báo thời tiết cho người đi đường"
+      "Chỉ dẫn mọi người đi đúng quy định",
+      "Trang trí cho đường phố thêm đẹp mắt",
+      "Quảng cáo hàng hoá cho cửa hàng",
+      "Báo thời tiết cho người đi đường"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nêu công dụng của biển báo giao thông.\nDấu hiệu nhận biết: Trên mỗi biển có hình vẽ mang một ý nghĩa cho người đi đường.\nCách nghĩ: Khi bố đi xe thấy biển báo, bố đọc biển để biết điều gì?\nTự kiểm tra: Biển báo không phải để bán hàng."
@@ -973,10 +973,10 @@
      "id": "t3-q4",
      "q": "Biển chỉ dẫn thường có hình dạng và màu sắc như thế nào?",
      "options": [
-      "Hình tròn, viền đỏ",
-      "Hình tam giác, nền vàng",
-      "Hình chữ nhật hoặc hình vuông, nền xanh",
-      "Hình tròn, nền vàng"
+      "Hình tròn, viền đỏ, nền màu trắng",
+      "Hình tam giác, viền đỏ, nền vàng",
+      "Hình vuông hoặc chữ nhật, nền xanh",
+      "Hình tròn, viền đen, nền màu vàng"
      ],
      "answer": 2,
      "recall": true,
@@ -986,8 +986,8 @@
      "id": "t3-q5",
      "q": "Bố đang đi xe máy thì thấy biển hình tam giác viền đỏ, nền vàng. Bố nên làm gì?",
      "options": [
-      "Tăng tốc độ đi thật nhanh",
-      "Giảm tốc độ, chú ý quan sát vì phía trước có nguy hiểm",
+      "Tăng tốc độ, đi thật nhanh qua",
+      "Đi chậm lại, chú ý quan sát",
       "Quay đầu xe ngay lập tức",
       "Dừng xe giữa đường để nghỉ"
      ],
@@ -1011,10 +1011,10 @@
      "id": "t3-q7",
      "q": "Bố đi xe máy, thấy biển \"Cấm đi ngược chiều\" ở đầu một con đường. Bố nên làm gì?",
      "options": [
-      "Đi vào thật nhanh",
-      "Bấm còi rồi đi vào",
+      "Đi vào thật nhanh cho kịp",
+      "Bấm còi to rồi đi vào",
       "Đi vào nếu thấy đường vắng",
-      "Không đi vào đường đó từ phía có biển, tìm đường khác"
+      "Không đi vào, tìm đường khác"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Chọn cách làm đúng khi gặp biển cấm đi ngược chiều.\nDấu hiệu nhận biết: Đây là biển cấm – báo điều không được làm.\nCách nghĩ: Biển này cấm điều gì? Người đi đường phải làm theo biển lúc nào?\nTự kiểm tra: Bấm còi không làm cho biển cấm hết hiệu lực."
@@ -1133,10 +1133,10 @@
      "id": "t3-q17",
      "q": "Cột biển báo mẫu cao bao nhiêu và có màu gì?",
      "options": [
-      "Cao 6 cm, màu xanh",
-      "Cao 4 cm, màu đen",
+      "Cao 6 cm, màu xanh vàng xen kẽ",
+      "Cao 4 cm, màu đen trắng xen kẽ",
       "Cao 9 cm, màu đỏ trắng xen kẽ",
-      "Cao 17 cm, màu vàng"
+      "Cao 17 cm, màu đỏ vàng xen kẽ"
      ],
      "answer": 2,
      "recall": true,
@@ -1158,10 +1158,10 @@
      "id": "t3-q19",
      "q": "Vì sao hình chữ nhật trắng phải dán ở chính giữa mặt biển?",
      "options": [
-      "Để dễ cắt hơn",
+      "Để cắt mặt biển dễ hơn",
       "Để biển cân đối, đúng mẫu",
-      "Để tiết kiệm keo",
-      "Để biển nặng hơn"
+      "Để dán đỡ tốn keo hơn",
+      "Để biển nặng và chắc hơn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Giải thích lí do dán hình chữ nhật trắng ở giữa.\nDấu hiệu nhận biết: Biển làm ra cần giống biển thật, nhìn hai bên đều nhau.\nCách nghĩ: Nếu vạch trắng lệch hẳn lên trên hay sang bên, biển nhìn có giống biển thật không?\nTự kiểm tra: Vị trí dán không làm thay đổi lượng keo nhiều hay ít."
@@ -1182,10 +1182,10 @@
      "id": "t3-q21",
      "q": "Không có compa, em có thể vẽ hình tròn cho mặt biển bằng cách nào?",
      "options": [
-      "Dùng một chiếc ghim làm tâm và hai chiếc bút",
-      "Dùng cục tẩy",
-      "Dùng băng dính",
-      "Dùng kéo"
+      "Dùng ghim làm tâm và hai bút",
+      "Dùng cục tẩy và thước kẻ",
+      "Dùng băng dính và hồ dán",
+      "Dùng kéo cắt theo mép bàn"
      ],
      "answer": 0,
      "recall": true,
@@ -1195,9 +1195,9 @@
      "id": "t3-q22",
      "q": "Để gắn mặt biển vào đầu cột, em có thể dùng gì?",
      "options": [
-      "Bút màu",
-      "Compa",
-      "Thước kẻ",
+      "Bút màu hoặc bút chì",
+      "Compa hoặc kéo cắt giấy",
+      "Thước kẻ hoặc cục tẩy",
       "Keo dán hoặc băng dính"
      ],
      "answer": 3,
@@ -1268,10 +1268,10 @@
      "id": "t3-q28",
      "q": "Khi dùng compa vẽ mặt biển, em cần làm gì cho an toàn?",
      "options": [
-      "Chĩa đầu nhọn compa về phía bạn",
+      "Chĩa đầu nhọn về phía bạn",
       "Quay compa thật nhanh và mạnh",
       "Cầm compa chạy quanh lớp",
-      "Giữ chắc chân nhọn ở tâm, cẩn thận không để đầu nhọn đâm vào tay"
+      "Giữ chắc đầu nhọn ở đúng tâm"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Chọn cách dùng compa an toàn.\nDấu hiệu nhận biết: Compa có đầu nhọn, có thể gây thương tích.\nCách nghĩ: Đầu nhọn nên ở đâu khi vẽ? Tay con nên cầm ở phần nào?\nTự kiểm tra: Cầm vật nhọn mà chạy rất dễ ngã và gây thương tích."
@@ -1475,8 +1475,8 @@
      "id": "t4-q9",
      "q": "Để chơi cờ vua an toàn, vui vẻ, em cần làm gì?",
      "options": [
-      "Chơi ở nơi phù hợp, vào lúc rảnh, theo đúng luật",
-      "Chơi trong giờ học",
+      "Chơi lúc rảnh, theo đúng luật",
+      "Chơi trong giờ học, giấu cô giáo",
       "Bày bàn cờ giữa lòng đường",
       "Ném quân cờ khi bị thua"
      ],
@@ -1574,10 +1574,10 @@
      "id": "t4-q17",
      "q": "Vì sao luồn que tre qua ống hút rồi mới dán ống hút vào thân xe?",
      "options": [
-      "Để xe nặng hơn",
-      "Để xe có nhiều màu hơn",
-      "Để trục quay được trong ống hút, giúp bánh xe lăn",
-      "Để bánh xe không quay được"
+      "Để xe nặng hơn và chạy chậm hơn",
+      "Để xe có nhiều màu đẹp hơn",
+      "Để trục quay được, bánh xe lăn",
+      "Để bánh xe đứng yên một chỗ"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Giải thích công dụng của ống hút trong xe đồ chơi.\nDấu hiệu nhận biết: Ống hút rỗng ở giữa, que tre luồn bên trong mà không bị dán chặt.\nCách nghĩ: Khi con đẩy xe, bánh xe cần làm gì? Que tre nằm trong ống hút thì có xoay được không?\nTự kiểm tra: Ống hút rất nhẹ, không làm xe nặng thêm."
@@ -1586,10 +1586,10 @@
      "id": "t4-q18",
      "q": "Bạn Bình quấn băng dính thật chặt que tre vào thẳng thân xe, không dùng ống hút. Điều gì sẽ xảy ra?",
      "options": [
-      "Xe chạy nhanh hơn",
-      "Trục không quay được, bánh xe khó lăn",
-      "Bánh xe to ra",
-      "Xe tự chạy không cần đẩy"
+      "Xe nhẹ đi và chạy nhanh hơn",
+      "Bánh xe bị kẹt, khó lăn",
+      "Bánh xe to ra, lăn xa hơn",
+      "Xe tự chạy, không cần đẩy"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Dự đoán kết quả khi trục bị dán chặt vào thân xe.\nDấu hiệu nhận biết: Muốn bánh lăn thì trục phải xoay được.\nCách nghĩ: Băng dính quấn chặt thì que tre còn xoay được không? Nếu trục đứng yên thì bánh gắn trên trục thế nào?\nTự kiểm tra: Băng dính không làm thay đổi kích thước bánh xe."
@@ -1623,10 +1623,10 @@
      "id": "t4-q21",
      "q": "Bạn Bảo đẩy chiếc xe đồ chơi mà bánh xe không quay. Xe chưa đạt yêu cầu nào?",
      "options": [
-      "Trang trí đẹp",
-      "Đúng kích thước",
-      "Bánh xe chuyển động được",
-      "Chắc chắn"
+      "Xe trang trí đẹp mắt",
+      "Xe đúng kích thước",
+      "Xe chuyển động được",
+      "Xe được gắn chắc chắn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm yêu cầu xe của Bảo chưa đạt.\nDấu hiệu nhận biết: Đề tả điều xảy ra với bánh xe khi đẩy.\nCách nghĩ: Lỗi này liên quan đến màu sắc, độ to nhỏ, hay việc xe có chạy được không?\nTự kiểm tra: Đề không nói gì về màu sắc của xe."
@@ -1672,10 +1672,10 @@
      "id": "t4-q25",
      "q": "Khi tính chi phí làm xe đồ chơi, việc đầu tiên cần làm là:",
      "options": [
-      "Cộng tổng tiền tất cả các thứ",
+      "Cộng tổng tiền của tất cả",
       "Nhân giá tiền với số lượng",
-      "Đi ra cửa hàng mua ngay",
-      "Liệt kê tên và số lượng vật liệu, dụng cụ cần mua"
+      "Ra cửa hàng mua đồ về ngay",
+      "Liệt kê vật liệu cần mua"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm bước đầu tiên khi tính chi phí.\nDấu hiệu nhận biết: Tính chi phí gồm nhiều bước nối tiếp nhau, bước sau dùng kết quả của bước trước.\nCách nghĩ: Con nghĩ xem: muốn nhân giá tiền hay cộng tổng, con cần biết trước những gì?\nTự kiểm tra: Cộng tổng là việc làm cuối cùng."
@@ -1720,10 +1720,10 @@
      "id": "t4-q29",
      "q": "Vì sao nên tính chi phí trước khi làm đồ chơi?",
      "options": [
-      "Để mua thật nhiều thứ không cần thiết",
-      "Để không phải làm đồ chơi nữa",
-      "Để biết cần bao nhiêu tiền, mua đủ và không lãng phí",
-      "Để đồ chơi nặng hơn"
+      "Để mua nhiều thứ không cần",
+      "Để khỏi phải làm đồ chơi nữa",
+      "Để mua đủ đồ, không lãng phí",
+      "Để đồ chơi làm ra nặng hơn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Giải thích lợi ích của việc tính chi phí.\nDấu hiệu nhận biết: Tính chi phí giúp ta chuẩn bị trước khi đi mua.\nCách nghĩ: Nếu không tính trước, con có thể mua thiếu hoặc mua thừa không?\nTự kiểm tra: Tính tiền không làm thay đổi cân nặng của đồ chơi."

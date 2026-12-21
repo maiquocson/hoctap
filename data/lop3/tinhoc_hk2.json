@@ -86,9 +86,9 @@
      "id": "t1-q3",
      "q": "Trong cửa sổ làm việc với tệp và thư mục, khung bên phải hiển thị gì?",
      "options": [
-      "Nội dung bên trong ổ đĩa hoặc thư mục đang chọn",
+      "Nội dung của thư mục đang chọn",
       "Danh sách các phần mềm trò chơi",
-      "Ngày giờ của máy tính",
+      "Ngày và giờ của máy tính",
       "Hình nền của màn hình"
      ],
      "answer": 0,
@@ -213,10 +213,10 @@
      "id": "t1-q13",
      "q": "Trước khi chọn lệnh Rename để đổi tên thư mục “Do-re-mon”, em phải làm gì?",
      "options": [
-      "Nháy chuột chọn thư mục “Do-re-mon”",
+      "Nháy chuột chọn thư mục đó",
       "Nháy chuột vào Thùng rác",
       "Mở phần mềm trình chiếu",
-      "Tạo một thư mục mới"
+      "Tạo thêm một thư mục mới"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Bước cần làm trước khi đổi tên.\nDấu hiệu nhận biết: máy tính chỉ làm việc với thư mục đang được chọn.\nCách nghĩ: nếu con không chọn thư mục nào, máy có biết con muốn đổi tên thư mục nào không?\nTự kiểm tra: tạo thêm thư mục mới không liên quan đến việc đổi tên thư mục đã có."
@@ -250,9 +250,9 @@
      "q": "Vì sao trước khi xoá thư mục, em cần kiểm tra thật kĩ?",
      "options": [
       "Vì xoá thư mục làm máy tính chạy chậm",
-      "Vì xoá thư mục sẽ tắt máy tính",
-      "Vì xoá thư mục làm hỏng chuột",
-      "Vì xoá thư mục thì các tệp bên trong cũng bị xoá theo"
+      "Vì xoá thư mục sẽ làm tắt máy tính",
+      "Vì xoá thư mục sẽ làm hỏng chuột",
+      "Vì các tệp bên trong cũng bị xoá theo"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do phải cẩn thận khi xoá.\nDấu hiệu nhận biết: thư mục có thể chứa nhiều tệp quan trọng của em và của người khác.\nCách nghĩ: khi xoá một thư mục, những gì nằm bên trong nó bị ảnh hưởng thế nào? Điều đó có thể gây mất gì?\nTự kiểm tra: xoá thư mục là việc trên màn hình, không làm hỏng chiếc chuột."
@@ -323,9 +323,9 @@
      "id": "t1-q22",
      "q": "Bạn Lan tạo nhầm thư mục tên “Truyen tranhh” (thừa chữ h). Cách sửa nhanh nhất là gì?",
      "options": [
-      "Xoá ổ đĩa D:",
-      "Chọn thư mục rồi dùng Rename để gõ lại tên đúng",
-      "Tắt máy rồi bật lại",
+      "Xoá ổ đĩa D: rồi tạo lại",
+      "Dùng Rename gõ lại tên đúng",
+      "Tắt máy tính rồi bật lại",
       "Tạo thêm thư mục “New folder”"
      ],
      "answer": 1,
@@ -374,9 +374,9 @@
      "id": "t1-q26",
      "q": "Em muốn sắp xếp ảnh chụp chuyến tham quan vào một chỗ riêng. Em nên làm gì?",
      "options": [
-      "Xoá hết các ảnh cũ",
-      "Đổi tên ổ đĩa D:",
-      "Tạo một thư mục mới, ví dụ “Tham quan”, rồi để ảnh vào đó",
+      "Xoá hết các ảnh cũ ở trong máy",
+      "Đổi tên ổ đĩa D: thành “Tham quan”",
+      "Tạo một thư mục riêng để chứa ảnh",
       "Mở phần mềm luyện gõ phím"
      ],
      "answer": 2,
@@ -500,9 +500,9 @@
      "id": "t2-q2",
      "q": "Có những cách nào để trao đổi thông tin bằng máy tính được nêu trong bài?",
      "options": [
-      "Qua thiết bị nhớ (USB) hoặc qua Internet",
-      "Chỉ qua đường bưu điện",
-      "Chỉ qua loa máy tính",
+      "Qua USB hoặc qua Internet",
+      "Qua thư gửi bằng bưu điện",
+      "Qua loa của máy tính",
       "Qua bàn phím và chuột"
      ],
      "answer": 0,
@@ -622,10 +622,10 @@
      "id": "t2-q12",
      "q": "USB (thẻ nhớ) là gì?",
      "options": [
-      "Một phần mềm vẽ tranh",
-      "Một thiết bị nhớ dùng để chép và mang thông tin đi",
-      "Một trang web tìm kiếm",
-      "Một loại bàn phím"
+      "Phần mềm để vẽ tranh",
+      "Thiết bị để chép thông tin",
+      "Trang web để tìm kiếm hình ảnh",
+      "Bàn phím loại nhỏ gọn"
      ],
      "answer": 1,
      "recall": true,
@@ -648,9 +648,9 @@
      "q": "Câu nào sau đây nói ĐÚNG về việc bảo vệ thông tin?",
      "options": [
       "Trẻ em không cần bảo vệ thông tin",
-      "Chỉ người lớn mới có thông tin cá nhân",
-      "Thông tin trên máy tính không bao giờ bị lộ",
-      "Mỗi người, kể cả trẻ em, cần bảo vệ thông tin của mình và gia đình"
+      "Chỉ người lớn mới có thông tin riêng",
+      "Thông tin trên máy tính không thể bị lộ",
+      "Trẻ em cũng cần bảo vệ thông tin"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Câu nói đúng về ai cần bảo vệ thông tin.\nDấu hiệu nhận biết: em cũng có họ tên, ảnh, trường lớp, mật khẩu riêng.\nCách nghĩ: trẻ em có thông tin cá nhân không? Nếu có thì có cần bảo vệ không?\nTự kiểm tra: bài học nói thông tin có thể bị lộ khi trao đổi nếu không cẩn thận."
@@ -672,7 +672,7 @@
      "q": "Em gặp người lạ trên trò chơi trực tuyến, người đó hỏi tên trường em đang học. Em nên trả lời thế nào?",
      "options": [
       "Nói tên trường và cả tên lớp",
-      "Không cho biết và báo bố mẹ nếu người đó hỏi nhiều",
+      "Không nói và báo cho bố mẹ",
       "Nói tên trường và giờ tan học",
       "Gửi ảnh chụp cổng trường"
      ],
@@ -719,10 +719,10 @@
      "id": "t2-q20",
      "q": "Nhận được tin nhắn: “Con hãy gửi mật khẩu cho cô để cô kiểm tra tài khoản” từ một tài khoản lạ, tự xưng là cô giáo. Em làm gì?",
      "options": [
-      "Gửi ngay vì là cô giáo",
-      "Không gửi, hỏi lại bố mẹ hoặc cô giáo trực tiếp ở lớp",
-      "Gửi mật khẩu của bạn khác",
-      "Đổi mật khẩu rồi gửi mật khẩu mới"
+      "Gửi ngay vì đó là cô giáo",
+      "Không gửi, hỏi lại cô ở lớp",
+      "Gửi mật khẩu của một bạn khác",
+      "Đổi mật khẩu rồi gửi cái mới"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách xử lí khi tài khoản lạ xin mật khẩu.\nDấu hiệu nhận biết: tài khoản lạ có thể giả danh người quen để lừa đảo.\nCách nghĩ: con có chắc người nhắn đúng là cô giáo không? Làm sao để kiểm tra mà không gửi mật khẩu?\nTự kiểm tra: gửi mật khẩu mới thì kẻ xấu vẫn vào được tài khoản."
@@ -743,10 +743,10 @@
      "id": "t2-q22",
      "q": "Việc làm nào sau đây có thể làm lộ thông tin của gia đình em?",
      "options": [
-      "Đọc truyện trên máy tính",
-      "Đọc to số điện thoại của bố cho người lạ gọi điện hỏi",
-      "Tắt máy tính sau khi dùng",
-      "Hỏi bố mẹ trước khi đăng ảnh"
+      "Đọc truyện cổ tích trên máy tính",
+      "Đọc số điện thoại của bố cho người lạ",
+      "Tắt máy tính sau khi dùng xong",
+      "Hỏi bố mẹ trước khi đăng ảnh gia đình"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Việc làm khiến thông tin gia đình bị lộ.\nDấu hiệu nhận biết: thông tin gia đình gồm số điện thoại, địa chỉ, ảnh của bố mẹ, anh chị…\nCách nghĩ: việc nào đưa thông tin của gia đình cho người không quen biết?\nTự kiểm tra: hỏi bố mẹ trước khi đăng ảnh là việc làm đúng."
@@ -791,10 +791,10 @@
      "id": "t2-q26",
      "q": "Một trang web hiện thông báo: “Chúc mừng bạn trúng thưởng! Nhập họ tên, địa chỉ để nhận quà.” Em nên làm gì?",
      "options": [
-      "Nhập ngay để nhận quà",
+      "Nhập ngay để được nhận quà",
       "Nhập địa chỉ của bạn thân",
       "Nhập số điện thoại của mẹ",
-      "Không nhập gì, đóng trang và hỏi bố mẹ"
+      "Đóng trang và hỏi bố mẹ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách xử lí thông báo trúng thưởng lạ trên mạng.\nDấu hiệu nhận biết: trang web lạ đòi thông tin cá nhân để “nhận quà”.\nCách nghĩ: con có tham gia cuộc thi nào đâu mà lại trúng thưởng? Đây có thể là trò gì của kẻ xấu?\nTự kiểm tra: nhập thông tin của người khác cũng là làm lộ thông tin."
@@ -803,10 +803,10 @@
      "id": "t2-q27",
      "q": "Thông tin cá nhân của em có thể bị lộ khi nào?",
      "options": [
-      "Khi em trao đổi thông tin trên máy tính mà không cẩn thận",
-      "Khi em ngủ",
-      "Khi em đọc sách giấy",
-      "Khi em tắt máy tính"
+      "Khi em trao đổi mà không cẩn thận",
+      "Khi em nằm ngủ trưa ở nhà",
+      "Khi em đọc sách giấy ở thư viện",
+      "Khi em tắt máy tính rồi ra về"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lúc nào thông tin cá nhân của em có thể lọt ra ngoài.\nDấu hiệu nhận biết: thông tin chỉ bị lộ khi nó đến được tay người khác.\nCách nghĩ: trong mỗi tình huống, thông tin của em có được gửi đi cho ai không?\nTự kiểm tra: đọc sách giấy không gửi thông tin của em cho ai."
@@ -908,10 +908,10 @@
      "id": "t3-q1",
      "q": "Phần mềm trình chiếu dùng để làm gì?",
      "options": [
-      "Tạo các trang chiếu có chữ và hình ảnh để giới thiệu, thuyết trình",
-      "Luyện gõ bàn phím",
+      "Tạo trang chữ, hình để giới thiệu",
+      "Luyện gõ bàn phím bằng mười ngón",
       "Tìm kiếm thông tin trên Internet",
-      "Diệt virus máy tính"
+      "Diệt các loại virus máy tính"
      ],
      "answer": 0,
      "recall": true,
@@ -934,10 +934,10 @@
      "id": "t3-q3",
      "q": "Muốn khởi động phần mềm trình chiếu, em làm thế nào?",
      "options": [
-      "Nhấn phím Esc",
-      "Nháy nút phải chuột vào màn hình nền",
-      "Nháy đúp chuột vào biểu tượng PowerPoint trên màn hình nền",
-      "Chọn lệnh New Slide"
+      "Nhấn phím Esc ở góc bàn phím",
+      "Nháy nút phải vào màn hình nền",
+      "Nháy đúp vào biểu tượng PowerPoint",
+      "Chọn lệnh New Slide trên dải lệnh"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Thao tác mở phần mềm trình chiếu.\nDấu hiệu nhận biết: mở một phần mềm từ màn hình nền giống như mở thư mục.\nCách nghĩ: thao tác chuột nào con thường dùng để mở một biểu tượng?\nTự kiểm tra: New Slide là lệnh bên trong phần mềm – phải mở phần mềm rồi mới dùng được."
@@ -947,8 +947,8 @@
      "q": "Mỗi trang trong bài trình chiếu được gọi là gì?",
      "options": [
       "Thư mục",
-      "Trang chiếu (slide)",
-      "Tệp ảnh",
+      "Trang chiếu",
+      "Tệp hình ảnh",
       "Dải lệnh"
      ],
      "answer": 1,
@@ -1011,10 +1011,10 @@
      "id": "t3-q9",
      "q": "Trong màn hình PowerPoint, vùng lớn nhất ở giữa dùng để làm gì?",
      "options": [
-      "Hiện danh sách ổ đĩa",
+      "Hiện danh sách các ổ đĩa của máy",
       "Hiện các trang chiếu thu nhỏ",
-      "Chứa các thẻ lệnh",
-      "Soạn nội dung (gõ chữ, chèn hình) cho trang chiếu đang chọn"
+      "Chứa các thẻ lệnh và nút lệnh",
+      "Soạn nội dung cho trang đang chọn"
      ],
      "answer": 3,
      "recall": true,
@@ -1024,10 +1024,10 @@
      "id": "t3-q10",
      "q": "Khung bên trái màn hình PowerPoint hiển thị gì?",
      "options": [
-      "Các trang chiếu thu nhỏ theo thứ tự",
-      "Cây thư mục",
-      "Bàn phím ảo",
-      "Hình nền máy tính"
+      "Các trang chiếu thu nhỏ",
+      "Cây thư mục của ổ đĩa",
+      "Bàn phím ảo để gõ văn bản",
+      "Hình nền của máy tính"
      ],
      "answer": 0,
      "recall": true,
@@ -1075,9 +1075,9 @@
      "q": "Muốn di chuyển hình sang vị trí khác trên trang chiếu, em làm thế nào?",
      "options": [
       "Nháy đúp vào biểu tượng PowerPoint",
-      "Nhấn phím F5",
+      "Nhấn phím F5 trên bàn phím",
       "Chọn lệnh New Slide",
-      "Đưa con trỏ vào giữa hình rồi kéo thả đến chỗ mới"
+      "Kéo thả hình đến chỗ mới"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Thao tác di chuyển hình.\nDấu hiệu nhận biết: di chuyển đồ vật trên màn hình là dùng thao tác chuột đã học ở Bài 4.\nCách nghĩ: thao tác chuột nào giúp “cầm” một thứ lên và đặt sang chỗ khác?\nTự kiểm tra: F5 dùng để trình chiếu, không di chuyển hình."
@@ -1151,10 +1151,10 @@
      "id": "t3-q20",
      "q": "Vì sao nên chèn hình minh hoạ vào trang chiếu?",
      "options": [
-      "Để tệp nhỏ hơn",
+      "Để tệp trình chiếu nhỏ hơn",
       "Để máy tính chạy nhanh hơn",
-      "Để không phải gõ chữ",
-      "Để trang chiếu sinh động, dễ hiểu hơn"
+      "Để không phải gõ chữ nào nữa",
+      "Để trang chiếu sinh động hơn"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lợi ích của hình minh hoạ.\nDấu hiệu nhận biết: người xem nhìn hình thì dễ nhớ, dễ hiểu hơn chỉ đọc chữ.\nCách nghĩ: con thích xem một trang toàn chữ hay trang có hình bông hoa đẹp bên cạnh? Vì sao?\nTự kiểm tra: thêm hình làm tệp to lên chứ không nhỏ đi."
@@ -1187,10 +1187,10 @@
      "id": "t3-q23",
      "q": "Bạn Hoa chèn ảnh nhưng ảnh to quá che hết chữ. Bạn Hoa nên làm gì?",
      "options": [
-      "Chọn ảnh, kéo nút tròn ở góc vào trong để thu nhỏ",
-      "Xoá hết chữ trên trang",
-      "Tắt máy tính",
-      "Thêm một trang chiếu mới"
+      "Kéo nút tròn ở góc để thu nhỏ ảnh",
+      "Xoá hết chữ trên trang cho đỡ chật",
+      "Tắt máy tính rồi mở lại bài",
+      "Thêm một trang chiếu mới trống"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách sửa khi ảnh quá to.\nDấu hiệu nhận biết: ảnh có thể đổi kích thước bằng các nút tròn quanh ảnh.\nCách nghĩ: kéo nút ở góc ra ngoài thì ảnh to lên; muốn ảnh nhỏ lại thì kéo về hướng nào?\nTự kiểm tra: xoá chữ thì mất nội dung đã gõ."
@@ -1199,10 +1199,10 @@
      "id": "t3-q24",
      "q": "Em muốn lưu bài trình chiếu vào thư mục “Hoc tap” ở ổ D:. Trong hộp thoại Save As, em cần làm gì trước khi gõ tên tệp?",
      "options": [
-      "Nhấn phím F5",
+      "Nhấn phím F5 để trình chiếu",
       "Chọn lệnh New Slide",
-      "Đóng hộp thoại",
-      "Chọn đến thư mục “Hoc tap” trong ổ D:"
+      "Đóng hộp thoại Save As lại",
+      "Mở đến thư mục “Hoc tap”"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc cần làm để tệp được lưu đúng chỗ.\nDấu hiệu nhận biết: hộp thoại Save As cho con chọn nơi lưu và đặt tên tệp.\nCách nghĩ: giống Bài 9: muốn tệp nằm trong thư mục nào thì con phải mở đến thư mục đó. Con làm vậy trong hộp thoại.\nTự kiểm tra: đóng hộp thoại thì bài chưa được lưu."
@@ -1261,9 +1261,9 @@
      "q": "Bạn Tú vừa trình chiếu xong và muốn thêm một tấm ảnh vào trang 2. Bạn Tú cần làm gì trước?",
      "options": [
       "Nhấn Esc để thoát trình chiếu",
-      "Nhấn F5 lần nữa",
-      "Tắt máy tính",
-      "Xoá trang 2"
+      "Nhấn F5 để chiếu lại lần nữa",
+      "Tắt máy tính rồi bật lại",
+      "Xoá trang 2 rồi làm lại từ đầu"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Việc cần làm trước khi sửa bài.\nDấu hiệu nhận biết: khi đang trình chiếu, màn hình chỉ hiện trang chiếu để xem, không có dải lệnh.\nCách nghĩ: muốn dùng lệnh Insert → Pictures thì con phải quay về màn hình nào? Phím nào giúp quay về?\nTự kiểm tra: F5 là bắt đầu chiếu lại từ đầu."
@@ -1353,10 +1353,10 @@
      "id": "t4-q2",
      "q": "Muốn mở phần mềm Kids Games Learning Science, em làm thế nào?",
      "options": [
-      "Nháy đúp chuột vào biểu tượng phần mềm trên màn hình nền",
-      "Nhấn phím F5",
-      "Chọn lệnh New Slide",
-      "Lăn nút cuộn chuột"
+      "Nháy đúp vào biểu tượng phần mềm",
+      "Nhấn phím F5 trên bàn phím",
+      "Chọn lệnh New Slide ở dải lệnh",
+      "Lăn nút cuộn chuột lên xuống"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách khởi động phần mềm.\nDấu hiệu nhận biết: mọi phần mềm có biểu tượng trên màn hình nền đều mở giống nhau.\nCách nghĩ: con đã mở PowerPoint ở Bài 11 bằng thao tác chuột nào?\nTự kiểm tra: F5 là phím trình chiếu trong PowerPoint."
@@ -1381,7 +1381,7 @@
       "Nháy nút phải chuột",
       "Lăn nút cuộn",
       "Nháy đúp chuột",
-      "Kéo thả từng bộ phận vào đúng vị trí"
+      "Kéo thả chuột"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Thao tác chuột để ghép các bộ phận tên lửa.\nDấu hiệu nhận biết: con phải đưa từng bộ phận từ chỗ này sang chỗ khác.\nCách nghĩ: thao tác nào giúp con “nhấc” một vật lên và “đặt” vào chỗ mới?\nTự kiểm tra: lăn nút cuộn dùng để cuộn trang, không di chuyển vật."
@@ -1505,10 +1505,10 @@
      "id": "t4-q14",
      "q": "Khi tên lửa đến hành tinh, em cần làm gì?",
      "options": [
-      "Tắt ngay phần mềm",
-      "Quan sát, đọc thông tin và ghi đặc điểm vào vở",
+      "Tắt ngay phần mềm đang mở",
+      "Đọc và ghi lại thông tin",
       "Xoá phần mềm khỏi máy",
-      "Nhấn phím Delete"
+      "Nhấn phím Delete nhiều lần"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Việc cần làm khi tên lửa đã đến nơi.\nDấu hiệu nhận biết: mục đích của trò chơi là tìm hiểu về hành tinh.\nCách nghĩ: con chơi để học điều gì? Làm sao để nhớ lâu điều đã học?\nTự kiểm tra: xoá phần mềm thì lần sau không học được nữa."
@@ -1592,9 +1592,9 @@
      "id": "t4-q21",
      "q": "Để xếp các hình vòng đời của bướm vào đúng vị trí, em dùng thao tác nào?",
      "options": [
-      "Nháy đúp vào từng hình",
-      "Gõ phím Enter",
-      "Nháy chọn hình rồi kéo thả vào vị trí",
+      "Nháy đúp chuột vào từng hình",
+      "Gõ phím Enter hai lần",
+      "Kéo thả hình vào vị trí",
       "Nhấn phím F5"
      ],
      "answer": 2,
@@ -1617,9 +1617,9 @@
      "q": "Vì sao gọi là “vòng đời” của bướm?",
      "options": [
       "Vì con bướm bay thành vòng tròn",
-      "Vì bướm chỉ sống một ngày",
-      "Vì sâu có hình tròn",
-      "Vì bướm trưởng thành lại đẻ trứng, các giai đoạn lặp lại"
+      "Vì bướm chỉ sống được một ngày",
+      "Vì con sâu có thân hình tròn",
+      "Vì các giai đoạn cứ lặp lại"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do có chữ “vòng” trong “vòng đời”.\nDấu hiệu nhận biết: sau giai đoạn bướm, chuyện gì xảy ra tiếp theo?\nCách nghĩ: con bướm lớn sẽ làm gì để có những con bướm mới? Khi đó ta quay lại giai đoạn nào?\nTự kiểm tra: “vòng” ở đây không nói về hình dáng của con vật."
@@ -1640,9 +1640,9 @@
      "id": "t4-q25",
      "q": "Phần mềm Kids Games Learning Science giúp em điều gì?",
      "options": [
-      "Gõ phím nhanh hơn bằng mười ngón",
-      "Vừa chơi vừa học, hiểu thêm về thế giới tự nhiên",
-      "Làm bài trình chiếu",
+      "Gõ phím nhanh bằng mười ngón",
+      "Vừa chơi vừa học về tự nhiên",
+      "Làm bài trình chiếu thật đẹp",
       "Sắp xếp thư mục trong máy"
      ],
      "answer": 1,
@@ -1654,9 +1654,9 @@
      "q": "Bạn Lan thấy thiên thạch bay tới ở phía bên phải tên lửa. Lan nên làm gì?",
      "options": [
       "Nháy chuột vào bên phải tên lửa",
-      "Nháy chuột vào bên trái tên lửa để lái tránh sang trái",
-      "Không làm gì cả",
-      "Tắt phần mềm"
+      "Nháy chuột vào bên trái tên lửa",
+      "Không làm gì, chờ thiên thạch bay tới",
+      "Tắt phần mềm rồi mở lại"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách lái tên lửa tránh thiên thạch.\nDấu hiệu nhận biết: nháy chuột ở bên nào thì tên lửa bay về bên đó.\nCách nghĩ: thiên thạch ở bên phải thì tên lửa nên đi về phía nào để không va vào?\nTự kiểm tra: tắt phần mềm thì không chơi tiếp được."
@@ -1786,9 +1786,9 @@
      "id": "t5-q3",
      "q": "Để bắt đầu luyện tập sau khi mở Basic Mouse Skills, em làm gì?",
      "options": [
-      "Nhấn một phím bất kì hoặc nháy chuột",
-      "Nhấn phím F5",
-      "Tắt máy tính",
+      "Nhấn một phím bất kì",
+      "Chờ phần mềm tự chạy",
+      "Tắt máy rồi bật lại",
       "Chọn Home → New Slide"
      ],
      "answer": 0,
@@ -1890,10 +1890,10 @@
      "id": "t5-q11",
      "q": "Kéo thả chuột được thực hiện thế nào?",
      "options": [
-      "Nhấn giữ nút trái, di chuyển chuột đến vị trí mới rồi thả nút",
-      "Nhấn nhanh nút trái hai lần",
-      "Nhấn nút phải một lần",
-      "Đẩy chuột trên mặt bàn mà không nhấn nút"
+      "Giữ nút trái, di chuyển rồi thả nút",
+      "Nhấn nhanh nút trái hai lần liền nhau",
+      "Nhấn nút phải một lần rồi thả ra",
+      "Đẩy chuột trên bàn mà không nhấn nút"
      ],
      "answer": 0,
      "recall": true,
@@ -1927,10 +1927,10 @@
      "id": "t5-q14",
      "q": "Nháy nút phải chuột thường dùng để làm gì?",
      "options": [
-      "Hiện bảng chọn các lệnh",
-      "Mở thư mục",
-      "Di chuyển hình",
-      "Cuộn trang"
+      "Hiện bảng các lệnh",
+      "Mở một thư mục ra",
+      "Di chuyển hình ảnh",
+      "Cuộn trang lên xuống"
      ],
      "answer": 0,
      "recall": true,
@@ -1942,7 +1942,7 @@
      "options": [
       "Kéo thả chuột",
       "Lăn nút cuộn",
-      "Nháy chuột (nháy nút trái một lần)",
+      "Nháy chuột",
       "Nháy đúp chuột"
      ],
      "answer": 2,
@@ -1965,10 +1965,10 @@
      "id": "t5-q17",
      "q": "Muốn dùng nút cuộn để chuyển trang chiếu, em cần đặt con trỏ chuột ở đâu?",
      "options": [
-      "Ở vùng soạn thảo của phần mềm trình chiếu",
+      "Ở vùng soạn thảo nội dung",
       "Ở thanh công việc phía dưới",
       "Ở biểu tượng Thùng rác",
-      "Ở ngoài màn hình"
+      "Ở ngoài màn hình máy tính"
      ],
      "answer": 0,
      "recall": true,
@@ -2015,10 +2015,10 @@
      "id": "t5-q21",
      "q": "Bạn Nam nháy chuột chậm hai lần (cách nhau lâu) vào một thư mục nhưng thư mục không mở. Vì sao?",
      "options": [
-      "Vì phải nháy nút phải",
-      "Vì phải lăn nút cuộn",
-      "Vì nháy đúp phải nhấn hai lần thật nhanh, liên tiếp",
-      "Vì máy tính bị hỏng"
+      "Vì mở thư mục phải nháy nút phải",
+      "Vì mở thư mục phải lăn nút cuộn",
+      "Vì nháy đúp phải nhấn thật nhanh",
+      "Vì máy tính bị hỏng mất chuột"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do thư mục không mở.\nDấu hiệu nhận biết: Nam nhấn hai lần nhưng cách nhau lâu.\nCách nghĩ: nháy đúp khác hai lần nháy chuột rời nhau ở điểm nào?\nTự kiểm tra: chưa có dấu hiệu nào cho thấy máy bị hỏng."
@@ -2051,10 +2051,10 @@
      "id": "t5-q24",
      "q": "Muốn luyện thao tác chuột thành thạo, em nên làm gì?",
      "options": [
-      "Luyện tập thường xuyên với phần mềm luyện chuột",
-      "Chỉ dùng bàn phím",
-      "Đập mạnh chuột xuống bàn",
-      "Không bao giờ dùng chuột"
+      "Luyện tập thường xuyên",
+      "Dùng bàn phím thay cho chuột",
+      "Đập mạnh chuột xuống mặt bàn",
+      "Cất chuột đi, không dùng đến"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách để dùng chuột thành thạo.\nDấu hiệu nhận biết: tên bài là “Luyện tập sử dụng chuột”.\nCách nghĩ: muốn làm giỏi một việc gì đó, con cần làm việc đó thế nào?\nTự kiểm tra: đập mạnh chuột sẽ làm hỏng chuột."
@@ -2209,10 +2209,10 @@
      "id": "t6-q3",
      "q": "Điều gì có thể xảy ra nếu thực hiện các bước không đúng thứ tự?",
      "options": [
-      "Công việc luôn xong nhanh hơn",
-      "Công việc luôn đẹp hơn",
-      "Công việc có thể không hoàn thành hoặc bị sai",
-      "Không có gì thay đổi"
+      "Công việc xong nhanh hơn",
+      "Công việc đẹp hơn trước",
+      "Công việc có thể bị sai",
+      "Kết quả vẫn y như cũ"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Hậu quả của việc đảo thứ tự các bước.\nDấu hiệu nhận biết: ví dụ: lau khô tay trước rồi mới rửa tay.\nCách nghĩ: làm như ví dụ trên thì cuối cùng tay con khô hay ướt? Việc rửa tay có đạt kết quả không?\nTự kiểm tra: đọc lại phần 1 của bài."
@@ -2246,7 +2246,7 @@
      "q": "Bước cuối cùng khi rửa tay là gì?",
      "options": [
       "Xoa xà phòng",
-      "Lau khô tay bằng khăn sạch",
+      "Lau khô tay",
       "Làm ướt tay",
       "Chà lòng bàn tay"
      ],
@@ -2294,9 +2294,9 @@
      "id": "t6-q10",
      "q": "Việc “Chải răng” trong bài được chia thành những việc nhỏ nào?",
      "options": [
-      "Chải răng cửa, chải răng hàm trái, chải răng hàm phải",
-      "Mua bàn chải, mua kem đánh răng",
-      "Rửa mặt, chải tóc",
+      "Chải răng cửa, chải răng hàm",
+      "Mua bàn chải, kem đánh răng",
+      "Rửa mặt, chải tóc, buộc tóc",
       "Ăn sáng, uống sữa"
      ],
      "answer": 0,
@@ -2367,10 +2367,10 @@
      "id": "t6-q16",
      "q": "Bạn Mai chia việc “Chuẩn bị đi học” thành: soạn sách vở, mặc đồng phục, đeo cặp. Bạn Mai đã làm gì?",
      "options": [
-      "Bỏ qua công việc",
-      "Đổi tên công việc",
-      "Chia việc lớn thành những việc nhỏ hơn",
-      "Làm tất cả cùng một lúc"
+      "Bỏ qua công việc cần làm",
+      "Đổi tên của công việc",
+      "Chia việc lớn thành việc nhỏ",
+      "Làm mọi việc cùng một lúc"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Gọi tên việc bạn Mai đã làm.\nDấu hiệu nhận biết: một việc được tách thành nhiều việc.\nCách nghĩ: “Chuẩn bị đi học” là việc lớn hay nhỏ? Ba việc Mai liệt kê là gì so với nó?\nTự kiểm tra: Mai vẫn làm việc, không bỏ qua."
@@ -2391,10 +2391,10 @@
      "id": "t6-q18",
      "q": "Vì sao khi làm việc, em nên tự hỏi “Việc gì làm trước? Việc gì làm sau?”",
      "options": [
-      "Để làm cho lâu hơn",
-      "Để không cần làm bước nào",
-      "Để bỏ bớt bước khó",
-      "Để làm đúng thứ tự, công việc hoàn thành đúng"
+      "Để làm việc cho lâu hơn",
+      "Để không cần phải làm bước nào",
+      "Để bỏ bớt những bước khó",
+      "Để công việc được làm đúng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lợi ích của việc suy nghĩ về thứ tự.\nDấu hiệu nhận biết: bài học nói đổi thứ tự có thể làm hỏng công việc.\nCách nghĩ: biết rõ thứ tự thì kết quả công việc thế nào?\nTự kiểm tra: bỏ bớt bước có thể làm công việc thiếu sót."
@@ -2403,10 +2403,10 @@
      "id": "t6-q19",
      "q": "Việc “Làm thiệp tặng mẹ” có thể chia thành các việc nhỏ nào?",
      "options": [
-      "Gấp giấy, vẽ hình, viết lời chúc",
-      "Đá bóng, chơi cầu lông",
-      "Tưới cây, nhổ cỏ",
-      "Rửa bát, quét nhà"
+      "Gấp giấy, vẽ hình, viết chữ",
+      "Đá bóng, nhảy dây, đá cầu",
+      "Tưới cây, nhổ cỏ, bắt sâu",
+      "Rửa bát, quét nhà, gấp quần áo"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Các việc nhỏ của việc làm thiệp.\nDấu hiệu nhận biết: việc nhỏ phải góp phần làm ra tấm thiệp.\nCách nghĩ: để có một tấm thiệp, con cần làm gì với giấy, bút màu?\nTự kiểm tra: tưới cây, nhổ cỏ là việc làm vườn."
@@ -2427,10 +2427,10 @@
      "id": "t6-q21",
      "q": "Bạn Tuấn muốn gõ tên mới cho thư mục nhưng chưa chọn thư mục nào. Bạn Tuấn đã thiếu bước nào?",
      "options": [
-      "Chọn thư mục cần đổi tên",
-      "Nhấn phím Enter",
-      "Tắt máy tính",
-      "Xoá thư mục"
+      "Chọn thư mục cần đổi",
+      "Nhấn phím Enter cuối cùng",
+      "Tắt máy tính rồi bật lại",
+      "Xoá thư mục đang có"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Bước bị thiếu khi đổi tên thư mục.\nDấu hiệu nhận biết: đổi tên thư mục gồm: chọn thư mục → Rename → gõ tên → Enter.\nCách nghĩ: Tuấn bắt đầu từ bước nào? Bước nào đứng trước bước đó mà Tuấn chưa làm?\nTự kiểm tra: Enter là bước cuối, không phải bước bị thiếu ở đầu."
@@ -2451,10 +2451,10 @@
      "id": "t6-q23",
      "q": "Cả lớp chuẩn bị buổi liên hoan. Cô giáo chia: tổ 1 trang trí lớp, tổ 2 chuẩn bị bánh kẹo, tổ 3 tập văn nghệ. Việc chia này giúp gì?",
      "options": [
-      "Chỉ một tổ phải làm hết mọi việc",
+      "Một tổ phải làm hết mọi việc",
       "Không ai biết mình phải làm gì",
-      "Mỗi tổ biết rõ việc của mình, nhiều người cùng làm nên nhanh hơn",
-      "Buổi liên hoan bị huỷ"
+      "Mỗi tổ biết rõ việc của mình",
+      "Buổi liên hoan bị huỷ bỏ"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lợi ích của việc chia việc lớn cho các tổ.\nDấu hiệu nhận biết: việc lớn “chuẩn bị liên hoan” được chia thành ba việc nhỏ.\nCách nghĩ: khi mỗi tổ nhận một việc nhỏ, các tổ có biết rõ mình làm gì không? Cùng làm một lúc thì nhanh hay chậm?\nTự kiểm tra: cô đã chia cho cả ba tổ, không phải một tổ."
@@ -2621,10 +2621,10 @@
      "id": "t7-q3",
      "q": "Trong câu “Nếu … thì …”, phần đứng sau chữ “thì” là gì?",
      "options": [
-      "Điều kiện",
-      "Thời gian",
-      "Việc (hành động) được làm",
-      "Địa điểm"
+      "Điều kiện cần có",
+      "Thời gian làm việc",
+      "Việc được làm",
+      "Nơi làm việc"
      ],
      "answer": 2,
      "recall": true,
@@ -2658,10 +2658,10 @@
      "id": "t7-q6",
      "q": "Việc “phơi quần áo” trong bài được thực hiện khi nào?",
      "options": [
-      "Khi trời tối",
-      "Khi quần áo đã giặt xong",
-      "Khi đi học về",
-      "Khi đói bụng"
+      "Khi trời đã tối hẳn",
+      "Khi đã giặt xong",
+      "Khi em vừa đi học về",
+      "Khi em thấy đói bụng"
      ],
      "answer": 1,
      "recall": true,
@@ -2696,8 +2696,8 @@
      "q": "Hoàn thành câu: “Nếu … thì em vào lớp.”",
      "options": [
       "trời nắng to",
-      "em đói bụng",
-      "trống báo hết giờ ra chơi",
+      "em đói bụng quá",
+      "hết giờ ra chơi",
       "em được điểm 10"
      ],
      "answer": 2,
@@ -2755,10 +2755,10 @@
      "id": "t7-q14",
      "q": "“Nếu cơm chín thì nồi cơm điện chuyển sang chế độ giữ ấm.” Việc được thực hiện là gì?",
      "options": [
-      "Cơm chín",
+      "Cơm vừa chín tới",
       "Cắm điện nồi cơm",
-      "Vo gạo",
-      "Nồi chuyển sang chế độ giữ ấm"
+      "Vo gạo nấu cơm",
+      "Nồi giữ ấm cơm"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm việc trong câu.\nDấu hiệu nhận biết: việc nằm sau chữ “thì”.\nCách nghĩ: con tìm chữ “thì” trong câu, đọc phần phía sau.\nTự kiểm tra: phần sau “Nếu” là điều kiện, không phải việc."
@@ -2851,10 +2851,10 @@
      "id": "t7-q22",
      "q": "Bạn An viết: “Nếu em đi ngủ thì trời tối.” Câu này có vấn đề gì?",
      "options": [
-      "Không có vấn đề gì",
-      "Thiếu chữ “Nếu”",
-      "Câu quá dài",
-      "Đảo ngược điều kiện và việc, nên không hợp lí"
+      "Câu đúng, không có vấn đề gì",
+      "Câu bị thiếu mất chữ “Nếu” ở đầu câu",
+      "Câu quá dài, khó đọc",
+      "Câu đảo ngược điều kiện và việc"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm lỗi trong câu của An.\nDấu hiệu nhận biết: trời tối không xảy ra vì em đi ngủ.\nCách nghĩ: cái gì phải xảy ra trước: trời tối hay em đi ngủ? Đặt chúng vào đúng chỗ trong câu “Nếu … thì …”.\nTự kiểm tra: câu có đủ chữ “Nếu” và “thì” rồi."
@@ -2876,9 +2876,9 @@
      "q": "Điều kiện là gì?",
      "options": [
       "Việc làm sau cùng của một công việc",
-      "Tình huống, sự việc phải xảy ra thì việc mới được thực hiện",
-      "Tên một phần mềm",
-      "Một bước bất kì"
+      "Điều phải có thì việc mới được làm",
+      "Tên của một phần mềm trong máy tính",
+      "Một bước bất kì trong công việc"
      ],
      "answer": 1,
      "recall": true,
@@ -2936,10 +2936,10 @@
      "id": "t7-q29",
      "q": "Câu “Nếu đèn giao thông màu vàng thì …” nên điền việc nào?",
      "options": [
-      "tăng tốc thật nhanh",
-      "đi lùi",
-      "giảm tốc độ, chuẩn bị dừng lại",
-      "bấm còi liên tục"
+      "tăng tốc để qua thật nhanh",
+      "đi lùi lại phía sau",
+      "giảm tốc độ, chuẩn bị dừng",
+      "bấm còi liên tục để xin qua"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Việc nên làm khi đèn vàng.\nDấu hiệu nhận biết: đèn vàng báo hiệu đèn sắp chuyển sang đỏ.\nCách nghĩ: sắp đến đèn đỏ thì người đi đường cần chuẩn bị điều gì?\nTự kiểm tra: bấm còi liên tục gây ồn và không an toàn."
@@ -3119,10 +3119,10 @@
      "id": "t8-q10",
      "q": "Việc “Chuẩn bị nội dung” cho bài trình chiếu là gì?",
      "options": [
-      "Nhấn phím F5",
-      "Viết ra những ý chính và chuẩn bị hình ảnh",
-      "Tắt máy tính",
-      "Lưu tệp"
+      "Nhấn phím F5 để trình chiếu",
+      "Viết ý chính và tìm hình ảnh",
+      "Tắt máy tính sau khi làm xong",
+      "Lưu tệp vào một thư mục"
      ],
      "answer": 1,
      "recall": true,
@@ -3133,8 +3133,8 @@
      "q": "Máy tính giúp em điều gì khi làm bài trình chiếu?",
      "options": [
       "Tự nghĩ ra ý tưởng thay em",
-      "Tự đi trồng hoa",
-      "Làm sản phẩm nhanh hơn, đẹp hơn, dễ sửa và dễ lưu",
+      "Tự ra vườn trồng hoa thay em",
+      "Làm nhanh hơn và dễ sửa hơn",
       "Tự trình bày trước lớp thay em"
      ],
      "answer": 2,
@@ -3181,9 +3181,9 @@
      "q": "Trong bài thực hành, trang chiếu đầu tiên nên ghi gì?",
      "options": [
       "Cách chăm sóc hoa",
-      "Tên bài trình chiếu và tên em",
-      "Lời cảm ơn",
-      "Nơi trồng hoa"
+      "Tên bài và tên em",
+      "Lời cảm ơn người xem",
+      "Nơi trồng các loài hoa"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nội dung của trang chiếu đầu tiên.\nDấu hiệu nhận biết: trang đầu giới thiệu cho người xem biết bài nói về gì và ai làm.\nCách nghĩ: khi mở đầu bài thuyết trình, con giới thiệu gì trước tiên?\nTự kiểm tra: lời cảm ơn thường để ở cuối."
@@ -3228,10 +3228,10 @@
      "id": "t8-q19",
      "q": "Bạn Nam bỏ qua bước “Lên ý tưởng”, mở ngay phần mềm và ngồi nhìn trang chiếu trống. Điều gì có thể xảy ra?",
      "options": [
-      "Nam làm rất nhanh",
+      "Nam làm xong bài rất nhanh",
       "Phần mềm tự làm bài cho Nam",
-      "Nam không biết phải gõ gì lên trang chiếu",
-      "Bài trình chiếu tự lưu"
+      "Nam không biết phải gõ gì",
+      "Bài trình chiếu tự lưu lại"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Hậu quả khi bỏ qua bước đầu.\nDấu hiệu nhận biết: bước đầu giúp con biết mình muốn nói điều gì.\nCách nghĩ: chưa có ý tưởng, chưa có nội dung, thì Nam có biết gõ gì không?\nTự kiểm tra: phần mềm không tự nghĩ nội dung."
@@ -3240,10 +3240,10 @@
      "id": "t8-q20",
      "q": "Việc nào sau đây máy tính có thể giúp em?",
      "options": [
-      "Tìm hình ảnh các loài hoa trên Internet (có người lớn hướng dẫn)",
-      "Tưới nước cho hoa",
-      "Đào đất trồng hoa",
-      "Nhổ cỏ quanh gốc hoa"
+      "Tìm hình ảnh các loài hoa",
+      "Tưới nước cho hoa mỗi sáng",
+      "Đào đất để trồng hoa",
+      "Nhổ cỏ ở quanh gốc hoa"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tìm việc máy tính làm được.\nDấu hiệu nhận biết: máy tính làm việc với thông tin: chữ, hình ảnh, âm thanh.\nCách nghĩ: việc nào là việc với thông tin, việc nào phải dùng tay chân ngoài vườn?\nTự kiểm tra: máy tính không thể cầm bình tưới."
@@ -3252,9 +3252,9 @@
      "id": "t8-q21",
      "q": "Khi lấy hình ảnh từ Internet cho bài trình chiếu, em nên làm gì?",
      "options": [
-      "Tải bất kì tệp nào người lạ gửi",
-      "Nhờ thầy cô hoặc bố mẹ giúp chọn nguồn an toàn",
-      "Nhập mật khẩu vào mọi trang web",
+      "Tải tệp mà người lạ gửi cho em",
+      "Nhờ người lớn chọn nguồn an toàn",
+      "Nhập mật khẩu vào các trang web",
       "Gửi địa chỉ nhà để nhận ảnh"
      ],
      "answer": 1,
@@ -3265,9 +3265,9 @@
      "q": "Trong bài thực hành, việc nào thuộc bước “Tạo các trang chiếu”?",
      "options": [
       "Bàn với bạn nên trồng hoa gì",
-      "Viết ý chính ra giấy nháp",
+      "Viết ý chính ra tờ giấy nháp",
       "Mời các bạn xem bài trình chiếu",
-      "Gõ chữ và chèn hình vào từng trang trong phần mềm"
+      "Gõ chữ, chèn hình vào từng trang"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc thuộc bước tạo trang chiếu.\nDấu hiệu nhận biết: bước này làm trên máy tính với phần mềm trình chiếu.\nCách nghĩ: việc nào cần dùng phần mềm PowerPoint?\nTự kiểm tra: bàn với bạn nên trồng hoa gì là bước lên ý tưởng."
@@ -3276,10 +3276,10 @@
      "id": "t8-q23",
      "q": "Trong bài thực hành, việc nào thuộc bước “Lên ý tưởng”?",
      "options": [
-      "Bàn với bạn về việc trồng hoa trước lớp học",
-      "Chèn ảnh hoa vào trang 3",
-      "Nhấn F5 để trình chiếu",
-      "Lưu tệp vào thư mục"
+      "Bàn với bạn về việc trồng hoa",
+      "Chèn ảnh bông hoa vào trang 3",
+      "Nhấn F5 để trình chiếu thử",
+      "Lưu tệp vào thư mục “Hoc tap”"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Việc thuộc bước lên ý tưởng.\nDấu hiệu nhận biết: lên ý tưởng là suy nghĩ, trao đổi xem muốn làm gì.\nCách nghĩ: việc nào chưa cần đến máy tính, chỉ cần suy nghĩ và nói chuyện?\nTự kiểm tra: chèn ảnh là việc của bước tạo trang chiếu."
@@ -3288,10 +3288,10 @@
      "id": "t8-q24",
      "q": "Bước “Hoàn thiện sản phẩm” gồm những việc nào?",
      "options": [
-      "Nghĩ ra ý tưởng mới",
-      "Xem lại, sửa lỗi, trình chiếu thử và lưu tệp",
-      "Đi mua hạt giống",
-      "Chuẩn bị bút màu"
+      "Nghĩ ra một ý tưởng mới",
+      "Xem lại, sửa lỗi và lưu tệp",
+      "Đi mua hạt giống để trồng",
+      "Chuẩn bị bút màu và giấy vẽ"
      ],
      "answer": 1,
      "recall": true,
@@ -3313,8 +3313,8 @@
      "id": "t8-q26",
      "q": "Vì sao nên chia việc “Làm bài trình chiếu” thành các bước nhỏ?",
      "options": [
-      "Để dễ làm, không bỏ sót và biết bước nào nhờ máy tính giúp",
-      "Để bài dài hơn",
+      "Để dễ làm và không bỏ sót",
+      "Để bài trình chiếu dài hơn",
       "Để không phải dùng máy tính",
       "Để mất nhiều thời gian hơn"
      ],
@@ -3338,9 +3338,9 @@
      "id": "t8-q28",
      "q": "Việc lớn “Tổ chức sinh nhật cho em gái” có việc nhỏ nào máy tính giúp được?",
      "options": [
-      "Thổi nến",
-      "Cắt bánh",
-      "Làm thiệp mời bằng phần mềm rồi in ra",
+      "Thổi nến trên bánh sinh nhật",
+      "Cắt bánh chia cho mọi người",
+      "Làm thiệp mời rồi in ra",
       "Ôm chúc mừng em gái"
      ],
      "answer": 2,
@@ -3363,10 +3363,10 @@
      "id": "t8-q30",
      "q": "Em muốn cô giáo xem bài trình chiếu ở lớp vào hôm sau. Máy tính giúp em việc gì?",
      "options": [
-      "Tự mang bài đến lớp",
+      "Đi đến lớp nộp bài thay em",
       "Tự nghĩ thêm nội dung mới",
-      "Tự chấm điểm cho bài",
-      "Lưu bài thành tệp để mở ra trình chiếu hoặc gửi cho cô"
+      "Tự chấm điểm cho bài của em",
+      "Lưu bài thành tệp để mở lại"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Máy tính giúp gì để chia sẻ sản phẩm.\nDấu hiệu nhận biết: máy tính giúp lưu trữ và chia sẻ thông tin.\nCách nghĩ: muốn hôm sau còn bài để mở ra, hôm nay con phải làm gì với bài trên máy?\nTự kiểm tra: máy tính không tự nghĩ nội dung thay con."

@@ -1387,9 +1387,9 @@
      "id": "t3-q16",
      "q": "Hình chữ nhật có đặc điểm nào sau đây?",
      "options": [
-      "4 góc vuông, 2 chiều dài bằng nhau, 2 chiều rộng bằng nhau",
+      "4 góc vuông, 2 chiều dài bằng nhau",
       "4 cạnh bằng nhau, không có góc vuông",
-      "3 cạnh và 3 góc",
+      "3 cạnh, 3 góc và 3 đỉnh",
       "2 góc vuông và 2 góc không vuông"
      ],
      "answer": 0,
@@ -1505,8 +1505,8 @@
      "id": "t3-q24",
      "q": "Đồ vật nào sau đây có dạng khối hộp chữ nhật?",
      "options": [
-      "Quả bóng",
-      "Hộp sữa tươi bằng giấy",
+      "Quả bóng đá",
+      "Hộp sữa giấy",
       "Cái nón lá",
       "Lon nước ngọt"
      ],

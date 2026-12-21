@@ -63,9 +63,9 @@
      "q": "Phần cứng của máy tính là gì?",
      "options": [
       "Các thiết bị, bộ phận của máy tính nhìn thấy và sờ được",
-      "Các trò chơi cài trong máy tính",
-      "Các bài hát lưu trong máy tính",
-      "Các chương trình điều khiển máy tính"
+      "Các trò chơi, bài hát được cài và lưu trong máy tính",
+      "Các hình ảnh, âm thanh, video máy tính phát ra cho con xem",
+      "Các chương trình điều khiển máy tính, không sờ được"
      ],
      "answer": 0,
      "recall": true
@@ -74,10 +74,10 @@
      "id": "t1-q2",
      "q": "Phần mềm máy tính có đặc điểm nào?",
      "options": [
-      "Có thể cầm lên tay được",
-      "Không sờ được, chỉ thấy kết quả hoạt động qua phần cứng",
-      "Luôn nằm bên ngoài thân máy",
-      "Có hình dạng giống bàn phím"
+      "Cầm lên tay được, có thể tháo ra lau chùi",
+      "Không sờ được vào, chỉ thấy kết quả nó làm ra",
+      "Nằm bên ngoài thân máy, nối với máy bằng dây",
+      "Có hình dạng, màu sắc riêng giống như bàn phím"
      ],
      "answer": 1,
      "recall": true
@@ -194,9 +194,9 @@
      "id": "t1-q12",
      "q": "Nhóm nào gồm toàn phần mềm dùng để học trực tuyến?",
      "options": [
-      "Webcam, micro",
-      "Loa, tai nghe",
-      "Bàn phím, chuột",
+      "Webcam, micro, máy in, máy chiếu",
+      "Loa, tai nghe, Google Meet, chuột",
+      "Chuột, màn hình, thân máy, Zoom",
       "Zoom, Google Meet, Microsoft Teams"
      ],
      "answer": 3,
@@ -206,10 +206,10 @@
      "id": "t1-q13",
      "q": "Muốn tắt máy tính đúng cách, con làm thế nào?",
      "options": [
-      "Nhấn giữ nút nguồn thật lâu",
-      "Rút phích cắm điện",
+      "Nhấn giữ nút nguồn đến khi máy tắt hẳn",
+      "Rút phích cắm điện rồi cất dây nguồn đi",
       "Nháy nút Start → chọn Power → chọn Shut down",
-      "Tắt màn hình"
+      "Nhấn nút tắt màn hình rồi để nguyên máy đó"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách tắt máy tính đúng, không làm hại máy.\nDấu hiệu nhận biết: “đúng cách” – máy cần được đóng các chương trình đang chạy trước khi tắt.\nCách nghĩ: cách nào để máy tự đóng các chương trình rồi mới tắt? Cách nào cắt điện đột ngột?\nTự kiểm tra: tắt màn hình thì máy tính vẫn đang chạy."
@@ -278,10 +278,10 @@
      "id": "t1-q19",
      "q": "Nên lau chùi máy tính bằng gì?",
      "options": [
-      "Khăn ướt",
-      "Giấy ráp",
+      "Khăn ướt nhúng nước xà phòng",
+      "Giấy ráp hoặc miếng cọ nồi",
       "Khăn mềm, khô hoặc chổi lông",
-      "Xà phòng và nước"
+      "Xà phòng, nước và bàn chải cứng"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lau máy tính bằng dụng cụ nào cho an toàn.\nDấu hiệu nhận biết: máy tính là đồ điện, màn hình dễ trầy xước.\nCách nghĩ: đồ điện có nên gặp nước không? Vật thô ráp có làm xước màn hình không?\nTự kiểm tra: dụng cụ con chọn phải vừa khô vừa mềm."
@@ -290,10 +290,10 @@
      "id": "t1-q20",
      "q": "Vì sao không nên vừa sạc pin vừa sử dụng thiết bị?",
      "options": [
-      "Vì thiết bị sẽ chạy nhanh hơn",
-      "Vì màn hình sẽ to hơn",
+      "Vì thiết bị sẽ chạy quá nhanh",
+      "Vì màn hình sẽ bị phóng to ra",
       "Vì phần mềm sẽ bị xoá hết",
-      "Vì dễ gây mất an toàn về điện, hại thiết bị"
+      "Vì dễ mất an toàn về điện"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do của quy tắc “không vừa sạc vừa dùng”.\nDấu hiệu nhận biết: đây là một quy tắc an toàn về điện.\nCách nghĩ: khi đang sạc, thiết bị được nối với dòng điện; dùng thêm thì máy nóng lên – điều đó tốt hay nguy hiểm?\nTự kiểm tra: quy tắc an toàn đặt ra để tránh điều xấu."
@@ -350,9 +350,9 @@
      "id": "t1-q25",
      "q": "Vì sao con nói phần mềm “không nhìn thấy trực tiếp được”?",
      "options": [
-      "Vì phần mềm không có hình dạng, chỉ thấy kết quả hoạt động của nó qua phần cứng",
-      "Vì phần mềm quá nhỏ",
-      "Vì phần mềm được giấu trong hộp",
+      "Vì phần mềm không có hình dạng như đồ vật",
+      "Vì phần mềm quá nhỏ, phải soi kính lúp",
+      "Vì phần mềm được giấu trong hộp khoá kín",
       "Vì phần mềm chỉ chạy vào ban đêm"
      ],
      "answer": 0,
@@ -683,10 +683,10 @@
      "id": "t2-q18",
      "q": "Sau khi gõ xong một phím ở hàng phím số, ngón tay phải làm gì?",
      "options": [
-      "Để yên ở hàng phím số",
-      "Đưa về vị trí xuất phát ở hàng phím cơ sở",
-      "Chuyển lên hàng phím trên",
-      "Đặt lên phím cách"
+      "Để yên ở hàng phím số, chờ gõ phím tiếp",
+      "Về vị trí xuất phát ở hàng phím cơ sở",
+      "Chuyển xuống nghỉ ở hàng phím trên",
+      "Đặt tất cả lên phím cách rồi gõ tiếp"
      ],
      "answer": 1,
      "recall": true
@@ -707,10 +707,10 @@
      "id": "t2-q20",
      "q": "Bạn Khoa chỉ dùng hai ngón trỏ để gõ bàn phím. Theo sách, cách gõ đó thế nào?",
      "options": [
-      "Đúng, vì ngón trỏ khoẻ nhất",
-      "Đúng, vì gõ hai ngón dễ hơn",
-      "Đúng, vì không cần nhìn bàn phím",
-      "Không đúng, Khoa sẽ không gõ nhanh và chính xác được"
+      "Đúng, vì ngón trỏ khoẻ nhất trong các ngón",
+      "Đúng, vì gõ hai ngón dễ nhớ hơn mười ngón",
+      "Đúng, vì không cần nhìn xuống bàn phím",
+      "Không đúng, vì gõ chậm và dễ sai"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nhận xét cách gõ của Khoa.\nDấu hiệu nhận biết: bài học dạy gõ bằng mười ngón.\nCách nghĩ: chỉ dùng hai ngón thì mỗi ngón phải chạy đi bao nhiêu phím? Con có phải nhìn bàn phím liên tục không?\nTự kiểm tra: so cách của Khoa với cách đặt tay trong bài."
@@ -719,10 +719,10 @@
      "id": "t2-q21",
      "q": "Thường xuyên luyện tập và gõ phím đúng cách giúp con điều gì?",
      "options": [
-      "Giữ bàn phím luôn sạch sẽ",
-      "Máy tính chạy nhanh hơn",
-      "Gõ nhanh, chính xác mà không cần nhìn bàn phím",
-      "Không cần dùng chuột nữa"
+      "Giữ bàn phím sạch sẽ, dùng được lâu hơn",
+      "Làm máy tính chạy nhanh, mở tệp nhanh hơn",
+      "Gõ nhanh, đúng, không cần nhìn bàn phím",
+      "Điều khiển máy mà không cần dùng chuột"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ích lợi của việc gõ phím đúng cách.\nDấu hiệu nhận biết: “gõ phím đúng cách” là mỗi ngón phụ trách đúng phím của mình.\nCách nghĩ: khi ngón tay đã quen chỗ của từng phím, con có còn phải cúi nhìn bàn phím không? Gõ sẽ nhanh hay chậm?\nTự kiểm tra: cách gõ không làm máy chạy nhanh hơn hay làm bàn phím sạch hơn."
@@ -731,10 +731,10 @@
      "id": "t2-q22",
      "q": "Khi gõ số 5, ngón trỏ tay trái đi từ đâu đến đâu?",
      "options": [
-      "Từ phím F lên phím 5 rồi trở về phím F",
-      "Từ phím J lên phím 5",
-      "Từ phím A lên phím 5",
-      "Từ phím cách lên phím 5"
+      "Từ phím F lên phím 5, rồi về phím F",
+      "Từ phím J lên phím 5, rồi về phím J",
+      "Từ phím A lên phím 5, rồi về phím A",
+      "Từ phím cách lên phím 5, rồi về phím cách"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Đường đi của ngón trỏ trái khi gõ phím 5.\nDấu hiệu nhận biết: ngón trỏ trái luôn xuất phát từ phím có gờ bên trái.\nCách nghĩ: ngón trỏ trái đặt ở phím nào? Gõ xong phải làm gì?\nTự kiểm tra: phím J là của tay phải – loại ngay."
@@ -894,10 +894,10 @@
      "id": "t3-q1",
      "q": "Trang web thường chứa những loại thông tin nào?",
      "options": [
-      "Văn bản, hình ảnh, âm thanh, video và siêu liên kết",
-      "Chỉ có văn bản",
-      "Văn bản và hình ảnh",
-      "Chỉ có video"
+      "Văn bản, hình ảnh, âm thanh, video, siêu liên kết",
+      "Chỉ có văn bản và các con số, không có hình ảnh",
+      "Văn bản và hình ảnh, không có âm thanh hay video",
+      "Chỉ có video và âm thanh, không có chữ viết"
      ],
      "answer": 0,
      "recall": true
@@ -930,10 +930,10 @@
      "id": "t3-q4",
      "q": "Nháy chuột vào một siêu liên kết thì điều gì xảy ra?",
      "options": [
-      "Máy tính tắt",
-      "Trang web bị xoá",
+      "Máy tính tự tắt rồi khởi động lại",
+      "Trang web bị xoá khỏi Internet",
       "Màn hình chuyển sang màu đen",
-      "Mở ra trang web khác hoặc vị trí khác trên trang"
+      "Mở ra trang web hoặc vị trí khác"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tác dụng của siêu liên kết.\nDấu hiệu nhận biết: “liên kết” nghĩa là nối cái này với cái khác.\nCách nghĩ: siêu liên kết nối trang đang xem với cái gì? Bấm vào thì con được đưa đi đâu?\nTự kiểm tra: siêu liên kết không làm hỏng hay xoá gì cả."
@@ -1014,10 +1014,10 @@
      "id": "t3-q11",
      "q": "Muốn biết một dòng chữ trên trang web có phải là siêu liên kết không, con làm thế nào?",
      "options": [
-      "Đọc to dòng chữ đó",
-      "Nhấn phím Enter",
-      "Di con trỏ chuột vào dòng chữ và xem con trỏ có thành hình bàn tay không",
-      "Tắt máy rồi bật lại"
+      "Đọc to dòng chữ, xem trang web có trả lời không",
+      "Nhấn phím Enter, xem dòng chữ có biến mất không",
+      "Di chuột vào, xem con trỏ có thành hình bàn tay",
+      "Tắt máy rồi bật lại, xem dòng chữ còn đó không"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách kiểm tra một siêu liên kết.\nDấu hiệu nhận biết: con trỏ chuột thay đổi hình dạng khi đặt lên siêu liên kết.\nCách nghĩ: con cần dùng thiết bị nào để “dò” trên trang web?\nTự kiểm tra: đọc to hay tắt máy không cho con biết gì về liên kết."
@@ -1062,10 +1062,10 @@
      "id": "t3-q15",
      "q": "Vì sao trẻ em cần có người lớn hướng dẫn khi truy cập Internet?",
      "options": [
-      "Vì người lớn gõ phím nhanh hơn",
-      "Vì trẻ em không được dùng chuột",
-      "Vì Internet chỉ dành cho người lớn",
-      "Vì không phải nội dung nào trên mạng cũng phù hợp, người lớn giúp con tránh thông tin xấu"
+      "Vì người lớn gõ phím nhanh hơn trẻ em",
+      "Vì trẻ em không được phép dùng chuột máy tính",
+      "Vì Internet chỉ làm ra cho người lớn dùng",
+      "Vì trên mạng có cả nội dung không phù hợp"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do cần người lớn đồng hành khi dùng mạng.\nDấu hiệu nhận biết: bài học nói về trang web không phù hợp, độc hại.\nCách nghĩ: trên mạng có cả điều tốt lẫn điều xấu; ai giúp con phân biệt?\nTự kiểm tra: trẻ em vẫn được dùng Internet để học – loại các ý nói “không được”."
@@ -1134,10 +1134,10 @@
      "id": "t3-q21",
      "q": "Có mấy dạng thông tin cơ bản thường gặp (mà con đã học từ lớp 3)?",
      "options": [
-      "2 dạng",
-      "4 dạng",
+      "2 dạng: chữ, hình ảnh",
+      "4 dạng: chữ, số, hình ảnh, âm thanh",
       "3 dạng: chữ, hình ảnh, âm thanh",
-      "5 dạng"
+      "5 dạng: chữ, số, hình ảnh, màu sắc, video"
      ],
      "answer": 2,
      "recall": true
@@ -1347,8 +1347,8 @@
      "q": "Muốn tìm thông tin về Bảo tàng Dân tộc học Việt Nam, từ khoá nào phù hợp nhất?",
      "options": [
       "Bảo tàng",
-      "Việt Nam",
-      "Dân tộc",
+      "Cảnh đẹp ở Việt Nam",
+      "Trang phục các dân tộc Việt Nam",
       "Bảo tàng Dân tộc học Việt Nam"
      ],
      "answer": 3,
@@ -1382,10 +1382,10 @@
      "id": "t4-q7",
      "q": "Kết quả máy tìm kiếm trả về là gì?",
      "options": [
-      "Một bức ảnh duy nhất",
-      "Một bài hát",
-      "Một phần mềm mới",
-      "Danh sách các liên kết đến trang web liên quan đến từ khoá"
+      "Một bức ảnh duy nhất đúng với từ khoá",
+      "Một bài hát có tên giống từ khoá",
+      "Một phần mềm mới được cài vào máy",
+      "Danh sách liên kết đến các trang web"
      ],
      "answer": 3,
      "recall": true
@@ -1394,10 +1394,10 @@
      "id": "t4-q8",
      "q": "Muốn tìm hiểu vai trò của không khí đối với con người, từ khoá nào đầy đủ, phù hợp nhất?",
      "options": [
-      "Không khí",
+      "Không khí gồm những thành phần nào",
       "Vai trò của không khí đối với con người",
-      "Con người",
-      "Vai trò"
+      "Con người cần ăn uống những gì để khoẻ mạnh",
+      "Vai trò của cây xanh đối với môi trường"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Chọn từ khoá mô tả đủ nội dung cần tìm.\nDấu hiệu nhận biết: chủ đề gồm cả “vai trò”, “không khí” và “con người”.\nCách nghĩ: từ khoá nào nói đủ cả ba ý đó?\nTự kiểm tra: từ khoá chỉ có một ý sẽ cho ra nhiều thông tin không liên quan."
@@ -1406,10 +1406,10 @@
      "id": "t4-q9",
      "q": "Trình duyệt web dùng để làm gì trong việc tìm kiếm?",
      "options": [
-      "Để truy cập máy tìm kiếm và xem các trang web",
-      "Để in tài liệu",
-      "Để gõ phím mười ngón",
-      "Để vẽ tranh"
+      "Truy cập máy tìm kiếm, xem trang web",
+      "In tài liệu ra giấy để mang đến lớp học",
+      "Luyện gõ phím bằng mười ngón tay",
+      "Vẽ tranh rồi gửi cho máy tìm kiếm"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Công dụng của trình duyệt web.\nDấu hiệu nhận biết: “duyệt web” – xem, đi qua các trang web.\nCách nghĩ: muốn vào trang google.com, con phải mở phần mềm gì trước?\nTự kiểm tra: in, vẽ, luyện gõ cần phần mềm khác."
@@ -1430,10 +1430,10 @@
      "id": "t4-q11",
      "q": "Trên trang kết quả tìm kiếm, con muốn đọc chi tiết một trang web thì làm gì?",
      "options": [
-      "Nhấn phím cách",
-      "Tắt trình duyệt",
-      "Nháy chuột vào liên kết (tiêu đề) của trang đó",
-      "Gõ lại từ khoá"
+      "Nhấn phím cách để trang tự mở ra",
+      "Tắt trình duyệt rồi mở lại từ đầu",
+      "Nháy vào liên kết của trang đó",
+      "Gõ lại từ khoá một lần nữa thật chậm"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách mở một trang trong danh sách kết quả.\nDấu hiệu nhận biết: kết quả tìm kiếm là danh sách các liên kết.\nCách nghĩ: nhớ Bài 3: muốn mở trang mà liên kết trỏ tới, con làm gì với liên kết?\nTự kiểm tra: tắt trình duyệt thì mất hết kết quả."
@@ -1454,10 +1454,10 @@
      "id": "t4-q13",
      "q": "Vì sao từ khoá “Bảo tàng” không tốt bằng “Bảo tàng Dân tộc học Việt Nam”?",
      "options": [
-      "Vì từ “Bảo tàng” quá dài",
-      "Vì máy tìm kiếm không hiểu tiếng Việt",
-      "Vì từ “Bảo tàng” quá chung chung, cho ra rất nhiều kết quả không đúng ý",
-      "Vì từ “Bảo tàng” viết sai chính tả"
+      "Vì quá dài, máy tìm kiếm đọc không hết",
+      "Vì là tiếng Việt, máy tìm kiếm không hiểu",
+      "Vì quá chung, ra nhiều kết quả không đúng ý",
+      "Vì viết sai chính tả, máy tìm kiếm báo lỗi"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? So sánh hai từ khoá.\nDấu hiệu nhận biết: một từ khoá ngắn, một từ khoá có tên riêng đầy đủ.\nCách nghĩ: có bao nhiêu bảo tàng trên thế giới? Máy tìm kiếm biết con muốn bảo tàng nào không?\nTự kiểm tra: “Bảo tàng” không dài hơn và không sai chính tả."
@@ -1478,10 +1478,10 @@
      "id": "t4-q15",
      "q": "Bước cuối cùng khi tìm kiếm thông tin là gì?",
      "options": [
-      "Mở máy tìm kiếm",
-      "Gõ từ khoá",
-      "Xác định từ khoá",
-      "Nháy vào liên kết để mở trang web và đọc thông tin"
+      "Mở trình duyệt, vào máy tìm kiếm",
+      "Gõ từ khoá vào ô tìm kiếm",
+      "Xác định từ khoá cần dùng",
+      "Mở trang web và đọc thông tin"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Bước kết thúc của việc tìm kiếm.\nDấu hiệu nhận biết: mục đích của tìm kiếm là gì – để có thông tin mà đọc.\nCách nghĩ: khi đã có danh sách kết quả, con còn phải làm gì nữa mới có thông tin?\nTự kiểm tra: các bước chuẩn bị (từ khoá, mở máy) không thể ở cuối."
@@ -1490,10 +1490,10 @@
      "id": "t4-q16",
      "q": "Con muốn tìm thông tin về Văn Miếu – Quốc Tử Giám. Từ khoá nào phù hợp nhất?",
      "options": [
-      "Văn",
+      "Văn học Việt Nam",
       "Văn Miếu – Quốc Tử Giám",
-      "Hà Nội",
-      "Trường học"
+      "Cảnh đẹp ở Hà Nội",
+      "Trường học lớn ở Hà Nội"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Chọn từ khoá cho một địa danh cụ thể.\nDấu hiệu nhận biết: tên địa danh là tên riêng.\nCách nghĩ: từ khoá nào chính là tên của nơi con muốn tìm?\nTự kiểm tra: Hà Nội có rất nhiều địa danh khác – từ khoá đó quá rộng."
@@ -1514,9 +1514,9 @@
      "id": "t4-q18",
      "q": "Trong phần Vận dụng, sau khi tìm được thông tin về một cảnh đẹp, con nên làm gì?",
      "options": [
-      "Giữ kín không cho ai biết",
-      "Chia sẻ thông tin với bố mẹ, thầy cô, bạn bè",
-      "Xoá hết kết quả",
+      "Giữ kín, không kể cho ai biết cả",
+      "Chia sẻ với bố mẹ, thầy cô, bạn bè",
+      "Xoá hết kết quả để máy khỏi đầy",
       "Sửa thông tin trên trang web đó"
      ],
      "answer": 1,
@@ -1526,10 +1526,10 @@
      "id": "t4-q19",
      "q": "Máy tìm kiếm giúp con điều gì?",
      "options": [
-      "Sửa máy tính bị hỏng",
-      "Gõ phím nhanh hơn",
-      "Tìm thông tin trên Internet nhanh chóng",
-      "Tắt máy tính đúng cách"
+      "Sửa máy tính khi bị hỏng",
+      "Gõ bàn phím nhanh hơn trước",
+      "Tìm thông tin trên Internet",
+      "Tắt máy tính cho đúng cách"
      ],
      "answer": 2,
      "recall": true
@@ -1538,9 +1538,9 @@
      "id": "t4-q20",
      "q": "Con muốn tìm cách gấp máy bay giấy. Từ khoá nào phù hợp nhất?",
      "options": [
-      "Máy bay",
-      "Giấy",
-      "Đồ chơi",
+      "Máy bay chở khách",
+      "Cách làm giấy màu",
+      "Đồ chơi máy bay bằng nhựa",
       "Cách gấp máy bay giấy"
      ],
      "answer": 3,
@@ -1550,10 +1550,10 @@
      "id": "t4-q21",
      "q": "Muốn tìm thông tin về con vật “chim cánh cụt sống ở đâu”, cách làm nào đúng?",
      "options": [
-      "Mở PowerPoint, gõ “chim cánh cụt”",
-      "Mở Paint, vẽ chim cánh cụt",
-      "Mở trình duyệt, vào máy tìm kiếm, gõ “chim cánh cụt sống ở đâu”, nhấn Enter",
-      "Mở thư mục Tài liệu, gõ “chim”"
+      "Mở PowerPoint, gõ câu đó lên trang chiếu",
+      "Mở Paint, vẽ con chim cánh cụt rồi lưu lại",
+      "Gõ câu đó vào máy tìm kiếm rồi nhấn Enter",
+      "Mở thư mục Tài liệu, gõ “chim” để tìm"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách làm đúng để tìm thông tin trên mạng.\nDấu hiệu nhận biết: tìm thông tin trên Internet phải dùng máy tìm kiếm.\nCách nghĩ: phần mềm nào giúp con vào Internet? Máy tìm kiếm nằm ở đâu?\nTự kiểm tra: PowerPoint, Paint không tìm được thông tin trên mạng."
@@ -1562,10 +1562,10 @@
      "id": "t4-q22",
      "q": "Gõ từ khoá xong nhưng kết quả không đúng ý, con nên làm gì?",
      "options": [
-      "Sửa từ khoá cho rõ ràng, cụ thể hơn rồi tìm lại",
-      "Tắt máy đi",
-      "Bấm vào mọi quảng cáo",
-      "Bỏ không tìm nữa"
+      "Sửa từ khoá cho cụ thể hơn",
+      "Tắt máy đi, hôm sau gõ lại đúng từ khoá cũ",
+      "Bấm thử vào mọi quảng cáo hiện ra",
+      "Bỏ không tìm nữa, vì mạng không có"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách xử lí khi tìm chưa ra.\nDấu hiệu nhận biết: kết quả phụ thuộc vào từ khoá.\nCách nghĩ: nếu từ khoá chưa tốt thì con cần thay đổi điều gì?\nTự kiểm tra: tắt máy hay bỏ cuộc thì không tìm được thông tin."
@@ -1586,10 +1586,10 @@
      "id": "t4-q24",
      "q": "Trong Vận dụng, con tìm hiểu “Làng hoa cảnh Chợ Lách Bến Tre”. Chủ đề này là:",
      "options": [
-      "Một phần mềm máy tính",
-      "Một danh lam thắng cảnh, làng nghề ở địa phương",
-      "Một trò chơi điện tử",
-      "Một thiết bị phần cứng"
+      "Một phần mềm dạy trồng hoa",
+      "Một làng nghề, cảnh đẹp ở địa phương",
+      "Một trò chơi điện tử về làm vườn",
+      "Một thiết bị phần cứng của máy tính"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Xếp loại chủ đề cần tìm.\nDấu hiệu nhận biết: “làng hoa”, “Bến Tre” – tên một nơi chốn.\nCách nghĩ: nơi có nhiều hoa cảnh đẹp ở một tỉnh là gì?\nTự kiểm tra: đó không phải đồ dùng của máy tính."
@@ -1610,10 +1610,10 @@
      "id": "t4-q26",
      "q": "Khi mở một trang web trong danh sách kết quả, con thấy thông tin lạ, không chắc đúng. Con nên:",
      "options": [
-      "Tin ngay và kể cho mọi người",
-      "Đối chiếu với trang web chính thức khác hoặc hỏi thầy cô, bố mẹ",
-      "Chép nguyên văn vào bài kiểm tra",
-      "Gửi cho người lạ hỏi"
+      "Tin ngay và kể lại cho mọi người cùng biết",
+      "Xem trang chính thức hoặc hỏi thầy cô",
+      "Chép nguyên văn vào bài kiểm tra cho nhanh",
+      "Gửi cho người lạ trên mạng hỏi xem đúng không"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách xử lí thông tin chưa chắc chắn.\nDấu hiệu nhận biết: “không chắc đúng”.\nCách nghĩ: Bài 3 nói không nên tin mọi thông tin trên mạng. Vậy cần kiểm tra lại ở đâu, với ai?\nTự kiểm tra: người lạ trên mạng không phải nguồn đáng tin."
@@ -1634,10 +1634,10 @@
      "id": "t4-q28",
      "q": "Bạn Lan gõ từ khoá “cây” để tìm cách chăm sóc cây hoa hồng. Nhận xét nào đúng?",
      "options": [
-      "Từ khoá rất tốt",
-      "Nên gõ “hoa” thì tốt hơn",
-      "Không cần từ khoá",
-      "Từ khoá quá chung chung, nên gõ “cách chăm sóc cây hoa hồng”"
+      "Rất tốt, vì từ khoá càng ngắn càng dễ tìm",
+      "Chưa tốt, nên đổi thành từ khoá “hoa”",
+      "Không cần từ khoá, máy tự biết Lan tìm gì",
+      "Quá chung, nên thêm “chăm sóc hoa hồng”"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nhận xét từ khoá của Lan.\nDấu hiệu nhận biết: điều Lan cần là “cách chăm sóc” và “hoa hồng”.\nCách nghĩ: từ khoá của Lan có nói tới hai ý đó không?\nTự kiểm tra: tìm kiếm thì luôn cần từ khoá."
@@ -1646,10 +1646,10 @@
      "id": "t4-q29",
      "q": "Trên trang kết quả, mỗi kết quả thường gồm:",
      "options": [
-      "Chỉ một con số",
-      "Một bài hát",
-      "Tiêu đề là liên kết và vài dòng mô tả ngắn",
-      "Một phần mềm cần cài đặt"
+      "Một con số cho biết trang có hay không",
+      "Một bài hát nói về từ khoá đã gõ",
+      "Một tiêu đề và vài dòng mô tả",
+      "Một phần mềm cần cài đặt vào máy"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Một kết quả tìm kiếm trông như thế nào.\nDấu hiệu nhận biết: kết quả tìm kiếm là các liên kết đến trang web.\nCách nghĩ: để biết trang nào hợp, con cần đọc tên trang và một chút giới thiệu – kết quả có những phần đó không?\nTự kiểm tra: kết quả tìm kiếm không bắt con cài phần mềm."
@@ -1658,10 +1658,10 @@
      "id": "t4-q30",
      "q": "Tìm thông tin trên Internet có lợi ích gì cho việc học?",
      "options": [
-      "Giúp con biết thêm kiến thức, hình ảnh để học và làm bài",
-      "Giúp máy tính chạy nhanh hơn",
-      "Giúp con không cần đến lớp",
-      "Giúp bàn phím bền hơn"
+      "Có thêm kiến thức để học bài",
+      "Giúp máy tính chạy nhanh hơn khi học",
+      "Không cần đến lớp nghe giảng nữa",
+      "Bàn phím bền hơn vì được dùng nhiều"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ích lợi của tìm kiếm thông tin.\nDấu hiệu nhận biết: “cho việc học”.\nCách nghĩ: khi làm bài giới thiệu trường em hay môn thể thao, con cần thêm gì từ Internet?\nTự kiểm tra: tìm kiếm không thay thế việc đến lớp."
@@ -1888,10 +1888,10 @@
      "id": "t5-q15",
      "q": "Con muốn ảnh dã ngoại của lớp có ở cả máy tính của con và máy tính của bạn. Con nên làm gì?",
      "options": [
-      "Di chuyển ảnh sang máy của bạn",
-      "Xoá ảnh trên máy mình",
-      "Đổi tên thư mục ảnh",
-      "Sao chép ảnh vào USB rồi sao chép sang máy của bạn"
+      "Di chuyển hết ảnh sang máy của bạn",
+      "Xoá ảnh trên máy mình rồi nhờ bạn giữ hộ",
+      "Đổi tên thư mục ảnh thành tên của bạn",
+      "Sao chép ảnh vào USB rồi sang máy của bạn"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Làm sao để cả hai máy đều có ảnh.\nDấu hiệu nhận biết: “có ở cả” hai nơi.\nCách nghĩ: thao tác nào giữ lại bản gốc và tạo thêm bản mới? Muốn mang tệp sang máy khác, cần thiết bị gì để chứa tạm?\nTự kiểm tra: nếu máy của con không còn ảnh thì cách đó sai."
@@ -1900,10 +1900,10 @@
      "id": "t5-q16",
      "q": "Ngoài dùng USB, theo sách con còn có thể chia sẻ thư mục ảnh với bạn bằng cách nào?",
      "options": [
-      "In ảnh ra rồi xoá tệp",
-      "Tải lên lưu trữ trực tuyến (đám mây), chia sẻ cho bạn tải về",
-      "Đổi tên thư mục ảnh",
-      "Tắt máy tính"
+      "In ảnh ra giấy rồi xoá tệp trong máy",
+      "Tải lên đám mây rồi chia sẻ",
+      "Đổi tên thư mục ảnh thành tên bạn",
+      "Tắt máy tính rồi bật máy của bạn lên"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách chia sẻ tệp qua mạng.\nDấu hiệu nhận biết: không dùng USB thì phải gửi qua Internet.\nCách nghĩ: có nơi nào trên Internet giúp lưu tệp để người khác tải về?\nTự kiểm tra: đổi tên hay tắt máy không chuyển tệp đi đâu cả."
@@ -1936,10 +1936,10 @@
      "id": "t5-q19",
      "q": "Theo sách, tạo thư mục Thu An mới trong Nhóm 2 rồi xoá Thu An ở Nhóm 1 có nhược điểm gì?",
      "options": [
-      "Không có nhược điểm gì",
-      "Làm hỏng màn hình",
-      "Các tệp trong thư mục Thu An cũ bị mất theo khi xoá",
-      "Làm máy tính tắt"
+      "Không có nhược điểm gì, tệp vẫn còn đủ",
+      "Màn hình dễ bị hỏng khi tạo thư mục",
+      "Mất các tệp trong thư mục cũ",
+      "Máy tính tự tắt mỗi lần xoá thư mục"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách “tạo mới rồi xoá cũ” có vấn đề gì.\nDấu hiệu nhận biết: thư mục mới tạo là thư mục rỗng.\nCách nghĩ: thư mục cũ có chứa bài tập của Thu An không? Xoá nó đi thì bài tập đó còn không?\nTự kiểm tra: thao tác với tệp không làm hỏng phần cứng."
@@ -1972,10 +1972,10 @@
      "id": "t5-q22",
      "q": "Bạn Minh sao chép một tệp từ thư mục Video vào thư mục của mình. Việc làm đó:",
      "options": [
-      "Không sai, vì tệp gốc vẫn còn và Minh chỉ thêm bản sao vào thư mục của mình",
-      "Sai, vì làm mất tệp gốc",
-      "Sai, vì làm hỏng máy tính",
-      "Sai, vì đổi tên tệp"
+      "Không sai, vì tệp gốc vẫn còn",
+      "Sai, vì làm mất tệp gốc của thư mục Video",
+      "Sai, vì làm máy tính bị hỏng, chạy chậm",
+      "Sai, vì tệp gốc bị đổi thành tên khác"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nhận xét việc Minh làm.\nDấu hiệu nhận biết: Minh “sao chép”, không phải xoá hay di chuyển.\nCách nghĩ: sao chép có làm mất bản gốc không? Bản sao được đặt vào thư mục của ai?\nTự kiểm tra: sao chép không thay đổi tên tệp."
@@ -2008,10 +2008,10 @@
      "id": "t5-q25",
      "q": "Cây thư mục giúp con điều gì?",
      "options": [
-      "Thấy rõ thư mục nào nằm trong thư mục nào để dễ tìm, dễ quản lí",
-      "Làm máy tính chạy nhanh hơn",
-      "Gõ phím đúng cách",
-      "Tìm kiếm trên Internet"
+      "Thấy rõ thư mục nào nằm trong thư mục nào",
+      "Làm máy tính mở tệp nhanh, ít bị treo hơn",
+      "Biết cách đặt ngón tay gõ phím cho đúng",
+      "Tìm thông tin trên Internet mà không gõ từ khoá"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ích lợi của việc sắp xếp thư mục theo dạng cây.\nDấu hiệu nhận biết: “cây” có gốc, cành lớn, cành nhỏ – giống thư mục lớn chứa thư mục nhỏ.\nCách nghĩ: khi mọi thứ được xếp ngăn nắp theo từng tầng thì tìm có dễ hơn không?\nTự kiểm tra: tìm trên Internet cần máy tìm kiếm, không phải cây thư mục."
@@ -2034,8 +2034,8 @@
      "options": [
       "Copy để dán, Paste để sao chép",
       "Copy để xoá, Paste để đổi tên",
-      "Copy để sao chép (lấy bản sao), Paste để dán vào vị trí mới",
-      "Hai lệnh giống hệt nhau"
+      "Copy để sao chép, Paste để dán",
+      "Copy để đổi tên, Paste để xoá"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Công dụng của hai lệnh.\nDấu hiệu nhận biết: khi sao chép, con dùng lệnh nào ở chỗ cũ, lệnh nào ở chỗ mới?\nCách nghĩ: lệnh đầu tiên “lấy” tệp, lệnh sau “đặt” tệp xuống – mỗi lệnh có tên gì?\nTự kiểm tra: không lệnh nào trong hai lệnh này xoá tệp."
@@ -2068,10 +2068,10 @@
      "id": "t5-q30",
      "q": "Để tránh mất thông tin quan trọng, con nên làm gì?",
      "options": [
-      "Sao chép tệp quan trọng sang nơi khác (USB, lưu trữ trực tuyến) để dự phòng",
-      "Đặt tất cả tệp trong thư mục Windows",
-      "Xoá Thùng rác thường xuyên mà không kiểm tra",
-      "Đặt tên mọi tệp giống nhau"
+      "Sao chép tệp sang USB để dự phòng",
+      "Đặt hết tệp vào thư mục Windows",
+      "Thường xuyên xoá sạch Thùng rác",
+      "Đặt tên mọi tệp giống hệt nhau"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách bảo vệ tệp quan trọng.\nDấu hiệu nhận biết: “tránh mất” – cần có bản dự phòng.\nCách nghĩ: nếu tệp ở chỗ này bị mất, còn bản ở đâu khác không?\nTự kiểm tra: đặt tên giống nhau sẽ làm con khó tìm, dễ nhầm."
@@ -2163,9 +2163,9 @@
      "id": "t6-q4",
      "q": "Phần mềm trình chiếu PowerPoint là phần mềm:",
      "options": [
-      "Miễn phí",
-      "Phần cứng",
-      "Máy tìm kiếm",
+      "Miễn phí, ai cũng tải về dùng được",
+      "Nằm trong nhóm phần cứng máy tính",
+      "Dùng để tìm kiếm thông tin trên Internet",
       "Không miễn phí, phải mua bản quyền"
      ],
      "answer": 3,
@@ -2187,10 +2187,10 @@
      "id": "t6-q6",
      "q": "Phần mềm của Khoa hết hạn bản quyền. Minh bảo có cách dùng tiếp mà không trả tiền. Theo sách, An nhận xét thế nào?",
      "options": [
-      "Làm như vậy là vi phạm pháp luật và ảnh hưởng đến người làm ra phần mềm",
-      "Đó là cách hay, nên làm",
-      "Làm như vậy giúp máy chạy nhanh hơn",
-      "Không ảnh hưởng gì"
+      "Vi phạm pháp luật, hại người làm phần mềm",
+      "Là cách hay, giúp Khoa tiết kiệm được tiền",
+      "Giúp máy tính của Khoa chạy nhanh hơn nhiều",
+      "Không ảnh hưởng gì đến ai, cứ dùng tiếp"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ý kiến của An về cách “dùng chùa” phần mềm.\nDấu hiệu nhận biết: phần mềm cần trả tiền mà lại dùng không trả tiền.\nCách nghĩ: lấy dùng thứ phải trả tiền mà không trả – có đúng luật không? Người làm ra phần mềm có bị thiệt không?\nTự kiểm tra: bài học tên là “Sử dụng phần mềm khi được phép”."
@@ -2235,10 +2235,10 @@
      "id": "t6-q10",
      "q": "Lí do nào sau đây là lí do nên dùng phần mềm có bản quyền?",
      "options": [
-      "Để màn hình sáng hơn",
-      "Được nhà sản xuất hỗ trợ khi phần mềm bị trục trặc",
-      "Để gõ phím nhanh hơn",
-      "Để máy tính nhẹ hơn"
+      "Màn hình sáng hơn, ảnh đẹp hơn",
+      "Được hỗ trợ khi phần mềm trục trặc",
+      "Gõ bàn phím nhanh, chính xác hơn",
+      "Máy tính nhẹ hơn, dễ mang đi hơn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Một lợi ích của phần mềm có bản quyền.\nDấu hiệu nhận biết: người mua bản quyền là khách hàng của nhà sản xuất.\nCách nghĩ: khi mua đồ có bảo hành, nếu đồ hỏng thì ai giúp con sửa?\nTự kiểm tra: bản quyền không làm thay đổi phần cứng như màn hình, bàn phím."
@@ -2259,10 +2259,10 @@
      "id": "t6-q12",
      "q": "Nếu biết anh Bình dùng phần mềm không có bản quyền, con nên làm gì?",
      "options": [
-      "Xin anh cài cho mình một bản",
-      "Không nói gì",
-      "Chia sẻ phần mềm đó cho cả lớp",
-      "Khuyên anh dùng phần mềm có bản quyền vì an toàn, được hỗ trợ và không vi phạm pháp luật"
+      "Xin anh cài cho máy của mình một bản giống thế",
+      "Không nói gì, vì đó là việc riêng của anh",
+      "Xin phần mềm đó rồi chia sẻ cho cả lớp",
+      "Khuyên anh dùng phần mềm có bản quyền"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách ứng xử khi người thân làm điều chưa đúng.\nDấu hiệu nhận biết: dùng phần mềm không bản quyền có nhiều tác hại.\nCách nghĩ: con muốn anh Bình an toàn, đúng luật – con nên nói gì với anh?\nTự kiểm tra: xin cài hay chia sẻ cho người khác là làm điều sai lan rộng."
@@ -2284,9 +2284,9 @@
      "q": "Nhóm nào gồm toàn phần mềm miễn phí (theo sách)?",
      "options": [
       "Unikey, Google Chrome, Notepad",
-      "Word, PowerPoint",
-      "Word, Unikey",
-      "PowerPoint, Notepad"
+      "Word, PowerPoint, Google Chrome",
+      "Word, Unikey, Notepad",
+      "PowerPoint, Notepad, Unikey"
      ],
      "answer": 0,
      "recall": true
@@ -2307,10 +2307,10 @@
      "id": "t6-q16",
      "q": "Phần mềm trình chiếu của con hết hạn bản quyền. Cách xử lí nào đúng?",
      "options": [
-      "Tải bản bẻ khoá trên mạng về dùng",
-      "Nhờ bố mẹ mua bản quyền hoặc dùng phần mềm miễn phí có chức năng tương tự",
-      "Mượn mật khẩu của người lạ",
-      "Cứ tắt thông báo đi rồi dùng tiếp trái phép"
+      "Tải bản bẻ khoá trên mạng về cài vào máy",
+      "Mua bản quyền hoặc dùng phần mềm miễn phí",
+      "Mượn mật khẩu của người lạ để dùng tiếp",
+      "Tắt thông báo hết hạn đi rồi cứ dùng tiếp"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách làm đúng luật khi phần mềm hết hạn.\nDấu hiệu nhận biết: “hết hạn bản quyền” – muốn dùng tiếp phải được phép.\nCách nghĩ: có hai cách đúng luật: trả tiền để được phép, hoặc chọn phần mềm không cần trả tiền. Đáp án nào có các cách đó?\nTự kiểm tra: bản bẻ khoá là dùng trái phép và có thể có virus."
@@ -2343,10 +2343,10 @@
      "id": "t6-q19",
      "q": "Vì sao dùng phần mềm không bản quyền có thể bị đánh cắp thông tin?",
      "options": [
-      "Vì màn hình bị hỏng",
-      "Vì chuột không hoạt động",
-      "Vì phần mềm lậu có thể bị cài sẵn chương trình xấu lấy trộm thông tin",
-      "Vì phần mềm có bản quyền đắt"
+      "Vì màn hình bị hỏng, người khác nhìn thấy",
+      "Vì chuột không hoạt động, máy bị treo",
+      "Vì có thể bị cài sẵn chương trình xấu",
+      "Vì phần mềm có bản quyền giá quá đắt"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách mà thông tin của con bị lấy mất.\nDấu hiệu nhận biết: phần mềm lậu do người lạ sửa đổi, chia sẻ trên mạng.\nCách nghĩ: người lạ sửa phần mềm có thể giấu thêm gì vào đó?\nTự kiểm tra: hỏng màn hình, chuột là chuyện phần cứng, không làm lộ thông tin."
@@ -2379,10 +2379,10 @@
      "id": "t6-q22",
      "q": "Người làm ra phần mềm bị thiệt hại gì khi người khác dùng trái phép phần mềm của họ?",
      "options": [
-      "Không nhận được tiền công xứng đáng cho sản phẩm của mình",
-      "Máy tính của họ bị hỏng",
-      "Họ bị mất điện",
-      "Họ không gõ phím được"
+      "Không nhận được tiền công xứng đáng",
+      "Máy tính của họ bị hỏng, phải đi sửa",
+      "Nhà họ bị mất điện, không làm việc được",
+      "Bàn phím của họ bị hỏng, không gõ được"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Thiệt hại của người làm phần mềm.\nDấu hiệu nhận biết: phần mềm không miễn phí là sản phẩm được bán.\nCách nghĩ: nếu nhiều người dùng mà không trả tiền thì người làm ra có thu được gì từ công sức của mình không?\nTự kiểm tra: việc người khác dùng lậu không làm hỏng máy của người làm phần mềm."
@@ -2451,10 +2451,10 @@
      "id": "t6-q28",
      "q": "Bạn Nam nói: “Phần mềm lậu cũng giống phần mềm có bản quyền, chẳng sao cả”. Ý kiến đó:",
      "options": [
-      "Đúng, vì chúng giống nhau",
-      "Đúng, vì phần mềm lậu rẻ hơn",
-      "Đúng, vì ai cũng dùng",
-      "Không đúng, vì phần mềm lậu vi phạm pháp luật, không được hỗ trợ và có thể gây mất an toàn"
+      "Đúng, vì hai loại có hình ảnh, nút lệnh giống nhau",
+      "Đúng, vì phần mềm lậu rẻ hơn nên nhiều người chọn",
+      "Đúng, vì ai cũng dùng mà không bị làm sao",
+      "Không đúng, vì phần mềm lậu vi phạm pháp luật"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nhận xét ý kiến của Nam.\nDấu hiệu nhận biết: “chẳng sao cả” – Nam cho là không có hại.\nCách nghĩ: nhớ lại các tác hại của phần mềm trái phép trong bài. Có đúng là “chẳng sao” không?\nTự kiểm tra: “ai cũng dùng” không làm điều sai thành đúng."
@@ -2463,10 +2463,10 @@
      "id": "t6-q29",
      "q": "Khi phần mềm có bản quyền bị trục trặc, người dùng được:",
      "options": [
-      "Tự động bị phạt",
-      "Mất hết dữ liệu",
+      "Nhà sản xuất tặng máy tính mới",
+      "Trả lại toàn bộ tiền mua máy tính",
       "Nhà sản xuất hỗ trợ khắc phục",
-      "Không ai giúp đỡ"
+      "Miễn học tin học đến khi sửa xong"
      ],
      "answer": 2,
      "recall": true
@@ -2476,9 +2476,9 @@
      "q": "Bài 6 thuộc chủ đề nào của sách Tin học 4?",
      "options": [
       "Đạo đức, pháp luật và văn hoá trong môi trường số",
-      "Máy tính và em",
+      "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
       "Ứng dụng tin học",
-      "Mạng máy tính và Internet"
+      "Giải quyết vấn đề với sự trợ giúp của máy tính"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Bài 6 nằm trong chủ đề nào.\nDấu hiệu nhận biết: bài học không dạy thao tác máy hay làm sản phẩm, mà dạy cách cư xử đúng khi dùng phần mềm.\nCách nghĩ: chủ đề nào nói về điều nên làm, điều đúng luật khi dùng máy tính và Internet?\nTự kiểm tra: “Ứng dụng tin học” là học cách dùng phần mềm làm sản phẩm."
@@ -2544,10 +2544,10 @@
      "id": "t7-q1",
      "q": "Muốn gõ tiếng Việt có dấu, máy tính cần có gì?",
      "options": [
-      "Phần mềm hỗ trợ gõ tiếng Việt, ví dụ Unikey",
-      "Một bàn phím mới",
-      "Máy in",
-      "Trình duyệt web"
+      "Phần mềm gõ tiếng Việt, ví dụ Unikey",
+      "Bàn phím mới có in sẵn các dấu",
+      "Máy in nối với máy tính bằng dây",
+      "Trình duyệt web như Google Chrome"
      ],
      "answer": 0,
      "recall": true
@@ -2700,10 +2700,10 @@
      "id": "t7-q14",
      "q": "Vì sao trang chiếu gõ tiếng Việt có dấu dễ hiểu hơn trang gõ không dấu?",
      "options": [
-      "Vì có dấu giúp đọc đúng, rõ nghĩa, không bị hiểu nhầm",
-      "Vì có dấu thì chữ to hơn",
-      "Vì có dấu thì nhiều màu hơn",
-      "Vì có dấu thì máy chạy nhanh hơn"
+      "Vì đọc đúng, không bị hiểu nhầm",
+      "Vì chữ có dấu được in to và đậm hơn",
+      "Vì chữ có dấu có nhiều màu sắc hơn",
+      "Vì chữ có dấu giúp máy chạy nhanh hơn"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lợi ích của việc gõ có dấu.\nDấu hiệu nhận biết: “ma” có thể là ma, má, mà, mả, mã, mạ.\nCách nghĩ: khi không có dấu, người đọc có biết chắc từ đó là từ nào không?\nTự kiểm tra: dấu không làm chữ to hay đổi màu."
@@ -2724,10 +2724,10 @@
      "id": "t7-q16",
      "q": "Lệnh Home → Layout dùng để làm gì?",
      "options": [
-      "Thêm một trang chiếu mới",
-      "Thay đổi bố cục của trang chiếu đang chọn",
-      "Lưu bài trình chiếu",
-      "Xoá bài trình chiếu"
+      "Thêm trang mới sau trang chiếu đang chọn",
+      "Thay đổi bố cục trang chiếu đang chọn",
+      "Lưu bài trình chiếu vào thư mục",
+      "Xoá trang chiếu đang chọn khỏi bài"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Công dụng của lệnh Layout.\nDấu hiệu nhận biết: Layout nghĩa là “bố cục, cách sắp xếp”.\nCách nghĩ: Layout có tạo thêm trang không, hay chỉ sắp xếp lại các khung trên trang đang có?\nTự kiểm tra: thêm trang mới là việc của New Slide."
@@ -2737,9 +2737,9 @@
      "q": "Trang chiếu đầu tiên của bài trình chiếu thường là:",
      "options": [
       "Trang tiêu đề, giới thiệu chủ đề",
-      "Trang cảm ơn",
-      "Trang kết luận",
-      "Trang trống"
+      "Trang cảm ơn người xem đã theo dõi",
+      "Trang kết luận, tóm tắt nội dung",
+      "Trang trống, không ghi chữ nào"
      ],
      "answer": 0,
      "recall": true
@@ -2820,10 +2820,10 @@
      "id": "t7-q24",
      "q": "Muốn trình chiếu bài từ trang đầu tiên, con chọn:",
      "options": [
-      "File → Save",
+      "File → Save As → chọn thư mục",
       "Slide Show → From Beginning",
-      "Insert → Pictures",
-      "Home → Layout"
+      "Insert → Pictures → chọn ảnh",
+      "Home → Layout → Title Slide"
      ],
      "answer": 1,
      "recall": true
@@ -2844,13 +2844,13 @@
      "id": "t7-q26",
      "q": "Trang chiếu có thể chứa những gì?",
      "options": [
-      "Chỉ có chữ",
+      "Chỉ có chữ và hình ảnh đứng yên",
       "Chữ, hình ảnh, âm thanh, video",
-      "Chỉ có video",
-      "Chỉ có âm thanh"
+      "Chỉ có video và âm thanh",
+      "Chỉ có âm thanh, không có chữ"
      ],
      "answer": 1,
-     "hint": "Đề hỏi gì? Các loại nội dung trên trang chiếu.\nDấu hiệu nhận biết: bài trình chiếu “Trường em” có cả chữ và ảnh.\nCách nghĩ: ngoài chữ và ảnh, con có từng thấy bài trình chiếu phát nhạc hay phim không?\nTự kiểm tra: phương án “chỉ có...” thường quá hẹp."
+     "hint": "Đề hỏi gì? Các loại nội dung trên trang chiếu.\nDấu hiệu nhận biết: bài trình chiếu “Trường em” có cả chữ và ảnh.\nCách nghĩ: ngoài chữ và ảnh, con có từng thấy bài trình chiếu phát nhạc hay phim không?\nTự kiểm tra: nhớ lại những bài trình chiếu thầy cô đã chiếu, xem ý con chọn có bỏ sót loại nào không."
     },
     {
      "id": "t7-q27",
@@ -3023,9 +3023,9 @@
      "id": "t8-q7",
      "q": "Trong sách, hai trang chiếu của An và Khoa khác nhau ở điểm nào?",
      "options": [
-      "Khác nhau về nội dung",
-      "Khác nhau về số trang",
-      "Khác nhau về phần mềm",
+      "Khác nhau về nội dung bài viết",
+      "Khác nhau về số lượng trang chiếu",
+      "Khác nhau về phần mềm trình chiếu",
       "Khác nhau về định dạng văn bản"
      ],
      "answer": 3,
@@ -3035,10 +3035,10 @@
      "id": "t8-q8",
      "q": "Vì sao trang chiếu của Khoa được các bạn thích hơn?",
      "options": [
-      "Vì Khoa gõ nhiều chữ hơn",
-      "Vì Khoa dùng định dạng để nhấn mạnh nội dung, trang chiếu dễ đọc, đẹp hơn",
-      "Vì Khoa không dùng màu",
-      "Vì Khoa dùng cỡ chữ rất nhỏ"
+      "Vì Khoa gõ nhiều chữ hơn, kín cả trang",
+      "Vì Khoa định dạng làm nổi bật nội dung",
+      "Vì Khoa để chữ một màu, không trang trí",
+      "Vì Khoa dùng cỡ chữ rất nhỏ cho gọn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lí do trang của Khoa hấp dẫn.\nDấu hiệu nhận biết: Khoa có định dạng, An thì không.\nCách nghĩ: định dạng giúp người xem nhận ra ý nào quan trọng dễ hơn hay khó hơn?\nTự kiểm tra: chữ quá nhỏ thì khó đọc, không làm trang đẹp hơn."
@@ -3083,10 +3083,10 @@
      "id": "t8-q12",
      "q": "Muốn chữ chuyển sang màu đỏ, con dùng nút lệnh nào?",
      "options": [
-      "Nút B",
-      "Nút U",
-      "Nút gạch đầu dòng",
-      "Nút màu chữ (chữ A có vạch màu bên dưới)"
+      "Nút chữ B nằm trên thẻ Home",
+      "Nút chữ U có gạch chân bên dưới",
+      "Nút gạch đầu dòng trên thẻ Home",
+      "Nút chữ A có vạch màu bên dưới"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nút đổi màu chữ.\nDấu hiệu nhận biết: yêu cầu là đổi màu, không phải đổi kiểu chữ hay trình bày danh sách.\nCách nghĩ: nhớ lại thẻ Home: nút nào con dùng để tô màu cho chữ đã chọn?\nTự kiểm tra: sau khi nháy, chữ phải đổi màu chứ không đậm lên hay gạch chân."
@@ -3131,10 +3131,10 @@
      "id": "t8-q16",
      "q": "Muốn đổi toàn bộ chữ trên trang thành cỡ 30, cách làm nhanh nhất là:",
      "options": [
-      "Đổi từng chữ một",
-      "Bôi đen toàn bộ văn bản rồi chọn cỡ chữ 30",
-      "Tạo trang chiếu mới",
-      "Gõ lại toàn bộ chữ"
+      "Bôi đen từng chữ một rồi chọn cỡ chữ 30",
+      "Bôi đen cả trang rồi chọn cỡ chữ 30",
+      "Tạo trang chiếu mới rồi chọn cỡ chữ 30",
+      "Xoá hết chữ rồi gõ lại với cỡ chữ 30"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách định dạng cả trang cùng lúc.\nDấu hiệu nhận biết: “toàn bộ” – mọi chữ giống nhau.\nCách nghĩ: định dạng áp dụng cho phần đang được chọn. Vậy muốn áp dụng cho tất cả thì chọn bao nhiêu?\nTự kiểm tra: gõ lại hay đổi từng chữ rất mất thời gian."
@@ -3155,10 +3155,10 @@
      "id": "t8-q18",
      "q": "Chữ đang in đậm, muốn bỏ in đậm, con làm thế nào?",
      "options": [
-      "Nháy nút I",
-      "Chọn chữ đó rồi nháy lại vào nút B",
-      "Xoá chữ đi",
-      "Nháy nút U"
+      "Chọn chữ đó rồi nháy vào nút I",
+      "Chọn chữ đó rồi nháy lại nút B",
+      "Chọn chữ đó rồi nhấn phím Delete",
+      "Chọn chữ đó rồi nháy vào nút U"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách tắt kiểu chữ đậm.\nDấu hiệu nhận biết: nút B giống công tắc: bật rồi lại tắt.\nCách nghĩ: lần đầu nháy nút B thì chữ đậm lên; vậy nháy thêm lần nữa thì sao?\nTự kiểm tra: nút I và U thêm kiểu chữ khác, không bỏ đậm."
@@ -3179,10 +3179,10 @@
      "id": "t8-q20",
      "q": "Bạn Hoa nháy nút B nhưng không có chữ nào đậm lên. Lí do có thể là gì?",
      "options": [
-      "Máy tính bị hỏng",
-      "Hoa chưa lưu tệp",
-      "Hoa chưa bật loa",
-      "Hoa chưa chọn (bôi đen) chữ cần định dạng"
+      "Máy tính bị hỏng, cần mang đi sửa",
+      "Hoa chưa lưu tệp vào thư mục",
+      "Hoa chưa bật loa của máy tính",
+      "Hoa chưa bôi đen chữ cần định dạng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Vì sao lệnh định dạng không có tác dụng.\nDấu hiệu nhận biết: nhớ quy tắc định dạng.\nCách nghĩ: lệnh định dạng tác động vào phần nào của văn bản? Nếu không có phần nào được chọn thì sao?\nTự kiểm tra: lưu tệp hay bật loa không liên quan đến định dạng."
@@ -3203,9 +3203,9 @@
      "id": "t8-q22",
      "q": "Định dạng văn bản hợp lí trên trang chiếu có tác dụng gì?",
      "options": [
-      "Nhấn mạnh ý chính, trang chiếu dễ đọc, đẹp hơn",
-      "Làm máy tính chạy nhanh hơn",
-      "Làm tệp không cần lưu",
+      "Nhấn mạnh ý chính, dễ đọc",
+      "Giúp máy tính chạy nhanh hơn",
+      "Giúp tệp tự lưu, không cần nhấn Save",
       "Làm chữ tự đổi thành tiếng Anh"
      ],
      "answer": 0,
@@ -3263,9 +3263,9 @@
      "id": "t8-q27",
      "q": "Câu nào nói SAI về định dạng văn bản trên trang chiếu?",
      "options": [
-      "Có thể đổi phông chữ",
-      "Có thể đổi màu chữ",
-      "Không cần chọn văn bản, cứ nháy nút là cả trang được định dạng",
+      "Có thể đổi phông chữ, cỡ chữ cho văn bản",
+      "Có thể đổi màu cho phần chữ đã chọn",
+      "Không cần chọn chữ trước khi định dạng",
       "Có thể làm chữ đậm, nghiêng, gạch chân"
      ],
      "answer": 2,

@@ -338,10 +338,10 @@
      "id": "t1-q24",
      "q": "A: Do you like your new school? - B: ______",
      "options": [
-      "Yes, I am.",
-      "At 7 o'clock.",
+      "Yes, I am. It's nice!",
+      "At 7 o'clock every day.",
       "Yes, I do. It's great!",
-      "By bus."
+      "By bus with my friends."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Chọn câu trả lời hợp với câu hỏi \"Do you like your new school?\".\nDấu hiệu nhận biết: Câu hỏi Yes/No mở đầu bằng \"Do\", hỏi về sở thích.\nCách nghĩ: Câu hỏi với \"Do you\" thì trả lời ngắn dùng trợ động từ nào? (Ví dụ: \"Can you...?\" -> \"Yes, I can.\")\nTự kiểm tra: Câu trả lời phải hợp với câu hỏi Yes/No mở đầu bằng \"Do\". Câu nói giờ giấc thì trả lời câu hỏi \"What time...?\" – loại.\nTừ vựng: like (v) = thích; new school (n) = trường mới."
@@ -770,9 +770,9 @@
      "q": "Where is the dog? - ______",
      "options": [
       "It's in front of the house.",
-      "It's Mai's.",
-      "There is a dog.",
-      "Yes, it is."
+      "It's Mai's. It's very cute.",
+      "There is a small black dog.",
+      "Yes, it is. It's a dog."
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Chọn câu trả lời cho câu hỏi \"Where is the dog?\".\nDấu hiệu nhận biết: \"Where\" hỏi vị trí, ở đâu.\nCách nghĩ: Câu trả lời cần một giới từ chỉ vị trí (in, on, under, behind...) + nơi chốn.\nTự kiểm tra: Câu trả lời đúng phải cho biết con chó ở đâu. \"It's Mai's.\" trả lời câu hỏi \"Whose\" – loại.\nTừ vựng: Where (adv) = ở đâu; dog (n) = con chó."
@@ -1057,10 +1057,10 @@
      "id": "t3-q10",
      "q": "A: What is Nam like? - B: ______",
      "options": [
-      "He likes football.",
+      "He likes football and chess.",
       "He is friendly and hard-working.",
-      "He has a big nose.",
-      "He is playing chess."
+      "He has a big nose and big eyes.",
+      "He is playing chess with Minh."
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Chọn câu trả lời về tính cách của Nam.\nDấu hiệu nhận biết: \"What is Nam like?\" (không có \"look\") hỏi về tính cách.\nCách nghĩ: Câu trả lời cần các tính từ chỉ tính cách như kind, funny, shy...\nTự kiểm tra: Câu trả lời đúng phải cho biết Nam là người thế nào. Câu nói Nam đang làm gì lúc này không trả lời câu hỏi – loại.\nTừ vựng: What is ... like? (phr) = ... là người như thế nào? (hỏi về tính cách)."
@@ -1285,10 +1285,10 @@
      "id": "t3-q29",
      "q": "A: Are you doing anything tomorrow afternoon? - B: ______",
      "options": [
-      "Yes, I do.",
-      "Yes, I'm going to the cinema with Minh.",
-      "No, I don't go.",
-      "I usually play chess."
+      "Yes, I do. I go every day.",
+      "Yes, I'm going to the cinema.",
+      "No, I don't go to the cinema.",
+      "I usually play chess at home."
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Chọn câu trả lời cho câu hỏi về kế hoạch chiều mai.\nDấu hiệu nhận biết: \"Are you doing ... tomorrow afternoon?\" -> hiện tại tiếp diễn chỉ kế hoạch.\nCách nghĩ: Câu trả lời nên dùng cùng thì: I'm + V-ing, nói về kế hoạch ngày mai.\nTự kiểm tra: Câu trả lời đúng phải nói về kế hoạch chiều mai, cùng thì với câu hỏi. Câu có \"usually\" nói thói quen – loại.\nTừ vựng: anything (pron) = việc gì đó; tomorrow afternoon (adv) = chiều mai."
@@ -1572,10 +1572,10 @@
      "id": "t4-q16",
      "q": "A: Excuse me, where is the bookshop? - B: ______",
      "options": [
-      "It's a big bookshop.",
-      "I like reading books.",
-      "Go straight and turn left. It's on your right.",
-      "Yes, there is."
+      "It's a big, new bookshop.",
+      "I like reading comic books.",
+      "Go straight and turn left.",
+      "Yes, there is a bookshop."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Chọn câu trả lời khi được hỏi đường.\nDấu hiệu nhận biết: \"where is the bookshop?\" – hỏi đường đến hiệu sách.\nCách nghĩ: Câu trả lời cần chỉ đường: go straight, turn left/right, it's on your left/right...\nTự kiểm tra: Câu trả lời đúng phải giúp người hỏi tìm được đường đến hiệu sách. \"Yes, there is.\" trả lời câu hỏi Yes/No – loại.\nTừ vựng: Excuse me (phr) = Xin lỗi (câu mở đầu khi hỏi đường); where (adv) = ở đâu; bookshop (n) = hiệu sách."
@@ -1692,10 +1692,10 @@
      "id": "t4-q26",
      "q": "A: What is your neighbourhood like? - B: ______",
      "options": [
-      "I like it very much.",
-      "It's quite crowded but very exciting.",
+      "I like it very much, too.",
+      "It's crowded but exciting.",
       "It's on Tran Phu Street.",
-      "Yes, it is."
+      "Yes, it is near my school."
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Chọn câu trả lời cho \"What is your neighbourhood like?\".\nDấu hiệu nhận biết: \"What is ... like?\" hỏi nơi đó như thế nào (đặc điểm).\nCách nghĩ: Câu trả lời cần tính từ miêu tả nơi chốn: quiet, noisy, busy...\nTự kiểm tra: Câu trả lời đúng phải nói khu phố có đặc điểm gì. Câu nói tên đường trả lời câu hỏi \"Where\" – loại.\nTừ vựng: neighbourhood (n) = khu phố, khu mình ở; What is ... like? (phr) = ... như thế nào?."
@@ -2100,9 +2100,9 @@
      "q": "A: What do I need for the camping trip? - B: ______",
      "options": [
       "You mustn't bring a tent.",
-      "Yes, you do.",
+      "Yes, you do need it.",
       "It's in Ha Long Bay.",
-      "You must bring a tent and a sleeping bag."
+      "You must bring a tent."
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Chọn câu trả lời cho câu hỏi \"What do I need...?\".\nDấu hiệu nhận biết: \"What do I need\" – hỏi cần mang những gì.\nCách nghĩ: Câu trả lời nên kể ra những thứ cần mang, dùng từ có nghĩa \"phải\".\nTự kiểm tra: Câu trả lời đúng phải kể ra thứ cần mang. Câu chỉ nơi chốn (in Ha Long Bay) trả lời câu hỏi \"Where\" – loại.\nTừ vựng: need (v) = cần; camping trip (n) = chuyến cắm trại."
@@ -2555,9 +2555,9 @@
      "q": "Read: 'Before Tet, my family cleans and decorates the house. On the first day, we wear new clothes.' What does the family do before Tet?",
      "options": [
       "They clean and decorate the house.",
-      "They wear new clothes.",
-      "They watch fireworks.",
-      "They go to school."
+      "They wear new clothes and go out.",
+      "They watch fireworks at night.",
+      "They go to school by bicycle."
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tìm việc gia đình làm trước Tết.\nDấu hiệu nhận biết: \"before Tet\" – tìm cụm này trong bài.\nCách nghĩ: Đọc câu bắt đầu bằng \"Before Tet\": gia đình làm hai việc gì?\nTự kiểm tra: Đối chiếu câu con chọn với câu \"Before Tet...\" trong bài. Bài không nói gì về đi học – loại.\nTừ vựng: before Tet (phr) = trước Tết; family (n) = gia đình; first day (n) = ngày đầu tiên; wear new clothes (phr) = mặc quần áo mới."
@@ -2578,10 +2578,10 @@
      "id": "t6-q26",
      "q": "What does 'You shouldn't eat too many sweets.' mean?",
      "options": [
-      "Con nên ăn nhiều kẹo.",
+      "Con nên ăn thật nhiều kẹo mỗi ngày.",
       "Con phải ăn kẹo.",
       "Con không nên ăn quá nhiều kẹo.",
-      "Con không có kẹo."
+      "Con không có quá nhiều kẹo để ăn."
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm câu dịch đúng.\nDấu hiệu nhận biết: \"shouldn't\" = should + not; \"too many\" = quá nhiều.\nCách nghĩ: should = nên; thêm not thì nghĩa là gì? Đừng quên ý \"too many\".\nTự kiểm tra: Câu dịch con chọn phải có đủ hai ý: \"không nên\" và \"quá nhiều\". Câu \"Con phải ăn kẹo.\" thiếu cả hai – loại.\nTừ vựng: mean (v) = có nghĩa là; eat (v) = ăn; sweets (n) = kẹo."

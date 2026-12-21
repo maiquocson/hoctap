@@ -58,7 +58,7 @@
      "options": [
       "Để tay trắng hơn tay bạn",
       "Để không phải đi học",
-      "Để bảo vệ sức khoẻ, luôn khoẻ mạnh",
+      "Để cơ thể luôn khoẻ mạnh",
       "Để được mua đồ chơi mới"
      ],
      "answer": 2,
@@ -129,13 +129,13 @@
      "id": "t1-q7",
      "q": "Khi rửa tay, con cần chà ở đâu cho sạch?",
      "options": [
-      "Lòng bàn tay, kẽ ngón tay và từng ngón tay",
-      "Chỉ cần chà lòng bàn tay là đủ",
-      "Chỉ cần chà mu bàn tay là đủ",
-      "Chỉ cần chà các đầu ngón tay"
+      "Lòng bàn tay và cả kẽ ngón tay",
+      "Lòng bàn tay, bỏ qua kẽ ngón tay",
+      "Mu bàn tay, bỏ qua lòng bàn tay",
+      "Đầu ngón tay, bỏ qua lòng bàn tay"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Những chỗ trên bàn tay cần chà khi rửa.\nCách nghĩ: vi trùng hay nấp ở những chỗ nhỏ, khuất. Chỉ chà một chỗ thì tay đã sạch hết chưa?\nTự kiểm tra: đáp án có chữ \"chỉ\" nghĩa là bỏ sót nhiều chỗ."
+     "hint": "Đề hỏi gì? Những chỗ trên bàn tay cần chà khi rửa.\nCách nghĩ: vi trùng hay nấp ở những chỗ nhỏ, khuất. Chỉ chà một chỗ thì tay đã sạch hết chưa?\nTự kiểm tra: chà xong, con xem lại bàn tay còn chỗ nào chưa được chà không."
     },
     {
      "id": "t1-q8",
@@ -177,10 +177,10 @@
      "id": "t1-q11",
      "q": "Dùng tay ngoáy mũi là việc làm như thế nào?",
      "options": [
-      "Nên làm hằng ngày",
-      "Không nên làm, vì tay bẩn và dễ gây hại",
-      "Nên làm trước khi ăn",
-      "Không sao nếu không ai nhìn thấy"
+      "Nên làm, vì mũi sẽ sạch",
+      "Không nên, vì tay bẩn",
+      "Nên làm trước khi ăn cơm",
+      "Không sao nếu không ai thấy"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Ngoáy mũi bằng tay là đúng hay sai.\nCách nghĩ: trong sách, bạn ngoáy mũi được xếp vào nhóm nên học theo hay không nên làm theo?\nTự kiểm tra: việc xấu thì dù không ai nhìn thấy vẫn là việc xấu."
@@ -189,9 +189,9 @@
      "id": "t1-q12",
      "q": "Vì sao cần cắt móng tay gọn gàng?",
      "options": [
-      "Vì móng tay dài dễ giữ đất bẩn, vi trùng",
-      "Vì móng tay ngắn để cào bạn",
-      "Vì cắt móng cho tay to hơn",
+      "Vì móng dài dễ giữ đất bẩn",
+      "Vì móng ngắn dễ cào bạn hơn",
+      "Vì cắt móng thì tay to hơn",
       "Vì móng dài thì viết đẹp hơn"
      ],
      "answer": 0,
@@ -323,9 +323,9 @@
      "q": "Việc nào giúp giữ sạch đôi tay?",
      "options": [
       "Cắn móng tay khi buồn chán",
-      "Không mút tay, không cắn móng tay",
-      "Mút ngón tay khi ngủ",
-      "Bốc đất cát rồi ăn bánh"
+      "Không đưa tay vào miệng",
+      "Mút ngón tay khi đi ngủ",
+      "Bốc đất cát rồi cầm bánh ăn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Thói quen tốt cho đôi tay.\nCách nghĩ: đưa tay vào miệng thì vi trùng ở tay đi đâu?\nTự kiểm tra: thói quen tốt là thói quen giúp tay và miệng không bị bẩn."
@@ -407,9 +407,9 @@
      "q": "Giờ ra chơi, tay con dính bẩn. Con nên làm gì?",
      "options": [
       "Chùi tay lên bàn học",
-      "Lau tay vào áo bạn",
+      "Lau tay vào áo của bạn",
       "Để nguyên rồi cầm bánh ăn",
-      "Ra chỗ rửa tay, rửa bằng xà phòng"
+      "Rửa tay bằng xà phòng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách xử lí khi tay bẩn ở trường.\nCách nghĩ: chùi tay lên bàn, lên áo bạn thì vết bẩn đi đâu? Có hết không?\nTự kiểm tra: việc đúng làm tay sạch mà không làm bẩn đồ vật hay người khác."
@@ -466,8 +466,8 @@
      "options": [
       "Ăn được nhiều kẹo hơn",
       "Không cần đi ngủ sớm",
-      "Hơi thở thơm tho, nụ cười xinh",
-      "Nói to hơn"
+      "Hơi thở thơm tho",
+      "Nói to hơn các bạn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lợi ích của răng miệng sạch.\nCách nghĩ: răng sạch thì khi con cười, khi con nói chuyện, mọi người thấy thế nào?\nTự kiểm tra: lợi ích đúng phải là điều tốt cho răng miệng của con."
@@ -513,10 +513,10 @@
      "id": "t2-q5",
      "q": "Bạn Tí bị sún răng. Con khuyên bạn Tí điều gì?",
      "options": [
-      "Ăn thêm nhiều kẹo",
-      "Đánh răng mỗi ngày, ít ăn đồ ngọt",
+      "Ăn kẹo, uống nước ngọt",
+      "Đánh răng đều, ít ăn kẹo",
       "Không cần đánh răng nữa",
-      "Ngủ thật nhiều"
+      "Ngủ nhiều cho răng mọc lại"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lời khuyên giúp bạn Tí không bị sâu răng nữa.\nCách nghĩ: răng bị sâu là do thức ăn, đồ ngọt bám vào răng. Muốn răng hết bẩn thì cần làm gì?\nTự kiểm tra: lời khuyên tốt làm răng khoẻ hơn, không làm răng sâu thêm."
@@ -525,10 +525,10 @@
      "id": "t2-q6",
      "q": "Bước ĐẦU TIÊN khi đánh răng là gì?",
      "options": [
-      "Súc miệng bằng nước sạch",
+      "Súc miệng, nhổ hết bọt",
       "Cất bàn chải đúng nơi",
       "Chải mặt nhai của răng",
-      "Chuẩn bị bàn chải và kem đánh răng"
+      "Lấy bàn chải, kem ra"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Bước số 1 của đánh răng.\nCách nghĩ: muốn đánh răng, con cần có những đồ dùng gì trong tay trước đã?\nTự kiểm tra: cất bàn chải là việc làm khi đã đánh răng xong."
@@ -537,10 +537,10 @@
      "id": "t2-q7",
      "q": "Bước CUỐI CÙNG khi đánh răng là gì?",
      "options": [
-      "Rửa sạch bàn chải, cất đúng nơi quy định",
+      "Rửa sạch và cất bàn chải",
       "Lấy kem đánh răng ra bàn chải",
-      "Lấy nước vào cốc",
-      "Chuẩn bị bàn chải"
+      "Lấy nước sạch vào cốc",
+      "Chuẩn bị bàn chải và kem"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Bước số 6, kết thúc việc đánh răng.\nCách nghĩ: đánh răng xong, bàn chải còn dính kem và bọt. Con làm gì với bàn chải?\nTự kiểm tra: lấy kem, lấy nước là những việc làm lúc bắt đầu."
@@ -549,13 +549,13 @@
      "id": "t2-q8",
      "q": "Khi chải răng, con cần chải những mặt nào của răng?",
      "options": [
-      "Chỉ mặt ngoài cho trắng",
-      "Chỉ răng cửa phía trước",
-      "Mặt trong, mặt ngoài và mặt nhai",
-      "Chỉ mặt nhai"
+      "Mặt ngoài cho trắng là đủ",
+      "Mấy răng cửa phía trước là đủ",
+      "Mặt trong, mặt ngoài, mặt nhai",
+      "Mặt nhai và mặt ngoài là đủ"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Những chỗ trên răng cần chải sạch.\nCách nghĩ: thức ăn bám ở mặt răng phía lưỡi, phía môi và cả chỗ nhai. Chải một mặt thì sạch hết chưa?\nTự kiểm tra: đáp án có chữ \"chỉ\" là bỏ sót."
+     "hint": "Đề hỏi gì? Những chỗ trên răng cần chải sạch.\nCách nghĩ: thức ăn bám ở phía lưỡi, phía môi và cả chỗ nhai. Chải một chỗ thì sạch hết chưa?\nTự kiểm tra: soi gương xem trên răng còn chỗ nào con chưa chải tới không."
     },
     {
      "id": "t2-q9",
@@ -573,10 +573,10 @@
      "id": "t2-q10",
      "q": "Chải răng đúng cách giúp con có gì?",
      "options": [
-      "Mái tóc mượt",
-      "Đôi tay sạch",
+      "Mái tóc mượt mà",
+      "Đôi tay sạch sẽ",
       "Hàm răng chắc khoẻ",
-      "Quần áo thơm"
+      "Quần áo thơm tho"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lợi ích của việc chải răng đúng cách.\nCách nghĩ: con chải cho bộ phận nào? Bộ phận đó sẽ thế nào nếu chải đúng?\nTự kiểm tra: tóc, tay, quần áo là nội dung của các bài khác."
@@ -609,10 +609,10 @@
      "id": "t2-q13",
      "q": "Mỗi ngày nên đánh răng vào lúc nào?",
      "options": [
-      "Chỉ khi răng bị đau hoặc bị sâu",
-      "Một lần vào buổi trưa sau khi ăn cơm",
-      "Buổi sáng sau khi ngủ dậy và buổi tối trước khi đi ngủ",
-      "Chỉ buổi sáng, buổi tối không cần đánh"
+      "Khi nào răng bị đau hoặc bị sâu",
+      "Buổi trưa, còn sáng, tối thì thôi",
+      "Buổi sáng và trước khi đi ngủ",
+      "Buổi sáng, còn buổi tối thì thôi"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Thời điểm đánh răng trong ngày.\nCách nghĩ: đánh răng phải làm hằng ngày. Lúc nào trong ngày con vừa thức dậy, lúc nào con chuẩn bị đi ngủ?\nTự kiểm tra: đợi răng đau mới đánh là quá muộn."
@@ -646,9 +646,9 @@
      "q": "Đánh răng xong, bàn chải cần được làm gì?",
      "options": [
       "Vứt lung tung trên bàn",
-      "Rửa sạch và cất đúng nơi quy định",
-      "Để luôn vào cốc còn kem bẩn",
-      "Cho em bé cầm chơi"
+      "Rửa sạch, cất đúng nơi",
+      "Để bẩn, cắm luôn vào cốc",
+      "Đưa cho em bé cầm chơi"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách giữ bàn chải sau khi dùng.\nCách nghĩ: lần sau con dùng lại bàn chải này. Bàn chải bẩn thì răng có sạch không?\nTự kiểm tra: việc đúng giữ cho bàn chải sạch cho lần sau."
@@ -669,9 +669,9 @@
      "id": "t2-q18",
      "q": "Ăn cơm xong, con nên làm gì để giữ sạch răng miệng?",
      "options": [
-      "Ăn thêm kẹo",
-      "Đi ngủ ngay",
-      "Dùng tay cạy răng",
+      "Ăn thêm vài cái kẹo ngọt",
+      "Lên giường đi ngủ ngay",
+      "Dùng tay cạy thức ăn ở răng",
       "Súc miệng bằng nước sạch"
      ],
      "answer": 3,
@@ -705,10 +705,10 @@
      "id": "t2-q21",
      "q": "Khi đánh răng, con lấy kem như thế nào?",
      "options": [
-      "Bóp hết cả tuýp kem",
-      "Không cần lấy kem",
-      "Lấy kem bôi lên tay",
-      "Lấy vừa đủ một ít lên bàn chải"
+      "Bóp hết cả tuýp kem ra",
+      "Lấy nước thôi, bỏ qua kem",
+      "Lấy kem bôi lên bàn tay",
+      "Lấy vừa đủ lên bàn chải"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách lấy kem đánh răng.\nCách nghĩ: kem nhiều quá có làm răng sạch hơn không hay chỉ lãng phí? Kem cần ở đâu để chải răng?\nTự kiểm tra: kem phải nằm trên bàn chải."
@@ -730,9 +730,9 @@
      "q": "Em trai con không chịu đánh răng buổi tối. Con nên làm gì?",
      "options": [
       "Mặc kệ vì em còn nhỏ",
-      "Nhẹ nhàng nhắc em và cùng em đánh răng",
+      "Rủ em cùng đánh răng",
       "Trêu em là \"răng sâu\"",
-      "Cho em ăn kẹo để em ngủ ngon"
+      "Cho em ăn kẹo để em ngủ"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách giúp em có thói quen tốt.\nCách nghĩ: con muốn em có răng khoẻ. Làm gì để em vui vẻ đánh răng mà không buồn?\nTự kiểm tra: trêu chọc làm em buồn; cho ăn kẹo làm răng sâu thêm."
@@ -741,10 +741,10 @@
      "id": "t2-q24",
      "q": "Vì sao bạn Tí trong bài hát bị sún răng?",
      "options": [
-      "Vì không giữ vệ sinh răng miệng",
-      "Vì đánh răng quá nhiều",
-      "Vì súc miệng sau khi ăn",
-      "Vì ăn nhiều rau"
+      "Vì không giữ sạch răng miệng",
+      "Vì đánh răng sáng và tối",
+      "Vì súc miệng sau khi ăn cơm",
+      "Vì ăn nhiều rau xanh"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nguyên nhân làm răng bị sâu, bị sún.\nCách nghĩ: nhớ câu hỏi trong sách: \"Em khuyên bạn Tí điều gì để không bị sâu răng?\". Lời khuyên đó cho thấy bạn Tí đã thiếu việc gì?\nTự kiểm tra: đánh răng, súc miệng, ăn rau đều tốt cho răng."
@@ -765,10 +765,10 @@
      "id": "t2-q26",
      "q": "Có nên dùng răng để cắn vật cứng như nắp chai?",
      "options": [
-      "Không nên, vì răng dễ bị mẻ, gãy",
-      "Nên, để răng cứng hơn",
-      "Nên, cho nhanh",
-      "Không sao cả"
+      "Không nên, vì răng dễ bị mẻ",
+      "Nên, vì răng sẽ cứng hơn",
+      "Nên, vì mở nắp nhanh hơn",
+      "Không sao, vì răng rất cứng"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Dùng răng cắn vật cứng là đúng hay sai.\nCách nghĩ: răng của con còn nhỏ. Nắp chai cứng bằng kim loại thì cái nào dễ hỏng?\nTự kiểm tra: giữ răng là bảo vệ răng, không dùng răng như dụng cụ."
@@ -789,8 +789,8 @@
      "id": "t2-q28",
      "q": "Lúc con bị đau răng, con nên làm gì?",
      "options": [
-      "Giấu không nói với ai",
-      "Nói với bố mẹ để đưa đi khám răng",
+      "Giấu đi, không nói với ai",
+      "Nói với bố mẹ đưa đi khám",
       "Ăn thêm kẹo cho đỡ đau",
       "Lấy que nhọn chọc vào răng"
      ],
@@ -813,10 +813,10 @@
      "id": "t2-q30",
      "q": "Sáng nay Bin dậy muộn, định bỏ qua đánh răng để đi học cho kịp. Bin nên làm gì?",
      "options": [
-      "Bỏ đánh răng, chiều về đánh bù",
+      "Bỏ qua, chiều về đánh bù",
       "Ngậm kẹo cho thơm miệng",
-      "Chỉ rửa mặt là đủ",
-      "Vẫn đánh răng nhanh nhưng sạch rồi đi học"
+      "Rửa mặt thôi rồi đi học",
+      "Đánh răng sạch rồi đi học"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc đúng khi vội mà chưa đánh răng.\nCách nghĩ: đánh răng buổi sáng có bỏ được không? Kẹo có thay được bàn chải không?\nTự kiểm tra: lần sau Bin nên dậy sớm hơn để không vội."
@@ -879,10 +879,10 @@
      "id": "t3-q1",
      "q": "Vì sao con cần tắm, gội hằng ngày?",
      "options": [
-      "Để được nghịch nước thật lâu",
+      "Để nghịch nước, chơi bọt",
       "Để không phải đánh răng",
-      "Để cơ thể sạch sẽ, thơm tho, khoẻ mạnh",
-      "Để tóc mọc dài nhanh"
+      "Để cơ thể sạch, khoẻ",
+      "Để tóc mọc dài thật nhanh"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lợi ích của việc tắm, gội.\nCách nghĩ: sau một ngày chơi, người con có mồ hôi, bụi bẩn. Tắm gội xong con thấy người thế nào?\nTự kiểm tra: tắm gội không thay được đánh răng."
@@ -891,10 +891,10 @@
      "id": "t3-q2",
      "q": "Tắm, gội sạch sẽ giúp con cảm thấy thế nào?",
      "options": [
-      "Tự tin, vui vẻ, thoải mái",
-      "Buồn bã, mệt mỏi",
-      "Ngứa ngáy, khó chịu",
-      "Sợ hãi"
+      "Tự tin và thoải mái",
+      "Buồn bã và mệt mỏi",
+      "Ngứa ngáy và khó chịu",
+      "Sợ hãi và lo lắng"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cảm giác của con sau khi tắm gội sạch.\nCách nghĩ: người sạch, thơm thì con có ngại khi chơi với bạn không?\nTự kiểm tra: ngứa ngáy, khó chịu là khi người bẩn."
@@ -929,9 +929,9 @@
      "q": "Cho dầu gội lên tóc xong, con làm gì?",
      "options": [
       "Lau khô tóc ngay bằng khăn",
-      "Xoa, gãi đầu với dầu gội cho thật sạch",
+      "Xoa, gãi đầu cho thật sạch",
       "Xả nước luôn, không cần xoa",
-      "Buộc tóc lại cho gọn rồi để đó"
+      "Buộc tóc lại rồi để đó"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Bước số 3 của gội đầu.\nCách nghĩ: dầu gội chỉ nằm trên tóc thì đã làm sạch da đầu chưa? Bàn tay con cần làm gì?\nTự kiểm tra: lau khô ngay thì dầu gội vẫn còn trên tóc."
@@ -952,10 +952,10 @@
      "id": "t3-q7",
      "q": "Khi tắm, sau khi làm ướt người và xoa xà phòng, con làm gì?",
      "options": [
-      "Kì cọ bằng tay hoặc bông tắm",
-      "Mặc quần áo ngay",
-      "Lau khô người ngay",
-      "Ra ngoài chơi"
+      "Kì cọ khắp người cho sạch",
+      "Mặc quần áo vào ngay",
+      "Lau khô người bằng khăn",
+      "Chạy ra ngoài sân chơi"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Bước tiếp theo khi tắm.\nCách nghĩ: xà phòng đã có trên người. Muốn bụi bẩn bong ra, con cần làm gì trên da?\nTự kiểm tra: lau khô hay mặc áo khi còn xà phòng là chưa đúng."
@@ -988,10 +988,10 @@
      "id": "t3-q10",
      "q": "Lời nhắn của sách trong bài \"Em tắm, gội sạch sẽ\" là gì?",
      "options": [
-      "Chỉ cần tắm gội khi trời nóng nực",
+      "Tắm gội khi trời nóng là đủ",
       "Tắm một tuần một lần là đủ",
-      "Hãy tắm gội thường xuyên để cơ thể luôn sạch sẽ",
-      "Trẻ nhỏ không cần gội đầu thường xuyên"
+      "Hãy tắm gội thường xuyên",
+      "Trẻ nhỏ không cần gội đầu"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lời khuyên chính của bài 3.\nCách nghĩ: tắm gội cần làm thường xuyên hay lâu lâu mới làm?\nTự kiểm tra: lời khuyên đúng giúp cơ thể sạch mỗi ngày."
@@ -1012,10 +1012,10 @@
      "id": "t3-q12",
      "q": "Nếu lâu ngày không gội đầu, có thể xảy ra điều gì?",
      "options": [
-      "Tóc bết, ngứa đầu, dễ có chấy",
+      "Tóc bết, ngứa da đầu",
       "Tóc mượt và thơm hơn",
-      "Tóc dài nhanh hơn",
-      "Không có gì xảy ra"
+      "Tóc dài ra nhanh hơn",
+      "Tóc vẫn sạch như mới gội"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tác hại của việc không gội đầu.\nCách nghĩ: mồ hôi và bụi bám trên tóc nhiều ngày thì da đầu có dễ chịu không?\nTự kiểm tra: đáp án đúng phải là điều có hại."
@@ -1037,10 +1037,10 @@
      "id": "t3-q14",
      "q": "Trang phục gọn gàng, sạch sẽ giúp con thế nào?",
      "options": [
-      "Tự tin, thoải mái và đẹp hơn trong mắt mọi người",
+      "Tự tin và thoải mái hơn",
       "Được cô cho nghỉ học thêm",
-      "Không phải tắm, không phải gội đầu",
-      "Chạy nhanh hơn, cao lớn hơn các bạn"
+      "Không phải tắm, gội đầu",
+      "Chạy nhanh hơn các bạn"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lợi ích của quần áo gọn gàng, sạch sẽ.\nCách nghĩ: khi con mặc quần áo sạch, phẳng phiu đến lớp, con thấy thế nào? Các bạn nhìn con thế nào?\nTự kiểm tra: quần áo sạch không thay được việc tắm."
@@ -1062,7 +1062,7 @@
      "q": "Việc nào giúp trang phục gọn gàng?",
      "options": [
       "Để cổ áo dựng lộn xộn",
-      "Vuốt thẳng áo, bẻ cổ áo cho gọn",
+      "Bẻ cổ áo cho ngay ngắn",
       "Cài cúc trên vào khuy dưới",
       "Để quai dép tuột ra"
      ],
@@ -1088,7 +1088,7 @@
       "Mặc mãi một bộ không thay",
       "Vứt quần áo khắp nhà",
       "Cất quần áo ướt vào tủ",
-      "Giặt sạch, phơi khô, cất đúng nơi"
+      "Giặt sạch rồi phơi khô"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách giữ quần áo sạch.\nCách nghĩ: quần áo bẩn cần làm gì cho sạch? Quần áo ướt cần làm gì cho khô? Rồi để ở đâu?\nTự kiểm tra: quần áo ướt cất vào tủ sẽ bị hôi, mốc."
@@ -1097,10 +1097,10 @@
      "id": "t3-q19",
      "q": "Bạn nào biết giữ trang phục gọn gàng?",
      "options": [
-      "Bạn bỏ áo vào trong quần, cài quai dép chắc chắn",
+      "Bạn bỏ áo gọn vào trong quần",
       "Bạn để áo xộc xệch, dép kéo lê",
-      "Bạn lấy vạt áo để lau bàn ghế",
-      "Bạn cởi áo khoác vứt xuống sân để chơi"
+      "Bạn lấy vạt áo lau bàn ghế",
+      "Bạn vứt áo khoác xuống sân"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Chọn bạn có trang phục gọn gàng.\nCách nghĩ: nhớ các việc sách dạy để kiểm tra trang phục.\nTự kiểm tra: vứt áo, lau bàn bằng áo làm áo bẩn."
@@ -1121,10 +1121,10 @@
      "id": "t3-q21",
      "q": "Theo sách, khi chơi đùa con KHÔNG nên làm gì với áo?",
      "options": [
-      "Mặc áo gọn gàng",
-      "Bỏ áo vào trong quần",
-      "Giữ áo sạch sẽ",
-      "Cởi áo ra vứt dưới sân trường"
+      "Mặc áo cho gọn gàng",
+      "Bỏ áo gọn vào trong quần",
+      "Giữ cho áo luôn sạch sẽ",
+      "Vứt áo xuống sân trường"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc sai với quần áo khi chơi.\nCách nghĩ: việc nào làm áo bẩn, có thể bị mất?\nTự kiểm tra: ba việc còn lại đều giữ áo gọn, sạch."
@@ -1145,10 +1145,10 @@
      "id": "t3-q23",
      "q": "Mẹ đan tặng con chiếc áo len. Con giữ gìn áo thế nào?",
      "options": [
-      "Mặc áo đi chơi lăn lê trên đất",
-      "Mặc cẩn thận, không làm bẩn, không làm rách",
+      "Mặc áo rồi lăn lê trên đất",
+      "Mặc cẩn thận cho khỏi bẩn",
       "Dùng vạt áo để lau tay bẩn",
-      "Kéo sợi len ra để chơi với mèo"
+      "Kéo sợi len ra chơi với mèo"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách giữ gìn chiếc áo quý.\nCách nghĩ: nhớ bài hát \"Chiếc áo mùa đông\": áo do mẹ đan rất công phu. Con làm gì để áo luôn đẹp?\nTự kiểm tra: việc đúng thể hiện con quý công sức của mẹ."
@@ -1157,10 +1157,10 @@
      "id": "t3-q24",
      "q": "Đi học về, con để quần áo, khăn quàng thế nào?",
      "options": [
-      "Treo hoặc gấp gọn, để đúng chỗ",
+      "Treo gọn vào đúng chỗ",
       "Vứt lên ghế, lên giường",
       "Để dưới sàn nhà",
-      "Nhét vào cặp sách"
+      "Nhét chung vào cặp sách"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách để quần áo sau khi đi học về.\nCách nghĩ: lần sau mặc, con muốn quần áo phẳng phiu, dễ tìm hay nhàu nát, khó tìm?\nTự kiểm tra: vứt bừa bãi làm quần áo nhăn, bẩn."
@@ -1205,10 +1205,10 @@
      "id": "t3-q28",
      "q": "Bạn Lan đến lớp áo nhàu, cổ áo lệch. Con nói gì với Lan?",
      "options": [
-      "\"Áo bạn nhàu quá, xấu quá!\"",
-      "\"Lan ơi, bạn chỉnh lại cổ áo cho gọn nhé!\"",
-      "Chỉ cho cả lớp xem rồi cười Lan",
-      "Không nói gì, vì đó là việc của Lan"
+      "\"Áo bạn vừa nhàu vừa xấu quá!\"",
+      "\"Bạn sửa lại cổ áo cho gọn nhé!\"",
+      "\"Cả lớp ra xem áo của Lan này!\"",
+      "\"Kệ bạn, áo của bạn mà!\""
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách nhắc bạn sửa trang phục.\nCách nghĩ: lời nói tốt vừa giúp bạn sửa, vừa không làm bạn xấu hổ.\nTự kiểm tra: chê cười làm bạn buồn."
@@ -1229,10 +1229,10 @@
      "id": "t3-q30",
      "q": "Câu nào đúng về tắm gội và trang phục?",
      "options": [
-      "Quần áo đẹp thì không cần tắm",
-      "Tắm rồi thì không cần thay quần áo",
-      "Chỉ người lớn mới cần giữ cơ thể và quần áo sạch",
-      "Người sạch sẽ và mặc quần áo sạch sẽ thì khoẻ mạnh, tự tin"
+      "Mặc áo đẹp thì không cần tắm",
+      "Tắm sạch, mặc áo bẩn cũng được",
+      "Trẻ em không cần tắm hằng ngày",
+      "Tắm sạch, mặc áo sạch thì khoẻ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý đúng của cả hai bài 3 và 4.\nCách nghĩ: cơ thể sạch và quần áo sạch có cần đi cùng nhau không?\nTự kiểm tra: trẻ em cũng cần giữ vệ sinh như người lớn."
@@ -1320,10 +1320,10 @@
      "id": "t4-q3",
      "q": "Trong tranh, gia đình bạn nhỏ gồm những ai?",
      "options": [
-      "Chỉ có bố, mẹ và bạn trai",
-      "Chỉ có ông, bà và bé gái",
+      "Bố mẹ và một mình bạn trai",
+      "Ông bà và một mình bé gái",
       "Cô giáo, bố mẹ và các bạn",
-      "Ông, bà, bố, mẹ, bé gái và bạn trai"
+      "Ông bà, bố mẹ và hai bạn nhỏ"
      ],
      "answer": 3,
      "recall": true,
@@ -1357,10 +1357,10 @@
      "id": "t4-q6",
      "q": "Trong câu chuyện, vì sao Thỏ con bị lạc?",
      "options": [
-      "Vì mẹ bỏ Thỏ con ở lại một mình",
-      "Vì Thỏ con đi học về muộn",
-      "Vì Thỏ con đi tìm bạn ở bìa rừng",
-      "Vì mải chạy đến vườn cà rốt, không nghe mẹ gọi"
+      "Vì bị mẹ bỏ lại một mình",
+      "Vì đi học về muộn, trời tối",
+      "Vì đi tìm bạn ở bìa rừng",
+      "Vì mải chạy đến vườn cà rốt"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do Thỏ con lạc mẹ.\nCách nghĩ: nhớ tranh 1 của câu chuyện: Thỏ con chạy đi đâu? Lúc đó mẹ đang làm gì?\nTự kiểm tra: mẹ Thỏ không hề bỏ con."
@@ -1369,10 +1369,10 @@
      "id": "t4-q7",
      "q": "Khi bị lạc, Thỏ con gặp chuyện gì?",
      "options": [
-      "Bị chó đuổi, sợ hãi, khóc vì đói",
+      "Bị chó đuổi, sợ quá",
       "Được ăn no, chơi vui",
-      "Gặp bạn và đi chơi tiếp",
-      "Được mọi người khen"
+      "Gặp bạn rồi đi chơi tiếp",
+      "Được mọi người khen ngoan"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Điều xảy ra với Thỏ con khi xa mẹ.\nCách nghĩ: nhớ tranh 2 và tranh 3: con vật nào đuổi Thỏ? Thỏ nấp ở đâu, cảm thấy thế nào?\nTự kiểm tra: xa gia đình thì Thỏ không thể vui vẻ, no đủ."
@@ -1382,8 +1382,8 @@
      "q": "Cuối câu chuyện, Thỏ con thế nào?",
      "options": [
       "Ở lại vườn cà rốt một mình",
-      "Bị chó bắt mất",
-      "Tìm thấy mẹ, được mẹ ôm vào lòng",
+      "Bị chó bắt đi mất",
+      "Được mẹ ôm vào lòng",
       "Đi lạc mãi không về"
      ],
      "answer": 2,
@@ -1393,10 +1393,10 @@
      "id": "t4-q9",
      "q": "Câu chuyện \"Thỏ con bị lạc\" giúp con hiểu điều gì?",
      "options": [
-      "Đi chơi một mình rất vui, không cần ai",
-      "Mải chơi thì không cần nghe mẹ gọi",
-      "Tìm được nhiều cà rốt là giỏi nhất",
-      "Gia đình rất quan trọng, cần có người thân chăm sóc"
+      "Đi chơi một mình là vui nhất",
+      "Mải chơi thì khỏi nghe mẹ gọi",
+      "Tìm được nhiều cà rốt là giỏi",
+      "Con cần có gia đình chăm sóc"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Bài học từ câu chuyện.\nCách nghĩ: khi xa mẹ Thỏ con đói, sợ; khi gặp mẹ Thỏ được ôm ấp. Vậy ai giúp Thỏ an toàn, vui vẻ?\nTự kiểm tra: bài học đúng phải nói về gia đình."
@@ -1465,10 +1465,10 @@
      "id": "t4-q15",
      "q": "Bạn nhỏ không chăm em, còn trêu em khóc. Việc làm đó thế nào?",
      "options": [
-      "Rất vui, nên làm",
-      "Không sao, em sẽ nín",
-      "Đúng, để em biết sợ",
-      "Không nên, vì làm em buồn"
+      "Rất vui, nên làm nhiều hơn",
+      "Không sao, vì em sẽ tự nín",
+      "Đúng, để em biết sợ anh chị",
+      "Không nên, vì em sẽ buồn"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nhận xét việc trêu em.\nCách nghĩ: em nhỏ cần được anh chị thương yêu. Trêu em khóc thì em và bố mẹ thấy thế nào?\nTự kiểm tra: việc làm yêu thương phải làm người thân vui."
@@ -1513,9 +1513,9 @@
      "id": "t4-q19",
      "q": "Bố mẹ tổ chức sinh nhật cho con. Con nên làm gì?",
      "options": [
-      "Nói lời cảm ơn và thể hiện niềm vui",
+      "Nói lời cảm ơn bố mẹ",
       "Chê bánh sinh nhật không đẹp",
-      "Đòi bố mẹ mua thêm quà to hơn",
+      "Đòi bố mẹ mua quà to hơn",
       "Ăn bánh xong rồi đi chơi luôn"
      ],
      "answer": 0,
@@ -1563,10 +1563,10 @@
      "id": "t4-q23",
      "q": "Việc nào là chăm học, chăm làm?",
      "options": [
-      "Bỏ học để xem ti-vi",
-      "Học bài xong thì phụ mẹ dọn nhà",
+      "Bỏ học bài để xem ti-vi",
+      "Học xong thì giúp mẹ dọn nhà",
       "Đợi mẹ nhắc mãi mới học",
-      "Bày đồ chơi khắp nhà"
+      "Chơi xong bày đồ khắp nhà"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Việc làm của bạn chăm học, chăm làm.\nCách nghĩ: chăm học là tự giác học bài; chăm làm là giúp việc nhà vừa sức. Việc nào có cả hai?\nTự kiểm tra: phải đợi nhắc mãi là chưa tự giác."
@@ -1599,10 +1599,10 @@
      "id": "t4-q26",
      "q": "Cả nhà đang dọn dẹp, trang trí nhà cửa đón Tết. Con nên làm gì?",
      "options": [
-      "Cùng làm những việc vừa sức",
-      "Ngồi xem ti-vi",
-      "Bày đồ chơi ra nhà",
-      "Ra ngoài chơi đến tối"
+      "Làm giúp những việc vừa sức",
+      "Ngồi xem ti-vi một mình",
+      "Bày đồ chơi ra khắp nhà",
+      "Ra ngoài chơi đến tối mới về"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Việc con làm khi cả nhà cùng dọn dẹp.\nCách nghĩ: nhớ tranh trong sách: cả nhà cùng quét dọn, trang trí. Con là một thành viên, con có tham gia không?\nTự kiểm tra: bày đồ chơi làm nhà bừa bộn thêm."
@@ -1611,10 +1611,10 @@
      "id": "t4-q27",
      "q": "Vì sao con cần yêu thương các thành viên trong gia đình?",
      "options": [
-      "Vì sợ bị bố mẹ phạt",
-      "Vì muốn được bố mẹ thưởng quà",
+      "Vì con sợ bị bố mẹ phạt",
+      "Vì con muốn được thưởng quà",
       "Vì các bạn trong lớp bảo thế",
-      "Vì gia đình là nơi luôn yêu thương, chăm sóc con"
+      "Vì gia đình luôn chăm sóc con"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do con yêu thương gia đình.\nCách nghĩ: ai chăm sóc khi con ốm, nấu cơm cho con ăn, dạy con những điều hay?\nTự kiểm tra: yêu thương thật lòng không phải vì sợ phạt hay vì quà."
@@ -1635,10 +1635,10 @@
      "id": "t4-q29",
      "q": "Bạn Bình hay quát em và không vâng lời bố mẹ. Con khuyên Bình thế nào?",
      "options": [
-      "\"Bạn cứ làm thế, em bé không biết đâu\"",
-      "\"Bình ơi, bạn nên thương em và vâng lời bố mẹ\"",
-      "\"Bạn quát to hơn nữa thì em mới sợ\"",
-      "Không nói gì vì đó là chuyện nhà Bình"
+      "\"Cứ quát đi, em không biết đâu\"",
+      "\"Bạn nên thương em nhé!\"",
+      "\"Quát to hơn thì em mới sợ\"",
+      "\"Bạn đừng nghe lời bố mẹ nữa\""
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lời khuyên cho bạn chưa yêu thương gia đình.\nCách nghĩ: lời khuyên tốt giúp bạn sửa việc làm chưa đúng. Bình cần đổi cách cư xử với em và bố mẹ thế nào?\nTự kiểm tra: đọc lại lời khuyên, nó có giúp gia đình Bình vui hơn không?"
@@ -1648,9 +1648,9 @@
      "q": "Phiếu \"Tuần thể hiện tình yêu thương gia đình\" có việc nào?",
      "options": [
       "Xem ti-vi thật nhiều",
-      "Đòi bố mẹ mua đồ chơi",
+      "Đòi mua thêm đồ chơi",
       "Đi chơi một mình",
-      "Quan tâm, chăm sóc người thân"
+      "Quan tâm người thân"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc con tự theo dõi trong phiếu ở nhà.\nCách nghĩ: phiếu gồm: ngoan, hiền; vâng lời người lớn; chăm học, chăm làm; và một việc với người thân. Việc đó là gì?\nTự kiểm tra: các việc trong phiếu đều là việc tốt."
@@ -1756,9 +1756,9 @@
      "q": "Vì sao con cần lễ phép, vâng lời ông bà, cha mẹ, anh chị?",
      "options": [
       "Để được ông bà cho tiền tiêu",
-      "Để thể hiện lòng kính yêu người thân",
+      "Để tỏ lòng kính yêu người thân",
       "Để được nghỉ học ở nhà chơi",
-      "Vì sợ bị bố mẹ mắng"
+      "Để anh chị làm bài tập hộ"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Ý nghĩa của lễ phép, vâng lời.\nCách nghĩ: con lễ phép vì con yêu quý, kính trọng ai?\nTự kiểm tra: lễ phép thật lòng không phải vì tiền hay vì sợ."
@@ -1767,10 +1767,10 @@
      "id": "t5-q6",
      "q": "Trời nóng, bố làm việc vất vả. Bạn gái trong tranh làm gì?",
      "options": [
-      "Bật quạt cho mình",
+      "Bật quạt cho riêng mình",
       "Đòi bố đưa đi chơi",
-      "Chạy ra ngoài chơi",
-      "Mang nước lễ phép mời bố"
+      "Chạy ra ngoài chơi với bạn",
+      "Lễ phép mời bố uống nước"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc làm của bạn gái trong tranh 1 phần Luyện tập.\nCách nghĩ: bố đang nóng và mệt. Con có thể mang gì cho bố?\nTự kiểm tra: việc đúng phải giúp bố, không phải đòi bố."
@@ -1793,8 +1793,8 @@
      "options": [
       "Đúng, vì ti-vi to mới hay",
       "Đúng, vì ông không xem ti-vi",
-      "Chưa đúng, vì bạn không vâng lời ông",
-      "Không sao cả"
+      "Chưa đúng, vì chưa vâng lời",
+      "Không sao, vì ông sẽ quên"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nhận xét việc bạn không nghe ông nhắc.\nCách nghĩ: ông nhắc là có lí do (ông mệt, ồn ào...). Không làm theo lời ông là chưa làm điều gì?\nTự kiểm tra: trong sách, tranh này được dán mặt mếu."
@@ -1828,8 +1828,8 @@
      "q": "Khi nhận đồ từ người lớn, con làm thế nào?",
      "options": [
       "Giật lấy bằng một tay",
-      "Nhận bằng hai tay và nói lời cảm ơn",
-      "Nhận rồi chạy đi",
+      "Nhận bằng hai tay, cảm ơn",
+      "Nhận một tay, chạy đi ngay",
       "Bảo người lớn để xuống bàn"
      ],
      "answer": 1,
@@ -1839,10 +1839,10 @@
      "id": "t5-q12",
      "q": "Câu thông điệp của Bài 6 là gì?",
      "options": [
-      "Bé ngoan lễ phép, vâng lời / Ông bà, cha mẹ rạng ngời niềm vui",
-      "Em yêu gia đình nhỏ / Có ông bà, mẹ cha",
-      "Quan tâm chăm sóc ông bà / Biết ơn, hiếu thảo",
-      "Tay thơm tay ngoan"
+      "Bé ngoan lễ phép, vâng lời",
+      "Em yêu gia đình nhỏ",
+      "Quan tâm chăm sóc ông bà",
+      "Tay xinh, răng trắng mỗi ngày"
      ],
      "answer": 0,
      "recall": true,
@@ -1877,9 +1877,9 @@
      "id": "t5-q15",
      "q": "Bà vui nhất khi nào?",
      "options": [
-      "Khi cháu làm ồn",
-      "Khi cháu đòi quà",
-      "Khi cháu cãi lời",
+      "Khi cháu nghịch, làm ồn",
+      "Khi cháu đòi mua quà",
+      "Khi cháu cãi lời người lớn",
       "Khi cháu ngoan, vâng lời"
      ],
      "answer": 3,
@@ -1913,9 +1913,9 @@
      "id": "t5-q18",
      "q": "Bạn nhỏ khoe với ông bà vở tập viết được cô khen. Việc đó thể hiện điều gì?",
      "options": [
-      "Khoe khoang, kiêu căng",
-      "Không quan tâm ông bà",
-      "Muốn ông bà viết hộ",
+      "Tỏ ra kiêu căng với ông bà",
+      "Không quan tâm đến ông bà",
+      "Muốn ông bà viết bài hộ",
       "Chia sẻ niềm vui với ông bà"
      ],
      "answer": 3,
@@ -1938,9 +1938,9 @@
      "q": "Việc nào KHÔNG nên làm?",
      "options": [
       "Bóp vai cho ông khi ông mỏi",
-      "Chải tóc cho bà thật nhẹ nhàng",
-      "Bà ốm mà hai chị em cãi nhau bên giường bà",
-      "Bưng đĩa hoa quả mời ông bà ăn"
+      "Chải tóc cho bà thật nhẹ",
+      "Cãi nhau bên giường bà ốm",
+      "Bưng hoa quả mời ông bà"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm việc làm thờ ơ với ông bà.\nCách nghĩ: khi bà ốm, bà cần yên tĩnh. Việc nào làm bà mệt thêm?\nTự kiểm tra: ba việc còn lại đều làm ông bà vui."
@@ -1951,8 +1951,8 @@
      "options": [
       "Cứ đi chơi, ông tự đi được",
       "Gọi bạn khác đến chơi cùng",
-      "Đứng xem ông leo",
-      "Hỏi han và dìu ông lên cầu thang"
+      "Đứng xem ông leo cầu thang",
+      "Dìu ông lên cầu thang"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lời khuyên trong phần Vận dụng Bài 7.\nDấu hiệu nhận biết: ông đau chân + cầu thang cao.\nCách nghĩ: ông leo một mình có dễ ngã không? Bạn trai có thể giúp gì trước khi đi chơi?\nTự kiểm tra: lời khuyên tốt giúp ông an toàn."
@@ -1963,8 +1963,8 @@
      "options": [
       "Chạy nhảy ầm ĩ trong phòng bà",
       "Nhờ bà làm đồ ăn cho mình",
-      "Hỏi thăm, rót nước mời bà, giữ yên lặng",
-      "Không vào thăm bà"
+      "Hỏi thăm, rót nước mời bà",
+      "Ở ngoài chơi, không vào thăm"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Việc vừa sức con làm khi bà ốm.\nCách nghĩ: người ốm cần nghỉ ngơi, cần uống nước, cần được hỏi han. Con làm được việc nào?\nTự kiểm tra: ồn ào hay nhờ bà làm việc làm bà mệt hơn."
@@ -1999,9 +1999,9 @@
      "q": "Ông bà đã có tuổi, sức khoẻ yếu. Vì sao con cần quan tâm ông bà?",
      "options": [
       "Vì ông bà hay cho quà, cho tiền",
-      "Vì bố mẹ bắt buộc phải làm thế",
-      "Vì ông bà yêu thương con và cần con cháu chăm sóc",
-      "Vì ở nhà không có việc gì khác để làm"
+      "Vì bố mẹ bắt con phải làm thế",
+      "Vì ông bà cần con cháu chăm sóc",
+      "Vì ở nhà con không có gì chơi"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do quan tâm, chăm sóc ông bà.\nCách nghĩ: ông bà đã nuôi bố mẹ con và yêu thương con. Giờ ông bà già yếu thì cần ai giúp đỡ?\nTự kiểm tra: quan tâm thật lòng không vì quà."
@@ -2010,10 +2010,10 @@
      "id": "t5-q26",
      "q": "Ông đang đọc báo, mắt mỏi. Con có thể làm gì?",
      "options": [
-      "Lấy kính cho ông hoặc đọc giúp ông",
-      "Lấy tờ báo đi để ông nghỉ",
-      "Bảo ông thôi đừng đọc nữa",
-      "Tắt đèn cho ông đỡ chói mắt"
+      "Lấy kính giúp ông",
+      "Giấu tờ báo của ông đi",
+      "Mở ti-vi thật to bên ông",
+      "Tắt đèn cho ông đỡ chói"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Việc nhỏ giúp ông khi ông mỏi mắt.\nCách nghĩ: ông cần gì để nhìn rõ hơn? Con biết đọc chữ, con có thể giúp gì?\nTự kiểm tra: tắt đèn làm ông càng khó nhìn."
@@ -2022,9 +2022,9 @@
      "id": "t5-q27",
      "q": "Bé Mai nói với bà: \"Cháu yêu bà nhất!\" và ôm bà. Việc đó thể hiện gì?",
      "options": [
-      "Mai muốn bà mua quà",
-      "Mai trêu bà",
-      "Mai không lễ phép",
+      "Mai muốn bà mua quà cho mình",
+      "Mai đang trêu bà cho vui",
+      "Mai chưa lễ phép với bà",
       "Mai nói lời yêu thương với bà"
      ],
      "answer": 3,
@@ -2059,9 +2059,9 @@
      "q": "Bạn Hùng hay cãi lại bố mẹ. Con khuyên Hùng điều gì?",
      "options": [
       "\"Bạn cãi to hơn nữa đi\"",
-      "\"Bạn đừng nói chuyện với bố mẹ nữa\"",
-      "Không khuyên gì",
-      "\"Hùng ơi, bạn nên lễ phép, vâng lời bố mẹ\""
+      "\"Bạn đừng nói gì với bố mẹ\"",
+      "\"Bạn cứ cãi, chẳng sao đâu\"",
+      "\"Bạn nên vâng lời bố mẹ\""
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lời khuyên cho bạn chưa vâng lời.\nCách nghĩ: lời khuyên tốt giúp Hùng sửa sai và làm bố mẹ vui.\nTự kiểm tra: lời khuyên không được xúi bạn làm điều xấu hơn."
@@ -2130,10 +2130,10 @@
      "id": "t6-q2",
      "q": "Theo bài hát \"Bàn tay mẹ\", bàn tay mẹ làm gì cho con?",
      "options": [
-      "Bế con, nấu cơm, quạt mát cho con ngủ",
-      "Chỉ làm việc ở cơ quan",
-      "Chỉ cầm roi để phạt con",
-      "Chỉ đi chợ mua quà cho con"
+      "Nấu cơm, quạt cho con ngủ",
+      "Làm việc cả ngày ở cơ quan",
+      "Cầm roi để phạt con",
+      "Đi chợ, mua đồ chơi cho con"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Những việc mẹ làm cho con.\nCách nghĩ: hằng ngày, ai nấu cơm, chăm con, ru con ngủ?\nTự kiểm tra: bài hát ca ngợi tình yêu thương của mẹ."
@@ -2142,10 +2142,10 @@
      "id": "t6-q3",
      "q": "Vì sao con cần quan tâm, chăm sóc cha mẹ?",
      "options": [
-      "Vì cha mẹ hay cho tiền mua quà",
-      "Vì sợ bị cha mẹ phạt",
+      "Vì cha mẹ cho tiền mua quà",
+      "Vì con sợ bị cha mẹ phạt",
       "Vì cô giáo bắt phải làm thế",
-      "Vì cha mẹ vất vả nuôi dạy và yêu thương con"
+      "Vì cha mẹ vất vả nuôi con"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do con quan tâm cha mẹ.\nCách nghĩ: ai làm việc vất vả để con có cơm ăn, áo mặc, được đi học?\nTự kiểm tra: quan tâm thật lòng không vì tiền hay vì sợ."
@@ -2167,9 +2167,9 @@
      "q": "Bạn nhỏ tặng hoa cho mẹ nhân ngày 8-3. Việc đó thể hiện điều gì?",
      "options": [
       "Bạn muốn mẹ mua quà",
-      "Bạn yêu thương, biết ơn mẹ",
-      "Bạn thích hái hoa",
-      "Bạn bắt chước bạn bè"
+      "Bạn yêu thương mẹ",
+      "Bạn thích hái hoa chơi",
+      "Bạn làm theo các bạn khác"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Ý nghĩa của việc tặng hoa mẹ.\nCách nghĩ: ngày 8-3 là ngày của mẹ, của bà, của cô. Tặng hoa là nói lên tình cảm gì?\nTự kiểm tra: món quà thể hiện tình yêu, không phải để đổi quà."
@@ -2202,10 +2202,10 @@
      "id": "t6-q8",
      "q": "Mẹ bị ốm. Việc làm nào đúng?",
      "options": [
-      "Xem ti-vi thật to, cười đùa cho mẹ vui",
+      "Mở ti-vi thật to cho vui",
       "Rủ bạn đến nhà chơi ầm ĩ",
-      "Lấy nước cho mẹ uống, giữ yên lặng cho mẹ nghỉ",
-      "Đòi mẹ nấu món ăn mình thích"
+      "Lấy nước cho mẹ uống",
+      "Đòi mẹ nấu món mình thích"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách chăm sóc khi mẹ ốm.\nCách nghĩ: người ốm cần gì để mau khoẻ? Nước uống, nghỉ ngơi yên tĩnh hay tiếng ồn?\nTự kiểm tra: trong sách, bạn xem ti-vi, cười đùa khi mẹ ốm bị dán mặt mếu."
@@ -2214,10 +2214,10 @@
      "id": "t6-q9",
      "q": "Mẹ ốm gọi, nhưng bạn vẫn thản nhiên xem ti-vi. Bạn đã thế nào?",
      "options": [
-      "Rất ngoan",
-      "Biết chăm sóc mẹ",
-      "Biết giữ trật tự",
-      "Thờ ơ, chưa quan tâm đến mẹ"
+      "Rất ngoan, biết nghe lời",
+      "Biết chăm sóc mẹ ốm",
+      "Biết giữ yên lặng cho mẹ",
+      "Chưa quan tâm đến mẹ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nhận xét về bạn không đáp lời mẹ ốm.\nCách nghĩ: mẹ cần giúp mà bạn không để ý. Từ nào chỉ thái độ không quan tâm?\nTự kiểm tra: việc này đáng chê, không đáng khen."
@@ -2226,10 +2226,10 @@
      "id": "t6-q10",
      "q": "Bố đi làm về, trời nóng, bố mệt. Con sẽ làm gì?",
      "options": [
-      "Đòi bố chơi cùng ngay",
+      "Đòi bố chơi cùng mình ngay",
       "Kể chuyện ồn ào bên tai bố",
-      "Lấy nước mời bố, bật quạt cho bố",
-      "Đòi bố mua kem"
+      "Lấy nước, bật quạt cho bố",
+      "Đòi mua kem, mua đồ chơi"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tình huống trong phần Vận dụng Bài 8.\nDấu hiệu nhận biết: bố nóng và mệt.\nCách nghĩ: con làm gì để bố mát và đỡ mệt?\nTự kiểm tra: đòi hỏi bố lúc này làm bố mệt thêm."
@@ -2238,10 +2238,10 @@
      "id": "t6-q11",
      "q": "Mẹ đi chợ về, tay xách nhiều đồ. Con làm gì?",
      "options": [
-      "Ngồi im xem hoạt hình",
-      "Ra đón mẹ, xách đỡ đồ giúp mẹ",
-      "Lục túi tìm quà",
-      "Chạy đi chơi"
+      "Ngồi im, xem hoạt hình",
+      "Ra đón và xách đỡ mẹ",
+      "Lục túi mẹ và tìm quà",
+      "Chạy ra ngoài đi chơi"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Việc nhỏ giúp mẹ khi mẹ về.\nCách nghĩ: tay mẹ đang nặng. Con có thể giúp mẹ bằng cách nào vừa sức?\nTự kiểm tra: lục túi tìm quà là chỉ nghĩ đến mình."
@@ -2250,10 +2250,10 @@
      "id": "t6-q12",
      "q": "Câu nào đúng?",
      "options": [
-      "Em luôn quan tâm, giúp đỡ cha mẹ những việc làm vừa sức",
-      "Em còn nhỏ nên chưa cần giúp đỡ cha mẹ việc gì",
+      "Em giúp cha mẹ việc vừa sức",
+      "Em còn nhỏ nên chưa cần giúp",
       "Giúp cha mẹ là việc của anh chị",
-      "Chỉ giúp cha mẹ khi được thưởng"
+      "Em giúp cha mẹ khi được thưởng"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Câu kết luận đúng của Bài 8.\nCách nghĩ: trẻ em có làm được việc gì giúp cha mẹ không? Làm việc to hay việc vừa sức?\nTự kiểm tra: giúp đỡ cha mẹ không đợi thưởng."
@@ -2287,10 +2287,10 @@
      "id": "t6-q15",
      "q": "Vì sao con cần chăm sóc, giúp đỡ em nhỏ?",
      "options": [
-      "Vì em sẽ cho con đồ chơi của em",
-      "Vì muốn được cô khen trước lớp",
-      "Vì bố mẹ bận nên bắt phải trông em",
-      "Vì đó là thể hiện tình yêu thương gia đình"
+      "Vì em sẽ cho con đồ chơi",
+      "Vì muốn được cô khen",
+      "Vì con sợ bố mẹ mắng",
+      "Vì con yêu thương em"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do chăm sóc em.\nCách nghĩ: em nhỏ là người thân ruột thịt. Chăm em là thể hiện tình cảm gì?\nTự kiểm tra: không chăm em để đổi lấy đồ chơi hay lời khen."
@@ -2347,10 +2347,10 @@
      "id": "t6-q20",
      "q": "Anh tranh giành đồ chơi của em. Con có đồng tình không?",
      "options": [
-      "Đồng tình, vì anh lớn hơn",
-      "Đồng tình, vì đồ chơi đẹp",
-      "Không đồng tình, vì anh cần nhường em",
-      "Không quan tâm"
+      "Có, vì anh lớn hơn em",
+      "Có, vì đồ chơi rất đẹp",
+      "Không, vì anh cần nhường em",
+      "Có, vì em còn bé chưa biết chơi"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nhận xét việc anh tranh đồ chơi.\nCách nghĩ: làm anh chị cần yêu thương và làm gì với em?\nTự kiểm tra: lớn hơn không có nghĩa là được giành đồ của em."
@@ -2359,9 +2359,9 @@
      "id": "t6-q21",
      "q": "Em thích chơi chiếc ô tô của anh. Anh nên làm gì?",
      "options": [
-      "Giấu ô tô đi",
-      "Mắng em",
-      "Đập hỏng ô tô",
+      "Giấu ô tô đi chỗ khác",
+      "Mắng em rồi bỏ đi",
+      "Đập hỏng ô tô cho em khóc",
       "Nhường ô tô cho em chơi"
      ],
      "answer": 3,
@@ -2384,9 +2384,9 @@
      "q": "Em khóc vì đói. Anh chị có thể làm gì?",
      "options": [
       "Cho em chơi điện thoại",
-      "Lấy sữa hoặc bánh cho em ăn",
-      "Mắng em",
-      "Để em khóc tiếp"
+      "Lấy sữa hoặc bánh cho em",
+      "Mắng em cho em nín",
+      "Để em khóc rồi tự nín"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách giúp em khi em đói.\nCách nghĩ: em đói thì cần gì? Đồ chơi có làm no bụng không?\nTự kiểm tra: việc đúng giải quyết đúng điều em cần."
@@ -2395,10 +2395,10 @@
      "id": "t6-q24",
      "q": "Em bị ốm, người nóng. Chị nên làm gì?",
      "options": [
-      "Hỏi han em và báo ngay cho bố mẹ",
+      "Báo ngay cho bố mẹ biết",
       "Rủ em ra ngoài chạy chơi",
-      "Mặc kệ em",
-      "Cho em ăn kem"
+      "Mặc kệ em nằm một mình",
+      "Cho em ăn kem cho mát"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách chăm em khi em ốm.\nCách nghĩ: nhớ tranh chị hỏi han, xem em có sốt không. Em ốm thì cần ai giúp chữa bệnh?\nTự kiểm tra: chạy chơi, ăn kem làm em ốm nặng hơn."
@@ -2434,7 +2434,7 @@
       "\"Em vẽ xấu quá, vứt đi!\"",
       "\"Kệ em, chị đang bận!\"",
       "\"Ai bảo em vẽ ẩu, đáng đời!\"",
-      "\"Không sao đâu, chị giúp em vẽ lại nhé!\""
+      "\"Để chị giúp em vẽ lại nhé!\""
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lời động viên em khi em buồn.\nCách nghĩ: khi buồn, con muốn nghe lời chê hay lời động viên?\nTự kiểm tra: lời nói tốt làm em vui lên."
@@ -2444,9 +2444,9 @@
      "q": "Câu nào đúng về làm anh chị?",
      "options": [
       "Anh chị được quyền sai bảo em",
-      "Anh chị yêu thương, nhường nhịn và giúp đỡ em",
-      "Anh chị không cần quan tâm em",
-      "Anh chị lấy đồ của em lúc nào cũng được"
+      "Anh chị cần nhường nhịn em",
+      "Anh chị không cần để ý đến em",
+      "Anh chị được lấy đồ của em"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Bổn phận của anh chị với em nhỏ.\nCách nghĩ: nhớ kết luận Bài 9: những việc nên làm để chăm sóc em nhỏ là gì?\nTự kiểm tra: sai bảo, lấy đồ của em không phải là chăm sóc."
@@ -2467,10 +2467,10 @@
      "id": "t6-q30",
      "q": "Bố mẹ đi làm về muộn. Con ở nhà có thể làm gì?",
      "options": [
-      "Bày bừa khắp nhà",
+      "Bày đồ chơi khắp nhà",
       "Đánh nhau với em",
       "Mở cửa cho người lạ vào",
-      "Trông em ngoan, cất gọn đồ chơi"
+      "Cất đồ chơi gọn gàng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc làm giúp bố mẹ yên tâm.\nCách nghĩ: bố mẹ về mệt sẽ vui khi thấy nhà gọn gàng, em ngoan ngoãn.\nTự kiểm tra: mở cửa cho người lạ là không an toàn."
@@ -2526,9 +2526,9 @@
      "id": "t7-q1",
      "q": "Vì sao con cần đi học đúng giờ?",
      "options": [
-      "Để được về sớm",
+      "Để được về nhà sớm",
       "Để không phải học bài",
-      "Để nghe giảng đầy đủ, học tiến bộ",
+      "Để nghe giảng đầy đủ",
       "Để được ngồi bàn đầu"
      ],
      "answer": 2,
@@ -2550,10 +2550,10 @@
      "id": "t7-q3",
      "q": "Vì sao bạn Bi đến lớp muộn?",
      "options": [
-      "Vì bị ốm",
-      "Vì trời mưa to",
+      "Vì bị ốm, đau bụng",
+      "Vì trời mưa to quá",
       "Vì phải đưa em đi học",
-      "Vì ham chơi game bên đường"
+      "Vì ham chơi game"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do bạn Bi bị muộn trong tranh.\nCách nghĩ: trên đường đi học, bên đường có cửa hàng gì? Bi đã dừng lại làm gì?\nTự kiểm tra: lí do của Bi là ham chơi, không phải lí do chính đáng."
@@ -2576,7 +2576,7 @@
      "q": "Để sáng mai đi học đúng giờ, tối nay con nên làm gì?",
      "options": [
       "Thức khuya xem ti-vi",
-      "Chuẩn bị sách vở, đồ dùng học tập",
+      "Soạn sẵn sách vở vào cặp",
       "Chơi điện tử thật muộn",
       "Để sáng mai mới soạn cặp"
      ],
@@ -2623,10 +2623,10 @@
      "id": "t7-q9",
      "q": "Bạn Na tối nào cũng xem ti-vi khuya nên sáng đi học muộn. Con khuyên Na thế nào?",
      "options": [
-      "\"Bạn xem thêm phim nữa đi\"",
-      "\"Đi muộn cũng không sao\"",
-      "\"Bạn nghỉ học luôn cho khỏi muộn\"",
-      "\"Na ơi, bạn nên đi ngủ sớm để sáng dậy kịp giờ\""
+      "\"Bạn cứ xem thêm phim nữa đi!\"",
+      "\"Đi muộn một chút không sao!\"",
+      "\"Bạn nghỉ học cho khỏi muộn!\"",
+      "\"Bạn nên đi ngủ sớm hơn nhé!\""
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lời khuyên cho bạn hay đi học muộn.\nDấu hiệu nhận biết: xem ti-vi khuya -> sáng dậy muộn.\nCách nghĩ: muốn sáng dậy sớm thì tối phải làm gì?\nTự kiểm tra: nghỉ học không giải quyết được việc muộn giờ."
@@ -2671,10 +2671,10 @@
      "id": "t7-q13",
      "q": "Đi học muộn có thể gây ra điều gì?",
      "options": [
-      "Học giỏi hơn vì được nghỉ ngơi",
-      "Được cô khen vì đã đến lớp",
-      "Bỏ lỡ bài giảng, làm ảnh hưởng cả lớp",
-      "Không ảnh hưởng gì đến ai cả"
+      "Học giỏi hơn vì được nghỉ",
+      "Được cô khen trước lớp",
+      "Bỏ lỡ bài giảng của cô",
+      "Các bạn thấy vui hơn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tác hại của đi học muộn.\nCách nghĩ: khi con vào lớp muộn, cô đã giảng được một phần. Cô và các bạn có bị gián đoạn không?\nTự kiểm tra: đi muộn không thể được khen."
@@ -2697,9 +2697,9 @@
      "q": "Trong tranh Bài 11, vì sao bạn Bi bị cô giáo nhắc nhở?",
      "options": [
       "Vì đi học đúng giờ",
-      "Vì giúp bạn làm bài",
-      "Vì giơ tay phát biểu",
-      "Vì không học bài, làm bài đầy đủ"
+      "Vì giúp bạn hiểu bài",
+      "Vì chăm chú, hay phát biểu",
+      "Vì chưa học bài, làm bài đủ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do bạn Bi bị nhắc.\nCách nghĩ: bài học có tên \"Học bài và làm bài đầy đủ\". Bạn bị nhắc là bạn đã chưa làm được điều đó hay đã làm tốt?\nTự kiểm tra: những việc tốt thì được khen, không bị nhắc."
@@ -2720,10 +2720,10 @@
      "id": "t7-q17",
      "q": "Học bài và làm bài đầy đủ giúp con thế nào?",
      "options": [
-      "Được nghỉ học nhiều hơn các bạn",
-      "Học giỏi hơn, bố mẹ vui lòng, thầy cô bạn bè yêu quý",
-      "Không cần đến lớp nghe cô giảng",
-      "Không phải làm bài kiểm tra nữa"
+      "Được nghỉ học, đi chơi nhiều",
+      "Học giỏi hơn, bố mẹ vui lòng",
+      "Không cần đến lớp nghe giảng",
+      "Không phải làm bài kiểm tra"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lợi ích của học bài, làm bài đầy đủ.\nCách nghĩ: nhớ kết luận Bài 11: có lợi cho con, cho bố mẹ và cả ở lớp.\nTự kiểm tra: học bài đầy đủ không thay được việc đến lớp."
@@ -2744,10 +2744,10 @@
      "id": "t7-q19",
      "q": "Nhờ bạn viết hộ bài là việc làm thế nào?",
      "options": [
-      "Không nên, vì con không tự học được gì",
-      "Nên làm cho nhanh",
-      "Nên làm khi lười",
-      "Không sao nếu cô không biết"
+      "Không nên, vì con không giỏi lên",
+      "Nên làm, vì viết xong nhanh hơn",
+      "Nên làm những khi con thấy lười",
+      "Không sao, vì cô không biết đâu"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nhận xét việc nhờ bạn làm hộ.\nCách nghĩ: bạn viết hộ thì ai giỏi lên: con hay bạn?\nTự kiểm tra: việc sai thì cô không biết vẫn là sai."
@@ -2756,10 +2756,10 @@
      "id": "t7-q20",
      "q": "Gặp bài toán khó, con nên làm gì?",
      "options": [
-      "Bỏ không làm nữa vì thấy khó quá",
-      "Chép bài của bạn cho nhanh xong",
-      "Cố gắng tự làm, chưa được thì nhờ cô giảng lại",
-      "Bỏ trống, đợi cô chữa bài thì chép"
+      "Khó quá, thôi không làm nữa",
+      "Chép bài của bạn cho nhanh",
+      "Tự làm, chưa được thì hỏi cô",
+      "Đợi cô chữa bài rồi chép"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách xử lí khi gặp bài khó (phần Vận dụng Bài 11).\nCách nghĩ: sách nêu ba cách: bỏ cuộc, cố tự làm, nhờ bạn hoặc cô. Cách nào giúp con hiểu bài?\nTự kiểm tra: bỏ cuộc hay chép bài thì con vẫn không biết làm."
@@ -2768,10 +2768,10 @@
      "id": "t7-q21",
      "q": "Cách nào KHÔNG nên làm khi gặp bài khó?",
      "options": [
-      "Cố gắng tự làm",
-      "Nhờ bạn giảng lại",
-      "Hỏi cô giáo",
-      "Không làm nữa vì thấy khó quá"
+      "Cố gắng tự làm trước",
+      "Nhờ bạn giảng lại cho",
+      "Hỏi thầy giáo, cô giáo",
+      "Bỏ qua, không làm nữa"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm cách xử lí chưa tốt.\nCách nghĩ: cách nào làm bài vẫn bỏ trống và con không tiến bộ?\nTự kiểm tra: ba cách còn lại đều giúp con hiểu bài."
@@ -2781,9 +2781,9 @@
      "q": "Bạn ngồi cạnh viết thiếu bài mà định đi chơi. Con nói gì?",
      "options": [
       "\"Thôi kệ, ra chơi xong rồi viết!\"",
-      "\"Để mình viết hộ cho bạn đi chơi\"",
-      "\"Bạn viết tiếp cho đủ rồi hãy đi chơi nhé!\"",
-      "\"Bạn mượn vở mình chép nhanh đi\""
+      "\"Để mình viết hộ, bạn đi chơi đi!\"",
+      "\"Bạn viết cho đủ rồi hãy chơi!\"",
+      "\"Bạn chép vở mình cho nhanh đi!\""
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách nhắc bạn làm bài đầy đủ.\nCách nghĩ: sách dạy các bạn cần nhắc nhau học bài, làm bài đầy đủ. Lời nào giúp bạn làm xong bài?\nTự kiểm tra: viết hộ là làm hại bạn."
@@ -2793,9 +2793,9 @@
      "q": "Bạn hỏi con cách làm một bài khó. Con làm gì?",
      "options": [
       "Đưa vở cho bạn chép",
-      "Giảng lại cho bạn hiểu cách làm",
-      "Không trả lời",
-      "Cười bạn kém"
+      "Giảng cho bạn hiểu",
+      "Lờ đi, không trả lời",
+      "Cười bạn học kém"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách giúp bạn học đúng.\nCách nghĩ: giúp bạn hiểu bài khác với cho bạn chép bài. Cách nào giúp bạn tự làm được lần sau?\nTự kiểm tra: cho chép bài không giúp bạn tiến bộ."
@@ -2816,10 +2816,10 @@
      "id": "t7-q25",
      "q": "Con quên làm bài tập về nhà. Con nên làm gì?",
      "options": [
-      "Nói dối là để quên vở ở nhà",
+      "Nói dối là quên vở ở nhà",
       "Chép vội bài của bạn",
-      "Nhận lỗi với cô và làm bù cho đủ",
-      "Trốn học"
+      "Nhận lỗi với cô rồi làm bù",
+      "Trốn học để cô không biết"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách sửa khi chưa làm bài.\nCách nghĩ: khi có lỗi, con cần thật thà và sửa lỗi thế nào?\nTự kiểm tra: nói dối hay chép bài làm lỗi to hơn."
@@ -2828,10 +2828,10 @@
      "id": "t7-q26",
      "q": "Sáng nay trời mưa. Để đi học đúng giờ, con nên làm gì?",
      "options": [
-      "Dậy sớm hơn, chuẩn bị áo mưa",
+      "Dậy sớm, mang áo mưa",
       "Ngủ tiếp vì trời mưa",
       "Đợi tạnh mưa mới đi",
-      "Nghỉ học ở nhà chơi"
+      "Nghỉ học, ở nhà chơi"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách đến trường đúng giờ khi trời mưa.\nCách nghĩ: trời mưa đi lại chậm hơn. Muốn không muộn thì con cần thêm thời gian hay bớt thời gian?\nTự kiểm tra: đợi tạnh mưa có thể rất lâu."
@@ -2840,10 +2840,10 @@
      "id": "t7-q27",
      "q": "Phiếu \"Tuần tự giác đi học đúng giờ\" giúp con điều gì?",
      "options": [
-      "Để khoe với các bạn trong lớp",
-      "Để được nghỉ học vào thứ Bảy",
-      "Để bố mẹ theo dõi giờ đi làm",
-      "Tự theo dõi để tập thói quen đi học đúng giờ"
+      "Khoe với các bạn trong lớp",
+      "Được nghỉ học vào thứ Bảy",
+      "Nhắc bố mẹ giờ đi làm",
+      "Tập thói quen đi học đúng giờ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tác dụng của phiếu tự theo dõi.\nCách nghĩ: mỗi ngày con đánh dấu mặt cười hay mặt mếu. Làm vậy để con tự nhắc mình điều gì?\nTự kiểm tra: phiếu dùng để rèn thói quen, không để khoe."
@@ -2864,10 +2864,10 @@
      "id": "t7-q29",
      "q": "Câu nào đúng?",
      "options": [
-      "Đi học muộn một chút không sao, miễn là có đến lớp",
-      "Học bài, làm bài đầy đủ và đi học đúng giờ là thực hiện nội quy trường, lớp",
-      "Làm bài thiếu cũng được nếu bạn cho chép",
-      "Chỉ cần làm bài khi có kiểm tra"
+      "Đi học muộn một chút cũng được",
+      "Đi học đúng giờ là theo nội quy",
+      "Làm bài thiếu thì chép của bạn",
+      "Có bài kiểm tra mới cần học"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Ý chung của Bài 10 và Bài 11.\nCách nghĩ: hai bài này nằm trong Chủ đề 4 nói về việc thực hiện điều gì?\nTự kiểm tra: các câu còn lại đều là thói quen chưa tốt."
@@ -2879,7 +2879,7 @@
       "Mua cặp sách giống bạn Bo",
       "Ngồi cạnh bạn Bo để chép bài",
       "Đi học lúc nào cũng được",
-      "Tự giác học bài, làm bài mỗi ngày"
+      "Tự giác học bài mỗi ngày"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách để học giỏi.\nCách nghĩ: bạn Bo được khen nhờ đồ dùng hay nhờ chăm chỉ?\nTự kiểm tra: chép bài không làm con giỏi lên."
@@ -2951,8 +2951,8 @@
      "id": "t8-q2",
      "q": "Giữ trật tự trong trường, lớp thể hiện điều gì?",
      "options": [
-      "Tôn trọng bản thân và mọi người",
-      "Con nhút nhát",
+      "Con tôn trọng mọi người",
+      "Con nhút nhát, sợ cô",
       "Con không thích bạn bè",
       "Con lười phát biểu"
      ],
@@ -2964,9 +2964,9 @@
      "q": "Bạn nào biết giữ trật tự?",
      "options": [
       "Bạn quay sang nói chuyện riêng",
-      "Bạn trêu bạn bên cạnh",
+      "Bạn trêu bạn ngồi bên cạnh",
       "Bạn gõ thước lên bàn",
-      "Bạn ngồi ngay ngắn nghe cô giảng bài"
+      "Bạn ngồi im nghe cô giảng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Chọn bạn giữ trật tự trong giờ học.\nCách nghĩ: nhớ tranh 1 và 2 phần Luyện tập Bài 12: tranh nào được dán mặt cười?\nTự kiểm tra: việc gây ồn là chưa giữ trật tự."
@@ -2975,8 +2975,8 @@
      "id": "t8-q4",
      "q": "Nói chuyện riêng trong giờ học là việc thế nào?",
      "options": [
-      "Nên làm cho vui",
-      "Không nên, vì làm ồn, ảnh hưởng cả lớp",
+      "Nên làm, vì lớp sẽ vui hơn",
+      "Không nên, vì làm ồn cả lớp",
       "Không sao nếu nói nhỏ cả giờ",
       "Nên làm khi cô quay lên bảng"
      ],
@@ -2987,8 +2987,8 @@
      "id": "t8-q5",
      "q": "Khi thảo luận nhóm, con cần làm gì?",
      "options": [
-      "Hét thật to để át tiếng bạn",
-      "Lắng nghe bạn nói, nói vừa đủ nghe",
+      "Hét to để át tiếng bạn",
+      "Lắng nghe bạn nói",
       "Bỏ ra chỗ khác chơi",
       "Giành nói một mình"
      ],
@@ -2999,10 +2999,10 @@
      "id": "t8-q6",
      "q": "Khi xếp hàng, hai bạn đẩy nhau. Con nên làm gì?",
      "options": [
-      "Mặc kệ vì không phải việc của mình",
-      "Đẩy lại các bạn cho các bạn sợ",
+      "Mặc kệ vì không phải việc mình",
+      "Đẩy lại cho các bạn sợ",
       "Cười to và cổ vũ các bạn",
-      "Nhắc các bạn đừng đẩy nhau, nếu không nghe thì thưa cô"
+      "Nhắc các bạn đừng đẩy nhau"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tình huống 1 phần Vận dụng Bài 12.\nCách nghĩ: đẩy nhau khi xếp hàng có thể làm bạn ngã. Con có thể giúp bằng lời nói thế nào? Nếu bạn không nghe thì nhờ ai?\nTự kiểm tra: mặc kệ hay cổ vũ đều không giúp được bạn."
@@ -3011,10 +3011,10 @@
      "id": "t8-q7",
      "q": "Đang viết bài, bạn kéo tay rủ nghe chuyện. Con làm gì?",
      "options": [
-      "Nói với bạn: viết xong, ra chơi rồi nghe",
-      "Dừng viết để nghe bạn kể ngay",
-      "Hét lên với bạn",
-      "Kéo tay bạn lại"
+      "Hẹn bạn ra chơi rồi nghe",
+      "Dừng viết để nghe bạn kể",
+      "Hét lên cho bạn sợ",
+      "Kéo tay bạn lại thật mạnh"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tình huống 2 phần Vận dụng Bài 12.\nCách nghĩ: giờ nào để học, giờ nào để kể chuyện? Con trả lời bạn sao cho lịch sự mà vẫn giữ trật tự?\nTự kiểm tra: hét lên hay kéo tay lại làm lớp ồn hơn."
@@ -3036,9 +3036,9 @@
      "q": "Khi chào cờ, con cần làm gì?",
      "options": [
       "Nói chuyện với bạn",
-      "Ngồi nghịch đất",
-      "Chạy quanh sân",
-      "Đứng nghiêm trang, trật tự"
+      "Ngồi nghịch đất cát",
+      "Chạy quanh sân trường",
+      "Đứng nghiêm trang"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách giữ trật tự khi chào cờ.\nCách nghĩ: chào cờ là lúc trang trọng của cả trường. Con đứng thế nào cho đúng?\nTự kiểm tra: chào cờ là một trong những lúc sách nhắc phải giữ trật tự."
@@ -3047,13 +3047,13 @@
      "id": "t8-q10",
      "q": "Cả lớp đang làm bài, hai bạn nói chuyện. Con nhắc bạn thế nào?",
      "options": [
-      "\"Nói to lên cho mọi người cùng nghe!\"",
-      "Ném giấy vào bạn",
-      "\"Bạn ơi, đừng nói chuyện nữa, làm bài tập đi!\"",
-      "Nói chuyện cùng các bạn"
+      "\"Nói to cho cả lớp cùng nghe!\"",
+      "\"Chờ tớ ra nói chuyện với!\"",
+      "\"Bạn ơi, mình làm bài tập đi!\"",
+      "\"Im ngay, không tớ đánh đấy!\""
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Lời nhắc bạn giữ trật tự.\nCách nghĩ: lời nhắc tốt nhẹ nhàng, giúp bạn quay lại làm bài.\nTự kiểm tra: ném giấy làm lớp ồn thêm."
+     "hint": "Đề hỏi gì? Lời nhắc bạn giữ trật tự.\nCách nghĩ: lời nhắc tốt nhẹ nhàng, giúp bạn quay lại với bài đang làm.\nTự kiểm tra: doạ nạt bạn làm bạn sợ, lớp lại ồn thêm."
     },
     {
      "id": "t8-q11",
@@ -3072,10 +3072,10 @@
      "id": "t8-q12",
      "q": "Đồ vật nào là tài sản của trường, lớp?",
      "options": [
-      "Bàn ghế, bảng, vòi nước",
-      "Cặp sách của con",
-      "Xe đạp của bố",
-      "Áo mưa của bạn"
+      "Bàn ghế, bảng của lớp",
+      "Cặp sách, bút của con",
+      "Xe đạp, xe máy của bố",
+      "Áo mưa, mũ của bạn"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tài sản chung của trường, lớp.\nCách nghĩ: tài sản của trường là đồ dùng chung, để ở trường, mọi người cùng dùng.\nTự kiểm tra: đồ của riêng mỗi người không phải tài sản của trường."
@@ -3084,10 +3084,10 @@
      "id": "t8-q13",
      "q": "Hai bạn đứng lên bàn ghế đùa nghịch. Việc đó thế nào?",
      "options": [
-      "Đúng, vì rất vui",
+      "Đúng, vì chơi thế rất vui",
       "Đúng, vì bàn ghế rất chắc",
-      "Sai, vì làm hỏng bàn ghế và dễ ngã",
-      "Không sao, ai cũng làm"
+      "Sai, vì dễ hỏng bàn ghế",
+      "Không sao, vì ai cũng làm"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nhận xét tranh phần Khám phá Bài 13.\nCách nghĩ: bàn ghế dùng để ngồi học. Đứng, nhảy lên thì bàn ghế và các bạn sẽ ra sao?\nTự kiểm tra: việc nguy hiểm và làm hỏng đồ chung là sai."
@@ -3132,8 +3132,8 @@
      "id": "t8-q17",
      "q": "Mượn sách ở thư viện, con giữ sách thế nào?",
      "options": [
-      "Xé trang có tranh đẹp mang về nhà",
-      "Giữ cẩn thận, không làm rách, không vẽ bậy, trả đúng hạn",
+      "Xé trang có tranh mang về nhà",
+      "Giữ sạch đẹp, trả đúng hạn",
       "Tô màu thêm vào tranh trong sách",
       "Giữ ở nhà mãi, không cần trả"
      ],
@@ -3146,8 +3146,8 @@
      "options": [
       "Hái cùng bạn vì hoa rất đẹp",
       "Mặc kệ vì không phải hoa của mình",
-      "Xin bạn một bông mang về nhà",
-      "Khuyên bạn không nên hái, nếu bạn không nghe thì báo cô giáo"
+      "Xin bạn một bông mang về",
+      "Khuyên bạn đừng hái hoa"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tình huống phần Vận dụng Bài 13.\nCách nghĩ: hoa trong vườn trường là tài sản chung, để mọi người cùng ngắm. Con có thể làm gì để giữ hoa?\nTự kiểm tra: mặc kệ là chưa biết giữ gìn tài sản chung."
@@ -3156,10 +3156,10 @@
      "id": "t8-q19",
      "q": "Vì sao phải giữ gìn tài sản của trường, lớp?",
      "options": [
-      "Để việc học tập, sinh hoạt ở trường tốt hơn",
-      "Để được về sớm",
-      "Để không phải học bài",
-      "Vì tài sản là của riêng cô giáo"
+      "Để cả trường học tập tốt hơn",
+      "Để cả lớp được về sớm hơn",
+      "Để không phải học bài nữa",
+      "Vì đó là đồ riêng của cô giáo"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ý nghĩa của giữ gìn tài sản chung.\nCách nghĩ: bàn ghế, bảng, sách... hỏng thì ai sẽ không có đồ để học?\nTự kiểm tra: tài sản là của chung cả trường."
@@ -3217,10 +3217,10 @@
      "id": "t8-q24",
      "q": "Một bạn ném vỏ hộp sữa xuống sân trường. Con khuyên bạn thế nào?",
      "options": [
-      "\"Bạn ơi, nhặt lên bỏ vào thùng rác nhé!\"",
-      "\"Ném xa hơn nữa đi!\"",
-      "\"Kệ, cô lao công sẽ nhặt\"",
-      "\"Ném vào gốc cây cho khuất\""
+      "\"Bạn bỏ vào thùng rác nhé!\"",
+      "\"Bạn ném xa hơn nữa đi!\"",
+      "\"Kệ, cô lao công sẽ nhặt!\"",
+      "\"Bạn ném vào gốc cây cho khuất!\""
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tình huống 1 phần Vận dụng Bài 14.\nCách nghĩ: rác phải được để ở đâu? Lời khuyên nào giúp bạn sửa sai ngay?\nTự kiểm tra: giấu rác vào gốc cây thì sân vẫn bẩn."
@@ -3241,9 +3241,9 @@
      "id": "t8-q26",
      "q": "Giữ vệ sinh trường, lớp có ích gì?",
      "options": [
-      "Môi trường học tập sạch đẹp, học sinh khoẻ mạnh",
-      "Để cả lớp được nghỉ học sớm",
-      "Để không phải học bài ở lớp",
+      "Nơi học sạch đẹp, thoáng mát",
+      "Cả lớp được nghỉ học sớm",
+      "Không phải học bài ở lớp",
       "Không có ích gì, chỉ thêm mệt"
      ],
      "answer": 0,
@@ -3253,10 +3253,10 @@
      "id": "t8-q27",
      "q": "Việc nào con có thể làm để lớp học sạch sẽ?",
      "options": [
-      "Ăn quà vặt rồi để vỏ dưới ngăn bàn",
-      "Giẫm bẩn lên ghế",
-      "Vứt giấy vụn ra sàn",
-      "Lau bàn ghế, lau bảng khi đến lượt trực nhật"
+      "Để vỏ kẹo dưới ngăn bàn",
+      "Giẫm chân bẩn lên ghế",
+      "Vứt giấy vụn ra sàn lớp",
+      "Lau bảng khi trực nhật"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc vừa sức giữ lớp sạch.\nCách nghĩ: nhớ các việc sách kể: quét dọn, bỏ rác vào thùng, lau bảng, bàn ghế, cửa sổ.\nTự kiểm tra: để rác dưới ngăn bàn cũng là vứt rác sai chỗ."
@@ -3266,9 +3266,9 @@
      "q": "Bạn Lâm hay vẽ bút chì lên bàn học. Con làm gì?",
      "options": [
       "Vẽ cùng Lâm cho bàn đẹp hơn",
-      "Nhắc Lâm không vẽ lên bàn và cùng bạn lau sạch",
+      "Rủ Lâm cùng lau sạch bàn",
       "Mặc kệ vì đó là bàn của Lâm",
-      "Mách cả lớp để mọi người chê Lâm"
+      "Kể cho cả lớp cùng chê Lâm"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách nhắc bạn giữ gìn bàn học.\nCách nghĩ: sách dạy các em cần nhắc nhau giữ gìn tài sản. Lời nhắc tốt vừa giúp bạn sửa, vừa không làm bạn xấu hổ.\nTự kiểm tra: chê cười trước lớp làm bạn buồn."
@@ -3277,10 +3277,10 @@
      "id": "t8-q29",
      "q": "Câu nào đúng về nội quy trường, lớp?",
      "options": [
-      "Chỉ lớp trưởng và tổ trực nhật mới phải giữ gìn trường lớp",
-      "Mỗi học sinh cần giữ trật tự, giữ gìn tài sản và giữ vệ sinh trường, lớp",
+      "Chỉ lớp trưởng mới cần thực hiện",
+      "Học sinh nào cũng cần thực hiện",
       "Giữ vệ sinh là việc của cô lao công",
-      "Tài sản của trường không phải của chung"
+      "Bàn ghế ở trường là của riêng cô"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Ý chung của Bài 12, 13, 14.\nCách nghĩ: ai là người học, chơi, dùng đồ ở trường? Vậy ai cần cùng giữ gìn?\nTự kiểm tra: đáp án có chữ \"chỉ\" hay đổ việc cho người khác là chưa đúng."
@@ -3289,10 +3289,10 @@
      "id": "t8-q30",
      "q": "Đang giờ học, con muốn phát biểu. Con làm thế nào?",
      "options": [
-      "Đứng lên nói to ngay",
-      "Nói chen khi bạn đang nói",
-      "Gõ bàn để cô chú ý",
-      "Giơ tay, chờ cô gọi rồi mới nói"
+      "Đứng lên, nói to ngay",
+      "Nói chen lời bạn đang nói",
+      "Gõ bàn cho cô chú ý",
+      "Giơ tay, chờ cô gọi"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách phát biểu mà vẫn giữ trật tự.\nCách nghĩ: nếu ai cũng nói cùng lúc thì lớp sẽ thế nào? Có cách nào để lần lượt từng bạn nói?\nTự kiểm tra: nói chen là không tôn trọng bạn."

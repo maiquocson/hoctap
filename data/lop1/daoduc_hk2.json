@@ -115,7 +115,7 @@
      "options": [
       "Rất tốt, vì vừa ăn vừa học",
       "Rất tốt, vì đỡ mất thời gian",
-      "Chưa nên, vì ăn lâu và ăn không ngon",
+      "Chưa nên, vì ăn không ngon",
       "Không sao, vì truyện rất hay"
      ],
      "answer": 2,
@@ -125,10 +125,10 @@
      "id": "t1-q6",
      "q": "Đang giờ học Toán, Bin lấy bút màu ra vẽ tranh. Con khuyên Bin thế nào?",
      "options": [
-      "Bin cất bút màu, tập trung học Toán nhé!",
+      "Bin cất bút màu, học Toán đi!",
       "Bin vẽ đẹp lắm, vẽ tiếp đi!",
       "Bin cho tớ vẽ cùng với!",
-      "Bin vẽ xong rồi hãy học Toán."
+      "Bin vẽ xong rồi hãy học Toán!"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Chọn lời khuyên đúng cho Bin.\nDấu hiệu nhận biết: Giờ Toán thì phải học môn nào?\nCách nghĩ: Lời khuyên tốt giúp Bin quay lại đúng việc của giờ học.\nTự kiểm tra: Lời nào làm Bin tiếp tục vẽ thì chưa phải lời khuyên tốt."
@@ -138,9 +138,9 @@
      "q": "Đến giờ ngủ trưa ở lớp, Tôm vẫn nói chuyện, trêu bạn. Con nói gì với Tôm?",
      "options": [
       "Tôm kể chuyện tiếp cho tớ nghe đi!",
-      "Mặc kệ Tôm, không phải việc của mình.",
-      "Tớ cũng trêu bạn cho vui.",
-      "Tôm ơi, giờ ngủ trưa rồi, mình ngủ đi cho khoẻ nhé!"
+      "Tôm cứ nói đi, tớ không mách cô!",
+      "Tôm trêu bạn kia nữa cho vui!",
+      "Tôm ơi, mình ngủ đi cho khoẻ!"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Chọn lời nhắc phù hợp với giờ ngủ trưa.\nDấu hiệu nhận biết: Giờ ngủ trưa thì cả lớp cần gì?\nCách nghĩ: Lời nhắc tốt nói nhẹ nhàng, giúp bạn làm đúng việc của giờ đó.\nTự kiểm tra: Loại lời nói làm ồn thêm."
@@ -161,10 +161,10 @@
      "id": "t1-q9",
      "q": "Nếu tối nào con cũng thức khuya, sáng hôm sau sẽ thế nào?",
      "options": [
-      "Mệt, buồn ngủ, dễ đi học muộn",
-      "Khoẻ hơn và học giỏi hơn",
+      "Mệt và rất buồn ngủ",
+      "Khoẻ hơn, học giỏi hơn",
       "Dậy sớm hơn mọi ngày",
-      "Không ảnh hưởng gì"
+      "Vui vẻ, tỉnh táo hơn"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hậu quả của việc thức khuya.\nDấu hiệu nhận biết: Ngủ ít hơn thì cơ thể thế nào?\nCách nghĩ: Con nhớ lại hôm nào ngủ muộn: sáng ra có muốn dậy không?\nTự kiểm tra: Thức khuya không thể làm con khoẻ hơn."
@@ -173,9 +173,9 @@
      "id": "t1-q10",
      "q": "Thời gian biểu giúp con điều gì?",
      "options": [
-      "Biết hôm nay có môn học nào",
+      "Biết hôm nay học môn nào",
       "Biết hôm nay là thứ mấy",
-      "Biết giờ nào làm việc gì để làm cho đúng",
+      "Biết giờ nào làm việc gì",
       "Biết đồ chơi để ở đâu"
      ],
      "answer": 2,
@@ -222,9 +222,9 @@
      "q": "Giờ ra chơi, con nên làm gì?",
      "options": [
       "Ngồi làm bài tập về nhà",
-      "Chơi trò chơi nhẹ nhàng, an toàn",
-      "Ngủ gục trên bàn",
-      "Ăn cơm trưa"
+      "Chơi trò chơi nhẹ nhàng",
+      "Ngủ gục trên bàn học",
+      "Lấy cơm trưa ra ăn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Việc phù hợp với giờ ra chơi.\nDấu hiệu nhận biết: \"Giờ nào việc nấy\" - giờ ra chơi là giờ của việc gì?\nCách nghĩ: Tên của giờ đó đã nói lên việc cần làm.\nTự kiểm tra: Giờ ăn trưa có giờ riêng, không phải giờ ra chơi."
@@ -258,8 +258,8 @@
      "q": "Khi bố mẹ gọi \"Đến giờ ăn cơm rồi!\", con đang xem phim. Con nên làm gì?",
      "options": [
       "Bê bát cơm ra xem phim tiếp",
-      "Tắt ti vi, rửa tay rồi vào ăn cơm",
-      "Xem hết phim mới ăn",
+      "Tắt ti vi rồi vào ăn cơm",
+      "Xem cho hết phim mới ăn",
       "Nói \"con không ăn đâu\""
      ],
      "answer": 1,
@@ -269,10 +269,10 @@
      "id": "t1-q18",
      "q": "Bạn nào cần thay đổi thời gian biểu?",
      "options": [
-      "Bạn Tí học bài xong mới đi chơi",
-      "Bạn Na 21 giờ đi ngủ",
+      "Bạn Tí học bài xong mới chơi",
+      "Bạn Na đi ngủ lúc 21 giờ",
       "Bạn Su ăn sáng rồi đi học",
-      "Bạn Cò ngày nào cũng chơi game đến khuya"
+      "Bạn Cò chơi game đến khuya"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm bạn có thời gian biểu chưa hợp lý.\nDấu hiệu nhận biết: Thời gian biểu tốt có giờ ngủ đủ.\nCách nghĩ: Bạn nào làm việc gây hại sức khoẻ, ngủ không đủ?\nTự kiểm tra: Các bạn làm việc đúng giờ thì không cần sửa."
@@ -281,10 +281,10 @@
      "id": "t1-q19",
      "q": "Đúng giờ học bài ở nhà, em gái rủ con ra sân chơi. Con nói gì?",
      "options": [
-      "Anh (chị) học bài xong rồi chơi với em nhé!",
+      "Học xong rồi mình chơi với em nhé!",
       "Ừ, đi chơi luôn, bài để mai học!",
       "Em đi chỗ khác, đừng làm phiền!",
-      "Thôi, anh (chị) không học nữa."
+      "Thôi, chơi đi, hôm nay nghỉ học!"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Chọn lời nói phù hợp khi đang giờ học.\nDấu hiệu nhận biết: Đang là giờ của việc gì?\nCách nghĩ: Con vừa giữ đúng giờ học, vừa nói nhẹ nhàng với em được không?\nTự kiểm tra: Lời nói tốt không bỏ việc học và không quát em."
@@ -343,9 +343,9 @@
      "q": "Vì sao không nên vừa ăn vừa xem ti vi?",
      "options": [
       "Vì ti vi sẽ bị hỏng",
-      "Vì không chú ý ăn, ăn lâu và dễ bị nghẹn",
-      "Vì sẽ bị điểm kém",
-      "Vì mẹ không thích ti vi"
+      "Vì ăn lâu và dễ bị nghẹn",
+      "Vì ti vi to và ồn quá",
+      "Vì mẹ không thích xem ti vi"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lý do không vừa ăn vừa xem ti vi.\nDấu hiệu nhận biết: Hai việc làm cùng lúc thì việc nào bị bỏ dở?\nCách nghĩ: Mắt nhìn màn hình thì miệng có nhai kỹ, ăn nhanh không?\nTự kiểm tra: Lý do phải liên quan tới việc ăn uống, sức khoẻ."
@@ -379,9 +379,9 @@
      "q": "Giờ Tiếng Việt, Hùng lấy ô tô đồ chơi ra nghịch. Con nói gì với Hùng?",
      "options": [
       "Ô tô đẹp quá, cho tớ chơi với!",
-      "Hùng cất ô tô đi, ra chơi rồi chơi nhé!",
-      "Hùng cứ chơi, cô không thấy đâu.",
-      "Tớ cũng lấy đồ chơi ra nghịch."
+      "Hùng cất đi, ra chơi hãy lấy nhé!",
+      "Hùng cứ chơi, cô không thấy đâu!",
+      "Tớ cũng lấy đồ chơi ra nghịch nhé!"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lời khuyên cho bạn làm sai việc trong giờ học.\nDấu hiệu nhận biết: Đang là giờ của môn học nào?\nCách nghĩ: Lời khuyên tốt giúp bạn quay lại với việc của giờ đó, để đồ chơi đến đúng giờ chơi.\nTự kiểm tra: Loại lời nói rủ bạn làm sai thêm."
@@ -390,10 +390,10 @@
      "id": "t1-q28",
      "q": "Con nên đi ngủ buổi tối vào lúc nào?",
      "options": [
-      "Khi nào xem hết phim thì ngủ",
-      "Khi nào buồn ngủ quá mới ngủ",
-      "Khi bố mẹ ngủ hết mới ngủ",
-      "Đúng giờ trong thời gian biểu, không thức khuya"
+      "Khi nào xem hết phim thì đi ngủ",
+      "Khi nào buồn ngủ quá mới đi ngủ",
+      "Khi bố mẹ ngủ hết rồi mới ngủ",
+      "Đúng giờ ghi trong thời gian biểu"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Giờ đi ngủ hợp lý.\nDấu hiệu nhận biết: Ngủ cũng phải có giờ.\nCách nghĩ: Thời gian biểu ghi giờ đi ngủ để làm gì?\nTự kiểm tra: Chọn cách làm theo giờ, không theo ý thích."
@@ -402,10 +402,10 @@
      "id": "t1-q29",
      "q": "Ai là người học tập, sinh hoạt đúng giờ?",
      "options": [
-      "Bạn Tú học lúc nào thích",
-      "Bạn Long thường ăn muộn vì mải chơi",
+      "Bạn Tú thích lúc nào học lúc ấy",
+      "Bạn Long ăn muộn vì mải chơi",
       "Bạn Nam hay ngủ quên giờ đi học",
-      "Bạn Hà làm việc nào cũng đúng giờ, không cần nhắc"
+      "Bạn Hà làm việc gì cũng đúng giờ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm bạn có thói quen đúng giờ.\nDấu hiệu nhận biết: Từ quan trọng: \"đúng giờ\".\nCách nghĩ: Bạn nào làm theo giờ, bạn nào làm theo ý thích?\nTự kiểm tra: Bạn hay quên giờ, mải chơi thì chưa đúng giờ."
@@ -414,9 +414,9 @@
      "id": "t1-q30",
      "q": "Khi đã quen làm việc đúng giờ, con sẽ thế nào?",
      "options": [
-      "Luôn cần bố mẹ nhắc nhở",
-      "Tự giác, khoẻ mạnh và học tốt hơn",
-      "Hay quên việc phải làm",
+      "Lúc nào cũng cần mẹ nhắc",
+      "Khoẻ mạnh, học tốt hơn",
+      "Mệt mỏi, hay quên việc",
       "Không còn thời gian để chơi"
      ],
      "answer": 1,
@@ -428,8 +428,8 @@
      "options": [
       "Có thật nhiều đồ chơi đẹp",
       "Để đồ ở đâu cũng được",
-      "Xếp đồ dùng đúng nơi quy định, không bừa bộn",
-      "Nhờ mẹ cất hết đồ cho mình"
+      "Xếp đồ dùng đúng chỗ",
+      "Nhờ mẹ cất đồ cho mình"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nghĩa của \"gọn gàng, ngăn nắp\".\nDấu hiệu nhận biết: Bài 15 nói về cách sắp xếp đồ dùng.\nCách nghĩ: Đồ dùng phải được để ở đâu thì gọi là ngăn nắp?\nTự kiểm tra: Để lung tung hay nhờ người khác cất không phải thói quen của mình."
@@ -451,10 +451,10 @@
      "id": "t1-q33",
      "q": "Vì sao bạn nhỏ trong bài hát \"Em ngoan hơn búp bê\" được khen ngoan?",
      "options": [
-      "Vì có nhiều búp bê",
-      "Vì biết xếp ghế sau khi ngồi, cởi áo bông trước khi ngủ",
-      "Vì hát rất hay",
-      "Vì không bao giờ ngồi ghế"
+      "Vì có nhiều búp bê đẹp",
+      "Vì biết xếp ghế gọn gàng",
+      "Vì hát hay nhất lớp",
+      "Vì thích mặc áo bông"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lý do bạn nhỏ được khen.\nDấu hiệu nhận biết: Bài hát nằm trong Bài 15 \"Gọn gàng, ngăn nắp\".\nCách nghĩ: Bạn nhỏ đã làm những việc gì cho gọn gàng?\nTự kiểm tra: Lý do phải liên quan tới thói quen gọn gàng."
@@ -463,10 +463,10 @@
      "id": "t1-q34",
      "q": "Vì sao cần gọn gàng, ngăn nắp?",
      "options": [
-      "Để được mua đồ mới",
+      "Để được mẹ mua đồ mới",
       "Để khỏi phải đi học",
       "Để có nhiều đồ hơn bạn",
-      "Để tìm đồ nhanh, đồ dùng bền đẹp"
+      "Để tìm đồ được nhanh"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lợi ích của gọn gàng, ngăn nắp.\nDấu hiệu nhận biết: So sánh bạn xếp đồ gọn với bạn để bừa bộn trong tranh.\nCách nghĩ: Đồ để đúng chỗ thì lúc cần có dễ tìm không? Có bị rơi, gãy không?\nTự kiểm tra: Lợi ích đến từ chính việc sắp xếp."
@@ -475,10 +475,10 @@
      "id": "t1-q35",
      "q": "Tranh: bạn gái để sách vở bừa bộn, mỗi thứ một nơi. Điều gì có thể xảy ra?",
      "options": [
-      "Mất nhiều thời gian tìm, đồ dễ hỏng",
-      "Tìm đồ nhanh hơn",
+      "Mất nhiều thời gian tìm đồ",
+      "Tìm đồ nhanh hơn mọi hôm",
       "Sách vở phẳng phiu hơn",
-      "Bàn học đẹp hơn"
+      "Bàn học rộng và đẹp hơn"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hậu quả của việc để đồ bừa bộn.\nDấu hiệu nhận biết: Đồ mỗi thứ một nơi.\nCách nghĩ: Khi cần cây bút, con có biết ngay nó ở đâu không? Sách để lung tung có bị quăn, rách không?\nTự kiểm tra: Bừa bộn không làm mọi thứ tốt hơn."
@@ -499,9 +499,9 @@
      "id": "t1-q37",
      "q": "Chơi xong, đồ chơi của con nên để ở đâu?",
      "options": [
-      "Để giữa nhà",
-      "Để trên bàn ăn",
-      "Cất vào hộp, đúng chỗ cũ",
+      "Để ở giữa nhà",
+      "Để trên bàn ăn cơm",
+      "Cất vào hộp đồ chơi",
       "Để lại ngoài sân"
      ],
      "answer": 2,
@@ -523,10 +523,10 @@
      "id": "t1-q39",
      "q": "Học bài xong, bàn học bừa bộn. Con nên làm gì?",
      "options": [
-      "Để nguyên, mai dọn",
-      "Gạt hết xuống đất",
-      "Nhờ bà dọn hộ",
-      "Tự xếp sách vở, bút thước gọn gàng"
+      "Để nguyên, mai mới dọn",
+      "Gạt hết đồ xuống đất",
+      "Nhờ bà dọn hộ mình",
+      "Tự xếp sách vở gọn gàng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc làm khi bàn học bừa bộn.\nDấu hiệu nhận biết: Bàn học là của con.\nCách nghĩ: Xếp lại thế nào để mai ngồi học cần gì có ngay?\nTự kiểm tra: Để mai hay nhờ người khác là chưa tự giác."
@@ -547,10 +547,10 @@
      "id": "t1-q41",
      "q": "Ở trường, cô dặn xếp đồ dùng gọn trên bàn. Việc nào đúng?",
      "options": [
-      "Để sách vở, hộp bút ngay ngắn trên bàn",
+      "Để sách vở, bút ngay ngắn",
       "Để hộp bút sát mép bàn",
-      "Chất sách vở lộn xộn",
-      "Để đồ chơi lẫn với sách vở"
+      "Chất sách vở thành đống lộn xộn",
+      "Để sách vở, đồ chơi lẫn lộn"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách xếp đồ dùng trên bàn học.\nDấu hiệu nhận biết: Tranh bạn trai xếp đồ gọn trên bàn ở trường.\nCách nghĩ: Xếp thế nào thì đồ không bị rơi, gãy?\nTự kiểm tra: Để sát mép bàn dễ làm rơi đồ."
@@ -559,10 +559,10 @@
      "id": "t1-q42",
      "q": "Giày dép đi ngoài đường về, con nên để ở đâu?",
      "options": [
-      "Đá vào gầm giường",
+      "Đá vào gầm giường cho khuất",
       "Để mỗi chiếc một nơi",
       "Xếp gọn trên giá giày dép",
-      "Mang lên bàn học"
+      "Mang vào để cạnh bàn học"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Chỗ để giày dép.\nDấu hiệu nhận biết: Giày dép có chỗ riêng.\nCách nghĩ: Để thế nào thì lần sau đi giày dép không phải tìm từng chiếc?\nTự kiểm tra: Mỗi chiếc một nơi là bừa bộn."
@@ -586,7 +586,7 @@
       "Bạn Mai cất kéo vào hộp bút",
       "Bạn Na xếp vở vào ngăn bàn",
       "Bạn Su treo áo lên mắc",
-      "Bạn Tít dùng xong kéo vứt lung tung"
+      "Bạn Tít vứt kéo lung tung"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm bạn chưa gọn gàng.\nDấu hiệu nhận biết: Dùng xong đồ thì để đâu?\nCách nghĩ: Bạn nào không để đồ lại đúng chỗ?\nTự kiểm tra: Ba bạn kia đều cất đồ gọn."
@@ -595,10 +595,10 @@
      "id": "t1-q45",
      "q": "Gọn gàng, ngăn nắp cần làm khi nào?",
      "options": [
-      "Chỉ khi có khách đến nhà",
-      "Chỉ khi cô giáo nhìn",
-      "Chỉ vào ngày Tết",
-      "Mọi lúc, mọi nơi: ở nhà và ở trường"
+      "Khi nào có khách đến mới cần",
+      "Khi nào cô giáo nhìn mới cần",
+      "Ngày Tết, ngày lễ mới cần",
+      "Hằng ngày, ở nhà và ở trường"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Thời điểm cần gọn gàng.\nDấu hiệu nhận biết: Kết luận phần Khám phá của Bài 15.\nCách nghĩ: Thói quen tốt có nên chỉ làm lúc có người nhìn không?\nTự kiểm tra: Gọn gàng là thói quen hằng ngày."
@@ -652,10 +652,10 @@
      "id": "t2-q1",
      "q": "Tự giác học tập là gì?",
      "options": [
-      "Chỉ học khi có bố mẹ ngồi cạnh",
-      "Tự mình chủ động học, không cần ai nhắc",
-      "Học khi nào thích thì học",
-      "Chép bài của bạn cho nhanh"
+      "Học khi có bố mẹ ngồi ở bên cạnh",
+      "Tự mình học, không cần ai nhắc",
+      "Thích thì học, chán thì thôi",
+      "Chép bài của bạn cho nhanh xong"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Hiểu nghĩa \"tự giác học tập\".\nDấu hiệu nhận biết: Chữ \"tự\" nghĩa là tự mình làm.\nCách nghĩ: Bạn tự giác có cần ai canh, ai nhắc không?\nTự kiểm tra: Học theo ý thích hay có người canh mới học đều chưa phải tự giác."
@@ -725,9 +725,9 @@
      "q": "Tự giác học tập giúp con điều gì?",
      "options": [
       "Không phải đi học nữa",
-      "Được chơi cả ngày",
-      "Không cần nghe cô giảng",
-      "Hoàn thành bài đúng giờ và học tốt hơn"
+      "Được chơi và ngủ cả ngày",
+      "Không cần nghe cô giảng bài",
+      "Làm đủ bài và học tốt hơn"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lợi ích của tự giác học tập.\nDấu hiệu nhận biết: Lợi ích đến từ việc tự học đều đặn.\nCách nghĩ: Học chăm, tự giác thì bài vở và kết quả học tập ra sao?\nTự kiểm tra: Lợi ích không phải là được bỏ học."
@@ -748,10 +748,10 @@
      "id": "t2-q9",
      "q": "Làm việc nhóm, Tít ngồi chơi, để các bạn làm hết. Con khuyên Tít:",
      "options": [
-      "Tít cùng làm với nhóm đi, mỗi bạn một việc!",
-      "Tít cứ chơi, các bạn làm xong rồi.",
-      "Tít ra ngoài chơi với tớ đi.",
-      "Tít ngủ một lát cũng được."
+      "Tít cùng làm với nhóm đi!",
+      "Tít cứ chơi, để các bạn làm!",
+      "Tít ra ngoài chơi với tớ đi!",
+      "Tít ngủ một lát đi cho khoẻ!"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Chọn lời khuyên cho Tít.\nDấu hiệu nhận biết: Tít chưa tự giác trong hoạt động nhóm.\nCách nghĩ: Muốn nhóm làm tốt, mỗi bạn cần làm gì?\nTự kiểm tra: Loại lời nói khiến Tít tiếp tục ngồi chơi."
@@ -762,8 +762,8 @@
      "options": [
       "Bỏ qua, không làm nữa",
       "Đợi bạn làm rồi chép",
-      "Tự xem lại bài, hỏi bố mẹ hoặc cô giáo",
-      "Khóc và đi ngủ"
+      "Xem lại bài, hỏi bố mẹ",
+      "Khóc rồi đi ngủ luôn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách làm khi gặp bài khó.\nDấu hiệu nhận biết: Người tự giác không bỏ cuộc.\nCách nghĩ: Con có thể tìm hiểu thêm ở đâu, hỏi ai?\nTự kiểm tra: Chép bài bạn hay bỏ qua đều không giúp con hiểu bài."
@@ -809,10 +809,10 @@
      "id": "t2-q14",
      "q": "Hoạt động nào diễn ra ở trường, ngoài giờ học trên lớp?",
      "options": [
-      "Học bài ở nhà",
+      "Học bài ở nhà buổi tối",
       "Chăm sóc vườn trường",
       "Giúp mẹ nấu cơm",
-      "Đi chợ với bà"
+      "Đi chợ cùng với bà"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Hoạt động chung ở trường.\nDấu hiệu nhận biết: Hoạt động phải diễn ra ở trường.\nCách nghĩ: Những việc nào con làm cùng các bạn ở sân trường?\nTự kiểm tra: Loại các việc con làm ở nhà."
@@ -833,10 +833,10 @@
      "id": "t2-q16",
      "q": "Tranh: cả lớp chăm sóc cây, hai bạn đứng đùa nghịch. Hai bạn đó:",
      "options": [
-      "Chưa tự giác tham gia hoạt động",
-      "Tự giác tham gia hoạt động",
+      "Chưa tự giác cùng làm",
+      "Rất tự giác, đáng khen",
       "Chăm sóc cây rất giỏi",
-      "Giúp đỡ các bạn"
+      "Biết giúp đỡ các bạn"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nhận xét hai bạn đùa nghịch.\nDấu hiệu nhận biết: Cả lớp đang làm việc chung.\nCách nghĩ: Hai bạn có cùng làm với lớp không?\nTự kiểm tra: Đùa nghịch khi mọi người làm việc là chưa tự giác."
@@ -845,9 +845,9 @@
      "id": "t2-q17",
      "q": "Con khuyên hai bạn đùa nghịch trong giờ chăm sóc cây thế nào?",
      "options": [
-      "Các bạn cứ chơi, tớ làm hộ cho.",
-      "Các bạn ơi, mình cùng tưới cây với lớp nhé!",
-      "Tớ đi mách cô cho các bạn bị phạt.",
+      "Các bạn cứ chơi, tớ làm hộ cho!",
+      "Mình cùng tưới cây với lớp nhé!",
+      "Tớ mách cô cho các bạn bị phạt!",
       "Cho tớ chơi cùng với!"
      ],
      "answer": 1,
@@ -857,10 +857,10 @@
      "id": "t2-q18",
      "q": "Bạn nào tự giác tham gia hoạt động ở trường?",
      "options": [
-      "Bạn Tuấn trốn buổi lao động",
-      "Bạn Hưng nói \"việc đó của lớp khác\"",
-      "Bạn Minh chỉ đứng nhìn các bạn làm",
-      "Bạn Lan hăng hái tham gia sinh hoạt Sao Nhi đồng"
+      "Bạn Tuấn trốn về trước giờ lao động",
+      "Bạn Hưng bảo đó là việc lớp khác",
+      "Bạn Minh đứng nhìn các bạn làm",
+      "Bạn Lan hăng hái đi sinh hoạt Sao"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm bạn tự giác tham gia.\nDấu hiệu nhận biết: Dấu hiệu: hăng hái, tự làm.\nCách nghĩ: Bạn nào có mặt và làm việc cùng mọi người?\nTự kiểm tra: Trốn việc, đứng nhìn là chưa tự giác."
@@ -881,10 +881,10 @@
      "id": "t2-q20",
      "q": "Cô nhờ Na mang thông báo của lớp về việc giúp gia đình khó khăn. Na nên:",
      "options": [
-      "Để quên trong cặp",
-      "Vứt đi vì nặng cặp",
-      "Cẩn thận chuyển thông báo đúng lời cô dặn",
-      "Nhờ bạn khác làm hộ"
+      "Để quên thông báo trong cặp",
+      "Vứt đi vì cặp quá nặng",
+      "Chuyển thông báo cẩn thận",
+      "Đẩy việc đó cho bạn khác"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Việc Na nên làm với việc cô giao.\nDấu hiệu nhận biết: Việc chung của lớp được giao cho Na.\nCách nghĩ: Tự giác là làm hết trách nhiệm được giao. Na cần làm thế nào?\nTự kiểm tra: Để quên hay đẩy cho bạn là chưa có trách nhiệm."
@@ -893,10 +893,10 @@
      "id": "t2-q21",
      "q": "Buổi làm vệ sinh lớp học, con nên làm gì?",
      "options": [
-      "Đứng chơi cho các bạn làm",
-      "Xin về sớm",
-      "Nhận một việc vừa sức và làm cẩn thận",
-      "Chỉ làm khi cô đứng xem"
+      "Đứng chơi, để các bạn làm hết",
+      "Xin cô cho về nhà sớm",
+      "Nhận một việc vừa sức để làm",
+      "Đợi cô đứng xem thì mới làm"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Việc nên làm trong buổi vệ sinh lớp.\nDấu hiệu nhận biết: Hoạt động chung, cần mọi người cùng làm.\nCách nghĩ: Việc gì con làm được: lau bàn, nhặt rác...? Con có cần ai canh mới làm không?\nTự kiểm tra: Làm khi có người xem là chưa tự giác."
@@ -905,10 +905,10 @@
      "id": "t2-q22",
      "q": "Tham gia các hoạt động ở trường giúp con:",
      "options": [
-      "Biết chia sẻ, hợp tác với bạn bè",
-      "Được nghỉ học",
+      "Biết hợp tác với bạn",
+      "Được nghỉ học nhiều hơn",
       "Không phải làm việc nhà",
-      "Được mua đồ chơi"
+      "Được mua nhiều đồ chơi"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lợi ích của việc tham gia hoạt động ở trường.\nDấu hiệu nhận biết: Hoạt động làm cùng nhiều bạn.\nCách nghĩ: Làm việc cùng nhau, con học được điều gì?\nTự kiểm tra: Lợi ích không phải là phần thưởng vật chất."
@@ -918,9 +918,9 @@
      "q": "Ngày lễ, trường tổ chức văn nghệ. Cô mời con hát. Con nên:",
      "options": [
       "Từ chối vì sợ hát sai",
-      "Trốn ở nhà hôm đó",
-      "Nói bạn khác hát thay",
-      "Mạnh dạn tập luyện và tham gia"
+      "Trốn ở nhà vào hôm đó",
+      "Đẩy cho bạn khác hát thay",
+      "Mạnh dạn tập hát cho hay"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Thái độ khi được mời tham gia hoạt động.\nDấu hiệu nhận biết: Hoạt động kỉ niệm ngày lễ là một hoạt động ở trường.\nCách nghĩ: Bạn tự giác có hăng hái không? Muốn hát tốt thì cần làm gì?\nTự kiểm tra: Trốn tránh là chưa tự giác."
@@ -941,10 +941,10 @@
      "id": "t2-q25",
      "q": "Đi học về, Tôm có bài tập về nhà. Tôm nên làm khi nào?",
      "options": [
-      "Đến giờ học thì tự làm, không đợi nhắc",
-      "Đợi mẹ mắng mới làm",
-      "Để sáng mai đến lớp chép bạn",
-      "Không làm vì cô quên kiểm tra"
+      "Đến giờ học thì tự làm",
+      "Đợi mẹ mắng rồi mới làm",
+      "Sáng mai đến lớp chép bạn",
+      "Khi nào cô kiểm tra mới làm"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Thời điểm làm bài tập về nhà.\nDấu hiệu nhận biết: Tự giác + đúng giờ.\nCách nghĩ: Bạn tự giác cần ai nhắc không? Bài tập là việc của ai?\nTự kiểm tra: Chép bạn không giúp Tôm hiểu bài."
@@ -954,9 +954,9 @@
      "q": "Bạn chưa tự giác học tập thường:",
      "options": [
       "Tự ôn bài hằng ngày",
-      "Hăng hái phát biểu",
-      "Phải có người nhắc mới học",
-      "Đọc trước bài mới"
+      "Hăng hái giơ tay phát biểu",
+      "Phải nhắc mới chịu học",
+      "Đọc trước bài học mới"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Biểu hiện của bạn chưa tự giác.\nDấu hiệu nhận biết: Ngược lại với \"tự mình chủ động\".\nCách nghĩ: Ba việc tốt kia là của bạn tự giác. Bạn chưa tự giác thì sao?\nTự kiểm tra: Chọn biểu hiện chưa tốt."
@@ -965,10 +965,10 @@
      "id": "t2-q27",
      "q": "Cả lớp nhặt rác ở sân trường. Bin nói: \"Rác không phải do tớ vứt.\" Con nói gì với Bin?",
      "options": [
-      "Ừ, cậu đúng, cậu không cần nhặt.",
-      "Sân trường là của chung, mình cùng nhặt nhé!",
-      "Vậy cậu về lớp ngồi chơi đi.",
-      "Tớ cũng không nhặt nữa."
+      "Ừ, cậu nói đúng, cậu không cần nhặt!",
+      "Sân là của chung, mình cùng nhặt nhé!",
+      "Vậy cậu về lớp ngồi chơi đi!",
+      "Ừ, tớ cũng không nhặt nữa đâu!"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lời khuyên cho Bin.\nDấu hiệu nhận biết: Bin nghĩ việc chung không phải việc của mình.\nCách nghĩ: Sân trường là của ai? Giữ sạch sân trường là việc của ai?\nTự kiểm tra: Lời khuyên tốt rủ Bin cùng làm."
@@ -977,9 +977,9 @@
      "id": "t2-q28",
      "q": "Học xong, Hà tự soạn sách vở cho ngày mai. Hà là bạn:",
      "options": [
-      "Hay quên",
-      "Ham chơi",
-      "Lười biếng",
+      "Hay quên đồ dùng",
+      "Ham chơi, lười học",
+      "Lười biếng, cẩu thả",
       "Tự giác, chu đáo"
      ],
      "answer": 3,
@@ -989,10 +989,10 @@
      "id": "t2-q29",
      "q": "Sinh hoạt Sao Nhi đồng là hoạt động của:",
      "options": [
-      "Chỉ người lớn",
+      "Ông bà đã nghỉ hưu",
       "Các cô chú bộ đội",
       "Các bác nông dân",
-      "Các bạn nhỏ ở trường tiểu học"
+      "Học sinh tiểu học"
      ],
      "answer": 3,
      "recall": true,
@@ -1058,10 +1058,10 @@
      "id": "t3-q1",
      "q": "Tự giác làm việc nhà là gì?",
      "options": [
-      "Chỉ làm khi được cho tiền",
-      "Tự làm việc nhà vừa sức, không cần nhắc",
-      "Làm khi bố mẹ mắng",
-      "Nhờ người khác làm hộ"
+      "Làm khi được bố mẹ cho tiền",
+      "Tự làm, không đợi ai nhắc",
+      "Làm khi bị bố mẹ mắng",
+      "Nhờ anh, nhờ chị làm hộ"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nghĩa của \"tự giác làm việc nhà\".\nDấu hiệu nhận biết: Chữ \"tự giác\".\nCách nghĩ: Bạn tự giác có đợi nhắc, đợi thưởng không?\nTự kiểm tra: Nhờ làm hộ thì không phải mình làm."
@@ -1119,10 +1119,10 @@
      "id": "t3-q6",
      "q": "Mẹ dặn con cất quần áo, mẹ về thấy chưa cất. Con nên làm gì?",
      "options": [
-      "Xin lỗi mẹ và cất quần áo ngay",
-      "Nói dối là em làm bừa",
-      "Im lặng đi chơi tiếp",
-      "Nói \"mai con cất\""
+      "Xin lỗi mẹ rồi đi cất ngay",
+      "Nói dối là em làm bừa ra",
+      "Im lặng rồi đi chơi tiếp",
+      "Nói với mẹ \"mai con cất\""
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách xử lý khi quên việc được giao.\nDấu hiệu nhận biết: Mẹ hỏi: \"Con vẫn chưa cất quần áo à?\"\nCách nghĩ: Khi quên việc, con cần nhận lỗi và làm gì tiếp?\nTự kiểm tra: Đổ lỗi hay hẹn mai đều chưa tốt."
@@ -1131,10 +1131,10 @@
      "id": "t3-q7",
      "q": "Tự giác làm việc nhà thể hiện điều gì?",
      "options": [
-      "Con muốn được thưởng",
+      "Con muốn được thưởng tiền",
       "Con không thích đi học",
       "Con muốn khoe với bạn",
-      "Con yêu thương, quan tâm gia đình"
+      "Con yêu thương gia đình"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý nghĩa của việc làm việc nhà.\nDấu hiệu nhận biết: Việc nhà giúp những người trong gia đình.\nCách nghĩ: Con làm việc nhà thì bố mẹ đỡ vất vả. Đó là vì con thế nào với gia đình?\nTự kiểm tra: Ý nghĩa không phải là được thưởng hay được khen."
@@ -1143,10 +1143,10 @@
      "id": "t3-q8",
      "q": "Thấy chậu cây ngoài hiên bị héo, con nên làm gì?",
      "options": [
-      "Mặc kệ cây",
+      "Mặc kệ cây héo dần",
       "Tự lấy nước tưới cây",
-      "Nhổ cây vứt đi",
-      "Đợi bố tưới"
+      "Nhổ cây rồi vứt đi",
+      "Đợi bố về tưới cây"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Việc nên làm khi thấy cây héo.\nDấu hiệu nhận biết: Cây héo vì thiếu gì?\nCách nghĩ: Việc tưới cây con làm được không? Có cần đợi ai nhắc không?\nTự kiểm tra: Tự giác là thấy việc thì tự làm."
@@ -1167,10 +1167,10 @@
      "id": "t3-q10",
      "q": "Bố mẹ đi làm vất vả. Con đã lớn, con nên:",
      "options": [
-      "Đòi bố mẹ mua đồ chơi",
-      "Chơi cả ngày",
-      "Làm việc nhà vừa sức để giúp bố mẹ",
-      "Để bố mẹ làm hết"
+      "Đòi bố mẹ mua thêm đồ chơi",
+      "Chơi cả ngày cho thích",
+      "Làm giúp việc nhà vừa sức",
+      "Để bố mẹ làm hết mọi việc"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Việc con nên làm để giúp bố mẹ.\nDấu hiệu nhận biết: Bố mẹ vất vả.\nCách nghĩ: Làm gì để bố mẹ đỡ mệt?\nTự kiểm tra: Đòi hỏi thêm làm bố mẹ vất vả hơn."
@@ -1191,10 +1191,10 @@
      "id": "t3-q12",
      "q": "Đi học về, con vứt cặp, giày dép lung tung. Con nên sửa thế nào?",
      "options": [
-      "Để mẹ cất hộ",
+      "Để mẹ đi cất hộ cho",
       "Vứt vào gầm giường",
       "Mặc kệ, mai lại dùng",
-      "Tự cất cặp, xếp giày dép gọn gàng"
+      "Tự cất cặp và giày dép"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách sửa thói quen vứt đồ lung tung.\nDấu hiệu nhận biết: Đồ là của con.\nCách nghĩ: Đồ của mình ai nên cất? Cất thế nào cho gọn?\nTự kiểm tra: Nhờ người khác hay giấu vào gầm giường đều chưa tốt."
@@ -1227,10 +1227,10 @@
      "id": "t3-q15",
      "q": "Vì sao con nên tự dọn góc học tập của mình?",
      "options": [
-      "Vì sợ bị mẹ phạt",
-      "Vì để khoe với bạn",
-      "Vì đó là việc của mình, giúp mình tự lập",
-      "Vì không còn ai làm"
+      "Vì sợ bị mẹ phạt, mẹ mắng",
+      "Vì muốn khoe với bạn",
+      "Vì đó là việc của mình",
+      "Vì muốn được mẹ thưởng tiền"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lý do tự dọn góc học tập.\nDấu hiệu nhận biết: Góc học tập là của ai?\nCách nghĩ: Tự làm việc của mình giúp con trở thành người thế nào?\nTự kiểm tra: Lý do tốt đến từ trách nhiệm, không phải sợ phạt."
@@ -1263,10 +1263,10 @@
      "id": "t3-q18",
      "q": "Bạn Su nói: \"Việc nhà là việc của người lớn, trẻ con không phải làm.\" Con thấy thế nào?",
      "options": [
-      "Đúng, trẻ con chỉ cần chơi",
-      "Đúng, việc nhà rất nguy hiểm",
-      "Đúng, bố mẹ phải làm hết",
-      "Chưa đúng, trẻ em cũng nên làm việc vừa sức"
+      "Đúng, trẻ em cần chơi cả ngày thôi",
+      "Đúng, việc nhà nào cũng nguy hiểm",
+      "Đúng, bố mẹ phải làm hết mọi việc",
+      "Chưa đúng, trẻ em cũng nên làm"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nhận xét ý của Su.\nDấu hiệu nhận biết: Bài học nói về việc nhà vừa sức của trẻ 6–7 tuổi.\nCách nghĩ: Con có làm được việc gấp quần áo, đổ rác không? Vậy trẻ em có nên làm không?\nTự kiểm tra: Không phải việc nhà nào cũng nguy hiểm."
@@ -1299,9 +1299,9 @@
      "id": "t3-q21",
      "q": "Bạn Mít rửa bát giúp mẹ nhưng làm vỡ một cái. Mít nên làm gì?",
      "options": [
-      "Giấu mảnh vỡ đi",
-      "Không bao giờ rửa bát nữa",
-      "Nói thật với mẹ và lần sau cẩn thận hơn",
+      "Giấu mảnh vỡ và lờ đi",
+      "Thôi không rửa bát nữa",
+      "Nói thật và xin lỗi mẹ",
       "Đổ lỗi cho con mèo"
      ],
      "answer": 2,
@@ -1326,7 +1326,7 @@
       "Nhờ ông bà dọn đồ chơi hộ",
       "Chạy nhảy ồn ào quanh nhà",
       "Đòi ông bà bế đi chơi",
-      "Lấy nước, quét nhà giúp ông bà"
+      "Quét nhà giúp ông bà"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc giúp ông bà.\nDấu hiệu nhận biết: Ông bà đã già, đi lại khó.\nCách nghĩ: Việc nhỏ nào con làm được để ông bà đỡ mệt?\nTự kiểm tra: Loại việc làm ông bà vất vả thêm."
@@ -1335,9 +1335,9 @@
      "id": "t3-q24",
      "q": "Thấy em bé làm đổ đồ chơi khắp nhà, con nên:",
      "options": [
-      "Mắng em rồi bỏ đi",
-      "Cùng em nhặt đồ chơi cất vào hộp",
-      "Mặc kệ, để mẹ dọn",
+      "Mắng em một trận rồi bỏ đi",
+      "Cùng em cất đồ chơi vào hộp",
+      "Mặc kệ, để mẹ về dọn",
       "Đá đồ chơi vào gầm tủ"
      ],
      "answer": 1,
@@ -1347,10 +1347,10 @@
      "id": "t3-q25",
      "q": "Việc nào KHÔNG phải tự giác làm việc nhà?",
      "options": [
-      "Đợi mẹ nhắc nhiều lần mới đổ rác",
-      "Tự tưới cây mỗi sáng",
+      "Đợi mẹ nhắc mãi mới đổ rác",
+      "Tự tưới cây vào mỗi sáng",
       "Tự gấp quần áo của mình",
-      "Tự nhặt rau giúp bà"
+      "Tự nhặt rau giúp bà nấu cơm"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tìm việc chưa tự giác.\nDấu hiệu nhận biết: Chú ý chữ \"KHÔNG\".\nCách nghĩ: Ba việc tự làm là tự giác. Việc nào phải chờ nhắc?\nTự kiểm tra: Đọc lại đề để chọn đúng việc chưa tốt."
@@ -1359,10 +1359,10 @@
      "id": "t3-q26",
      "q": "Con làm việc nhà xong, bố mẹ khen. Con nên:",
      "options": [
-      "Đòi bố mẹ thưởng tiền",
-      "Nghỉ luôn từ mai",
-      "Vui vẻ và tiếp tục làm mỗi ngày",
-      "Chỉ làm khi có khách"
+      "Đòi bố mẹ thưởng thêm tiền",
+      "Từ mai nghỉ, không làm nữa",
+      "Vui vẻ làm tiếp mỗi ngày",
+      "Đợi có khách đến mới làm"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Thái độ khi được khen.\nDấu hiệu nhận biết: Tự giác là làm đều đặn.\nCách nghĩ: Được khen rồi thì con nên giữ thói quen tốt hay bỏ đi?\nTự kiểm tra: Làm việc nhà không phải để đổi lấy tiền."
@@ -1385,8 +1385,8 @@
      "options": [
       "Ra ngoài chơi cho khỏi vướng",
       "Ngồi xem mọi người làm",
-      "Đi ngủ",
-      "Nhận một việc vừa sức và cùng làm"
+      "Vào giường nằm ngủ",
+      "Nhận một việc vừa sức"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc nên làm khi cả nhà dọn dẹp.\nDấu hiệu nhận biết: Đây là việc chung của gia đình.\nCách nghĩ: Con có thể làm việc gì: lau bàn, xếp sách, nhặt rác?\nTự kiểm tra: Đứng nhìn hay đi chơi là chưa tự giác."
@@ -1395,10 +1395,10 @@
      "id": "t3-q29",
      "q": "Nam muốn giúp mẹ nấu cơm nên tự bật bếp ga. Con khuyên Nam:",
      "options": [
-      "Nam giỏi quá, nấu luôn đi!",
-      "Nam bật to lửa lên cho nhanh!",
-      "Nam cứ làm, đừng nói với mẹ.",
-      "Bếp ga nguy hiểm, Nam nhặt rau giúp mẹ thôi!"
+      "Nam giỏi quá, bật bếp nấu luôn đi!",
+      "Nam bật to lửa lên cho nhanh chín!",
+      "Nam cứ làm, đừng nói với mẹ nhé!",
+      "Nam đừng bật, nhặt rau giúp mẹ thôi!"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lời khuyên cho Nam.\nDấu hiệu nhận biết: Nam muốn giúp mẹ nhưng chọn việc chưa phù hợp.\nCách nghĩ: Việc vừa sức và an toàn trong bếp là việc gì?\nTự kiểm tra: Loại lời khuyên khiến Nam gặp nguy hiểm."
@@ -1407,10 +1407,10 @@
      "id": "t3-q30",
      "q": "Ai cần làm việc nhà trong gia đình?",
      "options": [
-      "Chỉ mẹ",
-      "Mọi người, mỗi người làm việc vừa sức",
-      "Chỉ ông bà",
-      "Chỉ người giúp việc"
+      "Một mình mẹ làm hết",
+      "Mọi người trong nhà",
+      "Ông bà, vì ông bà rảnh",
+      "Người giúp việc làm hết"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Ai làm việc nhà.\nDấu hiệu nhận biết: Gia đình là của mọi người.\nCách nghĩ: Con, bố, mẹ, anh chị có cùng ở trong nhà không? Ai cũng góp sức được không?\nTự kiểm tra: Không nên để một người làm hết."
@@ -1474,10 +1474,10 @@
      "id": "t4-q2",
      "q": "Trong truyện \"Cậu bé chăn cừu\", vì sao khi sói đến thật không ai giúp cậu bé?",
      "options": [
-      "Vì mọi người đều đi vắng",
+      "Vì mọi người đều đi vắng cả",
       "Vì cậu kêu quá nhỏ",
-      "Vì mọi người sợ sói",
-      "Vì cậu đã nói dối nhiều lần nên không ai tin"
+      "Vì mọi người đều sợ sói",
+      "Vì cậu đã nói dối nhiều lần"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lý do không ai đến giúp cậu bé.\nDấu hiệu nhận biết: Trước đó cậu đã kêu \"Sói đến!\" để trêu mọi người.\nCách nghĩ: Bị lừa nhiều lần, mọi người còn tin lời cậu không?\nTự kiểm tra: Lý do nằm ở việc cậu bé đã làm trước đó."
@@ -1499,10 +1499,10 @@
      "id": "t4-q4",
      "q": "Đại bàng nâu đã nói dối mẹ điều gì?",
      "options": [
-      "Nói đã ăn cơm",
-      "Nói đã dọn tổ",
-      "Nói đã tập bay trong khi chỉ ngủ",
-      "Nói đại bàng đen trêu mình"
+      "Nói là đã ăn hết cơm",
+      "Nói là đã dọn tổ sạch sẽ",
+      "Nói là đã tập bay rồi",
+      "Nói là bị đại bàng đen trêu"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Điều đại bàng nâu nói dối.\nDấu hiệu nhận biết: Mẹ hỏi các con đã làm việc mẹ dặn chưa.\nCách nghĩ: Mẹ dặn các con làm gì? Đại bàng nâu đã làm gì thay vào đó?\nTự kiểm tra: Lời nói dối liên quan tới việc tập bay."
@@ -1511,10 +1511,10 @@
      "id": "t4-q5",
      "q": "Chuyện gì xảy ra với đại bàng nâu vào ngày bay?",
      "options": [
-      "Bay cao nhất đàn",
-      "Được mẹ khen giỏi",
-      "Run sợ và rơi xuống biển",
-      "Bay đi chơi xa"
+      "Bay cao nhất trong đàn",
+      "Được mẹ khen bay giỏi",
+      "Sợ quá, rơi xuống biển",
+      "Bay đi chơi, không về tổ"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Kết cục của đại bàng nâu.\nDấu hiệu nhận biết: Đại bàng nâu không tập luyện.\nCách nghĩ: Không tập bay thì đến ngày bay có bay được không?\nTự kiểm tra: Kết cục của bạn nói dối không phải là được khen."
@@ -1535,10 +1535,10 @@
      "id": "t4-q7",
      "q": "Con đang chơi xếp hình, mẹ hỏi: \"Con đang ôn bài à?\" Con nên trả lời thế nào?",
      "options": [
-      "Vâng, con đang ôn bài ạ.",
-      "Con ôn xong hết rồi ạ.",
-      "Em con đang chơi, không phải con.",
-      "Con đang chơi xếp hình ạ, con sẽ ôn bài ngay."
+      "Vâng, con đang ngồi ôn bài đây ạ!",
+      "Con ôn xong hết bài từ lâu rồi ạ!",
+      "Em đang chơi đấy ạ, không phải con!",
+      "Con đang chơi, con sẽ ôn bài ngay ạ!"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Câu trả lời thật thà với mẹ.\nDấu hiệu nhận biết: Con thật sự đang làm gì?\nCách nghĩ: Nói đúng việc mình đang làm, rồi hứa làm việc cần làm.\nTự kiểm tra: Câu nào nói sai sự thật thì loại."
@@ -1548,9 +1548,9 @@
      "q": "Khi nói dối, điều gì có thể xảy ra?",
      "options": [
       "Mọi người quý mình hơn",
-      "Mọi người không tin mình nữa",
-      "Mình học giỏi hơn",
-      "Mình có thêm bạn"
+      "Không ai tin mình nữa",
+      "Mình sẽ học giỏi hơn",
+      "Mình có thêm nhiều bạn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Hậu quả của nói dối.\nDấu hiệu nhận biết: Nhớ truyện \"Cậu bé chăn cừu\".\nCách nghĩ: Bị lừa rồi, người khác còn tin lời mình không?\nTự kiểm tra: Nói dối không mang lại điều tốt."
@@ -1559,10 +1559,10 @@
      "id": "t4-q9",
      "q": "Bin làm vỡ cốc, mẹ hỏi ai làm. Bin nên nói gì?",
      "options": [
-      "Con làm vỡ ạ, con xin lỗi mẹ.",
-      "Con mèo làm vỡ đấy ạ.",
-      "Con không biết gì cả.",
-      "Em Na làm vỡ ạ."
+      "Con làm vỡ ạ, con xin lỗi!",
+      "Con mèo làm vỡ đấy ạ!",
+      "Con không biết, con ngủ mà!",
+      "Em Na làm vỡ cốc đấy ạ!"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Câu trả lời thật thà của Bin.\nDấu hiệu nhận biết: Ai đã làm vỡ cốc?\nCách nghĩ: Nói thật và nhận lỗi thì mẹ sẽ thế nào?\nTự kiểm tra: Đổ cho mèo, cho em là nói dối."
@@ -1571,10 +1571,10 @@
      "id": "t4-q10",
      "q": "Được điểm kém, Tũn sợ mẹ buồn. Tũn nên làm gì?",
      "options": [
-      "Giấu bài kiểm tra đi",
-      "Nói với mẹ là được điểm tốt",
-      "Nói thật với mẹ và hứa cố gắng hơn",
-      "Xé bài kiểm tra"
+      "Giấu bài kiểm tra vào tủ",
+      "Khoe với mẹ là được điểm tốt",
+      "Nói thật và xin lỗi mẹ",
+      "Xé bài kiểm tra và vứt đi"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Việc Tũn nên làm.\nDấu hiệu nhận biết: Sợ mẹ buồn nhưng vẫn phải thật thà.\nCách nghĩ: Nói thật rồi làm gì để lần sau tốt hơn?\nTự kiểm tra: Giấu, xé, nói sai đều là không thật thà."
@@ -1595,10 +1595,10 @@
      "id": "t4-q12",
      "q": "Vì sao con nên nói thật?",
      "options": [
-      "Để được thưởng tiền",
+      "Để được bố mẹ thưởng tiền",
       "Để không phải đi học",
-      "Để bạn sợ mình",
-      "Để mọi người tin yêu mình"
+      "Để các bạn sợ mình",
+      "Để mọi người tin mình"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lý do nên nói thật.\nDấu hiệu nhận biết: Ngược với hậu quả của nói dối.\nCách nghĩ: Nói dối thì mất lòng tin. Vậy nói thật thì sao?\nTự kiểm tra: Lý do không phải là phần thưởng."
@@ -1610,7 +1610,7 @@
       "Khen đồ chơi của Bi đẹp",
       "Sang nhà Bi chơi",
       "Thích sưu tầm đồ chơi",
-      "Tự ý lấy ô tô đồ chơi của Bi mang về"
+      "Tự ý lấy ô tô của Bi"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc làm sai của Ben.\nDấu hiệu nhận biết: Bài 21 dạy không tự ý lấy đồ của người khác.\nCách nghĩ: Ben đã làm gì với chiếc ô tô khi Bi không biết?\nTự kiểm tra: Khen đồ chơi đẹp hay sang nhà bạn chơi không có gì sai."
@@ -1631,10 +1631,10 @@
      "id": "t4-q15",
      "q": "Cuối câu chuyện, Ben đã làm gì?",
      "options": [
-      "Giấu ô tô kĩ hơn",
-      "Tặng ô tô cho bạn khác",
-      "Nghe lời mẹ, trả lại ô tô cho Bi",
-      "Đổ lỗi cho em mình"
+      "Giấu ô tô thật kĩ trong tủ",
+      "Đem ô tô tặng cho bạn khác",
+      "Đem trả lại ô tô cho Bi",
+      "Đổ lỗi cho em mình lấy"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Việc Ben làm cuối truyện.\nDấu hiệu nhận biết: Mẹ Ben đã nhắc nhở Ben.\nCách nghĩ: Biết mình sai, Ben sửa sai bằng cách nào?\nTự kiểm tra: Giấu đi hay đổ lỗi là tiếp tục sai."
@@ -1691,10 +1691,10 @@
      "id": "t4-q20",
      "q": "Mượn đồ của bạn xong, con nên làm gì?",
      "options": [
-      "Giữ luôn làm của mình",
-      "Vứt lên bàn bạn",
-      "Trả lại bạn và nói lời cảm ơn",
-      "Cho bạn khác mượn tiếp"
+      "Giữ luôn và cất vào tủ",
+      "Vứt bừa lên bàn của bạn",
+      "Trả lại và cảm ơn bạn",
+      "Đem cho bạn khác mượn tiếp"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Việc nên làm sau khi mượn đồ.\nDấu hiệu nhận biết: Đồ vẫn là của bạn.\nCách nghĩ: Dùng xong thì trả cho ai? Nói lời gì với bạn?\nTự kiểm tra: Giữ luôn hay cho người khác mượn là không đúng."
@@ -1703,9 +1703,9 @@
      "id": "t4-q21",
      "q": "Vì sao không được tự ý lấy đồ của người khác?",
      "options": [
-      "Vì đồ đó không đẹp",
-      "Vì sợ bố mẹ biết",
-      "Vì đó là thói xấu, làm người khác buồn",
+      "Vì đồ của người khác xấu",
+      "Vì đồ của mình nhiều hơn",
+      "Vì sẽ làm người khác buồn",
       "Vì đồ của người khác bị hỏng"
      ],
      "answer": 2,
@@ -1715,7 +1715,7 @@
      "id": "t4-q22",
      "q": "Bạn nào cần được nhắc nhở?",
      "options": [
-      "Bạn Long lấy bánh trong cặp bạn ăn khi bạn ra chơi",
+      "Bạn Long tự lấy bánh của bạn",
       "Bạn Hoa hỏi mượn tẩy của bạn",
       "Bạn Mai trả lại bút cho bạn",
       "Bạn Nam cảm ơn khi mượn sách"
@@ -1740,9 +1740,9 @@
      "q": "Bạn Mi cho con mượn hộp bút màu. Con làm gãy một cây. Con nên:",
      "options": [
       "Giấu cây bút gãy đi",
-      "Nói thật với Mi và xin lỗi bạn",
-      "Trả lại, không nói gì",
-      "Nói là bút gãy từ trước"
+      "Nói thật và xin lỗi Mi",
+      "Trả lại Mi, không nói gì",
+      "Bảo là bút gãy từ trước"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Việc nên làm khi làm hỏng đồ đi mượn.\nDấu hiệu nhận biết: Bài 20 và 21 đều nói về thật thà.\nCách nghĩ: Lỡ làm hỏng đồ của bạn, con cần thật thà thế nào?\nTự kiểm tra: Giấu hay nói sai là không thật thà."
@@ -1751,10 +1751,10 @@
      "id": "t4-q25",
      "q": "Câu nào là lời hỏi mượn lịch sự?",
      "options": [
-      "Bạn cho mình mượn cái tẩy nhé!",
-      "Đưa cái tẩy đây!",
+      "Cho mình mượn cái tẩy nhé!",
+      "Đưa ngay cái tẩy đây!",
       "Tẩy của cậu là của tớ!",
-      "Tớ lấy cái tẩy đấy!"
+      "Tớ lấy cái tẩy này đấy!"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tìm lời hỏi mượn lịch sự.\nDấu hiệu nhận biết: Lời hỏi mượn cần có ý xin phép.\nCách nghĩ: Câu nào để cho bạn được đồng ý hoặc không?\nTự kiểm tra: Câu ra lệnh không phải là hỏi mượn."
@@ -1764,9 +1764,9 @@
      "q": "Bạn Su nói dối cô là quên vở ở nhà, thật ra chưa làm bài. Con khuyên Su:",
      "options": [
       "Su nói dối giỏi lắm!",
-      "Lần sau Su bảo bị ốm cho dễ.",
-      "Su nói thật với cô và làm bài ngay nhé!",
-      "Su chép bài của tớ cho nhanh."
+      "Lần sau Su bảo bị ốm cho dễ!",
+      "Su nên nói thật với cô nhé!",
+      "Su chép bài của tớ cho nhanh!"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lời khuyên cho Su.\nDấu hiệu nhận biết: Su đã nói dối cô.\nCách nghĩ: Su cần sửa lời nói dối và việc chưa làm thế nào?\nTự kiểm tra: Loại lời khuyên dạy Su nói dối thêm hoặc chép bài."
@@ -1775,10 +1775,10 @@
      "id": "t4-q27",
      "q": "Ở nhà bạn, con thấy món đồ chơi rất đẹp. Con nên làm gì?",
      "options": [
-      "Bỏ vào túi mang về",
-      "Khen đẹp và hỏi mượn bạn chơi cùng",
-      "Giấu đi để lần sau lấy",
-      "Đòi bạn cho luôn"
+      "Bỏ vào túi rồi mang về nhà",
+      "Hỏi mượn bạn để cùng chơi",
+      "Giấu đi để lần sau đến lấy",
+      "Đòi bạn cho mình luôn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Việc nên làm khi thích đồ chơi của bạn.\nDấu hiệu nhận biết: Giống tình huống của Ben.\nCách nghĩ: Ben đã làm sai thế nào? Con nên làm khác Ben ra sao?\nTự kiểm tra: Lấy hay giấu đi là lặp lại lỗi của Ben."
@@ -1790,7 +1790,7 @@
       "Giật lấy đồ của bạn",
       "Nói xấu bạn với cả lớp",
       "Đợi bạn đi vắng thì lấy",
-      "Vui vẻ chấp nhận, không lấy đồ của bạn"
+      "Vui vẻ, không mượn nữa"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc nên làm khi bạn không cho mượn.\nDấu hiệu nhận biết: Đồ là của bạn, bạn có quyền quyết định.\nCách nghĩ: Khi bạn chưa đồng ý, con có được dùng không?\nTự kiểm tra: Giật hay lén lấy đều là tự ý lấy."
@@ -1811,8 +1811,8 @@
      "id": "t4-q30",
      "q": "Thật thà là:",
      "options": [
-      "Nói hay, nói nhiều",
-      "Nói thật, không lấy đồ của người khác",
+      "Nói hay, kể chuyện rất vui",
+      "Nói thật, không lấy đồ bạn",
       "Có nhiều đồ chơi đẹp",
       "Học giỏi nhất lớp"
      ],
@@ -1891,10 +1891,10 @@
      "id": "t5-q3",
      "q": "Khi nhận lại tiền, bà Còng thế nào?",
      "options": [
-      "Cảm động, ôm hai cháu và khen các cháu ngoan",
-      "Mắng hai cháu",
-      "Không nói gì",
-      "Buồn vì mất tiền"
+      "Cảm động, khen hai cháu ngoan",
+      "Tức giận, mắng hai cháu hư",
+      "Lặng im, không nói câu nào",
+      "Buồn bã vì bị mất tiền"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cảm xúc của bà Còng.\nDấu hiệu nhận biết: Bà được nhận lại tiền đã đánh rơi.\nCách nghĩ: Được trả lại đồ bị mất, người mất thấy thế nào? Bà sẽ nói gì với hai cháu?\nTự kiểm tra: Bà đã nhận lại tiền nên không còn buồn."
@@ -1905,8 +1905,8 @@
      "options": [
       "Vì đồ nhặt được không đẹp",
       "Vì sợ bị công an bắt",
-      "Vì người mất đồ rất buồn, tiếc",
-      "Vì không có chỗ để cất"
+      "Vì người mất đồ rất buồn",
+      "Vì nhà không có chỗ để cất"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lý do trả lại của rơi.\nDấu hiệu nhận biết: Nghĩ tới người bị mất đồ.\nCách nghĩ: Nếu con đánh rơi đồ mình quý, con thấy thế nào?\nTự kiểm tra: Lý do phải xuất phát từ việc thương người mất đồ."
@@ -1927,10 +1927,10 @@
      "id": "t5-q6",
      "q": "Nhặt được của rơi, nhưng không biết của ai, con có thể nhờ ai giúp?",
      "options": [
-      "Thầy cô, bố mẹ hoặc chú công an",
-      "Người lạ đi đường",
-      "Em bé ở nhà",
-      "Bạn nhỏ hơn mình"
+      "Thầy cô hoặc chú công an",
+      "Người lạ đang đi trên đường",
+      "Em bé đang chơi ở nhà",
+      "Bạn nào nhỏ hơn mình"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Người có thể giúp trả lại của rơi.\nDấu hiệu nhận biết: Phải là người lớn, tin cậy.\nCách nghĩ: Ai sẽ giúp con tìm đúng người mất đồ?\nTự kiểm tra: Không đưa đồ cho người lạ."
@@ -1941,8 +1941,8 @@
      "options": [
       "Bạn Hải nhặt được tiền, mua kẹo ăn",
       "Bạn Tú nhặt được mũ, giấu vào cặp",
-      "Bạn Ngọc thấy ví rơi, đá sang một bên",
-      "Bạn Lan nhặt được bút, đưa cô giáo trả lại bạn"
+      "Bạn Ngọc thấy ví rơi, đá sang bên",
+      "Bạn Lan nhặt được bút, đưa cô giáo"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm bạn làm việc tốt.\nDấu hiệu nhận biết: Bài 22 nói về trả lại của rơi.\nCách nghĩ: Bạn nào giúp đồ về với người mất?\nTự kiểm tra: Tiêu, giấu, đá đi đều không trả được đồ cho người mất."
@@ -1951,10 +1951,10 @@
      "id": "t5-q8",
      "q": "Bạn Su nói: \"Tớ nhặt được thì là của tớ.\" Con thấy thế nào?",
      "options": [
-      "Đúng, ai nhặt được là của người đó",
-      "Chưa đúng, đồ đó vẫn là của người đánh mất",
+      "Đúng, vì ai nhặt thì người ấy được",
+      "Chưa đúng, vì đồ có người chủ",
       "Đúng, vì người mất không biết",
-      "Đúng, vì đồ nằm dưới đất"
+      "Đúng, vì đồ nằm ở dưới đất"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nhận xét ý của Su.\nDấu hiệu nhận biết: Đồ rơi vẫn có người chủ.\nCách nghĩ: Người đánh rơi có muốn mất đồ không? Đồ thuộc về ai?\nTự kiểm tra: Nằm dưới đất không làm đồ đổi chủ."
@@ -1976,9 +1976,9 @@
      "q": "Tranh: một bạn nhặt được ví, coi là của mình. Con khuyên bạn:",
      "options": [
       "Bạn chia cho tớ một nửa nhé!",
-      "Bạn giấu kĩ vào!",
-      "Bạn nhờ người lớn trả lại cho người mất nhé!",
-      "Bạn vứt cái ví đi!"
+      "Bạn giấu cái ví thật kĩ vào!",
+      "Bạn nhờ người lớn trả lại nhé!",
+      "Bạn vứt cái ví vào thùng rác đi!"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lời khuyên cho bạn nhặt được ví.\nDấu hiệu nhận biết: Ví là của người khác.\nCách nghĩ: Làm sao để ví về đúng với người mất?\nTự kiểm tra: Chia nhau hay vứt đi đều không đúng."
@@ -2024,10 +2024,10 @@
      "id": "t5-q14",
      "q": "Giờ uống sữa, Mai vô ý làm đổ sữa vào áo bạn. Mai nên nói gì?",
      "options": [
-      "Tại bạn ngồi gần quá!",
-      "Mình xin lỗi bạn, để mình lau giúp bạn nhé!",
-      "Không phải tớ làm đâu!",
-      "Áo bạn bẩn sẵn rồi mà!"
+      "Tại bạn ngồi gần mình quá!",
+      "Xin lỗi, để mình lau cho nhé!",
+      "Không phải tớ, tớ không biết!",
+      "Áo của bạn bẩn sẵn rồi mà!"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lời nói của Mai.\nDấu hiệu nhận biết: Mai đã làm bẩn áo bạn.\nCách nghĩ: Lời nào vừa nhận lỗi vừa sửa lỗi?\nTự kiểm tra: Lời đổ lỗi hay chối là chưa đúng."
@@ -2036,10 +2036,10 @@
      "id": "t5-q15",
      "q": "Tranh: ba bạn đá bóng làm vỡ kính nhà hàng xóm rồi bỏ chạy. Ba bạn đó:",
      "options": [
-      "Rất dũng cảm",
-      "Biết nhận lỗi",
-      "Không biết nhận lỗi, không nên làm theo",
-      "Đá bóng giỏi, đáng khen"
+      "Rất dũng cảm, đáng khen",
+      "Biết nhận lỗi, sửa lỗi",
+      "Chưa biết nhận lỗi",
+      "Đá bóng giỏi, nên học theo"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nhận xét ba bạn trong tranh.\nDấu hiệu nhận biết: Các bạn làm vỡ kính rồi bỏ chạy.\nCách nghĩ: Bỏ chạy có phải là nhận lỗi không?\nTự kiểm tra: Biết nhận lỗi là xin lỗi và sửa lỗi."
@@ -2048,8 +2048,8 @@
      "id": "t5-q16",
      "q": "Nếu là một trong ba bạn làm vỡ kính, con nên làm gì?",
      "options": [
-      "Đến xin lỗi bác hàng xóm, nhờ bố mẹ giúp sửa",
-      "Chạy về nhà trốn",
+      "Đến xin lỗi bác hàng xóm",
+      "Chạy thật nhanh về nhà trốn",
       "Nói là bạn khác làm vỡ",
       "Giả vờ không biết gì"
      ],
@@ -2084,10 +2084,10 @@
      "id": "t5-q19",
      "q": "Vì sao cần biết nhận lỗi?",
      "options": [
-      "Để được tha thứ, yêu quý và tin tưởng",
-      "Để được thưởng quà",
-      "Để không phải sửa lỗi",
-      "Để được làm sai tiếp"
+      "Để được mọi người tha thứ",
+      "Để được bố mẹ thưởng quà",
+      "Để không phải sửa lỗi nữa",
+      "Để lần sau được làm sai tiếp"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ý nghĩa của nhận lỗi.\nDấu hiệu nhận biết: Người biết nhận lỗi thì người khác nghĩ thế nào về mình?\nCách nghĩ: Khi bạn xin lỗi con chân thành, con có tha thứ cho bạn không?\nTự kiểm tra: Nhận lỗi đi kèm với sửa lỗi, không phải để làm sai tiếp."
@@ -2096,10 +2096,10 @@
      "id": "t5-q20",
      "q": "Biết nhận lỗi thể hiện con là người:",
      "options": [
-      "Nhút nhát",
-      "Hay nói dối",
-      "Dũng cảm và thật thà",
-      "Kém cỏi"
+      "Nhút nhát, sợ sệt",
+      "Hay nói dối mọi người",
+      "Dũng cảm, thật thà",
+      "Kém cỏi hơn các bạn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Đức tính của người biết nhận lỗi.\nDấu hiệu nhận biết: Bài 23 thuộc chủ đề \"Thật thà\".\nCách nghĩ: Dám nói \"đó là lỗi của con\" có cần can đảm không?\nTự kiểm tra: Chọn từ khen."
@@ -2109,8 +2109,8 @@
      "q": "Lời xin lỗi như thế nào là đúng?",
      "options": [
       "Nói lí nhí rồi chạy đi",
-      "Vừa nói vừa cười trêu",
-      "Nói chân thành, nhìn vào người mình có lỗi",
+      "Vừa nói vừa cười trêu bạn",
+      "Nói chân thành, nhìn vào bạn",
       "Nói cho xong, không nhìn bạn"
      ],
      "answer": 2,
@@ -2120,10 +2120,10 @@
      "id": "t5-q22",
      "q": "Bạn Tít làm rách sách của bạn nhưng nói là sách rách từ trước. Con khuyên Tít:",
      "options": [
-      "Tít nhận lỗi và dán lại sách cho bạn nhé!",
-      "Tít nói thế là khôn đấy!",
-      "Tít giấu sách đi cho nhanh.",
-      "Tít đổ cho bạn khác cũng được."
+      "Tít nên nhận lỗi, dán lại sách!",
+      "Tít nói thế là khôn đấy, giỏi lắm!",
+      "Tít giấu sách đi cho nhanh!",
+      "Tít đổ cho bạn khác cũng được!"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lời khuyên cho Tít.\nDấu hiệu nhận biết: Tít đã chối lỗi.\nCách nghĩ: Tít cần nhận lỗi và sửa lỗi bằng cách nào?\nTự kiểm tra: Loại lời khuyên giúp Tít chối hay đổ lỗi."
@@ -2132,10 +2132,10 @@
      "id": "t5-q23",
      "q": "Khi bạn xin lỗi mình chân thành, con nên:",
      "options": [
-      "Giận bạn mãi",
+      "Giận bạn mãi, không chơi nữa",
       "Mách cô để bạn bị phạt",
-      "Làm lại bạn cho bằng",
-      "Tha thứ và tiếp tục chơi vui với bạn"
+      "Trêu lại bạn cho bõ tức",
+      "Tha lỗi, chơi vui với bạn"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Thái độ khi được xin lỗi.\nDấu hiệu nhận biết: Bạn đã biết nhận lỗi.\nCách nghĩ: Bạn đã xin lỗi thật lòng, con có nên giận mãi không?\nTự kiểm tra: Trả đũa không giúp hai bạn vui hơn."
@@ -2145,9 +2145,9 @@
      "q": "Con nhặt được chiếc bút trong lớp, không biết của ai. Con nên:",
      "options": [
       "Bỏ vào hộp bút của mình",
-      "Hỏi các bạn hoặc đưa cô giáo",
-      "Vứt vào thùng rác",
-      "Bẻ đôi chơi"
+      "Hỏi xem bút của bạn nào",
+      "Vứt bút vào thùng rác",
+      "Bẻ đôi cái bút ra chơi"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách làm khi nhặt được bút trong lớp.\nDấu hiệu nhận biết: Bút là của một bạn trong lớp.\nCách nghĩ: Làm sao biết bút của bạn nào? Ai giúp được con?\nTự kiểm tra: Lấy làm của mình hay vứt đi đều không đúng."
@@ -2157,9 +2157,9 @@
      "q": "Hai bạn Tôm và Tép trong truyện là những bạn:",
      "options": [
       "Thật thà, tốt bụng",
-      "Tham lam",
-      "Lười biếng",
-      "Hay nói dối"
+      "Tham lam, ích kỉ",
+      "Lười biếng, ham chơi",
+      "Hay nói dối bà Còng"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nhận xét Tôm và Tép.\nDấu hiệu nhận biết: Hai bạn dẫn đường và trả tiền cho bà Còng.\nCách nghĩ: Giúp bà đi đường, trả lại tiền: đó là đức tính gì?\nTự kiểm tra: Chọn những từ khen."
@@ -2168,10 +2168,10 @@
      "id": "t5-q26",
      "q": "Mẹ dặn đi thẳng về nhà, Bi mải chơi về muộn làm mẹ lo. Bi nên nói gì?",
      "options": [
-      "Tại bạn rủ con đấy!",
-      "Con về sớm mà mẹ.",
-      "Con xin lỗi mẹ, lần sau con sẽ về đúng giờ.",
-      "Con có làm gì đâu."
+      "Tại bạn rủ con ở lại chơi đấy ạ!",
+      "Con về sớm mà, mẹ nhìn nhầm rồi!",
+      "Con xin lỗi, lần sau con về sớm ạ!",
+      "Con có làm gì sai đâu ạ!"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lời nói của Bi với mẹ.\nDấu hiệu nhận biết: Bi đã làm sai lời mẹ dặn.\nCách nghĩ: Lời nào vừa nhận lỗi vừa hứa sửa?\nTự kiểm tra: Đổ lỗi cho bạn hay chối đều chưa đúng."
@@ -2180,10 +2180,10 @@
      "id": "t5-q27",
      "q": "Người mất đồ thường buồn tiếc vì:",
      "options": [
-      "Đồ đó rất xấu",
-      "Đồ đó do công sức làm ra hoặc là quà người thân tặng",
-      "Họ không thích đồ đó",
-      "Họ có rất nhiều đồ"
+      "Đó là đồ rất xấu, rất cũ",
+      "Đó là đồ họ rất quý",
+      "Đó là đồ họ không thích",
+      "Họ có rất nhiều đồ như thế"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lý do người mất đồ buồn.\nDấu hiệu nhận biết: Nghĩ xem món đồ có ý nghĩa gì với chủ.\nCách nghĩ: Món quà ông bà tặng con, nếu mất con có tiếc không?\nTự kiểm tra: Đồ mình không thích thì không tiếc."
@@ -2192,10 +2192,10 @@
      "id": "t5-q28",
      "q": "Con lỡ làm vỡ lọ hoa của mẹ khi đang chạy nhảy. Con nên:",
      "options": [
-      "Giấu mảnh vỡ vào gầm tủ",
-      "Nói là gió làm đổ",
-      "Đi ra ngoài chơi như không có gì",
-      "Nói thật với mẹ, xin lỗi và hứa không chạy nhảy trong nhà"
+      "Giấu mảnh vỡ và nói dối mẹ",
+      "Nói với mẹ là gió làm đổ",
+      "Ra ngoài chơi như không có gì",
+      "Nói thật và xin lỗi mẹ ngay"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc nên làm khi làm vỡ lọ hoa.\nDấu hiệu nhận biết: Giống câu chuyện \"Cái bình hoa\".\nCách nghĩ: Nhận lỗi rồi hứa làm gì để không lặp lại?\nTự kiểm tra: Giấu đi hay đổ cho gió là không thật thà."
@@ -2295,10 +2295,10 @@
      "id": "t6-q3",
      "q": "Đèn dành cho người đi bộ màu đỏ, không có xe nào. Con nên làm gì?",
      "options": [
-      "Vẫn đứng chờ đến khi đèn xanh",
-      "Chạy nhanh sang đường",
+      "Đứng chờ đến khi đèn xanh",
+      "Chạy thật nhanh sang đường",
       "Đi từ từ sang đường",
-      "Nắm tay bạn chạy sang"
+      "Nắm tay bạn cùng chạy sang"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Việc làm khi đèn đỏ.\nDấu hiệu nhận biết: Đèn đỏ là lệnh gì?\nCách nghĩ: Không có xe thì đèn đỏ có đổi nghĩa không? Xe có thể đến bất ngờ không?\nTự kiểm tra: Đi nhanh hay đi chậm khi đèn đỏ đều sai."
@@ -2307,9 +2307,9 @@
      "id": "t6-q4",
      "q": "Khi sang đường, con nên làm thế nào?",
      "options": [
-      "Tự chạy sang thật nhanh",
+      "Buông tay mẹ, chạy sang trước",
       "Sang đường ở bất cứ chỗ nào",
-      "Nắm tay người lớn, đi trên vạch kẻ đường khi đèn xanh",
+      "Nắm tay người lớn, chờ đèn xanh",
       "Vừa đi vừa xem điện thoại"
      ],
      "answer": 2,
@@ -2319,10 +2319,10 @@
      "id": "t6-q5",
      "q": "Ngồi sau xe máy, con cần làm gì?",
      "options": [
-      "Đứng lên cho dễ nhìn",
+      "Đứng lên yên cho dễ nhìn",
       "Quay ngang quay ngửa đùa nghịch",
-      "Đội mũ bảo hiểm, ngồi ngay ngắn, bám chắc",
-      "Buông tay vẫy bạn"
+      "Đội mũ bảo hiểm, bám chắc",
+      "Buông tay, vẫy chào bạn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách ngồi xe máy an toàn.\nDấu hiệu nhận biết: Xe máy chạy nhanh, dễ bị ngã.\nCách nghĩ: Cái gì bảo vệ đầu? Ngồi thế nào để không bị ngã?\nTự kiểm tra: Đùa nghịch, buông tay dễ ngã xuống đường."
@@ -2343,10 +2343,10 @@
      "id": "t6-q7",
      "q": "Các bạn rủ nhau đá bóng ở lề đường. Con nên nói gì?",
      "options": [
-      "Hay quá, mình chơi luôn!",
-      "Mình chơi giữa đường cho rộng!",
-      "Chơi đi, có xe thì tránh!",
-      "Mình vào sân trường chơi cho an toàn nhé!"
+      "Hay quá, mình chơi ở đây luôn!",
+      "Mình ra giữa đường cho rộng!",
+      "Chơi đi, có xe đến thì tránh!",
+      "Mình vào sân trường chơi nhé!"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lời khuyên khi bạn rủ đá bóng ở lề đường.\nDấu hiệu nhận biết: Đá bóng gần đường thì bóng lăn ra đâu?\nCách nghĩ: Chơi ở đâu thì không có xe cộ qua lại?\nTự kiểm tra: Lời rủ chơi gần đường là nguy hiểm."
@@ -2367,22 +2367,22 @@
      "id": "t6-q9",
      "q": "Việc nào giúp con phòng, tránh tai nạn giao thông?",
      "options": [
-      "Chỉ vui chơi ở nơi an toàn, có rào chắn",
+      "Chơi trong sân có rào chắn",
       "Đuổi nhau trên đường",
-      "Đi xe đạp hàng ba",
-      "Thả diều ở ngã tư"
+      "Đạp xe hàng ba trên phố",
+      "Thả diều ở ngã tư đông xe"
      ],
      "answer": 0,
-     "hint": "Đề hỏi gì? Tìm việc an toàn khi tham gia giao thông.\nDấu hiệu nhận biết: Nơi vui chơi an toàn cách xa xe cộ.\nCách nghĩ: Chỗ nào có rào ngăn với đường?\nTự kiểm tra: Ba việc kia đều diễn ra trên đường."
+     "hint": "Đề hỏi gì? Tìm việc an toàn khi tham gia giao thông.\nDấu hiệu nhận biết: Nơi vui chơi an toàn cách xa xe cộ.\nCách nghĩ: Chỗ nào xe cộ không chạy vào được?\nTự kiểm tra: Ba việc kia đều diễn ra trên đường."
     },
     {
      "id": "t6-q10",
      "q": "Tai nạn giao thông có thể gây ra điều gì?",
      "options": [
-      "Được nghỉ học vui chơi",
-      "Không có hậu quả gì",
-      "Bị thương, gãy chân tay, nguy hiểm tính mạng",
-      "Chỉ làm bẩn quần áo"
+      "Được nghỉ học để vui chơi",
+      "Khoẻ mạnh hơn trước",
+      "Bị thương, gãy chân tay",
+      "Bẩn quần áo, không sao cả"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Hậu quả của tai nạn giao thông.\nDấu hiệu nhận biết: Xe va vào người rất mạnh.\nCách nghĩ: Bị xe va vào, cơ thể con sẽ thế nào?\nTự kiểm tra: Tai nạn không bao giờ là chuyện vui."
@@ -2404,10 +2404,10 @@
      "id": "t6-q12",
      "q": "Bố chở con đi học, con quên mũ bảo hiểm. Con nên:",
      "options": [
-      "Đi luôn cho kịp giờ",
-      "Lấy tay che đầu",
-      "Đội mũ vải thay",
-      "Quay vào lấy mũ đội rồi mới đi"
+      "Đi luôn cho kịp giờ học",
+      "Lấy tay che đầu là được",
+      "Đội mũ vải thay cũng được",
+      "Quay vào lấy mũ đội đã"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc nên làm khi quên mũ bảo hiểm.\nDấu hiệu nhận biết: Ngồi xe máy phải đội mũ bảo hiểm.\nCách nghĩ: Mũ vải hay bàn tay có bảo vệ đầu khi ngã không?\nTự kiểm tra: Muộn một chút còn hơn bị nguy hiểm."
@@ -2429,10 +2429,10 @@
      "id": "t6-q14",
      "q": "Nơi nào dễ xảy ra đuối nước?",
      "options": [
-      "Lớp học",
+      "Lớp học, thư viện",
       "Ao, hồ, sông, suối",
-      "Thư viện",
-      "Phòng ngủ"
+      "Phòng ngủ, phòng khách",
+      "Sân trường, bãi cỏ"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nơi dễ đuối nước.\nDấu hiệu nhận biết: Đuối nước xảy ra ở nơi có nước.\nCách nghĩ: Chỗ nào có nhiều nước, có chỗ sâu?\nTự kiểm tra: Loại nơi không có nước."
@@ -2441,9 +2441,9 @@
      "id": "t6-q15",
      "q": "Lớp học bơi đã đến bể bơi nhưng thầy chưa tới. Con nên làm gì?",
      "options": [
-      "Nhảy xuống bơi trước",
-      "Rủ bạn xuống chỗ sâu thi bơi",
-      "Đứng chờ thầy, không tự ý xuống nước",
+      "Nhảy xuống nước bơi trước",
+      "Rủ bạn ra chỗ sâu thi bơi",
+      "Đứng trên bờ chờ thầy",
       "Đẩy bạn xuống nước chơi"
      ],
      "answer": 2,
@@ -2466,9 +2466,9 @@
      "q": "Thấy biển báo \"Nước sâu, nguy hiểm\", con nên làm gì?",
      "options": [
       "Lại gần xem nước sâu thế nào",
-      "Tránh xa, không chơi và không tắm ở đó",
-      "Ném đá xuống chơi",
-      "Lội xuống thử"
+      "Tránh xa chỗ nước đó",
+      "Ném đá xuống nước chơi",
+      "Lội xuống thử một chút"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Việc làm khi thấy biển báo nước sâu.\nDấu hiệu nhận biết: Biển báo nhắc điều gì?\nCách nghĩ: Đã biết là nguy hiểm thì nên lại gần hay tránh xa?\nTự kiểm tra: Tò mò lại gần là nguy hiểm."
@@ -2477,10 +2477,10 @@
      "id": "t6-q18",
      "q": "Học bơi giúp con điều gì?",
      "options": [
-      "Không cần mặc áo phao nữa",
-      "Được tắm sông một mình",
-      "Được bơi chỗ nước sâu",
-      "Tự bảo vệ mình, phòng tránh đuối nước"
+      "Không cần mặc áo phao đi thuyền",
+      "Được ra sông tắm một mình",
+      "Được bơi ở chỗ nước thật sâu",
+      "Biết tự bảo vệ khi ở dưới nước"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lợi ích của việc học bơi.\nDấu hiệu nhận biết: Kết luận ở phần Khởi động Bài 25.\nCách nghĩ: Biết bơi thì khi xuống nước con an toàn hơn hay kém đi?\nTự kiểm tra: Biết bơi rồi vẫn phải cẩn thận, có người lớn trông."
@@ -2502,9 +2502,9 @@
      "q": "Các bạn rủ con lội xuống suối bắt cá. Con nên:",
      "options": [
       "Đi cùng các bạn cho vui",
-      "Đứng trên bờ cổ vũ",
-      "Từ chối và khuyên các bạn không xuống suối",
-      "Xuống chỗ nước nông trước"
+      "Đứng trên bờ cổ vũ các bạn",
+      "Khuyên các bạn đừng xuống suối",
+      "Xuống chỗ nước nông chơi trước"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Việc nên làm khi bị rủ lội suối.\nDấu hiệu nhận biết: Suối có thể có chỗ sâu, nước chảy xiết.\nCách nghĩ: Đi cùng hay cổ vũ có làm các bạn an toàn hơn không?\nTự kiểm tra: Chọn cách giữ an toàn cho cả mình và bạn."
@@ -2513,10 +2513,10 @@
      "id": "t6-q21",
      "q": "Thấy một bạn bị đuối nước, con nên làm gì?",
      "options": [
-      "Tự nhảy xuống cứu bạn",
+      "Tự mình nhảy xuống cứu bạn",
       "Chạy về nhà, không nói với ai",
-      "Gọi to người lớn và ném phao cho bạn",
-      "Đứng xem"
+      "Gọi to cho người lớn đến cứu",
+      "Đứng trên bờ xem bạn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Việc làm khi thấy người đuối nước.\nDấu hiệu nhận biết: Con còn nhỏ, chưa đủ sức cứu người dưới nước.\nCách nghĩ: Ai đủ sức cứu bạn? Vật gì giúp bạn nổi?\nTự kiểm tra: Tự nhảy xuống, con cũng có thể bị đuối nước."
@@ -2525,8 +2525,8 @@
      "id": "t6-q22",
      "q": "Tranh: bạn nhỏ chơi đùa sát bờ ao. Con khuyên bạn:",
      "options": [
-      "Bạn ra xa bờ ao, kẻo trượt chân ngã!",
-      "Bạn ra sát hơn nữa đi!",
+      "Bạn ra xa kẻo ngã xuống ao!",
+      "Bạn ra sát bờ hơn nữa đi!",
       "Bạn nhảy xuống ao tắm đi!",
       "Bạn cúi xuống soi mặt đi!"
      ],
@@ -2537,10 +2537,10 @@
      "id": "t6-q23",
      "q": "Đi tắm biển, con cần làm gì?",
      "options": [
-      "Bơi thật xa ra ngoài",
+      "Bơi ra thật xa, chỗ nước rất sâu",
       "Tắm một mình lúc trời tối",
-      "Tắm khi có sóng to",
-      "Tắm ở chỗ có người lớn trông, mặc áo phao"
+      "Đợi có sóng to rồi mới tắm",
+      "Mặc áo phao, có người lớn trông"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách tắm biển an toàn.\nDấu hiệu nhận biết: Ở biển có sóng, có chỗ sâu.\nCách nghĩ: Ai trông con? Vật gì giúp con nổi?\nTự kiểm tra: Bơi xa, tắm tối, tắm lúc sóng to đều nguy hiểm."
@@ -2550,8 +2550,8 @@
      "q": "Gần nhà có cái giếng không có nắp. Con nên làm gì?",
      "options": [
       "Cúi xuống nhìn đáy giếng",
-      "Không chơi gần giếng, báo người lớn đậy nắp",
-      "Ngồi lên thành giếng",
+      "Báo người lớn đậy nắp giếng",
+      "Trèo lên ngồi ở thành giếng",
       "Thả đồ chơi xuống giếng"
      ],
      "answer": 1,
@@ -2561,8 +2561,8 @@
      "id": "t6-q25",
      "q": "Bạn nào phòng, tránh đuối nước tốt?",
      "options": [
-      "Bạn Hà luôn mặc áo phao khi đi thuyền",
-      "Bạn Tú hay tắm sông một mình",
+      "Bạn Hà mặc áo phao khi đi thuyền",
+      "Bạn Tú hay ra sông tắm một mình",
       "Bạn Long thích chơi ở bờ ao",
       "Bạn Minh trèo lên thành bể nước"
      ],
@@ -2573,9 +2573,9 @@
      "id": "t6-q26",
      "q": "Vì sao không được chơi ở gần cống nước, bể nước?",
      "options": [
-      "Vì nước ở đó rất bẩn thôi",
-      "Vì người lớn không thích",
-      "Vì dễ ngã xuống và bị đuối nước",
+      "Vì nước ở đó lạnh hơn nước ao",
+      "Vì ở đó đông người, ồn ào",
+      "Vì dễ ngã xuống, bị đuối nước",
       "Vì ở đó không có đồ chơi"
      ],
      "answer": 2,
@@ -2585,10 +2585,10 @@
      "id": "t6-q27",
      "q": "Mẹ chở con đi qua ngã tư có đèn đỏ. Mẹ dừng xe lại. Mẹ đã:",
      "options": [
-      "Đi chậm chạp",
-      "Đi đúng luật, giữ an toàn",
-      "Làm mất thời gian",
-      "Đi sai luật"
+      "Đi chậm hơn các xe khác",
+      "Đi đúng luật giao thông",
+      "Làm mất thời gian của con",
+      "Đi sai luật giao thông"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nhận xét việc mẹ dừng xe.\nDấu hiệu nhận biết: Đèn đỏ nghĩa là gì?\nCách nghĩ: Dừng khi đèn đỏ là tuân theo điều gì?\nTự kiểm tra: Đối chiếu với điều con đã học về đèn tín hiệu."
@@ -2597,10 +2597,10 @@
      "id": "t6-q28",
      "q": "Đi học về, bạn rủ con đi tắm ao. Con nên nói gì?",
      "options": [
-      "Ừ, đi thôi, không ai biết!",
-      "Đi nhưng đừng xuống chỗ sâu!",
-      "Đợi tớ cất cặp rồi đi!",
-      "Tớ không đi đâu, tắm ao nguy hiểm lắm!"
+      "Ừ, đi thôi, không ai biết đâu!",
+      "Đi nhưng đừng xuống chỗ sâu nhé!",
+      "Đợi tớ cất cặp rồi mình cùng đi!",
+      "Tớ không đi, tắm ao nguy hiểm lắm!"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Câu trả lời khi bị rủ tắm ao.\nDấu hiệu nhận biết: Ao có thể có chỗ sâu, không có người lớn trông.\nCách nghĩ: Câu nào vừa từ chối vừa nói được lí do?\nTự kiểm tra: Đồng ý đi là đặt mình vào nguy hiểm."
@@ -2733,10 +2733,10 @@
      "id": "t7-q6",
      "q": "Thấy bật lửa trên bàn, con nên làm gì?",
      "options": [
-      "Không nghịch, nhờ người lớn cất đi",
+      "Nhờ người lớn cất đi",
       "Bật thử xem lửa thế nào",
       "Mang ra chơi với bạn",
-      "Đốt giấy chơi"
+      "Lấy bật lửa đốt giấy chơi"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Việc làm khi thấy bật lửa.\nDấu hiệu nhận biết: Bật lửa tạo ra lửa.\nCách nghĩ: Lửa có thể gây ra điều gì? Bật lửa nên để ở đâu?\nTự kiểm tra: Nghịch lửa dễ gây bỏng, gây cháy."
@@ -2745,10 +2745,10 @@
      "id": "t7-q7",
      "q": "Tranh: bạn nhỏ bốc thức ăn trên chảo đang nóng. Con khuyên bạn:",
      "options": [
-      "Bạn bốc nhanh lên kẻo hết!",
-      "Bạn bốc thêm cho tớ với!",
-      "Bạn dùng tay kia mà bốc!",
-      "Chảo đang nóng, bạn đợi người lớn lấy ra nhé!"
+      "Bạn bốc nhanh lên, kẻo hết đấy!",
+      "Bạn bốc thêm cho tớ một miếng với!",
+      "Bạn dùng tay kia mà bốc nhé!",
+      "Chảo nóng lắm, bạn đừng bốc nhé!"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lời khuyên cho bạn bốc đồ trên chảo.\nDấu hiệu nhận biết: Chảo đang nóng.\nCách nghĩ: Ai nên lấy thức ăn từ chảo nóng ra?\nTự kiểm tra: Bốc bằng tay nào cũng dễ bị bỏng."
@@ -2781,10 +2781,10 @@
      "id": "t7-q10",
      "q": "Tranh: bạn nhỏ tự rót nước sôi vào phích. Việc đó:",
      "options": [
-      "Nên làm để giúp mẹ",
-      "Rất giỏi, đáng khen",
-      "Không nên, dễ bị nước sôi làm bỏng",
-      "Không sao nếu rót nhanh"
+      "Nên làm để giúp đỡ mẹ",
+      "Rất giỏi, rất đáng khen",
+      "Không nên, vì dễ bị bỏng",
+      "Không sao nếu rót thật nhanh"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nhận xét việc tự rót nước sôi.\nDấu hiệu nhận biết: Nước sôi rất nóng, dễ đổ.\nCách nghĩ: Việc này có vừa sức với con không?\nTự kiểm tra: Muốn giúp mẹ, con chọn việc an toàn hơn."
@@ -2806,10 +2806,10 @@
      "id": "t7-q12",
      "q": "Bạn nào phòng, tránh bỏng tốt?",
      "options": [
-      "Bạn Tùng nghịch diêm",
+      "Bạn Tùng lấy diêm ra nghịch",
       "Bạn Hưng sờ nồi cơm đang nấu",
       "Bạn Bình chạy nhảy trong bếp",
-      "Bạn Lan đứng xa bếp khi mẹ nấu ăn"
+      "Bạn Lan đứng xa bếp đang nấu"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm bạn biết phòng tránh bỏng.\nDấu hiệu nhận biết: Bếp đang nấu rất nóng.\nCách nghĩ: Bạn nào giữ khoảng cách với chỗ nóng?\nTự kiểm tra: Ba bạn kia đều ở gần lửa, đồ nóng."
@@ -2843,10 +2843,10 @@
      "id": "t7-q15",
      "q": "Ngã có thể gây ra điều gì?",
      "options": [
-      "Làm con cao hơn",
-      "Làm con khoẻ hơn",
-      "Xước chân tay, chảy máu, gãy tay chân",
-      "Không sao cả"
+      "Chân tay dài ra, cao hơn",
+      "Người khoẻ mạnh hơn trước",
+      "Chảy máu, gãy chân tay",
+      "Vui vẻ, không đau gì cả"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Hậu quả của ngã.\nDấu hiệu nhận biết: Cơ thể va đập xuống đất.\nCách nghĩ: Khi bị ngã, con thường bị đau ở đâu?\nTự kiểm tra: Ngã không có lợi cho sức khoẻ."
@@ -2881,8 +2881,8 @@
      "options": [
       "Chạy thật nhanh qua sân",
       "Thi trượt trên sân ướt",
-      "Đẩy bạn cho bạn trượt",
-      "Đi chậm, không chạy đuổi nhau"
+      "Đẩy cho bạn trượt chân",
+      "Đi thật chậm qua sân"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc nên làm khi sân ướt.\nDấu hiệu nhận biết: Sân ướt thì trơn.\nCách nghĩ: Chạy nhanh trên chỗ trơn thì dễ thế nào?\nTự kiểm tra: Trò trượt, đẩy nhau rất dễ ngã."
@@ -2891,10 +2891,10 @@
      "id": "t7-q19",
      "q": "Tranh: các bạn đuổi nhau ở chỗ đang xây dựng nhiều cát sỏi. Việc đó:",
      "options": [
-      "Không nên, dễ vấp ngã bị thương",
-      "Nên làm vì chỗ đó rộng",
+      "Không nên, vì dễ vấp ngã",
+      "Nên làm, vì chỗ đó rộng",
       "Rất vui, nên rủ thêm bạn",
-      "An toàn vì có cát mềm"
+      "An toàn, vì có cát mềm"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nhận xét việc chơi ở công trường.\nDấu hiệu nhận biết: Chỗ xây dựng có cát, sỏi, gạch, sắt thép.\nCách nghĩ: Chạy ở đó con có dễ vấp vào vật cứng không?\nTự kiểm tra: Cát mềm nhưng sỏi, gạch thì không."
@@ -2905,7 +2905,7 @@
      "options": [
       "Chạy ngược chiều thang",
       "Ngồi xuống bậc thang",
-      "Đứng ngay ngắn, nắm tay vịn",
+      "Nắm chắc tay vịn",
       "Đùa nghịch với bạn"
      ],
      "answer": 2,
@@ -2927,7 +2927,7 @@
      "id": "t7-q22",
      "q": "Thấy anh lớn ngồi trên lưng trâu cho trâu chạy, con có nên bắt chước không?",
      "options": [
-      "Không, vì dễ bị ngã từ lưng trâu",
+      "Không, vì dễ bị ngã",
       "Có, vì trông rất oai",
       "Có, nếu trâu chạy chậm",
       "Có, vì anh lớn làm được"
@@ -2951,10 +2951,10 @@
      "id": "t7-q24",
      "q": "Minh rủ Nam vào ngôi nhà đang xây chưa có lan can để chơi trốn tìm. Nam nên nói gì?",
      "options": [
-      "Hay đấy, lên tầng cao nhất trốn!",
-      "Chỗ đó nguy hiểm, mình tìm chỗ khác chơi nhé!",
+      "Hay đấy, mình lên tầng cao nhất trốn!",
+      "Mình tìm chỗ khác an toàn hơn nhé!",
       "Ừ, đi nhanh kẻo người lớn biết!",
-      "Cậu đi trước, tớ theo sau!"
+      "Cậu đi trước đi, tớ theo sau!"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Câu trả lời của Nam.\nDấu hiệu nhận biết: Nhà đang xây chưa có lan can, tường chắn.\nCách nghĩ: Chơi ở trên cao không có chỗ chắn thì dễ thế nào?\nTự kiểm tra: Đồng ý đi là chơi ở chỗ nguy hiểm."
@@ -2975,10 +2975,10 @@
      "id": "t7-q26",
      "q": "Ở nhà, chỗ nào dễ trơn ngã?",
      "options": [
-      "Giường ngủ",
-      "Bàn học",
+      "Giường ngủ có nệm",
+      "Ghế ở bàn học",
       "Sàn nhà tắm ướt",
-      "Tủ sách"
+      "Kệ sách ở góc nhà"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Chỗ dễ trơn ngã trong nhà.\nDấu hiệu nhận biết: Trơn ngã xảy ra trên nền ướt.\nCách nghĩ: Chỗ nào trong nhà hay có nước trên sàn?\nTự kiểm tra: Loại chỗ không có nước."
@@ -2987,10 +2987,10 @@
      "id": "t7-q27",
      "q": "Bạn nào cần được nhắc nhở?",
      "options": [
-      "Bạn Lan đi cầu thang bám tay vịn",
-      "Bạn Hùng đu người trên lan can cầu thang",
+      "Bạn Lan lên cầu thang bám tay vịn",
+      "Bạn Hùng đu người trên lan can",
       "Bạn Mai đi chậm khi sân ướt",
-      "Bạn Hà đội mũ bảo hiểm khi đạp xe"
+      "Bạn Hà đội mũ khi đạp xe"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tìm bạn làm việc dễ gây ngã.\nDấu hiệu nhận biết: Có một bạn đang ở chỗ cao, không chắc chắn.\nCách nghĩ: Bạn nào làm việc có thể ngã từ trên cao?\nTự kiểm tra: Ba bạn kia đều làm đúng."
@@ -2999,10 +2999,10 @@
      "id": "t7-q28",
      "q": "Để phòng, tránh ngã, con cần nhớ:",
      "options": [
-      "Chạy thật nhanh để không ngã",
-      "Chỉ cần đi giày đẹp",
+      "Chạy thật nhanh thì không ngã",
+      "Đi giày đẹp là không ngã nữa",
       "Leo trèo khi không có ai nhìn",
-      "Không leo trèo, không chơi ở nơi nguy hiểm"
+      "Không leo trèo ở nơi nguy hiểm"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Điều cần nhớ để tránh ngã.\nDấu hiệu nhận biết: Kết luận của phần Vận dụng Bài 27.\nCách nghĩ: Ngã hay xảy ra khi leo trèo và khi chơi ở đâu?\nTự kiểm tra: Chạy nhanh làm dễ ngã hơn."
@@ -3011,10 +3011,10 @@
      "id": "t7-q29",
      "q": "Em bé đang bò gần bếp đang nấu. Con nên làm gì?",
      "options": [
-      "Để em bò tiếp",
+      "Để em bò chơi tiếp",
       "Đưa em lại gần xem lửa",
-      "Cho em cầm muỗng nồi canh",
-      "Bế em ra xa hoặc gọi người lớn"
+      "Cho em cầm muỗng múc canh",
+      "Bế em ra xa bếp"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc làm khi em bé ở gần bếp.\nDấu hiệu nhận biết: Bếp đang nấu, có lửa và đồ nóng.\nCách nghĩ: Làm sao cho em tránh xa chỗ nóng?\nTự kiểm tra: Để em ở gần bếp là nguy hiểm."
@@ -3023,10 +3023,10 @@
      "id": "t7-q30",
      "q": "Khi có đám cháy, con cần làm gì trước tiên?",
      "options": [
-      "Đứng lại xem lửa",
-      "Chạy ra chỗ an toàn và gọi to người lớn",
-      "Trốn vào gầm giường",
-      "Tự lấy nước dập lửa to"
+      "Đứng lại xem đám cháy to không",
+      "Chạy ra xa và gọi người lớn",
+      "Trốn vào gầm giường, gầm tủ",
+      "Tự mình lấy nước dập lửa to"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Việc đầu tiên khi có cháy.\nDấu hiệu nhận biết: Cháy rất nguy hiểm, có thể gây bỏng.\nCách nghĩ: Con cần tránh xa lửa và báo cho ai biết?\nTự kiểm tra: Trốn trong nhà hay tự dập lửa to rất nguy hiểm với trẻ nhỏ."
@@ -3091,10 +3091,10 @@
      "id": "t8-q2",
      "q": "Bị điện giật có thể gây ra điều gì?",
      "options": [
-      "Làm tóc đẹp hơn",
-      "Không sao cả",
-      "Chỉ hơi buồn cười",
-      "Tổn thương cơ thể, nguy hiểm tính mạng"
+      "Làm cho tóc đẹp hơn",
+      "Không sao, chỉ hơi tê tay",
+      "Buồn cười như bị cù",
+      "Nguy hiểm đến tính mạng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Hậu quả của điện giật.\nDấu hiệu nhận biết: Điện rất nguy hiểm với cơ thể người.\nCách nghĩ: Bài học nói điện giật có thể làm người bị ngừng thở. Vậy có nguy hiểm không?\nTự kiểm tra: Điện giật không bao giờ là chuyện đùa."
@@ -3104,9 +3104,9 @@
      "q": "Thả diều ở đâu thì an toàn?",
      "options": [
       "Bãi đất rộng, xa dây điện",
-      "Dưới đường dây điện",
-      "Gần trạm biến áp",
-      "Trên mái nhà"
+      "Dưới đường dây điện cao",
+      "Bãi cỏ, gần trạm biến áp",
+      "Trên mái nhà cao tầng"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nơi thả diều an toàn.\nDấu hiệu nhận biết: Diều bay cao, dây diều dài.\nCách nghĩ: Nếu diều vướng vào dây điện thì sao? Vậy nên thả ở đâu?\nTự kiểm tra: Mái nhà, gần điện đều nguy hiểm."
@@ -3115,10 +3115,10 @@
      "id": "t8-q4",
      "q": "Thấy dây điện bị đứt rơi xuống đất, con nên làm gì?",
      "options": [
-      "Nhặt lên cất đi",
-      "Lấy que khều thử",
-      "Tránh xa và báo người lớn",
-      "Bước qua cho nhanh"
+      "Nhặt lên, đem dây đi cất",
+      "Lấy que khều thử xem sao",
+      "Tránh xa, báo người lớn",
+      "Bước qua dây cho nhanh"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Việc làm khi thấy dây điện đứt.\nDấu hiệu nhận biết: Dây điện đứt vẫn có thể còn điện.\nCách nghĩ: Con nên ở gần hay ở xa? Ai sẽ xử lý giúp?\nTự kiểm tra: Chạm vào dây hay khều đều có thể bị giật."
@@ -3127,10 +3127,10 @@
      "id": "t8-q5",
      "q": "Áo của Minh bị ném lên cột điện. Minh định trèo lên lấy. Con khuyên Minh:",
      "options": [
-      "Minh trèo nhanh lên kẻo mất áo!",
-      "Minh lấy gậy sắt khều xuống!",
-      "Đừng trèo, nguy hiểm lắm, nhờ người lớn giúp nhé!",
-      "Minh bảo Quang trèo lên lấy!"
+      "Minh trèo nhanh lên, kẻo mất áo!",
+      "Minh lấy gậy sắt khều áo xuống đi!",
+      "Đừng trèo, nhờ người lớn giúp nhé!",
+      "Minh bảo Quang trèo lên lấy đi!"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lời khuyên cho Minh.\nDấu hiệu nhận biết: Cột điện có dây điện ở trên.\nCách nghĩ: Trèo cột điện có thể bị gì? Ai nên giúp lấy áo?\nTự kiểm tra: Gậy sắt dẫn điện; bảo bạn khác trèo cũng nguy hiểm."
@@ -3175,8 +3175,8 @@
      "id": "t8-q9",
      "q": "Bạn nào phòng, tránh điện giật tốt?",
      "options": [
-      "Bạn Lan nhắc em không nghịch ổ điện",
-      "Bạn Tú chơi gần dây điện hở",
+      "Bạn Lan nhắc em tránh xa ổ điện",
+      "Bạn Tú chơi gần dây điện bị hở",
       "Bạn Long trèo lên cột điện",
       "Bạn Nam cắm đinh vào ổ điện"
      ],
@@ -3211,10 +3211,10 @@
      "id": "t8-q12",
      "q": "Ngộ độc thực phẩm là gì?",
      "options": [
-      "Ăn quá nhiều rau",
-      "Ăn chậm, nhai kĩ",
-      "Uống nhiều nước đun sôi",
-      "Bị ốm do ăn uống phải đồ bẩn, ôi thiu hoặc có chất độc"
+      "Bị no vì ăn quá nhiều rau",
+      "Bị đói vì ăn chậm, nhai kĩ",
+      "Bị khát vì uống ít nước sôi",
+      "Bị ốm vì ăn đồ bẩn, đồ độc"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nghĩa của ngộ độc thực phẩm.\nDấu hiệu nhận biết: \"Thực phẩm\" là đồ ăn, đồ uống; \"ngộ độc\" là bị nhiễm độc.\nCách nghĩ: Ăn đồ như thế nào thì bị đau bụng, ốm?\nTự kiểm tra: Ăn rau, uống nước sôi là thói quen tốt."
@@ -3223,9 +3223,9 @@
      "id": "t8-q13",
      "q": "Ngộ độc thực phẩm có thể làm con:",
      "options": [
-      "Cao lớn hơn",
-      "Học giỏi hơn",
-      "Khoẻ mạnh hơn",
+      "Cao lớn, nhanh nhẹn hơn",
+      "Học giỏi, nhớ lâu hơn",
+      "Khoẻ mạnh, ăn ngon hơn",
       "Đau bụng, nôn, mệt"
      ],
      "answer": 3,
@@ -3235,8 +3235,8 @@
      "id": "t8-q14",
      "q": "Trước khi ăn, con cần làm gì?",
      "options": [
-      "Chơi đất cát",
-      "Rửa tay sạch bằng xà phòng",
+      "Ra sân chơi đất cát",
+      "Rửa tay bằng xà phòng",
       "Vuốt ve con mèo",
       "Lau tay vào quần áo"
      ],
@@ -3284,9 +3284,9 @@
      "q": "Hiếu và em đi hội chợ. Em đòi mua nước ngọt màu xanh đỏ sặc sỡ không rõ nguồn gốc. Hiếu nên nói gì?",
      "options": [
       "Mua hai chai, anh em mình cùng uống!",
-      "Mua chai màu đỏ, chai đó đẹp hơn!",
-      "Em uống thử một ngụm thôi!",
-      "Không mua đâu em, về nhà anh nhờ mẹ pha nước cam nhé!"
+      "Mua chai màu đỏ đi, chai đó đẹp hơn!",
+      "Em uống thử một ngụm nhỏ thôi nhé!",
+      "Đừng mua, về nhà uống nước cam nhé!"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lời khuyên của Hiếu cho em.\nDấu hiệu nhận biết: Nước có màu sặc sỡ, không rõ nguồn gốc.\nCách nghĩ: Phẩm màu lạ có thể độc hại. Có cách nào cho em uống nước ngon mà an toàn?\nTự kiểm tra: Uống ít hay uống nhiều đồ không rõ nguồn gốc đều không an toàn."
@@ -3321,7 +3321,7 @@
      "options": [
       "Ăn ngay vì kẹo ngon",
       "Ăn thử một chiếc",
-      "Lễ phép từ chối, không ăn",
+      "Lễ phép từ chối",
       "Mang về chia cho em"
      ],
      "answer": 2,
@@ -3331,10 +3331,10 @@
      "id": "t8-q22",
      "q": "Ăn chín, uống sôi nghĩa là:",
      "options": [
-      "Ăn thức ăn đã nấu chín, uống nước đã đun sôi",
-      "Ăn thật nhanh, uống thật nhiều",
-      "Ăn đồ sống cho bổ",
-      "Uống nước vòi cho mát"
+      "Ăn đồ nấu chín, uống nước đun sôi",
+      "Ăn thật nhanh, uống thật nhiều nước",
+      "Ăn rau sống, uống nước đá lạnh",
+      "Ăn quả chín cây, uống nước ở vòi"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nghĩa của \"ăn chín, uống sôi\".\nDấu hiệu nhận biết: Hai chữ \"chín\" và \"sôi\".\nCách nghĩ: Thức ăn nấu thế nào? Nước làm gì trước khi uống?\nTự kiểm tra: Ăn sống, uống nước chưa đun là ngược lại."
@@ -3355,8 +3355,8 @@
      "id": "t8-q24",
      "q": "Tranh: bạn nhỏ uống nước ngay ở vòi. Con khuyên bạn:",
      "options": [
-      "Bạn uống thêm cho mát!",
-      "Bạn uống nước đun sôi để nguội nhé!",
+      "Bạn uống thêm cho mát nhé!",
+      "Bạn uống nước đun sôi nhé!",
       "Bạn hứng vào tay mà uống!",
       "Bạn uống nước ao còn mát hơn!"
      ],
@@ -3367,10 +3367,10 @@
      "id": "t8-q25",
      "q": "Thấy hộp sữa đã hết hạn sử dụng, con nên:",
      "options": [
-      "Không uống, báo cho bố mẹ",
+      "Đưa cho bố mẹ bỏ đi",
       "Uống nhanh cho hết",
       "Uống vì hộp còn mới",
-      "Cho em uống"
+      "Đưa cho em uống hộ"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Việc làm với đồ hết hạn.\nDấu hiệu nhận biết: Hết hạn sử dụng là không nên dùng nữa.\nCách nghĩ: Đồ hết hạn có thể bị hỏng. Có nên uống không?\nTự kiểm tra: Cho em uống cũng nguy hiểm như mình uống."
@@ -3379,10 +3379,10 @@
      "id": "t8-q26",
      "q": "Ở nhà, thấy mẹ phơi bát đĩa ngoài sân để ruồi đậu nhiều, con nên:",
      "options": [
-      "Mặc kệ",
-      "Lấy bát đó ăn luôn",
-      "Nhắc mẹ hoặc giúp mẹ cất vào chỗ sạch",
-      "Xua ruồi rồi để đó"
+      "Mặc kệ, vì đó là việc của mẹ",
+      "Lấy bát đó xới cơm ăn luôn",
+      "Giúp mẹ cất vào chỗ sạch",
+      "Xua ruồi đi rồi để nguyên đó"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Việc nên làm khi bát đĩa bị ruồi đậu.\nDấu hiệu nhận biết: Ruồi làm bẩn bát đĩa.\nCách nghĩ: Làm sao để bát đĩa không bị ruồi đậu nữa?\nTự kiểm tra: Xua ruồi rồi để đó thì ruồi lại bay tới."
@@ -3392,7 +3392,7 @@
      "q": "Bài 29 mở đầu bằng gì?",
      "options": [
       "Bài hát \"Lính cứu hoả\"",
-      "Bài vè về ngộ độc thực phẩm",
+      "Bài vè về ngộ độc",
       "Trò chơi \"Sói bắt cừu\"",
       "Truyện \"Cất cánh\""
      ],
@@ -3417,9 +3417,9 @@
      "q": "Chơi đồ chơi điện tử đang sạc pin, con nên:",
      "options": [
       "Vừa sạc vừa chơi trên giường",
-      "Cắn dây sạc",
+      "Cắn dây sạc cho đứt ra",
       "Để máy sạc cả đêm dưới gối",
-      "Rút sạc ra rồi mới chơi, nhờ người lớn giúp"
+      "Nhờ người lớn rút sạc trước"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách dùng đồ điện an toàn.\nDấu hiệu nhận biết: Đồ đang sạc có điện chạy qua.\nCách nghĩ: Chơi khi đang sạc có an toàn không?\nTự kiểm tra: Cắn dây, để dưới gối rất nguy hiểm."
@@ -3428,10 +3428,10 @@
      "id": "t8-q30",
      "q": "Ăn uống sạch sẽ giúp con:",
      "options": [
-      "Được ăn nhiều quà vặt",
-      "Khoẻ mạnh, không bị ngộ độc",
-      "Không phải rửa tay",
-      "Không cần đun nước"
+      "Được ăn kẹo, ăn quà vặt nhiều",
+      "Khoẻ mạnh, ít bị đau bụng",
+      "Không phải rửa tay nữa",
+      "Không cần đun nước uống"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lợi ích của ăn uống sạch sẽ.\nDấu hiệu nhận biết: Ăn sạch thì không có gì vào bụng?\nCách nghĩ: Đồ ăn sạch thì cơ thể con thế nào?\nTự kiểm tra: Ăn sạch vẫn cần rửa tay, đun nước."
@@ -3492,10 +3492,10 @@
      "id": "t9-q2",
      "q": "Trò chơi \"Sói bắt cừu\" nhắc con điều gì?",
      "options": [
-      "Sói rất thích cỏ",
-      "Cừu chạy rất nhanh",
-      "Nên ăn nhiều rau",
-      "Người xấu có thể dụ dỗ trẻ em bằng quà, bánh kẹo"
+      "Sói rất thích ăn cỏ non",
+      "Cừu chạy nhanh hơn sói",
+      "Nên ăn thật nhiều rau xanh",
+      "Đừng ham quà của người lạ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Bài học từ trò chơi.\nDấu hiệu nhận biết: Chú cừu ham ăn thì bị bắt.\nCách nghĩ: Người xấu ngoài đời có thể dùng gì giống \"cỏ non\" để dụ trẻ em?\nTự kiểm tra: Bài học phải giúp con tự bảo vệ mình."
@@ -3504,10 +3504,10 @@
      "id": "t9-q3",
      "q": "Người lạ cho con kẹo và rủ con đi theo. Con nên làm gì?",
      "options": [
-      "Từ chối, không đi theo và kể với bố mẹ",
-      "Nhận kẹo rồi đi theo",
-      "Nhận kẹo nhưng không đi",
-      "Đi theo một đoạn rồi về"
+      "Từ chối rồi kể với bố mẹ",
+      "Nhận kẹo rồi đi theo họ",
+      "Nhận kẹo nhưng không đi theo",
+      "Đi theo một đoạn rồi quay về"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Việc làm khi người lạ cho quà, rủ đi.\nDấu hiệu nhận biết: Người lạ, có quà, rủ đi theo.\nCách nghĩ: Nhớ chú cừu ham ăn. Con nên nhận hay từ chối? Kể với ai?\nTự kiểm tra: Nhận kẹo hay đi một đoạn đều có thể gặp nguy hiểm."
@@ -3540,10 +3540,10 @@
      "id": "t9-q6",
      "q": "Ngón út trong quy tắc 5 ngón tay nhắc con điều gì?",
      "options": [
-      "Xua tay, hét to, bỏ chạy khi người lạ làm con sợ",
-      "Ôm hôn người thân",
-      "Bắt tay người quen",
-      "Nắm tay thầy cô"
+      "Hét to, bỏ chạy khi thấy sợ",
+      "Ôm hôn khi gặp người thân",
+      "Bắt tay khi gặp người quen",
+      "Nắm tay thầy cô, bạn bè"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ý nghĩa của ngón út.\nDấu hiệu nhận biết: Ngón út là ngón xa nhất – dành cho tình huống nguy hiểm.\nCách nghĩ: Khi người lạ có cử chỉ thân mật làm con sợ, con phải làm gì?\nTự kiểm tra: Ba việc kia dành cho người thân, người quen."
@@ -3564,10 +3564,10 @@
      "id": "t9-q8",
      "q": "Vùng riêng tư trên cơ thể là gì?",
      "options": [
-      "Chỗ ai cũng được chạm vào",
-      "Chỗ người khác không được nhìn, chạm vào",
-      "Chỗ chỉ cần rửa mặt",
-      "Chỗ để đeo đồ trang sức"
+      "Chỗ ai muốn chạm cũng được",
+      "Chỗ không cho người khác chạm",
+      "Chỗ cần rửa bằng nước mỗi sáng",
+      "Chỗ để đeo vòng, đeo nhẫn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nghĩa của vùng riêng tư.\nDấu hiệu nhận biết: Chữ \"riêng tư\" nghĩa là của riêng mình.\nCách nghĩ: Chỗ của riêng mình thì người khác có được chạm vào không?\nTự kiểm tra: Đọc lại nghĩa của \"riêng\"."
@@ -3576,8 +3576,8 @@
      "id": "t9-q9",
      "q": "Ai đó muốn chạm vào vùng riêng tư của con. Con nên làm gì?",
      "options": [
-      "Nói \"Không!\", bỏ đi và kể ngay với bố mẹ",
-      "Im lặng, không nói với ai",
+      "Nói \"Không!\" rồi kể với bố mẹ",
+      "Im lặng, không kể với ai",
       "Đứng yên cho người đó làm",
       "Giữ bí mật như người đó dặn"
      ],
@@ -3600,10 +3600,10 @@
      "id": "t9-q11",
      "q": "Tranh: một bạn đi một mình ở nơi tối, vắng vẻ. Việc đó:",
      "options": [
-      "Nên làm cho dũng cảm",
-      "Không nên, vì dễ gặp nguy hiểm",
-      "Không sao vì đường quen",
-      "Rất vui, nên làm"
+      "Nên làm cho dũng cảm hơn",
+      "Không nên, vì nguy hiểm",
+      "Không sao, vì đường quen",
+      "Rất vui, nên đi nhiều hơn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nhận xét việc đi một mình nơi vắng.\nDấu hiệu nhận biết: Nơi tối, vắng thì không có ai giúp.\nCách nghĩ: Nếu gặp người xấu ở đó, ai giúp con được?\nTự kiểm tra: Dũng cảm không phải là đi vào chỗ nguy hiểm."
@@ -3612,10 +3612,10 @@
      "id": "t9-q12",
      "q": "Người lạ muốn ôm, hôn con. Con nên làm gì?",
      "options": [
-      "Đứng yên cho người đó ôm",
-      "Cười và đi theo",
-      "Không nói với ai",
-      "Chống lại, hét to, chạy đến chỗ đông người"
+      "Đứng yên cho người đó ôm, hôn",
+      "Cười rồi đi theo người đó",
+      "Im lặng, không kể với ai",
+      "Hét to, chạy đến chỗ đông người"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc làm khi người lạ muốn ôm, hôn.\nDấu hiệu nhận biết: Theo quy tắc 5 ngón tay, với người lạ chỉ vẫy tay chào.\nCách nghĩ: Khi thấy sợ, con cần làm gì để người khác chú ý giúp con?\nTự kiểm tra: Im lặng, đi theo là nguy hiểm."
@@ -3684,10 +3684,10 @@
      "id": "t9-q18",
      "q": "Khi bị người lạ kéo đi, con nên làm gì?",
      "options": [
-      "Im lặng đi theo",
-      "Khóc nhỏ",
-      "Ngồi xuống chờ",
-      "Hét to \"Cứu cháu với!\" và vùng chạy"
+      "Im lặng đi theo người đó",
+      "Khóc nhỏ, không kêu ai",
+      "Ngồi xuống chờ bố mẹ tới",
+      "Hét to \"Cứu cháu với!\""
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc làm khi bị kéo đi.\nDấu hiệu nhận biết: Tình huống rất nguy hiểm.\nCách nghĩ: Làm gì để người xung quanh biết và đến giúp con?\nTự kiểm tra: Im lặng thì không ai biết con cần giúp."
@@ -3696,10 +3696,10 @@
      "id": "t9-q19",
      "q": "Vì sao không nên đi chơi một mình ở chỗ vắng?",
      "options": [
-      "Vì nếu gặp người xấu sẽ không có ai giúp",
-      "Vì chỗ vắng không có đồ chơi",
-      "Vì chỗ vắng rất bẩn",
-      "Vì sẽ bị lạc đường"
+      "Vì gặp người xấu thì không ai giúp",
+      "Vì chỗ vắng không có đồ chơi đẹp",
+      "Vì chỗ vắng không có hàng quà bánh",
+      "Vì chỗ vắng thì chơi rất chán"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lý do không đi chơi chỗ vắng.\nDấu hiệu nhận biết: Bài học về phòng tránh xâm hại.\nCách nghĩ: Ở chỗ vắng, khi con kêu cứu, có ai nghe thấy không?\nTự kiểm tra: Lý do chính liên quan tới sự an toàn của con."
@@ -3720,10 +3720,10 @@
      "id": "t9-q21",
      "q": "Với người quen như cô hàng xóm, con nên:",
      "options": [
-      "Ngồi vào lòng",
-      "Ôm hôn thật lâu",
-      "Lễ phép chào, có thể bắt tay",
-      "Đi theo đến bất cứ đâu"
+      "Ngồi vào lòng cô",
+      "Ôm hôn cô thật lâu",
+      "Lễ phép chào cô",
+      "Đi theo cô đến bất cứ đâu"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách cư xử với người quen.\nDấu hiệu nhận biết: Ngón giữa trong quy tắc 5 ngón tay.\nCách nghĩ: Người quen gần gũi hơn người lạ nhưng không phải người nhà. Con làm gì?\nTự kiểm tra: Ôm hôn, ngồi vào lòng dành cho người thân trong nhà."
@@ -3757,9 +3757,9 @@
      "q": "Bạn của con kể bị một người lớn làm bạn sợ hãi. Con nên:",
      "options": [
       "Bảo bạn đừng kể với ai",
-      "Khuyên bạn kể với bố mẹ, thầy cô",
-      "Cười bạn nhát",
-      "Không quan tâm"
+      "Khuyên bạn kể với bố mẹ",
+      "Cười bạn là đồ nhát gan",
+      "Bỏ đi, coi như không nghe"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Việc làm khi bạn gặp chuyện đáng sợ.\nDấu hiệu nhận biết: Bạn cần được giúp đỡ.\nCách nghĩ: Ai có thể bảo vệ bạn của con?\nTự kiểm tra: Bảo bạn giữ kín sẽ không ai giúp được bạn."
@@ -3792,10 +3792,10 @@
      "id": "t9-q27",
      "q": "Học Bài 30, con biết:",
      "options": [
-      "Cách nấu ăn",
-      "Cách giữ an toàn cho cơ thể mình",
-      "Cách bơi giỏi",
-      "Cách đi xe đạp"
+      "Cách nấu những món ăn ngon",
+      "Cách giữ an toàn cho mình",
+      "Cách bơi nhanh và giỏi",
+      "Cách đi xe đạp hai bánh"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nội dung chính của Bài 30.\nDấu hiệu nhận biết: Tên bài: \"Phòng, tránh xâm hại\".\nCách nghĩ: Bài học dạy con bảo vệ điều gì của mình?\nTự kiểm tra: Ba ý kia không phải nội dung bài này."
@@ -3805,9 +3805,9 @@
      "q": "Con đang chơi một mình ở sân, người lạ hỏi: \"Bố mẹ cháu có nhà không?\" Con nên:",
      "options": [
       "Nói \"Bố mẹ cháu đi vắng ạ\"",
-      "Mời người đó vào nhà",
+      "Mời người đó vào nhà chờ",
       "Dẫn người đó đi tìm bố mẹ",
-      "Không trả lời, vào nhà báo bố mẹ"
+      "Đi vào nhà báo cho bố mẹ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách xử lý khi người lạ hỏi chuyện.\nDấu hiệu nhận biết: Người lạ hỏi về nhà con.\nCách nghĩ: Nói cho người lạ biết con ở nhà một mình có an toàn không?\nTự kiểm tra: Mời vào nhà hay dẫn đi là rất nguy hiểm."
@@ -3816,10 +3816,10 @@
      "id": "t9-q29",
      "q": "Khi con nói \"Không!\" mà người đó vẫn cố đến gần, con nên:",
      "options": [
-      "Đứng yên",
-      "Đi theo người đó",
-      "Trốn vào chỗ vắng",
-      "Hét to, chạy đến chỗ đông người"
+      "Đứng yên tại chỗ chờ",
+      "Đi theo người đó một đoạn",
+      "Trốn vào chỗ vắng, chỗ tối",
+      "Chạy đến chỗ đông người"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc làm khi bị tiếp tục làm phiền.\nDấu hiệu nhận biết: Lời từ chối không có tác dụng.\nCách nghĩ: Chỗ nào có nhiều người có thể giúp con?\nTự kiểm tra: Chỗ vắng thì không ai thấy để giúp."

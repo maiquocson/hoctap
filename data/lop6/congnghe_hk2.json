@@ -149,10 +149,10 @@
      "id": "t1-q8",
      "q": "Trang phục cho trẻ em (lứa tuổi mầm non) nên chọn như thế nào?",
      "options": [
-      "Vải dày, cứng, màu tối, kiểu cách cầu kì",
-      "Vải bóng, không thấm nước, màu trầm",
-      "Vải ni lông, màu sẫm, kiểu bó sát",
-      "Vải mềm, dễ thấm mồ hôi, màu tươi sáng, hoa văn sinh động"
+      "Vải dày, cứng, màu tối, hoa văn rối mắt, kiểu cầu kì",
+      "Vải bóng, không thấm nước, màu trầm, hoa văn đơn giản",
+      "Vải ni lông, màu sẫm, không hoa văn, kiểu bó sát người",
+      "Vải mềm, thấm mồ hôi, màu tươi sáng, hoa văn sinh động"
      ],
      "answer": 3,
      "recall": true,
@@ -188,9 +188,9 @@
      "q": "Khi đi học, trang phục phù hợp của học sinh là:",
      "options": [
       "Đồng phục theo quy định của nhà trường",
-      "Quần áo theo mốt mới nhất",
-      "Trang phục dạ hội lấp lánh",
-      "Quần áo lễ hội rực rỡ"
+      "Quần áo theo mốt mới nhất đang thịnh hành",
+      "Trang phục dạ hội lấp lánh kim tuyến",
+      "Quần áo lễ hội rực rỡ nhiều màu sắc"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Trang phục khi đến trường.\nDấu hiệu nhận biết: trường học là môi trường có nội quy chung.\nCách nghĩ: khi đi học, nhà trường thường yêu cầu học sinh mặc gì để gọn gàng, thống nhất?\nTự kiểm tra: trang phục dạ hội dành cho các buổi tiệc – không hợp lớp học."
@@ -199,10 +199,10 @@
      "id": "t1-q12",
      "q": "Trang phục đồng bộ có nghĩa là:",
      "options": [
-      "Mặc quần áo giống hệt bạn bè",
-      "Mặc cùng một bộ quần áo cả tuần",
-      "Chọn quần áo và phụ kiện đắt tiền nhất",
-      "Các vật dụng đi kèm như giày, mũ, túi hợp với quần áo về màu sắc, kiểu dáng"
+      "Quần áo, giày, mũ giống hệt với bạn bè trong nhóm",
+      "Mặc cùng một bộ quần áo, một đôi giày suốt cả tuần",
+      "Chọn quần áo và phụ kiện đắt tiền nhất trong cửa hàng",
+      "Giày, mũ, túi hợp với quần áo về màu sắc, kiểu dáng"
      ],
      "answer": 3,
      "recall": true,
@@ -212,10 +212,10 @@
      "id": "t1-q13",
      "q": "Gia đình bạn Hoa đi dự lễ hội truyền thống ở đình làng. Trang phục phù hợp là:",
      "options": [
-      "Trang phục truyền thống hoặc lịch sự, trang trọng",
-      "Quần áo lao động cũ",
-      "Đồ ngủ thoải mái",
-      "Đồ bơi và dép tông"
+      "Trang phục truyền thống hoặc lịch sự",
+      "Quần áo lao động cũ hoặc đã sờn, bạc màu",
+      "Đồ ngủ rộng rãi, thoải mái, màu sắc dễ thương",
+      "Đồ bơi, dép tông hoặc quần áo mặc ở bãi biển"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Trang phục khi đi lễ hội truyền thống.\nDấu hiệu nhận biết: lễ hội ở đình làng là dịp trang trọng, đông người, có nghi lễ.\nCách nghĩ: đến nơi thờ cúng trong ngày lễ, mình ăn mặc thế nào để tôn trọng mọi người?\nTự kiểm tra: đồ ngủ chỉ mặc ở nhà – loại ý đó."
@@ -287,10 +287,10 @@
      "id": "t1-q19",
      "q": "Vì sao cần tách riêng quần áo màu sáng và quần áo màu tối khi giặt?",
      "options": [
-      "Để giặt nhanh hơn",
-      "Để tiết kiệm xà phòng",
-      "Để quần áo màu tối sáng màu hơn",
-      "Để quần áo màu tối không phai màu sang làm loang lổ quần áo màu sáng"
+      "Để giặt nhanh hơn, đỡ mất thời gian phơi và gấp quần áo",
+      "Để tiết kiệm xà phòng và nước trong mỗi lần giặt",
+      "Để quần áo màu tối sáng màu hơn sau mỗi lần giặt",
+      "Để màu tối không phai sang làm loang lổ đồ màu sáng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lý do phân loại quần áo theo màu khi giặt.\nDấu hiệu nhận biết: một số vải màu bị ra màu khi ngâm nước.\nCách nghĩ: nếu chiếc áo đỏ ra màu trong chậu nước, chiếc áo trắng giặt cùng sẽ ra sao?\nTự kiểm tra: phân loại thêm thì không làm giặt nhanh hơn – loại ý “giặt nhanh hơn”."
@@ -372,23 +372,23 @@
      "id": "t1-q26",
      "q": "Loại vải nào cần là ở nhiệt độ thấp?",
      "options": [
-      "Vải bông",
-      "Vải sợi tổng hợp (như polyester) và vải tơ tằm",
-      "Vải lanh",
-      "Vải bông dày (vải jean)"
+      "Vải bông mỏng và vải bông dày",
+      "Vải sợi tổng hợp và vải tơ tằm",
+      "Vải lanh và vải bông thô",
+      "Vải bông dày (vải jean) và lanh"
      ],
      "answer": 1,
      "recall": true,
-     "hint": "Đề hỏi gì? Loại vải chịu nhiệt kém khi là.\nDấu hiệu nhận biết: vải mỏng hoặc làm từ chất dẻo dễ bị chảy, co khi gặp nhiệt cao.\nCách nghĩ: nhớ lại vải sợi tổng hợp được làm từ nguồn gốc nào (Bài 7), có chịu nóng tốt như sợi bông không?\nTự kiểm tra: vải bông, vải lanh chịu nhiệt tốt – loại một trong các ý đó."
+     "hint": "Đề hỏi gì? Loại vải chịu nhiệt kém khi là.\nDấu hiệu nhận biết: vải mỏng mịn hoặc làm từ chất dẻo dễ bị chảy, co khi gặp nhiệt cao.\nCách nghĩ: nhớ lại mỗi loại vải được làm từ nguồn gốc nào (Bài 7), loại nào chịu nóng tốt, loại nào dễ hỏng khi gặp bàn là nóng?\nTự kiểm tra: vải lanh dễ nhàu, phải là ở nhiệt độ cao mới phẳng – loại các ý có vải lanh."
     },
     {
      "id": "t1-q27",
      "q": "Cách cất giữ quần áo đúng là:",
      "options": [
-      "Cất vào tủ kín khi còn ẩm",
-      "Để thành đống trên ghế",
-      "Treo bằng mắc hoặc gấp gọn, cất ở nơi khô ráo, sạch sẽ",
-      "Cất ở góc nhà tắm cho tiện"
+      "Gấp gọn, cất vào tủ kín khi quần áo còn hơi ẩm",
+      "Để thành đống trên ghế cho dễ tìm, dễ lấy khi cần mặc",
+      "Treo bằng mắc hoặc gấp gọn, cất nơi khô ráo, sạch sẽ",
+      "Treo bằng mắc ở góc nhà tắm cho tiện thay sau khi tắm"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách cất giữ quần áo cho bền, đẹp.\nDấu hiệu nhận biết: quần áo bị ẩm dễ mốc; bị đè dễ nhăn.\nCách nghĩ: muốn quần áo phẳng, không mốc, dễ tìm thì con để chúng ở đâu, xếp thế nào?\nTự kiểm tra: nhà tắm luôn ẩm ướt – loại ý đó."
@@ -409,10 +409,10 @@
      "id": "t1-q29",
      "q": "Vì sao nên đọc nhãn hướng dẫn trên quần áo trước khi giặt, là?",
      "options": [
-      "Để biết cách giặt, là phù hợp với loại vải, tránh làm hỏng quần áo",
-      "Để biết giá tiền của quần áo",
-      "Để biết tên người may",
-      "Để biết quần áo được bán ở cửa hàng nào"
+      "Để giặt, là phù hợp với loại vải, tránh làm hỏng",
+      "Để biết giá tiền và chương trình giảm giá của quần áo",
+      "Để biết tên người may và ngày bộ quần áo được may",
+      "Để biết quần áo được bán ở cửa hàng nào, còn hàng không"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ích lợi của nhãn hướng dẫn trên quần áo.\nDấu hiệu nhận biết: nhãn thường có kí hiệu chậu nước, bàn là, nhiệt độ...\nCách nghĩ: các kí hiệu đó giúp con biết điều gì khi chăm sóc chiếc áo?\nTự kiểm tra: nhãn hướng dẫn không ghi giá bán – loại ý đó."
@@ -421,10 +421,10 @@
      "id": "t1-q30",
      "q": "Bạn Mai sắp cùng lớp đi dã ngoại leo núi. Bộ trang phục nào phù hợp nhất?",
      "options": [
-      "Váy xoè, giày cao gót",
-      "Quần áo thể thao thoáng mát, giày thể thao, mũ",
-      "Áo dài, guốc gỗ",
-      "Áo vest, giày da bóng"
+      "Váy xoè, giày cao gót, túi xách nhỏ",
+      "Quần áo thể thao, giày thể thao, mũ",
+      "Áo dài, guốc gỗ, nón lá quai lụa",
+      "Áo vest, giày da bóng, thắt cà vạt"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Trang phục hợp với chuyến leo núi.\nDấu hiệu nhận biết: leo núi phải đi bộ nhiều, ra mồ hôi, đường gồ ghề, có nắng.\nCách nghĩ: trang phục cần giúp Mai cử động thoải mái, đi chắc chân và che nắng. Bộ nào đáp ứng?\nTự kiểm tra: guốc gỗ trơn, cứng, dễ ngã trên đường núi – loại ý đó."
@@ -496,10 +496,10 @@
      "id": "t2-q1",
      "q": "Thời trang là gì?",
      "options": [
-      "Bộ quần áo đắt tiền nhất trong cửa hàng",
-      "Trang phục chỉ dành cho người mẫu biểu diễn",
+      "Những bộ quần áo đắt tiền nhất trong cửa hàng, được làm ra với số lượng rất ít cho người giàu",
+      "Những bộ trang phục chỉ dành cho người mẫu biểu diễn trên sân khấu, không mặc hằng ngày",
       "Những kiểu trang phục được sử dụng phổ biến trong xã hội vào một khoảng thời gian nhất định",
-      "Quần áo được may từ vải thiên nhiên"
+      "Những kiểu quần áo được may từ vải thiên nhiên theo cách làm thủ công của người xưa"
      ],
      "answer": 2,
      "recall": true,
@@ -509,10 +509,10 @@
      "id": "t2-q2",
      "q": "Phong cách thời trang là gì?",
      "options": [
-      "Bộ đồng phục chung của cả lớp",
-      "Kiểu trang phục chỉ dùng trong ngày lễ hội",
+      "Bộ đồng phục chung tạo nên vẻ đẹp giống nhau cho cả lớp",
+      "Kiểu trang phục được mặc riêng trong các ngày lễ hội truyền thống",
       "Cách mặc trang phục tạo nên vẻ đẹp riêng, độc đáo của mỗi người",
-      "Giá tiền của một bộ trang phục"
+      "Giá tiền và nhãn hiệu của bộ trang phục mà mỗi người đang mặc"
      ],
      "answer": 2,
      "recall": true,
@@ -522,10 +522,10 @@
      "id": "t2-q3",
      "q": "Những yếu tố nào ảnh hưởng đến sự thay đổi của thời trang?",
      "options": [
-      "Thời tiết từng mùa trong năm",
-      "Văn hoá, xã hội, kinh tế, sự phát triển của khoa học công nghệ",
-      "Ý thích riêng của người bán hàng",
-      "Giá bán của vải ngoài chợ"
+      "Vóc dáng, tuổi và nước da của từng người",
+      "Văn hoá, xã hội, kinh tế, khoa học công nghệ",
+      "Ý thích riêng của người bán hàng quần áo",
+      "Giá bán của vải, chỉ, cúc áo ở ngoài chợ"
      ],
      "answer": 1,
      "recall": true,
@@ -584,10 +584,10 @@
      "id": "t2-q8",
      "q": "Phong cách thể thao có đặc điểm nào?",
      "options": [
-      "Hình thức nghiêm túc, trang trọng, lịch sự",
-      "Nhẹ nhàng, mềm mại với nhiều đường uốn lượn",
-      "Thiết kế đơn giản, đường nét mạnh mẽ, khoẻ khoắn, thoải mái khi vận động",
-      "Mang nét đặc trưng của trang phục dân tộc"
+      "Nghiêm túc, trang trọng, lịch sự, đường nét giản dị",
+      "Nhẹ nhàng, mềm mại với nhiều đường cong, đường uốn lượn",
+      "Đơn giản, đường nét mạnh mẽ, khoẻ khoắn, dễ vận động",
+      "Mang hoa văn, chất liệu đặc trưng của trang phục dân tộc"
      ],
      "answer": 2,
      "recall": true,
@@ -611,9 +611,9 @@
      "q": "Phong cách lãng mạn có đặc điểm nào?",
      "options": [
       "Nhẹ nhàng, mềm mại qua các đường cong, đường uốn lượn",
-      "Đơn giản, mạnh mẽ, khoẻ khoắn",
-      "Nghiêm túc, giản dị, lịch sự",
-      "Mang hoa văn thổ cẩm của dân tộc"
+      "Đơn giản, mạnh mẽ, khoẻ khoắn, thoải mái khi vận động",
+      "Nghiêm túc, giản dị, lịch sự qua các đường thẳng",
+      "Mang hoa văn thổ cẩm, chất liệu đặc trưng của dân tộc"
      ],
      "answer": 0,
      "recall": true,
@@ -623,10 +623,10 @@
      "id": "t2-q11",
      "q": "Phong cách cổ điển thường được dùng trong hoàn cảnh nào?",
      "options": [
-      "Chạy bộ, đá bóng",
-      "Đi bơi ở bể bơi",
+      "Chạy bộ, đá bóng, tập luyện thể thao",
+      "Đi bơi ở bể bơi, vui chơi, tắm nắng ở bãi biển",
       "Đi học, đi làm, dự sự kiện trang trọng",
-      "Mặc ngủ ở nhà"
+      "Mặc ngủ ở nhà, nghỉ ngơi cuối tuần"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Hoàn cảnh hợp với phong cách cổ điển.\nDấu hiệu nhận biết: phong cách cổ điển lịch sự, nghiêm túc.\nCách nghĩ: những nơi nào cần mình ăn mặc chỉn chu, đứng đắn?\nTự kiểm tra: chạy bộ, đá bóng cần trang phục co giãn, thoải mái – loại ý đó."
@@ -720,10 +720,10 @@
      "id": "t2-q19",
      "q": "Khi chọn trang phục theo thời trang, con cần chú ý điều gì?",
      "options": [
-      "Chạy theo mốt mới nhất bằng mọi giá",
-      "Phù hợp vóc dáng, lứa tuổi, hoàn cảnh sử dụng và điều kiện kinh tế gia đình",
-      "Chọn đồ đắt tiền nhất",
-      "Bắt chước hoàn toàn người nổi tiếng"
+      "Theo đúng mốt mới nhất, dù phải mua bằng mọi giá",
+      "Hợp vóc dáng, lứa tuổi, hoàn cảnh và kinh tế gia đình",
+      "Đắt tiền nhất, vì đồ càng đắt thì mặc càng đẹp",
+      "Giống hoàn toàn người nổi tiếng từ quần áo đến giày mũ"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nguyên tắc chọn trang phục theo thời trang.\nDấu hiệu nhận biết: thời trang đẹp nhất khi hợp với chính người mặc.\nCách nghĩ: một bộ đồ hợp mốt nhưng không hợp dáng người, không hợp tuổi, gia đình khó mua được – có nên chọn không?\nTự kiểm tra: đắt chưa chắc đã hợp với mình – loại ý đắt tiền nhất."
@@ -732,10 +732,10 @@
      "id": "t2-q20",
      "q": "Bạn Tú đòi mẹ mua đôi giày hàng hiệu rất đắt vì các bạn trong lớp đều có. Lời khuyên nào phù hợp?",
      "options": [
-      "Đòi mẹ mua bằng được",
-      "Chọn giày vừa với điều kiện gia đình, hợp với bản thân, không chạy theo mốt",
-      "Vay tiền bạn để mua",
-      "Nghỉ học cho đến khi được mua"
+      "Đòi mẹ mua bằng được để không thua kém các bạn",
+      "Chọn giày hợp với điều kiện của gia đình",
+      "Vay tiền của bạn để mua rồi trả dần bằng tiền ăn sáng",
+      "Nghỉ học ở nhà cho đến khi được mẹ mua giày mới"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách ứng xử đúng khi muốn chạy theo mốt.\nDấu hiệu nhận biết: giày rất đắt, chỉ vì “các bạn đều có”.\nCách nghĩ: con tự hỏi: đôi giày đó có thật cần thiết không? Gia đình có đủ điều kiện không? Đôi giày khác có đi học được không?\nTự kiểm tra: nghỉ học vì đôi giày là ảnh hưởng tới việc học – loại ý đó."
@@ -744,10 +744,10 @@
      "id": "t2-q21",
      "q": "Vì sao học sinh không nên chạy theo mốt một cách thái quá?",
      "options": [
-      "Vì mọi mốt thời trang đều xấu",
-      "Vì pháp luật cấm mặc theo mốt",
-      "Vì quần áo theo mốt không giặt được",
-      "Vì tốn kém, mất thời gian và có thể không phù hợp với bản thân, môi trường học tập"
+      "Vì mọi mốt thời trang đều xấu, không hợp với lứa tuổi nào",
+      "Vì pháp luật cấm học sinh mặc quần áo theo mốt mới",
+      "Vì quần áo theo mốt không giặt được, mặc một lần là bỏ",
+      "Vì tốn kém, mất thời gian, ảnh hưởng việc học"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tác hại của việc chạy theo mốt quá mức.\nDấu hiệu nhận biết: “thái quá” nghĩa là vượt quá mức cần thiết.\nCách nghĩ: nếu ngày nào cũng mua đồ mới theo mốt, tiền bạc, thời gian và việc học của con sẽ ra sao?\nTự kiểm tra: không có luật nào cấm mặc theo mốt – loại ý đó."
@@ -817,10 +817,10 @@
      "id": "t2-q27",
      "q": "Lớp em đi tham quan bảo tàng. Trang phục nào phù hợp?",
      "options": [
-      "Đồ ngủ và dép lê",
-      "Váy dạ hội dài quét đất, giày cao gót",
-      "Đồ bơi",
-      "Gọn gàng, lịch sự, thoải mái để đi bộ, giày dép chắc chân"
+      "Đồ ngủ rộng rãi, thoải mái và dép lê đi trong nhà",
+      "Váy dạ hội dài quét đất và đôi giày cao gót",
+      "Đồ bơi, kính bơi và dép tông đi ở bãi biển",
+      "Quần áo gọn gàng, lịch sự, giày dép chắc chân"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Trang phục hợp với buổi tham quan bảo tàng.\nDấu hiệu nhận biết: bảo tàng là nơi công cộng, cần lịch sự; đi tham quan phải đi bộ nhiều.\nCách nghĩ: trang phục cần vừa tôn trọng nơi tham quan, vừa giúp con đi lại dễ dàng. Bộ nào đáp ứng cả hai?\nTự kiểm tra: đồ ngủ chỉ mặc ở nhà – loại ý đó."
@@ -841,10 +841,10 @@
      "id": "t2-q29",
      "q": "“Mốt” thời trang thường có đặc điểm gì?",
      "options": [
-      "Được nhiều người ưa chuộng trong một thời gian rồi được thay thế bằng kiểu khác",
-      "Tồn tại mãi mãi không thay đổi",
-      "Chỉ một người duy nhất mặc",
-      "Đã lỗi thời thì không bao giờ quay lại"
+      "Được nhiều người ưa chuộng một thời gian rồi thay đổi",
+      "Tồn tại mãi mãi, không hề thay đổi qua các thời kì lịch sử",
+      "Do một người duy nhất mặc, không ai được mặc giống",
+      "Khi đã lỗi thời thì không bao giờ quay lại nữa"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Đặc điểm của mốt thời trang.\nDấu hiệu nhận biết: mốt là kiểu đang “thịnh hành”.\nCách nghĩ: một kiểu áo đang được nhiều người mặc năm nay, vài năm sau có còn như vậy không?\nTự kiểm tra: có kiểu quần ống loe từng hết mốt rồi lại thịnh hành trở lại – loại ý “không bao giờ quay lại”."
@@ -936,10 +936,10 @@
      "id": "t3-q1",
      "q": "Đồ dùng điện trong gia đình là gì?",
      "options": [
-      "Mọi đồ vật làm bằng kim loại trong nhà",
+      "Mọi đồ vật làm bằng kim loại trong nhà, dùng để nấu nướng, dọn dẹp và trang trí nhà cửa",
       "Sản phẩm công nghệ hoạt động bằng năng lượng điện, phục vụ sinh hoạt trong gia đình",
-      "Đồ dùng hoạt động bằng ga hoặc than",
-      "Đồ dùng làm bằng nhựa dẫn điện"
+      "Những đồ dùng hoạt động bằng ga hoặc than, phục vụ việc nấu ăn trong gia đình",
+      "Những đồ dùng làm bằng nhựa, có màu sắc đẹp, dùng để chứa đựng thức ăn, đồ uống"
      ],
      "answer": 1,
      "recall": true,
@@ -1048,9 +1048,9 @@
      "id": "t3-q10",
      "q": "Máy giặt ghi “Khối lượng giặt: 8 kg”. Thông số này thuộc loại nào?",
      "options": [
-      "Điện áp định mức",
-      "Công suất định mức",
-      "Điện năng tiêu thụ mỗi giờ",
+      "Điện áp định mức của máy giặt",
+      "Công suất định mức của máy giặt",
+      "Điện năng tiêu thụ mỗi giờ của máy giặt",
       "Đại lượng đặc trưng riêng của máy giặt"
      ],
      "answer": 3,
@@ -1096,10 +1096,10 @@
      "id": "t3-q14",
      "q": "Khi chọn mua đồ dùng điện, cần chú ý những gì?",
      "options": [
-      "Cứ chọn loại đắt tiền nhất là tốt nhất",
-      "Màu sắc đẹp, hợp với đồ đạc trong nhà là đủ",
-      "Thông số kĩ thuật hợp với nguồn điện và nhu cầu, tính năng, giá cả, tiết kiệm điện",
-      "Chỉ chọn loại to nhất"
+      "Giá tiền, vì loại đắt nhất bao giờ cũng là loại tốt nhất",
+      "Màu sắc đẹp, hợp với đồ đạc trong nhà là đủ, không cần gì thêm",
+      "Thông số hợp với nguồn điện, nhu cầu, giá cả và tiết kiệm điện",
+      "Kích thước, vì loại to nhất dùng được cho mọi gia đình"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Các tiêu chí chọn mua đồ dùng điện.\nDấu hiệu nhận biết: một đồ dùng tốt phải dùng được với điện nhà mình và đáp ứng nhu cầu gia đình.\nCách nghĩ: con nghĩ: đồ dùng có chạy được với điện 220 V không? Có đủ cho cả nhà dùng không? Có tốn điện không? Giá có hợp không?\nTự kiểm tra: to nhất chưa chắc hợp nhu cầu, lại có thể tốn điện – loại ý to nhất."
@@ -1133,10 +1133,10 @@
      "id": "t3-q17",
      "q": "Việc làm nào sau đây đảm bảo an toàn cho người khi sử dụng đồ dùng điện?",
      "options": [
-      "Dùng tay ướt cắm phích điện",
+      "Dùng tay còn ướt để cắm hoặc rút phích điện cho nhanh",
       "Rút phích cắm điện trước khi lau chùi đồ dùng điện",
-      "Chọc que sắt vào lỗ ổ cắm",
-      "Dùng đồ dùng có dây điện bị hở"
+      "Chọc que sắt vào lỗ ổ cắm để kiểm tra xem có điện không",
+      "Dùng tiếp đồ dùng có dây điện bị hở nhưng vẫn chạy tốt"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tìm việc làm an toàn với điện.\nDấu hiệu nhận biết: điện giật xảy ra khi cơ thể chạm vào chỗ có điện hoặc vật dẫn điện.\nCách nghĩ: với mỗi việc, con hỏi: việc này làm điện có thể đi qua người mình không?\nTự kiểm tra: sắt là vật dẫn điện – loại ý chọc que sắt."
@@ -1170,9 +1170,9 @@
      "q": "Cắm cùng lúc nhiều đồ dùng công suất lớn (bếp điện, ấm siêu tốc, bàn là) vào một ổ cắm có thể gây ra điều gì?",
      "options": [
       "Ổ cắm và dây điện bị quá tải, nóng lên, có thể gây chập cháy",
-      "Giúp tiết kiệm điện hơn",
-      "Làm các đồ dùng chạy khoẻ hơn",
-      "Không ảnh hưởng gì"
+      "Các đồ dùng chia nhau nguồn điện nên gia đình tiết kiệm điện hơn",
+      "Các đồ dùng chạy khoẻ hơn, nấu chín và làm nóng nhanh hơn",
+      "Không ảnh hưởng gì vì ổ cắm nào cũng chịu được mọi thiết bị"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hậu quả khi cắm quá nhiều đồ dùng vào một ổ.\nDấu hiệu nhận biết: các đồ dùng đều có công suất lớn và dùng chung một ổ cắm.\nCách nghĩ: nhiều đồ dùng lớn cùng lấy điện qua một ổ thì dòng điện qua ổ đó lớn hay nhỏ? Ổ và dây sẽ nóng lên ra sao?\nTự kiểm tra: dùng nhiều đồ cùng lúc không làm giảm điện năng tiêu thụ – loại ý tiết kiệm."
@@ -1205,10 +1205,10 @@
      "id": "t3-q23",
      "q": "Thấy một người đang bị điện giật, việc làm đúng đầu tiên là:",
      "options": [
-      "Dùng tay trần kéo người bị nạn ra ngay",
+      "Dùng tay trần kéo thật nhanh người bị nạn ra khỏi chỗ đang có dòng điện",
       "Ngắt nguồn điện hoặc dùng vật khô, cách điện tách người bị nạn ra",
-      "Hắt nước vào người bị nạn",
-      "Chạy đi chỗ khác"
+      "Hắt nước vào người bị nạn để làm mát và giúp họ tỉnh lại",
+      "Chạy đi chỗ khác thật xa, để mặc người bị nạn tự thoát ra"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách cứu người bị điện giật mà mình không bị giật theo.\nDấu hiệu nhận biết: người bị nạn đang dính với nguồn điện.\nCách nghĩ: nếu chạm trực tiếp vào người đang bị giật, dòng điện có thể truyền sang ai? Vậy phải cắt đường đi của dòng điện bằng cách nào?\nTự kiểm tra: nước dẫn điện, hắt nước càng nguy hiểm – loại ý đó."
@@ -1370,10 +1370,10 @@
      "id": "t4-q1",
      "q": "Đèn điện có công dụng chính là gì?",
      "options": [
-      "Làm chín thức ăn",
-      "Làm mát không khí",
-      "Chiếu sáng; ngoài ra còn dùng để sưởi ấm, trang trí",
-      "Giặt sạch quần áo"
+      "Làm chín thức ăn; ngoài ra còn đun nước uống",
+      "Làm mát không khí; ngoài ra còn hút ẩm, lọc bụi",
+      "Chiếu sáng; ngoài ra còn sưởi ấm, trang trí",
+      "Giặt sạch quần áo; ngoài ra còn vắt khô"
      ],
      "answer": 2,
      "recall": true,
@@ -1460,10 +1460,10 @@
      "id": "t4-q8",
      "q": "Vì sao bóng đèn sợi đốt tốn nhiều điện?",
      "options": [
-      "Phần lớn điện năng biến thành nhiệt, chỉ một phần nhỏ biến thành ánh sáng",
-      "Vì bóng thuỷ tinh quá to",
-      "Vì đuôi đèn làm bằng kim loại",
-      "Vì sợi đốt quá ngắn"
+      "Vì phần lớn điện năng bị biến thành nhiệt vô ích",
+      "Vì bóng thuỷ tinh quá to nên phải dùng nhiều điện để làm đầy",
+      "Vì đuôi đèn làm bằng kim loại nên điện bị thất thoát ra ngoài",
+      "Vì sợi đốt quá ngắn nên dòng điện phải chạy đi chạy lại nhiều lần"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nguyên nhân bóng sợi đốt tốn điện.\nDấu hiệu nhận biết: bóng sợi đốt đang sáng thì rất nóng.\nCách nghĩ: điện năng đưa vào bóng được chia thành ánh sáng và nhiệt. Phần nào nhiều hơn? Phần nhiệt có giúp chiếu sáng không?\nTự kiểm tra: đuôi đèn chỉ để lấy điện, không làm tốn điện – loại ý đó."
@@ -1523,10 +1523,10 @@
      "id": "t4-q13",
      "q": "Nguyên lí làm việc của đèn huỳnh quang là:",
      "options": [
-      "Hai điện cực phóng điện qua hơi thuỷ ngân tạo tia tử ngoại; tia tử ngoại làm lớp bột huỳnh quang phát sáng",
-      "Dòng điện làm dây tóc nóng lên rất cao và phát sáng",
-      "Bảng mạch LED phát sáng khi được cấp điện",
-      "Khí trơ tự cháy sáng trong ống"
+      "Hai điện cực phóng điện tạo ra tia tử ngoại; tia này làm lớp bột huỳnh quang phát sáng",
+      "Dòng điện chạy qua dây tóc, làm dây tóc nóng lên đến nhiệt độ rất cao và phát sáng",
+      "Bảng mạch LED được bộ nguồn cấp điện, làm các chip trên bảng mạch phát ra ánh sáng",
+      "Khí trơ trong ống tự bốc cháy khi bật công tắc, ngọn lửa làm ống thuỷ tinh sáng lên"
      ],
      "answer": 0,
      "recall": true,
@@ -1536,10 +1536,10 @@
      "id": "t4-q14",
      "q": "Khi lỡ làm vỡ bóng đèn huỳnh quang, cách xử lý đúng là:",
      "options": [
-      "Dùng tay trần nhặt mảnh vỡ",
+      "Dùng tay trần nhặt thật nhanh các mảnh vỡ rồi bỏ chung vào thùng rác",
       "Mở cửa thông gió, đeo găng tay, thu dọn mảnh vỡ cẩn thận cho vào túi kín",
-      "Đóng kín cửa và tiếp tục ngồi trong phòng",
-      "Đá mảnh vỡ vào gầm giường"
+      "Đóng kín cửa, bật quạt và tiếp tục ngồi trong phòng chờ cho bụi lắng xuống hết",
+      "Đá mảnh vỡ vào gầm giường, đợi đến cuối tuần mới quét dọn một thể"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách xử lý an toàn khi bóng huỳnh quang vỡ.\nDấu hiệu nhận biết: trong ống có hơi thuỷ ngân độc hại; mảnh thuỷ tinh sắc.\nCách nghĩ: cần làm gì để hơi độc bay ra ngoài, tay không bị đứt, mảnh vỡ không gây hại cho người khác?\nTự kiểm tra: đóng kín cửa làm hơi độc đọng lại trong phòng – loại ý đó."
@@ -1682,10 +1682,10 @@
      "id": "t4-q26",
      "q": "Đèn huỳnh quang có nhược điểm gì so với đèn LED?",
      "options": [
-      "Chứa hơi thuỷ ngân độc hại khi bóng vỡ, tốn điện hơn LED",
-      "Không phát ra ánh sáng",
-      "Tiết kiệm điện hơn LED rất nhiều",
-      "Không lắp được trong nhà"
+      "Chứa hơi thuỷ ngân độc hại khi vỡ, tốn điện hơn LED",
+      "Không phát ra ánh sáng, phải lắp kèm thêm đèn khác",
+      "Tiết kiệm điện hơn LED nhưng giá bán đắt hơn nhiều",
+      "Không lắp được trong nhà, chỉ dùng ở ngoài trời"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Điểm kém của đèn huỳnh quang so với LED.\nDấu hiệu nhận biết: nhớ lại chất chứa trong ống huỳnh quang và mức tiết kiệm điện của mỗi loại.\nCách nghĩ: loại nào tiết kiệm điện nhất? Loại nào có chất độc hại bên trong?\nTự kiểm tra: đèn huỳnh quang vẫn chiếu sáng tốt – loại ý không phát ra ánh sáng."
@@ -1708,9 +1708,9 @@
      "q": "Tắt đèn khi ra khỏi phòng giúp ích gì?",
      "options": [
       "Tiết kiệm điện và kéo dài tuổi thọ bóng đèn",
-      "Làm bóng sáng hơn khi bật lại",
-      "Làm tăng công suất của bóng",
-      "Làm phòng nóng hơn"
+      "Làm bóng sáng hơn và đẹp hơn trong lần bật sau",
+      "Làm tăng công suất định mức của bóng đèn",
+      "Làm căn phòng nóng và khô ráo hơn"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lợi ích của việc tắt đèn khi không dùng.\nDấu hiệu nhận biết: khi không có người, đèn sáng là vô ích.\nCách nghĩ: đèn tắt thì có tiêu thụ điện không? Số giờ bóng phải làm việc giảm đi thì bóng có bền hơn không?\nTự kiểm tra: công suất định mức của bóng không thay đổi khi tắt, bật – loại ý đó."
@@ -1894,10 +1894,10 @@
      "id": "t5-q8",
      "q": "Thân nồi cơm điện có chức năng gì?",
      "options": [
-      "Chứa gạo và nước",
+      "Chứa gạo và nước trong suốt quá trình nấu",
       "Bao kín, giữ nhiệt và liên kết các bộ phận khác",
-      "Chọn chế độ nấu hoặc giữ ấm",
-      "Đậy kín phía trên nồi"
+      "Chọn chế độ nấu, giữ ấm và hẹn giờ nấu cơm",
+      "Đậy kín phía trên nồi và cho hơi nước thoát ra"
      ],
      "answer": 1,
      "recall": true,
@@ -1907,10 +1907,10 @@
      "id": "t5-q9",
      "q": "Nồi nấu của nồi cơm điện thường được làm bằng vật liệu gì?",
      "options": [
-      "Gỗ",
-      "Hợp kim nhôm, mặt trong phủ lớp chống dính",
-      "Nhựa thường",
-      "Thuỷ tinh mỏng"
+      "Gỗ ép, mặt trong phủ một lớp sơn",
+      "Hợp kim nhôm, có phủ lớp chống dính",
+      "Nhựa thường, có phủ lớp chống dính",
+      "Thuỷ tinh mỏng, có phủ lớp màu"
      ],
      "answer": 1,
      "recall": true,
@@ -1946,9 +1946,9 @@
      "q": "Khi nào nồi cơm điện tự chuyển sang chế độ giữ ấm?",
      "options": [
       "Khi nước trong nồi cạn, cơm đã chín",
-      "Ngay khi vừa cắm điện",
-      "Khi mở nắp nồi",
-      "Khi nồi nguội hẳn"
+      "Ngay khi vừa cắm điện, gạo còn sống",
+      "Khi có người mở nắp nồi để xới cơm",
+      "Khi cơm đã nguội hẳn và rút điện ra"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Thời điểm nồi chuyển sang giữ ấm.\nDấu hiệu nhận biết: giữ ấm là để cơm đã chín không bị nguội.\nCách nghĩ: nồi chỉ cần giữ ấm khi nào: lúc gạo còn sống hay lúc cơm đã xong? Dấu hiệu nào trong nồi cho biết cơm đã xong?\nTự kiểm tra: vừa cắm điện thì gạo còn sống, phải nấu trước – loại ý đó."
@@ -2006,9 +2006,9 @@
      "q": "Nên đặt nồi cơm điện ở vị trí nào?",
      "options": [
       "Nơi khô ráo, thoáng mát, chắc chắn, xa nguồn nước và vật dễ cháy",
-      "Sát cạnh bồn rửa bát",
-      "Ngay dưới rèm cửa vải",
-      "Trên mép bàn chênh vênh"
+      "Nơi sát cạnh bồn rửa bát để tiện vo gạo, lấy nước và rửa nồi sau khi nấu",
+      "Nơi ngay dưới rèm cửa vải để hơi nóng thoát nhanh ra cửa sổ",
+      "Nơi mép bàn ngoài cùng để dễ lấy cơm, dù nồi hơi chênh vênh"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Vị trí đặt nồi cơm điện an toàn.\nDấu hiệu nhận biết: nồi có điện và có hơi nóng bốc lên khi nấu.\nCách nghĩ: nước gần đồ dùng điện thì nguy hiểm gì? Hơi nóng gần vải thì sao? Đặt chênh vênh thì sao?\nTự kiểm tra: bồn rửa luôn có nước bắn ra – loại ý đó."
@@ -2017,10 +2017,10 @@
      "id": "t5-q18",
      "q": "Vì sao không nên dùng vật cứng, sắc nhọn để cọ rửa, xới cơm trong nồi nấu?",
      "options": [
-      "Làm cơm nhanh chín hơn",
-      "Làm nồi nóng hơn",
-      "Làm trầy xước lớp chống dính của nồi nấu",
-      "Làm nồi tiết kiệm điện hơn"
+      "Vì làm cơm chín nhanh quá, dễ bị cháy đáy",
+      "Vì làm nồi nóng hơn, dễ gây bỏng cho người nấu",
+      "Vì làm trầy xước lớp chống dính của nồi nấu",
+      "Vì làm nồi tự chuyển sang chế độ giữ ấm"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tác hại của vật cứng, sắc nhọn với nồi nấu.\nDấu hiệu nhận biết: mặt trong nồi nấu có một lớp phủ đặc biệt.\nCách nghĩ: lớp phủ đó mỏng hay dày? Bị vật sắc cào vào thì sẽ thế nào? Sau đó cơm có còn dễ lấy ra không?\nTự kiểm tra: cọ, xới không làm thay đổi nhiệt của nồi – loại ý nồi nóng hơn."
@@ -2041,10 +2041,10 @@
      "id": "t5-q20",
      "q": "Vì sao không nên mở nắp nồi khi cơm đang nấu?",
      "options": [
-      "Lớp chống dính sẽ bị bong ngay",
+      "Lớp chống dính gặp không khí lạnh sẽ bị bong ra ngay lập tức",
       "Hơi nóng thoát ra dễ gây bỏng, cơm lâu chín và dễ bị sống",
-      "Điện áp của nồi sẽ tăng lên",
-      "Nồi sẽ chuyển sang chế độ làm lạnh"
+      "Điện áp của nồi sẽ tăng lên đột ngột và làm cháy dây điện",
+      "Nồi sẽ chuyển sang chế độ làm lạnh khiến cơm bị đông cứng"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tác hại của việc mở nắp khi đang nấu.\nDấu hiệu nhận biết: khi nấu, trong nồi có rất nhiều hơi nước nóng.\nCách nghĩ: mở nắp thì hơi nóng phụt ra đâu? Nhiệt trong nồi giảm thì cơm chín ra sao?\nTự kiểm tra: mở nắp không làm thay đổi điện áp nguồn – loại ý đó."
@@ -2053,9 +2053,9 @@
      "id": "t5-q21",
      "q": "Cho gạo và nước vượt quá vạch mức tối đa trong nồi nấu có thể gây ra điều gì?",
      "options": [
-      "Cơm chín nhanh hơn",
-      "Giúp tiết kiệm điện",
-      "Không ảnh hưởng gì",
+      "Cơm chín nhanh hơn vì có nhiều nước sôi cùng lúc trong nồi",
+      "Nồi tiết kiệm điện hơn vì càng đầy thì càng mau nóng",
+      "Không ảnh hưởng gì vì nồi tự điều chỉnh được lượng nước",
       "Nước sôi trào ra ngoài, có thể làm hỏng nồi, cơm không ngon"
      ],
      "answer": 3,
@@ -2077,10 +2077,10 @@
      "id": "t5-q23",
      "q": "Vì sao không nên đặt nồi nấu của nồi cơm điện lên bếp ga để đun?",
      "options": [
-      "Vì bếp ga sẽ bị tắt ngay",
-      "Đáy nồi có thể bị biến dạng, hỏng lớp chống dính, sau đó không áp khít với bộ phận sinh nhiệt",
-      "Vì nồi nấu quá nặng so với bếp ga",
-      "Vì lửa ga không làm nóng được kim loại"
+      "Vì bếp ga sẽ bị tắt ngay khi đặt nồi nấu lên",
+      "Vì đáy nồi dễ bị biến dạng và hỏng lớp chống dính",
+      "Vì nồi nấu quá nặng, có thể làm gãy kiềng bếp ga",
+      "Vì lửa ga không làm nóng được nồi bằng kim loại"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lý do không đun nồi nấu trên bếp khác.\nDấu hiệu nhận biết: nồi nấu được thiết kế để đặt khít trên mâm nhiệt của nồi cơm điện.\nCách nghĩ: lửa ga rất nóng và không đều, đáy nồi nấu mỏng thì có thể bị gì? Đáy bị cong thì còn áp sát mâm nhiệt không?\nTự kiểm tra: lửa ga vẫn làm nóng được kim loại – loại ý đó."
@@ -2101,10 +2101,10 @@
      "id": "t5-q25",
      "q": "Van thoát hơi trên nắp nồi cơm điện có tác dụng gì?",
      "options": [
-      "Để đổ thêm nước khi đang nấu",
-      "Để đo nhiệt độ cơm",
-      "Để lấy cơm ra ngoài",
-      "Cho hơi nước thoát ra, tránh nước sôi trào và hơi dồn nén quá mức"
+      "Để đổ thêm nước vào nồi khi cơm đang nấu bị khô",
+      "Để đo nhiệt độ của cơm và báo cho người nấu biết",
+      "Để lấy cơm ra ngoài mà không cần phải mở nắp nồi",
+      "Để hơi nước thoát ra, tránh trào và dồn nén hơi"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tác dụng của van thoát hơi.\nDấu hiệu nhận biết: khi nấu, trong nồi sinh ra nhiều hơi nước.\nCách nghĩ: nếu hơi nước không có đường thoát thì trong nồi sẽ ra sao? Cái van nhỏ trên nắp giúp gì?\nTự kiểm tra: lỗ van rất nhỏ, không thể lấy cơm qua đó – loại ý đó."
@@ -2162,10 +2162,10 @@
      "id": "t5-q30",
      "q": "Cách vệ sinh nồi cơm điện đúng là:",
      "options": [
-      "Ngâm cả thân nồi vào chậu nước",
-      "Rửa thân nồi dưới vòi nước khi đang cắm điện",
+      "Ngâm cả thân nồi và nồi nấu vào chậu nước xà phòng, sau đó cọ rửa rồi đem phơi nắng",
+      "Rửa thân nồi dưới vòi nước khi đang cắm điện, sau đó bật chế độ nấu cho nồi mau khô",
       "Rút điện, để nguội, lau thân nồi bằng khăn ẩm vắt khô, rửa nồi nấu bằng miếng rửa mềm",
-      "Dùng búi sắt cọ mạnh lòng nồi nấu"
+      "Rút điện, để nguội, lau thân nồi bằng khăn ẩm vắt khô, dùng búi sắt cọ mạnh nồi nấu"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách làm sạch nồi cơm điện an toàn.\nDấu hiệu nhận biết: thân nồi chứa bộ phận có điện; nồi nấu có lớp chống dính.\nCách nghĩ: bộ phận có điện thì được ngâm nước không? Lớp chống dính thì cần dụng cụ rửa cứng hay mềm?\nTự kiểm tra: búi sắt sẽ làm trầy lớp chống dính – loại ý đó."
@@ -2286,9 +2286,9 @@
      "q": "Bảng điều khiển của bếp hồng ngoại có chức năng gì?",
      "options": [
       "Bật, tắt, tăng giảm nhiệt độ, chọn chế độ nấu",
-      "Là nơi đặt nồi nấu",
-      "Cung cấp nhiệt cho bếp",
-      "Bao kín và đỡ mặt bếp"
+      "Làm nơi đặt nồi và dẫn nhiệt lên đáy nồi nấu",
+      "Cung cấp nhiệt cho bếp trong suốt khi nấu",
+      "Bao kín, bảo vệ các bộ phận bên trong bếp"
      ],
      "answer": 0,
      "recall": true,
@@ -2298,10 +2298,10 @@
      "id": "t6-q6",
      "q": "Thân bếp hồng ngoại có chức năng gì?",
      "options": [
-      "Bao kín, bảo vệ các bộ phận bên trong và đỡ mặt bếp",
-      "Cung cấp nhiệt cho nồi",
-      "Chọn chế độ nấu",
-      "Chứa thức ăn"
+      "Bao kín các bộ phận bên trong và đỡ mặt bếp",
+      "Cung cấp nhiệt cho nồi trong suốt thời gian nấu",
+      "Chọn chế độ nấu và tăng giảm nhiệt độ",
+      "Chứa thức ăn và giữ ấm sau khi nấu xong"
      ],
      "answer": 0,
      "recall": true,
@@ -2336,10 +2336,10 @@
      "id": "t6-q9",
      "q": "Nguyên lí làm việc của bếp hồng ngoại là:",
      "options": [
-      "Khi được cấp điện, bảng mạch phát ra ánh sáng chiếu sáng nhà bếp",
-      "Khi được cấp điện, mâm nhiệt hồng ngoại nóng lên, truyền nhiệt tới nồi nấu và làm chín thức ăn",
-      "Hai điện cực phóng điện tạo ra tia tử ngoại làm chín thức ăn",
-      "Mặt bếp hút nhiệt từ nồi nấu để làm lạnh thức ăn"
+      "Khi được cấp điện, bảng mạch phát ra ánh sáng mạnh, chiếu sáng cả căn bếp",
+      "Khi được cấp điện, mâm nhiệt hồng ngoại nóng lên và truyền nhiệt tới nồi nấu",
+      "Khi được cấp điện, hai điện cực phóng ra tia tử ngoại làm chín thức ăn",
+      "Khi được cấp điện, mặt bếp hút nhiệt từ nồi nấu để làm lạnh thức ăn"
      ],
      "answer": 1,
      "recall": true,
@@ -2409,9 +2409,9 @@
      "id": "t6-q15",
      "q": "Bếp hồng ngoại dùng được với loại nồi nào?",
      "options": [
-      "Riêng nồi có đáy nhiễm từ",
-      "Nồi nhựa loại dày",
-      "Nồi đất có đáy tròn",
+      "Riêng nồi đáy nhiễm từ, nồi khác không dùng được",
+      "Hầu hết các loại nồi bằng nhựa dày, có đáy phẳng",
+      "Hầu hết các loại nồi đất có đáy tròn",
       "Hầu hết các loại nồi chịu nhiệt có đáy phẳng"
      ],
      "answer": 3,
@@ -2458,10 +2458,10 @@
      "id": "t6-q19",
      "q": "Vì sao không nên đổ nước lạnh lên mặt bếp hồng ngoại đang nóng?",
      "options": [
-      "Nước sẽ làm bếp nóng hơn",
-      "Mặt kính có thể bị nứt, vỡ do thay đổi nhiệt độ đột ngột",
-      "Nước lạnh giúp bếp tiết kiệm điện",
-      "Nước làm mặt bếp đổi màu vĩnh viễn"
+      "Nước lạnh làm bếp nóng thêm, khó giảm nhiệt độ lại được",
+      "Mặt kính có thể nứt, vỡ do nhiệt độ thay đổi đột ngột",
+      "Nước lạnh làm bếp tiết kiệm điện quá nên nấu lâu chín",
+      "Nước lạnh làm mặt kính đổi sang màu trắng đục vĩnh viễn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tác hại của nước lạnh với mặt kính đang nóng.\nDấu hiệu nhận biết: nhớ hiện tượng rót nước sôi vào cốc thuỷ tinh lạnh có thể bị nứt.\nCách nghĩ: khi một vật bằng kính đang rất nóng bị làm lạnh đột ngột thì điều gì có thể xảy ra?\nTự kiểm tra: nước lạnh không làm bếp nóng hơn – loại ý đó."
@@ -2470,10 +2470,10 @@
      "id": "t6-q20",
      "q": "Vì sao không nên dùng nồi có đáy cong, vênh trên bếp hồng ngoại?",
      "options": [
-      "Nồi tiếp xúc kém với mặt bếp, truyền nhiệt kém, tốn điện, dễ trượt đổ",
-      "Nồi đáy cong làm bếp tự tắt vĩnh viễn",
-      "Nồi đáy cong làm điện áp tăng lên",
-      "Nồi đáy cong giúp nấu nhanh hơn"
+      "Nồi tiếp xúc kém với mặt bếp nên tốn điện, dễ trượt đổ",
+      "Nồi đáy cong làm bếp tự tắt và hỏng hẳn, không bật lại được",
+      "Nồi đáy cong làm điện áp tăng lên, dễ gây cháy dây điện",
+      "Nồi đáy cong làm thức ăn chín quá nhanh nên dễ bị cháy"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lý do nên dùng nồi đáy phẳng.\nDấu hiệu nhận biết: mặt bếp hồng ngoại là mặt kính phẳng.\nCách nghĩ: đáy nồi cong thì chạm mặt bếp ở nhiều chỗ hay ít chỗ? Nhiệt truyền vào nồi nhiều hay ít? Nồi có đứng vững không?\nTự kiểm tra: hình dạng nồi không làm thay đổi điện áp nguồn – loại ý đó."
@@ -2482,10 +2482,10 @@
      "id": "t6-q21",
      "q": "Vì sao không nên để dao, thìa kim loại trên mặt bếp đang nấu?",
      "options": [
-      "Chúng làm bếp tiết kiệm điện hơn",
-      "Chúng làm thức ăn chín nhanh hơn",
+      "Chúng làm tăng điện áp của bếp, dễ gây cháy nổ",
+      "Chúng làm thức ăn chín quá nhanh, dễ bị cháy",
       "Chúng nóng lên rất nhanh, dễ gây bỏng khi cầm",
-      "Chúng làm bếp tự đổi chế độ nấu"
+      "Chúng làm bếp tự đổi sang chế độ nấu khác"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nguy hiểm khi để đồ kim loại trên bếp nóng.\nDấu hiệu nhận biết: kim loại dẫn nhiệt rất tốt.\nCách nghĩ: để chiếc thìa kim loại trên mặt bếp nóng một lúc rồi cầm lên, tay con sẽ cảm thấy thế nào?\nTự kiểm tra: dao thìa không giúp thức ăn trong nồi chín nhanh hơn – loại ý đó."
@@ -2494,9 +2494,9 @@
      "id": "t6-q22",
      "q": "Khi nấu canh trên bếp hồng ngoại, cần chú ý điều gì?",
      "options": [
-      "Đổ đầy tràn nồi cho nhanh sôi",
-      "Đậy nồi bằng khăn vải",
-      "Đặt nồi lệch hẳn ra ngoài vùng nấu",
+      "Đổ nước đầy sát miệng nồi để canh nhanh sôi và đỡ phải thêm nước",
+      "Đậy nồi bằng khăn vải dày để giữ nhiệt và ngăn canh trào ra ngoài",
+      "Đặt nồi lệch hẳn ra ngoài vùng nấu để canh sôi từ từ, không bị trào",
       "Không đổ nước quá đầy, tránh canh trào lên mặt bếp và bảng điều khiển"
      ],
      "answer": 3,
@@ -2567,10 +2567,10 @@
      "id": "t6-q28",
      "q": "Cách nào giúp tiết kiệm điện khi nấu ăn bằng bếp hồng ngoại?",
      "options": [
-      "Luôn bật mức nhiệt cao nhất cho mọi món",
-      "Mở nắp nồi suốt khi nấu",
-      "Đậy nắp nồi khi nấu và tắt bếp sớm để tận dụng nhiệt dư",
-      "Để bếp bật sẵn khi chưa đặt nồi lên"
+      "Bật mức nhiệt cao nhất cho mọi món để nấu nhanh hơn",
+      "Mở nắp nồi suốt khi nấu để dễ theo dõi món ăn",
+      "Đậy nắp khi nấu, tắt bếp sớm để tận dụng nhiệt dư",
+      "Bật bếp sẵn cho nóng khi chưa đặt nồi lên mặt bếp"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Thói quen nấu ăn tiết kiệm điện.\nDấu hiệu nhận biết: điện bị lãng phí khi nhiệt thoát ra ngoài hoặc bếp nóng mà không nấu gì.\nCách nghĩ: đậy hay mở nắp thì nhiệt giữ trong nồi tốt hơn? Mặt bếp sau khi tắt có còn nóng một lúc không?\nTự kiểm tra: bật bếp khi chưa có nồi là để nhiệt toả ra không khí – loại ý đó."

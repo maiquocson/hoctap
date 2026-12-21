@@ -214,10 +214,10 @@
      "id": "t1-q14",
      "q": "Khi bắt vít, hai tay con dùng dụng cụ thế nào cho đúng?",
      "options": [
-      "Một tay dùng cờ-lê giữ đai ốc, tay kia dùng tua-vít vặn vít",
-      "Hai tay cùng cầm tua-vít vặn thật mạnh",
-      "Dùng cờ-lê vặn vít, tua-vít giữ đai ốc",
-      "Chỉ dùng tay vặn, không cần dụng cụ"
+      "Cờ-lê giữ đai ốc, tua-vít vặn vít",
+      "Hai tay cùng cầm tua-vít vặn mạnh",
+      "Cờ-lê vặn vít, tua-vít giữ đai ốc",
+      "Tay giữ đai ốc, tay vặn vít, bỏ dụng cụ"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách phối hợp cờ-lê và tua-vít khi lắp vít.\nDấu hiệu nhận biết: mỗi dụng cụ có một việc riêng.\nCách nghĩ: Dụng cụ nào khớp với đai ốc hình lục giác? Dụng cụ nào có đầu khớp với rãnh trên mũ vít? Mỗi tay giữ một dụng cụ.\nTự kiểm tra: nếu không ai giữ đai ốc, khi vặn vít đai ốc sẽ quay theo và không chặt được."
@@ -238,10 +238,10 @@
      "id": "t1-q16",
      "q": "Vòng hãm thường dùng để làm gì trong mô hình?",
      "options": [
-      "Làm bánh xe quay nhanh hơn",
-      "Thay cho đai ốc khi bắt vít",
-      "Giữ bánh xe, bánh đai không tuột khỏi trục",
-      "Trang trí cho mô hình đẹp hơn"
+      "Làm bánh xe quay nhanh hơn trước",
+      "Thay cho đai ốc khi bắt vít dài",
+      "Giữ bánh xe không tuột khỏi trục",
+      "Trang trí cho bánh xe đẹp mắt hơn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Công dụng của vòng hãm.\nDấu hiệu nhận biết: tên \"hãm\" nghĩa là giữ lại, chặn lại.\nCách nghĩ: Bánh xe lồng vào trục có thể trượt ra ngoài. Cần một chi tiết nhỏ kẹp vào trục để làm gì?\nTự kiểm tra: vòng hãm không làm bánh quay nhanh hơn, và không bắt vít được."
@@ -274,10 +274,10 @@
      "id": "t1-q19",
      "q": "Hộp đựng ốc vít trong bộ lắp ghép dùng để làm gì?",
      "options": [
-      "Làm chân đế cho mô hình",
-      "Đựng vít, đai ốc và chi tiết nhỏ cho khỏi rơi mất",
-      "Đựng tua-vít và cờ-lê để trang trí",
-      "Đựng nước rửa chi tiết"
+      "Làm chân đế đỡ cho mô hình",
+      "Đựng vít, đai ốc và chi tiết nhỏ",
+      "Đựng mô hình đã lắp ghép xong",
+      "Đựng nước để rửa các chi tiết bẩn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Công dụng của hộp đựng ốc vít.\nDấu hiệu nhận biết: vít, đai ốc, vòng hãm đều rất nhỏ.\nCách nghĩ: Những thứ nhỏ xíu để lẫn trên bàn thì dễ bị làm sao? Cái hộp giúp con điều gì?\nTự kiểm tra: hộp không phải là một bộ phận của mô hình."
@@ -346,10 +346,10 @@
      "id": "t1-q25",
      "q": "Vì sao không nên để vít, đai ốc lăn lóc trên bàn khi lắp ghép?",
      "options": [
-      "Vì chúng nhỏ, dễ rơi mất làm bộ lắp ghép thiếu chi tiết",
-      "Vì chúng sẽ bị đổi màu",
-      "Vì chúng sẽ tự vặn vào nhau",
-      "Vì chúng làm bàn bị nặng"
+      "Vì chúng nhỏ, dễ rơi và bị mất",
+      "Vì chúng dễ bị đổi sang màu khác",
+      "Vì chúng có thể tự vặn vào nhau",
+      "Vì chúng làm mặt bàn nặng thêm"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do cần để vít, đai ốc đúng chỗ.\nDấu hiệu nhận biết: vít, đai ốc rất nhỏ.\nCách nghĩ: Đồ vật nhỏ lăn trên bàn thì có thể đi đâu? Mất rồi thì lần sau lắp mô hình có đủ không?\nTự kiểm tra: lí do đúng phải nói về việc giữ đủ chi tiết."
@@ -358,10 +358,10 @@
      "id": "t1-q26",
      "q": "Đầu bài 7, sách yêu cầu con quan sát bộ lắp ghép và làm gì?",
      "options": [
-      "Vẽ lại hộp đựng bộ lắp ghép",
-      "Lắp ngay một chiếc rô-bốt",
-      "Tô màu các chi tiết",
-      "Kể tên dụng cụ, các nhóm chi tiết và kiểm tra số lượng từng loại"
+      "Vẽ lại hộp đựng bộ lắp ghép và tô màu từng phần",
+      "Lắp ngay một chiếc rô-bốt theo ý thích của mình",
+      "Tháo rời các chi tiết rồi rửa sạch từng loại",
+      "Kể tên dụng cụ, chi tiết và kiểm tra số lượng"
      ],
      "answer": 3,
      "recall": true
@@ -382,10 +382,10 @@
      "id": "t1-q28",
      "q": "Tấm bên cabin, tấm sau cabin, tấm mặt cabin thường dùng để lắp bộ phận nào?",
      "options": [
-      "Bánh xe",
-      "Buồng lái (cabin) của mô hình xe",
+      "Bánh xe và trục bánh xe",
+      "Buồng lái của mô hình xe",
       "Ghế ngồi của bập bênh",
-      "Đầu rô-bốt"
+      "Đầu của mô hình rô-bốt"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Các tấm có chữ \"cabin\" dùng lắp phần nào.\nDấu hiệu nhận biết: chữ \"cabin\".\nCách nghĩ: Cabin là chỗ người lái ngồi trên ô tô, xe tải. Các tấm này ghép lại tạo thành phần gì của xe?\nTự kiểm tra: tên chi tiết đã gợi ý nơi dùng – đọc kĩ tên."
@@ -406,10 +406,10 @@
      "id": "t1-q30",
      "q": "Việc nào thể hiện dùng tua-vít an toàn?",
      "options": [
-      "Cầm chắc tua-vít, hướng đầu tua-vít vào mũ vít, không chĩa vào người",
-      "Vừa vặn vít vừa quay sang trêu bạn",
-      "Cầm tua-vít chạy quanh lớp",
-      "Dùng tua-vít cạy nắp bàn"
+      "Hướng đầu vào mũ vít, không chĩa vào người",
+      "Vừa vặn vít vừa quay sang trêu đùa bạn",
+      "Cầm tua-vít chạy quanh lớp tìm chi tiết",
+      "Dùng đầu tua-vít để cạy nắp ngăn bàn"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Chọn cách dùng tua-vít an toàn.\nDấu hiệu nhận biết: tua-vít có đầu nhọn, cứng.\nCách nghĩ: Đầu tua-vít nên hướng vào đâu khi làm việc? Mắt con nên nhìn vào đâu?\nTự kiểm tra: những việc vừa làm vừa đùa nghịch hoặc dùng sai mục đích đều không an toàn."
@@ -496,10 +496,10 @@
      "id": "t2-q1",
      "q": "Mô hình bập bênh trong sách gồm những bộ phận chính nào?",
      "options": [
-      "Đầu, thân, chân",
-      "Lồng đèn, quai xách",
-      "Cánh và thân",
-      "Chân đế, trục quay, thanh đòn và ghế ngồi"
+      "Đầu, thân, chân và các bánh xe",
+      "Lồng đèn, quai xách, dây treo, tua rua",
+      "Hai cánh, thân, đuôi và đất nặn",
+      "Chân đế, trục quay, thanh đòn, ghế ngồi"
      ],
      "answer": 3,
      "recall": true
@@ -640,10 +640,10 @@
      "id": "t2-q13",
      "q": "Ở bước hoàn thiện mô hình bập bênh, con làm việc gì?",
      "options": [
-      "Lắp trục quay nối thanh đòn với chân đế rồi kiểm tra",
-      "Tô màu cho chân đế",
-      "Tháo rời tất cả chi tiết",
-      "Lắp thêm bánh xe cho chân đế"
+      "Nối thanh đòn với chân đế rồi kiểm tra",
+      "Tô màu chân đế rồi dán thêm ghế giấy",
+      "Tháo rời các chi tiết rồi cất vào hộp",
+      "Lắp thêm bánh xe vào chân đế cho chắc"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Việc cần làm ở bước cuối.\nDấu hiệu nhận biết: trước bước này, chân đế và thanh đòn còn là hai phần rời nhau.\nCách nghĩ: Hai phần rời nhau cần được nối với nhau bằng bộ phận nào để thanh đòn quay được? Sau đó cần làm gì để biết mô hình đạt chưa?\nTự kiểm tra: bập bênh không có bánh xe; tháo rời là việc sau khi học xong."
@@ -664,10 +664,10 @@
      "id": "t2-q15",
      "q": "Kiểm tra mô hình bập bênh: ấn nhẹ một đầu thanh đòn xuống thì điều gì xảy ra là đạt yêu cầu?",
      "options": [
-      "Cả mô hình đổ nghiêng",
-      "Thanh đòn rời khỏi trục",
-      "Đầu kia nâng lên, thanh đòn quay quanh trục nhẹ nhàng",
-      "Thanh đòn đứng yên không nhúc nhích"
+      "Cả mô hình nghiêng rồi đổ sang một bên",
+      "Đầu kia cũng hạ xuống, thanh đòn rời trục",
+      "Đầu kia nâng lên nhẹ nhàng",
+      "Thanh đòn đứng yên, không nhúc nhích"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Dấu hiệu bập bênh hoạt động tốt.\nDấu hiệu nhận biết: yêu cầu: thanh đòn và ghế ngồi quay được quanh trục.\nCách nghĩ: Ở sân trường, một bạn ngồi xuống một đầu thì bạn ở đầu kia thế nào? Mô hình phải giống vậy.\nTự kiểm tra: mô hình đổ hay rời ra là mối ghép chưa chắc."
@@ -676,10 +676,10 @@
      "id": "t2-q16",
      "q": "Thanh đòn không quay được, bị kẹt cứng. Mô hình chưa đạt yêu cầu nào?",
      "options": [
-      "Thanh đòn và ghế ngồi quay được quanh trục",
-      "Có đủ các bộ phận",
-      "Trang trí đẹp mắt",
-      "Vật liệu dễ kiếm"
+      "Thanh đòn quay được quanh trục",
+      "Có đủ chân đế, trục, thanh đòn và ghế",
+      "Được trang trí đẹp, màu sắc hài hoà",
+      "Dùng vật liệu dễ kiếm và tiết kiệm"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lỗi kẹt cứng ứng với tiêu chí nào.\nDấu hiệu nhận biết: chữ \"không quay được\".\nCách nghĩ: Trong 3 yêu cầu của bập bênh, yêu cầu nào nói về việc quay?\nTự kiểm tra: trang trí và vật liệu là tiêu chí của sản phẩm khác (đèn lồng)."
@@ -688,9 +688,9 @@
      "id": "t2-q17",
      "q": "Vòng hãm dùng trong mô hình bập bênh để làm gì?",
      "options": [
-      "Làm ghế ngồi",
-      "Làm chân đế cao hơn",
-      "Thay cho vít ngắn",
+      "Làm ghế ngồi ở hai đầu thanh đòn",
+      "Nâng cho chân đế cao hơn trước",
+      "Thay cho vít ngắn khi thiếu vít",
       "Giữ trục quay không bị tuột ra"
      ],
      "answer": 3,
@@ -724,10 +724,10 @@
      "id": "t2-q20",
      "q": "Vì sao trục quay nên đặt ở giữa thanh đòn?",
      "options": [
-      "Để thanh đòn không quay được",
-      "Để tiết kiệm vít",
-      "Để chân đế thấp hơn",
-      "Để hai bên thanh đòn dài bằng nhau, bập bênh cân bằng"
+      "Để thanh đòn đứng yên, không quay",
+      "Để tiết kiệm được vài chiếc vít",
+      "Để chân đế thấp xuống, khó bị đổ",
+      "Để hai bên dài bằng nhau, cân bằng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do đặt trục ở giữa.\nDấu hiệu nhận biết: bập bênh cần thăng bằng khi không có ai ngồi.\nCách nghĩ: Nếu trục đặt lệch về một đầu, một bên thanh đòn dài, một bên ngắn. Bên nào sẽ nặng hơn và chúc xuống?\nTự kiểm tra: đặt trục ở đâu không làm thay đổi số vít cần dùng."
@@ -760,10 +760,10 @@
      "id": "t2-q23",
      "q": "Phần vận dụng của bài 8 yêu cầu con làm gì?",
      "options": [
-      "Mua một chiếc bập bênh thật",
-      "Vẽ tranh công viên",
-      "Dùng chi tiết trong bộ lắp ghép lắp một mô hình bập bênh khác theo ý tưởng của mình",
-      "Làm bập bênh bằng giấy màu"
+      "Vẽ tranh công viên có bập bênh rồi tặng bạn bè",
+      "Làm một chiếc bập bênh bằng giấy màu và keo dán",
+      "Lắp một mô hình bập bênh khác theo ý tưởng của mình",
+      "Đo kích thước một chiếc bập bênh thật ở công viên"
      ],
      "answer": 2,
      "recall": true
@@ -796,10 +796,10 @@
      "id": "t2-q26",
      "q": "Để chân đế không bị lỏng, khi bắt vít con cần làm gì?",
      "options": [
-      "Chỉ cần đặt vít vào lỗ",
-      "Dùng cờ-lê giữ đai ốc, vặn tua-vít theo chiều kim đồng hồ cho chặt",
-      "Vặn tua-vít ngược chiều kim đồng hồ",
-      "Dùng băng dính quấn quanh"
+      "Giữ chặt đai ốc, vặn vít ngược chiều kim đồng hồ",
+      "Giữ chặt đai ốc, vặn vít theo chiều kim đồng hồ",
+      "Đặt vít vào lỗ rồi úp đai ốc lên, không cần vặn",
+      "Quấn băng dính quanh vít để thay cho đai ốc"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách làm cho mối ghép chặt.\nDấu hiệu nhận biết: nhớ lại cách lắp vít ở bài 7.\nCách nghĩ: Tay nào giữ đai ốc bằng dụng cụ gì? Tay kia vặn vít theo chiều nào thì vít chặt vào?\nTự kiểm tra: vặn ngược chiều là để tháo; băng dính không dùng trong bộ lắp ghép."
@@ -1030,10 +1030,10 @@
      "id": "t3-q11",
      "q": "Vì sao chân rô-bốt cần nhiều vòng hãm?",
      "options": [
-      "Để rô-bốt nặng hơn",
-      "Để thay cho bánh xe",
-      "Để trang trí cho chân",
-      "Để giữ các bánh xe không tuột khỏi trục"
+      "Để rô-bốt nặng hơn, đứng vững hơn",
+      "Để thay cho bánh xe khi rô-bốt chạy",
+      "Để trang trí cho chân rô-bốt đẹp hơn",
+      "Để giữ bánh xe không tuột khỏi trục"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do dùng vòng hãm ở chân rô-bốt.\nDấu hiệu nhận biết: chân có bánh xe lồng vào trục.\nCách nghĩ: Nhớ lại công dụng của vòng hãm ở bài 7. Khi bánh xe quay, nếu không có vòng hãm thì có thể xảy ra chuyện gì?\nTự kiểm tra: vòng hãm rất nhẹ và nhỏ, không dùng để trang trí hay làm nặng."
@@ -1114,10 +1114,10 @@
      "id": "t3-q18",
      "q": "Ở bước hoàn thiện mô hình rô-bốt, con cần làm gì?",
      "options": [
-      "Lắp riêng chiếc đầu rô-bốt",
-      "Ghép đầu, thân, chân lại với nhau và kiểm tra",
-      "Tháo hết vít ra",
-      "Tô màu cho bánh xe"
+      "Lắp riêng chiếc đầu rồi gắn thêm mắt",
+      "Ghép các bộ phận lại, kiểm tra",
+      "Tháo hết vít ra rồi xếp vào trong hộp",
+      "Tô màu cho bánh xe rồi đem phơi khô"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Việc làm ở bước cuối cùng.\nDấu hiệu nhận biết: trước bước này, ba bộ phận đã được lắp riêng.\nCách nghĩ: Ba bộ phận còn rời nhau thì đã thành rô-bốt chưa? Cần làm gì để thành một mô hình hoàn chỉnh, rồi kiểm tra theo các yêu cầu nào?\nTự kiểm tra: lắp đầu là bước 1; tháo vít là việc sau khi học xong."
@@ -1126,10 +1126,10 @@
      "id": "t3-q19",
      "q": "Vì sao nên lắp từng bộ phận riêng (đầu, thân, chân) rồi mới ráp lại?",
      "options": [
-      "Để dùng ít vít hơn",
-      "Để rô-bốt cao hơn",
-      "Để không cần dùng tua-vít",
-      "Để dễ làm, dễ kiểm tra và sửa khi lắp sai"
+      "Để dùng ít vít và đai ốc hơn",
+      "Để rô-bốt cao và nặng hơn",
+      "Để không cần dùng cờ-lê, tua-vít",
+      "Để dễ kiểm tra và sửa khi lắp sai"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lợi ích của việc lắp từng phần.\nDấu hiệu nhận biết: việc lớn chia thành việc nhỏ.\nCách nghĩ: Nếu lắp sai một chỗ trong chiếc đầu, con chỉ cần sửa phần đầu hay phải tháo cả con rô-bốt?\nTự kiểm tra: lắp riêng hay lắp chung thì số vít vẫn như nhau."
@@ -1222,10 +1222,10 @@
      "id": "t3-q27",
      "q": "Mô hình rô-bốt bị lung lay ở chỗ nối đầu và thân. Con nên làm gì?",
      "options": [
-      "Tháo bỏ phần đầu",
+      "Tháo bỏ phần đầu, giữ lại thân và chân",
       "Dán băng dính quanh cổ rô-bốt",
-      "Thêm bánh xe vào đầu",
-      "Kiểm tra, vặn chặt lại vít và đai ốc ở chỗ nối"
+      "Gắn thêm bánh xe vào phần đầu",
+      "Vặn chặt lại vít, đai ốc ở chỗ nối"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách sửa chỗ nối bị lỏng.\nDấu hiệu nhận biết: lung lay là do mối ghép chưa chặt.\nCách nghĩ: Chỗ nối đầu với thân được giữ bằng chi tiết nào? Con dùng cờ-lê, tua-vít làm gì với chúng?\nTự kiểm tra: bỏ đầu thì thiếu bộ phận; bộ lắp ghép không dùng băng dính."
@@ -1373,10 +1373,10 @@
      "id": "t4-q5",
      "q": "Câu nào nói đúng về đồ chơi dân gian?",
      "options": [
-      "Chỉ trẻ em ngày nay mới biết",
-      "Phải dùng pin mới chơi được",
-      "Là đồ chơi quen thuộc của nhiều thế hệ người Việt",
-      "Chỉ người nước ngoài mới làm được"
+      "Mới có gần đây, do trẻ em ngày nay nghĩ ra",
+      "Phải lắp pin hoặc cắm điện mới chơi được",
+      "Quen thuộc với nhiều thế hệ người Việt",
+      "Do người nước ngoài làm rồi bán sang ta"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Chọn câu đúng về đồ chơi dân gian.\nDấu hiệu nhận biết: chữ \"dân gian\" – có từ lâu đời trong nhân dân.\nCách nghĩ: Ông bà, bố mẹ con ngày bé có chơi những đồ chơi này không? Vậy nó quen thuộc với một thế hệ hay nhiều thế hệ?\nTự kiểm tra: đồ chơi dân gian không cần pin, điện."
@@ -1386,9 +1386,9 @@
      "q": "Ai có thể tự làm đồ chơi dân gian?",
      "options": [
       "Mọi người đều có thể tự làm",
-      "Chỉ có kĩ sư",
-      "Chỉ có nhà máy",
-      "Không ai làm được"
+      "Chỉ kĩ sư mới làm được",
+      "Riêng nhà máy có máy móc làm được",
+      "Không ai ngày nay còn làm được"
      ],
      "answer": 0,
      "recall": true
@@ -1421,10 +1421,10 @@
      "id": "t4-q9",
      "q": "Vì sao không nên chơi ném cù ở nơi đông người, có em nhỏ?",
      "options": [
-      "Vì cù sẽ quay chậm lại",
-      "Vì cù có thể văng vào làm người khác bị thương",
-      "Vì em nhỏ sẽ lấy mất cù",
-      "Vì chơi ở đó sẽ không vui"
+      "Vì cù sẽ quay chậm lại rồi đổ ngay",
+      "Vì cù có thể trúng người khác",
+      "Vì em nhỏ có thể lấy mất con cù",
+      "Vì nơi đông người thì chơi không vui"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lí do không ném cù nơi đông người.\nDấu hiệu nhận biết: cù là vật cứng, khi ném đi rất nhanh.\nCách nghĩ: Nếu cù bay lệch khỏi chỗ chơi, nơi đông người thì có thể trúng vào ai?\nTự kiểm tra: lí do đúng phải nói về sự an toàn của mọi người."
@@ -1471,7 +1471,7 @@
      "options": [
       "Ô ăn quan",
       "Diều giấy",
-      "Đầu sư tử (múa lân)",
+      "Đầu sư tử",
       "Cờ cá ngựa"
      ],
      "answer": 2,
@@ -1481,10 +1481,10 @@
      "id": "t4-q14",
      "q": "Con cù quay chơi bằng cách nào?",
      "options": [
-      "Quấn dây rồi ném, giật cho cù xoay tít trên mặt đất",
-      "Thả lên trời cho bay theo gió",
-      "Thổi vào cho cánh quay",
-      "Thắp nến bên trong cho sáng"
+      "Quấn dây rồi ném cho cù xoay",
+      "Buộc dây rồi thả lên trời bay theo gió",
+      "Thổi hơi vào cho các cánh quay tròn",
+      "Thắp nến bên trong rồi xách đi chơi"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách chơi con cù quay.\nDấu hiệu nhận biết: tên đồ chơi có chữ \"quay\".\nCách nghĩ: Cù có hình như con quay, đầu nhọn. Làm thế nào để nó xoay tròn trên đất?\nTự kiểm tra: thả bay theo gió là diều; thổi cho quay là chong chóng."
@@ -1505,10 +1505,10 @@
      "id": "t4-q16",
      "q": "Nguyên liệu chính để nặn tò he là gì?",
      "options": [
-      "Đất sét nung",
-      "Bột gạo (gạo tẻ trộn ít gạo nếp)",
-      "Nhựa dẻo công nghiệp",
-      "Xi măng"
+      "Đất sét trộn nước rồi nung",
+      "Bột gạo tẻ trộn ít gạo nếp",
+      "Nhựa dẻo sản xuất ở nhà máy",
+      "Xi măng trộn với cát mịn"
      ],
      "answer": 1,
      "recall": true
@@ -1565,10 +1565,10 @@
      "id": "t4-q21",
      "q": "Khi thả diều, con nên chọn nơi nào?",
      "options": [
-      "Gần cột điện cao thế",
-      "Giữa đường có nhiều xe",
-      "Bãi đất trống, xa đường điện và đường xe chạy",
-      "Trên mái nhà"
+      "Bãi cỏ gần cột điện cao thế, nhiều gió",
+      "Giữa lòng đường rộng, có nhiều xe qua",
+      "Bãi đất trống, xa đường điện, xe cộ",
+      "Trên mái nhà cao để diều dễ bay lên"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Chọn nơi thả diều an toàn.\nDấu hiệu nhận biết: diều bay cao và có dây dài.\nCách nghĩ: Dây diều có thể vướng vào đâu? Mắt con nhìn lên trời thì có thấy xe cộ dưới chân không? Vậy cần chỗ như thế nào?\nTự kiểm tra: leo mái nhà hay đứng giữa đường đều có thể ngã, tai nạn."
@@ -1577,10 +1577,10 @@
      "id": "t4-q22",
      "q": "Em bé 2 tuổi muốn chơi những viên sỏi nhỏ của trò ô ăn quan. Con nên làm gì?",
      "options": [
-      "Không cho em chơi sỏi nhỏ vì em có thể cho vào miệng",
-      "Đưa sỏi cho em ngậm thử",
-      "Cho em chơi một mình",
-      "Ném sỏi cho em bắt"
+      "Cất sỏi đi, tránh để em nuốt",
+      "Đưa sỏi cho em ngậm thử xem sao",
+      "Cho em ngồi chơi sỏi một mình cho ngoan",
+      "Ném sỏi cho em bắt để em luyện tay"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Chọn cách xử lí an toàn cho em nhỏ.\nDấu hiệu nhận biết: đồ chơi phải hợp lứa tuổi; em bé hay cho đồ vào miệng.\nCách nghĩ: Viên sỏi nhỏ nếu em bé nuốt phải thì nguy hiểm thế nào? Đồ chơi này có hợp với em 2 tuổi không?\nTự kiểm tra: việc nào để em tự chơi với vật nhỏ đều không an toàn."
@@ -1601,10 +1601,10 @@
      "id": "t4-q24",
      "q": "Chơi đồ chơi dân gian mang lại lợi ích gì?",
      "options": [
-      "Làm con lười vận động hơn",
-      "Vui khoẻ, khéo tay, gắn bó bạn bè và giữ gìn truyền thống",
-      "Tốn nhiều tiền mua pin",
-      "Làm hỏng mắt vì nhìn màn hình"
+      "Được ngồi một chỗ, ít phải vận động",
+      "Vui khoẻ, khéo tay, gắn bó bạn bè",
+      "Quen dùng đồ chơi chạy pin, chạy điện",
+      "Được xem nhiều trò hay trên màn hình"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lợi ích của đồ chơi dân gian.\nDấu hiệu nhận biết: nhiều trò dân gian chơi ngoài trời, chơi cùng bạn, có khi tự tay làm.\nCách nghĩ: Khi con chạy thả diều, ngồi chơi chuyền với bạn, tự làm chong chóng – cơ thể, đôi tay và tình bạn được gì?\nTự kiểm tra: đồ chơi dân gian không dùng pin hay màn hình."
@@ -1649,10 +1649,10 @@
      "id": "t4-q28",
      "q": "Hoạt động vận dụng của bài 10 gợi ý con làm gì?",
      "options": [
-      "Mua thật nhiều đồ chơi mới",
-      "Lắp mô hình rô-bốt",
-      "Chia sẻ cách chơi một đồ chơi dân gian và cùng bạn chơi một trò dân gian",
-      "Vẽ sơ đồ mạch điện"
+      "Đi mua thật nhiều đồ chơi mới về chia cho các bạn",
+      "Lắp một mô hình rô-bốt rồi giới thiệu với lớp",
+      "Chia sẻ cách chơi rồi cùng bạn chơi",
+      "Vẽ sơ đồ mạch điện cho một đồ chơi chạy pin"
      ],
      "answer": 2,
      "recall": true
@@ -1661,10 +1661,10 @@
      "id": "t4-q29",
      "q": "Banh đũa (chơi chuyền) cần những vật dụng gì?",
      "options": [
-      "Một con diều và cuộn dây",
-      "Bột gạo và que tre",
-      "Một quả banh nhỏ và một bó que (đũa)",
-      "Giấy màu và nến"
+      "Một con diều giấy và cuộn dây",
+      "Bột gạo, màu và vài que tre",
+      "Một quả banh nhỏ và một bó que",
+      "Giấy màu, hồ dán và cây nến"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Đồ dùng của trò chơi chuyền.\nDấu hiệu nhận biết: chơi chuyền là vừa tung một vật lên vừa nhặt, chuyền que.\nCách nghĩ: Khi chơi chuyền, tay con tung cái gì lên và nhặt cái gì dưới đất?\nTự kiểm tra: bột gạo dùng nặn tò he; diều dùng để thả."
@@ -1811,10 +1811,10 @@
      "id": "t5-q7",
      "q": "Băng dính hai mặt dùng để làm gì khi làm đèn lồng?",
      "options": [
-      "Kẻ đường thẳng",
-      "Dán nối các phần giấy bìa với nhau",
-      "Cắt giấy",
-      "Tô màu cho đèn"
+      "Kẻ đường thẳng trên giấy bìa",
+      "Dán nối các phần giấy bìa",
+      "Cắt giấy bìa thành dải nhỏ",
+      "Tô màu, trang trí cho đèn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Công dụng của băng dính hai mặt.\nDấu hiệu nhận biết: băng dính có keo để dính.\nCách nghĩ: Khi uốn tờ bìa thành lồng đèn tròn, hai mép giấy cần được giữ lại với nhau bằng gì?\nTự kiểm tra: kẻ dùng thước, cắt dùng kéo, tô dùng bút màu."
@@ -1823,10 +1823,10 @@
      "id": "t5-q8",
      "q": "Vì sao nên dùng bút chì và thước kẻ đánh dấu trước khi cắt?",
      "options": [
-      "Để giấy nặng hơn",
-      "Để đường cắt thẳng, các phần đều nhau",
-      "Để không cần dùng kéo",
-      "Để đèn sáng hơn"
+      "Để giấy cứng hơn, đèn không bị móp",
+      "Để cắt thẳng, các phần đều nhau",
+      "Để xé giấy bằng tay, không cần kéo",
+      "Để màu tô đậm, đèn sáng hơn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lợi ích của việc kẻ trước khi cắt.\nDấu hiệu nhận biết: yêu cầu lồng đèn phải tròn đều, cân đối.\nCách nghĩ: Nếu cắt \"ước chừng\" không có đường kẻ, các phần có đều nhau không? Đèn có cân đối không?\nTự kiểm tra: kẻ xong vẫn phải dùng kéo để cắt."
@@ -1859,10 +1859,10 @@
      "id": "t5-q11",
      "q": "Để quai xách giữ đèn cân, hai đầu quai nên dán ở đâu?",
      "options": [
-      "Cả hai đầu dán cùng một chỗ",
-      "Dán vào đáy đèn",
-      "Ở hai phía đối diện nhau của miệng lồng đèn",
-      "Dán ở giữa thân đèn một bên"
+      "Cùng một chỗ trên miệng lồng đèn",
+      "Ở hai phía đối diện của đáy đèn",
+      "Ở hai phía đối diện của miệng đèn",
+      "Ở giữa thân đèn, về cùng một bên"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Vị trí dán hai đầu quai xách.\nDấu hiệu nhận biết: đèn phải cân, không bị nghiêng khi xách.\nCách nghĩ: Thử nghĩ cái xô nước: quai xô gắn ở hai bên thế nào thì xô không bị nghiêng?\nTự kiểm tra: dán hai đầu sát nhau thì đèn sẽ bị lệch."
@@ -1871,10 +1871,10 @@
      "id": "t5-q12",
      "q": "Bước hoàn thiện sản phẩm đèn lồng gồm những việc gì?",
      "options": [
-      "Cắt tờ bìa thành lồng đèn",
-      "Cắt dải giấy làm quai",
-      "Trang trí đèn, kiểm tra độ chắc chắn và chỉnh sửa nếu cần",
-      "Mua giấy bìa màu"
+      "Cắt, uốn tờ bìa thành lồng đèn tròn",
+      "Cắt dải giấy rồi dán làm quai xách",
+      "Trang trí, kiểm tra và chỉnh sửa đèn",
+      "Chọn mua giấy bìa màu và băng dính"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Việc làm ở bước cuối.\nDấu hiệu nhận biết: chữ \"hoàn thiện\" – làm cho sản phẩm trọn vẹn.\nCách nghĩ: Lồng đèn và quai đã xong rồi. Còn việc gì để đèn đẹp hơn và để biết đèn đã chắc chưa?\nTự kiểm tra: cắt bìa và cắt quai là bước 1, bước 2."
@@ -1919,10 +1919,10 @@
      "id": "t5-q16",
      "q": "Lưu ý nào sách nhắc khi làm đèn lồng?",
      "options": [
-      "Dùng thật nhiều giấy cho đèn dày",
-      "Dùng vật liệu tiết kiệm, làm xong dọn dẹp, vệ sinh chỗ làm",
-      "Để giấy vụn trên bàn cho bạn dọn",
-      "Cắt giấy ra sàn nhà cho tiện"
+      "Dùng thật nhiều giấy cho đèn dày và chắc",
+      "Dùng vật liệu tiết kiệm, làm xong dọn dẹp",
+      "Để giấy vụn trên bàn cho bạn trực nhật dọn",
+      "Cắt giấy xuống sàn nhà để bàn được sạch"
      ],
      "answer": 1,
      "recall": true
@@ -1931,10 +1931,10 @@
      "id": "t5-q17",
      "q": "Sau khi làm xong đèn lồng, trên bàn có nhiều giấy vụn. Con nên làm gì?",
      "options": [
-      "Để nguyên cho cô lao công dọn",
-      "Thổi giấy vụn xuống sàn",
-      "Nhét giấy vụn vào ngăn bàn",
-      "Thu gom giấy vụn bỏ vào thùng rác, lau bàn sạch"
+      "Để nguyên trên bàn cho cô lao công dọn",
+      "Thổi hết giấy vụn xuống sàn cho sạch bàn",
+      "Nhét giấy vụn vào ngăn bàn cho gọn",
+      "Gom giấy vụn vào thùng rác"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc làm khi bàn có giấy vụn.\nDấu hiệu nhận biết: sách nhắc: làm xong phải dọn dẹp, vệ sinh chỗ làm.\nCách nghĩ: Chỗ làm của con thì ai nên dọn? Giấy vụn nên để ở đâu cho lớp sạch?\nTự kiểm tra: giấu giấy vào ngăn bàn hay thổi xuống sàn không phải là dọn dẹp."
@@ -1943,10 +1943,10 @@
      "id": "t5-q18",
      "q": "Vì sao làm đèn lồng nên dùng vật liệu tiết kiệm?",
      "options": [
-      "Để không lãng phí giấy, tiền và bảo vệ môi trường",
-      "Để đèn đẹp hơn",
-      "Để đèn sáng hơn",
-      "Để làm nhanh hơn"
+      "Để không lãng phí giấy, tiền",
+      "Để đèn sáng hơn và cháy được lâu hơn",
+      "Để đèn to hơn, treo được ở nơi cao",
+      "Để làm nhanh hơn, không cần kẻ vẽ"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do dùng vật liệu tiết kiệm.\nDấu hiệu nhận biết: tiết kiệm = không dùng phí.\nCách nghĩ: Giấy làm ra từ cây. Dùng phí giấy thì tốn gì và ảnh hưởng gì?\nTự kiểm tra: tiết kiệm vật liệu không làm đèn sáng hơn."
@@ -2015,10 +2015,10 @@
      "id": "t5-q24",
      "q": "Bài 11 gợi ý con tổ chức cuộc thi gì cùng các bạn?",
      "options": [
-      "Cuộc thi lắp rô-bốt",
+      "Cuộc thi \"Lắp ghép mô hình rô-bốt\"",
       "Cuộc thi \"Thiết kế đèn lồng\"",
-      "Cuộc thi thả diều",
-      "Cuộc thi nặn tò he"
+      "Cuộc thi \"Thả diều giấy\"",
+      "Cuộc thi \"Nặn tò he\""
      ],
      "answer": 1,
      "recall": true
@@ -2063,10 +2063,10 @@
      "id": "t5-q28",
      "q": "Ngoài giấy bìa, vật liệu nào dễ kiếm ở nhà cũng có thể dùng để làm đèn lồng?",
      "options": [
-      "Thanh sắt",
-      "Tấm kính",
+      "Thanh sắt nhỏ, dây thép gai",
+      "Tấm kính vỡ, mảnh gương",
       "Vỏ hộp giấy, giấy báo cũ",
-      "Gạch nung"
+      "Gạch nung, mảnh ngói cũ"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Chọn vật liệu thay thế dễ kiếm.\nDấu hiệu nhận biết: tiêu chí \"vật liệu dễ kiếm\" và đèn phải nhẹ để xách.\nCách nghĩ: Thứ gì ở nhà thường bỏ đi nhưng cắt, dán được như giấy bìa?\nTự kiểm tra: sắt, kính, gạch đều nặng, khó cắt, dễ gây đứt tay."
@@ -2274,10 +2274,10 @@
      "id": "t6-q11",
      "q": "Vì sao hai cánh trái và phải của chuồn chuồn phải giống nhau, dài bằng nhau?",
      "options": [
-      "Để tiết kiệm màu tô",
-      "Để dễ gắn dập ghim",
-      "Để hai bên nặng như nhau, chuồn chuồn cân bằng",
-      "Để chuồn chuồn bay nhanh hơn"
+      "Để cánh vỗ đều, chuồn chuồn bay nhanh hơn",
+      "Để tô màu nhanh, tiết kiệm được màu",
+      "Để hai bên nặng như nhau, giữ thăng bằng",
+      "Để dễ gắn dập ghim vào giữa thân"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do hai cánh phải giống nhau.\nDấu hiệu nhận biết: bài nói về giữ thăng bằng.\nCách nghĩ: Nếu một cánh dài, một cánh ngắn thì bên nào nặng hơn? Chuồn chuồn có đứng ngang được không?\nTự kiểm tra: chuồn chuồn bìa không bay được, nên lí do không phải để bay."
@@ -2286,10 +2286,10 @@
      "id": "t6-q12",
      "q": "Trong hình vẽ cánh ở sách, các đoạn được ghi AC = AM = 11 cm. Điều đó cho biết gì?",
      "options": [
-      "Hai đoạn ở hai bên dài bằng nhau, hai cánh giống nhau",
-      "Cánh dài tất cả 11 cm",
-      "Chỉ cần vẽ một cánh",
-      "Đoạn AC dài hơn đoạn AM"
+      "Hai đoạn ở hai bên dài bằng nhau",
+      "Cả hai đoạn cộng lại dài 11 cm",
+      "Đoạn AC dài gấp đôi đoạn AM",
+      "Đoạn AC ở cánh dài hơn đoạn AM"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ý nghĩa của kí hiệu AC = AM.\nDấu hiệu nhận biết: dấu \"=\" giữa hai đoạn thẳng.\nCách nghĩ: Hai đoạn thẳng được viết bằng nhau thì độ dài của chúng thế nào? Hai đoạn đó nằm ở hai phía của chuồn chuồn.\nTự kiểm tra: dấu \"=\" không có nghĩa là một đoạn dài hơn đoạn kia."
@@ -2298,9 +2298,9 @@
      "id": "t6-q13",
      "q": "Dụng cụ nào dùng để gắn thân vào cánh chuồn chuồn?",
      "options": [
-      "Thước kẻ",
-      "Compa",
-      "Bút màu",
+      "Thước kẻ và bút chì",
+      "Compa và thước kẻ dài",
+      "Bút màu và tẩy",
       "Dập ghim hoặc keo dán"
      ],
      "answer": 3,
@@ -2347,9 +2347,9 @@
      "q": "Thân chuồn chuồn bị rơi ra khỏi cánh khi đặt lên ngón tay. Sản phẩm chưa đạt tiêu chí nào?",
      "options": [
       "Các bộ phận gắn kết chắc chắn",
-      "Trang trí đẹp",
-      "Vật liệu phù hợp",
-      "Màu sắc tươi sáng"
+      "Trang trí đẹp, sáng tạo",
+      "Vật liệu phù hợp, tiết kiệm",
+      "Hai cánh có màu sắc tươi sáng, hài hoà"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lỗi rơi thân ứng với tiêu chí nào.\nDấu hiệu nhận biết: chữ \"rơi ra\" – chỗ gắn không chặt.\nCách nghĩ: Tiêu chí nào nói về việc các bộ phận dính với nhau chắc hay lỏng?\nTự kiểm tra: trang trí và màu sắc không làm thân rơi ra."
@@ -2358,10 +2358,10 @@
      "id": "t6-q18",
      "q": "Để chuồn chuồn đứng được trên đầu ngón tay, con đặt phần nào của nó lên ngón tay?",
      "options": [
-      "Đầu cánh trái",
-      "Đuôi chuồn chuồn",
-      "Phần đầu (mũi) chuồn chuồn",
-      "Cục đất nặn"
+      "Đầu mút của cánh trái",
+      "Phần đuôi chuồn chuồn",
+      "Phần đầu chuồn chuồn",
+      "Cục đất nặn ở cánh"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Điểm tựa của chuồn chuồn.\nDấu hiệu nhận biết: chuồn chuồn thăng bằng đứng nhờ một điểm tựa ở phía trước, hai cánh dang ngang.\nCách nghĩ: Nhìn hình sản phẩm trong sách: ngón tay đỡ ở chỗ nào để hai cánh cân hai bên và thân chúc ra sau?\nTự kiểm tra: đỡ ở một đầu cánh thì hai bên không thể cân nhau."
@@ -2418,10 +2418,10 @@
      "id": "t6-q23",
      "q": "Compa có thể dùng để làm gì khi làm chuồn chuồn?",
      "options": [
-      "Cắt bìa",
-      "Vẽ các đường cong, hình tròn trên bìa",
-      "Gắn thân vào cánh",
-      "Tô màu cánh"
+      "Cắt bìa theo đường kẻ",
+      "Vẽ đường cong, hình tròn",
+      "Gắn thân vào hai cánh",
+      "Tô màu cho đôi cánh"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Công dụng của compa.\nDấu hiệu nhận biết: compa có một chân nhọn và một chân gắn bút chì.\nCách nghĩ: Ở môn Toán, con dùng compa để vẽ hình gì?\nTự kiểm tra: cắt dùng kéo, tô màu dùng bút màu."
@@ -2431,9 +2431,9 @@
      "q": "Sau khi làm xong chuồn chuồn, sách lưu ý con điều gì?",
      "options": [
       "Để giấy vụn lại cho bạn trực nhật",
-      "Vứt đất nặn thừa xuống sàn",
-      "Mang kéo ra sân chơi",
-      "Dọn dẹp, vệ sinh chỗ học và dùng vật liệu tiết kiệm"
+      "Vứt hết đất nặn thừa xuống sàn",
+      "Mang kéo, dập ghim ra sân chơi",
+      "Dọn dẹp, vệ sinh chỗ học sạch sẽ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Điều cần làm sau khi làm xong chuồn chuồn.\nDấu hiệu nhận biết: làm xong thường có giấy vụn, đất nặn thừa, dụng cụ sắc.\nCách nghĩ: Chỗ học cần sạch sẽ, vật liệu không bị phí – vậy con nên làm gì?\nTự kiểm tra: việc con chọn phải là việc tốt nên làm."
@@ -2442,10 +2442,10 @@
      "id": "t6-q25",
      "q": "Khi tô màu, trang trí cho chuồn chuồn, con nên chú ý điều gì?",
      "options": [
-      "Tô màu hai cánh hài hoà, giống nhau, không dán thêm vật nặng lệch một bên",
-      "Dán thật nhiều giấy dày lên một cánh",
-      "Chỉ tô một cánh cho nhanh",
-      "Gắn hạt cườm to vào một cánh"
+      "Trang trí hai cánh giống nhau, nhẹ như nhau",
+      "Dán thật nhiều giấy dày lên một bên cánh",
+      "Tô kín một cánh, để trắng cánh kia cho nhanh",
+      "Gắn hạt cườm to vào một cánh cho nổi bật"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách trang trí không làm hỏng thăng bằng.\nDấu hiệu nhận biết: trang trí đẹp nhưng vẫn phải giữ thăng bằng.\nCách nghĩ: Nếu gắn thêm đồ nặng vào một bên cánh, bên đó sẽ ra sao? Trang trí thế nào để hai bên vẫn như nhau?\nTự kiểm tra: việc làm một bên nặng hơn đều làm chuồn chuồn nghiêng."
@@ -2454,10 +2454,10 @@
      "id": "t6-q26",
      "q": "Vì sao nên kẻ, vẽ bằng thước và bút chì trước khi cắt cánh?",
      "options": [
-      "Để cánh nặng hơn",
-      "Để không phải dùng kéo",
-      "Để cắt đúng kích thước, hai cánh đều nhau",
-      "Để màu tô đậm hơn"
+      "Để cánh nặng và cứng cáp hơn trước",
+      "Để xé cánh bằng tay, không cần kéo",
+      "Để cắt đúng kích thước, cánh đều nhau",
+      "Để màu tô trên cánh đậm và đẹp hơn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lợi ích của việc kẻ, vẽ trước khi cắt.\nDấu hiệu nhận biết: sách cho sẵn kích thước các đoạn của cánh.\nCách nghĩ: Muốn hai cánh giống nhau thì con phải cắt theo cái gì? Cắt bằng mắt có đều không?\nTự kiểm tra: kẻ trước không thay được việc cắt bằng kéo."
@@ -2478,10 +2478,10 @@
      "id": "t6-q28",
      "q": "Bạn Hùng gắn đất nặn đều hai bên nhưng chuồn chuồn vẫn chúc đầu xuống, rơi khỏi ngón tay. Bạn nên kiểm tra điều gì trước?",
      "options": [
-      "Hai cánh và thân đã cắt đúng kích thước, gắn đúng vị trí chưa",
-      "Màu tô đã đủ đậm chưa",
-      "Đã đặt tên cho chuồn chuồn chưa",
-      "Bìa có phải màu xanh không"
+      "Cánh, thân đã đúng kích thước, vị trí chưa",
+      "Màu tô trên hai cánh đã đủ đậm và đẹp chưa",
+      "Đã đặt tên và ghi tên lên chuồn chuồn chưa",
+      "Tờ bìa làm cánh có phải màu xanh không"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tìm nguyên nhân khi chuồn chuồn vẫn không đứng được.\nDấu hiệu nhận biết: sách nói: thay đổi kích thước các bộ phận làm chuồn chuồn mất thăng bằng.\nCách nghĩ: Đất nặn đã đều rồi, vậy còn điều gì về hình dạng, kích thước, chỗ gắn có thể sai?\nTự kiểm tra: màu tô, tên gọi, màu bìa không ảnh hưởng tới thăng bằng."

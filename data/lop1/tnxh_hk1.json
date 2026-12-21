@@ -57,9 +57,9 @@
      "id": "t1-q1",
      "q": "Gia đình bạn Hoa có những ai?",
      "options": [
-      "Bố, mẹ và Hoa",
-      "Ông, bà và Hoa",
-      "Bố, mẹ, Hoa và chị gái",
+      "Bố, mẹ, Hoa và em trai",
+      "Ông, bà, Hoa và em trai",
+      "Ông, bà, bố, mẹ, Hoa và chị gái",
       "Ông, bà, bố, mẹ, Hoa và em trai"
      ],
      "answer": 3,
@@ -145,10 +145,10 @@
      "id": "t1-q8",
      "q": "Khi chuẩn bị bữa ăn, bố Hoa làm gì giúp mẹ?",
      "options": [
-      "Rửa rau quả",
+      "Rửa rau quả ở bồn nước",
       "Lấy thức ăn trong tủ lạnh",
-      "Xếp bát đũa",
-      "Nấu cơm"
+      "Xếp bát đũa lên bàn ăn",
+      "Nấu cơm bằng nồi điện"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Việc của bố trong lúc mẹ nấu ăn.\nCách nghĩ: con nhớ lại tranh: mỗi người trong nhà làm một việc khác nhau. Bố đứng ở chỗ nào trong bếp?\nTự kiểm tra: rửa rau quả là việc của Hoa, xếp bát đũa là việc của em trai."
@@ -326,10 +326,10 @@
      "id": "t1-q23",
      "q": "Khi giới thiệu về gia đình mình với bạn, con nên kể những gì?",
      "options": [
-      "Chỉ kể tên con vật nuôi",
-      "Nhà có những ai và mọi người thường làm gì",
-      "Kể về đồ chơi của bạn",
-      "Kể về lớp học"
+      "Sở thú có những con vật nào",
+      "Nhà có ai và mọi người làm gì",
+      "Bạn có những đồ chơi nào",
+      "Lớp học có bao nhiêu bàn ghế"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nội dung khi kể về gia đình.\nCách nghĩ: kể về gia đình là kể về các thành viên và việc làm, sở thích của họ.\nTự kiểm tra: nội dung phải nói về người thân trong nhà con."
@@ -362,10 +362,10 @@
      "id": "t1-q26",
      "q": "Hoa giúp mẹ gấp quần áo. Việc làm đó cho thấy Hoa là bạn nhỏ thế nào?",
      "options": [
-      "Chăm chỉ, biết giúp đỡ mẹ",
-      "Lười biếng",
-      "Nghịch ngợm",
-      "Ích kỉ"
+      "Chăm chỉ, biết giúp mẹ",
+      "Lười biếng, ham chơi",
+      "Nghịch ngợm, hay phá",
+      "Ích kỉ, không giúp ai"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nhận xét về bạn Hoa qua việc làm.\nCách nghĩ: bạn tự nguyện làm việc nhà để mẹ đỡ vất vả. Bạn ấy có đức tính tốt hay chưa tốt?\nTự kiểm tra: chọn từ khen ngợi."
@@ -386,10 +386,10 @@
      "id": "t1-q28",
      "q": "Câu \"Gia đình là tổ ấm của mỗi người\" có nghĩa là gì?",
      "options": [
-      "Gia đình là cái tổ chim",
+      "Nơi chim làm tổ đẻ trứng",
       "Nhà lúc nào cũng phải nóng",
-      "Gia đình là nơi mọi người yêu thương, che chở nhau",
-      "Gia đình chỉ là nơi để ngủ"
+      "Nơi cả nhà yêu thương nhau",
+      "Nơi chỉ để về ngủ buổi tối"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ý nghĩa của từ \"tổ ấm\".\nCách nghĩ: chim mẹ làm tổ để ủ ấm, che chở chim con. Gia đình giống tổ chim ở điểm nào?\nTự kiểm tra: đây là cách nói ví von, không phải nói về nhiệt độ hay cái tổ thật."
@@ -398,8 +398,8 @@
      "id": "t1-q29",
      "q": "Bạn Lan thấy mẹ xách nhiều đồ đi chợ về. Lan nên làm gì?",
      "options": [
-      "Chạy ra đỡ giúp mẹ túi đồ nhẹ",
-      "Ngồi chơi tiếp",
+      "Đỡ giúp mẹ túi đồ nhẹ",
+      "Ngồi chơi tiếp một mình",
       "Đòi mẹ mua quà ngay",
       "Lục túi tìm bánh kẹo"
      ],
@@ -410,10 +410,10 @@
      "id": "t1-q30",
      "q": "Mỗi người trong nhà Hoa làm một việc khi nấu ăn. Điều đó giúp gì?",
      "options": [
-      "Bữa ăn lâu xong hơn",
-      "Mọi người cãi nhau",
-      "Mẹ phải làm nhiều hơn",
-      "Bữa ăn được chuẩn bị nhanh, cả nhà vui vẻ"
+      "Bữa ăn lâu xong, cả nhà đói",
+      "Mọi người cãi nhau, ai cũng bực",
+      "Mẹ phải làm nhiều việc hơn",
+      "Bữa ăn xong nhanh, cả nhà vui"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lợi ích khi mỗi người góp một tay.\nCách nghĩ: một việc lớn chia cho nhiều người cùng làm thì xong nhanh hay chậm?\nTự kiểm tra: kết quả đúng phải là điều tốt cho cả nhà."
@@ -495,10 +495,10 @@
      "id": "t2-q3",
      "q": "Xung quanh nhà Minh có gì?",
      "options": [
-      "Ruộng lúa và đàn trâu",
-      "Núi cao và rừng rậm",
-      "Nhà cao tầng, đường phố, bãi cỏ, khu vui chơi",
-      "Kênh rạch và thuyền bè"
+      "Ruộng lúa, ao cá và đàn trâu",
+      "Núi cao, rừng rậm và thác nước",
+      "Nhà cao tầng, đường phố, bãi cỏ",
+      "Kênh rạch, cầu tre và thuyền bè"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Quang cảnh quanh khu chung cư.\nCách nghĩ: nhà Minh ở thành phố. Ở thành phố thường thấy những gì?\nTự kiểm tra: ruộng lúa, rừng núi thường ở làng quê, không ở quanh chung cư."
@@ -569,10 +569,10 @@
      "id": "t2-q9",
      "q": "Vì sao mỗi người cần nhớ địa chỉ nhà mình?",
      "options": [
-      "Để biết đường về nhà, người khác tìm được nhà mình",
-      "Để khoe với bạn",
-      "Để viết lên tường",
-      "Vì cô giáo bắt học thuộc"
+      "Để bị lạc vẫn tìm được về nhà",
+      "Để khoe với bạn là nhà mình to",
+      "Để viết lên tường cho đẹp",
+      "Vì cô giáo bắt phải học thuộc"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lợi ích của việc nhớ địa chỉ.\nCách nghĩ: nếu con bị lạc, hoặc bạn muốn đến dự sinh nhật con, cần biết điều gì?\nTự kiểm tra: lí do đúng phải giúp ích cho con và người khác."
@@ -689,10 +689,10 @@
      "id": "t2-q19",
      "q": "Nhà ở có tác dụng gì với gia đình?",
      "options": [
-      "Chỉ để cất đồ chơi",
-      "Chỉ để khách đến chơi",
-      "Là nơi cả gia đình sinh sống, che nắng che mưa",
-      "Chỉ để nuôi gà"
+      "Là nơi chỉ để cất đồ chơi",
+      "Là nơi khám chữa bệnh",
+      "Là nơi cả nhà sinh sống",
+      "Là nơi mua bán hàng hóa"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Vì sao gia đình cần có nhà.\nCách nghĩ: khi trời mưa to, nắng gắt hay đêm xuống, cả nhà ở đâu?\nTự kiểm tra: tác dụng đúng phải dành cho cả gia đình, không chỉ một việc nhỏ."
@@ -749,10 +749,10 @@
      "id": "t2-q24",
      "q": "Con làm gì để giữ gìn ngôi nhà của mình?",
      "options": [
-      "Vẽ bậy lên tường",
+      "Vẽ bậy lên tường nhà",
       "Để giày dép lung tung",
-      "Vứt rác ra sàn",
-      "Cất đồ đúng chỗ, giữ nhà sạch sẽ"
+      "Vứt vỏ kẹo bừa ra sàn nhà",
+      "Cất đồ gọn, quét nhà sạch"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc tốt giúp ngôi nhà sạch đẹp.\nCách nghĩ: việc nào làm nhà bẩn, bừa bộn? Việc nào làm nhà gọn gàng?\nTự kiểm tra: chỉ có một việc làm nhà đẹp hơn."
@@ -761,10 +761,10 @@
      "id": "t2-q25",
      "q": "Phòng tắm dùng để làm gì?",
      "options": [
-      "Tắm rửa, vệ sinh cá nhân",
-      "Nấu cơm",
-      "Tiếp khách",
-      "Ngủ trưa"
+      "Tắm rửa, gội đầu",
+      "Nấu cơm, rửa rau",
+      "Tiếp khách, uống trà",
+      "Ngủ trưa, đọc sách"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Công dụng của phòng tắm.\nCách nghĩ: trong phòng tắm có vòi nước, xà phòng, khăn tắm. Những đồ đó để làm gì?\nTự kiểm tra: ngủ ở phòng ngủ, nấu cơm ở phòng bếp."
@@ -773,10 +773,10 @@
      "id": "t2-q26",
      "q": "Ở nhà chung cư, muốn lên tầng 5 người ta đi bằng gì?",
      "options": [
-      "Đi thuyền",
-      "Leo dây thừng",
-      "Cầu thang bộ hoặc thang máy",
-      "Đi xe đạp"
+      "Thuyền gỗ hoặc bè tre",
+      "Dây thừng hoặc cột tre",
+      "Thang bộ hoặc thang máy",
+      "Xe đạp hoặc xe máy"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách lên các tầng cao của tòa nhà.\nCách nghĩ: trong tòa nhà nhiều tầng có những lối đi lên cao nào?\nTự kiểm tra: thuyền chỉ đi trên nước, xe đạp không lên tầng được."
@@ -785,10 +785,10 @@
      "id": "t2-q27",
      "q": "Ngôi nhà nào ở gần nước nhất?",
      "options": [
-      "Nhà sàn trên núi",
+      "Nhà sàn trên núi cao",
       "Nhà chung cư ở phố",
-      "Nhà nổi ở đồng bằng sông Cửu Long",
-      "Nhà ở trên đồi"
+      "Nhà nổi trên sông",
+      "Nhà ngói ở trên đồi"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Kiểu nhà nằm sát mặt nước.\nCách nghĩ: kiểu nhà nào được dựng ngay trên mặt sông, xung quanh là kênh rạch?\nTự kiểm tra: nhà trên núi, trên đồi ở xa sông nước."
@@ -797,10 +797,10 @@
      "id": "t2-q28",
      "q": "Khi bạn hỏi \"Nhà bạn ở đâu?\", con nên trả lời thế nào?",
      "options": [
-      "Nói địa chỉ: số nhà, tên đường hoặc tên thôn, xóm",
-      "Nói tên con vật nuôi",
+      "Nói số nhà và tên đường",
+      "Nói tên con vật trong nhà",
       "Nói \"Tớ không biết đâu\"",
-      "Nói tên trường học"
+      "Nói tên trường và tên lớp"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách giới thiệu chỗ ở của mình.\nCách nghĩ: \"ở đâu\" là hỏi về nơi chốn. Địa chỉ nhà gồm những phần nào?\nTự kiểm tra: câu trả lời phải chỉ được chỗ nhà con."
@@ -880,10 +880,10 @@
      "id": "t3-q1",
      "q": "Tủ lạnh dùng để làm gì?",
      "options": [
-      "Nấu chín thức ăn",
-      "Giặt quần áo",
-      "Giữ thức ăn tươi lâu, làm mát đồ uống",
-      "Úp bát đĩa"
+      "Nấu chín thức ăn nhanh",
+      "Giặt sạch quần áo",
+      "Giữ thức ăn tươi lâu",
+      "Úp bát đĩa cho ráo nước"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Công dụng của tủ lạnh.\nCách nghĩ: mở tủ lạnh ra con thấy hơi gì? Rau, thịt để trong đó sẽ thế nào?\nTự kiểm tra: tủ lạnh làm lạnh, không làm nóng."
@@ -905,9 +905,9 @@
      "q": "Giá úp bát dùng để làm gì?",
      "options": [
       "Úp bát đĩa sau khi rửa",
-      "Đựng rau củ",
-      "Nấu cơm",
-      "Treo quần áo"
+      "Đựng rau củ mới mua về",
+      "Nấu cơm cho cả nhà",
+      "Treo quần áo mới giặt"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Công dụng của giá úp bát.\nCách nghĩ: con đọc tên đồ dùng: \"giá\" để \"úp\" cái gì? Úp vào lúc nào?\nTự kiểm tra: đồ dùng này không có lửa, không có điện."
@@ -1002,10 +1002,10 @@
      "id": "t3-q11",
      "q": "Minh phơi vỏ gối để làm gì?",
      "options": [
-      "Cho vỏ gối thơm, sạch, không bị ẩm mốc",
-      "Để vỏ gối phai màu",
-      "Để vỏ gối bay đi",
-      "Để chơi trốn tìm"
+      "Cho vỏ gối thơm và sạch",
+      "Cho vỏ gối phai hết màu",
+      "Cho vỏ gối bay theo gió",
+      "Để chơi trốn tìm với em gái"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lợi ích của việc phơi vỏ gối.\nCách nghĩ: đồ vải để lâu trong phòng kín dễ bị gì? Ánh nắng giúp gì?\nTự kiểm tra: lợi ích đúng phải làm đồ dùng sạch hơn."
@@ -1014,10 +1014,10 @@
      "id": "t3-q12",
      "q": "Mẹ và em gái Minh lau tủ lạnh. Việc đó có tác dụng gì?",
      "options": [
-      "Tủ lạnh nóng lên",
-      "Tủ lạnh bị hỏng",
-      "Thức ăn bị ôi thiu",
-      "Tủ lạnh sạch sẽ, gọn gàng, dùng bền hơn"
+      "Tủ lạnh nóng lên nhanh",
+      "Tủ lạnh mau bị hỏng hơn",
+      "Thức ăn bị ôi thiu hết",
+      "Tủ lạnh sạch và bền hơn"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lợi ích của việc lau tủ lạnh.\nCách nghĩ: đồ dùng được lau chùi thường xuyên thì sạch hơn hay bẩn hơn, bền hơn hay mau hỏng?\nTự kiểm tra: chọn kết quả tốt."
@@ -1050,10 +1050,10 @@
      "id": "t3-q15",
      "q": "Vì sao phải lau khô đáy nồi cơm điện trước khi cắm điện?",
      "options": [
-      "Để cơm nhiều hơn",
-      "Để nồi đẹp hơn",
-      "Để cơm nguội nhanh",
-      "Để an toàn, tránh chập điện, cháy nổ"
+      "Để nấu được nhiều cơm hơn",
+      "Để nồi trông đẹp hơn",
+      "Để cơm nguội nhanh hơn",
+      "Để tránh bị chập điện"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do phải lau khô đáy nồi.\nCách nghĩ: nước dính vào chỗ có điện có thể gây ra chuyện gì nguy hiểm?\nTự kiểm tra: lí do đúng nói về an toàn, không nói về cơm."
@@ -1098,10 +1098,10 @@
      "id": "t3-q19",
      "q": "Minh lau chùi bàn học. Việc đó cho thấy Minh thế nào?",
      "options": [
-      "Biết giữ gìn đồ dùng học tập",
-      "Lười biếng",
-      "Hay làm hỏng đồ",
-      "Không thích học"
+      "Biết giữ gìn đồ dùng",
+      "Lười biếng, bừa bộn",
+      "Hay làm hỏng đồ đạc",
+      "Không thích ngồi học"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nhận xét về Minh qua việc lau bàn học.\nCách nghĩ: bạn tự làm sạch đồ dùng của mình – đó là thói quen tốt hay chưa tốt?\nTự kiểm tra: chọn lời khen."
@@ -1134,10 +1134,10 @@
      "id": "t3-q22",
      "q": "Việc nào giúp giữ gìn đồ dùng trong nhà?",
      "options": [
-      "Đập mạnh vào ti vi",
-      "Dùng nhẹ nhàng, lau chùi thường xuyên",
-      "Ngồi lên bàn ăn",
-      "Kéo lê ghế trên sàn"
+      "Đập mạnh vào ti vi khi xem",
+      "Dùng nhẹ tay, hay lau chùi",
+      "Ngồi lên bàn ăn để chơi",
+      "Kéo lê ghế trên sàn nhà"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách giữ đồ dùng bền, đẹp.\nCách nghĩ: việc nào làm đồ dùng hỏng, trầy xước? Việc nào làm đồ dùng sạch, bền?\nTự kiểm tra: chỉ có một việc giữ gìn đồ dùng."
@@ -1159,10 +1159,10 @@
      "id": "t3-q24",
      "q": "Sau khi học bài xong, con nên làm gì với sách vở?",
      "options": [
-      "Xếp gọn lên giá sách hoặc cặp",
-      "Để trên giường",
-      "Vứt dưới gầm bàn",
-      "Để ở phòng tắm"
+      "Xếp gọn lên giá sách",
+      "Để bừa trên giường ngủ",
+      "Vứt dưới gầm bàn học",
+      "Để trong phòng tắm"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách cất sách vở sau khi học.\nCách nghĩ: sách vở cần để chỗ khô ráo, dễ tìm. Mai đi học con lấy ở đâu?\nTự kiểm tra: phòng tắm ẩm ướt sẽ làm hỏng sách."
@@ -1220,7 +1220,7 @@
      "q": "Bạn Nam để quần áo bẩn trên ghế phòng khách. Con nên khuyên Nam thế nào?",
      "options": [
       "Cứ để đó cho mẹ dọn",
-      "Bỏ quần áo bẩn vào giỏ đựng đồ giặt",
+      "Bỏ vào giỏ đồ giặt",
       "Nhét vào tủ quần áo sạch",
       "Ném ra ngoài sân"
      ],
@@ -1322,10 +1322,10 @@
      "id": "t4-q3",
      "q": "Khi dùng dao, con cần làm gì?",
      "options": [
-      "Cầm dao chạy nhảy",
-      "Tự lấy dao chơi một mình",
-      "Cầm vào lưỡi dao",
-      "Cẩn thận, có người lớn cho phép và trông chừng"
+      "Cầm dao chạy nhảy khắp nhà",
+      "Lấy dao chơi một mình",
+      "Cầm vào lưỡi dao cho chắc",
+      "Nhờ người lớn trông chừng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Điều phải nhớ khi dùng dao.\nCách nghĩ: con còn nhỏ, dao rất sắc. Ai cần ở bên cạnh để giúp con an toàn?\nTự kiểm tra: loại những việc dễ làm đứt tay."
@@ -1335,8 +1335,8 @@
      "q": "Cách đưa kéo cho bạn đúng là:",
      "options": [
       "Chĩa mũi kéo về phía bạn",
-      "Khép lưỡi kéo, quay tay cầm về phía bạn",
-      "Ném kéo sang cho bạn",
+      "Quay tay cầm về phía bạn",
+      "Ném kéo sang cho bạn bắt",
       "Mở to lưỡi kéo rồi đưa"
      ],
      "answer": 1,
@@ -1358,10 +1358,10 @@
      "id": "t4-q6",
      "q": "Bạn An cầm kéo đòi cắt tóc bạn ngồi bên. Việc đó thế nào?",
      "options": [
-      "Rất an toàn",
-      "Là trò chơi hay nên làm",
-      "Giúp bạn đẹp hơn",
-      "Nguy hiểm, có thể làm bạn bị thương"
+      "An toàn, cứ làm thoải mái",
+      "Vui, là trò chơi nên thử",
+      "Tốt, giúp bạn đẹp hơn",
+      "Nguy hiểm, dễ làm bạn đau"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nhận xét việc nghịch kéo với bạn.\nCách nghĩ: kéo sắc ở gần mặt, gần tai bạn – lỡ bạn quay đầu thì sao?\nTự kiểm tra: dao kéo không phải đồ chơi."
@@ -1370,10 +1370,10 @@
      "id": "t4-q7",
      "q": "Bạn em cầm bút chì chọc về phía mặt bạn khác. Con nên làm gì?",
      "options": [
-      "Nhắc bạn dừng lại vì có thể làm hỏng mắt bạn",
-      "Cười và làm theo",
-      "Cổ vũ bạn",
-      "Lấy kéo chơi cùng"
+      "Nhắc bạn dừng lại ngay",
+      "Cười rồi làm theo bạn",
+      "Đứng xem, cổ vũ bạn",
+      "Lấy kéo ra chơi cùng bạn"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách ứng xử khi thấy bạn nghịch đồ nhọn.\nCách nghĩ: đầu bút chì nhọn, mắt rất dễ bị thương. Con nên khuyên bạn hay làm theo?\nTự kiểm tra: việc đúng giúp các bạn an toàn."
@@ -1394,10 +1394,10 @@
      "id": "t4-q9",
      "q": "Các bước xử lí vết đứt tay nhỏ là gì?",
      "options": [
-      "Thổi vào rồi để nguyên",
-      "Bôi nước mắm vào",
-      "Rửa sạch, sát khuẩn rồi băng lại",
-      "Lấy lá cây dán lên"
+      "Thổi vào, lau tay, để nguyên",
+      "Bôi nước mắm, chờ cho khô",
+      "Rửa sạch, sát khuẩn, băng lại",
+      "Lấy lá cây dán, buộc dây lại"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách chăm sóc vết đứt tay.\nCách nghĩ: vết thương cần sạch để không nhiễm trùng, rồi cần che lại để không bám bẩn.\nTự kiểm tra: không bôi thứ bẩn hay lạ lên vết thương."
@@ -1431,9 +1431,9 @@
      "id": "t4-q12",
      "q": "Sau khi ngâm tay em vào nước lạnh, Hoa làm gì tiếp?",
      "options": [
-      "Bỏ đi chơi",
-      "Gọi điện cho mẹ để hỏi cách làm",
-      "Mắng em",
+      "Bỏ em đi chơi",
+      "Gọi điện hỏi mẹ",
+      "Mắng em một trận",
       "Đổ thêm nước nóng"
      ],
      "answer": 1,
@@ -1492,10 +1492,10 @@
      "id": "t4-q17",
      "q": "Thấy dây điện bị hở trong nhà, con làm gì?",
      "options": [
-      "Lấy tay quấn lại",
-      "Cắm thử vào ổ",
-      "Không chạm vào và báo ngay cho người lớn",
-      "Lấy kéo cắt dây"
+      "Lấy tay quấn dây lại",
+      "Cắm thử dây vào ổ điện",
+      "Báo ngay cho người lớn",
+      "Lấy kéo cắt bỏ chỗ hở"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Việc cần làm khi thấy dây điện hở.\nCách nghĩ: chỗ dây hở có điện, chạm vào có thể bị điện giật. Ai sẽ sửa được?\nTự kiểm tra: mọi việc con tự chạm tay hay dùng dụng cụ vào dây đều nguy hiểm."
@@ -1552,10 +1552,10 @@
      "id": "t4-q22",
      "q": "Vì sao phải cẩn thận với đồ bằng thủy tinh, sứ?",
      "options": [
-      "Vì rất nặng không nhấc được",
-      "Vì có điện bên trong",
-      "Vì rất nóng",
-      "Vì dễ vỡ, mảnh vỡ sắc có thể làm đứt tay"
+      "Vì nặng quá, không nhấc nổi",
+      "Vì có điện ở bên trong",
+      "Vì lúc nào cũng nóng bỏng",
+      "Vì vỡ ra dễ làm đứt tay"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do phải cẩn thận với cốc thủy tinh, bát sứ.\nCách nghĩ: cốc thủy tinh rơi xuống nền nhà thì thế nào? Mảnh vỡ ra sao?\nTự kiểm tra: cốc thủy tinh không chạy điện."
@@ -1576,10 +1576,10 @@
      "id": "t4-q24",
      "q": "Minh bị đứt tay khi dùng kéo. Hoa đã làm gì?",
      "options": [
-      "Cười Minh",
-      "Giật lấy kéo chơi tiếp",
-      "Băng vết thương và nhắc Minh lần sau cẩn thận",
-      "Bỏ chạy"
+      "Cười chê Minh vụng về",
+      "Giật lấy kéo để chơi tiếp",
+      "Băng vết thương cho Minh",
+      "Bỏ chạy ra ngoài sân"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Việc Hoa làm khi Minh bị thương (bài Ôn tập).\nCách nghĩ: thấy bạn bị đau, một người bạn tốt sẽ làm gì?\nTự kiểm tra: việc đúng thể hiện sự quan tâm, giúp đỡ."
@@ -1624,10 +1624,10 @@
      "id": "t4-q28",
      "q": "Câu nào đúng về an toàn trong nhà?",
      "options": [
-      "Dao kéo là đồ chơi của trẻ em",
-      "Khi dùng dao, kéo, đồ dễ vỡ cần cẩn thận để tránh đứt tay",
-      "Trẻ em được tự cắm mọi đồ điện",
-      "Bị bỏng thì không cần báo người lớn"
+      "Dao, kéo là đồ chơi của bé",
+      "Dùng dao, kéo phải cẩn thận",
+      "Bé được tự cắm mọi đồ điện",
+      "Bị bỏng thì không cần báo ai"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lời dặn đúng của bài học.\nCách nghĩ: con nhớ lại kết luận về dao, kéo và đồ dễ vỡ.\nTự kiểm tra: câu đúng phải giúp con an toàn."
@@ -1707,10 +1707,10 @@
      "id": "t5-q1",
      "q": "Ở góc học tập của lớp Hoa và Minh có gì?",
      "options": [
-      "Sách, giấy, hộp bút, thước kẻ",
-      "Bình nước và cốc",
-      "Giường và chăn",
-      "Nồi và bếp"
+      "Sách, giấy và thước kẻ",
+      "Bình nước, cốc và giá cốc",
+      "Giường, chăn và gối",
+      "Nồi, bếp và bát đĩa"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Đồ dùng ở góc học tập.\nCách nghĩ: góc học tập để các bạn học bài. Học bài cần những đồ gì?\nTự kiểm tra: bình nước thuộc góc uống nước."
@@ -1719,10 +1719,10 @@
      "id": "t5-q2",
      "q": "Góc sáng tạo của lớp trưng bày gì?",
      "options": [
-      "Bình nước và giá cốc",
-      "Chổi và xô nước",
+      "Bình nước và giá úp cốc",
+      "Chổi, xô và khăn lau nhà",
       "Cặp sách của cô giáo",
-      "Đồ thủ công và tranh vẽ của các bạn"
+      "Đồ thủ công và tranh vẽ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Những thứ đặt ở góc sáng tạo.\nCách nghĩ: \"sáng tạo\" là tự tay làm ra cái mới. Các bạn tự làm, tự vẽ những gì?\nTự kiểm tra: đồ con chọn phải do học sinh làm ra."
@@ -1731,10 +1731,10 @@
      "id": "t5-q3",
      "q": "Ở góc uống nước của lớp có gì?",
      "options": [
-      "Sách truyện",
-      "Bình nước, giá để bình, giá cốc",
-      "Tranh vẽ",
-      "Hộp bút chì"
+      "Truyện tranh và giá sách",
+      "Bình nước và giá cốc",
+      "Tranh vẽ và đồ thủ công",
+      "Hộp bút chì và thước kẻ"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Đồ dùng ở góc uống nước.\nCách nghĩ: muốn uống nước thì cần đựng nước ở đâu và uống bằng gì?\nTự kiểm tra: sách, tranh, bút thuộc các góc khác."
@@ -1780,10 +1780,10 @@
      "id": "t5-q7",
      "q": "Cái bảng trong lớp dùng để làm gì?",
      "options": [
-      "Để ngủ trưa",
+      "Để các bạn nằm ngủ trưa",
       "Để đựng nước uống",
-      "Để thầy cô viết bài, học sinh lên làm bài",
-      "Để cất quần áo"
+      "Để thầy cô viết bài",
+      "Để cất quần áo, giày dép"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Công dụng của cái bảng.\nCách nghĩ: con hay nhìn lên đâu để đọc chữ cô viết?\nTự kiểm tra: công dụng đúng phải liên quan tới việc học."
@@ -1794,8 +1794,8 @@
      "options": [
       "Nấu cơm cho cả trường",
       "Bán hàng ở căng tin",
-      "Dạy học, chăm sóc và giúp đỡ học sinh",
-      "Lái xe chở học sinh"
+      "Dạy học và giúp học sinh",
+      "Lái xe đưa đón học sinh"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Công việc của thầy cô ở lớp.\nCách nghĩ: mỗi ngày cô chủ nhiệm của con làm gì với cả lớp?\nTự kiểm tra: nấu cơm, lái xe là việc của các cô chú khác."
@@ -1852,9 +1852,9 @@
      "id": "t5-q13",
      "q": "Giờ ra chơi, các bạn trong tranh thường làm gì?",
      "options": [
-      "Ngủ trưa",
-      "Ăn cơm trưa",
-      "Chào cờ",
+      "Ngủ trưa ở trong lớp",
+      "Ăn cơm trưa ở nhà ăn",
+      "Đứng chào cờ ở sân",
       "Vui chơi ở sân trường"
      ],
      "answer": 3,
@@ -1876,10 +1876,10 @@
      "id": "t5-q15",
      "q": "Các bạn học bán trú ở trường thường làm gì vào buổi trưa?",
      "options": [
-      "Đi chợ",
-      "Đi bơi",
+      "Đi chợ mua thức ăn",
+      "Đi tắm biển với bố mẹ",
       "Ăn trưa rồi ngủ trưa",
-      "Về quê"
+      "Về quê thăm ông bà"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Hoạt động trưa của các bạn ở lại trường.\nCách nghĩ: buổi trưa ở nhà con thường làm gì? Ở trường cũng vậy.\nTự kiểm tra: buổi trưa các bạn vẫn ở trường."
@@ -1888,10 +1888,10 @@
      "id": "t5-q16",
      "q": "Vì sao các bạn trang trí lớp học?",
      "options": [
-      "Để lớp bẩn hơn",
-      "Để không phải học",
-      "Để lớp học đẹp, vui mắt hơn",
-      "Để cô giáo buồn"
+      "Để lớp học bẩn hơn",
+      "Để không phải học bài",
+      "Để lớp học đẹp hơn",
+      "Để cô giáo buồn lòng"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do trang trí lớp.\nCách nghĩ: lớp có hoa, có tranh vẽ thì trông thế nào?\nTự kiểm tra: lí do đúng phải là điều tốt."
@@ -1961,9 +1961,9 @@
      "id": "t5-q22",
      "q": "Lớp học là nơi:",
      "options": [
-      "Con học tập và vui chơi cùng thầy cô, bạn bè",
+      "Con học cùng thầy cô, bạn bè",
       "Con nấu ăn cùng gia đình",
-      "Bác sĩ khám bệnh",
+      "Bác sĩ khám bệnh cho mọi người",
       "Người ta mua bán hàng hóa"
      ],
      "answer": 0,
@@ -1985,10 +1985,10 @@
      "id": "t5-q24",
      "q": "Cô giáo chủ nhiệm là ai?",
      "options": [
-      "Bác bảo vệ của trường",
-      "Bạn lớp trưởng",
-      "Cô phụ trách, chăm lo cho cả lớp",
-      "Cô bán hàng"
+      "Bác bảo vệ ở cổng trường",
+      "Bạn lớp trưởng của con",
+      "Cô phụ trách cả lớp con",
+      "Cô bán hàng ở căng tin"
      ],
      "answer": 2,
      "recall": true,
@@ -2022,10 +2022,10 @@
      "id": "t5-q27",
      "q": "Bạn Nam viết, vẽ bậy lên bàn học. Con nên làm gì?",
      "options": [
-      "Vẽ thêm cùng bạn",
-      "Nhắc bạn không vẽ bậy, cùng bạn lau sạch",
-      "Cổ vũ bạn",
-      "Lấy kéo khắc lên bàn"
+      "Vẽ thêm vài hình cùng bạn",
+      "Nhắc bạn rồi cùng lau sạch",
+      "Đứng xem rồi cổ vũ bạn",
+      "Lấy kéo khắc lên mặt bàn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách ứng xử khi thấy bạn làm bẩn bàn.\nCách nghĩ: bàn học là đồ dùng chung của lớp. Cần giữ gìn hay làm bẩn?\nTự kiểm tra: việc đúng giúp bàn sạch trở lại."
@@ -2034,10 +2034,10 @@
      "id": "t5-q28",
      "q": "Mỗi học sinh cần nhớ gì về lớp học của mình?",
      "options": [
-      "Tên các món ăn ở chợ",
-      "Tên lớp, tên cô giáo chủ nhiệm và tên các bạn",
-      "Số nhà hàng xóm",
-      "Tên các loại xe"
+      "Tên các món ăn bán ở chợ",
+      "Tên lớp, tên cô và tên bạn",
+      "Số nhà của bác hàng xóm",
+      "Tên các loại xe trên đường"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Những điều về lớp học con nên biết.\nCách nghĩ: khi giới thiệu lớp mình, con sẽ nói lớp tên gì, ai dạy, có những bạn nào?\nTự kiểm tra: thông tin đúng phải nói về lớp học."
@@ -2047,9 +2047,9 @@
      "q": "Con có thể giúp cô giáo việc gì vừa sức?",
      "options": [
       "Chấm bài cho cả lớp",
-      "Tự dạy thay cô",
-      "Lái xe đưa cô về",
-      "Phát vở cho các bạn khi cô nhờ"
+      "Dạy học thay cho cô",
+      "Lái xe đưa cô về nhà",
+      "Phát vở cho các bạn"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc nhỏ con có thể giúp cô.\nCách nghĩ: việc vừa sức là việc nhẹ, đơn giản, đúng với khả năng của học sinh lớp 1.\nTự kiểm tra: chấm bài, dạy học là việc của thầy cô."
@@ -2058,10 +2058,10 @@
      "id": "t5-q30",
      "q": "Vì sao con yêu quý lớp học của mình?",
      "options": [
-      "Vì ở đó có thầy cô, bạn bè và con được học nhiều điều hay",
+      "Vì ở đó có thầy cô, bạn bè",
       "Vì ở đó được ngủ cả ngày",
-      "Vì không phải làm gì",
-      "Vì ở đó có nhiều kẹo"
+      "Vì ở đó không phải làm gì",
+      "Vì ở đó có nhiều kẹo bánh"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do đáng quý của lớp học.\nCách nghĩ: ở lớp con gặp ai, được học gì, được chơi với ai?\nTự kiểm tra: lí do đúng nói về việc học và tình cảm thầy cô, bạn bè."
@@ -2148,9 +2148,9 @@
      "id": "t6-q3",
      "q": "Phòng máy tính (vi tính) dùng để làm gì?",
      "options": [
-      "Nấu ăn",
-      "Học Tin học bằng máy tính",
-      "Ngủ trưa",
+      "Nấu ăn trưa",
+      "Học Tin học",
+      "Ngủ buổi trưa",
       "Khám bệnh"
      ],
      "answer": 1,
@@ -2173,10 +2173,10 @@
      "id": "t6-q5",
      "q": "Nhà bếp của trường dùng để làm gì?",
      "options": [
-      "Nấu ăn cho học sinh bán trú",
-      "Học Tin học",
-      "Chào cờ",
-      "Cất sách"
+      "Nấu ăn cho học sinh",
+      "Dạy các bạn học Tin học",
+      "Tổ chức chào cờ",
+      "Cất sách và truyện"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Công dụng của nhà bếp trong trường.\nCách nghĩ: các bạn ở lại trường buổi trưa ăn cơm do ai nấu, nấu ở đâu?\nTự kiểm tra: cất sách ở thư viện."
@@ -2198,9 +2198,9 @@
      "q": "Cô thủ thư làm việc gì?",
      "options": [
       "Nấu cơm cho học sinh",
-      "Mở cổng trường",
-      "Trông coi, sắp xếp sách ở thư viện",
-      "Khám bệnh"
+      "Đóng, mở cổng trường",
+      "Trông coi sách ở thư viện",
+      "Khám bệnh ở phòng y tế"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Công việc của cô thủ thư.\nCách nghĩ: chữ \"thư\" ở đây liên quan đến sách. Cô làm việc ở phòng nào?\nTự kiểm tra: mở cổng là việc của bác bảo vệ."
@@ -2234,10 +2234,10 @@
      "id": "t6-q10",
      "q": "Khi xếp hàng lấy cơm ở trường, con nên làm gì?",
      "options": [
-      "Chen lên trước",
-      "Xếp hàng chờ đến lượt, nhận cơm thì cảm ơn",
-      "Đẩy bạn ra",
-      "Lấy phần của bạn"
+      "Chen lên đứng trước bạn",
+      "Đứng chờ đến lượt mình",
+      "Đẩy bạn ra khỏi hàng",
+      "Lấy luôn phần của bạn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách lấy cơm văn minh.\nCách nghĩ: nếu ai cũng chen lấn thì sẽ thế nào? Nhận đồ từ người khác thì nói gì?\nTự kiểm tra: loại những việc làm mất trật tự."
@@ -2271,10 +2271,10 @@
      "id": "t6-q13",
      "q": "Trong tranh, các bạn trồng cây ở đâu?",
      "options": [
-      "Ở vườn trường, khuôn viên trường",
-      "Trong phòng y tế",
-      "Trong thư viện",
-      "Trên mái nhà"
+      "Ở vườn trường",
+      "Ở phòng y tế",
+      "Ở trong thư viện",
+      "Ở trên mái nhà"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Chỗ các bạn trồng cây.\nCách nghĩ: cây cần đất và ánh nắng. Trong trường chỗ nào có đất trồng?\nTự kiểm tra: không trồng cây trong phòng y tế hay thư viện."
@@ -2283,10 +2283,10 @@
      "id": "t6-q14",
      "q": "Văn nghệ chào năm học mới thường diễn ra ở đâu?",
      "options": [
-      "Trong nhà vệ sinh",
-      "Trong nhà bếp",
-      "Trên sân khấu ở sân trường",
-      "Trong phòng y tế"
+      "Ở trong nhà vệ sinh",
+      "Ở nhà bếp của trường",
+      "Ở sân khấu của trường",
+      "Ở trong phòng y tế"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nơi các bạn biểu diễn múa hát chào năm học.\nCách nghĩ: biểu diễn cho cả trường xem thì cần chỗ rộng, có sân khấu.\nTự kiểm tra: loại những chỗ nhỏ, dùng cho việc khác."
@@ -2319,10 +2319,10 @@
      "id": "t6-q17",
      "q": "Vì sao không nên đá bóng ở sân trường khi đông bạn?",
      "options": [
-      "Vì bóng sẽ bị bẩn",
-      "Vì đá bóng làm mỏi chân",
-      "Vì bóng có màu xấu",
-      "Vì bóng dễ trúng người khác, làm bạn bị ngã"
+      "Vì bóng sẽ hết hơi ngay",
+      "Vì sân sẽ bị nhỏ lại",
+      "Vì bóng có màu xấu quá",
+      "Vì bóng dễ trúng bạn khác"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do đá bóng ở sân đông người là không an toàn.\nCách nghĩ: sân đông bạn đang chơi, quả bóng bay mạnh thì có thể trúng ai?\nTự kiểm tra: lí do đúng nói về an toàn của các bạn."
@@ -2331,10 +2331,10 @@
      "id": "t6-q18",
      "q": "Vì sao chơi đuổi bắt ở sân trường là không an toàn?",
      "options": [
-      "Vì làm bẩn sân",
-      "Vì dễ ngã hoặc va vào bạn khác",
-      "Vì phải đọc sách",
-      "Vì không có bóng"
+      "Vì cả trường sẽ nghỉ học",
+      "Vì dễ ngã, va vào bạn",
+      "Vì phải đọc sách nhiều hơn",
+      "Vì không có bóng để đá"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nguy hiểm của trò đuổi bắt.\nCách nghĩ: khi chạy nhanh và không nhìn đường, điều gì dễ xảy ra?\nTự kiểm tra: lí do đúng liên quan đến bị thương."
@@ -2344,9 +2344,9 @@
      "q": "Thấy bạn trèo lên cây cao ở sân trường, con nên làm gì?",
      "options": [
       "Trèo lên theo bạn",
-      "Khuyên bạn xuống, nếu bạn không nghe thì báo thầy cô",
-      "Rung cây cho vui",
-      "Đứng dưới cổ vũ"
+      "Khuyên bạn trèo xuống",
+      "Rung cành cây cho vui",
+      "Đứng dưới cổ vũ bạn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách ứng xử khi thấy bạn trèo cây.\nCách nghĩ: trèo cao có thể trượt tay ngã. Ai giúp được khi bạn không nghe con?\nTự kiểm tra: việc đúng giúp bạn an toàn."
@@ -2355,10 +2355,10 @@
      "id": "t6-q20",
      "q": "Bạn ngồi trượt trên tay vịn cầu thang. Việc đó:",
      "options": [
-      "Rất an toàn, nên làm",
-      "Giúp xuống nhanh, nên làm",
-      "Là bài thể dục của trường",
-      "Nguy hiểm, dễ ngã đập đầu, gãy tay chân"
+      "An toàn, ngày nào cũng nên làm",
+      "Có ích, nên làm mỗi ngày",
+      "Tốt, vì là bài thể dục",
+      "Nguy hiểm, dễ bị ngã đau"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nhận xét việc trượt tay vịn cầu thang.\nCách nghĩ: tay vịn cao và trơn. Nếu tuột tay giữa chừng thì sao?\nTự kiểm tra: xuống cầu thang an toàn là đi từng bậc, bám tay vịn."
@@ -2367,10 +2367,10 @@
      "id": "t6-q21",
      "q": "Ngáng chân bạn khi bạn đang đi có thể gây ra điều gì?",
      "options": [
-      "Bạn bị ngã, đầu đập vào bàn ghế",
+      "Bạn bị ngã đau",
       "Bạn đi nhanh hơn",
-      "Bạn vui hơn",
-      "Không có gì xảy ra"
+      "Bạn vui vẻ hơn",
+      "Bạn cao lên nhanh"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hậu quả của việc ngáng chân bạn.\nCách nghĩ: đang bước đi mà chân bị vướng thì người sẽ thế nào?\nTự kiểm tra: đây là trò đùa nguy hiểm."
@@ -2380,9 +2380,9 @@
      "q": "Trong sách, các bạn úp cốc lên giá và lau bình nước. Việc đó giúp gì?",
      "options": [
       "Lớp học bừa bộn hơn",
-      "Bình nước bị vỡ",
-      "Đồ dùng trong lớp sạch sẽ, gọn gàng",
-      "Hết nước uống"
+      "Bình nước mau bị vỡ",
+      "Góc uống nước gọn gàng",
+      "Các bạn hết nước uống"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lợi ích của việc các bạn làm.\nCách nghĩ: cốc được úp đúng chỗ, bình nước được lau thì góc uống nước trông thế nào?\nTự kiểm tra: kết quả đúng phải là điều tốt."
@@ -2403,10 +2403,10 @@
      "id": "t6-q24",
      "q": "Bạn Nam uống sữa xong vứt vỏ hộp xuống đất. Con nên làm gì?",
      "options": [
-      "Khuyên Nam nhặt lên bỏ vào thùng rác",
-      "Vứt theo bạn",
+      "Khuyên Nam bỏ vào thùng rác",
+      "Vứt hộp sữa xuống theo bạn",
       "Đá hộp sữa đi chỗ khác",
-      "Cười và bỏ đi"
+      "Cười rồi bỏ đi chơi tiếp"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách ứng xử khi bạn xả rác (bài Ôn tập).\nCách nghĩ: rác cần được bỏ ở đâu? Con giúp bạn sửa sai thế nào?\nTự kiểm tra: việc đúng làm sân trường sạch."
@@ -2415,10 +2415,10 @@
      "id": "t6-q25",
      "q": "Các bạn đổ nước ra sàn rồi giẫm lên chơi. Vì sao không nên?",
      "options": [
-      "Vì nước làm sạch sàn",
-      "Vì nước rất nóng",
-      "Vì sẽ được cô khen",
-      "Lãng phí nước và sàn trơn dễ ngã"
+      "Vì sàn sẽ sạch và khô hơn",
+      "Vì nước nóng và có màu",
+      "Vì cô sẽ khen và thưởng kẹo",
+      "Vì phí nước và dễ bị ngã"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do không nghịch nước trên sàn.\nCách nghĩ: nước đổ đi có dùng được nữa không? Sàn ướt đi lên thì thế nào?\nTự kiểm tra: lí do đúng có hai ý: tiết kiệm và an toàn."
@@ -2427,9 +2427,9 @@
      "id": "t6-q26",
      "q": "Một bạn bị ngã trong sân trường. Con nên làm gì?",
      "options": [
-      "Cười bạn",
-      "Đỡ bạn dậy, hỏi han và báo thầy cô nếu bạn đau",
-      "Chạy đi chỗ khác",
+      "Đứng cười bạn bị ngã",
+      "Đỡ bạn dậy và hỏi han",
+      "Chạy đi chỗ khác chơi",
       "Đẩy bạn ngã lần nữa"
      ],
      "answer": 1,
@@ -2487,10 +2487,10 @@
      "id": "t6-q31",
      "q": "Con cần biết điều gì về trường học của mình?",
      "options": [
-      "Tên chợ gần nhất",
+      "Tên cái chợ gần nhà nhất",
       "Biển số xe của cô giáo",
-      "Tên trường và địa chỉ của trường",
-      "Tên các loại kẹo"
+      "Tên và địa chỉ của trường",
+      "Tên các loại kẹo ngon"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Thông tin quan trọng về trường con.\nCách nghĩ: khi giới thiệu trường mình, con sẽ nói trường tên gì, ở đâu?\nTự kiểm tra: thông tin đúng phải nói về trường học."
@@ -2578,9 +2578,9 @@
      "q": "Cảnh làng quê thường thế nào?",
      "options": [
       "Đông đúc, xe cộ tấp nập",
-      "Yên bình, nhiều cây xanh, đồng ruộng",
-      "Toàn nhà cao tầng",
-      "Không có cây cối"
+      "Yên bình, nhiều đồng ruộng",
+      "Ồn ào, toàn nhà cao tầng",
+      "Vắng vẻ, không có cây cối"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Đặc điểm của cảnh làng quê.\nCách nghĩ: ở quê có nhiều ruộng đồng, ít xe cộ. Không khí ồn ào hay yên tĩnh?\nTự kiểm tra: \"đông đúc, tấp nập\" là nói về thành phố."
@@ -2613,10 +2613,10 @@
      "id": "t7-q5",
      "q": "Làng quê ở vùng sông nước có gì đặc biệt?",
      "options": [
-      "Nhà sàn trên đồi cao",
-      "Nhiều tòa nhà chọc trời",
-      "Nhà cửa ven sông, nhiều thuyền bè",
-      "Nhiều tuyết trắng"
+      "Nhà sàn trên đồi, nhiều dốc",
+      "Nhà chọc trời, nhiều ô tô",
+      "Nhà ven sông, nhiều thuyền",
+      "Nhà trong núi, nhiều tuyết"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cảnh làng ven sông.\nCách nghĩ: ở nơi có nhiều sông, người dân đi lại và làm việc bằng phương tiện gì? Nhà ở gần đâu?\nTự kiểm tra: nước ta hầu như không có tuyết."
@@ -2625,10 +2625,10 @@
      "id": "t7-q6",
      "q": "Thành phố trong sách có những gì?",
      "options": [
-      "Ruộng lúa và đàn trâu",
-      "Rừng rậm và nhà sàn",
-      "Nhà cao tầng, bệnh viện, siêu thị, công viên",
-      "Chỉ có đồng ruộng"
+      "Ruộng lúa, đàn trâu bò",
+      "Rừng rậm, nhà sàn gỗ",
+      "Nhà cao tầng, siêu thị",
+      "Đồng ruộng, ao làng"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cảnh vật ở thành phố.\nCách nghĩ: Minh và Hoa ngắm thành phố thấy nhiều tòa nhà, nhiều nơi mua sắm, khám bệnh, vui chơi.\nTự kiểm tra: ruộng lúa, đàn trâu là cảnh làng quê."
@@ -2649,10 +2649,10 @@
      "id": "t7-q8",
      "q": "Ở công viên thành phố, mọi người thường làm gì?",
      "options": [
-      "Cấy lúa",
-      "Đánh cá",
-      "Chăn trâu",
-      "Vui chơi, tập thể dục"
+      "Cấy lúa, nhổ mạ",
+      "Đánh cá, kéo lưới",
+      "Chăn trâu, thả bò",
+      "Đi dạo, tập thể dục"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Hoạt động ở công viên.\nCách nghĩ: công viên có cây xanh, đường đi dạo, sân chơi. Mọi người đến đó để làm gì?\nTự kiểm tra: cấy lúa, chăn trâu là việc ở ngoài đồng."
@@ -2749,10 +2749,10 @@
      "id": "t7-q16",
      "q": "Chú cảnh sát giao thông làm việc ở đâu?",
      "options": [
-      "Trong bệnh viện",
-      "Trên cánh đồng",
-      "Trong nhà bếp",
-      "Ở ngã ba, ngã tư đường phố"
+      "Ở trong bệnh viện",
+      "Ở ngoài cánh đồng",
+      "Ở nhà bếp của trường",
+      "Ở ngã tư đường phố"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nơi làm việc của cảnh sát giao thông.\nCách nghĩ: chú điều khiển xe cộ đi lại. Xe cộ đông nhất ở chỗ nào?\nTự kiểm tra: bệnh viện là nơi bác sĩ làm việc."
@@ -2762,8 +2762,8 @@
      "q": "Cô thu ngân ở siêu thị làm việc gì?",
      "options": [
       "Chữa bệnh cho khách",
-      "Tính tiền cho khách mua hàng",
-      "Lái xe chở khách",
+      "Tính tiền cho khách",
+      "Lái xe đưa khách về",
       "Nấu ăn cho khách"
      ],
      "answer": 1,
@@ -2798,9 +2798,9 @@
      "q": "Người chăn nuôi bò sữa mang lại lợi ích gì?",
      "options": [
       "Có sữa cho mọi người uống",
-      "Có nhà để ở",
-      "Có xe để đi",
-      "Có sách để đọc"
+      "Có nhà cho mọi người ở",
+      "Có xe cho mọi người đi",
+      "Có sách cho mọi người đọc"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lợi ích của việc nuôi bò sữa.\nCách nghĩ: tên con vật đã cho con biết người ta nuôi để lấy gì.\nTự kiểm tra: lợi ích phải liên quan đến con bò."
@@ -2821,9 +2821,9 @@
      "id": "t7-q22",
      "q": "Vì sao con cần biết ơn người lao động?",
      "options": [
-      "Vì họ là người giàu",
-      "Vì họ không làm gì",
-      "Vì công việc của họ có ích cho mọi người",
+      "Vì họ là người rất giàu",
+      "Vì họ không làm gì cả",
+      "Vì việc họ làm có ích",
       "Vì cô giáo bắt phải nói"
      ],
      "answer": 2,
@@ -2845,10 +2845,10 @@
      "id": "t7-q24",
      "q": "Ở công viên, thấy bạn định hái hoa, con nên làm gì?",
      "options": [
-      "Hái cùng bạn",
-      "Bẻ thêm cành cây",
-      "Giẫm lên bồn hoa",
-      "Nhắc bạn không hái hoa ở nơi công cộng"
+      "Hái thêm hoa cùng bạn",
+      "Bẻ thêm vài cành cây",
+      "Giẫm lên bồn hoa bên cạnh",
+      "Nhắc bạn không nên hái"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách ứng xử với cây hoa nơi công cộng.\nCách nghĩ: hoa ở công viên trồng cho ai ngắm? Hái đi thì người khác còn được ngắm không?\nTự kiểm tra: việc đúng giữ gìn cây hoa."
@@ -2857,10 +2857,10 @@
      "id": "t7-q25",
      "q": "Con có thể làm gì để góp phần giữ gìn nơi mình sống?",
      "options": [
-      "Vứt rác ra đường",
-      "Bỏ rác đúng nơi quy định, trồng và chăm cây",
-      "Bẻ cành cây ven đường",
-      "Viết bậy lên tường nhà"
+      "Vứt rác ra đường, ra sông",
+      "Bỏ rác đúng chỗ, trồng cây",
+      "Bẻ cành, hái hoa ven đường",
+      "Viết, vẽ bậy lên tường"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Việc tốt con làm cho nơi mình sống.\nCách nghĩ: việc nào làm đường làng, ngõ phố sạch đẹp hơn?\nTự kiểm tra: loại những việc làm bẩn, làm hỏng."
@@ -2893,10 +2893,10 @@
      "id": "t7-q28",
      "q": "Bố mẹ của bạn Lan là giáo viên. Công việc đó giúp gì cho mọi người?",
      "options": [
-      "Dạy học, giúp học sinh tiến bộ",
-      "Làm ra lúa gạo",
-      "Chữa cháy",
-      "Xây nhà"
+      "Giúp học sinh học tốt",
+      "Giúp mọi người có lúa gạo",
+      "Giúp dập tắt đám cháy",
+      "Giúp mọi người có nhà ở"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lợi ích của nghề giáo viên.\nCách nghĩ: giáo viên làm việc ở trường, với học sinh. Họ giúp học sinh điều gì?\nTự kiểm tra: lúa gạo là do nông dân làm ra."
@@ -2929,7 +2929,7 @@
      "id": "t7-q31",
      "q": "Con thích cảnh làng quê hay thành phố hơn, điều đó có đúng hay sai không?",
      "options": [
-      "Không có đúng sai, mỗi nơi có vẻ đẹp riêng",
+      "Thích nơi nào cũng được",
       "Thích làng quê mới đúng",
       "Thích thành phố mới đúng",
       "Không được thích nơi nào"
@@ -3040,10 +3040,10 @@
      "id": "t8-q5",
      "q": "Gia đình Hoa làm gì để chuẩn bị đón Tết?",
      "options": [
-      "Rước đèn ông sao",
-      "Đi học thêm",
-      "Dọn dẹp nhà cửa, gói bánh chưng, mua hoa",
-      "Đi tắm biển"
+      "Làm đèn ông sao, rước đèn",
+      "Đi học thêm, làm bài tập",
+      "Dọn nhà, gói bánh, mua hoa",
+      "Đi tắm biển, xây lâu đài cát"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Các việc cả nhà Hoa làm trước Tết.\nCách nghĩ: trước Tết nhà cửa cần sạch đẹp, có bánh, có hoa. Con nhớ lại tranh nhà Hoa.\nTự kiểm tra: rước đèn ông sao là hoạt động Trung thu."
@@ -3113,10 +3113,10 @@
      "id": "t8-q11",
      "q": "Ngày Tết, con chúc ông bà thế nào cho phù hợp?",
      "options": [
-      "\"Cháu chúc ông bà năm mới mạnh khỏe, sống lâu ạ!\"",
-      "\"Ông bà cho cháu tiền đi!\"",
-      "\"Ông bà già quá rồi!\"",
-      "\"Cháu không thích chúc Tết.\""
+      "\"Cháu chúc ông bà mạnh khỏe ạ!\"",
+      "\"Ông bà cho cháu thêm tiền đi!\"",
+      "\"Ông bà năm nay già quá rồi!\"",
+      "\"Cháu không thích chúc Tết đâu!\""
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lời chúc Tết lễ phép.\nCách nghĩ: lời chúc hay mong điều tốt đẹp cho người nghe, có từ \"ạ\" cuối câu.\nTự kiểm tra: loại những câu đòi hỏi hoặc chê bai."
@@ -3137,10 +3137,10 @@
      "id": "t8-q13",
      "q": "Đầu năm mới, nhiều gia đình đến xin chữ ông đồ để làm gì?",
      "options": [
-      "Để làm bài tập",
-      "Để gói bánh",
-      "Treo trong nhà, mong năm mới tốt đẹp",
-      "Để ném còn"
+      "Để làm bài tập về nhà",
+      "Để gói bánh chưng cho đẹp",
+      "Để mong năm mới tốt đẹp",
+      "Để chơi trò ném còn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ý nghĩa của việc xin chữ đầu năm.\nCách nghĩ: ông đồ viết những chữ đẹp như \"Phúc\", \"An\", \"Tâm\". Người ta mang về làm gì?\nTự kiểm tra: chữ xin về không dùng để làm bài tập."
@@ -3149,9 +3149,9 @@
      "id": "t8-q14",
      "q": "Đi du xuân là đi đâu?",
      "options": [
-      "Đi chơi, ngắm cảnh, đi hội đầu xuân",
-      "Đi học thêm",
-      "Đi khám bệnh",
+      "Đi chơi, ngắm cảnh đầu năm",
+      "Đi học thêm ở nhà cô giáo",
+      "Đi khám bệnh, mua thuốc",
       "Đi làm việc trên đồng"
      ],
      "answer": 0,
@@ -3162,9 +3162,9 @@
      "q": "Mâm ngũ quả ngày Tết gồm những gì?",
      "options": [
       "Năm cái bánh chưng",
-      "Năm bát cơm",
-      "Năm cái kẹo",
-      "Nhiều loại hoa quả bày trên mâm"
+      "Năm bát cơm trắng",
+      "Nhiều loại bánh kẹo",
+      "Nhiều loại hoa quả"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Mâm ngũ quả là gì.\nCách nghĩ: \"quả\" là trái cây. Người ta bày nhiều loại trái cây lên mâm để thờ cúng ngày Tết.\nTự kiểm tra: bánh chưng, cơm không phải quả."
@@ -3173,10 +3173,10 @@
      "id": "t8-q16",
      "q": "Ngày Tết, mọi người thường đi đâu?",
      "options": [
-      "Đi làm thêm",
-      "Đi chúc Tết, thăm họ hàng, bạn bè",
-      "Đi thi",
-      "Đi học bơi"
+      "Đi làm thêm, đi bán hàng",
+      "Đi thăm họ hàng, bạn bè",
+      "Đi thi, đi học thêm",
+      "Đi học bơi, đi tắm biển"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nơi mọi người hay đến thăm dịp Tết.\nCách nghĩ: Tết là dịp sum họp, gặp gỡ người thân. Mọi người đến nhà ai?\nTự kiểm tra: đi thi không phải hoạt động ngày Tết."
@@ -3235,10 +3235,10 @@
      "id": "t8-q21",
      "q": "Vào dịp Tết Trung thu, thiếu nhi thường làm gì?",
      "options": [
-      "Gói bánh chưng",
-      "Nhận lì xì",
-      "Rước đèn, phá cỗ, ăn bánh trung thu",
-      "Cúng tất niên"
+      "Gói bánh chưng, bánh tét",
+      "Nhận lì xì, chúc Tết",
+      "Rước đèn, phá cỗ, ngắm trăng",
+      "Cúng tất niên, đón giao thừa"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Hoạt động của thiếu nhi đêm Trung thu.\nCách nghĩ: đêm trăng rằm tháng Tám, các bạn cầm đèn ông sao đi quanh xóm.\nTự kiểm tra: lì xì, cúng tất niên là việc dịp Tết Nguyên đán."
@@ -3260,9 +3260,9 @@
      "q": "Vì sao Tết là dịp đoàn tụ gia đình?",
      "options": [
       "Vì ai cũng phải đi làm",
-      "Vì phải đi học",
+      "Vì ai cũng phải đi học",
       "Vì mọi người đi xa nhà",
-      "Người thân ở xa trở về, cả nhà sum họp"
+      "Vì cả nhà về sum họp"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do Tết là dịp đoàn tụ.\nCách nghĩ: con, cháu làm việc ở xa, Tết đến họ đi đâu?\nTự kiểm tra: \"đoàn tụ\" là được ở bên nhau."
@@ -3319,10 +3319,10 @@
      "id": "t8-q28",
      "q": "Thấy em bé nghịch pháo hoặc vật dễ cháy dịp Tết, con làm gì?",
      "options": [
-      "Cùng chơi với em",
-      "Đưa thêm diêm cho em",
-      "Khuyên em dừng lại và báo người lớn",
-      "Đứng xem cho vui"
+      "Cùng em đốt pháo cho vui",
+      "Đưa thêm diêm cho em chơi",
+      "Ngăn em và báo người lớn",
+      "Đứng xem và vỗ tay cổ vũ"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách giữ an toàn dịp Tết.\nCách nghĩ: pháo, lửa có thể gây bỏng, cháy. Ai giúp ngăn được nguy hiểm?\nTự kiểm tra: việc đúng giúp em an toàn."
@@ -3473,9 +3473,9 @@
      "q": "Khi qua đường, con nên làm gì?",
      "options": [
       "Chạy thật nhanh một mình",
-      "Vừa đi vừa chơi điện thoại",
-      "Đi giật lùi",
-      "Nắm tay người lớn, đi theo đèn tín hiệu"
+      "Vừa đi vừa xem điện thoại",
+      "Đi giật lùi sang đường",
+      "Nắm tay người lớn cùng đi"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách qua đường an toàn cho bé.\nCách nghĩ: bé lớp 1 còn nhỏ, người lái xe khó nhìn thấy. Ai đi cùng sẽ giúp con an toàn?\nTự kiểm tra: loại các việc làm con không chú ý đến xe cộ."
@@ -3484,10 +3484,10 @@
      "id": "t9-q7",
      "q": "Qua đường ở chỗ không có đèn tín hiệu, con làm thế nào?",
      "options": [
-      "Nhắm mắt chạy qua",
-      "Dừng lại, nhìn trái, nhìn phải, không có xe mới đi",
-      "Đi chéo giữa dòng xe",
-      "Vẫy tay bắt xe dừng lại"
+      "Nhắm mắt rồi chạy thật nhanh",
+      "Nhìn hai bên, hết xe mới đi",
+      "Đi chéo giữa dòng xe cộ",
+      "Vừa đi vừa xem điện thoại"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách qua đường khi không có đèn.\nCách nghĩ: khi không có đèn báo, con phải tự quan sát xe từ hai phía. Quan sát rồi mới làm gì?\nTự kiểm tra: mọi cách không nhìn xe đều nguy hiểm."
@@ -3533,9 +3533,9 @@
      "q": "Vì sao các bạn không nên nô đùa trên thuyền?",
      "options": [
       "Vì thuyền sẽ đi nhanh hơn",
-      "Vì nước sẽ hết",
-      "Vì thuyền chòng chành, dễ ngã xuống nước",
-      "Vì cá sẽ sợ"
+      "Vì nước sông sẽ cạn hết",
+      "Vì dễ ngã xuống nước",
+      "Vì cá sẽ nhảy lên thuyền"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nguy hiểm khi đùa nghịch trên thuyền.\nCách nghĩ: thuyền nổi trên nước, khi nhiều người chạy nhảy thì thuyền thế nào?\nTự kiểm tra: lí do đúng nói về an toàn của các bạn."
@@ -3544,10 +3544,10 @@
      "id": "t9-q12",
      "q": "Ngồi trên xe buýt, bạn thò đầu ra ngoài cửa sổ. Việc đó:",
      "options": [
-      "Rất an toàn",
-      "Giúp ngắm cảnh, nên làm",
-      "Nguy hiểm, có thể va vào xe khác, cột điện",
-      "Đúng luật giao thông"
+      "An toàn, vì xe đi chậm",
+      "Nên làm, để ngắm cảnh đẹp",
+      "Nguy hiểm, dễ va vào xe khác",
+      "Đúng luật, ai cũng làm được"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nhận xét việc thò đầu ra cửa sổ xe.\nCách nghĩ: xe đang chạy, bên ngoài có xe khác, cành cây, cột điện sát bên. Đầu ở ngoài thì sao?\nTự kiểm tra: ngắm cảnh có thể nhìn qua cửa kính."
@@ -3580,10 +3580,10 @@
      "id": "t9-q15",
      "q": "Biển báo hình tam giác viền đỏ báo điều gì?",
      "options": [
-      "Báo được đi nhanh",
-      "Báo nguy hiểm phía trước, cần cẩn thận",
-      "Báo có cửa hàng kẹo",
-      "Báo chỗ vui chơi"
+      "Báo xe được đi thật nhanh",
+      "Báo phía trước nguy hiểm",
+      "Báo có cửa hàng bán kẹo",
+      "Báo có chỗ vui chơi"
      ],
      "answer": 1,
      "recall": true,
@@ -3593,10 +3593,10 @@
      "id": "t9-q16",
      "q": "Biển \"phía trước có trẻ em\" nhắc người lái xe điều gì?",
      "options": [
-      "Bấm còi thật to và đi nhanh",
-      "Đi chậm, chú ý vì có thể có trẻ em qua đường",
-      "Dừng xe xuống chơi",
-      "Rẽ vào trường học"
+      "Bấm còi to và đi nhanh",
+      "Đi chậm lại và chú ý",
+      "Dừng xe và xuống chơi",
+      "Rẽ vào cổng trường học"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Ý nghĩa biển có hình trẻ em.\nCách nghĩ: biển này thường đặt gần trường học. Ở đó trẻ em hay đi lại. Lái xe cần làm gì?\nTự kiểm tra: biển tam giác là biển báo nguy hiểm, cần cẩn thận."
@@ -3629,10 +3629,10 @@
      "id": "t9-q19",
      "q": "Biển hình vuông nền xanh có hình người đi trên vạch kẻ chỉ dẫn điều gì?",
      "options": [
-      "Cấm người đi bộ",
-      "Có đá lở",
-      "Chỗ dành cho người đi bộ sang đường",
-      "Sắp đến bến phà"
+      "Chỗ cấm người đi bộ qua lại",
+      "Chỗ hay có đá lở xuống",
+      "Chỗ người đi bộ qua đường",
+      "Chỗ sắp đến bến phà"
      ],
      "answer": 2,
      "recall": true,
@@ -3655,10 +3655,10 @@
      "id": "t9-q21",
      "q": "Đi gần sông, hồ hay ao, con cần chú ý gì?",
      "options": [
-      "Cẩn thận, không nô đùa sát mép nước",
+      "Không nô đùa gần mép nước",
       "Chạy nhảy sát mép nước",
       "Nhảy xuống tắm một mình",
-      "Đẩy bạn xuống nước"
+      "Đẩy bạn xuống nước cho vui"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách giữ an toàn gần nước.\nCách nghĩ: mép nước trơn, ngã xuống thì có thể bị đuối nước. Nên đứng xa hay gần?\nTự kiểm tra: không bao giờ tự tắm ao hồ khi không có người lớn."
@@ -3703,10 +3703,10 @@
      "id": "t9-q25",
      "q": "Vì sao phải tuân theo đèn tín hiệu và biển báo?",
      "options": [
-      "Để đi chậm hơn",
-      "Để làm vui người khác",
-      "Vì đèn rất đẹp",
-      "Để giữ an toàn cho mình và mọi người"
+      "Để đi chậm hơn xe khác",
+      "Để làm vui lòng bạn bè",
+      "Vì đèn có nhiều màu đẹp",
+      "Để mọi người được an toàn"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do phải theo đèn và biển báo.\nCách nghĩ: nếu ai cũng đi theo ý mình, không theo đèn, thì trên đường sẽ xảy ra chuyện gì?\nTự kiểm tra: lí do đúng nói về an toàn."
@@ -3727,10 +3727,10 @@
      "id": "t9-q27",
      "q": "Ở bài Ôn tập, thấy chú nông dân làm rơi bó lúa, con nên làm gì?",
      "options": [
-      "Đứng nhìn rồi cười",
-      "Giẫm lên bó lúa",
-      "Chạy lại giúp chú nhặt bó lúa",
-      "Bỏ đi chỗ khác"
+      "Đứng nhìn rồi cười to",
+      "Giẫm lên bó lúa của chú",
+      "Giúp chú nhặt bó lúa",
+      "Bỏ đi chơi chỗ khác"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách giúp đỡ người lao động.\nCách nghĩ: chú đang vất vả, tay mang nhiều. Con có thể giúp một việc nhỏ gì?\nTự kiểm tra: việc đúng thể hiện sự biết ơn người lao động."
@@ -3739,10 +3739,10 @@
      "id": "t9-q28",
      "q": "Thấy các cô chú đang quét dọn, làm cỏ ở đường làng, con có thể làm gì?",
      "options": [
-      "Vứt thêm rác",
+      "Vứt thêm rác ra đường",
       "Giẫm lên đống rác đã quét",
-      "Góp tay nhặt rác, nhặt cỏ cùng cô chú",
-      "Trêu chọc cô chú"
+      "Nhặt rác cùng cô chú",
+      "Trêu chọc cô chú cho vui"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Việc tốt khi thấy mọi người làm vệ sinh.\nCách nghĩ: đường làng sạch là của chung mọi người. Con góp sức bằng việc nhỏ nào?\nTự kiểm tra: loại những việc làm cô chú vất vả hơn."
@@ -3763,10 +3763,10 @@
      "id": "t9-q30",
      "q": "Bác sĩ, lính cứu hỏa, thầy cô, nông dân có điểm gì chung?",
      "options": [
-      "Đều làm việc ở bệnh viện",
+      "Đều làm ở bệnh viện",
       "Đều đi chữa cháy",
-      "Đều trồng lúa",
-      "Đều làm công việc có ích cho mọi người"
+      "Đều trồng lúa, trồng rau",
+      "Đều làm việc có ích"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Điểm chung của những người lao động (bài Ôn tập).\nCách nghĩ: mỗi người làm một việc khác nhau, nhưng ai cũng giúp ích cho người khác không?\nTự kiểm tra: chỉ có bác sĩ làm ở bệnh viện, nên câu \"đều...\" đó sai."

@@ -60,10 +60,10 @@
      "id": "t1-q1",
      "q": "Tình huống nguy hiểm là:",
      "options": [
-      "những việc khó khăn mà học sinh gặp phải khi làm bài kiểm tra",
+      "những việc khó khăn mà học sinh gặp phải khi làm bài kiểm tra, có thể khiến các bạn lo lắng và bị điểm kém ở lớp",
       "những sự việc bất ngờ xảy ra, có thể gây tổn hại về tính mạng, sức khoẻ, tinh thần, tài sản của con người và xã hội",
-      "những việc do thiên nhiên gây ra, con người không bao giờ gây ra",
-      "những sự việc đã được báo trước nên ai cũng tránh được"
+      "những việc hoàn toàn do thiên nhiên gây ra như bão, lũ, sấm sét, còn con người thì không bao giờ gây ra được cả",
+      "những sự việc đã được báo trước rất lâu nên ai cũng kịp chuẩn bị và tránh được, không gây tổn hại gì cho mọi người"
      ],
      "answer": 1,
      "recall": true,
@@ -197,10 +197,10 @@
      "id": "t1-q12",
      "q": "Vì sao khi có cháy ở toà nhà cao tầng, không nên đi thang máy?",
      "options": [
-      "Vì thang máy chạy chậm hơn đi bộ",
-      "Vì thang máy chỉ dành cho người lớn",
-      "Vì có thể mất điện, thang máy dừng giữa chừng và khói tràn vào buồng thang",
-      "Vì đi cầu thang bộ giúp rèn luyện sức khoẻ"
+      "Vì thang máy chạy chậm hơn so với đi bằng thang bộ",
+      "Vì khi có cháy, thang máy được dành riêng cho người lớn",
+      "Vì có thể mất điện, bị kẹt trong buồng thang đầy khói",
+      "Vì đi cầu thang bộ giúp mọi người rèn luyện sức khoẻ"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do không dùng thang máy khi có cháy.\nDấu hiệu nhận biết: Thang máy chạy bằng điện và là một buồng kín.\nCách nghĩ: Khi cháy, điện trong toà nhà có còn chắc chắn không? Nếu bị kẹt trong buồng kín đầy khói thì chuyện gì xảy ra?\nTự kiểm tra: Đi nhanh hay chậm không quan trọng bằng việc có thoát ra được an toàn hay không."
@@ -221,10 +221,10 @@
      "id": "t1-q14",
      "q": "Tan học, một người lạ nói: \"Mẹ cháu nhờ chú đón, lên xe đi chú mua kem cho\". Con nên làm gì?",
      "options": [
-      "Lên xe ngay vì chú biết tên mẹ mình",
-      "Đi theo nhưng nhớ đường để tự về",
-      "Nhận kem rồi mới quyết định có đi hay không",
-      "Không đi theo, quay lại chỗ thầy cô, bảo vệ và gọi điện hỏi lại bố mẹ"
+      "Lên xe ngay vì chú ấy biết rõ tên của mẹ mình",
+      "Đi theo nhưng cố nhớ đường để nếu cần thì tự về",
+      "Nhận kem ăn trước rồi mới quyết định có đi hay không",
+      "Không đi theo, quay lại trường và gọi điện hỏi bố mẹ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách xử lí khi người lạ rủ đi theo.\nDấu hiệu nhận biết: Người lạ + mời quà + rủ lên xe là dấu hiệu dụ dỗ, bắt cóc.\nCách nghĩ: Nếu bố mẹ thật sự nhờ người đón, bố mẹ có báo trước cho con hoặc cô giáo không? Con kiểm tra lại bằng cách nào?\nTự kiểm tra: Kẻ xấu cũng có thể biết tên bố mẹ con – điều đó chưa chứng minh được gì."
@@ -246,9 +246,9 @@
      "q": "Nước lũ đang chảy xiết qua ngầm tràn trên đường về nhà. Bạn Khoa nên làm gì?",
      "options": [
       "Không lội qua, quay lại chỗ cao và báo người lớn",
-      "Nắm tay bạn cùng lội qua cho nhanh",
-      "Đi xe đạp thật nhanh qua ngầm",
-      "Bơi qua vì Khoa bơi giỏi"
+      "Nắm chặt tay bạn rồi cùng nhau lội qua cho nhanh",
+      "Lấy đà từ xa rồi đạp xe thật nhanh qua ngầm",
+      "Bơi qua ngầm vì Khoa bơi giỏi nhất lớp"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách xử lí khi gặp nước lũ chảy xiết.\nDấu hiệu nhận biết: Nước chảy xiết có sức cuốn rất mạnh, kể cả với người lớn.\nCách nghĩ: Dù bơi giỏi hay đi cùng bạn, con có chắc thắng được dòng nước lũ không? Chờ nước rút có mất gì quan trọng không?\nTự kiểm tra: Đi cùng bạn chỉ làm số người gặp nguy hiểm nhiều hơn."
@@ -281,10 +281,10 @@
      "id": "t1-q19",
      "q": "Khi gọi điện báo cháy, con cần nói rõ những thông tin nào?",
      "options": [
-      "Chỉ cần nói \"cháy rồi\" rồi cúp máy",
-      "Tên trường và lớp mình đang học",
-      "Địa chỉ nơi xảy ra cháy, cháy cái gì, có người bị kẹt hay bị thương không",
-      "Thời tiết hôm nay thế nào"
+      "Nói thật nhanh \"cháy rồi, cháy rồi\" rồi cúp máy",
+      "Tên trường, tên lớp và tên cô giáo chủ nhiệm của mình",
+      "Địa chỉ nơi cháy, cháy cái gì, có ai bị kẹt không",
+      "Thời tiết hôm nay thế nào, trời nắng hay trời mưa"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Thông tin cần thiết khi báo cháy qua điện thoại.\nDấu hiệu nhận biết: Lính cứu hoả cần biết phải đến đâu và chuẩn bị gì.\nCách nghĩ: Nếu con là lính cứu hoả nhận cuộc gọi, con cần biết điều gì để đến đúng chỗ và cứu người kịp?\nTự kiểm tra: Chỉ nói \"cháy rồi\" thì lính cứu hoả có biết đi đâu không?"
@@ -305,10 +305,10 @@
      "id": "t1-q21",
      "q": "Trong giờ ra chơi, một nhóm bạn lớp trên thường xuyên chặn đường, doạ đánh và đòi tiền của Bình. Bình nên làm gì?",
      "options": [
-      "Kể lại với thầy cô chủ nhiệm và bố mẹ để được giúp đỡ",
-      "Im lặng đưa tiền để được yên",
-      "Rủ thêm bạn mang gậy đến đánh lại",
-      "Nghỉ học luôn cho khỏi gặp"
+      "Kể lại với thầy cô chủ nhiệm và bố mẹ",
+      "Im lặng đưa tiền cho các bạn ấy để được yên",
+      "Rủ thêm bạn mang gậy đến đánh lại nhóm đó",
+      "Nghỉ học luôn cho khỏi phải gặp nhóm bạn đó"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách ứng phó an toàn khi bị bắt nạt, đe doạ.\nDấu hiệu nhận biết: Việc bị bắt nạt xảy ra nhiều lần, Bình không tự giải quyết được.\nCách nghĩ: Nếu cứ im lặng, việc bắt nạt sẽ dừng lại hay tiếp diễn? Đánh nhau thì ai có thể bị thương? Ai có trách nhiệm và đủ sức giúp Bình?\nTự kiểm tra: Nghỉ học khiến Bình mất bài, mà kẻ bắt nạt vẫn chưa bị ngăn lại."
@@ -329,10 +329,10 @@
      "id": "t1-q23",
      "q": "Nhà Minh bị ngập nước do lũ. Việc nào sau đây Minh và gia đình nên làm?",
      "options": [
-      "Bơi ra ngoài đường ngập để chơi",
-      "Ngắt điện trong nhà, kê đồ đạc lên cao và di chuyển lên chỗ cao",
+      "Bơi ra ngoài đường ngập để chơi với các bạn",
+      "Ngắt điện trong nhà và di chuyển lên chỗ cao",
       "Cắm sạc điện thoại ở ổ điện sát mặt nước",
-      "Đi bắt cá ở chỗ nước chảy xiết"
+      "Đi bắt cá ở chỗ nước đang chảy xiết"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Việc nên làm khi nhà bị ngập lũ.\nDấu hiệu nhận biết: Nhà bị ngập – nguy hiểm có thể đến từ dòng nước và từ điện trong nhà.\nCách nghĩ: Trong nhà ngập, nguy hiểm nào có thể đến từ ổ điện? Chỗ nào an toàn hơn khi nước dâng?\nTự kiểm tra: Bắt cá ở chỗ nước chảy xiết là tự đưa mình vào nguy hiểm."
@@ -365,10 +365,10 @@
      "id": "t1-q26",
      "q": "Ngửi thấy mùi gas rò rỉ trong bếp, con nên làm gì?",
      "options": [
-      "Bật đèn lên để tìm chỗ rò rỉ",
-      "Bật quạt điện cho bay mùi",
-      "Không bật lửa, không bật tắt công tắc điện, mở cửa cho thoáng và báo người lớn",
-      "Đóng kín cửa bếp rồi đi ngủ"
+      "Bật đèn bếp lên cho sáng để tìm đúng chỗ gas bị rò rỉ",
+      "Bật quạt điện thật mạnh để thổi cho bay hết mùi gas",
+      "Mở cửa, không bật lửa hay công tắc điện, báo người lớn",
+      "Đóng kín cửa bếp cho mùi không bay ra rồi đi ngủ"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách xử lí khi có mùi gas.\nDấu hiệu nhận biết: Gas rò rỉ rất dễ bắt lửa và gây nổ.\nCách nghĩ: Điều gì có thể làm gas phát nổ? Làm sao để gas bay bớt ra ngoài?\nTự kiểm tra: Đóng kín cửa thì gas tích tụ lại nhiều hơn – có an toàn không?"
@@ -378,9 +378,9 @@
      "q": "Đi chơi hội chợ cùng mẹ, Nga bị lạc. Cách làm nào an toàn nhất?",
      "options": [
       "Đi theo một người lạ tốt bụng về nhà họ chờ mẹ",
-      "Đứng yên ở chỗ dễ thấy hoặc tìm đến bảo vệ, quầy thông tin nhờ gọi cho mẹ",
-      "Một mình đi khắp hội chợ để tìm mẹ",
-      "Tự bắt xe về nhà"
+      "Đứng ở chỗ dễ thấy hoặc nhờ bảo vệ gọi cho mẹ",
+      "Một mình đi khắp hội chợ, vào từng gian hàng để tìm mẹ",
+      "Tự ra cổng bắt xe ôm về nhà rồi chờ mẹ về sau"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách xử lí an toàn khi bị lạc.\nDấu hiệu nhận biết: Nơi đông người, Nga còn nhỏ, mẹ cũng đang đi tìm Nga.\nCách nghĩ: Nếu cả hai cùng đi lung tung thì có dễ gặp nhau không? Ai ở hội chợ là người có trách nhiệm giúp trẻ bị lạc?\nTự kiểm tra: Đi theo người lạ về nhà họ là rơi vào một nguy hiểm khác."
@@ -401,8 +401,8 @@
      "id": "t1-q29",
      "q": "Có người lạ cố kéo tay Tuấn lên xe máy ở chỗ vắng. Tuấn nên làm gì?",
      "options": [
-      "Kêu thật to \"Cứu với! Cháu không quen người này!\", vùng chạy về phía đông người",
-      "Im lặng đi theo để không bị đánh",
+      "Kêu cứu thật to, vùng chạy về phía đông người",
+      "Im lặng đi theo người đó để không bị đánh",
       "Năn nỉ người đó thả ra và hứa không kể với ai",
       "Xin người đó cho về nhà lấy đồ rồi sẽ đi theo"
      ],
@@ -413,10 +413,10 @@
      "id": "t1-q30",
      "q": "Ở nhà một mình, có người lạ gõ cửa xưng là thợ sửa điện, đòi vào nhà kiểm tra. Con nên:",
      "options": [
-      "mở cửa ngay vì thợ điện là người tốt",
-      "mở cửa nhưng đứng nhìn họ làm",
+      "mở cửa ngay vì thợ sửa điện là người tốt",
+      "mở cửa cho vào nhưng đứng nhìn họ làm việc",
       "mở cửa sau khi người đó cho xem đồng phục",
-      "không mở cửa, gọi điện báo bố mẹ và nhờ hàng xóm tin cậy nếu cần"
+      "không mở cửa và gọi điện báo ngay cho bố mẹ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách xử lí khi ở nhà một mình có người lạ đòi vào.\nDấu hiệu nhận biết: Con không biết người đó, và bố mẹ không báo trước.\nCách nghĩ: Kẻ xấu có thể mặc đồng phục giả không? Khi đã mở cửa, con có tự bảo vệ mình được không? Ai cần biết chuyện này?\nTự kiểm tra: Bộ đồng phục không chứng minh được người đó đáng tin."
@@ -502,10 +502,10 @@
      "id": "t2-q1",
      "q": "Tiết kiệm là:",
      "options": [
-      "không chi tiêu bất cứ khoản nào để giữ tiền thật nhiều",
-      "chỉ giữ gìn tiền bạc của bản thân mình",
+      "không chi tiêu bất cứ khoản nào, kể cả khi ốm đau hay cần mua sách vở, để giữ được tiền thật nhiều",
+      "giữ gìn thật kĩ tiền bạc của bản thân mình, còn thời gian, sức lực và đồ của người khác thì không cần",
       "biết sử dụng một cách hợp lí, đúng mức của cải vật chất, thời gian, sức lực của mình và của người khác",
-      "mua thật nhiều đồ khi giảm giá"
+      "mua thật nhiều quần áo, đồ dùng mỗi khi cửa hàng giảm giá, dù trong nhà chưa cần dùng đến những thứ đó"
      ],
      "answer": 2,
      "recall": true,
@@ -516,7 +516,7 @@
      "q": "Theo bài học, tiết kiệm KHÔNG bao gồm việc tiết kiệm điều gì?",
      "options": [
       "Của cải vật chất",
-      "Lời khen dành cho người khác",
+      "Lời khen",
       "Sức lực",
       "Thời gian"
      ],
@@ -577,10 +577,10 @@
      "id": "t2-q7",
      "q": "Câu tục ngữ \"Kiến tha lâu cũng đầy tổ\" khuyên chúng ta điều gì?",
      "options": [
-      "Kiên trì dành dụm từng chút một thì sẽ tích luỹ được nhiều",
-      "Nên nuôi kiến để có nhiều tổ",
-      "Làm việc gì cũng phải thật nhanh",
-      "Phải biết đoàn kết với mọi người"
+      "Dành dụm từng chút một thì sẽ tích luỹ được nhiều",
+      "Nên nuôi nhiều kiến để trong vườn có thật nhiều tổ",
+      "Làm việc gì cũng phải thật nhanh thì mới có kết quả",
+      "Phải biết đoàn kết, giúp đỡ mọi người ở quanh mình"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hiểu ý nghĩa câu tục ngữ.\nDấu hiệu nhận biết: Con kiến mỗi lần chỉ tha được một chút xíu.\nCách nghĩ: Mỗi lần tha một chút, nhưng làm lâu dài thì tổ kiến thế nào? Áp dụng vào việc dùng tiền của con người thì sao?\nTự kiểm tra: Tục ngữ dùng hình ảnh để khuyên người, không phải nói về chuyện nuôi kiến thật."
@@ -601,10 +601,10 @@
      "id": "t2-q9",
      "q": "Ý nào sau đây nói về ý nghĩa của tiết kiệm?",
      "options": [
-      "Giúp ta được mọi người khen là giàu có",
-      "Giúp ta không bao giờ phải làm việc",
-      "Giúp tích luỹ của cải, thời gian, sức lực và mang lại cuộc sống ổn định, ấm no",
-      "Giúp ta có lí do để không giúp đỡ người khác"
+      "Giúp ta được mọi người xung quanh khen là giàu có",
+      "Giúp ta không bao giờ phải làm việc vất vả nữa",
+      "Giúp tích luỹ của cải và có cuộc sống ổn định, ấm no",
+      "Giúp ta có lí do để từ chối giúp đỡ người khác"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tiết kiệm mang lại lợi ích gì?\nDấu hiệu nhận biết: Ý nghĩa đúng phải là lợi ích tốt, chính đáng cho bản thân và gia đình.\nCách nghĩ: Nếu dành dụm được tiền, thời gian, sức lực thì con dùng chúng vào đâu? Cuộc sống gia đình sẽ thế nào?\nTự kiểm tra: Tiết kiệm không phải là cái cớ để từ chối giúp đỡ người khác."
@@ -649,10 +649,10 @@
      "id": "t2-q13",
      "q": "Được mừng tuổi 500 000 đồng, cách dùng nào hợp lí nhất?",
      "options": [
-      "Lập kế hoạch: để dành một phần, mua sách vở cần thiết, ủng hộ bạn khó khăn",
+      "Để dành một phần, còn lại mua sách vở cần thiết",
       "Tiêu hết vào quà vặt và trò chơi trong một tuần",
       "Cất kĩ, nhất định không tiêu đồng nào kể cả khi cần",
-      "Cho bạn mượn hết để bạn mua đồ chơi"
+      "Cho bạn mượn hết để bạn mua đồ chơi mình thích"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách chi tiêu tiền mừng tuổi hợp lí.\nDấu hiệu nhận biết: Hợp lí là đúng mức, đúng chỗ, có kế hoạch.\nCách nghĩ: Cách nào vừa dành dụm được, vừa dùng cho việc cần thiết, có ích?\nTự kiểm tra: Tiêu hết vào quà vặt trong một tuần là không có kế hoạch."
@@ -697,9 +697,9 @@
      "id": "t2-q17",
      "q": "Tiết kiệm sức lực là:",
      "options": [
-      "làm việc có phương pháp, vừa sức, biết nghỉ ngơi hợp lí",
-      "không làm việc gì để khỏi mệt",
-      "nhờ người khác làm hết việc của mình",
+      "làm việc vừa sức, biết nghỉ ngơi hợp lí",
+      "không làm việc gì cả để người khỏi bị mệt",
+      "nhờ người khác làm hết các việc của mình",
       "thức khuya làm việc liên tục cho xong"
      ],
      "answer": 0,
@@ -709,10 +709,10 @@
      "id": "t2-q18",
      "q": "Chị của Hoa mua rất nhiều quần áo mới mỗi tháng, mặc vài lần rồi bỏ. Hoa nên làm gì?",
      "options": [
-      "Bắt chước chị để theo kịp các bạn",
-      "Mặc kệ vì đó là việc của chị",
-      "Nhẹ nhàng góp ý với chị về việc mua sắm lãng phí, gợi ý quyên góp quần áo cũ",
-      "Mách bố mẹ để chị bị phạt thật nặng"
+      "Bắt chước chị mua thật nhiều để theo kịp các bạn",
+      "Mặc kệ chị vì tiền của chị thì chị muốn tiêu sao cũng được",
+      "Nhẹ nhàng góp ý với chị về việc mua sắm lãng phí",
+      "Mách bố mẹ thật nhiều lần để chị bị phạt thật nặng"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách ứng xử khi thấy người thân lãng phí.\nDấu hiệu nhận biết: Mua quá nhiều, dùng ít rồi bỏ là lãng phí.\nCách nghĩ: Bài học khuyên ta làm gì với việc làm lãng phí? Góp ý thế nào để chị dễ nghe và thay đổi?\nTự kiểm tra: Bắt chước chị là cũng trở nên lãng phí."
@@ -721,10 +721,10 @@
      "id": "t2-q19",
      "q": "Ý nào sau đây phân biệt đúng tiết kiệm và keo kiệt?",
      "options": [
-      "Tiết kiệm và keo kiệt giống hệt nhau",
-      "Tiết kiệm là chi tiêu hợp lí, việc cần vẫn chi; keo kiệt là tiếc của đến mức không chi cả việc cần thiết",
-      "Keo kiệt là tốt hơn tiết kiệm vì để dành được nhiều hơn",
-      "Tiết kiệm là chỉ tiêu tiền của người khác"
+      "Tiết kiệm và keo kiệt giống hệt nhau vì đều là giữ tiền, không tiêu",
+      "Tiết kiệm là chi tiêu hợp lí, keo kiệt là không chi cả việc cần thiết",
+      "Keo kiệt tốt hơn tiết kiệm vì sẽ để dành được nhiều tiền hơn",
+      "Tiết kiệm là tiêu tiền của người khác, keo kiệt là tiêu tiền của mình"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Điểm khác nhau giữa tiết kiệm và keo kiệt.\nDấu hiệu nhận biết: Cả hai đều liên quan đến việc giữ của, nhưng mức độ khác nhau.\nCách nghĩ: Người tiết kiệm có chịu mua thuốc khi ốm, mua sách khi cần không? Người keo kiệt thì sao?\nTự kiểm tra: Bài học nói keo kiệt là đức tính xấu – vậy nó có thể tốt hơn tiết kiệm không?"
@@ -733,10 +733,10 @@
      "id": "t2-q20",
      "q": "Cuối năm học, Nam mang sách giáo khoa cũ còn tốt tặng thư viện cho các em lớp dưới. Việc làm của Nam thể hiện:",
      "options": [
-      "sự hoang phí",
-      "sự keo kiệt",
-      "sự lười biếng",
-      "sự tiết kiệm và biết chia sẻ"
+      "sự hoang phí, đua đòi",
+      "sự keo kiệt, ích kỉ",
+      "sự lười biếng, ỷ lại",
+      "sự tiết kiệm, sẻ chia"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Gọi tên đức tính trong việc làm của Nam.\nDấu hiệu nhận biết: Sách cũ còn tốt được dùng tiếp chứ không bị bỏ đi.\nCách nghĩ: Nếu Nam vứt sách đi thì có phí không? Khi sách được dùng tiếp, ai được lợi?\nTự kiểm tra: Keo kiệt là không muốn cho ai thứ gì – Nam có như vậy không?"
@@ -757,10 +757,10 @@
      "id": "t2-q22",
      "q": "Câu \"Ăn phải dành, có phải kiệm\" có nghĩa là:",
      "options": [
-      "khi có của cải phải biết để dành, chi tiêu dè dặt hợp lí",
-      "ăn uống phải thật ít để giữ dáng",
-      "có tiền thì phải tiêu ngay kẻo mất",
-      "phải dành phần ăn ngon cho người khác"
+      "khi có của cải phải biết để dành, chi tiêu hợp lí",
+      "khi ăn uống phải ăn thật ít để giữ dáng cho đẹp",
+      "khi có tiền thì phải tiêu ngay kẻo sau này bị mất",
+      "khi có món ăn ngon thì phải dành phần cho người khác"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hiểu ý nghĩa câu tục ngữ.\nDấu hiệu nhận biết: Hai chữ \"dành\" và \"kiệm\" liên quan đến cách dùng của cải.\nCách nghĩ: \"Dành\" là để lại một phần cho sau này; \"kiệm\" là dùng dè dặt. Ghép lại câu khuyên điều gì?\nTự kiểm tra: Tiêu ngay hết tiền là ngược lại với \"dành\"."
@@ -781,10 +781,10 @@
      "id": "t2-q24",
      "q": "Việc làm nào thể hiện tiết kiệm của cải chung?",
      "options": [
-      "Viết, vẽ lên bàn ghế của lớp",
-      "Giữ gìn bàn ghế, đồ dùng của lớp, tắt vòi nước ở trường khi dùng xong",
+      "Viết, vẽ lên bàn ghế của lớp cho đẹp",
+      "Tắt vòi nước ở trường khi dùng xong",
       "Mang đồ dùng của trường về nhà dùng riêng",
-      "Đá bóng vào tường lớp học"
+      "Đá bóng vào tường lớp học lúc ra chơi"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách sử dụng hợp lí đồ dùng của chung.\nDấu hiệu nhận biết: Của chung là của trường, lớp, cộng đồng – nhiều người cùng dùng.\nCách nghĩ: Việc nào giúp đồ dùng của chung bền lâu, không bị phí?\nTự kiểm tra: Mang đồ của chung về nhà dùng riêng là không đúng – nó không còn là của chung nữa."
@@ -793,10 +793,10 @@
      "id": "t2-q25",
      "q": "Bạn Thảo ghi chép tất cả các khoản tiền mình được cho và đã tiêu vào một cuốn sổ nhỏ. Việc làm này giúp Thảo:",
      "options": [
-      "biết mình tiêu tiền vào đâu để điều chỉnh cho hợp lí",
-      "khoe với bạn bè mình có nhiều tiền",
-      "không bao giờ phải tiêu tiền",
-      "đòi bố mẹ cho thêm tiền"
+      "biết mình tiêu tiền vào đâu để điều chỉnh",
+      "khoe với bạn bè rằng mình có nhiều tiền",
+      "không bao giờ phải tiêu tiền nữa",
+      "có cớ để đòi bố mẹ cho thêm tiền"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lợi ích của việc ghi chép chi tiêu.\nDấu hiệu nhận biết: Ghi chép chi tiêu là một cách lập kế hoạch chi tiêu.\nCách nghĩ: Khi nhìn lại cuốn sổ, Thảo thấy được điều gì về các khoản đã tiêu?\nTự kiểm tra: Ghi chép không làm cho Thảo không cần tiêu tiền nữa."
@@ -829,10 +829,10 @@
      "id": "t2-q28",
      "q": "Vì sao tiết kiệm điện, nước góp phần bảo vệ môi trường?",
      "options": [
-      "Vì điện, nước không liên quan gì đến môi trường",
-      "Vì sẽ không ai dùng điện, nước nữa",
-      "Vì giảm khai thác tài nguyên thiên nhiên và giảm chất thải ra môi trường",
-      "Vì nhà nước cấm dùng điện, nước"
+      "Vì môi trường không liên quan gì đến điện, nước",
+      "Vì sau này sẽ không còn ai dùng điện, nước nữa",
+      "Vì giảm khai thác tài nguyên và giảm chất thải",
+      "Vì Nhà nước cấm người dân dùng điện, nước"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Mối liên hệ giữa tiết kiệm điện, nước và môi trường.\nDấu hiệu nhận biết: Để có điện, nước sạch, con người phải khai thác than, nước sông, hồ…\nCách nghĩ: Nếu dùng ít đi, con người có phải khai thác thiên nhiên nhiều như trước không? Lượng khói, nước thải thế nào?\nTự kiểm tra: Tiết kiệm là dùng hợp lí, không phải là không ai dùng nữa."
@@ -841,10 +841,10 @@
      "id": "t2-q29",
      "q": "Bạn Minh nói: \"Nhà tớ giàu, tớ thích thì tớ tiêu, không cần tiết kiệm\". Em nên nói với Minh thế nào?",
      "options": [
-      "Đúng rồi, nhà giàu thì không cần tiết kiệm",
-      "Tiền của gia đình là công sức lao động của bố mẹ, dù giàu cũng cần chi tiêu hợp lí",
-      "Cậu nên cho tớ tiền để tiêu hộ",
-      "Cậu nên giấu tiền đi, không tiêu đồng nào"
+      "Đúng rồi, nhà giàu thì cứ tiêu thoải mái, không cần tiết kiệm",
+      "Tiền là công sức của bố mẹ cậu, dù giàu cũng cần tiêu hợp lí",
+      "Cậu tiêu không hết thì nên cho tớ một ít tiền để tớ tiêu hộ",
+      "Cậu nên giấu hết tiền đi, không tiêu đồng nào kể cả khi cần"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lời khuyên đúng cho bạn có suy nghĩ sai về tiết kiệm.\nDấu hiệu nhận biết: Tiết kiệm giúp ta biết quý trọng sức lao động của bản thân và người khác.\nCách nghĩ: Tiền của gia đình Minh từ đâu mà có? Nếu tiêu xài phung phí mãi thì sao?\nTự kiểm tra: Không tiêu đồng nào kể cả việc cần là đi sang thái cực keo kiệt."
@@ -1050,10 +1050,10 @@
      "id": "t3-q10",
      "q": "Vì sao khi trẻ em được sinh ra, cha mẹ cần làm thủ tục đăng kí khai sinh cho con?",
      "options": [
-      "Vì giấy khai sinh ghi nhận con là ai, con của ai và là căn cứ xác định quốc tịch, bảo đảm các quyền của trẻ",
-      "Vì để được nhận quà từ chính quyền",
-      "Vì giấy khai sinh dùng để đi du lịch nước ngoài",
-      "Vì để trẻ em được miễn đi học"
+      "Vì giấy khai sinh là căn cứ xác định quốc tịch của trẻ",
+      "Vì có giấy khai sinh thì được nhận quà từ chính quyền",
+      "Vì giấy khai sinh được dùng thay vé đi du lịch nước ngoài",
+      "Vì trẻ em có giấy khai sinh thì được miễn đi học"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ý nghĩa của việc đăng kí khai sinh.\nDấu hiệu nhận biết: Giấy khai sinh là giấy tờ đầu tiên của mỗi người.\nCách nghĩ: Nếu không có giấy khai sinh, làm sao Nhà nước biết em bé là ai, có quốc tịch nước nào để bảo vệ quyền lợi?\nTự kiểm tra: Đi học là quyền và nghĩa vụ của trẻ em, không có chuyện được miễn."
@@ -1075,9 +1075,9 @@
      "q": "Câu nào sau đây đúng?",
      "options": [
       "Mọi người sống trên lãnh thổ Việt Nam đều là công dân Việt Nam",
-      "Trẻ em chưa đủ 18 tuổi chưa phải là công dân",
-      "Người có quốc tịch Việt Nam là công dân Việt Nam, dù đang ở trong nước hay ở nước ngoài",
-      "Chỉ người sinh ra ở Việt Nam mới là công dân Việt Nam"
+      "Trẻ em chưa đủ 18 tuổi thì chưa phải là công dân Việt Nam",
+      "Người có quốc tịch Việt Nam là công dân Việt Nam",
+      "Phải sinh ra ở Việt Nam thì mới là công dân Việt Nam"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm nhận định đúng về công dân Việt Nam.\nDấu hiệu nhận biết: Căn cứ xác định công dân là quốc tịch.\nCách nghĩ: Thử từng câu với ví dụ: một người nước ngoài sống ở Việt Nam? một em bé Việt Nam sinh ở Nhật?\nTự kiểm tra: Trẻ em cũng có quốc tịch nên cũng là công dân."
@@ -1159,10 +1159,10 @@
      "id": "t3-q19",
      "q": "Học sinh – những công dân nhỏ tuổi cần làm gì để trở thành công dân tốt?",
      "options": [
-      "Chờ đến khi lớn mới cần rèn luyện",
-      "Chỉ cần học giỏi, không cần chấp hành nội quy",
-      "Chăm chỉ học tập, rèn luyện, tuân theo pháp luật và nội quy nhà trường",
-      "Chỉ cần làm theo những gì mình thích"
+      "Vui chơi thoải mái, chờ đến khi lớn lên rồi mới cần rèn luyện",
+      "Cố gắng học thật giỏi, còn nội quy thì không cần chấp hành",
+      "Chăm chỉ học tập, tuân theo pháp luật và nội quy nhà trường",
+      "Làm theo những gì mình thích, không cần để ý đến quy định"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Việc học sinh cần làm để thành công dân tốt.\nDấu hiệu nhận biết: Công dân tốt là người vừa có ích, vừa thực hiện đúng quyền và nghĩa vụ.\nCách nghĩ: Ngay bây giờ, ở lứa tuổi của con, con có thể làm những gì cho bản thân, nhà trường, đất nước?\nTự kiểm tra: Học giỏi mà không chấp hành nội quy thì đã đủ chưa?"
@@ -1171,10 +1171,10 @@
      "id": "t3-q20",
      "q": "Bạn Nam nói: \"Tớ mới 11 tuổi, chưa phải công dân nên không cần thực hiện nghĩa vụ gì\". Ý kiến của Nam:",
      "options": [
-      "đúng, vì phải đủ 18 tuổi mới là công dân",
-      "đúng, vì trẻ em chỉ có quyền, không có nghĩa vụ",
+      "đúng, vì phải đủ 18 tuổi thì mới được coi là công dân",
+      "đúng, vì trẻ em được hưởng quyền chứ không có nghĩa vụ gì",
       "sai, vì trẻ em từ 10 tuổi trở lên mới được coi là công dân",
-      "sai, vì Nam có quốc tịch Việt Nam nên là công dân Việt Nam, cần thực hiện nghĩa vụ phù hợp lứa tuổi"
+      "sai, vì Nam có quốc tịch Việt Nam nên là công dân Việt Nam"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nhận xét ý kiến cho rằng trẻ em chưa phải công dân.\nDấu hiệu nhận biết: Căn cứ xác định công dân là quốc tịch, không phải tuổi tác hay nghề nghiệp.\nCách nghĩ: Nam có quốc tịch Việt Nam không? Vậy Nam có phải công dân không? Học sinh có những nghĩa vụ nào (ví dụ học tập)?\nTự kiểm tra: Quyền luôn đi đôi với nghĩa vụ."
@@ -1183,10 +1183,10 @@
      "id": "t3-q21",
      "q": "Việc làm nào sau đây thể hiện lòng tự hào là công dân Việt Nam?",
      "options": [
-      "Chê bai phong tục, tiếng Việt của dân tộc mình",
-      "Luyện tập chăm chỉ, đạt giải cao trong cuộc thi quốc tế, mang vinh quang về cho đất nước",
-      "Vẽ bậy lên di tích lịch sử",
-      "Chỉ thích dùng hàng nước ngoài, coi thường hàng Việt Nam"
+      "Chê bai phong tục và tiếng nói của dân tộc mình là lạc hậu",
+      "Chăm chỉ luyện tập, đạt giải cao trong cuộc thi quốc tế",
+      "Vẽ bậy, khắc tên mình lên di tích để làm kỉ niệm",
+      "Thích dùng hàng nước ngoài và coi thường hàng Việt Nam"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Việc làm thể hiện tự hào và đóng góp cho đất nước.\nDấu hiệu nhận biết: Tự hào là trân trọng và muốn làm đất nước tốt đẹp hơn.\nCách nghĩ: Việc nào làm cho hình ảnh Việt Nam đẹp hơn trong mắt bạn bè quốc tế?\nTự kiểm tra: Vẽ bậy lên di tích là làm hại tài sản văn hoá của dân tộc."
@@ -1207,10 +1207,10 @@
      "id": "t3-q23",
      "q": "Công dân Việt Nam có quan hệ như thế nào với Nhà nước Cộng hoà xã hội chủ nghĩa Việt Nam?",
      "options": [
-      "Chỉ có quyền, không có nghĩa vụ",
-      "Chỉ có nghĩa vụ, không có quyền",
-      "Có quyền và nghĩa vụ đối với Nhà nước, được Nhà nước bảo vệ và bảo đảm việc thực hiện",
-      "Không có quan hệ gì với Nhà nước"
+      "Được hưởng các quyền, không có nghĩa vụ nào",
+      "Phải làm các nghĩa vụ, không có quyền nào",
+      "Có quyền và nghĩa vụ, được Nhà nước bảo vệ",
+      "Không có quan hệ gì với Nhà nước cho đến khi đi làm"
      ],
      "answer": 2,
      "recall": true,
@@ -1268,10 +1268,10 @@
      "id": "t3-q28",
      "q": "Vì sao mỗi người cần biết mình là công dân của nước nào?",
      "options": [
-      "Để khoe với bạn bè",
-      "Để biết mình có những quyền, nghĩa vụ gì và được Nhà nước nào bảo vệ",
-      "Để được miễn tuân theo pháp luật",
-      "Để chọn nơi đi du lịch"
+      "Để khoe với bạn bè rằng nước mình rất giàu",
+      "Để biết mình có những quyền và nghĩa vụ gì",
+      "Để được miễn tuân theo pháp luật của nước đó",
+      "Để dễ chọn nơi đi du lịch vào kì nghỉ hè"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Ý nghĩa của việc biết mình là công dân nước nào.\nDấu hiệu nhận biết: Công dân gắn với quyền, nghĩa vụ và sự bảo vệ của Nhà nước.\nCách nghĩ: Khi là công dân của một nước, con có những quyền gì, nghĩa vụ gì, được ai bảo vệ?\nTự kiểm tra: Không ai được miễn tuân theo pháp luật."
@@ -1292,10 +1292,10 @@
      "id": "t3-q30",
      "q": "Việc làm nào sau đây thể hiện trách nhiệm của học sinh – công dân nhỏ tuổi?",
      "options": [
-      "Tham gia giữ gìn vệ sinh trường lớp, nơi ở; tuân thủ luật giao thông",
+      "Giữ gìn vệ sinh trường lớp, nơi ở",
       "Đi xe đạp hàng ba trên đường cho vui",
-      "Bỏ học đi chơi điện tử",
-      "Xả rác ở nơi công cộng"
+      "Bỏ học để đi chơi điện tử với bạn",
+      "Xả rác ở nơi công cộng cho tiện"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tìm việc làm có trách nhiệm của học sinh.\nDấu hiệu nhận biết: Công dân tốt là người tuân theo pháp luật, góp phần xây dựng cộng đồng.\nCách nghĩ: Với mỗi việc, con hỏi: \"Việc này đúng pháp luật, có ích cho mọi người không?\"\nTự kiểm tra: Đi xe hàng ba là vi phạm luật giao thông."
@@ -1387,10 +1387,10 @@
      "id": "t4-q2",
      "q": "Hiến pháp là văn bản:",
      "options": [
-      "chỉ dành cho cán bộ nhà nước",
-      "do mỗi gia đình tự đặt ra",
+      "dành riêng cho cán bộ nhà nước thực hiện",
+      "do mỗi gia đình tự đặt ra cho con cháu",
       "có hiệu lực pháp lí cao nhất của Nhà nước",
-      "chỉ có giá trị trong một tỉnh"
+      "có giá trị trong phạm vi một tỉnh, thành phố"
      ],
      "answer": 2,
      "recall": true,
@@ -1439,9 +1439,9 @@
      "id": "t4-q6",
      "q": "Việc làm nào sau đây là thực hiện nghĩa vụ cơ bản của công dân?",
      "options": [
-      "Nộp thuế đầy đủ theo quy định của pháp luật",
-      "Đi du lịch nước ngoài",
-      "Mua sắm quần áo mới",
+      "Nộp thuế đầy đủ theo quy định",
+      "Đi du lịch nước ngoài vào mùa hè",
+      "Mua sắm quần áo mới dịp Tết",
       "Tham gia câu lạc bộ bóng đá"
      ],
      "answer": 0,
@@ -1463,10 +1463,10 @@
      "id": "t4-q8",
      "q": "Bạn Tú tự ý đọc trộm nhật kí và tin nhắn điện thoại của chị gái. Tú đã xâm phạm quyền nào của chị?",
      "options": [
-      "Quyền bất khả xâm phạm về chỗ ở",
-      "Quyền được bảo đảm an toàn và bí mật thư tín, điện thoại, điện tín và đời sống riêng tư",
-      "Quyền học tập",
-      "Quyền tự do kinh doanh"
+      "Quyền bất khả xâm phạm về chỗ ở của mỗi công dân",
+      "Quyền được bảo đảm bí mật thư tín và đời sống riêng tư",
+      "Quyền được học tập và tự do nghiên cứu khoa học",
+      "Quyền tự do kinh doanh những ngành nghề luật cho phép"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Xác định quyền bị Tú xâm phạm.\nDấu hiệu nhận biết: Tú đọc nhật kí, tin nhắn – những điều riêng tư của người khác.\nCách nghĩ: Nhật kí, tin nhắn thuộc về điều gì của chị: chỗ ở, việc học hay bí mật riêng?\nTự kiểm tra: Tú vẫn ở trong nhà mình, không phải tự ý vào nhà người khác."
@@ -1488,10 +1488,10 @@
      "id": "t4-q10",
      "q": "Nam đăng lên mạng xã hội những lời bịa đặt, nói xấu bạn cùng lớp và cho rằng \"đó là quyền tự do ngôn luận của tớ\". Ý kiến của Nam:",
      "options": [
-      "đúng, vì công dân có quyền nói bất cứ điều gì",
-      "đúng, vì mạng xã hội không có ai quản lí",
+      "đúng, vì công dân có quyền nói bất cứ điều gì mình muốn",
+      "đúng, vì mạng xã hội là nơi không có ai quản lí",
       "sai, vì học sinh chưa có quyền tự do ngôn luận",
-      "sai, vì thực hiện quyền không được xâm phạm danh dự, nhân phẩm của người khác"
+      "sai, vì không được xâm phạm danh dự của người khác"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nhận xét cách hiểu của Nam về quyền tự do ngôn luận.\nDấu hiệu nhận biết: Nam bịa đặt, nói xấu người khác.\nCách nghĩ: Khi thực hiện quyền của mình, công dân có được làm hại quyền và lợi ích của người khác không?\nTự kiểm tra: Pháp luật áp dụng cả trên mạng xã hội."
@@ -1512,9 +1512,9 @@
      "id": "t4-q12",
      "q": "Quyền nào sau đây thuộc lĩnh vực văn hoá, xã hội?",
      "options": [
-      "Quyền được bảo vệ, chăm sóc sức khoẻ",
-      "Quyền bầu cử",
-      "Quyền tự do kinh doanh",
+      "Quyền được chăm sóc sức khoẻ",
+      "Quyền bầu cử đại biểu Quốc hội",
+      "Quyền tự do kinh doanh, buôn bán",
       "Quyền khiếu nại, tố cáo"
      ],
      "answer": 0,
@@ -1536,10 +1536,10 @@
      "id": "t4-q14",
      "q": "Câu \"Mọi người đều bình đẳng trước pháp luật\" có nghĩa là:",
      "options": [
-      "ai giàu có thì được pháp luật ưu tiên hơn",
-      "mọi người đều có quyền và nghĩa vụ như nhau, vi phạm pháp luật đều bị xử lí, không phân biệt đối xử",
-      "người lớn tuổi không phải chấp hành pháp luật",
-      "chỉ người dân thường mới phải tuân theo pháp luật"
+      "ai giàu có, đóng nhiều thuế thì được pháp luật ưu tiên hơn",
+      "ai cũng có quyền, nghĩa vụ như nhau, vi phạm đều bị xử lí",
+      "người lớn tuổi thì không phải chấp hành pháp luật",
+      "người có chức vụ thì không phải tuân theo pháp luật"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Hiểu nghĩa của \"bình đẳng trước pháp luật\".\nDấu hiệu nhận biết: \"Bình đẳng\" nghĩa là ngang bằng nhau.\nCách nghĩ: Nếu ai cũng ngang bằng trước pháp luật, thì người giàu, người có chức vụ vi phạm có được bỏ qua không?\nTự kiểm tra: Người giàu vi phạm pháp luật cũng phải bị xử lí như mọi người."
@@ -1548,9 +1548,9 @@
      "id": "t4-q15",
      "q": "Việc làm nào sau đây thể hiện thực hiện nghĩa vụ bảo vệ môi trường?",
      "options": [
-      "Đốt rác thải nhựa ngoài vườn",
-      "Đổ nước thải ra sông",
-      "Chặt cây xanh ở công viên",
+      "Gom rác thải nhựa lại rồi đốt ở ngoài vườn",
+      "Đổ nước thải của gia đình ra sông cho sạch nhà",
+      "Chặt cây xanh ở công viên để lấy chỗ chơi",
       "Phân loại rác và bỏ rác đúng nơi quy định"
      ],
      "answer": 3,
@@ -1584,10 +1584,10 @@
      "id": "t4-q18",
      "q": "Khi thực hiện quyền của mình, công dân cần chú ý điều gì?",
      "options": [
-      "Được làm mọi điều mình muốn",
-      "Không được xâm phạm lợi ích của quốc gia, dân tộc, quyền và lợi ích hợp pháp của người khác",
-      "Chỉ thực hiện quyền khi có người lớn cho phép",
-      "Không cần quan tâm đến người khác"
+      "Được làm mọi điều mình muốn vì đó là quyền của mình",
+      "Không xâm phạm quyền và lợi ích hợp pháp của người khác",
+      "Phải được người lớn trong nhà cho phép thì mới được thực hiện",
+      "Nghĩ đến lợi ích của mình, không cần quan tâm đến người khác"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Giới hạn khi thực hiện quyền công dân.\nDấu hiệu nhận biết: Mỗi người có quyền, người khác cũng có quyền như vậy.\nCách nghĩ: Nếu ai cũng làm mọi điều mình muốn, quyền của người khác sẽ ra sao?\nTự kiểm tra: \"Không cần quan tâm người khác\" dẫn đến xâm phạm quyền của nhau."
@@ -1596,10 +1596,10 @@
      "id": "t4-q19",
      "q": "Nhà bên cạnh mở nhạc rất to lúc nửa đêm. Họ cho rằng đó là quyền tự do của họ. Theo con:",
      "options": [
-      "họ đúng vì đó là nhà của họ",
-      "họ đúng vì nghe nhạc là quyền hưởng thụ văn hoá",
-      "họ sai vì pháp luật cấm mọi người nghe nhạc ở nhà",
-      "họ sai vì đã làm ảnh hưởng đến quyền nghỉ ngơi và trật tự chung của người khác"
+      "họ đúng vì đó là nhà của họ, họ muốn làm gì cũng được",
+      "họ đúng vì nghe nhạc là quyền hưởng thụ văn hoá của họ",
+      "họ sai vì pháp luật cấm mọi người nghe nhạc ở nhà riêng",
+      "họ sai vì đã ảnh hưởng đến quyền nghỉ ngơi của người khác"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nhận xét việc mở nhạc to lúc nửa đêm.\nDấu hiệu nhận biết: Thời điểm là nửa đêm, nhiều người đang ngủ.\nCách nghĩ: Quyền của mình có được làm ảnh hưởng đến người khác không? Có quy tắc sinh hoạt công cộng nào về giờ giấc yên tĩnh không?\nTự kiểm tra: Nghe nhạc là quyền, nhưng mọi quyền đều có giới hạn."
@@ -1608,10 +1608,10 @@
      "id": "t4-q20",
      "q": "Học sinh lớp 6 thực hiện nghĩa vụ học tập bằng cách:",
      "options": [
-      "đi học đầy đủ, chăm chỉ học bài và làm bài",
-      "nghỉ học khi trời mưa",
-      "chỉ học những môn mình thích",
-      "nhờ bạn làm bài hộ"
+      "đi học đầy đủ, chăm chỉ học bài",
+      "nghỉ học những hôm trời mưa to",
+      "học những môn mình thích, bỏ môn khó",
+      "đi học đều nhưng nhờ bạn làm bài hộ"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách thực hiện nghĩa vụ học tập ở lứa tuổi học sinh.\nDấu hiệu nhận biết: Nghĩa vụ là việc bắt buộc phải làm cho đầy đủ.\nCách nghĩ: Việc nào cho thấy con đang thực sự hoàn thành việc học của mình?\nTự kiểm tra: Nhờ bạn làm hộ thì con có thực sự học không?"
@@ -1656,10 +1656,10 @@
      "id": "t4-q24",
      "q": "Việc làm nào sau đây xâm phạm quyền bất khả xâm phạm về thân thể?",
      "options": [
-      "Thầy giáo nhắc nhở học sinh đi học muộn",
+      "Thầy giáo nhắc nhở học sinh hay đi học muộn",
       "Bác sĩ khám bệnh cho bệnh nhân khi được đồng ý",
-      "Công an bắt người đang trộm cắp quả tang",
-      "Một nhóm người tự ý giữ, nhốt một người vì nghi người đó lấy trộm đồ"
+      "Công an bắt người đang trộm cắp quả tang ở chợ",
+      "Tự ý nhốt một người vì nghi người đó lấy trộm đồ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm việc làm trái pháp luật về bắt, giữ người.\nDấu hiệu nhận biết: Bắt, giữ người phải đúng quy định của pháp luật.\nCách nghĩ: Ai có quyền bắt, giữ người? Người dân có được tự ý nhốt người khác chỉ vì nghi ngờ không?\nTự kiểm tra: Nhắc nhở học sinh không đụng đến việc bắt, giữ thân thể."
@@ -1681,10 +1681,10 @@
      "id": "t4-q26",
      "q": "Bạn Hoa nói: \"Em chỉ cần biết quyền của mình, còn nghĩa vụ là việc của người lớn\". Em nhận xét thế nào?",
      "options": [
-      "Đúng, trẻ em chỉ cần biết quyền",
-      "Đúng, vì trẻ em chưa phải công dân",
-      "Chưa đúng, vì quyền đi đôi với nghĩa vụ, học sinh cũng có nghĩa vụ phù hợp lứa tuổi",
-      "Chưa đúng, vì trẻ em chỉ có nghĩa vụ, chưa có quyền"
+      "Đúng, vì trẻ em cần biết quyền của mình là đủ rồi",
+      "Đúng, vì trẻ em chưa phải công dân nên không có nghĩa vụ",
+      "Chưa đúng, vì học sinh cũng có nghĩa vụ phù hợp lứa tuổi",
+      "Chưa đúng, vì trẻ em có nghĩa vụ nhưng chưa có quyền gì"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nhận xét ý kiến của Hoa.\nDấu hiệu nhận biết: Quyền và nghĩa vụ có mối quan hệ với nhau.\nCách nghĩ: Học sinh có những nghĩa vụ nào hằng ngày (học tập, giữ vệ sinh, tuân theo luật giao thông…)? Có ai làm thay được không?\nTự kiểm tra: Hoa có quốc tịch Việt Nam thì Hoa là công dân."
@@ -1705,10 +1705,10 @@
      "id": "t4-q28",
      "q": "Việc làm nào sau đây vi phạm nghĩa vụ tuân theo pháp luật?",
      "options": [
-      "Đi xe máy đội mũ bảo hiểm",
-      "Dừng xe khi đèn đỏ",
-      "Đi bộ trên vỉa hè",
-      "Học sinh lớp 6 tự lái xe máy đến trường"
+      "Người lớn đi xe máy đội mũ bảo hiểm",
+      "Dừng xe lại khi thấy đèn đỏ",
+      "Đi bộ trên vỉa hè bên phải đường",
+      "Học sinh lớp 6 tự lái xe máy đi học"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm hành vi vi phạm pháp luật.\nDấu hiệu nhận biết: Vi phạm pháp luật là làm điều luật cấm hoặc không làm điều luật bắt buộc.\nCách nghĩ: Với mỗi việc, con nhớ lại luật giao thông: việc này luật cho phép, bắt buộc hay cấm? Có việc nào còn phụ thuộc vào tuổi của người làm không?\nTự kiểm tra: Dừng xe khi đèn đỏ là chấp hành luật."
@@ -1717,10 +1717,10 @@
      "id": "t4-q29",
      "q": "Vì sao công dân cần thực hiện tốt cả quyền và nghĩa vụ của mình?",
      "options": [
-      "Để được khen thưởng",
-      "Để góp phần xây dựng đất nước, bảo vệ lợi ích của bản thân, người khác và xã hội",
-      "Để không ai được hưởng quyền nữa",
-      "Vì bố mẹ yêu cầu"
+      "Để được khen thưởng và được mọi người biết đến",
+      "Để góp phần xây dựng đất nước, bảo vệ lợi ích chung",
+      "Để người khác không được hưởng quyền như mình nữa",
+      "Để làm bố mẹ vui vì đó là điều bố mẹ yêu cầu"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Ý nghĩa của việc thực hiện tốt quyền và nghĩa vụ.\nDấu hiệu nhận biết: Câu hỏi \"vì sao\" – tìm lí do sâu xa, chính đáng.\nCách nghĩ: Nếu ai cũng chỉ đòi quyền mà không làm nghĩa vụ (không nộp thuế, không bảo vệ Tổ quốc), đất nước sẽ ra sao?\nTự kiểm tra: Được khen thưởng chỉ là điều có thể đến sau, chưa phải lí do chính."
@@ -1863,10 +1863,10 @@
      "id": "t5-q5",
      "q": "Việt Nam phê chuẩn Công ước của Liên hợp quốc về quyền trẻ em năm 1990 và là:",
      "options": [
-      "nước cuối cùng trên thế giới",
-      "nước thứ mười ở châu Á",
+      "nước cuối cùng ở châu Á và cuối cùng trên thế giới",
+      "nước thứ mười ở châu Á và thứ năm mươi trên thế giới",
       "nước đầu tiên ở châu Á và thứ hai trên thế giới",
-      "nước đầu tiên ở châu Âu"
+      "nước đầu tiên ở châu Âu và thứ ba trên thế giới"
      ],
      "answer": 2,
      "recall": true,
@@ -1936,10 +1936,10 @@
      "id": "t5-q11",
      "q": "Cô Hà đăng ảnh bạn học sinh bị điểm kém kèm lời chê bai lên mạng xã hội. Việc làm này vi phạm quyền nào của trẻ em?",
      "options": [
-      "Quyền được bảo vệ bí mật đời sống riêng tư, danh dự, nhân phẩm",
-      "Quyền được học tập",
-      "Quyền được vui chơi giải trí",
-      "Quyền được chăm sóc sức khoẻ"
+      "Quyền được bảo vệ đời sống riêng tư, danh dự",
+      "Quyền được học tập để phát triển tài năng",
+      "Quyền được vui chơi, giải trí sau giờ học",
+      "Quyền được chăm sóc sức khoẻ, khám chữa bệnh"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Quyền trẻ em bị xâm phạm khi bị đăng ảnh chê bai lên mạng.\nDấu hiệu nhận biết: Thông tin riêng của học sinh bị công khai, kèm lời làm bạn xấu hổ.\nCách nghĩ: Điểm số, hình ảnh của bạn là điều riêng tư hay công khai? Lời chê bai ảnh hưởng đến điều gì của bạn?\nTự kiểm tra: Bạn vẫn được đến lớp học bình thường – quyền học tập không bị ngăn cản."
@@ -1960,10 +1960,10 @@
      "id": "t5-q13",
      "q": "Quyền trẻ em có ý nghĩa như thế nào?",
      "options": [
-      "Giúp trẻ em không phải làm bất cứ việc gì",
-      "Giúp trẻ em được làm mọi điều mình thích",
-      "Chỉ có ý nghĩa với trẻ em ở thành phố",
-      "Là điều kiện cần thiết để trẻ em được phát triển đầy đủ về thể chất, trí tuệ, tinh thần, đạo đức"
+      "Giúp trẻ em không phải làm bất cứ việc gì ở nhà và ở trường",
+      "Giúp trẻ em được làm mọi điều mình thích mà không bị nhắc nhở",
+      "Giúp trẻ em ở thành phố sống tốt hơn trẻ em ở nông thôn",
+      "Là điều kiện cần thiết để trẻ em được phát triển đầy đủ"
      ],
      "answer": 3,
      "recall": true,
@@ -1998,10 +1998,10 @@
      "id": "t5-q16",
      "q": "Việc làm nào sau đây thể hiện quyền được tham gia của trẻ em?",
      "options": [
-      "Được tiêm vắc-xin phòng bệnh",
-      "Được đi học ở trường gần nhà",
-      "Được nêu ý kiến khi lớp bàn kế hoạch hoạt động",
-      "Được bảo vệ khỏi bị bắt cóc"
+      "Được tiêm vắc-xin phòng bệnh miễn phí",
+      "Được đi học ở ngôi trường gần nhà",
+      "Được nêu ý kiến khi lớp bàn kế hoạch",
+      "Được bảo vệ khỏi bị bắt cóc, mua bán"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm ví dụ về quyền được tham gia.\nDấu hiệu nhận biết: Quyền tham gia là trẻ em được lên tiếng, góp phần vào việc chung.\nCách nghĩ: Trong bốn việc, việc nào trẻ em là người chủ động đóng góp ý kiến, không chỉ là người được nhận?\nTự kiểm tra: Tiêm vắc-xin là được chăm sóc sức khoẻ – thuộc nhóm khác."
@@ -2011,7 +2011,7 @@
      "q": "Việc làm nào sau đây thể hiện quyền được sống còn của trẻ em?",
      "options": [
       "Được tham gia câu lạc bộ vẽ",
-      "Được tiêm phòng, khám chữa bệnh miễn phí cho trẻ dưới 6 tuổi",
+      "Được tiêm phòng, khám chữa bệnh",
       "Được bày tỏ ý kiến về đồng phục",
       "Được đi tham quan bảo tàng"
      ],
@@ -2034,10 +2034,10 @@
      "id": "t5-q19",
      "q": "Bạn Lan nói: \"Quyền trẻ em chỉ dành cho trẻ em nhà giàu\". Ý kiến này:",
      "options": [
-      "đúng, vì nhà giàu mới có điều kiện",
-      "đúng, vì nhà nghèo không cần quyền",
-      "sai, vì quyền trẻ em chỉ dành cho trẻ em nhà nghèo",
-      "sai, vì mọi trẻ em đều được hưởng quyền như nhau, không phân biệt giàu nghèo"
+      "đúng, vì trẻ em nhà giàu mới có điều kiện hưởng quyền",
+      "đúng, vì trẻ em nhà nghèo không cần đến các quyền đó",
+      "sai, vì quyền trẻ em được dành riêng cho trẻ em nhà nghèo",
+      "sai, vì mọi trẻ em đều được hưởng quyền như nhau"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nhận xét ý kiến của Lan.\nDấu hiệu nhận biết: Quyền trẻ em có phân biệt giàu nghèo, dân tộc, giới tính không?\nCách nghĩ: Một em bé nhà nghèo có cần được sống, được học, được bảo vệ như các bạn khác không?\nTự kiểm tra: Một em bé nhà nghèo vẫn cần được khai sinh, đi học – vậy có thể nói nhà nghèo không cần quyền không?"
@@ -2095,10 +2095,10 @@
      "id": "t5-q24",
      "q": "Vì sao trẻ em cần biết các quyền của mình?",
      "options": [
-      "Để đòi hỏi bố mẹ mua mọi thứ mình thích",
-      "Để không phải nghe lời người lớn",
-      "Để tự bảo vệ mình, biết lên tiếng khi bị xâm phạm và tôn trọng quyền của người khác",
-      "Để được nghỉ học"
+      "Để đòi hỏi bố mẹ mua cho mọi thứ mà mình thích",
+      "Để không phải nghe lời dạy bảo của người lớn nữa",
+      "Để tự bảo vệ mình và tôn trọng quyền của người khác",
+      "Để được nghỉ học vào những hôm mình thấy mệt"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lợi ích của việc trẻ em hiểu quyền của mình.\nDấu hiệu nhận biết: Câu hỏi \"vì sao\" – tìm lí do đúng đắn.\nCách nghĩ: Nếu không biết mình có quyền được bảo vệ, khi bị bắt nạt con có biết cần tìm ai giúp không?\nTự kiểm tra: Biết quyền không có nghĩa là được đòi hỏi bố mẹ mua mọi thứ."
@@ -2108,9 +2108,9 @@
      "q": "Một bạn học sinh dân tộc thiểu số được nhà trường tạo điều kiện mặc trang phục dân tộc trong ngày lễ. Điều này thể hiện quyền:",
      "options": [
       "được giữ gìn, phát huy bản sắc dân tộc",
-      "tự do kinh doanh",
-      "được sống chung với cha mẹ",
-      "về tài sản"
+      "được tự do kinh doanh trang phục",
+      "được sống chung với cha mẹ của mình",
+      "được có tài sản riêng và thừa kế tài sản"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Xác định quyền được thể hiện.\nDấu hiệu nhận biết: Trang phục dân tộc là một nét văn hoá riêng của mỗi dân tộc.\nCách nghĩ: Trang phục dân tộc thể hiện điều gì riêng của mỗi dân tộc? Quyền nào bảo vệ điều đó cho trẻ em?\nTự kiểm tra: Tình huống không nói đến việc sống cùng bố mẹ."
@@ -2131,10 +2131,10 @@
      "id": "t5-q27",
      "q": "Bố mẹ Hoà li hôn. Hoà sống với mẹ nhưng vẫn được gặp bố hằng tuần. Điều này thể hiện Hoà được bảo đảm quyền:",
      "options": [
-      "tự do tín ngưỡng",
-      "giữ gìn bản sắc dân tộc",
-      "được sống chung với cha mẹ, được duy trì quan hệ với cha mẹ",
-      "được tiếp cận thông tin"
+      "được tự do tín ngưỡng, tôn giáo",
+      "được giữ gìn, phát huy bản sắc dân tộc",
+      "được duy trì quan hệ với cả cha và mẹ",
+      "được tiếp cận thông tin phù hợp lứa tuổi"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Quyền của Hoà được bảo đảm trong tình huống.\nDấu hiệu nhận biết: Tình huống nói về quan hệ giữa Hoà với bố và mẹ.\nCách nghĩ: Dù bố mẹ không sống cùng nhau, pháp luật vẫn bảo đảm điều gì cho con với cả hai người?\nTự kiểm tra: Tình huống không liên quan đến tôn giáo."
@@ -2250,10 +2250,10 @@
      "id": "t6-q1",
      "q": "Việc thực hiện quyền trẻ em có ý nghĩa gì?",
      "options": [
-      "Giúp trẻ em không phải học tập, lao động",
-      "Giúp trẻ em được sống an toàn, hạnh phúc và phát triển toàn diện",
-      "Giúp trẻ em được làm mọi việc mình thích",
-      "Chỉ giúp gia đình tiết kiệm tiền"
+      "Giúp trẻ em không phải học tập, lao động ở lứa tuổi này",
+      "Giúp trẻ em được sống an toàn và phát triển toàn diện",
+      "Giúp trẻ em được làm mọi việc mình thích ở nhà và ở trường",
+      "Giúp gia đình tiết kiệm được nhiều tiền nuôi con"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lợi ích của việc thực hiện quyền trẻ em.\nDấu hiệu nhận biết: Quyền trẻ em gồm được sống còn, bảo vệ, phát triển, tham gia.\nCách nghĩ: Khi bốn nhóm quyền đó được bảo đảm, cuộc sống và sự lớn lên của trẻ em sẽ thế nào?\nTự kiểm tra: Học tập vừa là quyền vừa là nghĩa vụ – thực hiện quyền trẻ em không có nghĩa là được miễn học."
@@ -2262,10 +2262,10 @@
      "id": "t6-q2",
      "q": "Việc làm nào sau đây là trách nhiệm của cha mẹ trong việc thực hiện quyền trẻ em?",
      "options": [
-      "Bắt con nghỉ học ở nhà phụ bán hàng",
-      "Đọc trộm tin nhắn của con để kiểm soát",
-      "Đăng kí khai sinh cho con và chăm sóc sức khoẻ cho con",
-      "Chỉ cho con trai đi học, con gái ở nhà"
+      "Bắt con nghỉ học để ở nhà phụ bán hàng",
+      "Đọc trộm tin nhắn của con để kiểm soát con",
+      "Đăng kí khai sinh và chăm sóc sức khoẻ cho con",
+      "Cho con trai đi học, còn con gái thì ở nhà"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm việc làm đúng trách nhiệm của cha mẹ.\nDấu hiệu nhận biết: Trách nhiệm của gia đình là bảo đảm các quyền của con.\nCách nghĩ: Với mỗi việc, hỏi: \"Việc này giúp con được hưởng quyền hay làm con mất quyền?\"\nTự kiểm tra: Chỉ cho con trai đi học là phân biệt đối xử giữa các con."
@@ -2274,10 +2274,10 @@
      "id": "t6-q3",
      "q": "Trách nhiệm của nhà trường trong việc thực hiện quyền trẻ em là:",
      "options": [
-      "bảo đảm môi trường học tập an toàn, lành mạnh, không phân biệt đối xử với học sinh",
-      "chỉ quan tâm đến học sinh giỏi",
-      "cho phép học sinh lớn bắt nạt học sinh nhỏ",
-      "không cần tổ chức hoạt động vui chơi"
+      "bảo đảm môi trường học tập an toàn cho mọi học sinh",
+      "quan tâm đến học sinh giỏi hơn những học sinh khác",
+      "để học sinh lớp lớn được quyền bắt nạt học sinh nhỏ",
+      "lo việc dạy học, không tổ chức hoạt động vui chơi"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nhà trường cần làm gì để bảo đảm quyền trẻ em.\nDấu hiệu nhận biết: Nhà trường là nơi học sinh học tập, vui chơi hằng ngày.\nCách nghĩ: Một ngôi trường như thế nào thì mọi học sinh đều được học tập, được an toàn, được tôn trọng?\nTự kiểm tra: Chỉ quan tâm học sinh giỏi là bỏ rơi các bạn khác."
@@ -2286,10 +2286,10 @@
      "id": "t6-q4",
      "q": "Việc làm nào sau đây là trách nhiệm của Nhà nước và xã hội đối với trẻ em?",
      "options": [
-      "Cho phép trẻ em làm việc trong hầm mỏ",
-      "Xây dựng trường học, bệnh viện, khu vui chơi cho trẻ em",
-      "Bán thuốc lá cho trẻ em",
-      "Không cần quan tâm đến trẻ em mồ côi"
+      "Cho phép trẻ em vào làm việc trong hầm mỏ",
+      "Xây dựng trường học, khu vui chơi cho trẻ em",
+      "Cho phép cửa hàng bán thuốc lá cho trẻ em",
+      "Để trẻ em mồ côi tự lo cho cuộc sống của mình"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tìm việc làm đúng trách nhiệm của Nhà nước, xã hội.\nDấu hiệu nhận biết: Nhà nước và xã hội tạo điều kiện vật chất và chính sách cho trẻ em.\nCách nghĩ: Việc nào tạo ra nơi để trẻ em học tập, chữa bệnh, vui chơi?\nTự kiểm tra: Làm việc trong hầm mỏ là công việc nặng nhọc, nguy hiểm với trẻ em."
@@ -2298,10 +2298,10 @@
      "id": "t6-q5",
      "q": "Việc làm nào sau đây thể hiện bổn phận của trẻ em đối với gia đình?",
      "options": [
-      "Đòi bố mẹ mua điện thoại đắt tiền",
-      "Cãi lại ông bà khi bị nhắc nhở",
-      "Chỉ lo chơi, không làm việc nhà",
-      "Kính trọng, lễ phép với ông bà, cha mẹ, phụ giúp việc nhà vừa sức"
+      "Đòi bố mẹ mua điện thoại đắt tiền cho bằng bạn",
+      "Cãi lại ông bà khi bị ông bà nhắc nhở",
+      "Lo vui chơi, để bố mẹ làm hết việc nhà",
+      "Kính trọng ông bà, cha mẹ, phụ giúp việc nhà"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm việc làm đúng bổn phận với gia đình.\nDấu hiệu nhận biết: Bổn phận là những việc trẻ em cần làm tương ứng với quyền được hưởng.\nCách nghĩ: Được gia đình yêu thương, chăm sóc, con cần đối xử với ông bà, cha mẹ thế nào?\nTự kiểm tra: Cãi lại ông bà là thiếu lễ phép."
@@ -2310,10 +2310,10 @@
      "id": "t6-q6",
      "q": "Việc làm nào sau đây thể hiện bổn phận của trẻ em đối với nhà trường?",
      "options": [
-      "Tôn trọng thầy cô, đoàn kết giúp đỡ bạn bè, thực hiện nội quy",
-      "Trốn học đi chơi điện tử",
-      "Viết bậy lên tường lớp học",
-      "Bắt nạt các bạn lớp dưới"
+      "Tôn trọng thầy cô, thực hiện nội quy",
+      "Trốn học để đi chơi điện tử với bạn",
+      "Viết, vẽ bậy lên tường của lớp học",
+      "Bắt nạt, trêu chọc các bạn lớp dưới"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tìm việc làm đúng bổn phận với nhà trường.\nDấu hiệu nhận biết: Nhà trường gồm thầy cô, bạn bè và nội quy chung.\nCách nghĩ: Một học sinh tốt đối xử với thầy cô, bạn bè và nội quy như thế nào?\nTự kiểm tra: Viết bậy lên tường là làm hỏng tài sản của trường."
@@ -2323,8 +2323,8 @@
      "q": "Việc làm nào sau đây thể hiện bổn phận của trẻ em đối với bản thân?",
      "options": [
       "Hút thử thuốc lá điện tử cho biết",
-      "Thức khuya chơi game mỗi đêm",
-      "Rèn luyện thân thể, giữ gìn vệ sinh, không dùng chất gây nghiện",
+      "Thức khuya để chơi game mỗi đêm",
+      "Rèn luyện thân thể, giữ gìn vệ sinh",
       "Uống bia cùng người lớn trong đám cưới"
      ],
      "answer": 2,
@@ -2334,10 +2334,10 @@
      "id": "t6-q8",
      "q": "Theo Luật Trẻ em, bổn phận của trẻ em được quy định đối với những đối tượng nào?",
      "options": [
-      "Chỉ đối với gia đình",
-      "Chỉ đối với nhà trường và bạn bè",
-      "Đối với thầy cô và bố mẹ",
-      "Đối với gia đình; nhà trường; cộng đồng, xã hội; quê hương, đất nước và bản thân"
+      "Gia đình và họ hàng; ngoài gia đình ra thì trẻ em chưa có bổn phận gì",
+      "Nhà trường, thầy cô, bạn bè; còn ở nhà thì trẻ em không có bổn phận",
+      "Thầy cô và bố mẹ; còn với xã hội và bản thân thì không có quy định",
+      "Gia đình; nhà trường; cộng đồng, xã hội; quê hương, đất nước; bản thân"
      ],
      "answer": 3,
      "recall": true,
@@ -2347,10 +2347,10 @@
      "id": "t6-q9",
      "q": "Việc làm nào sau đây thể hiện bổn phận của trẻ em đối với quê hương, đất nước?",
      "options": [
-      "Chê bai phong tục của quê mình",
-      "Tham gia giữ gìn di tích lịch sử, tìm hiểu truyền thống quê hương",
-      "Vứt rác bừa bãi ở khu di tích",
-      "Thờ ơ khi nghe nói về lịch sử dân tộc"
+      "Chê bai những phong tục lâu đời của quê mình là lạc hậu",
+      "Giữ gìn di tích lịch sử, tìm hiểu truyền thống quê mình",
+      "Vứt vỏ bánh kẹo bừa bãi khi đi tham quan khu di tích",
+      "Thờ ơ, không chú ý khi nghe nói về lịch sử dân tộc"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Việc làm thể hiện yêu quê hương, đất nước.\nDấu hiệu nhận biết: Bổn phận với quê hương là yêu, giữ gìn và xây dựng quê hương, đất nước.\nCách nghĩ: Việc nào giúp giữ gìn và làm đẹp thêm quê hương, đất nước?\nTự kiểm tra: Vứt rác ở khu di tích làm hại di tích."
@@ -2361,7 +2361,7 @@
      "options": [
       "Đá bóng dưới lòng đường",
       "Trêu chọc người khuyết tật",
-      "Giúp đỡ người già qua đường, chấp hành an toàn giao thông",
+      "Giúp đỡ người già qua đường",
       "Ngắt hoa ở công viên"
      ],
      "answer": 2,
@@ -2371,10 +2371,10 @@
      "id": "t6-q11",
      "q": "Bạn Hùng thấy bạn cùng lớp thường xuyên đến lớp với những vết bầm tím và kể rằng bị bố đánh. Hùng nên làm gì?",
      "options": [
-      "Kể với thầy cô chủ nhiệm để thầy cô tìm cách giúp bạn",
-      "Trêu bạn trước cả lớp",
-      "Im lặng vì đó là chuyện nhà bạn",
-      "Đến nhà bạn mắng bố bạn"
+      "Kể với cô chủ nhiệm để cô tìm cách giúp bạn",
+      "Trêu bạn trước cả lớp cho bạn quên chuyện buồn",
+      "Im lặng vì đó là chuyện riêng của gia đình bạn",
+      "Một mình đến nhà bạn và mắng bố bạn một trận"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách giúp bạn khi quyền của bạn bị xâm phạm.\nDấu hiệu nhận biết: Bạn đang bị bạo lực – quyền được bảo vệ bị vi phạm.\nCách nghĩ: Hùng còn nhỏ, có tự giải quyết được không? Ai là người có trách nhiệm và có thể giúp bạn an toàn?\nTự kiểm tra: Trêu bạn làm bạn thêm tổn thương."
@@ -2383,9 +2383,9 @@
      "id": "t6-q12",
      "q": "Bố mẹ bạn Lan thường lắng nghe ý kiến của Lan khi chọn trường, chọn câu lạc bộ cho Lan. Việc làm đó thể hiện:",
      "options": [
-      "bố mẹ chiều chuộng Lan quá mức",
-      "bố mẹ không quan tâm đến Lan",
-      "gia đình tôn trọng quyền được tham gia, bày tỏ ý kiến của trẻ em",
+      "bố mẹ chiều chuộng Lan quá mức nên Lan dễ hư",
+      "bố mẹ không quan tâm đến việc học của Lan",
+      "gia đình tôn trọng quyền được tham gia của Lan",
       "Lan được quyền quyết định mọi việc trong nhà"
      ],
      "answer": 2,
@@ -2395,10 +2395,10 @@
      "id": "t6-q13",
      "q": "Câu nào sau đây đúng?",
      "options": [
-      "Việc thực hiện quyền trẻ em chỉ là trách nhiệm của bố mẹ",
-      "Trẻ em chỉ có quyền, không có bổn phận",
-      "Thực hiện quyền trẻ em là trách nhiệm của gia đình, nhà trường, Nhà nước và toàn xã hội",
-      "Chỉ cần nhà trường lo cho trẻ em là đủ"
+      "Bố mẹ là những người duy nhất có trách nhiệm thực hiện quyền trẻ em",
+      "Trẻ em được hưởng các quyền và không có bổn phận gì với gia đình, xã hội",
+      "Gia đình, nhà trường và xã hội cùng có trách nhiệm thực hiện quyền trẻ em",
+      "Nhà trường lo cho trẻ em là đủ, gia đình và xã hội không cần tham gia"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tìm nhận định đúng về việc thực hiện quyền trẻ em.\nDấu hiệu nhận biết: Đề hỏi về trách nhiệm và bổn phận liên quan đến quyền trẻ em.\nCách nghĩ: Trẻ em sống ở gia đình, học ở trường, vui chơi ở khu dân cư – vậy những ai cần chung tay bảo đảm quyền trẻ em?\nTự kiểm tra: Trẻ em cũng có bổn phận đối với gia đình, nhà trường, xã hội."
@@ -2407,10 +2407,10 @@
      "id": "t6-q14",
      "q": "Bạn Toàn thường xuyên bắt nạt, quay clip chế giễu các bạn yếu hơn rồi đăng lên mạng. Hành vi của Toàn:",
      "options": [
-      "là trò đùa vô hại",
-      "xâm phạm quyền được bảo vệ, danh dự và bí mật riêng tư của bạn khác",
-      "là quyền tự do của Toàn",
-      "giúp lớp học vui vẻ hơn"
+      "là trò đùa vô hại giữa bạn bè cùng lớp với nhau",
+      "xâm phạm danh dự và sự riêng tư của bạn khác",
+      "là quyền tự do của Toàn, không ai được ngăn cản",
+      "giúp lớp học vui vẻ và các bạn gần gũi nhau hơn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nhận xét hành vi của Toàn.\nDấu hiệu nhận biết: Bắt nạt, quay clip chế giễu, đăng lên mạng.\nCách nghĩ: Bạn bị quay clip sẽ cảm thấy thế nào? Trẻ em cần tôn trọng quyền của bạn bè ra sao?\nTự kiểm tra: Quyền của mình không bao giờ cho phép làm tổn thương người khác."
@@ -2432,10 +2432,10 @@
      "id": "t6-q16",
      "q": "Xã tổ chức Tết Trung thu, tặng quà cho thiếu nhi và xây sân chơi cho trẻ em. Việc làm đó thể hiện:",
      "options": [
-      "trách nhiệm của xã hội trong việc thực hiện quyền được vui chơi, giải trí của trẻ em",
-      "bổn phận của trẻ em đối với cộng đồng",
-      "trách nhiệm của trẻ em đối với bản thân",
-      "trách nhiệm của nhà trường"
+      "trách nhiệm của xã hội với quyền được vui chơi của trẻ em",
+      "bổn phận của trẻ em đối với cộng đồng nơi mình sinh sống",
+      "trách nhiệm của trẻ em đối với sức khoẻ của bản thân mình",
+      "trách nhiệm của nhà trường với việc học tập của học sinh"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ai đang thực hiện trách nhiệm, cho quyền nào?\nDấu hiệu nhận biết: Để ý xem ai là người đứng ra tổ chức và ai là người được hưởng.\nCách nghĩ: Chính quyền xã thuộc nhóm nào: gia đình, nhà trường hay Nhà nước – xã hội? Sân chơi, Trung thu giúp trẻ em được hưởng quyền gì?\nTự kiểm tra: Trẻ em ở đây là người được hưởng, không phải người thực hiện."
@@ -2456,10 +2456,10 @@
      "id": "t6-q18",
      "q": "Một số bạn rủ Quân hút thuốc lá \"cho ra dáng người lớn\". Quân nên:",
      "options": [
-      "hút thử một lần cho biết",
-      "hút để không bị các bạn chê",
-      "từ chối dứt khoát và khuyên các bạn không nên hút",
-      "mua thuốc lá về cho bố"
+      "hút thử một lần cho biết rồi sau đó không hút nữa",
+      "hút cùng các bạn để không bị chê là trẻ con",
+      "từ chối dứt khoát và khuyên các bạn không hút",
+      "không hút nhưng đi mua thuốc lá giúp các bạn"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách ứng xử khi bị rủ hút thuốc lá.\nDấu hiệu nhận biết: Thuốc lá là chất có hại; trẻ em có bổn phận không sử dụng thuốc lá.\nCách nghĩ: \"Thử một lần\" có thể dẫn đến điều gì? Bạn bè chê có quan trọng bằng sức khoẻ của con không?\nTự kiểm tra: Mua thuốc lá cũng là tiếp tay cho việc hút thuốc."
@@ -2468,10 +2468,10 @@
      "id": "t6-q19",
      "q": "Cô giáo chủ nhiệm xếp chỗ ngồi cho bạn khiếm thị ở bàn đầu và nhờ các bạn giúp đỡ bạn. Việc làm đó thể hiện:",
      "options": [
-      "nhà trường phân biệt đối xử với học sinh",
-      "trách nhiệm của gia đình",
-      "bổn phận của trẻ em với bản thân",
-      "nhà trường quan tâm, tạo điều kiện để trẻ em khuyết tật được học tập"
+      "nhà trường phân biệt đối xử giữa các học sinh trong lớp",
+      "gia đình thực hiện trách nhiệm chăm sóc con cái của mình",
+      "trẻ em thực hiện bổn phận của mình đối với bản thân",
+      "nhà trường tạo điều kiện cho trẻ em khuyết tật học tập"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý nghĩa việc làm của cô giáo.\nDấu hiệu nhận biết: Để ý xem ai là người làm việc này và bạn khiếm thị được giúp điều gì.\nCách nghĩ: Việc cô giáo làm giúp bạn khiếm thị được hưởng quyền gì? Đó là giúp đỡ hay phân biệt đối xử?\nTự kiểm tra: Gia đình không phải người làm việc này."
@@ -2492,10 +2492,10 @@
      "id": "t6-q21",
      "q": "Nhà nước ban hành Luật Trẻ em và chính sách khám chữa bệnh miễn phí cho trẻ em dưới 6 tuổi. Điều này thể hiện:",
      "options": [
-      "trách nhiệm của Nhà nước trong việc bảo đảm quyền trẻ em",
+      "trách nhiệm của Nhà nước với quyền trẻ em",
       "bổn phận của trẻ em đối với Nhà nước",
-      "trách nhiệm của gia đình",
-      "trách nhiệm của nhà trường"
+      "trách nhiệm của gia đình đối với con cái",
+      "trách nhiệm của nhà trường với học sinh"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ai đang thực hiện trách nhiệm trong tình huống?\nDấu hiệu nhận biết: Luật và chính sách được áp dụng cho trẻ em trên cả nước.\nCách nghĩ: Ai có quyền ban hành luật, chính sách áp dụng cho cả nước? Việc đó nhằm bảo đảm điều gì cho trẻ em?\nTự kiểm tra: Trẻ em là người được hưởng chính sách, không phải người làm ra chính sách."
@@ -2516,10 +2516,10 @@
      "id": "t6-q23",
      "q": "Vì sao trẻ em vừa được hưởng quyền vừa phải thực hiện bổn phận?",
      "options": [
-      "Vì người lớn muốn trẻ em phải làm việc thay mình",
-      "Vì bổn phận là hình phạt dành cho trẻ em",
-      "Vì quyền đi đôi với bổn phận, giúp trẻ em trưởng thành và biết sống có trách nhiệm",
-      "Vì trẻ em không được hưởng quyền nếu nhà nghèo"
+      "Vì người lớn muốn trẻ em phải làm hết việc thay cho mình",
+      "Vì bổn phận là hình phạt dành cho trẻ em khi mắc lỗi",
+      "Vì quyền đi đôi với bổn phận, giúp trẻ sống có trách nhiệm",
+      "Vì trẻ em nhà nghèo phải làm bổn phận mới được hưởng quyền"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do quyền và bổn phận đi cùng nhau.\nDấu hiệu nhận biết: Câu hỏi \"vì sao\" – tìm lí do đúng đắn.\nCách nghĩ: Nhớ lại bài trước: quyền công dân có tách rời nghĩa vụ không? Thực hiện bổn phận giúp con trở thành người thế nào?\nTự kiểm tra: Mọi trẻ em đều có quyền, không phân biệt giàu nghèo."
@@ -2528,9 +2528,9 @@
      "id": "t6-q24",
      "q": "Người hàng xóm thuê bạn Tí 10 tuổi đi bốc vác hàng nặng ở chợ. Việc làm này:",
      "options": [
-      "đúng, vì giúp Tí có tiền tiêu vặt",
+      "đúng, vì giúp Tí có tiền để tiêu vặt",
       "đúng, vì giúp Tí rèn luyện sức khoẻ",
-      "vi phạm quyền được bảo vệ khỏi bóc lột sức lao động của trẻ em",
+      "vi phạm quyền được bảo vệ của trẻ em",
       "không vi phạm gì, nếu bố mẹ Tí đồng ý"
      ],
      "answer": 2,
@@ -2540,10 +2540,10 @@
      "id": "t6-q25",
      "q": "Việc làm nào sau đây thể hiện trẻ em tôn trọng quyền của bạn bè?",
      "options": [
-      "Lục cặp của bạn khi bạn vắng mặt",
-      "Không tự ý đọc nhật kí của bạn, không chia sẻ ảnh riêng của bạn khi chưa được cho phép",
-      "Đặt biệt danh xấu cho bạn",
-      "Không cho bạn mới chơi cùng nhóm"
+      "Lục cặp sách của bạn khi bạn không có ở lớp",
+      "Hỏi ý kiến bạn trước khi chia sẻ ảnh của bạn",
+      "Đặt biệt danh xấu cho bạn để cả lớp cùng gọi",
+      "Không cho bạn mới chuyển đến chơi cùng nhóm"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Tìm việc làm tôn trọng quyền của bạn bè.\nDấu hiệu nhận biết: Bạn bè cũng là trẻ em, cũng có đầy đủ các quyền như con.\nCách nghĩ: Nếu là con, con có muốn người khác làm điều đó với mình không?\nTự kiểm tra: Đặt biệt danh xấu làm bạn xấu hổ, tổn thương."
@@ -2553,9 +2553,9 @@
      "q": "Gia đình bạn Hải chỉ cho Hải (con trai) đi học thêm, còn chị gái phải nghỉ học ở nhà làm việc. Việc làm này:",
      "options": [
       "đúng, vì con trai cần học hơn con gái",
-      "vi phạm quyền học tập và quyền không bị phân biệt đối xử của chị gái Hải",
-      "đúng, vì con gái nên ở nhà",
-      "không ảnh hưởng gì đến ai"
+      "vi phạm quyền học tập của chị gái Hải",
+      "đúng, vì con gái nên ở nhà làm việc nhà",
+      "là việc riêng, không ảnh hưởng gì đến ai"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nhận xét việc đối xử khác nhau giữa con trai và con gái.\nDấu hiệu nhận biết: Hai người con được đối xử khác nhau chỉ vì là trai hay gái.\nCách nghĩ: Quyền trẻ em có phân biệt giới tính không? Chị gái Hải bị mất quyền gì?\nTự kiểm tra: Chị gái phải nghỉ học – đó chắc chắn là có ảnh hưởng."
@@ -2564,10 +2564,10 @@
      "id": "t6-q27",
      "q": "Trong buổi sinh hoạt lớp, học sinh được góp ý kiến về nội quy lớp học. Điều này thể hiện:",
      "options": [
-      "nhà trường tạo điều kiện cho trẻ em thực hiện quyền được tham gia",
+      "trẻ em được thực hiện quyền tham gia ở trường",
       "nhà trường bắt học sinh làm việc thay thầy cô",
-      "học sinh không cần chấp hành nội quy",
-      "trách nhiệm của gia đình"
+      "học sinh không cần chấp hành nội quy của lớp",
+      "gia đình làm tròn trách nhiệm đối với con cái"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ý nghĩa của việc học sinh được góp ý về nội quy.\nDấu hiệu nhận biết: Học sinh được nói lên ý kiến về việc liên quan đến chính mình.\nCách nghĩ: Nhóm quyền nào của trẻ em gắn với việc được bày tỏ ý kiến? Ai đang tạo điều kiện?\nTự kiểm tra: Góp ý về nội quy không có nghĩa là không cần chấp hành."
@@ -2588,10 +2588,10 @@
      "id": "t6-q29",
      "q": "Mẹ bạn Vân tự ý đăng ảnh Vân đang khóc, kèm lời chê bai lên mạng xã hội để \"dạy con\". Vân nên làm gì?",
      "options": [
-      "Bỏ nhà đi để phản đối",
-      "Bình tĩnh, lễ phép nói với mẹ cảm xúc của mình và đề nghị mẹ gỡ ảnh",
-      "Đăng ảnh xấu của mẹ để trả đũa",
-      "Im lặng chịu đựng mãi"
+      "Bỏ nhà đi vài hôm để phản đối, cho mẹ biết là mẹ đã sai",
+      "Lễ phép nói với mẹ cảm xúc của mình và đề nghị mẹ gỡ ảnh",
+      "Đăng ảnh xấu của mẹ lên mạng xã hội để trả đũa cho công bằng",
+      "Im lặng chịu đựng mãi vì mẹ là người lớn nên có quyền làm vậy"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách ứng xử khi quyền riêng tư bị người thân vô tình xâm phạm.\nDấu hiệu nhận biết: Người làm sai là mẹ – người yêu thương Vân nhưng chưa hiểu đúng.\nCách nghĩ: Làm sao vừa bảo vệ được quyền của mình, vừa giữ được sự lễ phép, kính trọng với mẹ?\nTự kiểm tra: Bỏ nhà đi đặt Vân vào nguy hiểm."
@@ -2600,10 +2600,10 @@
      "id": "t6-q30",
      "q": "Là học sinh lớp 6, con có thể làm gì để góp phần thực hiện quyền trẻ em?",
      "options": [
-      "Không cần làm gì vì đó là việc của người lớn",
-      "Chỉ cần đòi hỏi quyền của mình",
-      "Bắt các bạn phải làm theo ý mình",
-      "Tìm hiểu quyền trẻ em, tôn trọng quyền của bạn bè và lên tiếng khi thấy quyền trẻ em bị xâm phạm"
+      "Không cần làm gì vì việc đó là trách nhiệm của riêng người lớn",
+      "Đòi hỏi mọi quyền cho mình, còn quyền của bạn thì không cần để ý",
+      "Bắt các bạn trong lớp phải làm theo ý mình để ai cũng như nhau",
+      "Tôn trọng quyền của bạn bè và lên tiếng khi quyền bị xâm phạm"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc học sinh có thể làm để góp phần thực hiện quyền trẻ em.\nDấu hiệu nhận biết: Thực hiện quyền trẻ em là việc của mọi người, kể cả trẻ em.\nCách nghĩ: Con có thể làm gì với chính mình, với bạn bè, và khi thấy bạn bị đối xử không đúng?\nTự kiểm tra: Bắt bạn làm theo ý mình là không tôn trọng quyền của bạn."

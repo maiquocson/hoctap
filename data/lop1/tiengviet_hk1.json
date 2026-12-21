@@ -709,10 +709,10 @@
      "id": "t2-q18",
      "q": "Truyện \"Đàn kiến con ngoan ngoãn\" khuyên con điều gì?",
      "options": [
-      "đi ngủ sớm",
-      "không chơi đùa",
-      "ăn thật nhiều",
-      "quan tâm, giúp đỡ người khác"
+      "đi ngủ sớm mỗi tối",
+      "không chơi với ai",
+      "ăn thật nhiều cơm",
+      "giúp đỡ người khác"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Bài học của câu chuyện Bài 10.\nDấu hiệu nhận biết: \"ngoan ngoãn\" – đàn kiến con đã làm việc tốt.\nCách nghĩ: đàn kiến con ngoan vì đã làm gì cho người khác?\nTự kiểm tra: bài học phải là một việc tốt với người khác."
@@ -1129,10 +1129,10 @@
      "id": "t3-q17",
      "q": "Truyện \"Con quạ thông minh\" khen quạ điều gì?",
      "options": [
-      "biết nghĩ cách giải quyết khó khăn",
-      "hót rất hay",
-      "bay rất nhanh",
-      "có bộ lông đẹp"
+      "biết nghĩ ra cách hay",
+      "có giọng hót rất hay",
+      "bay nhanh hơn các bạn",
+      "có bộ lông đen đẹp"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Vì sao quạ được gọi là thông minh?\nDấu hiệu nhận biết: \"thông minh\" là biết suy nghĩ, tìm ra cách làm.\nCách nghĩ: khi gặp khó, quạ có bỏ cuộc không hay tự nghĩ ra cách?\nTự kiểm tra: hót hay, bay nhanh không phải là thông minh."
@@ -1225,10 +1225,10 @@
      "id": "t3-q25",
      "q": "\"che ô\" là làm gì?",
      "options": [
-      "cất ô vào tủ",
-      "mua cái ô mới",
-      "giương ô lên để che nắng, che mưa",
-      "vẽ cái ô"
+      "gấp ô lại, cất vào tủ",
+      "mua một cái ô mới",
+      "giương ô che nắng, mưa",
+      "vẽ cái ô lên giấy"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Hiểu nghĩa từ che ô (Bài 15).\nDấu hiệu nhận biết: \"che\" là che chắn, \"ô\" là cái dù.\nCách nghĩ: trời mưa, con dùng cái ô để làm gì?\nTự kiểm tra: cất ô hay mua ô không phải là che."
@@ -1273,9 +1273,9 @@
      "id": "t3-q29",
      "q": "Bài 11–14 học những chữ nào?",
      "options": [
-      "a, b, c, e, ê",
-      "o, ô, ơ, d, đ",
-      "m, n, g, gi",
+      "a, b, c, e, ê, o, ô, ơ",
+      "o, ô, ơ, d, đ, m, n, g, gi",
+      "m, n, g, gi, gh, nh, ng",
       "i, k, h, l, u, ư, ch, kh"
      ],
      "answer": 3,
@@ -1298,10 +1298,10 @@
      "id": "t3-q31",
      "q": "\"chú hề\" là ai?",
      "options": [
-      "người bán cá",
-      "người làm trò vui ở rạp xiếc",
-      "người lái đò",
-      "người dạy học"
+      "người bán cá ở chợ",
+      "người làm trò vui",
+      "người lái đò qua sông",
+      "người dạy học ở lớp"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Hiểu nghĩa từ chú hề (Bài 15).\nDấu hiệu nhận biết: chú hề thường có mũi đỏ, áo nhiều màu.\nCách nghĩ: ở rạp xiếc, ai làm cho mọi người cười?\nTự kiểm tra: người bán cá ở chợ, không phải chú hề."
@@ -1606,10 +1606,10 @@
      "id": "t4-q20",
      "q": "Truyện \"Cô chủ không biết quý tình bạn\" khuyên con điều gì?",
      "options": [
-      "phải có thật nhiều đồ chơi",
-      "yêu quý, trân trọng những gì mình đang có",
-      "nên đổi bạn thường xuyên",
-      "không cần chơi với ai"
+      "có thật nhiều đồ chơi đẹp",
+      "quý những gì mình đang có",
+      "đổi bạn mới mỗi ngày",
+      "chơi một mình cho vui"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Bài học của câu chuyện Bài 20.\nDấu hiệu nhận biết: cô chủ \"không biết quý\" – đó là điều không tốt.\nCách nghĩ: nếu không biết quý những người bạn đang có thì cuối cùng sẽ ra sao?\nTự kiểm tra: bài học phải ngược với việc làm chưa tốt của cô chủ."
@@ -1642,9 +1642,9 @@
      "id": "t4-q23",
      "q": "\"bỡ ngỡ\" là cảm giác thế nào?",
      "options": [
-      "rất vui",
-      "rất buồn",
-      "rất đói",
+      "vui vẻ, thích thú",
+      "buồn bã, muốn khóc",
+      "đói bụng, thèm ăn",
       "lạ lẫm, chưa quen"
      ],
      "answer": 3,
@@ -1690,10 +1690,10 @@
      "id": "t4-q27",
      "q": "\"giá đỗ\" là gì?",
      "options": [
-      "mầm của hạt đỗ, dùng làm rau",
+      "mầm của hạt đỗ",
       "giá tiền của hạt đỗ",
       "cái giá để sách",
-      "hạt đỗ đỏ"
+      "hạt đỗ màu đỏ"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hiểu nghĩa từ giá đỗ (Bài 17, Bài 20).\nDấu hiệu nhận biết: đây là một món rau trắng, có rễ nhỏ.\nCách nghĩ: hạt đỗ ngâm nước thì nảy ra cái gì?\nTự kiểm tra: đây là món ăn, không phải đồ vật."
@@ -1726,10 +1726,10 @@
      "id": "t4-q30",
      "q": "\"nhà ga\" là nơi nào?",
      "options": [
-      "nhà của bà",
-      "chợ bán gà",
-      "nơi tàu hỏa dừng đón khách",
-      "trường học"
+      "nhà của bà ở quê",
+      "chợ bán gà, bán vịt",
+      "nơi tàu hỏa đón khách",
+      "nơi các bạn đến học"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Hiểu nghĩa từ nhà ga (Bài 20).\nDấu hiệu nhận biết: \"ga\" khác \"gà\": ga không có dấu.\nCách nghĩ: mọi người đến đâu để lên tàu hỏa?\nTự kiểm tra: chợ bán gà có tiếng gà (dấu huyền), không phải ga."
@@ -2167,10 +2167,10 @@
      "id": "t5-q31",
      "q": "\"lưa thưa\" nghĩa là gì?",
      "options": [
-      "rất đông",
+      "đông đúc, chật chội",
       "thưa thớt, không dày",
-      "rất to",
-      "màu xanh"
+      "to lớn, cao vút",
+      "xanh tươi, rậm rạp"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Hiểu nghĩa từ lưa thưa (Bài 25).\nDấu hiệu nhận biết: \"cây cối lưa thưa\" – cây mọc cách xa nhau.\nCách nghĩ: nếu chỉ có vài cây đứng cách xa nhau thì trông thế nào?\nTự kiểm tra: nghĩa phải trái với \"dày, đông\"."
@@ -2979,10 +2979,10 @@
      "id": "t7-q23",
      "q": "\"chịu khó\" nghĩa là gì?",
      "options": [
-      "lười biếng",
-      "ngại khó",
-      "rất vui",
-      "chăm chỉ, không ngại vất vả"
+      "lười biếng, hay ngủ",
+      "gặp việc khó là bỏ",
+      "vui vẻ, hay cười",
+      "không ngại vất vả"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Hiểu nghĩa từ chịu khó (Bài 45).\nDấu hiệu nhận biết: \"chịu\" làm cả việc \"khó\".\nCách nghĩ: bạn nào gặp bài khó vẫn cố gắng làm thì gọi là bạn thế nào?\nTự kiểm tra: nghĩa phải trái với \"lười biếng\"."
@@ -3027,10 +3027,10 @@
      "id": "t7-q27",
      "q": "\"mưu trí\" nghĩa là gì?",
      "options": [
-      "thông minh, có nhiều cách hay",
-      "rất khỏe",
-      "chạy rất nhanh",
-      "hay ngủ"
+      "thông minh, nhiều cách hay",
+      "khỏe mạnh, nâng được vật nặng",
+      "nhanh nhẹn, chạy không mệt",
+      "lười biếng, hay ngủ ngày"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Hiểu nghĩa từ mưu trí (Bài 45).\nDấu hiệu nhận biết: người mưu trí giỏi nghĩ ra cách giải quyết khó khăn.\nCách nghĩ: con nhớ con quạ thông minh (Bài 15) – quạ là con vật thế nào?\nTự kiểm tra: khỏe hay nhanh là nói về sức lực, không phải trí óc."
@@ -3278,9 +3278,9 @@
      "q": "Truyện \"Mật ong của gấu con\" nhắc con điều gì?",
      "options": [
       "ăn thật nhiều mật ong",
-      "không chơi với ai",
-      "ngủ thật lâu",
-      "đoàn kết, quan tâm, chia sẻ cùng bạn"
+      "giữ hết mật ong cho mình",
+      "đi ngủ sớm, dậy thật muộn",
+      "quan tâm, chia sẻ cùng bạn"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Bài học của truyện Bài 55.\nDấu hiệu nhận biết: có đồ ngon, gấu con nên làm gì với các bạn?\nCách nghĩ: một người bạn tốt sẽ giữ hết cho mình hay biết san sẻ?\nTự kiểm tra: lời khuyên phải nói về cách đối xử với bạn."
@@ -3445,10 +3445,10 @@
      "id": "t8-q26",
      "q": "\"tấp nập\" là thế nào?",
      "options": [
-      "vắng vẻ",
-      "đông vui, nhiều người qua lại",
-      "yên lặng",
-      "tối om"
+      "vắng vẻ, ít người",
+      "đông vui, nhiều người",
+      "yên lặng, không tiếng động",
+      "tối om, không có đèn"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Hiểu nghĩa từ tấp nập (Bài 53).\nDấu hiệu nhận biết: \"Khắp phố tấp nập\" – buổi sáng mọi người đi làm, đi học.\nCách nghĩ: phố buổi sáng có nhiều xe, nhiều người hay ít?\nTự kiểm tra: nghĩa trái với \"vắng vẻ\"."
@@ -4067,10 +4067,10 @@
      "id": "t10-q8",
      "q": "Vần oa và vần ao khác nhau ở đâu?",
      "options": [
-      "dấu thanh",
-      "số chữ cái",
+      "vần ao có thêm chữ i",
+      "số chữ cái trong vần",
       "thứ tự hai chữ o và a",
-      "chữ o có mũ"
+      "một vần có chữ o đội mũ"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? So sánh vần oa và ao.\nDấu hiệu nhận biết: cả hai vần đều có chữ o và chữ a.\nCách nghĩ: con xem trong mỗi vần, chữ nào đứng trước?\nTự kiểm tra: cả hai đều có 2 chữ cái, không có mũ."

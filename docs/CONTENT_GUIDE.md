@@ -41,6 +41,7 @@
    - Đúng **4 đáp án**, không trùng nhau. `answer` là vị trí đáp án đúng (0–3). **Rải đều vị trí đáp án đúng** (không để toàn 0).
    - App **xáo trộn thứ tự đáp án** khi hiển thị, nên **cấm** đáp án kiểu "Cả A và B", "Tất cả các đáp án trên", "Đáp án trên".
    - Đáp án sai phải **hợp lý** (lỗi sai thường gặp của học sinh), không vô lý.
+   - **Độ dài cân nhau**: đáp án đúng không được dài hơn hẳn (cũng không ngắn hẳn) so với các lựa chọn sai, nếu không bé sẽ đoán được. Đưa phần giải thích vào lý thuyết hoặc gợi ý, đừng nhét vào đáp án. `node tools/validate.mjs` báo `DỄ ĐOÁN` khi đáp án đúng lệch quá nhiều.
    - Mức độ: khoảng 40% nhận biết, 40% thông hiểu, 20% vận dụng.
    - Câu hỏi **phủ hết** các ý kiến thức trọng tâm của bài, không lặp lại nội dung.
    - Kiểm tra lại **đáp án đúng 100%** (tự tính lại phép toán, kiểm tra ngữ pháp).

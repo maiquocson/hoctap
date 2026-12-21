@@ -151,10 +151,10 @@
      "id": "t1-q8",
      "q": "Bài “Đôi tai xấu xí”: vì sao thỏ buồn?",
      "options": [
-      "Vì thỏ bị lạc đường",
-      "Vì bị bạn bè chê đôi tai dài và to",
-      "Vì thỏ làm mất đồ chơi",
-      "Vì thỏ bị ốm"
+      "Vì bị lạc đường về nhà",
+      "Vì bị bạn chê đôi tai",
+      "Vì làm mất đồ chơi đẹp",
+      "Vì bị ốm phải nằm nhà"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lí do thỏ buồn ở đầu câu chuyện.\nCách nghĩ: tên bài là “Đôi tai xấu xí”. Các bạn đã nói gì về đôi tai của thỏ?\nTự kiểm tra: lí do phải xảy ra ở đầu truyện, trước chuyến đi chơi xa."
@@ -187,10 +187,10 @@
      "id": "t1-q11",
      "q": "Nhờ đâu cả nhóm tìm được đường về nhà?",
      "options": [
-      "Nhờ đôi tai rất thính của thỏ",
-      "Nhờ đôi mắt của cú",
-      "Nhờ cái đuôi của sóc",
-      "Nhờ tấm bản đồ"
+      "Nhờ đôi tai thính của thỏ",
+      "Nhờ đôi mắt sáng của cú",
+      "Nhờ cái đuôi dài của sóc",
+      "Nhờ tấm bản đồ của nhím"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cái gì đã giúp cả nhóm về nhà.\nCách nghĩ: các bạn đi theo hướng có tiếng gọi. Bộ phận nào giúp nghe rõ tiếng gọi từ xa?\nTự kiểm tra: câu trả lời phải liên quan đến tên bài đọc."
@@ -201,8 +201,8 @@
      "options": [
       "Tai to thì không đẹp",
       "Không nên chơi với thỏ",
-      "Mỗi bạn đều có điểm đáng quý, không nên chê bạn",
-      "Không nên đi chơi"
+      "Không nên chê bai bạn",
+      "Không nên đi chơi xa"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Bài học của câu chuyện.\nCách nghĩ: đôi tai bị chê lúc đầu, về sau lại giúp được cả nhóm. Vậy chê bạn là đúng hay sai?\nTự kiểm tra: bài học phải là điều tốt, giúp con cư xử tốt với bạn."
@@ -259,8 +259,8 @@
      "id": "t1-q17",
      "q": "Bài thơ “Bạn của gió”: để tìm bạn, gió làm gì?",
      "options": [
-      "Gió nằm ngủ trên núi",
-      "Gió bay theo cánh chim, lùa trong tán lá",
+      "Gió nằm ngủ trên núi cao",
+      "Gió bay theo cánh chim",
       "Gió đứng yên một chỗ",
       "Gió trốn sau đám mây"
      ],
@@ -271,10 +271,10 @@
      "id": "t1-q18",
      "q": "Khi nhớ bạn, gió làm gì?",
      "options": [
-      "Gió ngừng thổi",
-      "Gió khóc to",
-      "Gió đi ngủ sớm",
-      "Gió gõ cửa, đẩy sóng, thổi căng buồm"
+      "Gió ngừng thổi, nằm im",
+      "Gió ngồi khóc thật to",
+      "Gió đi ngủ từ sớm",
+      "Gió gõ cửa, đẩy sóng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc gió làm khi nhớ bạn bè.\nCách nghĩ: nhớ bạn thì gió tìm đến chơi với các bạn: cánh cửa, con sóng, cánh buồm.\nTự kiểm tra: đáp án phải nhắc đến các bạn của gió."
@@ -307,10 +307,10 @@
      "id": "t1-q21",
      "q": "Vì sao hoẵng bị ngã?",
      "options": [
-      "Vì trời mưa trơn",
-      "Vì nai đẩy hoẵng",
-      "Vì hoẵng vấp phải một hòn đá",
-      "Vì hoẵng buồn ngủ"
+      "Vì trời mưa, đường trơn",
+      "Vì bị nai đẩy từ phía sau",
+      "Vì vấp phải một hòn đá",
+      "Vì buồn ngủ quá"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do hoẵng ngã khi đang chạy.\nCách nghĩ: trên đường chạy có vật gì khiến chân hoẵng bị vướng?\nTự kiểm tra: nai là bạn tốt, nai không làm hại hoẵng."
@@ -319,10 +319,10 @@
      "id": "t1-q22",
      "q": "Khi hoẵng ngã, nai đã làm gì?",
      "options": [
-      "Nai vội dừng lại, đỡ hoẵng đứng dậy",
-      "Nai đứng cười",
+      "Nai dừng lại đỡ hoẵng dậy",
+      "Nai đứng nhìn hoẵng rồi cười",
       "Nai chạy tiếp để về nhất",
-      "Nai gọi trọng tài"
+      "Nai chạy đi gọi trọng tài"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Việc nai làm lúc bạn bị ngã.\nCách nghĩ: câu chuyện có tên “Giải thưởng tình bạn”. Một người bạn tốt sẽ làm gì khi bạn mình ngã?\nTự kiểm tra: việc đó phải cho thấy nai thương bạn."
@@ -334,7 +334,7 @@
       "Vì hai bạn về đích đầu tiên",
       "Vì hai bạn chạy nhanh nhất",
       "Vì hai bạn mặc áo đẹp",
-      "Vì nai đã dừng lại giúp bạn, hai bạn cùng về đích"
+      "Vì nai dừng lại giúp bạn"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do hai bạn được giải.\nCách nghĩ: hai bạn về đích cuối cùng, vậy giải này không thưởng cho người chạy nhanh. Nó thưởng cho điều gì?\nTự kiểm tra: tên giải thưởng có chữ “tình bạn”, đáp án phải nói về việc giúp bạn."
@@ -379,9 +379,9 @@
      "id": "t1-q27",
      "q": "Bài “Sinh nhật của voi con”: vì sao lúc đầu voi con buồn?",
      "options": [
-      "Vì voi con bị ốm đúng ngày sinh nhật",
-      "Vì không có ai chơi",
-      "Vì voi con bị mắng",
+      "Vì voi con bị ốm",
+      "Vì không có ai đến chơi",
+      "Vì voi con bị mẹ mắng",
       "Vì voi con bị mất quà"
      ],
      "answer": 0,
@@ -427,10 +427,10 @@
      "id": "t1-q31",
      "q": "Câu nào là lời chúc mừng sinh nhật bạn?",
      "options": [
-      "Bạn đi đâu đấy?",
-      "Bạn ơi, cho tớ mượn bút nhé.",
-      "Tớ xin lỗi bạn nhé.",
-      "Chúc mừng sinh nhật bạn, chúc bạn luôn khỏe mạnh!"
+      "Bạn ơi, hôm nay bạn đi đâu đấy?",
+      "Bạn ơi, cho tớ mượn bút nhé!",
+      "Tớ xin lỗi vì làm bạn buồn!",
+      "Chúc bạn sinh nhật vui vẻ nhé!"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Câu nói dùng trong ngày sinh nhật của bạn.\nCách nghĩ: lời chúc mừng thường có từ “chúc”, nói mong điều tốt đẹp cho bạn.\nTự kiểm tra: câu hỏi, câu mượn đồ, câu xin lỗi đều không phải lời chúc."
@@ -541,10 +541,10 @@
      "id": "t2-q3",
      "q": "Mẹ dặn Nam làm gì mỗi khi lo lắng?",
      "options": [
-      "Áp bàn tay có nụ hôn lên má",
-      "Chạy về nhà",
+      "Áp bàn tay lên má",
+      "Chạy thật nhanh về nhà",
       "Gọi điện cho mẹ",
-      "Hát thật to"
+      "Hát một bài thật to"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lời dặn của mẹ.\nCách nghĩ: mẹ đã đặt nụ hôn vào tay Nam. Khi lo, Nam dùng bàn tay đó làm gì để thấy mẹ luôn ở bên?\nTự kiểm tra: lời dặn phải gắn với nụ hôn mẹ trao."
@@ -553,10 +553,10 @@
      "id": "t2-q4",
      "q": "Sau khi chào mẹ, Nam làm gì?",
      "options": [
-      "Nam đứng khóc",
-      "Nam đi về nhà",
-      "Nam tung tăng bước vào lớp",
-      "Nam ngồi ở cổng"
+      "Nam đứng khóc ở sân",
+      "Nam chạy theo mẹ về nhà",
+      "Nam tung tăng vào lớp",
+      "Nam ngồi một mình ở cổng"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Việc Nam làm sau khi chia tay mẹ.\nCách nghĩ: có nụ hôn của mẹ, Nam thấy yên tâm, vui vẻ. Vậy Nam vào lớp với dáng đi thế nào?\nTự kiểm tra: Nam đã hết lo, nên không khóc."
@@ -685,13 +685,13 @@
      "id": "t2-q15",
      "q": "Mẹ chuẩn bị gì cho chuyến đi?",
      "options": [
-      "Chỉ có một quả bóng",
-      "Sách vở để học bài",
-      "Một chiếc diều",
-      "Quần áo, đồ ăn, nước uống và tuýp thuốc chống côn trùng"
+      "Quả bóng, cái diều, đồ chơi",
+      "Sách vở, bút chì, thước kẻ",
+      "Chăn, gối, thú bông",
+      "Quần áo, đồ ăn, nước uống"
      ],
      "answer": 3,
-     "hint": "Đề hỏi gì? Những thứ mẹ sắp xếp mang theo.\nCách nghĩ: đi núi cả ngày thì cần mặc gì, ăn uống gì, và cần gì để không bị côn trùng đốt?\nTự kiểm tra: đáp án phải là đồ cần cho chuyến đi núi."
+     "hint": "Đề hỏi gì? Những thứ mẹ sắp xếp mang theo.\nCách nghĩ: đi núi cả ngày thì cần mặc gì, ăn gì và uống gì?\nTự kiểm tra: đáp án phải là đồ cần cho chuyến đi núi."
     },
     {
      "id": "t2-q16",
@@ -769,10 +769,10 @@
      "id": "t2-q22",
      "q": "Con nghĩ gì về bạn nhỏ trong bài “Quạt cho bà ngủ”?",
      "options": [
-      "Bạn hiếu thảo, biết chăm sóc bà",
-      "Bạn lười biếng",
-      "Bạn nghịch ngợm",
-      "Bạn hay cáu giận"
+      "Bạn biết chăm sóc bà",
+      "Bạn lười, không giúp bà",
+      "Bạn nghịch, làm bà thức giấc",
+      "Bạn hay cáu giận với bà"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nhận xét về tính nết bạn nhỏ.\nCách nghĩ: bà ốm, bạn quạt cho bà, giữ yên lặng cho bà ngủ. Bạn là người thế nào?\nTự kiểm tra: lời nhận xét phải là lời khen."
@@ -817,10 +817,10 @@
      "id": "t2-q26",
      "q": "Vì sao Chi vui?",
      "options": [
-      "Vì Chi được đi chơi",
+      "Vì Chi được đi chơi xa",
       "Vì Chi được nghỉ học",
-      "Vì Chi được quà to",
-      "Vì cả gia đình quây quần bên nhau"
+      "Vì Chi được tặng quà to",
+      "Vì cả nhà quây quần"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do Chi thấy vui.\nCách nghĩ: Chi mong ngày nào cũng là Ngày Gia đình. Điều gì trong ngày đó làm Chi thích nhất?\nTự kiểm tra: lí do phải nói đến cả nhà."
@@ -1059,10 +1059,10 @@
      "id": "t3-q9",
      "q": "Trên đường đến trường, bạn nhỏ thấy gì?",
      "options": [
-      "Xe cộ đông đúc",
-      "Hương rừng thơm, nước suối trong, lá cọ",
+      "Xe cộ chạy đông đúc",
+      "Suối trong, lá cọ xòe ô",
       "Cát trắng và sóng biển",
-      "Nhà cao tầng"
+      "Nhà cao tầng san sát"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cảnh vật trên đường bạn nhỏ đi học.\nCách nghĩ: trường nằm giữa rừng cây. Cảnh trên đường cũng là cảnh của vùng rừng núi.\nTự kiểm tra: loại cảnh thành phố và cảnh biển."
@@ -1191,9 +1191,9 @@
      "id": "t3-q20",
      "q": "Cây bàng ghé cửa lớp để làm gì?",
      "options": [
-      "Để tránh mưa",
-      "Để ngủ trưa",
-      "Để lắng nghe cô giáo giảng bài",
+      "Để tránh mưa to, gió lớn",
+      "Để ngủ trưa cùng các bạn",
+      "Để nghe cô giáo giảng bài",
       "Để chơi với chim"
      ],
      "answer": 2,
@@ -1227,10 +1227,10 @@
      "id": "t3-q23",
      "q": "Bài “Bác trống trường”: trống có vẻ ngoài thế nào?",
      "options": [
-      "Cao, màu đỏ",
-      "Nhỏ xíu, màu trắng",
-      "Gầy gò, màu xanh",
-      "Thân hình đẫy đà, nước da nâu bóng"
+      "Thân cao gầy, da đỏ tươi",
+      "Thân nhỏ xíu, da trắng tinh",
+      "Thân gầy gò, da xanh lá",
+      "Thân đẫy đà, da nâu bóng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Hình dáng và màu sắc của trống.\nCách nghĩ: con nhớ từ mới của bài: một từ tả thân hình to tròn, một từ tả màu da.\nTự kiểm tra: trống trường thường to, tròn, làm bằng gỗ màu nâu."
@@ -1323,10 +1323,10 @@
      "id": "t3-q31",
      "q": "Giờ ra chơi trong bài thơ thế nào?",
      "options": [
-      "Rất buồn",
-      "Ai cũng mệt",
-      "Rất yên lặng",
-      "Rất vui, tiếng cười rộn ràng"
+      "Rất buồn, không ai chơi",
+      "Rất mệt, ai cũng ngủ",
+      "Rất yên lặng, vắng vẻ",
+      "Rất vui, rộn tiếng cười"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Không khí giờ ra chơi.\nCách nghĩ: các bạn nhảy dây, đá cầu, tiếng cười vang lên. Không khí ấy là vui hay buồn?\nTự kiểm tra: đáp án phải hợp với tiếng cười."
@@ -1405,10 +1405,10 @@
      "id": "t4-q1",
      "q": "Bài “Rửa tay trước khi ăn”: vi trùng vào cơ thể bằng cách nào?",
      "options": [
-      "Bay qua tai",
-      "Theo thức ăn từ tay vào cơ thể",
-      "Chui qua tóc",
-      "Theo tiếng hát"
+      "Theo gió bay qua lỗ tai",
+      "Theo thức ăn cầm trên tay",
+      "Theo mái tóc chui vào đầu",
+      "Theo tiếng hát vào tai"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Con đường vi trùng đi vào người.\nCách nghĩ: tay chạm đồ vật thì vi trùng bám vào tay. Rồi tay cầm cái gì đưa lên miệng?\nTự kiểm tra: đáp án phải nhắc tới bàn tay."
@@ -1441,13 +1441,13 @@
      "id": "t4-q4",
      "q": "Có thể nhìn thấy vi trùng bằng mắt thường không?",
      "options": [
-      "Có, vi trùng rất to",
-      "Chỉ thấy vào ban đêm",
-      "Không, mắt thường không nhìn thấy",
-      "Chỉ thấy khi trời mưa"
+      "Có, vì nó khá to",
+      "Có, khi trời đã tối",
+      "Không, vì nó rất nhỏ",
+      "Có, khi trời đang mưa"
      ],
      "answer": 2,
-     "hint": "Đề hỏi gì? Ta có nhìn thấy vi trùng hay không.\nCách nghĩ: tay trông sạch mà vẫn có vi trùng. Vì sao ta không biết? Vì vi trùng rất nhỏ hay rất to?\nTự kiểm tra: bài đọc nói vi trùng có ở khắp nơi mà ta không để ý."
+     "hint": "Đề hỏi gì? Ta có nhìn thấy vi trùng hay không.\nCách nghĩ: tay trông sạch mà vẫn có vi trùng. Vì sao ta không biết? Con nghĩ xem vi trùng to hay bé.\nTự kiểm tra: bài đọc nói vi trùng có ở khắp nơi mà ta không để ý."
     },
     {
      "id": "t4-q5",
@@ -1561,10 +1561,10 @@
      "id": "t4-q14",
      "q": "Khi dê mẹ vừa đi xa, sói làm gì?",
      "options": [
-      "Sói gõ cửa và giả giọng dê mẹ",
-      "Sói mang quà đến",
-      "Sói đi ngủ",
-      "Sói đi xa"
+      "Sói giả giọng dê mẹ",
+      "Sói mang quà đến tặng",
+      "Sói về hang nằm ngủ",
+      "Sói đi theo dê mẹ"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Mưu của sói.\nCách nghĩ: sói biết dê con chỉ mở cửa cho mẹ. Sói làm cách nào để lừa?\nTự kiểm tra: con nhớ từ mới “giả giọng”."
@@ -1573,10 +1573,10 @@
      "id": "t4-q15",
      "q": "Vì sao đàn dê con không mở cửa cho sói?",
      "options": [
-      "Vì cửa bị hỏng",
-      "Vì dê con đang ngủ",
-      "Vì dê con đi chơi",
-      "Vì nhận ra giọng giả, không phải giọng mẹ"
+      "Vì cửa nhà bị hỏng khóa",
+      "Vì dê con đang ngủ say",
+      "Vì dê con đi chơi vắng nhà",
+      "Vì nghe không giống giọng mẹ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do dê con không bị lừa.\nCách nghĩ: dê con nghe kĩ tiếng gọi ngoài cửa. Giọng đó có giống giọng mẹ thật không?\nTự kiểm tra: dê con ở nhà và đang nghe tiếng gọi."
@@ -1597,10 +1597,10 @@
      "id": "t4-q17",
      "q": "Khi ở nhà một mình, có người lạ gọi cửa, con nên làm gì?",
      "options": [
-      "Mở cửa ngay",
-      "Không mở cửa, gọi điện cho bố mẹ",
-      "Đi theo người lạ",
-      "Ra cổng nói chuyện"
+      "Mở cửa mời vào nhà ngay",
+      "Không mở cửa, gọi bố mẹ",
+      "Đi theo người lạ ra phố",
+      "Ra cổng đứng nói chuyện"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Cách giữ an toàn khi ở nhà một mình.\nCách nghĩ: đàn dê con đã làm gì nên được an toàn? Con nên làm giống thế và báo cho ai biết?\nTự kiểm tra: việc con chọn không được để người lạ vào nhà."
@@ -1669,10 +1669,10 @@
      "id": "t4-q23",
      "q": "Nam đã làm gì để tìm được bố và em?",
      "options": [
-      "Nhờ người lạ dắt về",
-      "Đứng khóc mãi",
-      "Trèo lên cây",
-      "Đi theo tấm biển chỉ lối ra cổng"
+      "Nhờ người lạ dắt về nhà",
+      "Đứng khóc mãi một chỗ",
+      "Trèo lên cây để nhìn",
+      "Đi theo biển chỉ lối ra"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách Nam tìm lại được gia đình.\nCách nghĩ: Nam nhớ lời bố dặn và nhìn thấy một vật chỉ đường. Vật đó là gì?\nTự kiểm tra: Nam tự tìm đường an toàn, không đi theo người lạ."
@@ -1741,10 +1741,10 @@
      "id": "t4-q29",
      "q": "Đèn vàng báo hiệu điều gì?",
      "options": [
-      "Quay đầu xe",
-      "Đi nhanh hơn",
-      "Đi chậm lại trước khi dừng hẳn",
-      "Bấm còi"
+      "Quay đầu xe đi về",
+      "Đi nhanh hơn để kịp qua",
+      "Đi chậm lại rồi dừng",
+      "Bấm còi thật to"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Ý nghĩa của đèn vàng.\nCách nghĩ: đèn vàng sáng giữa lúc đèn xanh tắt và đèn đỏ bật. Lúc ấy xe phải chuẩn bị làm gì?\nTự kiểm tra: đèn vàng không cho phép tăng tốc."
@@ -1857,10 +1857,10 @@
      "id": "t5-q2",
      "q": "Bồ câu đã cứu kiến bằng cách nào?",
      "options": [
-      "Ném hòn đá xuống",
-      "Ngậm kiến bay đi",
-      "Gọi người đến cứu",
-      "Thả một chiếc lá xuống nước"
+      "Ném một hòn đá xuống",
+      "Ngậm kiến rồi bay đi",
+      "Gọi người đến cứu kiến",
+      "Thả một chiếc lá xuống"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách bồ câu giúp kiến lên bờ.\nCách nghĩ: kiến cần một vật nổi trên mặt nước để bám vào. Vật nhẹ nào bồ câu dễ nhặt được?\nTự kiểm tra: con nhớ từ “nhanh trí” – bồ câu nghĩ ra một cách hay."
@@ -1869,10 +1869,10 @@
      "id": "t5-q3",
      "q": "Thấy người thợ săn định bắn bồ câu, kiến đã làm gì?",
      "options": [
-      "Cắn vào chân người thợ săn",
-      "Kêu to",
-      "Chạy trốn",
-      "Đứng xem"
+      "Cắn vào chân người đó",
+      "Kêu thật to gọi bạn",
+      "Chạy trốn vào hang sâu",
+      "Đứng xem ở gốc cây"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Việc kiến làm để cứu bồ câu.\nCách nghĩ: kiến rất nhỏ, kiến làm được gì để người thợ săn giật mình, bắn trượt?\nTự kiểm tra: việc đó phải giúp bồ câu bay thoát."
@@ -1883,8 +1883,8 @@
      "options": [
       "Không nên chơi gần nước",
       "Phải chạy thật nhanh",
-      "Cần giúp đỡ nhau khi gặp khó khăn",
-      "Không nên đi săn"
+      "Cần giúp đỡ lẫn nhau",
+      "Không nên đi vào rừng"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Bài học của câu chuyện.\nCách nghĩ: bồ câu giúp kiến, sau đó kiến lại giúp bồ câu. Hai bạn đã làm gì cho nhau?\nTự kiểm tra: bài học phải nói về cả hai nhân vật."
@@ -1941,10 +1941,10 @@
      "id": "t5-q9",
      "q": "Nhờ có rễ, cây thế nào?",
      "options": [
-      "Cây bị héo",
-      "Hoa nở đẹp, quả sai trĩu cành, lá xanh tươi",
-      "Cây không ra hoa",
-      "Cây bị đổ"
+      "Hoa rụng, quả ít, lá vàng",
+      "Hoa đẹp, quả sai, lá xanh",
+      "Cây héo, không ra hoa",
+      "Cây nghiêng, dễ bị đổ"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Điều tốt mà rễ mang lại cho cây.\nCách nghĩ: rễ hút nước, giữ cây đứng vững. Có rễ khỏe thì hoa, quả, lá thế nào?\nTự kiểm tra: đáp án phải là điều tốt."
@@ -1977,10 +1977,10 @@
      "id": "t5-q12",
      "q": "Bài “Câu hỏi của sói”: chuyện gì xảy ra khi sóc đang chuyền trên cành?",
      "options": [
-      "Sóc bị mưa ướt",
-      "Sóc tìm được hạt dẻ",
-      "Sóc trượt chân rơi trúng đầu lão sói",
-      "Sóc ngủ quên"
+      "Sóc bị mưa làm ướt lông",
+      "Sóc tìm được nhiều hạt dẻ",
+      "Sóc rơi trúng đầu lão sói",
+      "Sóc ngủ quên trên cành cây"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Sự việc mở đầu câu chuyện.\nCách nghĩ: chuyền cành thì có thể trượt chân. Sóc rơi xuống trúng ai?\nTự kiểm tra: sự việc này làm sóc gặp sói."
@@ -1989,10 +1989,10 @@
      "id": "t5-q13",
      "q": "Sói hỏi sóc điều gì?",
      "options": [
-      "Nhà sóc ở đâu",
-      "Sóc ăn gì",
-      "Vì sao nhà sóc vui đùa suốt ngày còn sói lúc nào cũng buồn bực",
-      "Sóc bao nhiêu tuổi"
+      "Vì sao sóc khỏe, sói yếu",
+      "Vì sao sóc nhỏ, sói to",
+      "Vì sao sóc vui, sói buồn",
+      "Vì sao sóc trèo giỏi hơn sói"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Câu hỏi của sói (tên bài đọc).\nCách nghĩ: sói thấy nhà sóc thế nào, còn mình thì thế nào? Sói thắc mắc về điều đó.\nTự kiểm tra: câu hỏi phải so sánh sói với sóc."
@@ -2002,9 +2002,9 @@
      "q": "Vì sao sói lúc nào cũng buồn bực?",
      "options": [
       "Vì sói không có bạn bè",
-      "Vì sói bị ốm",
-      "Vì sói bị lạc",
-      "Vì sói bị đói"
+      "Vì sói bị ốm nặng",
+      "Vì sói bị lạc trong rừng",
+      "Vì sói bị đói lâu ngày"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do sói buồn.\nCách nghĩ: nhà sóc vui vì có nhiều bạn tốt. Sói hay gây gổ, vậy sói thiếu điều gì?\nTự kiểm tra: lí do phải trái ngược với điều làm nhà sóc vui."
@@ -2049,10 +2049,10 @@
      "id": "t5-q18",
      "q": "Bài “Chú bé chăn cừu”: lần đầu nghe tiếng kêu cứu, các bác nông dân làm gì?",
      "options": [
-      "Cười to",
-      "Vẫn làm việc",
-      "Đi về nhà",
-      "Chạy tới ngay chỗ chú bé"
+      "Cười to rồi bỏ đi",
+      "Vẫn thản nhiên làm việc",
+      "Đi về nhà ăn cơm",
+      "Chạy tới chỗ chú bé"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Việc các bác làm khi nghe kêu cứu lần đầu.\nCách nghĩ: các bác tưởng sói đến thật nên rất lo cho chú bé. Con nhớ từ “tức tốc” (rất nhanh).\nTự kiểm tra: thản nhiên làm việc là chuyện về sau."
@@ -2061,10 +2061,10 @@
      "id": "t5-q19",
      "q": "Vì sao chú bé kêu “Sói! Sói!” lúc đầu?",
      "options": [
-      "Vì chú bé muốn trêu các bác nông dân",
-      "Vì chú bé bị ngã",
-      "Vì sói đến thật",
-      "Vì cừu bị lạc"
+      "Vì muốn trêu các bác",
+      "Vì bị ngã đau chân",
+      "Vì thấy sói đến thật",
+      "Vì đàn cừu bị lạc"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do chú bé kêu lần đầu.\nCách nghĩ: lúc đầu sói chưa đến. Chú bé kêu để làm gì?\nTự kiểm tra: đó là một lời nói dối."
@@ -2133,10 +2133,10 @@
      "id": "t5-q25",
      "q": "Vì sao gấu con tủi thân òa khóc?",
      "options": [
-      "Vì gấu con bị ngã",
-      "Vì gấu con nói ghét núi và núi cũng nói lại như vậy",
-      "Vì mẹ mắng",
-      "Vì gấu con làm mất hạt dẻ"
+      "Vì bị ngã đau trên núi",
+      "Vì nghe núi nói ghét mình",
+      "Vì bị mẹ mắng ở nhà",
+      "Vì làm mất túi hạt dẻ"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lí do gấu con khóc.\nCách nghĩ: gấu con bực tức nói một câu không hay với núi. Núi vọng lại thì gấu con nghe được câu gì?\nTự kiểm tra: lí do phải liên quan đến tiếng vọng."
@@ -2322,10 +2322,10 @@
      "id": "t6-q4",
      "q": "Vì sao hải âu được gọi là “chim báo bão”?",
      "options": [
-      "Vì hải âu kêu rất to",
-      "Vì hải âu thích bão",
-      "Vì sắp có bão, hải âu bay thành đàn tìm nơi trú ẩn",
-      "Vì hải âu sống trong mây"
+      "Vì kêu rất to khi trời nắng đẹp",
+      "Vì thích bay chơi giữa cơn bão",
+      "Vì bay tìm chỗ trú khi sắp bão",
+      "Vì làm tổ ở trong đám mây đen"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do có tên “chim báo bão”.\nCách nghĩ: “báo” là cho biết trước. Hải âu làm gì khi trời sắp có bão để người đi biển biết?\nTự kiểm tra: lí do phải xảy ra trước khi bão đến."
@@ -2454,10 +2454,10 @@
      "id": "t6-q15",
      "q": "Vì sao hổ được gọi là “chúa tể rừng xanh”?",
      "options": [
-      "Vì hổ hiền lành",
-      "Vì hổ hát hay",
-      "Vì hổ nhỏ bé",
-      "Vì các loài vật khác đều sợ hổ"
+      "Vì hổ hiền lành, dễ thương",
+      "Vì hổ hát hay nhất rừng",
+      "Vì hổ nhỏ bé nhất rừng",
+      "Vì loài vật khác đều sợ hổ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do hổ có tên gọi “chúa tể”.\nCách nghĩ: “chúa tể” là kẻ đứng đầu, cai quản. Hổ hung dữ, săn mồi giỏi thì các con vật khác thấy thế nào?\nTự kiểm tra: lí do phải nói về sức mạnh của hổ."
@@ -2502,10 +2502,10 @@
      "id": "t6-q19",
      "q": "Điểm nào khác nhau giữa hổ và mèo?",
      "options": [
-      "Hổ sống trong rừng, mèo sống trong nhà",
-      "Cả hai đều sống trong nhà",
-      "Hổ leo trèo giỏi hơn mèo",
-      "Mèo to hơn hổ"
+      "Hổ ở rừng, mèo ở nhà",
+      "Hổ ở nhà, mèo ở rừng",
+      "Hổ trèo giỏi, mèo trèo kém",
+      "Hổ nhỏ bé, mèo to lớn"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? So sánh hổ với mèo.\nCách nghĩ: con nghĩ: con vật nào nuôi trong nhà bắt chuột? Con vật nào sống ở rừng sâu?\nTự kiểm tra: mèo nhỏ bé, leo trèo giỏi."
@@ -2526,10 +2526,10 @@
      "id": "t6-q21",
      "q": "Chim yểng biểu diễn tiết mục gì?",
      "options": [
-      "Khoét tổ",
-      "Múa xòe đuôi",
-      "Bắt chước tiếng nhiều loài vật",
-      "Đu cây"
+      "Khoét tổ trên thân cây",
+      "Múa xòe đuôi thật đẹp",
+      "Bắt chước tiếng loài vật",
+      "Đu từ cành này sang cành kia"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Tài năng của chim yểng.\nCách nghĩ: yểng là loài chim biết “nói”, nghe gì cũng nói lại được. Vậy yểng biểu diễn gì?\nTự kiểm tra: múa xòe đuôi là tài của chim công."
@@ -2622,10 +2622,10 @@
      "id": "t6-q29",
      "q": "Vì sao cây liễu khó bị gãy khi có gió to?",
      "options": [
-      "Vì cây không có lá",
-      "Vì cây rất to",
-      "Vì cành mềm, chuyển động theo chiều gió",
-      "Vì cây mọc trong nhà"
+      "Vì cây trụi hết cả lá",
+      "Vì thân cây rất to, rất cứng",
+      "Vì cành mềm, đưa theo gió",
+      "Vì cây mọc ở trong nhà"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do liễu không gãy khi gió to.\nCách nghĩ: cành liễu cứng hay mềm? Gió thổi thì cành liễu chống lại hay đung đưa theo gió?\nTự kiểm tra: thân liễu không to, nên lí do không phải “cây rất to”."
@@ -2634,10 +2634,10 @@
      "id": "t6-q30",
      "q": "Vì sao cây liễu dễ trồng?",
      "options": [
-      "Vì chỉ cần cắm cành xuống đất là mọc thành cây non",
-      "Vì chỉ trồng được ở bờ sông",
-      "Vì phải tưới nhiều nước",
-      "Vì cần nhiều phân bón"
+      "Vì cắm cành xuống là mọc",
+      "Vì mọc được ở trong nhà tối",
+      "Vì phải tưới nước cả ngày",
+      "Vì cần bón rất nhiều phân"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do trồng liễu dễ dàng.\nCách nghĩ: trồng liễu không cần hạt. Mẹ nói chỉ cần lấy cái gì cắm xuống đất?\nTự kiểm tra: “dễ trồng” nghĩa là ít tốn công."
@@ -2736,10 +2736,10 @@
      "id": "t7-q1",
      "q": "Bài thơ “Tia nắng đi đâu”: buổi sáng, bé thấy tia nắng ở đâu?",
      "options": [
-      "Dưới gầm giường",
-      "Trong lòng bàn tay, trên bàn học, trên tán cây",
-      "Trong tủ lạnh",
-      "Dưới đáy giếng"
+      "Dưới gầm giường, dưới tủ",
+      "Trên bàn học, trên tán cây",
+      "Trong tủ lạnh, trong hộp kín",
+      "Dưới đáy giếng, dưới hang"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Những chỗ bé thấy tia nắng buổi sáng.\nCách nghĩ: nắng chiếu qua cửa sổ thì rơi xuống những chỗ sáng sủa nào? Con nhớ lại khổ thơ đầu.\nTự kiểm tra: nắng không chiếu được vào chỗ tối, kín."
@@ -2772,10 +2772,10 @@
      "id": "t7-q4",
      "q": "Bài thơ “Trong giấc mơ buổi sáng”: ông mặt trời làm gì?",
      "options": [
-      "Ông đi ngủ",
-      "Ông trốn sau mây",
-      "Ông mang túi hoa nắng, rải hoa vàng khắp nơi",
-      "Ông tưới cây"
+      "Ông đi ngủ trên giường mây",
+      "Ông trốn sau đám mây đen",
+      "Ông rải hoa vàng khắp nơi",
+      "Ông múc nước tưới cây"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Việc ông mặt trời làm trong giấc mơ.\nCách nghĩ: mặt trời tỏa nắng vàng khắp nơi. Nhà thơ tả những tia nắng như những bông hoa màu gì?\nTự kiểm tra: trong giấc mơ buổi sáng, mặt trời đang chiếu sáng, không đi ngủ."
@@ -2784,9 +2784,9 @@
      "id": "t7-q5",
      "q": "Trên thảo nguyên, bạn nhỏ thấy gì?",
      "options": [
-      "Đàn trâu",
+      "Đàn trâu đang gặm cỏ",
       "Những ngôi nhà cao",
-      "Nhiều loài hoa lạ mang tên các bạn trong lớp",
+      "Nhiều loài hoa lạ",
       "Cầu vồng bảy sắc"
      ],
      "answer": 2,
@@ -2832,10 +2832,10 @@
      "id": "t7-q9",
      "q": "Sau khi thức giấc, đàn gà làm gì?",
      "options": [
-      "Bay lên trời",
-      "Ra khỏi chuồng đi kiếm mồi",
-      "Đi kiếm mật",
-      "Ngủ tiếp"
+      "Bay lên trời hót vang",
+      "Ra ngoài đi kiếm mồi",
+      "Bay đi kiếm mật hoa",
+      "Nằm trong chuồng ngủ tiếp"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Việc của đàn gà buổi sáng.\nCách nghĩ: con nhớ: chim làm gì, ong làm gì, gà làm gì. Gà ngủ ở đâu và sáng ra đi tìm gì để ăn?\nTự kiểm tra: kiếm mật là việc của ong."
@@ -2928,10 +2928,10 @@
      "id": "t7-q17",
      "q": "Vì sao chú phi công bay lên thăm Cuội?",
      "options": [
-      "Vì Cuội mời ăn cỗ",
-      "Vì Cuội chăn trâu một mình nên buồn",
-      "Vì Cuội bị ốm",
-      "Vì chú lạc đường"
+      "Vì Cuội mời chú ăn cỗ",
+      "Vì Cuội một mình nên buồn",
+      "Vì Cuội bị ốm, cần thuốc",
+      "Vì chú bay lạc đường"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lí do chú phi công lên cung trăng.\nCách nghĩ: Cuội ở trên trăng có ai chơi cùng không? Một mình thì cảm thấy thế nào?\nTự kiểm tra: lí do phải xuất phát từ việc Cuội ở một mình."
@@ -2976,10 +2976,10 @@
      "id": "t7-q21",
      "q": "Cái gì đã thay thế ao, hồ, đầm ở quê bé?",
      "options": [
-      "Những cánh đồng lúa",
-      "Những khu rừng",
-      "Nhà cao tầng, đường cao tốc, nhà máy",
-      "Những vườn hoa"
+      "Cánh đồng lúa, nương ngô",
+      "Khu rừng, đồi cây",
+      "Nhà cao tầng, nhà máy",
+      "Vườn hoa, vườn rau"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Thứ được xây lên ở chỗ ao, hồ, đầm cũ.\nCách nghĩ: nơi cò ở bị lấp đi để xây gì? Những thứ đó làm cò không còn chỗ kiếm ăn.\nTự kiểm tra: cánh đồng, rừng, vườn hoa không làm cò sợ hãi."
@@ -2988,10 +2988,10 @@
      "id": "t7-q22",
      "q": "Vì sao đàn cò bay đi?",
      "options": [
-      "Vì không còn chỗ kiếm ăn và sợ tiếng ồn",
-      "Vì cò thích đi du lịch",
-      "Vì trời quá lạnh",
-      "Vì bé đuổi cò"
+      "Vì không còn chỗ kiếm ăn",
+      "Vì muốn đi du lịch xa",
+      "Vì trời quá lạnh, có tuyết",
+      "Vì bị bé đuổi đi mãi"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lí do cò rời bỏ quê bé.\nCách nghĩ: ao hồ mất đi thì cò ăn ở đâu? Nhà máy, xe cộ phát ra âm thanh thế nào?\nTự kiểm tra: bé rất yêu cò và mong cò trở về."
@@ -3218,10 +3218,10 @@
      "id": "t8-q2",
      "q": "Quả bóng lăn đi đâu?",
      "options": [
-      "Xuống ao",
-      "Vào bụi tre",
-      "Lên mái nhà",
-      "Xuống một cái hố hẹp và rất sâu"
+      "Xuống ao nước đầy",
+      "Vào bụi tre rậm rạp",
+      "Lên mái nhà cao",
+      "Xuống một cái hố sâu"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nơi quả bóng bị rơi vào.\nCách nghĩ: vì sao không ai với tay lấy được? Chỗ đó phải hẹp và sâu thế nào?\nTự kiểm tra: Vinh phải đổ nước vào chỗ đó, nên chỗ đó lúc đầu không có nước."
@@ -3230,10 +3230,10 @@
      "id": "t8-q3",
      "q": "Vinh lấy quả bóng lên bằng cách nào?",
      "options": [
-      "Đổ nước đầy hố cho bóng nổi lên",
-      "Dùng gậy khều",
-      "Trèo xuống hố",
-      "Nhờ người lớn đào hố"
+      "Đổ nước đầy hố cho bóng nổi",
+      "Dùng gậy dài khều bóng lên",
+      "Trèo xuống hố nhặt bóng",
+      "Nhờ người lớn đào hố rộng ra"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách thông minh của Vinh.\nCách nghĩ: quả bưởi nhẹ, thả vào nước thì nổi hay chìm? Muốn bóng lên tới miệng hố thì phải làm gì với hố?\nTự kiểm tra: Vinh rủ các bạn đi mượn nón để múc nước."
@@ -3242,10 +3242,10 @@
      "id": "t8-q4",
      "q": "Vì sao các bạn thán phục Vinh?",
      "options": [
-      "Vì Vinh chạy nhanh",
+      "Vì Vinh chạy nhanh nhất",
       "Vì Vinh có nhiều đồ chơi",
-      "Vì Vinh nghĩ ra cách lấy bóng rất thông minh",
-      "Vì Vinh hát hay"
+      "Vì Vinh rất thông minh",
+      "Vì Vinh hát hay nhất"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do các bạn khen Vinh.\nCách nghĩ: “thán phục” là rất khâm phục. Vinh đã làm được việc gì mà các bạn không nghĩ ra?\nTự kiểm tra: lí do phải gắn với tên bài đọc."
@@ -3254,10 +3254,10 @@
      "id": "t8-q5",
      "q": "Lớn lên, cậu bé Vinh trở thành ai?",
      "options": [
-      "Một đầu bếp",
-      "Một thủy thủ",
-      "Nhà toán học xuất sắc Lương Thế Vinh",
-      "Một lính cứu hỏa"
+      "Một người đầu bếp",
+      "Một chú thủy thủ",
+      "Một nhà toán học",
+      "Một chú lính cứu hỏa"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Nghề nghiệp của Vinh khi lớn lên.\nCách nghĩ: Vinh rất giỏi suy nghĩ, tính toán. Ô chữ của bài có hàng dọc là tên một môn học – môn đó gắn với Vinh.\nTự kiểm tra: các nghề kia thuộc bài “Lớn lên bạn làm gì?” và “Lính cứu hỏa”."
@@ -3290,10 +3290,10 @@
      "id": "t8-q8",
      "q": "Bài “Lính cứu hỏa”: trang phục của lính cứu hỏa gồm những gì?",
      "options": [
-      "Áo dài, nón lá",
-      "Quần áo chữa cháy, ủng, găng, mũ",
-      "Áo phao, kính bơi",
-      "Áo blouse trắng"
+      "Áo dài, nón lá, guốc gỗ",
+      "Quần áo chữa cháy, ủng, mũ",
+      "Áo phao, kính bơi, chân vịt",
+      "Áo blouse trắng, khẩu trang"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Đồ các chú mặc khi đi chữa cháy.\nCách nghĩ: vào đám cháy rất nóng, các chú cần đồ bảo vệ từ đầu đến chân và tay. Con nhớ từ mới: ủng, găng.\nTự kiểm tra: áo blouse trắng là của bác sĩ."
@@ -3314,10 +3314,10 @@
      "id": "t8-q10",
      "q": "Con thấy lính cứu hỏa là người thế nào?",
      "options": [
-      "Lười biếng",
-      "Chậm chạp",
-      "Nhút nhát",
-      "Nhanh nhẹn và dũng cảm"
+      "Lười biếng, ham chơi",
+      "Chậm chạp, hay quên",
+      "Nhút nhát, sợ lửa",
+      "Nhanh nhẹn, dũng cảm"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Nhận xét về lính cứu hỏa.\nCách nghĩ: có cháy là các chú lên xe ngay, lao vào nơi nguy hiểm. Vậy các chú thế nào?\nTự kiểm tra: lời nhận xét phải là lời khen."
@@ -3326,10 +3326,10 @@
      "id": "t8-q11",
      "q": "Khi thấy có cháy, con nên làm gì?",
      "options": [
-      "Rời khỏi đám cháy và báo người lớn, gọi lính cứu hỏa",
-      "Trốn vào gầm giường",
-      "Chạy lại gần xem",
-      "Lấy đồ chơi trước"
+      "Chạy ra xa, báo người lớn",
+      "Trốn vào gầm giường, tủ áo",
+      "Lại gần xem cho rõ",
+      "Lấy đồ chơi rồi mới chạy"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách giữ an toàn khi có cháy.\nCách nghĩ: lửa và khói rất nguy hiểm. Việc đầu tiên là phải tránh xa hay lại gần? Sau đó cần gọi ai đến giúp?\nTự kiểm tra: trốn trong nhà đang cháy là rất nguy hiểm."
@@ -3362,10 +3362,10 @@
      "id": "t8-q14",
      "q": "Bài thơ “Lớn lên bạn làm gì?”: bạn nhỏ muốn làm thủy thủ để làm gì?",
      "options": [
-      "Để lái tàu vượt sóng dữ qua các đại dương",
-      "Để trồng lúa",
-      "Để nấu mì",
-      "Để chữa bệnh"
+      "Để lái tàu vượt sóng dữ",
+      "Để trồng lúa trên đồng",
+      "Để nấu mì, làm bánh ngọt",
+      "Để chữa bệnh cho mọi người"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Ước mơ khi làm thủy thủ.\nCách nghĩ: thủy thủ làm việc ở đâu? Trên biển, thủy thủ điều khiển cái gì?\nTự kiểm tra: nấu mì là việc của đầu bếp."
@@ -3374,10 +3374,10 @@
      "id": "t8-q15",
      "q": "Bạn nhỏ muốn làm đầu bếp để làm gì?",
      "options": [
-      "Dập lửa",
-      "Lái tàu",
-      "Gieo hạt",
-      "Làm bánh ngọt thật đẹp, nấu món mì ngon"
+      "Dập lửa, cứu người",
+      "Lái tàu ra biển lớn",
+      "Gieo hạt, trồng lúa",
+      "Làm bánh ngọt, nấu mì"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ước mơ khi làm đầu bếp.\nCách nghĩ: đầu bếp làm việc trong bếp. Ở đó người ta làm ra món gì?\nTự kiểm tra: đáp án phải là món ăn."
@@ -3482,10 +3482,10 @@
      "id": "t8-q24",
      "q": "Bài “Nhớ ơn”: câu “Ăn quả nhớ kẻ trồng cây” khuyên con điều gì?",
      "options": [
-      "Phải ăn nhiều quả",
-      "Được hưởng điều gì thì nhớ ơn người làm ra nó",
-      "Không được ăn quả",
-      "Phải trồng nhiều cây"
+      "Ăn thật nhiều quả ngọt",
+      "Nhớ ơn người đã giúp mình",
+      "Không được hái quả trên cây",
+      "Trồng cây để ăn một mình"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Ý nghĩa câu tục ngữ.\nCách nghĩ: khi ăn quả ngọt, con nghĩ tới ai đã vất vả trồng cây? Nghĩ tới người ấy là thể hiện điều gì?\nTự kiểm tra: câu tục ngữ nói về lòng biết ơn, không chỉ nói chuyện ăn quả."
@@ -3494,10 +3494,10 @@
      "id": "t8-q25",
      "q": "Bài đồng dao “Nhớ ơn” nhắc nhớ ơn những ai?",
      "options": [
-      "Chỉ nhớ ơn ông mặt trời",
-      "Người cày ruộng, đào ao, mò ốc, chèo đò…",
-      "Chỉ nhớ ơn các con vật",
-      "Không nhớ ơn ai"
+      "Ông mặt trời, ông trăng",
+      "Người cày ruộng, chèo đò",
+      "Con trâu, con gà, con vịt",
+      "Cô tiên, ông bụt"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Những người được nhắc trong bài đồng dao.\nCách nghĩ: bát cơm, con ốc, chuyến đò… do ai làm ra? Bài đồng dao kể tên công việc của họ.\nTự kiểm tra: đáp án phải là những người lao động."
@@ -3518,10 +3518,10 @@
      "id": "t8-q27",
      "q": "Con cần làm gì để thể hiện lòng biết ơn bố mẹ, thầy cô?",
      "options": [
-      "Học tập, rèn luyện thật tốt, ngoan ngoãn",
+      "Chăm học và ngoan ngoãn",
       "Đòi mua nhiều đồ chơi",
-      "Hay cãi lời",
-      "Bỏ học đi chơi"
+      "Hay cãi lời người lớn",
+      "Bỏ học và đi chơi cả ngày"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Việc làm thể hiện lòng biết ơn.\nCách nghĩ: điều gì làm bố mẹ, thầy cô vui lòng nhất?\nTự kiểm tra: ba việc còn lại làm người lớn buồn."
@@ -3542,10 +3542,10 @@
      "id": "t8-q29",
      "q": "Khi đi biển, ta có thể làm gì?",
      "options": [
-      "Trượt tuyết",
-      "Hái chè",
-      "Bơi lội, nhặt vỏ sò, xây lâu đài cát",
-      "Cấy lúa"
+      "Trượt tuyết, đắp người tuyết",
+      "Hái chè trên đồi cao",
+      "Nhặt vỏ sò, xây lâu đài cát",
+      "Cấy lúa dưới ruộng nước"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Các hoạt động vui chơi ở biển.\nCách nghĩ: ở biển có sóng, có cát, có vỏ sò. Con chơi được những trò gì với những thứ đó?\nTự kiểm tra: nước ta không có tuyết ở biển."

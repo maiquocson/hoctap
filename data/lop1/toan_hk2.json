@@ -1305,10 +1305,10 @@
      "id": "t3-q28",
      "q": "Cái cây cao nhất trong hàng là cây:",
      "options": [
-      "có ngọn thấp hơn tất cả",
-      "có ngọn lên cao hơn tất cả các cây khác",
-      "có nhiều lá nhất",
-      "đứng ở đầu hàng"
+      "có ngọn thấp hơn các cây khác",
+      "có ngọn cao hơn các cây khác",
+      "có nhiều lá hơn các cây khác",
+      "đứng trước các cây khác"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Hiểu thế nào là \"cao nhất\".\nDấu hiệu nhận biết: các cây cùng mọc trên một mặt đất.\nCách nghĩ: so sánh chiều cao là nhìn xem ngọn cây vươn lên đến đâu.\nTự kiểm tra: số lá hay vị trí đứng không cho biết cây cao hay thấp."

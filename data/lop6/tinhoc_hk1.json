@@ -53,10 +53,10 @@
      "id": "t1-q1",
      "q": "Thông tin là gì?",
      "options": [
-      "Chỉ những con số được ghi trên giấy",
+      "Những con số, chữ cái, kí hiệu được con người ghi lại trên giấy hoặc trong máy tính",
       "Những gì đem lại hiểu biết cho con người về thế giới xung quanh và về chính mình",
-      "Những chiếc máy tính, điện thoại",
-      "Chỉ những tin tức trên tivi"
+      "Những thiết bị như máy tính, điện thoại mà con người sử dụng để học tập và làm việc",
+      "Những đồ vật như sách vở, thẻ nhớ, đĩa cứng được dùng để lưu giữ và mang dữ liệu đi"
      ],
      "answer": 1,
      "recall": true,
@@ -78,9 +78,9 @@
      "id": "t1-q3",
      "q": "Dữ liệu có thể được thể hiện dưới những dạng nào?",
      "options": [
-      "Chỉ dạng chữ viết",
-      "Chỉ dạng con số",
-      "Chỉ dạng hình ảnh",
+      "Chỉ có chữ viết và chữ in",
+      "Chỉ có con số và phép tính",
+      "Chỉ có hình ảnh và bản vẽ",
       "Chữ, số, hình ảnh, âm thanh"
      ],
      "answer": 3,
@@ -103,10 +103,10 @@
      "id": "t1-q5",
      "q": "Con người tiếp nhận thông tin bằng cách nào?",
      "options": [
-      "Chỉ bằng mắt",
-      "Chỉ bằng tai",
-      "Bằng các giác quan: thị giác, thính giác, khứu giác, vị giác, xúc giác",
-      "Chỉ bằng máy tính"
+      "Bằng mắt, vì mọi thông tin đều phải nhìn thấy",
+      "Bằng tai, vì mọi thông tin đều phải nghe được",
+      "Bằng các giác quan như mắt, tai, mũi, lưỡi, da",
+      "Bằng máy tính, vì con người không tự nhận được"
      ],
      "answer": 2,
      "recall": true,
@@ -213,10 +213,10 @@
      "id": "t1-q14",
      "q": "Vì sao thông tin quan trọng với con người?",
      "options": [
-      "Vì thông tin làm máy tính chạy nhanh hơn",
-      "Vì thông tin đem lại hiểu biết và giúp con người ra quyết định",
-      "Vì thông tin luôn đúng tuyệt đối",
-      "Vì thông tin chỉ dùng để giải trí"
+      "Vì thông tin làm cho máy tính và điện thoại chạy nhanh hơn",
+      "Vì thông tin giúp con người hiểu biết và ra quyết định",
+      "Vì thông tin luôn đúng nên con người không cần kiểm tra",
+      "Vì thông tin chỉ dùng để giải trí sau giờ học, giờ làm"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lợi ích của thông tin với con người.\nDấu hiệu nhận biết: nhớ phần \"Tầm quan trọng của thông tin\" trong bài.\nCách nghĩ: nhớ ví dụ ngư dân nghe tin bão. Nhờ thông tin, họ hiểu điều gì và làm gì?\nTự kiểm tra: có phải mọi thông tin đều đúng không? Có tin đồn sai không? Từ đó xem lại lựa chọn có chữ \"luôn\"."
@@ -297,10 +297,10 @@
      "id": "t1-q21",
      "q": "Tình huống nào cho thấy thông tin giúp con người đảm bảo an toàn?",
      "options": [
-      "Nghe tin có bão, ngư dân đưa thuyền vào bờ trú ẩn",
-      "Đọc truyện cười để giải trí",
-      "Nghe một bài hát yêu thích",
-      "Xem ảnh đi chơi của gia đình"
+      "Nghe tin có bão, ngư dân đưa thuyền vào bờ",
+      "Đọc truyện cười để giải trí sau giờ học",
+      "Nghe một bài hát mới của ca sĩ yêu thích",
+      "Xem lại ảnh đi chơi của gia đình dịp hè"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Tình huống nào thông tin giúp tránh nguy hiểm.\nDấu hiệu nhận biết: \"an toàn\" -> có mối nguy được báo trước.\nCách nghĩ: trong mỗi tình huống, có nguy hiểm nào được báo trước để người ta phòng tránh không?\nTự kiểm tra: tình huống con chọn, nếu thiếu thông tin thì có thể xảy ra chuyện xấu không?"
@@ -345,10 +345,10 @@
      "id": "t1-q25",
      "q": "Cùng xem tờ lịch \"Thứ Hai, 5/9\", bạn An biết hôm nay khai giảng, còn bà nội biết hôm nay là ngày rằm. Ví dụ này cho thấy điều gì?",
      "options": [
-      "Tờ lịch không có dữ liệu",
-      "Cùng một dữ liệu, mỗi người có thể rút ra thông tin khác nhau",
-      "Thông tin và dữ liệu là một",
-      "Chỉ người lớn mới hiểu được dữ liệu"
+      "Tờ lịch chỉ là đồ vật nên không chứa dữ liệu nào cả",
+      "Cùng một dữ liệu có thể cho những thông tin khác nhau",
+      "Thông tin và dữ liệu là một, chỉ khác nhau tên gọi",
+      "Chỉ có người lớn mới hiểu được dữ liệu trên tờ lịch"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Rút ra nhận xét từ việc hai người cùng xem một tờ lịch.\nDấu hiệu nhận biết: hai người cùng nhìn một thứ nhưng \"biết\" ra hai điều khác nhau.\nCách nghĩ: cái hai người cùng nhìn là dữ liệu hay thông tin? Điều mỗi người biết ra là gì? Hai điều đó giống hay khác nhau?\nTự kiểm tra: nếu thông tin và dữ liệu là một thì hai người phải biết điều giống hệt nhau – có đúng như trong ví dụ không?"
@@ -369,10 +369,10 @@
      "id": "t1-q27",
      "q": "Biển báo hình tam giác có hình học sinh đi qua đường đặt gần cổng trường cho người lái xe biết điều gì?",
      "options": [
-      "Đường cấm mọi loại xe",
-      "Phía trước có trẻ em, học sinh qua đường, cần đi chậm chú ý",
-      "Phía trước có trạm xăng",
-      "Đường cao tốc bắt đầu"
+      "Phía trước là đường cấm tất cả các loại xe",
+      "Phía trước có học sinh qua đường, cần đi chậm",
+      "Phía trước có trạm xăng, có thể dừng lại",
+      "Phía trước là đường cao tốc, được đi nhanh hơn"
      ],
      "answer": 1,
      "recall": true,
@@ -382,10 +382,10 @@
      "id": "t1-q28",
      "q": "Phát biểu nào đúng?",
      "options": [
-      "Vật mang tin chỉ có thể là giấy",
-      "Dữ liệu chỉ có trong máy tính",
-      "Thông tin chỉ nhận được bằng mắt",
-      "Một thông tin có thể được lưu trên nhiều loại vật mang tin khác nhau"
+      "Giấy là loại vật mang tin duy nhất mà con người có",
+      "Dữ liệu chỉ có trong máy tính, không có ở nơi khác",
+      "Con người chỉ nhận được thông tin bằng cách dùng mắt",
+      "Một thông tin có thể lưu trên nhiều loại vật mang tin"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm câu phát biểu đúng.\nDấu hiệu nhận biết: câu đúng phải khớp với mọi ví dụ đã học, không bị một ví dụ thực tế nào bác bỏ.\nCách nghĩ: với mỗi câu, thử tìm một ví dụ trong đời sống làm câu đó sai. Gợi ý: một bài hát có thể được lưu ở những đâu? Con nhận thông tin bằng những giác quan nào?\nTự kiểm tra: với câu con chọn, hãy tự tìm thêm một ví dụ minh hoạ để chắc chắn."
@@ -406,9 +406,9 @@
      "id": "t1-q30",
      "q": "Trong các câu sau, câu nào mô tả một quyết định được đưa ra nhờ thông tin?",
      "options": [
-      "Bảng tin ghi: \"Thứ Bảy nghỉ học\"",
-      "Tờ lịch treo tường",
-      "Chiếc loa của trường",
+      "Bảng tin của trường ghi dòng chữ \"Thứ Bảy nghỉ học\"",
+      "Tờ lịch treo tường có in ngày, tháng và hình phong cảnh",
+      "Chiếc loa của trường được treo ở góc sân, gần cột cờ",
       "Biết thứ Bảy được nghỉ học, Mai rủ bạn đi thư viện"
      ],
      "answer": 3,
@@ -468,9 +468,9 @@
      "q": "Xử lí thông tin gồm những hoạt động nào?",
      "options": [
       "Thu nhận, xử lí, lưu trữ, truyền thông tin",
-      "Chỉ có nhìn và nghe",
-      "Mua, bán, trao đổi máy tính",
-      "Gõ phím, nhấp chuột, tắt máy"
+      "Nhìn, nghe, ngửi, nếm và chạm vào đồ vật",
+      "Mua, bán, trao đổi và sửa chữa máy tính",
+      "Gõ phím, nháy chuột, bật máy và tắt máy"
      ],
      "answer": 0,
      "recall": true,
@@ -615,10 +615,10 @@
      "id": "t2-q13",
      "q": "Ưu điểm nào sau đây KHÔNG phải của máy tính?",
      "options": [
-      "Tính toán nhanh",
+      "Tính toán nhanh, chính xác",
       "Lưu trữ được nhiều dữ liệu",
-      "Làm việc bền bỉ",
-      "Tự suy nghĩ và có cảm xúc như con người"
+      "Làm việc bền bỉ trong nhiều giờ",
+      "Tự suy nghĩ và có cảm xúc"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm điều máy tính KHÔNG làm được.\nDấu hiệu nhận biết: chữ \"KHÔNG\" – ba lựa chọn là ưu điểm thật của máy tính.\nCách nghĩ: máy tính làm việc theo lệnh của ai? Máy tính có biết vui, buồn không?\nTự kiểm tra: đọc lại phần \"Máy tính – công cụ hiệu quả để xử lí thông tin\" trong bài, cả phần ưu điểm lẫn phần \"Tuy vậy\" ở cuối."
@@ -663,10 +663,10 @@
      "id": "t2-q17",
      "q": "Cô giáo nhập điểm của cả lớp vào máy tính, máy tính tính điểm trung bình và xếp loại cho từng bạn. Điểm trung bình và xếp loại là:",
      "options": [
-      "Dữ liệu vào",
-      "Thông tin thu được sau khi xử lí",
-      "Thiết bị ra",
-      "Vật mang tin"
+      "Dữ liệu vào được cô giáo nhập",
+      "Thông tin thu được sau xử lí",
+      "Thiết bị ra của máy tính",
+      "Vật mang tin của cả lớp"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Kết quả máy tính tính ra gọi là gì.\nDấu hiệu nhận biết: có hai thứ: điểm từng bài (nhập vào) và kết quả tính được (đưa ra).\nCách nghĩ: điểm từng bài là cái được nhập vào ban đầu. Còn cái có được sau khi máy tính toán, giúp cô biết bạn nào học tốt, là gì?\nTự kiểm tra: thay lựa chọn của con vào câu: \"Nhờ có ... mà cô biết bạn nào học tốt\" – câu có hợp lí không?"
@@ -688,10 +688,10 @@
      "id": "t2-q19",
      "q": "Hoạt động \"lưu trữ thông tin\" ở máy tính do bộ phận nào đảm nhiệm?",
      "options": [
-      "Bàn phím",
-      "Loa",
-      "Bộ nhớ, ổ đĩa cứng, USB",
-      "Màn hình"
+      "Bàn phím, chuột",
+      "Loa, tai nghe",
+      "Bộ nhớ, ổ đĩa cứng",
+      "Màn hình, máy in"
      ],
      "answer": 2,
      "recall": true,
@@ -725,10 +725,10 @@
      "id": "t2-q22",
      "q": "Vì sao nói máy tính là công cụ hiệu quả để xử lí thông tin?",
      "options": [
-      "Vì máy tính có nhiều màu sắc đẹp",
-      "Vì máy tính tính toán nhanh, chính xác, lưu trữ nhiều và làm việc bền bỉ",
-      "Vì máy tính không cần điện",
-      "Vì máy tính tự quyết định mọi việc thay con người"
+      "Vì máy tính có nhiều màu sắc đẹp, kiểu dáng gọn gàng",
+      "Vì máy tính tính toán nhanh, chính xác, lưu trữ được nhiều",
+      "Vì máy tính làm việc được mà không cần dùng đến điện",
+      "Vì máy tính tự quyết định mọi việc thay cho con người"
      ],
      "answer": 1,
      "recall": true,
@@ -786,9 +786,9 @@
      "id": "t2-q27",
      "q": "Camera giám sát ở cổng trường ghi hình người ra vào và lưu lại suốt ngày đêm. Ưu điểm nào của máy móc được thể hiện rõ nhất?",
      "options": [
-      "Có cảm xúc",
-      "Biết tự sửa chữa",
-      "Không cần điện",
+      "Có cảm xúc vui, buồn như con người",
+      "Biết tự sửa chữa khi bị hỏng",
+      "Hoạt động được mà không cần điện",
       "Làm việc bền bỉ, không mệt mỏi"
      ],
      "answer": 3,
@@ -822,10 +822,10 @@
      "id": "t2-q30",
      "q": "Màn hình máy tính có chức năng chính là:",
      "options": [
-      "Nhập chữ vào máy",
-      "Lưu trữ tệp",
-      "Thu âm thanh",
-      "Hiển thị thông tin cho người dùng xem"
+      "Nhập chữ và số vào trong máy tính",
+      "Lưu trữ tệp để dùng cho lần sau",
+      "Thu âm thanh rồi đưa vào máy tính",
+      "Hiển thị thông tin cho người dùng"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Màn hình dùng để làm gì.\nDấu hiệu nhận biết: màn hình thuộc nhóm thiết bị nào đã học: vào, ra hay lưu trữ?\nCách nghĩ: khi con nhìn vào màn hình, thông tin đi từ máy tới con hay từ con vào máy?\nTự kiểm tra: nhập chữ là việc của bàn phím – đó là chiều vào, không phải việc của màn hình."
@@ -1137,9 +1137,9 @@
      "q": "Vì sao máy tính cần biểu diễn thông tin dưới dạng dãy bit?",
      "options": [
       "Vì máy tính chỉ xử lí được dữ liệu ở dạng dãy bit",
-      "Vì dãy bit đẹp hơn chữ viết",
-      "Vì con người chỉ đọc được dãy bit",
-      "Vì dãy bit không chiếm chỗ lưu trữ"
+      "Vì dãy bit trông đẹp và gọn hơn chữ viết, hình vẽ",
+      "Vì con người chỉ đọc và hiểu được các dãy bit",
+      "Vì dãy bit không chiếm chút chỗ lưu trữ nào"
      ],
      "answer": 0,
      "recall": true,
@@ -1161,10 +1161,10 @@
      "id": "t3-q23",
      "q": "Bạn Lan có USB còn trống 1 GB. Lan muốn chép 3 tệp video, mỗi tệp 400 MB. Nhận xét nào đúng?",
      "options": [
-      "Chép được cả 3 tệp vì 3 tệp nhỏ hơn 1 GB",
-      "Không chép được cả 3 tệp vì tổng dung lượng lớn hơn chỗ trống",
-      "Chép được vì MB lớn hơn GB",
-      "Không chép được tệp nào"
+      "Chép được cả 3 tệp vì tổng của chúng nhỏ hơn 1 GB",
+      "Chỉ chép được 2 tệp vì cả 3 tệp vượt quá chỗ trống",
+      "Chép được cả 3 tệp vì đơn vị MB lớn hơn đơn vị GB",
+      "Không chép được tệp nào vì mỗi tệp đều lớn hơn 1 GB"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Ba tệp có vừa chỗ trống của USB không.\nDấu hiệu nhận biết: đơn vị khác nhau (GB và MB) -> đổi về cùng đơn vị MB.\nCách nghĩ: tính tổng dung lượng 3 tệp (3 × 400 MB). Đổi 1 GB ra MB. So sánh hai số.\nTự kiểm tra: thử từng tệp: chép 1 tệp có vừa không? 2 tệp thì sao? Như vậy có đúng là \"không chép được tệp nào\" không?"
@@ -1306,10 +1306,10 @@
      "id": "t4-q1",
      "q": "Mạng máy tính là gì?",
      "options": [
-      "Một chiếc máy tính có cấu hình mạnh",
-      "Nhóm các máy tính và thiết bị được kết nối để truyền thông tin cho nhau",
-      "Phần mềm dùng để soạn thảo văn bản",
-      "Một loại dây điện"
+      "Một chiếc máy tính có cấu hình mạnh, xử lí được nhiều việc",
+      "Các máy tính và thiết bị được kết nối để trao đổi thông tin",
+      "Phần mềm giúp con người soạn thảo và in văn bản trên giấy",
+      "Loại dây điện dùng để cấp nguồn cho nhiều máy tính cùng lúc"
      ],
      "answer": 1,
      "recall": true,
@@ -1332,9 +1332,9 @@
      "q": "Mạng máy tính gồm những thành phần chính nào?",
      "options": [
       "Thiết bị đầu cuối, thiết bị kết nối, phần mềm mạng",
-      "Bàn phím, chuột, màn hình",
-      "Sách, vở, bút",
-      "Ổ cứng, USB, thẻ nhớ"
+      "Bàn phím, chuột, màn hình, thân máy của một máy tính",
+      "Sách, vở, bút và các đồ dùng học tập của học sinh",
+      "Ổ đĩa cứng, USB, thẻ nhớ và các thiết bị lưu trữ khác"
      ],
      "answer": 0,
      "recall": true,
@@ -1369,8 +1369,8 @@
      "q": "Mạng không dây truyền tín hiệu bằng:",
      "options": [
       "Dây cáp đồng",
-      "Sóng (như wifi, Bluetooth)",
-      "Ống nước",
+      "Sóng vô tuyến",
+      "Ống dẫn nước",
       "Giấy viết thư"
      ],
      "answer": 1,
@@ -1417,10 +1417,10 @@
      "id": "t4-q10",
      "q": "Phần mềm mạng có vai trò gì?",
      "options": [
-      "Làm đẹp màn hình nền",
-      "Thay thế cho dây cáp",
-      "Điều khiển việc truyền dữ liệu giữa các thiết bị trong mạng",
-      "Sạc pin cho thiết bị"
+      "Làm đẹp màn hình nền của các máy tính trong mạng",
+      "Thay thế cho dây cáp nối giữa các máy tính",
+      "Điều khiển việc truyền dữ liệu giữa các thiết bị",
+      "Sạc pin cho các thiết bị đang kết nối vào mạng"
      ],
      "answer": 2,
      "recall": true,
@@ -1454,10 +1454,10 @@
      "id": "t4-q13",
      "q": "Nhược điểm thường gặp của mạng không dây là:",
      "options": [
-      "Tín hiệu có thể yếu khi ở xa hoặc có vật cản",
-      "Phải đi dây khắp nhà",
-      "Không thể dùng cho điện thoại",
-      "Không thể truyền ảnh"
+      "Tín hiệu có thể yếu khi ở xa, có vật cản",
+      "Phải đi dây khắp nhà, khó di chuyển thiết bị",
+      "Điện thoại không thể kết nối vào mạng này",
+      "Truyền được chữ nhưng không truyền được ảnh"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Điểm yếu của mạng không dây.\nDấu hiệu nhận biết: mạng không dây truyền qua sóng.\nCách nghĩ: khi con mang điện thoại ra xa bộ phát wifi, hoặc đứng sau bức tường dày, vạch sóng trên điện thoại thay đổi thế nào?\nTự kiểm tra: \"phải đi dây\" là nhược điểm của loại mạng nào? Có đúng với mạng không dây không?"
@@ -1502,10 +1502,10 @@
      "id": "t4-q17",
      "q": "Vì sao nên đặt mật khẩu cho wifi ở nhà?",
      "options": [
-      "Để wifi chạy không cần điện",
-      "Để điện thoại không cần sạc pin",
-      "Để màn hình sáng hơn",
-      "Để người lạ không tự ý sử dụng mạng của gia đình"
+      "Để bộ phát wifi hoạt động mà không cần điện",
+      "Để điện thoại trong nhà không cần phải sạc pin",
+      "Để màn hình của các thiết bị sáng và rõ hơn",
+      "Để người lạ không tự ý dùng mạng của gia đình"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Lí do bảo vệ wifi bằng mật khẩu.\nDấu hiệu nhận biết: mật khẩu dùng để \"khoá\", chỉ người biết mới vào được.\nCách nghĩ: nếu wifi không có mật khẩu, hàng xóm hay người đi đường có vào được không? Điều đó có thể gây ra chuyện gì?\nTự kiểm tra: đọc lại lựa chọn của con: nó có giải thích được vì sao cần \"khoá\" mạng lại không?"
@@ -1538,10 +1538,10 @@
      "id": "t4-q20",
      "q": "Bạn An muốn chuyển ảnh từ điện thoại sang máy tính bảng của bạn Bình đang ngồi cạnh mà không dùng dây. An có thể dùng cách nào?",
      "options": [
-      "Gửi qua kết nối không dây như Bluetooth",
-      "Cắm cáp mạng vào tai nghe",
-      "In ảnh ra rồi đưa cho Bình",
-      "Chụp lại màn hình bằng tay"
+      "Gửi ảnh qua kết nối Bluetooth",
+      "Cắm cáp mạng vào tai nghe rồi gửi",
+      "In ảnh ra giấy rồi đưa cho Bình",
+      "Dùng tay vẽ lại bức ảnh cho Bình"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Cách truyền ảnh giữa hai thiết bị mà không cần dây.\nDấu hiệu nhận biết: \"không dùng dây\" và hai máy ở gần nhau.\nCách nghĩ: nhớ các loại kết nối không dây đã học. Loại nào thường dùng để nối hai thiết bị ở gần nhau?\nTự kiểm tra: cách con chọn có truyền được tệp ảnh từ máy này sang máy kia không?"
@@ -1562,10 +1562,10 @@
      "id": "t4-q22",
      "q": "Nhóm của Lan lưu bài thuyết trình trên một máy chung trong mạng để cả nhóm cùng sửa. Cách làm này giúp gì?",
      "options": [
-      "Không cần chép qua lại bằng USB, làm việc nhóm thuận tiện hơn",
-      "Máy tính không cần bật",
-      "Bài thuyết trình tự viết xong",
-      "Không ai có thể sửa bài"
+      "Làm việc nhóm thuận tiện, không cần chép bằng USB",
+      "Máy tính làm việc được mà không cần phải bật lên",
+      "Bài thuyết trình tự viết xong, cả nhóm không phải làm",
+      "Bài được khoá lại, không bạn nào trong nhóm sửa được"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lợi ích của việc dùng chung dữ liệu trên mạng.\nDấu hiệu nhận biết: \"cả nhóm cùng sửa\".\nCách nghĩ: nếu không có mạng, các bạn phải mang bài qua lại cho nhau bằng cách nào? Có mạng thì đỡ được việc gì?\nTự kiểm tra: máy tính có tự viết bài thay người không? Loại lựa chọn không thực tế."
@@ -1610,10 +1610,10 @@
      "id": "t4-q26",
      "q": "Khi máy tính kết nối mạng, nguy cơ nào có thể xảy ra?",
      "options": [
-      "Virus có thể lây từ máy này sang máy khác qua mạng",
-      "Máy tính tự to ra",
-      "Bàn phím bị mất phím",
-      "Màn hình đổi màu vĩnh viễn"
+      "Virus có thể lây từ máy này sang máy khác",
+      "Máy tính tự to ra và nặng hơn lúc đầu",
+      "Bàn phím tự rụng mất một vài phím bấm",
+      "Màn hình bị đổi màu và không trở lại như cũ"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Rủi ro khi các máy được nối với nhau.\nDấu hiệu nhận biết: mạng giúp dữ liệu đi lại giữa các máy – cả dữ liệu tốt lẫn xấu.\nCách nghĩ: nếu một máy trong mạng có chương trình độc hại, nó có thể theo đường mạng đi đâu?\nTự kiểm tra: nối mạng có làm thay đổi hình dạng, phím bấm của máy không? Loại những lựa chọn vô lí."
@@ -1634,10 +1634,10 @@
      "id": "t4-q28",
      "q": "Bluetooth thường được dùng để kết nối các thiết bị:",
      "options": [
-      "Ở rất xa nhau, khác thành phố",
-      "Ở gần nhau, như điện thoại với tai nghe, loa",
-      "Chỉ bằng dây cáp",
-      "Chỉ trong phòng máy của trường"
+      "Ở rất xa nhau, như hai máy ở hai thành phố",
+      "Ở gần nhau, như điện thoại với tai nghe",
+      "Đã được nối sẵn với nhau bằng dây cáp",
+      "Đặt cố định trong phòng máy của trường"
      ],
      "answer": 1,
      "recall": true,
@@ -1647,10 +1647,10 @@
      "id": "t4-q29",
      "q": "Theo em, mạng máy tính giúp ích gì cho việc học của học sinh?",
      "options": [
-      "Giúp học sinh trao đổi bài, nhận tài liệu từ thầy cô nhanh chóng",
-      "Giúp học sinh không cần học bài",
-      "Làm bài kiểm tra tự động được điểm cao",
-      "Giúp học sinh không cần đến trường bao giờ"
+      "Giúp trao đổi bài, nhận tài liệu của thầy cô nhanh chóng",
+      "Giúp học sinh giỏi lên mà không cần học bài, làm bài",
+      "Giúp bài kiểm tra tự động được làm xong và đạt điểm cao",
+      "Giúp học sinh không bao giờ cần đến trường, gặp thầy cô"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lợi ích thực tế của mạng với việc học.\nDấu hiệu nhận biết: lợi ích chính: chia sẻ dữ liệu và liên lạc.\nCách nghĩ: mạng máy tính giúp gửi, nhận dữ liệu – trong học tập, dữ liệu đó có thể là gì?\nTự kiểm tra: mạng có học thay hay làm bài thay con được không? Loại những lựa chọn phóng đại."
@@ -1719,10 +1719,10 @@
      "id": "t5-q1",
      "q": "Internet là gì?",
      "options": [
-      "Một chiếc máy tính rất mạnh",
+      "Một chiếc máy tính rất mạnh, chứa mọi thông tin",
       "Mạng kết nối các mạng máy tính trên khắp thế giới",
-      "Một phần mềm soạn thảo văn bản",
-      "Mạng máy tính trong một phòng học"
+      "Một phần mềm dùng để soạn thảo và trình bày văn bản",
+      "Mạng nối các máy tính đặt trong cùng một phòng học"
      ],
      "answer": 1,
      "recall": true,
@@ -1819,9 +1819,9 @@
      "id": "t5-q9",
      "q": "Đâu là một tác hại có thể gặp khi sử dụng Internet?",
      "options": [
-      "Tra cứu được từ điển",
-      "Gọi video cho ông bà",
-      "Học thêm kĩ năng mới",
+      "Tra cứu nhanh từ điển tiếng Anh",
+      "Gọi video cho ông bà ở xa",
+      "Học thêm được một kĩ năng mới",
       "Bị nghiện trò chơi trực tuyến"
      ],
      "answer": 3,
@@ -1856,10 +1856,10 @@
      "id": "t5-q12",
      "q": "Phát biểu nào đúng về thông tin trên Internet?",
      "options": [
-      "Mọi thông tin trên Internet đều chính xác",
-      "Thông tin trên Internet rất phong phú nhưng cần kiểm tra độ tin cậy",
-      "Internet chỉ có thông tin bằng tiếng Việt",
-      "Thông tin trên Internet không bao giờ thay đổi"
+      "Mọi thông tin đều chính xác vì đã được kiểm duyệt kĩ",
+      "Thông tin rất phong phú nhưng cần kiểm tra độ tin cậy",
+      "Thông tin chỉ được viết bằng tiếng Việt cho dễ hiểu",
+      "Thông tin đã đăng lên thì không bao giờ thay đổi được"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Nhận xét đúng về thông tin trên mạng.\nDấu hiệu nhận biết: câu đúng phải khớp với điều con thấy khi dùng Internet hằng ngày.\nCách nghĩ: với mỗi câu, thử tìm một ví dụ thực tế làm câu đó sai. Câu nào không tìm được ví dụ ngược lại thì đó là câu đúng.\nTự kiểm tra: đọc lại câu con chọn và nêu một ví dụ minh hoạ cho nó."
@@ -1868,10 +1868,10 @@
      "id": "t5-q13",
      "q": "Mạng wifi ở nhà em có thể truy cập Internet là vì:",
      "options": [
-      "Bộ phát wifi tự tạo ra Internet",
-      "Mạng ở nhà được kết nối với Internet thông qua nhà cung cấp dịch vụ",
-      "Điện thoại tự có sẵn Internet bên trong",
-      "Wifi không cần nối với mạng nào"
+      "Bộ phát wifi tự tạo ra Internet cho các thiết bị trong nhà",
+      "Mạng ở nhà được nối với Internet qua nhà cung cấp dịch vụ",
+      "Điện thoại và máy tính đã có sẵn Internet ở bên trong máy",
+      "Wifi chính là Internet nên không cần nối với mạng nào khác"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Vì sao mạng gia đình vào được Internet.\nDấu hiệu nhận biết: mạng gia đình là mạng nhỏ, Internet là mạng của các mạng.\nCách nghĩ: nếu nhà con không đóng tiền mạng, bộ phát wifi còn vào được trang web nào không? Mạng nhỏ ở nhà phải nối với cái gì?\nTự kiểm tra: một bộ phát wifi nhỏ có thể tự chứa cả thế giới thông tin không?"
@@ -1917,10 +1917,10 @@
      "id": "t5-q17",
      "q": "Thấy một tin trên mạng nói \"Ngày mai cả nước được nghỉ học\", em nên làm gì?",
      "options": [
-      "Chia sẻ ngay cho tất cả bạn bè",
-      "Nghỉ học luôn không cần hỏi ai",
-      "Kiểm tra lại từ nguồn tin cậy như nhà trường, thầy cô",
-      "Bình luận chê bai người đăng tin"
+      "Chia sẻ ngay cho tất cả bạn bè cùng biết",
+      "Tự nghỉ học luôn, không cần hỏi ai",
+      "Kiểm tra lại với nhà trường, thầy cô",
+      "Bình luận chê bai người đã đăng tin"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách xử lí khi gặp tin chưa rõ thật giả.\nDấu hiệu nhận biết: tin quan trọng nhưng không rõ nguồn.\nCách nghĩ: thông tin trên mạng có phải lúc nào cũng đúng không? Ai là người có thể xác nhận chính xác chuyện nghỉ học?\nTự kiểm tra: nếu tin đó là giả mà con đã chia sẻ rộng rãi thì điều gì sẽ xảy ra?"
@@ -1929,10 +1929,10 @@
      "id": "t5-q18",
      "q": "Internet khác mạng máy tính trong phòng máy của trường ở điểm nào?",
      "options": [
-      "Internet không có máy tính nào",
-      "Internet có phạm vi khắp thế giới, kết nối rất nhiều mạng",
-      "Internet chỉ có ở trường học",
-      "Mạng phòng máy lớn hơn Internet"
+      "Internet hoạt động mà không cần có máy tính nào",
+      "Internet kết nối rất nhiều mạng trên khắp thế giới",
+      "Internet chỉ có ở trường học, không có ở nơi khác",
+      "Internet nhỏ hơn mạng máy tính của một phòng học"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Điểm khác nhau giữa Internet và một mạng nhỏ.\nDấu hiệu nhận biết: so sánh phạm vi (nhỏ hay lớn) của hai mạng.\nCách nghĩ: mạng phòng máy nối các máy trong một phòng. Internet nối những gì, ở đâu?\nTự kiểm tra: Internet có thể nhỏ hơn mạng một phòng học không?"
@@ -1953,10 +1953,10 @@
      "id": "t5-q20",
      "q": "Theo em, vì sao không nên dùng Internet quá nhiều thời gian mỗi ngày?",
      "options": [
-      "Vì Internet sẽ bị hết",
-      "Vì máy tính sẽ bị đổi màu",
-      "Vì có thể ảnh hưởng sức khoẻ, mắt và việc học",
-      "Vì Internet chỉ mở cửa vài giờ"
+      "Vì dùng nhiều thì Internet sẽ bị hết mất",
+      "Vì màn hình máy tính sẽ dần bị đổi màu",
+      "Vì có thể ảnh hưởng sức khoẻ và việc học",
+      "Vì Internet chỉ mở cửa vài giờ mỗi ngày"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Lí do cần hạn chế thời gian dùng Internet.\nDấu hiệu nhận biết: nhớ phần tác hại của Internet.\nCách nghĩ: ngồi nhìn màn hình nhiều giờ liền, mắt và cơ thể con thấy thế nào? Thời gian học bài, ngủ nghỉ bị ảnh hưởng ra sao?\nTự kiểm tra: Internet có \"đóng cửa\" sau vài giờ như cửa hàng không? Loại lí do không đúng thực tế đó."
@@ -1967,7 +1967,7 @@
      "options": [
       "Mua bán trực tuyến",
       "Lưu trữ dữ liệu",
-      "Liên lạc, trao đổi thông tin",
+      "Liên lạc, trao đổi",
       "Làm việc từ xa"
      ],
      "answer": 2,
@@ -1977,10 +1977,10 @@
      "id": "t5-q22",
      "q": "Phát biểu nào SAI?",
      "options": [
-      "Internet giúp học tập trực tuyến",
-      "Internet giúp liên lạc nhanh",
-      "Internet giúp giải trí",
-      "Internet hoàn toàn an toàn, không có nguy cơ nào"
+      "Internet giúp học sinh học tập trực tuyến",
+      "Internet giúp mọi người liên lạc nhanh",
+      "Internet giúp giải trí sau giờ học",
+      "Internet hoàn toàn an toàn với mọi người"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Tìm câu nói không đúng về Internet.\nDấu hiệu nhận biết: chữ \"SAI\" – ba câu là lợi ích thật, một câu nói quá.\nCách nghĩ: nhớ lại phần tác hại của Internet: có lừa đảo, virus, tin giả không?\nTự kiểm tra: câu con chọn có trái với phần \"tác hại\" đã học không?"
@@ -2002,9 +2002,9 @@
      "q": "Thông tin trên Internet được cập nhật thường xuyên, ví dụ như tin tức, thời tiết, tỉ số bóng đá. Điều này giúp người dùng:",
      "options": [
       "Nắm được thông tin mới, kịp thời",
-      "Không cần đọc tin nữa",
-      "Máy tính chạy chậm hơn",
-      "Quên hết thông tin cũ"
+      "Biết hết mọi tin mà không cần đọc",
+      "Làm cho máy tính chạy chậm lại",
+      "Quên hết những thông tin đã đọc"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Lợi ích của việc thông tin được cập nhật liên tục.\nDấu hiệu nhận biết: \"cập nhật\" nghĩa là luôn có cái mới nhất.\nCách nghĩ: muốn biết tỉ số trận bóng đang đá, con xem trên mạng thì có biết ngay không?\nTự kiểm tra: lựa chọn của con có nói về điều tốt mà việc cập nhật mang lại không?"
@@ -2025,9 +2025,9 @@
      "id": "t5-q26",
      "q": "Khi gặp nội dung không phù hợp lứa tuổi trên Internet, em nên:",
      "options": [
-      "Tiếp tục xem vì tò mò",
-      "Chia sẻ cho bạn cùng xem",
-      "Lưu lại vào máy tính",
+      "Tiếp tục xem cho hết vì thấy tò mò",
+      "Chia sẻ cho bạn bè để cùng xem",
+      "Lưu lại vào máy tính để xem sau",
       "Tắt ngay và nói với bố mẹ, thầy cô"
      ],
      "answer": 3,
@@ -2037,10 +2037,10 @@
      "id": "t5-q27",
      "q": "Đặc điểm \"tính tương tác\" của Internet có nghĩa là:",
      "options": [
-      "Internet có ở khắp nơi trên thế giới",
-      "Không ai làm chủ Internet",
-      "Internet rất dễ truy cập",
-      "Người dùng có thể trao đổi, phản hồi qua lại với nhau"
+      "Internet có mặt ở khắp nơi trên thế giới",
+      "Internet không thuộc quyền sở hữu của riêng ai",
+      "Internet rất dễ truy cập bằng nhiều loại thiết bị",
+      "Người dùng trao đổi, phản hồi qua lại với nhau"
      ],
      "answer": 3,
      "recall": true,
@@ -2050,10 +2050,10 @@
      "id": "t5-q28",
      "q": "Điều gì giúp người dùng truy cập được Internet?",
      "options": [
-      "Thiết bị có kết nối mạng và đăng kí dịch vụ Internet",
-      "Chỉ cần có bàn phím",
-      "Chỉ cần có máy in",
-      "Chỉ cần bật đèn trong phòng"
+      "Thiết bị nối mạng và dịch vụ Internet",
+      "Bàn phím và chuột loại tốt, đắt tiền",
+      "Máy in đã có sẵn mực và giấy in",
+      "Phòng học có đèn sáng và bàn ghế"
      ],
      "answer": 0,
      "recall": true,
@@ -2076,9 +2076,9 @@
      "q": "Dấu hiệu nào cho thấy một bạn có thể đang nghiện Internet?",
      "options": [
       "Dùng Internet 15 phút để tra từ điển tiếng Anh",
-      "Gọi video cho ông bà vào cuối tuần",
-      "Xem bản tin thời tiết buổi sáng trước khi đi học",
-      "Thức khuya, bỏ bữa để chơi trò chơi trực tuyến, kết quả học tập sa sút"
+      "Gọi video hỏi thăm ông bà vào mỗi cuối tuần",
+      "Xem tin thời tiết buổi sáng trước khi đi học",
+      "Thức khuya, bỏ bữa để chơi trò chơi trực tuyến"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Biểu hiện của việc dùng Internet quá mức, không kiểm soát được.\nDấu hiệu nhận biết: nghiện là khi một việc chiếm quá nhiều thời gian và gây hại cho sức khoẻ, học tập, sinh hoạt.\nCách nghĩ: với mỗi lựa chọn, xem thời gian dùng ngắn hay dài, mục đích có ích hay không.\nTự kiểm tra: với lựa chọn con chọn, tự hỏi: việc này có làm ảnh hưởng tới ăn, ngủ, học không?"
@@ -2135,10 +2135,10 @@
      "id": "t6-q1",
      "q": "Trang web là gì?",
      "options": [
-      "Một tờ giấy in nội dung",
-      "Một siêu văn bản được gán địa chỉ truy cập trên Internet",
-      "Một phần mềm soạn thảo",
-      "Một thiết bị kết nối mạng"
+      "Tờ giấy in nội dung lấy từ một cuốn sách",
+      "Siêu văn bản có địa chỉ truy cập trên Internet",
+      "Phần mềm dùng để soạn thảo văn bản trên máy tính",
+      "Thiết bị dùng để kết nối các máy tính vào mạng"
      ],
      "answer": 1,
      "recall": true,
@@ -2148,10 +2148,10 @@
      "id": "t6-q2",
      "q": "Siêu văn bản có thể chứa những dạng thông tin nào?",
      "options": [
-      "Chỉ chữ viết",
-      "Chỉ hình ảnh",
-      "Chữ, hình ảnh, âm thanh, video và siêu liên kết",
-      "Chỉ con số"
+      "Chỉ có chữ viết, giống như một trang sách",
+      "Chỉ có hình ảnh, giống như một cuốn album",
+      "Chữ, hình ảnh, âm thanh, video, liên kết",
+      "Chỉ có con số, giống như một bảng tính"
      ],
      "answer": 2,
      "recall": true,
@@ -2174,10 +2174,10 @@
      "id": "t6-q4",
      "q": "Khi nháy chuột vào một siêu liên kết, điều gì xảy ra?",
      "options": [
-      "Máy tính tắt",
-      "Trang web bị xoá",
-      "Chuyển tới một trang web hoặc vị trí khác",
-      "Bàn phím bị khoá"
+      "Máy tính tự động tắt sau vài giây",
+      "Trang web đang xem bị xoá khỏi mạng",
+      "Chuyển tới một trang hoặc vị trí khác",
+      "Bàn phím bị khoá, không gõ được nữa"
      ],
      "answer": 2,
      "recall": true,
@@ -2187,10 +2187,10 @@
      "id": "t6-q5",
      "q": "Website là gì?",
      "options": [
-      "Một trang web duy nhất",
-      "Tập hợp các trang web có liên quan với nhau, có chung địa chỉ truy cập",
-      "Một trình duyệt web",
-      "Một máy tìm kiếm"
+      "Một trang web duy nhất, không liên kết với trang nào khác",
+      "Tập hợp các trang web liên quan, có chung địa chỉ truy cập",
+      "Phần mềm giúp người dùng mở và xem các trang trên Internet",
+      "Công cụ giúp người dùng tìm thông tin theo từ khoá đã gõ"
      ],
      "answer": 1,
      "recall": true,
@@ -2200,10 +2200,10 @@
      "id": "t6-q6",
      "q": "Trang chủ của một website là:",
      "options": [
-      "Trang cuối cùng của website",
+      "Trang nằm ở vị trí cuối cùng của website đó",
       "Trang được mở ra đầu tiên khi truy cập website",
-      "Trang chỉ người chủ mới xem được",
-      "Trang không có liên kết nào"
+      "Trang chỉ có người chủ website mới xem được",
+      "Trang không có liên kết nào tới các trang khác"
      ],
      "answer": 1,
      "recall": true,
@@ -2277,10 +2277,10 @@
      "id": "t6-q12",
      "q": "Trình duyệt web dùng để làm gì?",
      "options": [
-      "Soạn thảo văn bản",
+      "Soạn thảo và in các văn bản",
       "Truy cập và xem các trang web",
-      "Vẽ tranh",
-      "Diệt virus"
+      "Vẽ tranh và tô màu cho hình",
+      "Tìm và diệt virus máy tính"
      ],
      "answer": 1,
      "recall": true,
@@ -2315,10 +2315,10 @@
      "id": "t6-q15",
      "q": "Nút \"Quay lại\" (mũi tên sang trái) trên trình duyệt dùng để:",
      "options": [
-      "Đóng trình duyệt",
+      "Đóng trình duyệt đang sử dụng",
       "Trở về trang web vừa xem trước đó",
-      "Tải lại trang hiện tại",
-      "Mở trang mới"
+      "Tải lại trang web đang xem",
+      "Mở một trang web hoàn toàn mới"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Công dụng của nút Quay lại.\nDấu hiệu nhận biết: tên nút đã gợi ý hướng di chuyển.\nCách nghĩ: con đang ở trang B (mở từ trang A). Nhấn \"quay lại\" thì con sẽ ở trang nào?\nTự kiểm tra: tải lại trang là nút hình mũi tên vòng tròn – đó là nút khác."
@@ -2339,10 +2339,10 @@
      "id": "t6-q17",
      "q": "Mạng thông tin toàn cầu (WWW) là:",
      "options": [
-      "Hệ thống các website trên Internet được liên kết với nhau",
-      "Một chiếc máy tính chứa mọi thông tin",
-      "Một loại dây cáp mạng",
-      "Một trình duyệt web"
+      "Hệ thống các website được liên kết với nhau",
+      "Một chiếc máy tính khổng lồ chứa mọi thông tin",
+      "Một loại dây cáp nối mạng giữa các quốc gia",
+      "Một trình duyệt dùng để mở các trang web"
      ],
      "answer": 0,
      "recall": true,
@@ -2378,7 +2378,7 @@
      "q": "Các bước để xem một trang web khi biết địa chỉ là:",
      "options": [
       "Gõ địa chỉ -> mở trình duyệt -> tắt máy",
-      "Mở trình duyệt -> gõ địa chỉ vào thanh địa chỉ -> nhấn Enter",
+      "Mở trình duyệt -> gõ địa chỉ -> nhấn Enter",
       "Nhấn Enter -> mở Paint -> gõ địa chỉ",
       "Mở Word -> gõ địa chỉ -> in ra giấy"
      ],
@@ -2389,10 +2389,10 @@
      "id": "t6-q21",
      "q": "Điểm khác nhau chính giữa siêu văn bản và văn bản thông thường là:",
      "options": [
-      "Siêu văn bản không có chữ",
-      "Văn bản thông thường có video",
-      "Siêu văn bản có thể chứa siêu liên kết, âm thanh, video",
-      "Siêu văn bản chỉ in được ra giấy"
+      "Siêu văn bản chỉ có hình ảnh mà không có chữ viết",
+      "Văn bản thông thường có video, siêu văn bản thì không",
+      "Siêu văn bản có thể chứa liên kết, âm thanh, video",
+      "Siêu văn bản chỉ xem được sau khi đã in ra giấy"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Siêu văn bản \"siêu\" hơn ở điểm nào.\nDấu hiệu nhận biết: văn bản thông thường như trang sách giấy.\nCách nghĩ: trang sách giấy có phát video được không? Có nháy vào để chuyển trang được không? Trang web thì sao?\nTự kiểm tra: siêu văn bản vẫn có chữ – loại lựa chọn nói ngược điều đó."
@@ -2401,10 +2401,10 @@
      "id": "t6-q22",
      "q": "Nút có hình mũi tên vòng tròn trên trình duyệt dùng để:",
      "options": [
-      "Tải lại (làm mới) trang web hiện tại",
-      "Đóng trình duyệt",
-      "Quay về trang trước",
-      "In trang web"
+      "Tải lại trang web hiện tại",
+      "Đóng trình duyệt đang mở",
+      "Quay về trang vừa xem trước",
+      "In trang web ra giấy"
      ],
      "answer": 0,
      "recall": true,
@@ -2427,10 +2427,10 @@
      "id": "t6-q24",
      "q": "Từ trang chủ của một website, em có thể đi tới các trang khác của website đó bằng cách:",
      "options": [
-      "Tắt máy rồi bật lại",
-      "Rút dây mạng",
-      "Gõ phím Delete",
-      "Nháy vào các siêu liên kết trên trang chủ"
+      "Tắt máy tính, đợi một lát rồi bật lại",
+      "Rút dây mạng ra rồi cắm vào chỗ khác",
+      "Nhấn phím Delete nhiều lần trên bàn phím",
+      "Nháy vào siêu liên kết trên trang chủ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách di chuyển từ trang chủ sang trang khác.\nDấu hiệu nhận biết: trang chủ có các mục như Tin tức, Giới thiệu...\nCách nghĩ: các mục đó khi di chuột tới, con trỏ đổi thành bàn tay. Nháy vào thì sao? Chúng gọi là gì?\nTự kiểm tra: tắt máy có giúp con xem được trang khác không? Loại lựa chọn đó."
@@ -2441,7 +2441,7 @@
      "options": [
       "Mỗi trang web có một địa chỉ truy cập",
       "Trình duyệt web dùng để xem trang web",
-      "Siêu liên kết chỉ có thể là chữ, không thể là hình ảnh",
+      "Siêu liên kết chỉ có thể là chữ viết",
       "Website gồm nhiều trang web liên quan"
      ],
      "answer": 2,
@@ -2451,10 +2451,10 @@
      "id": "t6-q26",
      "q": "Website và trang web khác nhau ở điểm nào?",
      "options": [
-      "Trang web luôn lớn hơn website",
-      "Website không có địa chỉ truy cập",
-      "Trang web không bao giờ chứa siêu liên kết",
-      "Website gồm nhiều trang web có liên quan; mỗi trang web là một trang trong đó"
+      "Trang web lớn hơn và chứa nhiều website bên trong",
+      "Trang web có địa chỉ truy cập, còn website thì không",
+      "Website có siêu liên kết, còn trang web thì không có",
+      "Website gồm nhiều trang web có liên quan với nhau"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Phân biệt hai khái niệm \"website\" và \"trang web\".\nDấu hiệu nhận biết: nhớ ví dụ website của trường với các trang Giới thiệu, Tin tức, Thời khoá biểu.\nCách nghĩ: trong ví dụ đó, cái nào là \"cả khu\", cái nào là \"từng trang\"? Cái nào chứa cái nào?\nTự kiểm tra: mỗi trang web đều có địa chỉ và thường có liên kết – đối chiếu lại với phần ghi nhớ."
@@ -2476,10 +2476,10 @@
      "id": "t6-q28",
      "q": "Lợi ích của siêu liên kết đối với người đọc trang web là:",
      "options": [
-      "Làm trang web chạy chậm hơn",
-      "Làm mất nội dung trang web",
-      "Bắt buộc phải in trang web ra giấy",
-      "Giúp chuyển nhanh tới thông tin liên quan mà không cần gõ địa chỉ"
+      "Làm trang web chạy chậm lại để người đọc kịp theo dõi",
+      "Xoá bớt nội dung của trang web cho người đọc đỡ mỏi mắt",
+      "Giúp in trang web ra giấy mà không cần dùng đến máy in",
+      "Chuyển nhanh tới trang liên quan, không cần gõ địa chỉ"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Siêu liên kết giúp ích gì cho người đọc.\nDấu hiệu nhận biết: siêu liên kết nối các trang lại với nhau.\nCách nghĩ: nếu không có siêu liên kết, muốn sang trang khác con phải làm gì? Có liên kết rồi thì việc đó nhanh hơn thế nào?\nTự kiểm tra: lựa chọn của con có nói tới điều thuận tiện mà liên kết mang lại không?"
@@ -2560,10 +2560,10 @@
      "id": "t7-q1",
      "q": "Máy tìm kiếm là gì?",
      "options": [
-      "Một chiếc máy tính đặt ở thư viện",
-      "Một website đặc biệt giúp tìm kiếm thông tin trên Internet theo từ khoá",
-      "Một thiết bị kết nối mạng",
-      "Một phần mềm vẽ tranh"
+      "Máy tính đặt ở thư viện để tra cứu sách cho bạn đọc",
+      "Website giúp tìm thông tin trên Internet theo từ khoá",
+      "Thiết bị dùng để kết nối máy tính với mạng Internet",
+      "Phần mềm giúp vẽ tranh và tìm hình có sẵn trong máy"
      ],
      "answer": 1,
      "recall": true,
@@ -2586,10 +2586,10 @@
      "id": "t7-q3",
      "q": "Từ khoá tìm kiếm là:",
      "options": [
-      "Mật khẩu để mở máy tính",
+      "Mật khẩu dùng để mở máy tính hoặc tài khoản",
       "Từ hoặc cụm từ liên quan đến nội dung cần tìm",
-      "Chiếc chìa khoá mở cửa phòng máy",
-      "Tên của trình duyệt"
+      "Chiếc chìa khoá dùng để mở cửa phòng máy tính",
+      "Tên của trình duyệt đang được dùng để tìm kiếm"
      ],
      "answer": 1,
      "recall": true,
@@ -2637,10 +2637,10 @@
      "id": "t7-q7",
      "q": "Kết quả tìm kiếm thường hiển thị dưới dạng:",
      "options": [
-      "Một bài hát",
-      "Danh sách các trang web, mỗi kết quả có tiêu đề, địa chỉ và mô tả ngắn",
-      "Một tệp văn bản Word",
-      "Một bức ảnh duy nhất"
+      "Một bài hát có nội dung liên quan đến từ khoá đã gõ",
+      "Danh sách trang web có tiêu đề, địa chỉ, mô tả ngắn",
+      "Một tệp văn bản Word được tự động lưu vào máy tính",
+      "Một bức ảnh duy nhất phù hợp nhất với từ khoá đã gõ"
      ],
      "answer": 1,
      "recall": true,
@@ -2735,10 +2735,10 @@
      "id": "t7-q15",
      "q": "Vì sao nên so sánh thông tin từ nhiều nguồn khác nhau?",
      "options": [
-      "Để máy tính chạy nhanh hơn",
+      "Để máy tính chạy nhanh và mượt hơn",
       "Để kiểm tra độ chính xác, tránh tin sai",
-      "Để tốn nhiều thời gian hơn",
-      "Để không phải đọc thông tin"
+      "Để việc tìm kiếm tốn nhiều thời gian hơn",
+      "Để không phải đọc kĩ các thông tin đó"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Lợi ích của việc đối chiếu nhiều nguồn.\nDấu hiệu nhận biết: trên mạng có cả tin đúng lẫn tin sai.\nCách nghĩ: nếu ba trang web uy tín cùng nói một điều, còn một trang nói khác hẳn, con tin bên nào hơn?\nTự kiểm tra: việc so sánh có liên quan gì đến tốc độ máy tính không?"
@@ -2796,10 +2796,10 @@
      "id": "t7-q20",
      "q": "Khi gõ từ khoá \"cách làm diều giấy\", kết quả nào sau đây phù hợp nhất để đọc?",
      "options": [
-      "Trang bán điện thoại giảm giá",
-      "Trang tin thời tiết",
-      "Trang hướng dẫn từng bước làm diều bằng giấy",
-      "Trang trò chơi điện tử"
+      "Trang bán điện thoại đang giảm giá",
+      "Trang tin thời tiết của tuần này",
+      "Trang hướng dẫn từng bước làm diều",
+      "Trang trò chơi điện tử có thả diều"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Chọn kết quả đúng với mục đích tìm kiếm.\nDấu hiệu nhận biết: từ khoá cho biết con muốn \"cách làm\" một đồ vật.\nCách nghĩ: đọc tiêu đề từng kết quả, tự hỏi: trang này có giúp con làm được chiếc diều không?\nTự kiểm tra: những trang quảng cáo, trò chơi đôi khi cũng hiện ra – chúng có liên quan đến điều con cần không?"
@@ -2820,10 +2820,10 @@
      "id": "t7-q22",
      "q": "Em gõ từ khoá \"cây\" nhưng nhận được rất nhiều kết quả không liên quan. Em nên làm gì?",
      "options": [
-      "Tắt máy và không tìm nữa",
-      "Gõ từ khoá bằng chữ in hoa",
-      "Xoá bớt từ khoá thành một chữ cái",
-      "Thêm từ để từ khoá cụ thể hơn, ví dụ \"cây bàng mùa đông\""
+      "Tắt máy, không tìm nữa vì trên mạng không có thông tin",
+      "Giữ nguyên từ khoá nhưng gõ lại bằng chữ in hoa \"CÂY\"",
+      "Xoá bớt từ khoá, chỉ để lại một chữ cái, ví dụ \"c\"",
+      "Thêm từ cho cụ thể hơn, ví dụ \"cây bàng mùa đông\""
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách sửa từ khoá khi kết quả quá nhiều, lan man.\nDấu hiệu nhận biết: từ khoá chỉ có một từ rất chung.\nCách nghĩ: từ khoá càng chung thì kết quả càng rộng. Muốn thu hẹp, con nên làm từ khoá dài hơn, rõ hơn hay ngắn đi?\nTự kiểm tra: chữ in hoa hay chữ thường thường cho kết quả giống nhau – đó không phải cách thu hẹp."
@@ -2844,10 +2844,10 @@
      "id": "t7-q24",
      "q": "Từ khoá có đặt trong dấu ngoặc kép \"học sinh lớp 6\" sẽ cho kết quả là các trang:",
      "options": [
-      "Chứa đúng nguyên cụm \"học sinh lớp 6\" theo đúng thứ tự",
-      "Không chứa chữ nào trong cụm từ",
-      "Chỉ chứa chữ \"lớp\"",
-      "Chỉ có hình ảnh"
+      "Chứa đúng nguyên cụm từ, đúng thứ tự",
+      "Không chứa chữ nào có trong cụm từ",
+      "Chứa chữ \"lớp\" và bỏ các chữ còn lại",
+      "Gồm toàn hình ảnh, không có chữ viết"
      ],
      "answer": 0,
      "recall": true,
@@ -2857,10 +2857,10 @@
      "id": "t7-q25",
      "q": "Em cần tìm thông tin cho bài \"Các loài chim ở Việt Nam\". Thứ tự làm nào hợp lí nhất?",
      "options": [
-      "Chọn đại một trang bất kì rồi chép hết",
-      "Chép bài của bạn",
-      "Chọn từ khoá -> tìm kiếm -> đọc, chọn lọc từ nguồn tin cậy -> ghi chép ý chính và ghi nguồn",
-      "Tìm một lần và tin ngay kết quả đầu tiên"
+      "Mở một trang bất kì -> chép hết -> không ghi nguồn",
+      "Mượn bài của bạn -> chép lại -> ghi tên mình vào bài",
+      "Chọn từ khoá -> tìm -> chọn nguồn tin cậy -> ghi chép, ghi nguồn",
+      "Tìm một lần -> mở kết quả đầu tiên -> tin và chép ngay vào bài"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách làm hợp lí khi tìm thông tin cho bài tập.\nDấu hiệu nhận biết: nhớ các bước tìm kiếm và phần chọn lọc kết quả.\nCách nghĩ: nhớ lại các bước tìm kiếm và phần \"Chọn lọc và sử dụng kết quả tìm kiếm\". Lựa chọn nào làm đúng theo tinh thần đó?\nTự kiểm tra: tưởng tượng làm theo lựa chọn của con: bài làm có thông tin chính xác và có trung thực không?"
@@ -2894,10 +2894,10 @@
      "id": "t7-q28",
      "q": "Kết quả tìm kiếm với từ khoá \"bánh chưng\" có hàng triệu trang. Điều này cho thấy:",
      "options": [
-      "Máy tìm kiếm bị hỏng",
-      "Chỉ có một trang nói về bánh chưng",
-      "Không nên tìm kiếm trên Internet",
-      "Trên Internet có rất nhiều trang chứa từ khoá đó, cần chọn lọc"
+      "Máy tìm kiếm bị hỏng nên đưa ra quá nhiều kết quả",
+      "Chỉ có một trang nói về bánh chưng, được đếm nhiều lần",
+      "Thông tin trên Internet đều sai, không nên tìm kiếm",
+      "Có rất nhiều trang chứa từ khoá đó, cần chọn lọc"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Ý nghĩa của số lượng kết quả rất lớn.\nDấu hiệu nhận biết: \"hàng triệu trang\".\nCách nghĩ: thông tin trên Internet có phong phú không? Với rất nhiều kết quả như vậy, con có đọc hết được không, hay phải chọn?\nTự kiểm tra: con số hàng triệu có mâu thuẫn với câu \"chỉ có một trang\" không?"
@@ -2906,10 +2906,10 @@
      "id": "t7-q29",
      "q": "Để tìm từ khoá phù hợp cho câu hỏi \"Sông nào dài nhất Việt Nam?\", cách làm tốt là:",
      "options": [
-      "Gõ một chữ \"sông\"",
-      "Gõ \"nhất\"",
-      "Gõ tên một bài hát về sông",
-      "Chọn các từ chính: \"sông dài nhất Việt Nam\""
+      "Gõ một từ chung nhất: \"sông\"",
+      "Gõ một từ chỉ mức độ: \"nhất\"",
+      "Gõ tên một bài hát viết về dòng sông quê",
+      "Gõ các từ chính: \"sông dài nhất Việt Nam\""
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Cách rút từ khoá từ một câu hỏi.\nDấu hiệu nhận biết: từ khoá nên giữ các từ chính, bỏ các từ hỏi như \"nào\", dấu chấm hỏi.\nCách nghĩ: gạch chân những từ chính trong câu hỏi: đối tượng cần tìm là gì, đặc điểm gì, ở phạm vi nào? Bỏ các từ để hỏi.\nTự kiểm tra: từ khoá con chọn có giữ đủ ba ý: đối tượng, đặc điểm, phạm vi không?"
@@ -2918,10 +2918,10 @@
      "id": "t7-q30",
      "q": "Bạn Hoa đọc trên một trang web lạ rằng \"Ăn kẹo giúp răng chắc khoẻ\". Hoa nên làm gì?",
      "options": [
-      "Tin ngay và ăn thật nhiều kẹo",
-      "Chia sẻ cho cả lớp",
-      "Kiểm tra lại ở các nguồn tin cậy như trang y tế, hỏi bố mẹ, thầy cô",
-      "Viết bình luận chê bai trang web"
+      "Tin ngay và ăn thật nhiều kẹo cho răng chắc",
+      "Chia sẻ cho cả lớp để các bạn cùng làm theo",
+      "Kiểm tra ở nguồn tin cậy, hỏi bố mẹ, thầy cô",
+      "Viết bình luận chê bai người đã lập trang web"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách xử lí khi gặp thông tin đáng ngờ.\nDấu hiệu nhận biết: \"trang web lạ\", nội dung trái với điều con đã biết về giữ gìn răng miệng.\nCách nghĩ: thông tin này có đáng tin không? Ai hoặc nguồn nào có thể giúp Hoa kiểm tra lại cho chắc chắn?\nTự kiểm tra: nếu tin sai mà Hoa chia sẻ cho cả lớp thì điều gì có thể xảy ra?"
@@ -2983,10 +2983,10 @@
      "id": "t8-q1",
      "q": "Thư điện tử là:",
      "options": [
-      "Thư viết tay gửi qua bưu điện",
-      "Dịch vụ gửi và nhận thư thông qua mạng Internet",
-      "Một loại điện thoại",
-      "Một trình duyệt web"
+      "Thư viết tay được gửi đi qua bưu điện",
+      "Dịch vụ gửi và nhận thư qua mạng Internet",
+      "Một loại điện thoại có màn hình cảm ứng",
+      "Một trình duyệt dùng để xem các trang web"
      ],
      "answer": 1,
      "recall": true,
@@ -3034,10 +3034,10 @@
      "id": "t8-q5",
      "q": "Ưu điểm nào sau đây là của thư điện tử?",
      "options": [
-      "Không cần kết nối Internet",
-      "Gửi nhanh, có thể gửi cùng lúc cho nhiều người",
-      "Không bao giờ nhận thư rác",
-      "Không cần tài khoản"
+      "Gửi được ngay cả khi máy không có Internet",
+      "Gửi nhanh, gửi được cho nhiều người cùng lúc",
+      "Tự lọc sạch nên không bao giờ nhận thư rác",
+      "Dùng được ngay mà không cần có tài khoản"
      ],
      "answer": 1,
      "recall": true,
@@ -3047,10 +3047,10 @@
      "id": "t8-q6",
      "q": "Nhược điểm của thư điện tử là:",
      "options": [
-      "Gửi rất chậm, mất nhiều tháng",
-      "Có thể nhận thư rác, thư lừa đảo hoặc chứa virus",
-      "Không gửi được ảnh",
-      "Chỉ gửi được cho một người"
+      "Gửi rất chậm, mất nhiều tháng mới tới nơi",
+      "Có thể nhận thư rác, thư lừa đảo, virus",
+      "Gửi được chữ nhưng không gửi được ảnh",
+      "Mỗi lần chỉ gửi được cho một người nhận"
      ],
      "answer": 1,
      "recall": true,
@@ -3060,10 +3060,10 @@
      "id": "t8-q7",
      "q": "Khi soạn thư, ô \"Đến\" (To) dùng để điền:",
      "options": [
-      "Nội dung thư",
-      "Địa chỉ thư điện tử của người nhận",
-      "Mật khẩu của em",
-      "Tên tệp đính kèm"
+      "Nội dung chính của bức thư",
+      "Địa chỉ thư của người nhận",
+      "Mật khẩu thư điện tử của em",
+      "Tên của tệp được đính kèm"
      ],
      "answer": 1,
      "recall": true,
@@ -3147,10 +3147,10 @@
      "id": "t8-q14",
      "q": "Em nhận được thư từ địa chỉ lạ, có tệp đính kèm tên \"quatang.exe\" và lời mời \"Mở ngay để nhận quà\". Em nên:",
      "options": [
-      "Mở ngay tệp đính kèm",
-      "Chuyển tiếp cho cả lớp",
+      "Mở ngay tệp đính kèm để kịp nhận quà",
+      "Chuyển tiếp cho cả lớp cùng nhận quà",
       "Không mở, xoá thư và báo cho người lớn",
-      "Trả lời thư để xin thêm quà"
+      "Trả lời thư để xin thêm một phần quà"
      ],
      "answer": 2,
      "hint": "Đề hỏi gì? Cách xử lí thư lạ đáng ngờ.\nDấu hiệu nhận biết: người gửi lạ + tệp đính kèm lạ + lời mời quà hấp dẫn -> dấu hiệu thường gặp của thư lừa đảo, chứa virus.\nCách nghĩ: nếu tệp đó là virus, mở ra thì máy của con sẽ ra sao? Chuyển cho bạn thì điều gì xảy ra với máy của các bạn?\nTự kiểm tra: việc con chọn có giữ an toàn cho máy của con và của người khác không?"
@@ -3172,10 +3172,10 @@
      "id": "t8-q16",
      "q": "Để sử dụng thư điện tử, trước tiên em cần có:",
      "options": [
-      "Một tài khoản thư điện tử",
-      "Một máy in",
+      "Một tài khoản thư",
+      "Một chiếc máy in",
       "Một chiếc loa",
-      "Một con tem"
+      "Một con tem thư"
      ],
      "answer": 0,
      "recall": true,
@@ -3221,10 +3221,10 @@
      "id": "t8-q20",
      "q": "Bạn thân xin mật khẩu thư điện tử của em để \"xem giúp thư\". Em nên làm gì?",
      "options": [
-      "Đưa ngay vì là bạn thân",
-      "Viết mật khẩu lên bảng lớp",
-      "Đổi mật khẩu thành tên của bạn",
-      "Không đưa mật khẩu, vì mật khẩu cần được giữ bí mật"
+      "Đưa ngay, vì bạn thân thì không cần giấu gì",
+      "Viết lên bảng lớp để bạn dễ nhớ, dễ dùng",
+      "Đổi mật khẩu thành tên của bạn cho dễ nhớ",
+      "Không đưa, vì mật khẩu cần được giữ bí mật"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Có nên chia sẻ mật khẩu cho bạn không.\nDấu hiệu nhận biết: mật khẩu là chìa khoá bảo vệ tài khoản.\nCách nghĩ: nếu người khác biết mật khẩu, họ có thể làm gì với tài khoản của con – đọc thư riêng, gửi thư mạo danh? Dù là bạn thân, việc lộ mật khẩu có an toàn không?\nTự kiểm tra: nhớ quy tắc an toàn trong bài: mật khẩu có được chia sẻ cho người khác không?"
@@ -3246,10 +3246,10 @@
      "id": "t8-q22",
      "q": "So với thư gửi qua bưu điện, thư điện tử có ưu điểm gì?",
      "options": [
-      "Tới nơi nhanh hơn rất nhiều, chi phí thấp",
-      "Phải dán tem",
-      "Cần nhiều ngày mới tới",
-      "Không gửi được ra nước ngoài"
+      "Tới nơi nhanh hơn, chi phí thấp",
+      "Có dán tem đẹp trên phong bì thư",
+      "Cần nhiều ngày mới tới nơi nhận",
+      "Gửi trong nước chứ không ra nước ngoài"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? So sánh thư điện tử với thư giấy.\nDấu hiệu nhận biết: thư điện tử đi qua Internet.\nCách nghĩ: gửi ảnh cho bạn ở nước ngoài: bằng bưu điện mất bao lâu, bằng thư điện tử mất bao lâu? Có phải trả tiền tem không?\nTự kiểm tra: lựa chọn của con có thật sự là điều tốt hơn thư giấy không, hay lại là một điểm bất tiện?"
@@ -3270,10 +3270,10 @@
      "id": "t8-q24",
      "q": "Phần \"Chủ đề\" (tiêu đề) của thư điện tử dùng để:",
      "options": [
-      "Ghi địa chỉ người nhận",
-      "Ghi mật khẩu",
-      "Đính kèm tệp",
-      "Cho người nhận biết ngắn gọn thư nói về việc gì"
+      "Ghi địa chỉ thư điện tử của người nhận",
+      "Ghi mật khẩu để người nhận mở được thư",
+      "Đính kèm tệp ảnh hoặc tệp văn bản",
+      "Cho biết ngắn gọn thư nói về việc gì"
      ],
      "answer": 3,
      "recall": true,
@@ -3296,9 +3296,9 @@
      "id": "t8-q26",
      "q": "Điều kiện nào là cần thiết để gửi được thư điện tử?",
      "options": [
-      "Máy phải có máy in",
-      "Phải có tem thư",
-      "Phải biết địa chỉ nhà người nhận",
+      "Máy tính được nối với một chiếc máy in còn mực",
+      "Phong bì đã dán tem và ghi đủ tên người gửi",
+      "Địa chỉ nhà và số điện thoại của người nhận thư",
       "Thiết bị có kết nối Internet và tài khoản thư"
      ],
      "answer": 3,
@@ -3309,10 +3309,10 @@
      "id": "t8-q27",
      "q": "Em gửi thư cho bạn nhưng gõ sai một chữ trong địa chỉ người nhận. Điều gì có thể xảy ra?",
      "options": [
-      "Thư vẫn chắc chắn tới đúng bạn",
-      "Máy tính tự sửa đúng địa chỉ",
-      "Thư tự chuyển thành thư giấy",
-      "Thư có thể không gửi được hoặc tới nhầm người khác"
+      "Thư vẫn chắc chắn tới đúng hộp thư của bạn",
+      "Máy tính tự sửa lại cho đúng địa chỉ của bạn",
+      "Thư tự chuyển thành thư giấy gửi qua bưu điện",
+      "Thư không gửi được hoặc tới nhầm người khác"
      ],
      "answer": 3,
      "hint": "Đề hỏi gì? Hậu quả của việc gõ sai địa chỉ thư.\nDấu hiệu nhận biết: mỗi địa chỉ thư là duy nhất – sai một chữ là thành địa chỉ khác.\nCách nghĩ: giống như ghi sai số nhà trên phong bì: lá thư sẽ đi đâu? Địa chỉ bị gõ sai có chắc là của một ai đó không?\nTự kiểm tra: máy tính có biết con định gửi cho ai để tự sửa giúp không?"
@@ -3321,10 +3321,10 @@
      "id": "t8-q28",
      "q": "Thứ tự đúng để gửi một thư mới là:",
      "options": [
-      "Gửi -> Soạn thư -> điền người nhận",
-      "Đăng nhập -> Soạn thư -> điền người nhận, chủ đề, nội dung -> Gửi",
-      "Điền nội dung -> Đăng xuất -> Gửi",
-      "Đăng xuất -> Soạn thư -> Gửi"
+      "Gửi -> đăng nhập -> soạn thư -> điền thông tin",
+      "Đăng nhập -> soạn thư -> điền thông tin -> gửi",
+      "Soạn thư -> điền thông tin -> đăng xuất -> gửi",
+      "Đăng xuất -> soạn thư -> điền thông tin -> gửi"
      ],
      "answer": 1,
      "hint": "Đề hỏi gì? Trình tự gửi một thư mới.\nDấu hiệu nhận biết: phải vào được hộp thư thì mới soạn được; soạn xong mới gửi.\nCách nghĩ: việc nào phải làm đầu tiên để vào tài khoản? Việc nào phải làm cuối cùng?\nTự kiểm tra: nếu đã đăng xuất rồi thì có soạn và gửi thư được nữa không?"
@@ -3347,9 +3347,9 @@
      "q": "Em nhận được thư tự xưng là \"ngân hàng\", yêu cầu gửi tên đăng nhập và mật khẩu để \"xác minh tài khoản\". Đây có thể là:",
      "options": [
       "Thư lừa đảo nhằm lấy cắp thông tin",
-      "Thư cảm ơn từ bạn bè",
-      "Thư thông báo bài tập",
-      "Thư nháp của em"
+      "Thư cảm ơn của một người bạn cũ",
+      "Thư thông báo bài tập của thầy cô",
+      "Thư nháp mà em đã soạn nhưng chưa gửi"
      ],
      "answer": 0,
      "hint": "Đề hỏi gì? Nhận diện loại thư này.\nDấu hiệu nhận biết: thư đòi mật khẩu – thông tin phải luôn giữ bí mật.\nCách nghĩ: một tổ chức đáng tin có bao giờ xin mật khẩu của con qua thư không? Kẻ xấu muốn có mật khẩu để làm gì?\nTự kiểm tra: nếu con gửi mật khẩu đi, điều gì có thể xảy ra với tài khoản của con? Dựa vào đó để gọi đúng tên loại thư này."
