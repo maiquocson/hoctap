@@ -1,0 +1,3338 @@
+{
+ "title": "Tin học lớp 7 – Học kỳ 1",
+ "lessons": [
+  {
+   "id": "t1",
+   "title": "Bài 1. Thiết bị vào – ra",
+   "theory": {
+    "intro": "Bài này con tìm hiểu các thiết bị đưa dữ liệu vào máy tính (thiết bị vào) và đưa dữ liệu từ máy tính ra ngoài (thiết bị ra), sự đa dạng của chúng, và các quy tắc sử dụng máy tính an toàn.",
+    "sections": [
+     {
+      "heading": "1. Thiết bị vào và thiết bị ra",
+      "content": "Thiết bị vào dùng để đưa dữ liệu và lệnh vào máy tính. Ví dụ: bàn phím, chuột, micro, máy quét, webcam, máy ảnh số.\nThiết bị ra đưa dữ liệu từ máy tính ra ngoài để con người nhận biết được. Ví dụ: màn hình, máy in, loa, tai nghe, máy chiếu.\nMỗi thiết bị thường làm việc với một dạng thông tin: micro, loa làm việc với âm thanh; máy ảnh, máy quét làm việc với hình ảnh; bàn phím làm việc với chữ và số.",
+      "examples": [
+       "Hoạt động 1 trong sách: khi con nói vào micro, micro thu âm thanh và đưa vào máy tính -> micro là thiết bị vào. Loa nhận dữ liệu từ máy tính và phát ra âm thanh -> loa là thiết bị ra.",
+       "Câu hỏi trong sách: máy ảnh nhập dữ liệu dạng hình ảnh vào máy tính; thiết bị xuất dữ liệu âm thanh ra ngoài là loa."
+      ]
+     },
+     {
+      "heading": "2. Sự đa dạng của thiết bị vào – ra",
+      "content": "Thiết bị vào – ra được thiết kế rất phong phú để đáp ứng nhiều nhu cầu khác nhau.\nChuột có nhiều loại: chuột có dây, chuột không dây, chuột quang...\nCó thiết bị thay thế chuột: tấm cảm ứng (touchpad) trên máy tính xách tay, màn hình cảm ứng.\nCó thiết bị vừa là thiết bị vào vừa là thiết bị ra: màn hình cảm ứng (vừa hiện hình, vừa nhận thao tác chạm của ngón tay), tai nghe có gắn micro.\nMột số thiết bị vào – ra còn có chức năng lưu trữ, xử lí dữ liệu: loa thông minh kết nối không dây với điện thoại, Internet; máy ảnh, máy ghi hình kĩ thuật số lưu và xử lí ảnh, video ở mức đơn giản.",
+      "examples": [
+       "Máy chiếu là thiết bị ra: chiếu văn bản, hình ảnh từ máy tính lên màn chiếu.",
+       "Bộ điều khiển trò chơi (tay cầm chơi game) là thiết bị vào: gửi lệnh điều khiển nhân vật vào máy tính."
+      ]
+     },
+     {
+      "heading": "3. Kết nối thiết bị đúng cách",
+      "content": "Mỗi thiết bị cắm vào đúng loại cổng của nó (cổng USB, cổng màn hình, cổng âm thanh, cổng mạng...).\nCắm đầu nối không đúng cổng có thể làm thiết bị không hoạt động, hỏng thiết bị hoặc hỏng đầu nối.\nNên cắm nguồn điện SAU KHI đã kết nối xong các thiết bị, để an toàn điện và tránh chập cháy.",
+      "examples": [
+       "Khi lắp máy tính ở phòng máy: nối chuột, bàn phím, màn hình vào thân máy trước, cuối cùng mới cắm điện và bật máy."
+      ]
+     },
+     {
+      "heading": "4. Sử dụng máy tính an toàn",
+      "content": "Máy tính là thiết bị phức tạp, dùng điện và kết nối nhiều thiết bị khác. Thao tác thiếu cẩn thận có thể làm hỏng thiết bị và mất dữ liệu.\nNguyên tắc trong sách: đọc kĩ hướng dẫn của nhà sản xuất trước khi dùng; kết nối các thiết bị đúng cách; giữ nơi làm việc gọn gàng, ngăn nắp, sạch sẽ, khô ráo.\nTắt máy an toàn bằng lệnh Shut down, không rút dây nguồn hay giữ nút nguồn khi máy đang chạy.\nKhông vừa ăn uống vừa dùng máy tính: thức ăn, nước có thể rơi vào bàn phím, làm hỏng linh kiện.\nTay khô, sạch; gõ phím nhẹ nhàng; không chạm vào phần kim loại, dây điện hở.",
+      "examples": [
+       "Luyện tập trong sách: đang làm việc với tệp trên thẻ nhớ, thứ tự tắt máy an toàn là: lưu nội dung tệp -> đóng tệp -> chọn Safe To Remove Hardware để ngắt thẻ nhớ -> chọn Shut down.",
+       "Vận dụng: máy in in ra kí hiệu lạ do dữ liệu bị virus làm sai -> cần diệt virus ở máy tính, vì máy in chỉ in ra những gì máy tính gửi tới."
+      ]
+     }
+    ],
+    "memorize": [
+     "Thiết bị vào: đưa dữ liệu, lệnh vào máy tính (bàn phím, chuột, micro, máy quét, webcam, máy ảnh).",
+     "Thiết bị ra: đưa dữ liệu từ máy tính ra ngoài (màn hình, máy in, loa, tai nghe, máy chiếu).",
+     "Màn hình cảm ứng, tai nghe có micro vừa là thiết bị vào vừa là thiết bị ra.",
+     "Kết nối thiết bị đúng cổng; cắm nguồn điện sau cùng.",
+     "Tắt máy bằng lệnh Shut down; ngắt thẻ nhớ/USB bằng Safe To Remove Hardware.",
+     "Giữ nơi làm việc gọn gàng, sạch sẽ, khô ráo; không ăn uống khi dùng máy tính."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t1-q1",
+     "q": "Thiết bị vào của máy tính có chức năng gì?",
+     "options": [
+      "Đưa dữ liệu từ máy tính ra ngoài",
+      "Đưa dữ liệu và lệnh vào máy tính",
+      "Lưu trữ dữ liệu lâu dài",
+      "Cung cấp điện cho máy tính"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nhiệm vụ của nhóm thiết bị vào.\nDấu hiệu nhận biết: chữ \"vào\" cho biết hướng đi của dữ liệu.\nCách nghĩ: khi con gõ phím, chữ đi từ tay con vào đâu?\nTự kiểm tra: thiết bị vào không làm nhiệm vụ cấp điện – loại đáp án đó."
+    },
+    {
+     "id": "t1-q2",
+     "q": "Thiết bị ra của máy tính có chức năng gì?",
+     "options": [
+      "Đưa dữ liệu và lệnh từ người dùng vào máy tính",
+      "Chuyển thông tin bên ngoài thành dữ liệu trong máy",
+      "Điều khiển hoạt động chung của máy tính",
+      "Đưa dữ liệu từ máy tính ra để con người nhận biết"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nhiệm vụ của nhóm thiết bị ra.\nDấu hiệu nhận biết: chữ \"ra\" – dữ liệu đi từ máy tính ra phía con người.\nCách nghĩ: màn hình, loa giúp con nhìn, nghe được gì? Dữ liệu đó đến từ đâu?\nTự kiểm tra: điều khiển hoạt động chung là việc của hệ điều hành, không phải thiết bị."
+    },
+    {
+     "id": "t1-q3",
+     "q": "Trong Hoạt động 1 của sách, micro là thiết bị gì?",
+     "options": [
+      "Thiết bị vào",
+      "Thiết bị ra",
+      "Thiết bị lưu trữ",
+      "Vừa là thiết bị vào vừa là thiết bị ra"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Xếp micro vào nhóm thiết bị.\nDấu hiệu nhận biết: micro thu tiếng nói của con.\nCách nghĩ: âm thanh đi từ miệng con, qua micro, rồi đi tới đâu? Hướng đó là vào hay ra máy tính?\nTự kiểm tra: micro có tự phát ra tiếng cho con nghe không?"
+    },
+    {
+     "id": "t1-q4",
+     "q": "Thiết bị nào xuất dữ liệu âm thanh từ máy tính ra ngoài?",
+     "options": [
+      "Micro",
+      "Máy quét",
+      "Loa",
+      "Webcam"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thiết bị phát âm thanh từ máy tính cho người nghe.\nDấu hiệu nhận biết: \"xuất ... ra ngoài\" -> thiết bị ra; dạng dữ liệu là âm thanh.\nCách nghĩ: khi xem phim trên máy tính, con nghe tiếng nhờ thiết bị nào?\nTự kiểm tra: thiết bị con chọn phải là thiết bị ra, không phải thiết bị thu tiếng hay thu hình."
+    },
+    {
+     "id": "t1-q5",
+     "q": "Máy ảnh số nhập dữ liệu dạng nào vào máy tính?",
+     "options": [
+      "Âm thanh",
+      "Văn bản",
+      "Hình ảnh",
+      "Con số"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Dạng dữ liệu mà máy ảnh đưa vào máy tính.\nDấu hiệu nhận biết: máy ảnh dùng để chụp.\nCách nghĩ: sau khi chụp, con chép từ máy ảnh sang máy tính những tệp gì?\nTự kiểm tra: âm thanh do micro thu, chữ do bàn phím gõ – máy ảnh thu thứ khác."
+    },
+    {
+     "id": "t1-q6",
+     "q": "Nhóm nào gồm toàn thiết bị vào?",
+     "options": [
+      "Bàn phím, chuột, micro",
+      "Chuột, loa, máy in",
+      "Bàn phím, chuột, màn hình",
+      "Màn hình, loa, máy chiếu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhóm mà thiết bị nào cũng đưa dữ liệu vào máy tính.\nDấu hiệu nhận biết: chữ \"toàn\" – chỉ cần một thiết bị ra là nhóm đó sai.\nCách nghĩ: xét từng nhóm, tìm xem có thiết bị nào dùng để hiện hình, in giấy hay phát tiếng không.\nTự kiểm tra: đọc lại nhóm đã chọn, hỏi từng thiết bị: \"Nó đưa dữ liệu vào máy à?\""
+    },
+    {
+     "id": "t1-q7",
+     "q": "Nhóm nào gồm toàn thiết bị ra?",
+     "options": [
+      "Màn hình, bàn phím, loa",
+      "Máy in, máy quét, loa",
+      "Chuột, máy in, máy chiếu",
+      "Màn hình, máy in, loa"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhóm mà thiết bị nào cũng đưa dữ liệu từ máy tính ra.\nDấu hiệu nhận biết: chỉ cần có một thiết bị dùng để nhập là nhóm sai.\nCách nghĩ: máy quét, chuột, bàn phím dùng để làm gì – đưa vào hay lấy ra?\nTự kiểm tra: mỗi thiết bị trong nhóm con chọn đều phải giúp con nhìn, nghe hoặc cầm được kết quả."
+    },
+    {
+     "id": "t1-q8",
+     "q": "Thiết bị nào vừa là thiết bị vào vừa là thiết bị ra?",
+     "options": [
+      "Màn hình thường",
+      "Màn hình cảm ứng",
+      "Bàn phím",
+      "Máy in"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thiết bị làm được cả hai việc: nhận dữ liệu và hiển thị dữ liệu.\nDấu hiệu nhận biết: \"vừa ... vừa ...\" – thiết bị có hai chức năng.\nCách nghĩ: trên điện thoại, con vừa nhìn hình vừa chạm ngón tay để ra lệnh trên bộ phận nào?\nTự kiểm tra: màn hình thường chỉ hiện hình, không nhận được cái chạm tay."
+    },
+    {
+     "id": "t1-q9",
+     "q": "Bộ tai nghe có gắn micro dùng cho máy tính là loại thiết bị gì?",
+     "options": [
+      "Vừa là thiết bị vào vừa là thiết bị ra",
+      "Chỉ là thiết bị vào, dùng để thu tiếng",
+      "Chỉ là thiết bị ra, dùng để phát tiếng",
+      "Là thiết bị lưu trữ các tệp âm thanh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Xếp loại bộ tai nghe có micro (Luyện tập 1 trong sách).\nDấu hiệu nhận biết: bộ thiết bị gồm hai phần: tai nghe và micro.\nCách nghĩ: phần tai nghe làm gì với âm thanh? Phần micro làm gì với âm thanh? Gộp lại thì sao?\nTự kiểm tra: bộ này không cất giữ tệp nên không phải thiết bị lưu trữ."
+    },
+    {
+     "id": "t1-q10",
+     "q": "Máy chiếu trong lớp học là thiết bị gì?",
+     "options": [
+      "Thiết bị vào",
+      "Thiết bị lưu trữ",
+      "Thiết bị ra",
+      "Thiết bị xử lí"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Xếp loại máy chiếu.\nDấu hiệu nhận biết: máy chiếu hiện bài giảng từ máy tính lên màn chiếu.\nCách nghĩ: dữ liệu đi từ máy tính tới máy chiếu rồi tới mắt học sinh – đó là hướng vào hay ra?\nTự kiểm tra: máy chiếu không thu nhận gì từ người dùng."
+    },
+    {
+     "id": "t1-q11",
+     "q": "Tay cầm (bộ điều khiển) chơi trò chơi trên máy tính là thiết bị gì?",
+     "options": [
+      "Thiết bị ra",
+      "Thiết bị vào",
+      "Thiết bị lưu trữ",
+      "Hệ điều hành"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Xếp loại bộ điều khiển trò chơi (Hình 1.3a trong sách).\nDấu hiệu nhận biết: người chơi bấm nút để nhân vật chạy, nhảy.\nCách nghĩ: lệnh bấm nút đi từ tay người chơi vào đâu?\nTự kiểm tra: hệ điều hành là phần mềm, không phải đồ vật cầm tay."
+    },
+    {
+     "id": "t1-q12",
+     "q": "Thiết bị nào có thể thay thế chuột trên máy tính xách tay?",
+     "options": [
+      "Loa gắn trong máy",
+      "Đầu đọc thẻ nhớ",
+      "Webcam trên màn hình",
+      "Tấm cảm ứng (touchpad)"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thiết bị giúp di chuyển con trỏ, nháy chọn như chuột.\nDấu hiệu nhận biết: trên máy tính xách tay có một vùng phẳng dưới bàn phím.\nCách nghĩ: khi không có chuột, con rê ngón tay lên đâu để di chuyển con trỏ?\nTự kiểm tra: thiết bị thay chuột phải là thiết bị vào nhận được chuyển động tay."
+    },
+    {
+     "id": "t1-q13",
+     "q": "Webcam là thiết bị gì?",
+     "options": [
+      "Thiết bị ra, hiển thị hình ảnh",
+      "Thiết bị vào, thu hình ảnh đưa vào máy tính",
+      "Thiết bị ra, phát âm thanh",
+      "Thiết bị lưu trữ hình ảnh lâu dài"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Vai trò của webcam.\nDấu hiệu nhận biết: webcam là một loại camera gắn trên máy tính, dùng khi học trực tuyến.\nCách nghĩ: khi học trực tuyến, webcam giúp thầy cô thấy con. Hình của con đi từ đâu vào đâu?\nTự kiểm tra: camera có hiện hình cho chính con xem như màn hình không?"
+    },
+    {
+     "id": "t1-q14",
+     "q": "Vận dụng trong sách: một người đứng trước camera an ninh có biết người ở phòng bảo vệ đang theo dõi mình qua màn hình không? Vì sao?",
+     "options": [
+      "Biết, vì camera là thiết bị ra, phát hình cho người đó xem",
+      "Biết, vì camera vừa thu hình vừa phát hình trở lại",
+      "Không biết, vì camera chỉ thu tiếng nói, không thu hình",
+      "Không biết, vì camera là thiết bị vào, chỉ thu hình đưa vào máy"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Camera an ninh có cho người bị quay thấy gì ngược lại không.\nDấu hiệu nhận biết: camera thuộc nhóm thiết bị nào?\nCách nghĩ: hình ảnh đi theo một chiều: từ camera vào máy tính rồi ra màn hình ở phòng bảo vệ. Người đứng trước camera có nhận lại hình nào không?\nTự kiểm tra: lí do đúng phải dựa vào chức năng thiết bị, và đúng với việc camera an ninh thật sự làm."
+    },
+    {
+     "id": "t1-q15",
+     "q": "Vì sao một số thiết bị như loa thông minh được nói là có thêm chức năng lưu trữ, xử lí dữ liệu?",
+     "options": [
+      "Vì loa kết nối được với điện thoại, Internet để trao đổi dữ liệu",
+      "Vì loa phát được âm thanh to và rõ hơn các loại loa thường",
+      "Vì loa có nút bấm để tăng, giảm âm lượng khi nghe nhạc",
+      "Vì loa thay thế được thân máy tính, màn hình và bàn phím"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Điểm khác của loa thông minh so với loa thường.\nDấu hiệu nhận biết: \"thông minh\" – có thêm khả năng kết nối và xử lí.\nCách nghĩ: loa thông minh nhận nhạc, câu hỏi từ đâu mà không cần dây cắm?\nTự kiểm tra: phát tiếng to hay có nút âm lượng thì loa thường cũng làm được."
+    },
+    {
+     "id": "t1-q16",
+     "q": "Khi lắp đặt máy tính, nên cắm nguồn điện vào lúc nào?",
+     "options": [
+      "Trước khi kết nối bất kì thiết bị nào",
+      "Trong lúc đang cắm chuột và bàn phím",
+      "Sau khi đã kết nối xong các thiết bị",
+      "Không cần cắm nguồn điện"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thứ tự an toàn khi lắp máy (Hoạt động 3 trong sách).\nDấu hiệu nhận biết: liên quan đến an toàn điện, chập cháy.\nCách nghĩ: nếu điện đã chạy mà con vẫn còn đang cắm rút dây nối thì có thể xảy ra điều gì?\nTự kiểm tra: máy tính luôn cần điện, nên loại ý \"không cần\"."
+    },
+    {
+     "id": "t1-q17",
+     "q": "Cắm đầu nối của thiết bị vào sai cổng có thể gây hậu quả gì?",
+     "options": [
+      "Máy tính chạy nhanh hơn nhưng tốn điện hơn",
+      "Dữ liệu trong thiết bị tự động được sao lưu",
+      "Thiết bị không hoạt động, thậm chí bị hỏng",
+      "Không ảnh hưởng gì vì các cổng đều như nhau"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tác hại của việc cắm nhầm cổng.\nDấu hiệu nhận biết: mỗi cổng được thiết kế cho một loại đầu nối.\nCách nghĩ: nếu cố ấn một đầu nối vào cổng không vừa, chuyện gì có thể xảy ra với chân cắm và thiết bị?\nTự kiểm tra: cắm sai thì không thể có lợi cho máy."
+    },
+    {
+     "id": "t1-q18",
+     "q": "Thao tác nào tắt máy tính một cách an toàn?",
+     "options": [
+      "Chọn lệnh Shut down của hệ điều hành",
+      "Rút dây nguồn khỏi ổ điện",
+      "Nhấn giữ nút nguồn vài giây",
+      "Chọn lệnh Restart"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách tắt máy đúng (Câu hỏi trang 9 sách).\nDấu hiệu nhận biết: \"an toàn\" – máy cần đóng các chương trình, ghi dữ liệu xong rồi mới tắt.\nCách nghĩ: cách nào cho hệ điều hành thời gian dọn dẹp trước khi tắt? Restart thì máy có tắt hẳn không?\nTự kiểm tra: rút điện đột ngột có thể làm hỏng dữ liệu – không an toàn."
+    },
+    {
+     "id": "t1-q19",
+     "q": "Vì sao không nên vừa ăn vừa sử dụng máy tính?",
+     "options": [
+      "Vì ánh sáng màn hình làm thức ăn nhanh hỏng",
+      "Vì máy tính sẽ hết pin nhanh hơn bình thường",
+      "Vì khi ăn máy tính sẽ bị mất kết nối Internet",
+      "Vì thức ăn, đồ uống rơi vào máy làm hỏng linh kiện"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lí do của quy tắc \"không ăn uống khi dùng máy\".\nDấu hiệu nhận biết: liên quan tới giữ gìn thiết bị sạch sẽ, khô ráo.\nCách nghĩ: vụn bánh, nước ngọt rơi vào khe bàn phím thì chuyện gì xảy ra?\nTự kiểm tra: ăn uống không ảnh hưởng tới pin hay mạng Internet."
+    },
+    {
+     "id": "t1-q20",
+     "q": "Đang làm việc với một tệp trên thẻ nhớ, các thao tác: a) Chọn Shut down; b) Đóng tệp đang mở trên thẻ nhớ; c) Chọn Safe To Remove Hardware để ngắt thẻ nhớ; d) Lưu nội dung tệp. Thứ tự đúng để tắt máy an toàn là:",
+     "options": [
+      "a – b – c – d",
+      "d – b – c – a",
+      "b – c – a – d",
+      "d – a – c – b"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Sắp xếp các bước tắt máy khi đang dùng thẻ nhớ (Luyện tập 2 trong sách).\nDấu hiệu nhận biết: phải giữ được nội dung tệp và an toàn cho thẻ nhớ.\nCách nghĩ: việc gì phải làm đầu tiên để không mất bài? Tệp còn mở thì có ngắt thẻ nhớ được không? Tắt máy là bước đầu hay cuối?\nTự kiểm tra: nếu tắt máy trước thì các bước sau không làm được nữa."
+    },
+    {
+     "id": "t1-q21",
+     "q": "Việc nào KHÔNG nên làm khi sử dụng máy tính?",
+     "options": [
+      "Chạm vào phần kim loại, dây điện hở của máy",
+      "Đọc kĩ hướng dẫn trước khi dùng thiết bị",
+      "Giữ tay khô, sạch",
+      "Gõ phím nhẹ nhàng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm việc làm sai, có thể nguy hiểm.\nDấu hiệu nhận biết: chữ \"KHÔNG nên\".\nCách nghĩ: việc nào có nguy cơ gây điện giật hoặc làm hỏng máy?\nTự kiểm tra: ba việc còn lại đều nằm trong lời khuyên giữ an toàn của sách."
+    },
+    {
+     "id": "t1-q22",
+     "q": "Theo sách, nơi làm việc với máy tính cần được giữ như thế nào?",
+     "options": [
+      "Ẩm ướt để máy luôn mát",
+      "Bày nhiều đồ ăn để tiện dùng",
+      "Gọn gàng, ngăn nắp, sạch sẽ và khô ráo",
+      "Đặt máy sát cửa sổ đón mưa"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Yêu cầu đối với chỗ đặt máy tính.\nDấu hiệu nhận biết: máy tính dùng điện, sợ nước và bụi.\nCách nghĩ: nơi thế nào thì máy ít bị bụi, ít bị nước làm chập điện?\nTự kiểm tra: mọi lựa chọn liên quan tới nước, đồ ăn đều có hại cho máy."
+    },
+    {
+     "id": "t1-q23",
+     "q": "Nguyên tắc nào sau đây được sách nêu khi sử dụng thiết bị máy tính?",
+     "options": [
+      "Tự ý tháo lắp thiết bị để tìm hiểu",
+      "Đọc kĩ hướng dẫn của nhà sản xuất trước khi dùng",
+      "Cắm thử thiết bị vào mọi cổng cho đến khi vừa",
+      "Tắt máy bằng cách rút dây điện cho nhanh"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Một trong các nguyên tắc an toàn thiết bị.\nDấu hiệu nhận biết: nguyên tắc giúp dùng đúng cách và tránh làm hỏng thiết bị.\nCách nghĩ: trước khi dùng một thiết bị mới, việc gì giúp con biết cách dùng đúng?\nTự kiểm tra: các việc tự ý tháo lắp, cắm thử lung tung đều có thể làm hỏng máy."
+    },
+    {
+     "id": "t1-q24",
+     "q": "Máy in in ra các kí hiệu lạ vì dữ liệu trong máy tính bị virus làm sai. Cần diệt virus ở đâu?",
+     "options": [
+      "Ở máy in",
+      "Ở giấy in",
+      "Ở dây cáp nối máy in",
+      "Ở máy tính"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm nơi chứa nguyên nhân gây lỗi (Vận dụng 2 trong sách).\nDấu hiệu nhận biết: dữ liệu bị sai trước khi được gửi tới máy in.\nCách nghĩ: máy in là thiết bị ra – nó chỉ in đúng những gì nhận được. Vậy dữ liệu bị sai nằm ở đâu?\nTự kiểm tra: giấy và dây cáp không chứa virus."
+    },
+    {
+     "id": "t1-q25",
+     "q": "Máy quét (scanner) dùng để làm gì?",
+     "options": [
+      "In tài liệu từ máy tính ra giấy",
+      "Đưa hình ảnh của tài liệu giấy vào máy tính",
+      "Phát âm thanh từ máy tính",
+      "Chiếu hình lên màn chiếu"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chức năng của máy quét.\nDấu hiệu nhận biết: máy quét là thiết bị vào làm việc với hình ảnh.\nCách nghĩ: khi muốn có bản ảnh của tờ giấy khen trong máy tính, con dùng máy quét thế nào? Dữ liệu đi theo hướng nào?\nTự kiểm tra: in ra giấy là việc của thiết bị ra – ngược hướng với máy quét."
+    },
+    {
+     "id": "t1-q26",
+     "q": "Bạn Minh nói vào micro để ghi âm bài hát rồi mở cho cả lớp nghe qua loa. Thứ tự đường đi của âm thanh là:",
+     "options": [
+      "Loa -> máy tính -> micro",
+      "Máy tính -> micro -> loa",
+      "Micro -> loa -> máy tính",
+      "Micro -> máy tính -> loa"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Dữ liệu âm thanh đi qua các thiết bị theo thứ tự nào.\nDấu hiệu nhận biết: có một thiết bị vào, một thiết bị ra và máy tính ở giữa xử lí.\nCách nghĩ: âm thanh phải vào máy trước, được máy xử lí, rồi mới ra ngoài. Thiết bị nào đứng đầu, thiết bị nào đứng cuối?\nTự kiểm tra: máy tính luôn nằm giữa thiết bị vào và thiết bị ra."
+    },
+    {
+     "id": "t1-q27",
+     "q": "Bàn phím chủ yếu làm việc với dạng dữ liệu nào?",
+     "options": [
+      "Chữ và số (văn bản)",
+      "Hình ảnh chụp",
+      "Âm thanh, tiếng nói",
+      "Đoạn phim (video)"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Dạng dữ liệu con nhập bằng bàn phím.\nDấu hiệu nhận biết: nhìn những kí hiệu in trên các phím.\nCách nghĩ: khi soạn một bài văn trên máy, con dùng bàn phím để nhập gì?\nTự kiểm tra: với mỗi dạng còn lại, thử nghĩ xem thiết bị nào mới thu được dạng đó."
+    },
+    {
+     "id": "t1-q28",
+     "q": "Câu nào đúng về thiết bị vào – ra?",
+     "options": [
+      "Mỗi máy tính chỉ nối được một thiết bị vào và một thiết bị ra",
+      "Chuột chỉ có một loại duy nhất là chuột có dây",
+      "Thiết bị vào – ra rất đa dạng, đáp ứng nhiều nhu cầu khác nhau",
+      "Thiết bị vào – ra không bao giờ lưu trữ được dữ liệu"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhận xét chung về thiết bị vào – ra.\nDấu hiệu nhận biết: nhớ lại mục \"Sự đa dạng của thiết bị\" trong sách.\nCách nghĩ: có bao nhiêu loại chuột? Máy ảnh số có lưu ảnh được không?\nTự kiểm tra: một máy tính có thể nối cả chuột, bàn phím, micro, webcam cùng lúc."
+    },
+    {
+     "id": "t1-q29",
+     "q": "Vận dụng: Quy tắc nào phù hợp nhất để dùng phòng máy tính của trường an toàn?",
+     "options": [
+      "Được tự ý tháo lắp thiết bị khi máy lỗi",
+      "Rời phòng mà không cần tắt máy",
+      "Không mang đồ ăn, thức uống vào phòng máy",
+      "Chạy nhảy trong phòng cho thoải mái"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Một quy tắc nên có ở phòng máy (Vận dụng 3 trong sách).\nDấu hiệu nhận biết: quy tắc phải giúp bảo vệ máy và giữ an toàn cho người dùng.\nCách nghĩ: điều gì dễ làm máy hỏng nhất ở phòng máy? Nước đổ, va chạm, tháo lắp sai...\nTự kiểm tra: tháo lắp thiết bị phải để thầy cô hoặc người có chuyên môn làm."
+    },
+    {
+     "id": "t1-q30",
+     "q": "Cổng USB trên máy tính thường dùng để làm gì?",
+     "options": [
+      "Kết nối nhiều loại thiết bị: chuột, bàn phím, máy in",
+      "Chỉ để cắm dây nguồn điện 220 V cho máy tính",
+      "Chỉ để nối loa và tai nghe với máy tính",
+      "Chỉ để nối máy tính với màn hình máy chiếu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Công dụng của cổng USB.\nDấu hiệu nhận biết: cổng USB rất phổ biến trên máy tính, có nhiều cổng giống nhau.\nCách nghĩ: chuột không dây, USB lưu bài, bàn phím... thường được cắm vào cổng nào?\nTự kiểm tra: nhớ lại những thiết bị con từng cắm vào cổng USB, ý con chọn có đúng với chúng không."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Bài 2. Phần mềm máy tính",
+   "theory": {
+    "intro": "Bài này con phân biệt hai loại phần mềm: hệ điều hành (phần mềm hệ thống) và phần mềm ứng dụng; biết chức năng của hệ điều hành và cách nhận biết loại tệp qua phần mở rộng.",
+    "sections": [
+     {
+      "heading": "1. Hệ điều hành",
+      "content": "Hệ điều hành là phần mềm hệ thống, quản lí và điều khiển hoạt động chung của máy tính, đồng thời cung cấp cho người dùng cách tương tác với máy tính và môi trường để chạy các phần mềm ứng dụng.\nGiống như bạn An trong Hoạt động 1 làm nhóm trưởng: quản lí công việc của cả nhóm, phân công nhiệm vụ và kết nối các thành viên, thay mặt nhóm trao đổi với cô giáo – hệ điều hành \"điều hành\" toàn bộ máy tính.\nVí dụ hệ điều hành: cho máy tính: Windows, macOS, Linux; cho điện thoại, máy tính bảng: Android, iOS.",
+      "examples": [
+       "Điện thoại iPhone chạy hệ điều hành iOS; máy tính xách tay Asus chạy hệ điều hành Windows.",
+       "Câu hỏi trong sách: Windows 7, Windows 10, Windows Phone là hệ điều hành; Windows Explorer KHÔNG phải hệ điều hành (đó là chương trình xem và quản lí tệp, thư mục chạy trên Windows)."
+      ]
+     },
+     {
+      "heading": "2. Chức năng của hệ điều hành",
+      "content": "Hệ điều hành có các chức năng chính:\n- Quản lí các thiết bị và dữ liệu của máy tính, điều khiển chúng phối hợp với nhau (quản lí tệp trên đĩa, điều khiển thiết bị vào – ra...).\n- Cung cấp giao diện để người dùng trao đổi thông tin với máy tính (quản lí giao diện người dùng).\n- Cung cấp môi trường để chạy các phần mềm ứng dụng.\nMáy tính phải có hệ điều hành mới hoạt động được; phần mềm ứng dụng chỉ chạy được khi đã có hệ điều hành.",
+      "examples": [
+       "Câu hỏi trong sách: \"Tạo và chỉnh sửa nội dung tệp hình ảnh\" KHÔNG phải chức năng của hệ điều hành mà là việc của phần mềm ứng dụng (phần mềm vẽ, sửa ảnh)."
+      ]
+     },
+     {
+      "heading": "3. Phần mềm ứng dụng",
+      "content": "Phần mềm ứng dụng là chương trình máy tính giúp người dùng làm những công việc cụ thể, thường xử lí những loại dữ liệu cụ thể.\nVí dụ: Microsoft Word (soạn thảo văn bản), PowerPoint (trình chiếu), Excel (bảng tính), Paint (vẽ), Windows Media Player (nghe nhạc, xem video), trình duyệt web, Zalo, Gmail, Unikey (gõ tiếng Việt)...\nKhi tải và cài phần mềm (ví dụ Scratch), cần chọn phiên bản phù hợp với hệ điều hành của máy; nếu không, phần mềm có thể không chạy được.",
+      "examples": [
+       "Câu hỏi trong sách: Gmail, UnikeyNT, Zalo, Windows Media Player là phần mềm ứng dụng; Linux, Windows 8 là hệ điều hành."
+      ]
+     },
+     {
+      "heading": "4. Phần mở rộng của tệp",
+      "content": "Loại tệp được nhận biết qua phần mở rộng: các kí tự đứng sau dấu chấm cuối cùng trong tên tệp.\nPhần mở rộng cho biết loại tệp và phần mềm ứng dụng nào có thể mở tệp đó.\nMột số phần mở rộng thường gặp:\n- Văn bản Word: .doc, .docx\n- Trình chiếu PowerPoint: .ppt, .pptx\n- Bảng tính Excel: .xls, .xlsx\n- Hình ảnh: .jpg, .png, .bmp\n- Âm thanh, video: .mp3, .mp4, .avi\n- Trang web: .htm, .html\n- Chương trình (tệp chạy được): .exe, .com, .bat, .msi",
+      "examples": [
+       "Tệp TapLamVan.docx có phần mở rộng .docx -> tệp văn bản, mở và sửa bằng Microsoft Word.",
+       "Câu hỏi trong sách: Windows Media Player mở được các tệp .mp3, .avi, .mp4; không mở được tệp .jpg (ảnh) và .txt (văn bản)."
+      ]
+     }
+    ],
+    "memorize": [
+     "Hệ điều hành là phần mềm hệ thống quản lí và điều khiển hoạt động chung của máy tính.",
+     "Hệ điều hành máy tính: Windows, macOS, Linux; điện thoại: Android, iOS.",
+     "Chức năng hệ điều hành: quản lí thiết bị và dữ liệu; cung cấp giao diện người dùng; cung cấp môi trường chạy phần mềm ứng dụng.",
+     "Phần mềm ứng dụng giúp người dùng làm một công việc cụ thể (Word, Excel, PowerPoint, Paint...).",
+     "Phần mở rộng là phần sau dấu chấm cuối cùng của tên tệp, cho biết loại tệp.",
+     ".docx – văn bản; .xlsx – bảng tính; .pptx – trình chiếu; .jpg/.png – ảnh; .mp3 – âm thanh; .mp4 – video; .exe – chương trình."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t2-q1",
+     "q": "Hệ điều hành là gì?",
+     "options": [
+      "Phần mềm ứng dụng giúp soạn thảo và trình bày văn bản",
+      "Phần mềm hệ thống quản lí, điều khiển hoạt động chung của máy",
+      "Thiết bị phần cứng quan trọng nhất nằm trong thân máy",
+      "Phần mềm ứng dụng dùng để vẽ hình và chỉnh sửa ảnh"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Định nghĩa hệ điều hành.\nDấu hiệu nhận biết: chữ \"điều hành\" – giống người nhóm trưởng điều phối cả nhóm.\nCách nghĩ: phần mềm nào phải chạy trước tiên, lo cho mọi phần mềm và thiết bị khác làm việc?\nTự kiểm tra: hệ điều hành là phần mềm, không phải thiết bị cầm nắm được."
+    },
+    {
+     "id": "t2-q2",
+     "q": "Phần mềm nào sau đây KHÔNG phải là hệ điều hành?",
+     "options": [
+      "Windows 7",
+      "Windows 10",
+      "Windows Phone",
+      "Windows Explorer"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tìm cái tên không phải hệ điều hành (Câu hỏi 1 trang 11 sách).\nDấu hiệu nhận biết: cả bốn tên đều bắt đầu bằng \"Windows\" – phải xét phần phía sau.\nCách nghĩ: các phiên bản Windows đánh số là hệ điều hành máy tính; Windows Phone dùng cho điện thoại. Còn \"Explorer\" (người khám phá) là chương trình để duyệt, xem...?\nTự kiểm tra: đừng chọn theo chữ \"Windows\", hãy chọn theo vai trò."
+    },
+    {
+     "id": "t2-q3",
+     "q": "Chức năng nào sau đây KHÔNG phải của hệ điều hành?",
+     "options": [
+      "Tạo và chỉnh sửa nội dung tệp hình ảnh",
+      "Quản lí các tệp trên đĩa",
+      "Điều khiển các thiết bị vào – ra",
+      "Quản lí giao diện người dùng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm việc không thuộc hệ điều hành (Câu hỏi 2 trang 11 sách).\nDấu hiệu nhận biết: hệ điều hành lo việc chung của cả máy; phần mềm ứng dụng lo một công việc cụ thể.\nCách nghĩ: việc nào là một công việc cụ thể, cần một phần mềm riêng như phần mềm vẽ?\nTự kiểm tra: với mỗi việc, hỏi: máy nào bật lên cũng cần việc này, hay chỉ người làm một công việc riêng mới cần?."
+    },
+    {
+     "id": "t2-q4",
+     "q": "Hệ điều hành nào dùng cho điện thoại thông minh?",
+     "options": [
+      "Microsoft Word",
+      "Windows Media Player",
+      "Android",
+      "Excel"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tên một hệ điều hành của điện thoại.\nDấu hiệu nhận biết: ba lựa chọn còn lại là phần mềm làm việc cụ thể (soạn văn bản, nghe nhạc, bảng tính).\nCách nghĩ: điện thoại của nhiều hãng như Samsung, Oppo chạy hệ điều hành có biểu tượng chú rô-bốt xanh tên là gì?\nTự kiểm tra: hệ điều hành không phải phần mềm để soạn thảo hay nghe nhạc."
+    },
+    {
+     "id": "t2-q5",
+     "q": "Hệ điều hành nào được dùng trên điện thoại iPhone?",
+     "options": [
+      "Windows 10",
+      "Linux",
+      "iOS",
+      "Android"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Hệ điều hành của iPhone (ví dụ trong sách).\nDấu hiệu nhận biết: iPhone do hãng Apple sản xuất.\nCách nghĩ: Apple dùng hệ điều hành riêng, tên bắt đầu bằng chữ \"i\" giống tên máy.\nTự kiểm tra: Windows 10, Linux thường dùng cho máy tính."
+    },
+    {
+     "id": "t2-q6",
+     "q": "Nhóm nào gồm toàn hệ điều hành dùng cho máy tính?",
+     "options": [
+      "Windows, macOS, Linux",
+      "Windows, Word, Excel",
+      "Linux, Paint, Zalo",
+      "macOS, PowerPoint, Gmail"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhóm mà tên nào cũng là hệ điều hành máy tính.\nDấu hiệu nhận biết: chỉ cần một phần mềm ứng dụng xen vào là nhóm sai.\nCách nghĩ: Word, Excel, Paint, Zalo, PowerPoint, Gmail – đó là phần mềm điều hành máy hay phần mềm làm việc cụ thể?\nTự kiểm tra: xét lại từng tên trong nhóm con chọn."
+    },
+    {
+     "id": "t2-q7",
+     "q": "Phần mềm ứng dụng là gì?",
+     "options": [
+      "Phần mềm quản lí và điều khiển hoạt động chung của máy tính",
+      "Thiết bị dùng để đưa dữ liệu vào máy tính",
+      "Phần mềm bắt buộc phải có thì máy tính mới khởi động được",
+      "Chương trình máy tính giúp người dùng thực hiện những công việc cụ thể"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Định nghĩa phần mềm ứng dụng.\nDấu hiệu nhận biết: \"ứng dụng\" – áp dụng vào một việc cụ thể như soạn văn bản, vẽ, nghe nhạc.\nCách nghĩ: Word dùng để làm gì? Paint dùng để làm gì? Chúng giống nhau ở điểm nào?\nTự kiểm tra: phần mềm quản lí hoạt động chung là hệ điều hành – loại."
+    },
+    {
+     "id": "t2-q8",
+     "q": "Trong các phần mềm sau, phần mềm nào là phần mềm ứng dụng?",
+     "options": [
+      "Windows 8",
+      "Zalo",
+      "Linux",
+      "macOS"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm phần mềm làm một công việc cụ thể (Câu hỏi 1 trang 12 sách).\nDấu hiệu nhận biết: phần mềm ứng dụng giúp người dùng làm một việc cụ thể và chạy trên hệ điều hành.\nCách nghĩ: với từng tên, tự hỏi: mình mở nó để làm việc gì, hay nó là thứ khởi động cùng máy để điều khiển cả máy?\nTự kiểm tra: phần mềm con chọn phải cài thêm được, và gỡ đi thì máy vẫn chạy."
+    },
+    {
+     "id": "t2-q9",
+     "q": "Vì sao nói hệ điều hành giống như \"người nhóm trưởng\" trong Hoạt động 1 của sách?",
+     "options": [
+      "Vì nó quản lí, điều phối chung và kết nối các thành phần",
+      "Vì nó trực tiếp soạn thảo mọi văn bản thay người dùng",
+      "Vì nó làm một công việc cụ thể như vẽ sơ đồ tư duy",
+      "Vì nó là thiết bị đắt tiền nhất trong bộ máy tính"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh vai trò hệ điều hành với nhóm trưởng.\nDấu hiệu nhận biết: nhóm trưởng An làm các việc: quản lí công việc, phân công, kết nối, thay mặt nhóm trao đổi.\nCách nghĩ: nhóm trưởng có tự làm hết từng phần việc cụ thể không, hay điều phối để mọi người cùng làm?\nTự kiểm tra: hệ điều hành là phần mềm, không phải thiết bị."
+    },
+    {
+     "id": "t2-q10",
+     "q": "Phát biểu nào SAI?",
+     "options": [
+      "Máy tính cần có hệ điều hành mới hoạt động được",
+      "Phần mềm ứng dụng chạy trong môi trường do hệ điều hành cung cấp",
+      "Máy tính muốn hoạt động được bắt buộc phải có phần mềm ứng dụng",
+      "Một máy tính có thể cài nhiều phần mềm ứng dụng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm câu nói sai (Luyện tập 2 trong sách).\nDấu hiệu nhận biết: xét mối quan hệ giữa hệ điều hành và phần mềm ứng dụng.\nCách nghĩ: một máy tính mới chỉ cài hệ điều hành, chưa có Word, Paint... thì có bật lên và dùng được không?\nTự kiểm tra: phần mềm nào là bắt buộc, phần mềm nào cài thêm khi cần?"
+    },
+    {
+     "id": "t2-q11",
+     "q": "Phần mở rộng của tệp là gì?",
+     "options": [
+      "Phần kí tự đứng trước dấu chấm đầu tiên",
+      "Phần kí tự đứng sau dấu chấm cuối cùng trong tên tệp",
+      "Dung lượng của tệp",
+      "Tên thư mục chứa tệp"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Vị trí của phần mở rộng trong tên tệp.\nDấu hiệu nhận biết: tên tệp như BaiTap.docx gồm hai phần ngăn bởi dấu chấm.\nCách nghĩ: phần nào cho biết loại tệp, nằm ở đầu hay ở cuối tên?\nTự kiểm tra: dung lượng và thư mục không phải là một phần của tên tệp."
+    },
+    {
+     "id": "t2-q12",
+     "q": "Phần mở rộng của tệp cho biết điều gì?",
+     "options": [
+      "Ngày tạo tệp và lần sửa gần nhất",
+      "Tên người đã tạo ra tệp đó",
+      "Dung lượng và số trang của tệp",
+      "Loại tệp và phần mềm mở được tệp"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ý nghĩa của phần mở rộng.\nDấu hiệu nhận biết: nhìn .docx hay .mp3 con đoán được tệp đó là gì.\nCách nghĩ: thấy .mp3 con biết đây là tệp gì và mở bằng phần mềm nào?\nTự kiểm tra: ngày tạo, người tạo xem ở thuộc tính tệp, không nằm trong phần mở rộng."
+    },
+    {
+     "id": "t2-q13",
+     "q": "Tệp TapLamVan.docx là loại tệp gì?",
+     "options": [
+      "Tệp hình ảnh của Paint",
+      "Tệp văn bản của Microsoft Word",
+      "Tệp bảng tính của Microsoft Excel",
+      "Tệp chương trình của Windows"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Loại tệp dựa vào phần mở rộng (ví dụ trong sách).\nDấu hiệu nhận biết: phần sau dấu chấm là \"docx\".\nCách nghĩ: \"doc\" là viết tắt của document – tài liệu. Phần mềm nào hay lưu tệp kiểu này?\nTự kiểm tra: tệp ảnh thường là .jpg, .png; tệp chương trình là .exe."
+    },
+    {
+     "id": "t2-q14",
+     "q": "Tệp có phần mở rộng .exe thuộc loại tệp gì?",
+     "options": [
+      "Tệp dữ liệu của Microsoft Word",
+      "Tệp dữ liệu video",
+      "Không có loại tệp này",
+      "Tệp chương trình máy tính"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Ý nghĩa của phần mở rộng .exe (câu hỏi trong sách).\nDấu hiệu nhận biết: \"exe\" là viết tắt của execute – thực thi, chạy.\nCách nghĩ: khi nháy đúp tệp cài đặt phần mềm, máy làm gì? Tệp đó chứa dữ liệu hay chứa lệnh để chạy?\nTự kiểm tra: tệp Word có đuôi .docx, video có đuôi .mp4."
+    },
+    {
+     "id": "t2-q15",
+     "q": "Tệp nào sau đây là tệp hình ảnh?",
+     "options": [
+      "AnhLop7A.jpg",
+      "BaiHat.mp3",
+      "BaoCao.docx",
+      "CaiDat.exe"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhận ra tệp ảnh qua phần mở rộng.\nDấu hiệu nhận biết: phần mở rộng của tệp ảnh thường gặp: .jpg, .png, .bmp.\nCách nghĩ: nhìn phần sau dấu chấm của từng tên tệp, đối chiếu với bảng phần mở rộng.\nTự kiểm tra: đừng nhìn phần tên trước dấu chấm, chỉ nhìn phần mở rộng."
+    },
+    {
+     "id": "t2-q16",
+     "q": "Windows Media Player có thể mở được tệp nào sau đây?",
+     "options": [
+      "ThoiKhoaBieu.txt",
+      "ChanDung.jpg",
+      "NhacNen.mp3",
+      "DiemThi.xlsx"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tệp phù hợp với phần mềm nghe nhạc, xem video (Câu hỏi 2 trang 12 sách).\nDấu hiệu nhận biết: Windows Media Player làm việc với âm thanh và video.\nCách nghĩ: phần mở rộng nào là của tệp âm thanh? .txt, .jpg, .xlsx là tệp gì?\nTự kiểm tra: tệp ảnh và tệp văn bản không phát ra tiếng."
+    },
+    {
+     "id": "t2-q17",
+     "q": "Tệp bài trình chiếu PowerPoint thường có phần mở rộng nào?",
+     "options": [
+      ".docx",
+      ".xlsx",
+      ".pptx",
+      ".mp4"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phần mở rộng của tệp trình chiếu.\nDấu hiệu nhận biết: phần mở rộng thường là viết tắt tên phần mềm hoặc loại tài liệu.\nCách nghĩ: PowerPoint viết tắt bắt đầu bằng hai chữ cái nào? Tìm phần mở rộng tương ứng.\nTự kiểm tra: .docx là Word, .xlsx là Excel."
+    },
+    {
+     "id": "t2-q18",
+     "q": "Tệp nào là tệp bảng tính?",
+     "options": [
+      "DuAnTruongHocXanh.xlsx",
+      "DuAnTruongHocXanh.pptx",
+      "DuAnTruongHocXanh.docx",
+      "DuAnTruongHocXanh.html"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhận ra tệp bảng tính qua phần mở rộng.\nDấu hiệu nhận biết: bốn tệp cùng tên, chỉ khác phần mở rộng.\nCách nghĩ: phần mềm bảng tính Excel lưu tệp với phần mở rộng bắt đầu bằng chữ \"x\" (từ chữ Excel).\nTự kiểm tra: .html là trang web, .pptx là trình chiếu."
+    },
+    {
+     "id": "t2-q19",
+     "q": "Tệp trang web thường có phần mở rộng nào?",
+     "options": [
+      ".exe",
+      ".bmp",
+      ".mp3",
+      ".html"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phần mở rộng của trang web.\nDấu hiệu nhận biết: trang web được viết bằng ngôn ngữ HTML.\nCách nghĩ: phần mở rộng thường lấy theo tên ngôn ngữ viết trang web.\nTự kiểm tra: .bmp là ảnh, .mp3 là âm thanh, .exe là chương trình."
+    },
+    {
+     "id": "t2-q20",
+     "q": "Tên tệp \"Lop7A.BaiTap.docx\" có phần mở rộng là:",
+     "options": [
+      ".BaiTap",
+      ".docx",
+      ".BaiTap.docx",
+      "Lop7A"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Xác định phần mở rộng khi tên tệp có nhiều dấu chấm.\nDấu hiệu nhận biết: phần mở rộng nằm sau dấu chấm CUỐI CÙNG.\nCách nghĩ: đếm các dấu chấm trong tên, tìm dấu chấm cuối cùng rồi đọc phần phía sau nó.\nTự kiểm tra: phần mở rộng không chứa dấu chấm nào ở giữa."
+    },
+    {
+     "id": "t2-q21",
+     "q": "Khi tải phần mềm Scratch về cài đặt, vì sao phải chọn phiên bản phù hợp?",
+     "options": [
+      "Vì phần mềm phải hợp với hệ điều hành của máy mới chạy được",
+      "Vì phiên bản mới nhất của phần mềm luôn không dùng được",
+      "Vì mỗi máy tính chỉ được cài một phần mềm ứng dụng",
+      "Vì Scratch là hệ điều hành nên phải thay cho Windows"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lí do chọn đúng phiên bản (Vận dụng trong sách).\nDấu hiệu nhận biết: có bản cho Windows, bản cho macOS...\nCách nghĩ: phần mềm ứng dụng chạy trong môi trường của ai? Nếu môi trường khác thì sao?\nTự kiểm tra: Scratch là phần mềm ứng dụng để lập trình, không phải hệ điều hành."
+    },
+    {
+     "id": "t2-q22",
+     "q": "Phần mềm nào giúp gõ chữ tiếng Việt có dấu trên máy tính?",
+     "options": [
+      "Windows Explorer",
+      "Linux",
+      "Unikey",
+      "Windows Media Player"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phần mềm ứng dụng hỗ trợ gõ tiếng Việt (có trong câu hỏi trang 12 sách).\nDấu hiệu nhận biết: đây là một công việc cụ thể – gõ dấu tiếng Việt.\nCách nghĩ: khi con gõ \"aa\" mà màn hình hiện \"â\", biểu tượng nào đang bật ở góc màn hình?\nTự kiểm tra: phần mềm con chọn không phải hệ điều hành và không dùng để nghe nhạc."
+    },
+    {
+     "id": "t2-q23",
+     "q": "Bạn Lan muốn chỉnh sửa một bức ảnh chụp lớp. Bạn cần dùng loại phần mềm nào?",
+     "options": [
+      "Hệ điều hành",
+      "Phần mềm ứng dụng xử lí ảnh",
+      "Phần mềm diệt virus",
+      "Phần mềm gõ tiếng Việt"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn loại phần mềm phù hợp với việc sửa ảnh.\nDấu hiệu nhận biết: sửa ảnh là một công việc cụ thể, xử lí dữ liệu hình ảnh.\nCách nghĩ: hệ điều hành lo việc chung; việc cụ thể thì cần phần mềm gì?\nTự kiểm tra: phần mềm diệt virus và bộ gõ không sửa được ảnh."
+    },
+    {
+     "id": "t2-q24",
+     "q": "Hệ điều hành cung cấp môi trường để làm gì?",
+     "options": [
+      "Để in tài liệu ra giấy",
+      "Để sạc pin cho máy",
+      "Để tạo ra các thiết bị mới",
+      "Để chạy các phần mềm ứng dụng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Một chức năng của hệ điều hành.\nDấu hiệu nhận biết: \"môi trường\" – nơi để các phần mềm khác hoạt động.\nCách nghĩ: Word, Paint, Zalo cần \"đứng\" trên cái gì để chạy được?\nTự kiểm tra: in giấy là việc của máy in, sạc pin là việc của bộ sạc."
+    },
+    {
+     "id": "t2-q25",
+     "q": "Câu nào đúng về quan hệ giữa hệ điều hành và phần mềm ứng dụng?",
+     "options": [
+      "Hệ điều hành chỉ chạy được khi đã có phần mềm ứng dụng",
+      "Phần mềm ứng dụng chỉ chạy được khi máy tính đã có hệ điều hành",
+      "Hai loại phần mềm không liên quan gì đến nhau",
+      "Phần mềm ứng dụng điều khiển hệ điều hành"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Loại phần mềm nào cần loại kia.\nDấu hiệu nhận biết: hệ điều hành cung cấp môi trường cho phần mềm khác.\nCách nghĩ: bật máy lên, phần mềm nào khởi động trước? Sau đó con mới mở được gì?\nTự kiểm tra: phần mềm \"điều hành\" không thể bị phần mềm ứng dụng điều khiển."
+    },
+    {
+     "id": "t2-q26",
+     "q": "Tệp có phần mở rộng .mp4 thường là:",
+     "options": [
+      "Tệp văn bản",
+      "Tệp bảng tính",
+      "Tệp chương trình",
+      "Tệp video"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Loại tệp dựa vào phần mở rộng .mp4.\nDấu hiệu nhận biết: phần mở rộng này cùng nhóm với các tệp mở bằng Windows Media Player.\nCách nghĩ: nhớ lại danh sách phần mở rộng trong bài: .docx, .xlsx, .exe thuộc loại nào, còn .mp4?\nTự kiểm tra: nghĩ tới một tệp .mp4 trên điện thoại, khi mở ra con thấy gì?"
+    },
+    {
+     "id": "t2-q27",
+     "q": "Phần mềm nào dùng để soạn thảo văn bản?",
+     "options": [
+      "Microsoft Word",
+      "Microsoft Excel",
+      "Windows Media Player",
+      "Paint"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phần mềm ứng dụng xử lí văn bản.\nDấu hiệu nhận biết: \"soạn thảo văn bản\" – gõ, sửa, trình bày chữ.\nCách nghĩ: phần mềm nào lưu tệp .docx?\nTự kiểm tra: tưởng tượng mở phần mềm con chọn để viết một bài văn: có trang giấy trắng để gõ chữ không?"
+    },
+    {
+     "id": "t2-q28",
+     "q": "Một máy tính bị gỡ mất hệ điều hành thì sẽ thế nào?",
+     "options": [
+      "Máy chạy nhanh hơn vì bớt được một phần mềm nặng",
+      "Vẫn dùng Word, Excel bình thường như trước đó",
+      "Không chạy được Word, Excel hay phần mềm ứng dụng khác",
+      "Phần mềm ứng dụng tự làm thay việc của hệ điều hành"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Vai trò không thể thiếu của hệ điều hành.\nDấu hiệu nhận biết: hệ điều hành quản lí thiết bị và tạo môi trường cho phần mềm ứng dụng.\nCách nghĩ: nếu không còn \"người điều hành\" thì ai quản lí thiết bị, ai cho Word chạy?\nTự kiểm tra: phần mềm ứng dụng không tự chạy khi thiếu hệ điều hành."
+    },
+    {
+     "id": "t2-q29",
+     "q": "Phần mềm nào sau đây là phần mềm ứng dụng dùng để gửi và nhận thư điện tử?",
+     "options": [
+      "Windows 10",
+      "iOS",
+      "Gmail",
+      "Android"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phần mềm ứng dụng làm việc với thư điện tử.\nDấu hiệu nhận biết: có hai điều kiện: là phần mềm ứng dụng, và dùng để gửi, nhận thư.\nCách nghĩ: con đã học thư điện tử ở lớp 6: khi mở hộp thư, con vào dịch vụ nào?\nTự kiểm tra: phần mềm con chọn phải chạy trên một hệ điều hành, chứ không phải chính là hệ điều hành."
+    },
+    {
+     "id": "t2-q30",
+     "q": "Câu nào nêu ĐÚNG ví dụ về chức năng quản lí thiết bị của hệ điều hành?",
+     "options": [
+      "Nhận biết chuột, USB khi cắm vào và điều khiển chúng",
+      "Soạn thảo và định dạng một bài văn cho học sinh",
+      "Chỉnh màu sắc, cắt ghép một bức ảnh chụp lớp",
+      "Tính điểm trung bình của cả lớp trong bảng điểm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Một việc thể hiện hệ điều hành quản lí thiết bị.\nDấu hiệu nhận biết: \"thiết bị\" – chuột, bàn phím, USB, máy in...\nCách nghĩ: khi con cắm USB, ai báo cho con biết máy đã nhận USB?\nTự kiểm tra: việc con chọn phải nói tới thiết bị, không phải một công việc của phần mềm ứng dụng."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Bài 3. Quản lí dữ liệu trong máy tính",
+   "theory": {
+    "intro": "Bài này con học cách tổ chức tệp và thư mục cho dễ tìm, nhận biết tệp chương trình, và các biện pháp bảo vệ dữ liệu: sao lưu, đặt mật khẩu mạnh, dùng phần mềm chống virus. Con cũng thực hành tạo, đổi tên, di chuyển, xoá thư mục.",
+    "sections": [
+     {
+      "heading": "1. Tên tệp, thư mục và cây thư mục",
+      "content": "Tệp và thư mục trong máy tính được tổ chức thành cây thư mục: thư mục lớn chứa thư mục con, thư mục con chứa tệp.\nNên đặt tên tệp, thư mục dễ nhớ và cho biết bên trong chứa gì; như vậy việc tìm kiếm, sử dụng sẽ thuận tiện.\nChương trình máy tính cũng được lưu thành tệp. Trên Windows, tệp chương trình thường có phần mở rộng .exe, .com, .bat, .msi.",
+      "examples": [
+       "Hoạt động 1 trong sách yêu cầu vẽ cây thư mục lưu ảnh và ghi chép của chuyến du lịch. Một cách làm: tạo thư mục DuLich, bên trong có thư mục con theo từng địa điểm (vd HaLong, SaPa), mỗi thư mục chia tiếp thành Anh và GhiChep.",
+       "Đặt tên thư mục \"New Folder (3)\" thì vài tuần sau con không nhớ bên trong có gì; đặt \"Toan7_BaiTapHK1\" thì biết ngay."
+      ]
+     },
+     {
+      "heading": "2. Sao lưu dữ liệu",
+      "content": "Dữ liệu có thể bị mất hoặc hỏng do máy hỏng, virus, xoá nhầm, mất thiết bị... Vì vậy cần sao lưu dữ liệu thường xuyên.\nHai kiểu sao lưu:\n- Sao lưu cục bộ: bản sao ở cùng máy tính với bản gốc hoặc trên thiết bị lưu trữ như ổ cứng ngoài, USB, thẻ nhớ.\n- Sao lưu từ xa: bản sao nằm ngoài máy tính chứa bản gốc, ví dụ trên máy tính khác hoặc trên Internet bằng lưu trữ đám mây (Google Drive, OneDrive...).\nMỗi thiết bị lưu trữ có ưu, nhược điểm: đĩa CD dung lượng nhỏ, cần ổ ghi; đĩa cứng ngoài nhỏ gọn, dung lượng lớn; thẻ nhớ, USB tiện lợi nhưng dễ mất; lưu trữ đám mây tránh được việc rơi, mất, hỏng thiết bị nhưng cần Internet.",
+      "examples": [
+       "Vận dụng trong sách: sao lưu thư mục DuLich lên lưu trữ đám mây -> truy cập được từ máy khác có Internet, ít rủi ro mất dữ liệu."
+      ]
+     },
+     {
+      "heading": "3. Tài khoản, mật khẩu và phần mềm chống virus",
+      "content": "Đặt mật khẩu cho tài khoản trên máy tính và trên Internet giúp ngăn người khác truy cập trái phép vào dữ liệu.\nMật khẩu mạnh nên: dài ít nhất 8 kí tự; có cả chữ số, chữ in hoa, chữ thường và kí hiệu đặc biệt (@, !, #...); không phải là một từ thông thường; không nói mật khẩu cho người khác.\nPhần mềm chống virus (ví dụ Windows Defender) giúp phát hiện và ngăn chặn phần mềm độc hại:\n- Máy tính cần cài phần mềm chống virus, luôn bật chế độ bảo vệ và thường xuyên cập nhật.\n- Không sử dụng phần mềm có nguồn gốc không rõ ràng.",
+      "examples": [
+       "Câu hỏi trong sách: trong các mật khẩu 12345678; AnMinhKhoa; matkhau; 2n#M1nhKh0a thì 2n#M1nhKh0a mạnh nhất vì dài, có chữ hoa, chữ thường, số và kí hiệu đặc biệt.",
+       "Luyện tập trong sách: phần mềm bảo vệ máy tính khỏi virus là Windows Defender; chương trình quản lí tệp và thư mục là File Explorer."
+      ]
+     },
+     {
+      "heading": "4. Thực hành với tệp và thư mục (File Explorer)",
+      "content": "File Explorer là chương trình của Windows để quản lí tệp và thư mục.\n- Tạo thư mục: nháy chuột phải -> New -> Folder; thư mục mới có tên mặc định New Folder, gõ tên mới rồi nhấn Enter.\n- Đổi tên: nháy chuột phải -> Rename.\n- Sao chép: Copy (Ctrl+C) rồi Paste (Ctrl+V) – bản gốc vẫn còn.\n- Di chuyển: Cut (Ctrl+X) rồi Paste (Ctrl+V) – bản gốc chuyển sang chỗ mới.\n- Xoá: nháy chuột phải -> Delete; tệp bị xoá được đưa vào Thùng rác (Recycle Bin) và có thể khôi phục.",
+      "examples": [
+       "Muốn chuyển thư mục HinhAnh vào trong thư mục DuLich: chọn HinhAnh -> Cut -> mở DuLich -> Paste."
+      ]
+     }
+    ],
+    "memorize": [
+     "Đặt tên tệp, thư mục dễ nhớ, cho biết nội dung bên trong.",
+     "Tệp chương trình trên Windows: .exe, .com, .bat, .msi.",
+     "Sao lưu dữ liệu thường xuyên; có sao lưu cục bộ và sao lưu từ xa (đám mây).",
+     "Mật khẩu mạnh: ít nhất 8 kí tự, có chữ hoa, chữ thường, số, kí hiệu đặc biệt, không là từ thông thường.",
+     "Cài phần mềm chống virus, luôn bật và cập nhật; không dùng phần mềm không rõ nguồn gốc.",
+     "File Explorer quản lí tệp, thư mục: New Folder, Rename, Copy, Cut, Paste, Delete."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t3-q1",
+     "q": "Để việc tìm kiếm dữ liệu trong máy tính được dễ dàng, nên đặt tên tệp và thư mục như thế nào?",
+     "options": [
+      "Đặt tên người thân hoặc thú cưng",
+      "Dễ nhớ và cho biết bên trong chứa nội dung gì",
+      "Đặt giống hệt ví dụ trong sách giáo khoa",
+      "Đặt tuỳ ý, không cần theo quy tắc"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách đặt tên giúp tìm lại nhanh (Câu hỏi trang 14 sách).\nDấu hiệu nhận biết: mục đích là \"tìm kiếm dễ dàng\".\nCách nghĩ: một tháng sau mở máy, con nhìn tên thư mục \"Mèo Mun\" có biết trong đó là bài tập môn gì không?\nTự kiểm tra: tên tốt phải giúp chính con hiểu ngay nội dung."
+    },
+    {
+     "id": "t3-q2",
+     "q": "Tên thư mục nào sau đây đặt hợp lí nhất để lưu bài tập Toán học kì 1?",
+     "options": [
+      "New Folder (2)",
+      "abcxyz",
+      "ThuMucMoi",
+      "Toan7_BaiTap_HK1"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chọn tên thư mục rõ nghĩa.\nDấu hiệu nhận biết: tên tốt cho biết bên trong chứa gì.\nCách nghĩ: đọc từng tên, tự hỏi: \"Chỉ nhìn tên, mình đoán được nội dung bên trong không?\"\nTự kiểm tra: New Folder là tên mặc định máy tự đặt, không cho biết nội dung."
+    },
+    {
+     "id": "t3-q3",
+     "q": "Tệp, thư mục trong máy tính được tổ chức theo dạng nào?",
+     "options": [
+      "Cây thư mục: thư mục lớn chứa thư mục con và tệp",
+      "Một danh sách duy nhất, không có thư mục con",
+      "Bảng gồm hàng và cột",
+      "Các tệp nằm rời rạc, không thuộc thư mục nào"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Cách tổ chức tệp và thư mục.\nDấu hiệu nhận biết: thư mục có thể chứa thư mục khác giống cành cây mọc ra nhánh nhỏ.\nCách nghĩ: hình vẽ sơ đồ thư mục DuLich trong sách trông giống vật gì?\nTự kiểm tra: bảng gồm hàng và cột là của phần mềm bảng tính."
+    },
+    {
+     "id": "t3-q4",
+     "q": "Trên Windows, tệp chương trình thường có phần mở rộng nào?",
+     "options": [
+      ".docx",
+      ".jpg",
+      ".exe",
+      ".mp3"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phần mở rộng của tệp chương trình (Câu hỏi 2 trang 14 sách).\nDấu hiệu nhận biết: tệp chương trình là tệp chạy được.\nCách nghĩ: \"execute\" trong tiếng Anh nghĩa là thực thi, chạy. Phần mở rộng nào gợi đến từ đó?\nTự kiểm tra: .docx là văn bản, .jpg là ảnh, .mp3 là âm thanh."
+    },
+    {
+     "id": "t3-q5",
+     "q": "Mật khẩu nào sau đây mạnh nhất?",
+     "options": [
+      "12345678",
+      "AnMinhKhoa",
+      "2n#M1nhKh0a",
+      "matkhau"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn mật khẩu khó đoán nhất (Câu hỏi trang 16 sách).\nDấu hiệu nhận biết: mật khẩu mạnh cần đủ dài và có nhiều loại kí tự.\nCách nghĩ: kiểm tra từng mật khẩu: có chữ hoa? chữ thường? chữ số? kí hiệu đặc biệt? có phải từ thông thường không?\nTự kiểm tra: dãy số liên tiếp hay chữ \"mật khẩu\" là những thứ kẻ xấu đoán đầu tiên."
+    },
+    {
+     "id": "t3-q6",
+     "q": "Mật khẩu mạnh nên có độ dài ít nhất bao nhiêu kí tự?",
+     "options": [
+      "8 kí tự",
+      "3 kí tự",
+      "4 kí tự",
+      "6 kí tự"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Độ dài tối thiểu của mật khẩu mạnh theo sách.\nDấu hiệu nhận biết: mật khẩu càng dài càng khó đoán.\nCách nghĩ: nhớ lại phần học thuộc về mật khẩu mạnh.\nTự kiểm tra: con số này lớn hơn 6."
+    },
+    {
+     "id": "t3-q7",
+     "q": "Mật khẩu mạnh KHÔNG nên có đặc điểm nào?",
+     "options": [
+      "Có chữ in hoa và chữ thường",
+      "Có chữ số",
+      "Có kí hiệu đặc biệt như @, !, #",
+      "Là một từ thông thường, dễ đoán"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm đặc điểm làm mật khẩu yếu đi.\nDấu hiệu nhận biết: chữ \"KHÔNG nên\".\nCách nghĩ: kẻ xấu thường thử đoán mật khẩu bằng những từ quen thuộc. Đặc điểm nào giúp chúng đoán dễ?\nTự kiểm tra: ba đặc điểm còn lại đều làm mật khẩu khó đoán hơn."
+    },
+    {
+     "id": "t3-q8",
+     "q": "Vì sao cần đặt mật khẩu cho tài khoản trên máy tính và trên Internet?",
+     "options": [
+      "Để máy tính khởi động và chạy nhanh hơn",
+      "Để ngăn người khác truy cập trái phép dữ liệu",
+      "Để tiết kiệm dung lượng của ổ đĩa cứng",
+      "Để dữ liệu tự động được sao lưu mỗi ngày"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Mục đích của mật khẩu.\nDấu hiệu nhận biết: mật khẩu giống chiếc chìa khoá.\nCách nghĩ: chìa khoá nhà dùng để làm gì? Áp dụng cho dữ liệu thì sao?\nTự kiểm tra: mật khẩu không làm máy nhanh hơn hay tăng dung lượng."
+    },
+    {
+     "id": "t3-q9",
+     "q": "Sao lưu cục bộ là gì?",
+     "options": [
+      "Bản sao nằm trên cùng máy tính hoặc trên thiết bị như ổ cứng ngoài, USB",
+      "Bản sao được đưa lên Internet bằng công nghệ đám mây",
+      "Xoá bản gốc sau khi sao chép",
+      "Gửi dữ liệu cho bạn bè giữ hộ qua thư điện tử"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Định nghĩa sao lưu cục bộ.\nDấu hiệu nhận biết: \"cục bộ\" – ở gần, ngay tại chỗ.\nCách nghĩ: bản sao để gần bản gốc hay ở một nơi xa qua mạng?\nTự kiểm tra: sao lưu thì không bao giờ xoá bản gốc."
+    },
+    {
+     "id": "t3-q10",
+     "q": "Sao lưu từ xa là gì?",
+     "options": [
+      "Bản sao nằm cùng thư mục với bản gốc trong máy tính",
+      "Bản sao nằm trên một ổ đĩa khác của cùng máy tính",
+      "Bản sao nằm ngoài máy chứa bản gốc, ví dụ trên đám mây",
+      "Đổi tên tệp gốc để không bị xoá nhầm khi dọn máy"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Định nghĩa sao lưu từ xa.\nDấu hiệu nhận biết: \"từ xa\" – bản sao ở nơi khác, không cùng máy.\nCách nghĩ: nếu máy tính bị hỏng hẳn, bản sao để ở đâu thì vẫn còn?\nTự kiểm tra: đổi tên tệp không tạo ra bản sao nào."
+    },
+    {
+     "id": "t3-q11",
+     "q": "Phát biểu nào SAI về các thiết bị lưu trữ dùng để sao lưu?",
+     "options": [
+      "Đĩa cứng ngoài nhỏ gọn, dung lượng lớn",
+      "Đĩa CD có dung lượng rất lớn và không cần đầu ghi",
+      "Thẻ nhớ, USB tiện lợi nhưng dễ bị mất",
+      "Lưu trữ đám mây tránh được việc rơi, mất, hỏng thiết bị"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm nhận xét sai về thiết bị lưu trữ (Câu hỏi trang 16 sách).\nDấu hiệu nhận biết: so sánh dung lượng và sự tiện lợi của từng loại.\nCách nghĩ: đĩa CD là loại đĩa cũ, một đĩa chứa được nhiều hay ít so với ổ cứng ngoài? Muốn ghi dữ liệu lên đĩa CD cần thiết bị gì?\nTự kiểm tra: USB, thẻ nhớ nhỏ xíu nên đúng là dễ thất lạc."
+    },
+    {
+     "id": "t3-q12",
+     "q": "Muốn sao lưu thư mục ảnh DuLich để xem được ở bất kì máy nào có Internet, nên chọn cách nào?",
+     "options": [
+      "Chép sang một thư mục khác trên cùng ổ đĩa",
+      "Ghi ra đĩa CD rồi cất trong ngăn kéo",
+      "Đổi tên thư mục thành DuLich_SaoLuu",
+      "Sao lưu lên lưu trữ đám mây như Google Drive, OneDrive"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách sao lưu phù hợp yêu cầu \"xem ở máy nào có Internet\" (Vận dụng trong sách).\nDấu hiệu nhận biết: điều kiện quan trọng là truy cập qua Internet.\nCách nghĩ: bản sao để trên ổ đĩa của máy nhà con thì ở trường con có mở được không?\nTự kiểm tra: đổi tên thư mục không tạo thêm bản sao."
+    },
+    {
+     "id": "t3-q13",
+     "q": "Vì sao cần sao lưu dữ liệu thường xuyên?",
+     "options": [
+      "Để máy tính có thêm bộ nhớ",
+      "Để tránh mất dữ liệu khi máy hỏng, bị virus hoặc xoá nhầm",
+      "Để dữ liệu không bao giờ bị virus tấn công",
+      "Để không cần đặt mật khẩu"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lợi ích của việc sao lưu.\nDấu hiệu nhận biết: sao lưu = có thêm bản sao để dự phòng.\nCách nghĩ: nếu bản gốc gặp sự cố, bản sao giúp được gì?\nTự kiểm tra: sao lưu không ngăn được virus, chỉ giúp khôi phục khi có sự cố."
+    },
+    {
+     "id": "t3-q14",
+     "q": "Phần mềm nào giúp bảo vệ máy tính tránh virus?",
+     "options": [
+      "Mozilla Firefox",
+      "Microsoft Word",
+      "Microsoft Windows",
+      "Windows Defender"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Phần mềm chống virus (Luyện tập 2 trong sách).\nDấu hiệu nhận biết: cần phần mềm có công việc cụ thể là chống virus.\nCách nghĩ: Firefox để làm gì? Word để làm gì? Windows là loại phần mềm gì?\nTự kiểm tra: phần mềm con chọn phải có việc chính là phát hiện và ngăn phần mềm độc hại."
+    },
+    {
+     "id": "t3-q15",
+     "q": "Chương trình nào giúp quản lí tệp và thư mục trên Windows?",
+     "options": [
+      "File Explorer",
+      "Internet Explorer",
+      "Microsoft Word",
+      "Help"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chương trình quản lí tệp, thư mục (Luyện tập 1 trong sách).\nDấu hiệu nhận biết: con đã dùng chương trình này trong phần thực hành tạo, đổi tên, xoá thư mục.\nCách nghĩ: khi mở biểu tượng hình thư mục trên thanh tác vụ, cửa sổ hiện ra có tên là gì?\nTự kiểm tra: cẩn thận với các tên gần giống nhau: có chương trình dùng để duyệt web."
+    },
+    {
+     "id": "t3-q16",
+     "q": "Việc nào giúp phần mềm chống virus bảo vệ máy tốt?",
+     "options": [
+      "Tắt phần mềm cho máy chạy nhanh",
+      "Chỉ cài phần mềm, không bao giờ cập nhật",
+      "Luôn bật chế độ bảo vệ và thường xuyên cập nhật phần mềm",
+      "Gỡ phần mềm khi đã có mật khẩu"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách dùng phần mềm chống virus hiệu quả.\nDấu hiệu nhận biết: virus mới xuất hiện liên tục.\nCách nghĩ: nếu phần mềm không biết loại virus mới thì có chặn được không? Nếu tắt đi thì sao?\nTự kiểm tra: mật khẩu không thay thế được phần mềm chống virus."
+    },
+    {
+     "id": "t3-q17",
+     "q": "Lời khuyên nào giúp tránh nhiễm virus?",
+     "options": [
+      "Tải mọi phần mềm miễn phí trên mạng",
+      "Mở mọi tệp đính kèm người lạ gửi",
+      "Không sử dụng phần mềm có nguồn gốc không rõ ràng",
+      "Cắm USB lạ vào máy mà không kiểm tra"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thói quen an toàn với phần mềm.\nDấu hiệu nhận biết: virus thường lây qua phần mềm, tệp, USB không rõ nguồn gốc.\nCách nghĩ: trong bốn việc, việc nào làm giảm nguy cơ virus, việc nào làm tăng?\nTự kiểm tra: ba việc còn lại đều mở cửa cho virus vào máy."
+    },
+    {
+     "id": "t3-q18",
+     "q": "Trong Hoạt động 2 của sách, để bảo vệ dữ liệu quan trọng khỏi bị phần mềm độc hại phá hỏng, nên chọn cách nào?",
+     "options": [
+      "Cài và dùng phần mềm diệt virus",
+      "Tắt máy tính thật nhiều lần",
+      "Đổi hình nền máy tính",
+      "Xoá bớt các thư mục"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Biện pháp chống phần mềm độc hại.\nDấu hiệu nhận biết: nguyên nhân là phần mềm độc hại.\nCách nghĩ: loại phần mềm nào có thể phát hiện và ngăn chặn kịp thời phần mềm độc hại?\nTự kiểm tra: đổi hình nền hay tắt máy không chặn được virus."
+    },
+    {
+     "id": "t3-q19",
+     "q": "Để tạo thư mục mới trong File Explorer, con thực hiện:",
+     "options": [
+      "Nháy chuột phải, chọn Delete rồi chọn Yes",
+      "Nháy chuột phải, chọn Rename rồi gõ tên",
+      "Nhấn tổ hợp phím Ctrl+X rồi Ctrl+V",
+      "Nháy chuột phải, chọn New rồi chọn Folder"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lệnh tạo thư mục mới.\nDấu hiệu nhận biết: \"tạo mới\" nghĩa là trước đó chưa có thư mục này.\nCách nghĩ: xét từng thao tác: làm xong thì số thư mục tăng thêm, giảm đi, đổi tên hay chỉ đổi chỗ?\nTự kiểm tra: sau thao tác phải xuất hiện một thư mục trống chưa từng có."
+    },
+    {
+     "id": "t3-q20",
+     "q": "Thư mục vừa tạo mới có tên mặc định là gì?",
+     "options": [
+      "Untitled",
+      "New Folder",
+      "Thư mục 1",
+      "Folder New"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên máy tự đặt cho thư mục mới.\nDấu hiệu nhận biết: tên ghép từ hai từ trong lệnh tạo thư mục.\nCách nghĩ: lệnh tạo là New -> Folder; máy ghép thành tên thế nào?\nTự kiểm tra: tên tiếng Anh, chữ \"New\" đứng trước."
+    },
+    {
+     "id": "t3-q21",
+     "q": "Muốn đổi tên một thư mục, con nháy chuột phải vào thư mục và chọn lệnh nào?",
+     "options": [
+      "Rename",
+      "Delete",
+      "Copy",
+      "Open"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lệnh đổi tên.\nDấu hiệu nhận biết: nội dung bên trong thư mục giữ nguyên, chỉ tên gọi thay đổi.\nCách nghĩ: \"tên\" trong tiếng Anh là từ gì? Lệnh nào có chứa từ đó?\nTự kiểm tra: sau lệnh này, thư mục vẫn ở chỗ cũ và không có thêm bản sao nào."
+    },
+    {
+     "id": "t3-q22",
+     "q": "Muốn di chuyển thư mục HinhAnh vào thư mục DuLich, con dùng cặp lệnh nào?",
+     "options": [
+      "Copy rồi Paste",
+      "Delete rồi Paste",
+      "Cut rồi Paste",
+      "Rename rồi Paste"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lệnh di chuyển (chuyển chỗ) thư mục.\nDấu hiệu nhận biết: di chuyển thì bản ở chỗ cũ phải biến mất, sang chỗ mới.\nCách nghĩ: lệnh nào \"cắt\" đối tượng khỏi chỗ cũ? Sau đó dán vào chỗ mới bằng lệnh gì?\nTự kiểm tra: Copy thì chỗ cũ vẫn còn bản gốc – đó là sao chép, không phải di chuyển."
+    },
+    {
+     "id": "t3-q23",
+     "q": "Khác nhau giữa sao chép (Copy – Paste) và di chuyển (Cut – Paste) là gì?",
+     "options": [
+      "Sao chép xoá bản gốc; di chuyển vẫn giữ lại bản gốc ở chỗ cũ",
+      "Sao chép giữ lại bản gốc; di chuyển chuyển bản gốc sang chỗ mới",
+      "Hai cách giống hệt nhau, chỉ khác tổ hợp phím tắt được dùng",
+      "Sao chép chỉ dùng cho tệp; di chuyển chỉ dùng cho thư mục"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? So sánh hai thao tác.\nDấu hiệu nhận biết: \"sao chép\" – tạo thêm bản giống; \"di chuyển\" – đổi chỗ.\nCách nghĩ: sau khi sao chép, có mấy bản? Sau khi di chuyển, có mấy bản?\nTự kiểm tra: nếu hai cách giống nhau thì không cần hai lệnh khác nhau."
+    },
+    {
+     "id": "t3-q24",
+     "q": "Tệp bị xoá bằng lệnh Delete trên Windows thường được chuyển vào đâu?",
+     "options": [
+      "Thư mục New Folder",
+      "Ổ đĩa USB",
+      "Lưu trữ đám mây",
+      "Thùng rác (Recycle Bin)"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nơi chứa tệp vừa xoá.\nDấu hiệu nhận biết: tệp xoá nhầm vẫn có thể lấy lại được.\nCách nghĩ: trên màn hình nền Windows có biểu tượng giống cái sọt rác – tên là gì?\nTự kiểm tra: máy không tự gửi tệp đã xoá sang USB hay lên mạng."
+    },
+    {
+     "id": "t3-q25",
+     "q": "Bạn Nam có mật khẩu là ngày sinh \"12102012\". Nhận xét nào đúng?",
+     "options": [
+      "Mật khẩu mạnh vì có đủ 8 kí tự",
+      "Mật khẩu yếu vì chỉ có số và dễ đoán",
+      "Mật khẩu mạnh vì gồm toàn chữ số",
+      "Mật khẩu yếu vì dài quá 6 kí tự"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đánh giá một mật khẩu cụ thể.\nDấu hiệu nhận biết: đủ dài chưa phải là đủ mạnh – còn cần nhiều loại kí tự và không dễ đoán.\nCách nghĩ: mật khẩu này có chữ hoa, chữ thường, kí hiệu đặc biệt không? Bạn bè biết ngày sinh của Nam có đoán được không?\nTự kiểm tra: so với đủ 4 điều kiện của mật khẩu mạnh trong bài."
+    },
+    {
+     "id": "t3-q26",
+     "q": "Việc nào KHÔNG giúp bảo vệ dữ liệu?",
+     "options": [
+      "Sao lưu dữ liệu thường xuyên",
+      "Đặt mật khẩu mạnh",
+      "Cài phần mềm chống virus",
+      "Chia sẻ mật khẩu cho mọi bạn trong lớp"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm việc làm có hại cho dữ liệu.\nDấu hiệu nhận biết: ba biện pháp bảo vệ dữ liệu đã học: sao lưu, mật khẩu, chống virus.\nCách nghĩ: việc nào làm mất tác dụng của một trong các biện pháp đó?\nTự kiểm tra: mật khẩu chỉ có tác dụng khi chỉ mình mình biết."
+    },
+    {
+     "id": "t3-q27",
+     "q": "Khi cần sao lưu một lượng lớn ảnh và video, mang đi được, thiết bị nào phù hợp hơn cả?",
+     "options": [
+      "Đĩa cứng ngoài",
+      "Đĩa CD",
+      "Tờ giấy in",
+      "Đĩa mềm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chọn thiết bị lưu trữ phù hợp với dữ liệu dung lượng lớn.\nDấu hiệu nhận biết: ảnh, video chiếm rất nhiều dung lượng; cần mang đi được.\nCách nghĩ: nhớ bảng so sánh: thiết bị nào nhỏ gọn mà dung lượng lớn?\nTự kiểm tra: đĩa CD dung lượng nhỏ; giấy không lưu được video."
+    },
+    {
+     "id": "t3-q28",
+     "q": "Sau khi học bài, bạn Hà quyết định sao lưu thêm dữ liệu lên đám mây và đặt mật khẩu mạnh, dù vẫn dùng phần mềm diệt virus. Việc làm đó:",
+     "options": [
+      "Thừa, vì đã có phần mềm diệt virus thì không cần gì nữa",
+      "Sai, vì không được dùng cùng lúc nhiều biện pháp",
+      "Hợp lí, vì kết hợp nhiều biện pháp giúp dữ liệu an toàn hơn",
+      "Có hại, vì mật khẩu làm hỏng phần mềm diệt virus"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đánh giá việc kết hợp các biện pháp bảo vệ dữ liệu (Vận dụng 2 trong sách).\nDấu hiệu nhận biết: mỗi biện pháp chống một loại nguy cơ khác nhau.\nCách nghĩ: phần mềm diệt virus có giúp được khi máy bị hỏng ổ cứng hay khi người lạ mở máy không?\nTự kiểm tra: các biện pháp không mâu thuẫn với nhau."
+    },
+    {
+     "id": "t3-q29",
+     "q": "Phím tắt Ctrl+C và Ctrl+V lần lượt dùng để làm gì?",
+     "options": [
+      "Cắt và dán",
+      "Dán và sao chép",
+      "Sao chép và dán",
+      "Xoá và khôi phục"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ý nghĩa hai phím tắt thường dùng.\nDấu hiệu nhận biết: hai phím này hay đi thành cặp: làm phím thứ nhất trước, phím thứ hai sau.\nCách nghĩ: sau khi nhấn Ctrl+C rồi Ctrl+V, bản gốc còn ở chỗ cũ không? So với cặp Ctrl+X, Ctrl+V thì khác gì?\nTự kiểm tra: thứ tự trong đề là C trước, V sau."
+    },
+    {
+     "id": "t3-q30",
+     "q": "Bạn Mai lưu tất cả tệp học tập ở màn hình nền, đặt tên tệp là 1, 2, 3... Lời khuyên nào phù hợp nhất?",
+     "options": [
+      "Tạo cây thư mục theo môn, đặt tên tệp rõ nội dung",
+      "Giữ nguyên vì để ở màn hình nền dễ nhìn thấy",
+      "Xoá bớt các tệp cũ để màn hình nền gọn hơn",
+      "Đổi tất cả tên tệp thành a, b, c cho ngắn gọn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách sắp xếp lại dữ liệu cho dễ tìm.\nDấu hiệu nhận biết: vấn đề là tệp lộn xộn và tên không rõ nghĩa.\nCách nghĩ: hai điều bài học khuyên: tổ chức thế nào và đặt tên thế nào?\nTự kiểm tra: đổi số thành chữ cái vẫn không cho biết nội dung."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Bài 4. Mạng xã hội và một số kênh trao đổi thông tin trên Internet",
+   "theory": {
+    "intro": "Bài này con tìm hiểu các kênh trao đổi thông tin trên Internet (thư điện tử, diễn đàn, mạng xã hội...), mạng xã hội là gì, mục đích và lợi ích của nó, những điều cần lưu ý để dùng mạng xã hội an toàn, đúng quy định.",
+    "sections": [
+     {
+      "heading": "1. Các kênh trao đổi thông tin trên Internet",
+      "content": "Trên Internet có nhiều kênh trao đổi thông tin: thư điện tử (email), diễn đàn, mạng xã hội, trang web, nhắn tin và gọi điện trực tuyến...\nThông tin trên Internet được cập nhật liên tục và có nhiều dạng: văn bản, hình ảnh, âm thanh, video.\nỞ lớp 6 con đã học gửi và nhận thông tin bằng thư điện tử. Hiện nay, mạng xã hội là cách trao đổi thông tin được dùng phổ biến nhất vì người dùng tương tác được với nhau, gọi điện, trò chuyện từ xa.",
+      "examples": [
+       "Hoạt động 1 trong sách: cách gửi nhận thông tin đã học ở lớp 6 là thư điện tử; cách dùng nhiều nhất hiện nay là mạng xã hội (Facebook, Zalo, Instagram...)."
+      ]
+     },
+     {
+      "heading": "2. Mạng xã hội là gì?",
+      "content": "Tham gia mạng xã hội là tham gia một cộng đồng trực tuyến, nơi mọi người tương tác với nhau theo nhiều cách.\nMạng xã hội thường được xây dựng dưới dạng các website (và ứng dụng trên điện thoại). Không phải website nào cũng là mạng xã hội.\nMỗi mạng xã hội có mục đích riêng: nhắn tin riêng tư, gọi điện, thảo luận, chia sẻ ảnh, chia sẻ video...\nVí dụ: Facebook, YouTube, Twitter, Zalo, Instagram, Gapo, Lotus...",
+      "examples": [
+       "YouTube chủ yếu để chia sẻ và xem video; Zalo thường dùng để nhắn tin, gọi điện; Instagram chủ yếu chia sẻ ảnh.",
+       "Thực hành trong sách: tạo tài khoản Facebook, đăng nhập, cập nhật ảnh đại diện, chia sẻ nội dung và nháy \"Thêm bạn bè\" để kết nối với bạn cùng lớp."
+      ]
+     },
+     {
+      "heading": "3. Lợi ích và mặt trái của mạng xã hội",
+      "content": "Lợi ích: kết nối, giao lưu với bạn bè, người thân dù ở xa; chia sẻ, thảo luận những vấn đề quan tâm; học hỏi kiến thức; tương tác mà không cần gặp mặt.\nMặt trái: kẻ xấu có thể đưa tin giả, lừa đảo, bình luận xấu, xúc phạm người khác; người dùng có thể bị lộ thông tin cá nhân hoặc mất nhiều thời gian.\nĐưa thông tin sai sự thật lên mạng, dùng thông tin vào mục đích xấu là hành vi bị nghiêm cấm và có thể bị xử phạt theo pháp luật.",
+      "examples": [
+       "Câu hỏi trong sách: không nên dùng mạng xã hội để bình luận xấu về người khác.",
+       "Vận dụng: tin giả về dịch bệnh lan truyền trên mạng gây hoang mang; video cắt ghép xúc phạm danh dự người khác gây tổn thương tâm lí."
+      ]
+     },
+     {
+      "heading": "4. Dùng mạng xã hội đúng quy định, an toàn",
+      "content": "Người dùng cần tuân thủ các quy định khi dùng mạng xã hội và các kênh trao đổi thông tin trên Internet.\nNhiều mạng xã hội quy định độ tuổi tối thiểu được tham gia; không phải ai, ở tuổi nào cũng được lập tài khoản.\nChỉ kết bạn, trò chuyện với người quen; cẩn thận với người lạ.\nKhông chia sẻ thông tin cá nhân (địa chỉ, mật khẩu...) bừa bãi; kiểm tra thông tin trước khi chia sẻ.",
+      "examples": [
+       "Luyện tập trong sách: \"Người xấu có thể đưa tin giả lên mạng xã hội, nên chỉ trò chuyện với người quen\" là phát biểu đúng; \"Bất cứ tuổi nào cũng có thể tham gia mạng xã hội\" là phát biểu sai."
+      ]
+     }
+    ],
+    "memorize": [
+     "Kênh trao đổi thông tin trên Internet: thư điện tử, diễn đàn, mạng xã hội...",
+     "Tham gia mạng xã hội là tham gia một cộng đồng trực tuyến, nơi mọi người tương tác với nhau theo nhiều cách.",
+     "Ví dụ mạng xã hội: Facebook, YouTube, Zalo, Instagram, Twitter, Gapo, Lotus.",
+     "Mạng xã hội giúp kết nối, giao lưu, chia sẻ, thảo luận những vấn đề quan tâm.",
+     "Không phải website nào cũng là mạng xã hội; mạng xã hội có quy định về độ tuổi.",
+     "Đưa tin sai sự thật lên mạng là hành vi bị nghiêm cấm, có thể bị xử phạt."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t4-q1",
+     "q": "Ở lớp 6, con đã học cách gửi và nhận thông tin qua Internet bằng kênh nào?",
+     "options": [
+      "Mạng xã hội",
+      "Thư điện tử",
+      "Điện thoại bàn",
+      "Thư tay gửi bưu điện"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Kênh trao đổi thông tin đã học ở lớp 6 (Hoạt động 1 trong sách).\nDấu hiệu nhận biết: phải là kênh qua Internet và mỗi người có một địa chỉ riêng chứa dấu @.\nCách nghĩ: nhớ lại bài thực hành lớp 6: con đăng nhập vào đâu, rồi viết và đính kèm tệp gửi cho ai?\nTự kiểm tra: kênh con chọn phải cần có Internet mới dùng được."
+    },
+    {
+     "id": "t4-q2",
+     "q": "Theo sách, tham gia mạng xã hội là gì?",
+     "options": [
+      "Tham gia một câu lạc bộ gặp nhau hằng tuần ở trường",
+      "Đọc tin tức trên báo in và nghe đài phát thanh hằng ngày",
+      "Xem các chương trình truyền hình cùng gia đình buổi tối",
+      "Tham gia cộng đồng trực tuyến, nơi mọi người tương tác"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Định nghĩa trong sách.\nDấu hiệu nhận biết: \"trực tuyến\" – hoạt động qua mạng Internet.\nCách nghĩ: trong các lựa chọn, hoạt động nào diễn ra qua mạng và mọi người tương tác với nhau?\nTự kiểm tra: tivi và báo in chỉ truyền thông tin một chiều."
+    },
+    {
+     "id": "t4-q3",
+     "q": "Nhóm nào gồm toàn mạng xã hội?",
+     "options": [
+      "Facebook, Zalo, Instagram",
+      "Facebook, Word, Excel",
+      "Zalo, Windows, Linux",
+      "Instagram, Paint, Scratch"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhóm mà tên nào cũng là mạng xã hội.\nDấu hiệu nhận biết: chỉ cần một phần mềm soạn thảo, hệ điều hành hay phần mềm vẽ là nhóm sai.\nCách nghĩ: xét từng tên: dùng để kết nối, chia sẻ với người khác hay làm việc một mình trên máy?\nTự kiểm tra: Windows, Linux là hệ điều hành."
+    },
+    {
+     "id": "t4-q4",
+     "q": "Mạng xã hội nào chủ yếu dùng để chia sẻ và xem video?",
+     "options": [
+      "Gmail",
+      "Zalo",
+      "YouTube",
+      "Word"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Mạng xã hội có mục đích chính là video.\nDấu hiệu nhận biết: mỗi mạng xã hội có mục đích riêng.\nCách nghĩ: khi muốn xem video hướng dẫn hay xem ca nhạc, con hay mở trang nào có biểu tượng nút phát màu đỏ?\nTự kiểm tra: Gmail là thư điện tử; Word là phần mềm soạn thảo."
+    },
+    {
+     "id": "t4-q5",
+     "q": "Mạng xã hội Zalo thường được dùng để làm gì?",
+     "options": [
+      "Soạn thảo, in các văn bản dài",
+      "Tính toán, lập bảng điểm của lớp",
+      "Nhắn tin, gọi điện với người quen",
+      "Phát hiện và diệt virus máy tính"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Mục đích chính của Zalo.\nDấu hiệu nhận biết: Zalo là mạng xã hội phổ biến ở Việt Nam, có trên điện thoại.\nCách nghĩ: bố mẹ con thường dùng Zalo để làm gì với người thân, đồng nghiệp?\nTự kiểm tra: việc con chọn phải cần ít nhất hai người cùng tham gia."
+    },
+    {
+     "id": "t4-q6",
+     "q": "Vì sao hiện nay mạng xã hội là cách trao đổi thông tin được dùng phổ biến nhất?",
+     "options": [
+      "Vì người dùng dễ dàng trò chuyện, tương tác từ xa",
+      "Vì mạng xã hội dùng được cả khi không có Internet",
+      "Vì mọi thông tin trên mạng xã hội đều chính xác",
+      "Vì mạng xã hội không có quy định nào phải theo"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lí do mạng xã hội được dùng nhiều.\nDấu hiệu nhận biết: nghĩ tới điểm khác giữa mạng xã hội và một trang báo chỉ để đọc.\nCách nghĩ: con có thể làm những gì với bạn bè trên mạng xã hội mà không cần gặp mặt?\nTự kiểm tra: mạng xã hội luôn cần Internet và có tin giả, có quy định."
+    },
+    {
+     "id": "t4-q7",
+     "q": "Không nên dùng mạng xã hội cho mục đích nào sau đây?",
+     "options": [
+      "Giao lưu với bạn bè",
+      "Học hỏi kiến thức",
+      "Chia sẻ những hình ảnh phù hợp",
+      "Bình luận xấu về người khác"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm việc làm sai trên mạng xã hội (Câu hỏi trang 20 sách).\nDấu hiệu nhận biết: chữ \"không nên\".\nCách nghĩ: việc nào có thể làm tổn thương người khác?\nTự kiểm tra: ba việc còn lại là lợi ích của mạng xã hội."
+    },
+    {
+     "id": "t4-q8",
+     "q": "Việc đưa thông tin sai sự thật lên mạng xã hội là:",
+     "options": [
+      "Việc bình thường, ai cũng có quyền làm",
+      "Hành vi bị cấm, có thể bị xử phạt",
+      "Việc tốt vì giúp tin lan đi nhanh",
+      "Chỉ bị cấm khi có nhiều người xem"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đánh giá hành vi đưa tin sai sự thật (Câu hỏi trang 20 sách).\nDấu hiệu nhận biết: tin sai sự thật có thể gây hoang mang, hại người khác.\nCách nghĩ: một việc gây hại cho nhiều người thì pháp luật cho phép hay cấm?\nTự kiểm tra: ít hay nhiều người xem thì tin đó vẫn là tin sai."
+    },
+    {
+     "id": "t4-q9",
+     "q": "Phát biểu \"Mạng xã hội giúp chúng ta tương tác với người khác mà không cần gặp mặt\" là:",
+     "options": [
+      "Đúng",
+      "Sai",
+      "Chỉ đúng với người lớn",
+      "Chỉ đúng với Facebook"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhận định này có phù hợp với tính năng của mạng xã hội không (Luyện tập 2a trong sách).\nDấu hiệu nhận biết: \"tương tác trực tuyến\".\nCách nghĩ: con có thể nhắn tin, bình luận, gọi video cho bạn ở xa không?\nTự kiểm tra: tính năng này có ở nhiều mạng xã hội, không riêng một mạng nào."
+    },
+    {
+     "id": "t4-q10",
+     "q": "Phát biểu \"Tất cả các website đều là mạng xã hội\" là:",
+     "options": [
+      "Đúng",
+      "Đúng với website của trường",
+      "Sai",
+      "Đúng với website tin tức"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhận định này có phù hợp với khái niệm mạng xã hội không (Luyện tập 2b trong sách).\nDấu hiệu nhận biết: mạng xã hội là nơi mọi người tương tác với nhau.\nCách nghĩ: trang web tra từ điển hay trang báo điện tử có phải là cộng đồng nơi mọi người kết bạn, nhắn tin không?\nTự kiểm tra: chỉ cần tìm được một website không phải mạng xã hội là đủ để kết luận."
+    },
+    {
+     "id": "t4-q11",
+     "q": "Phát biểu \"Bất cứ ai, ở tuổi nào cũng có thể tham gia mạng xã hội\" là:",
+     "options": [
+      "Đúng, vì mạng xã hội luôn miễn phí",
+      "Sai, vì có quy định độ tuổi tối thiểu",
+      "Đúng, vì ai cũng có thể có điện thoại",
+      "Sai, vì chỉ người đi làm mới được dùng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Xét tính đúng sai và lí do (Luyện tập 2d trong sách).\nDấu hiệu nhận biết: khi đăng kí, mạng xã hội hỏi ngày sinh.\nCách nghĩ: vì sao mạng xã hội cần biết tuổi người đăng kí? Có giới hạn gì không?\nTự kiểm tra: lí do phải hợp với quy định thật, không bịa đặt."
+    },
+    {
+     "id": "t4-q12",
+     "q": "Phát biểu nào đúng về an toàn khi dùng mạng xã hội?",
+     "options": [
+      "Nên kết bạn với mọi người lạ để có thật nhiều bạn mới",
+      "Nên cho người lạ biết địa chỉ nhà để dễ làm quen hơn",
+      "Mọi tin đăng trên mạng xã hội đều đáng tin và nên chia sẻ",
+      "Có thể gặp kẻ đưa tin giả, nên chỉ trò chuyện với người quen"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lời khuyên an toàn (Luyện tập 2c trong sách).\nDấu hiệu nhận biết: trên mạng có cả người tốt lẫn kẻ xấu giả danh.\nCách nghĩ: con có biết chắc người lạ trên mạng là ai không?\nTự kiểm tra: ba lựa chọn còn lại đều khiến con dễ bị lừa."
+    },
+    {
+     "id": "t4-q13",
+     "q": "Mạng xã hội thường được xây dựng dưới dạng nào?",
+     "options": [
+      "Các quyển sách in",
+      "Các website (và ứng dụng)",
+      "Các đĩa CD",
+      "Các tờ báo giấy"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Hình thức tồn tại của mạng xã hội.\nDấu hiệu nhận biết: mạng xã hội hoạt động trên Internet.\nCách nghĩ: con truy cập Facebook bằng cách gõ địa chỉ www.facebook.com vào đâu?\nTự kiểm tra: sách, đĩa, báo giấy không cho mọi người tương tác trực tuyến."
+    },
+    {
+     "id": "t4-q14",
+     "q": "Lợi ích chính của mạng xã hội là gì?",
+     "options": [
+      "Thay thế hoàn toàn việc học tập ở trường",
+      "Giúp máy tính chạy nhanh và ổn định hơn",
+      "Bảo vệ máy tính khỏi virus và phần mềm xấu",
+      "Kết nối, chia sẻ, thảo luận điều cùng quan tâm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lợi ích mạng xã hội mang lại.\nDấu hiệu nhận biết: mạng xã hội là cộng đồng trực tuyến.\nCách nghĩ: trong một cộng đồng, mọi người làm gì với nhau?\nTự kiểm tra: mạng xã hội không phải phần mềm diệt virus."
+    },
+    {
+     "id": "t4-q15",
+     "q": "Khi lập tài khoản mạng xã hội trong phần thực hành, sau khi nhập đầy đủ thông tin, con nháy vào nút nào?",
+     "options": [
+      "Đăng kí",
+      "Đăng xuất",
+      "Xoá tài khoản",
+      "Thêm bạn bè"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bước cuối khi tạo tài khoản mới.\nDấu hiệu nhận biết: tạo tài khoản mới = ghi danh vào mạng xã hội.\nCách nghĩ: nút nào có nghĩa là ghi tên để trở thành thành viên?\nTự kiểm tra: chưa có tài khoản thì chưa thể thêm bạn hay đăng xuất."
+    },
+    {
+     "id": "t4-q16",
+     "q": "Để gửi lời mời kết bạn với một bạn cùng lớp trên Facebook, con nháy vào nút nào?",
+     "options": [
+      "Đăng kí",
+      "Chặn",
+      "Thêm bạn bè",
+      "Đăng xuất"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thao tác kết nối với bạn cùng lớp (thực hành trong sách).\nDấu hiệu nhận biết: muốn kết nối thì gửi lời mời.\nCách nghĩ: mở trang cá nhân của bạn, nút nào giúp hai người trở thành bạn bè?\nTự kiểm tra: \"Chặn\" làm điều ngược lại."
+    },
+    {
+     "id": "t4-q17",
+     "q": "Khi lời mời kết bạn trên Facebook được chấp nhận, điều gì xảy ra?",
+     "options": [
+      "Hai tài khoản gộp lại thành một tài khoản chung",
+      "Hai người dùng chung mật khẩu đăng nhập",
+      "Hai người thành bạn bè, theo dõi hoạt động của nhau",
+      "Mọi tin nhắn cũ của hai người đều bị xoá"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Kết quả của việc kết bạn.\nDấu hiệu nhận biết: \"bạn bè trên Facebook\".\nCách nghĩ: sau khi kết bạn, con có thấy bài đăng của bạn mình trên trang của con không?\nTự kiểm tra: sau khi kết bạn, mỗi người vẫn có tài khoản riêng của mình."
+    },
+    {
+     "id": "t4-q18",
+     "q": "Đâu là một mặt trái của mạng xã hội?",
+     "options": [
+      "Kẻ xấu có thể lan truyền tin giả, lừa đảo",
+      "Người thân ở xa có thể trò chuyện với nhau",
+      "Người dùng có thể học hỏi, chia sẻ kiến thức",
+      "Mọi người có thể thảo luận vấn đề chung"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tác hại có thể gặp trên mạng xã hội.\nDấu hiệu nhận biết: \"mặt trái\" – điều không tốt.\nCách nghĩ: trong bốn ý, ý nào có thể gây hại cho người dùng?\nTự kiểm tra: ba ý còn lại là lợi ích."
+    },
+    {
+     "id": "t4-q19",
+     "q": "Thấy một tin \"Ngày mai trường cho nghỉ học\" lan truyền trên mạng xã hội nhưng không rõ nguồn, con nên làm gì?",
+     "options": [
+      "Chia sẻ ngay cho cả lớp để các bạn cùng biết",
+      "Tin luôn và nghỉ học vì nhiều người đã chia sẻ",
+      "Bình luận chê bai người đã đăng tin đó lên mạng",
+      "Hỏi lại thầy cô hoặc xem trang chính thức của trường"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách xử lí tin chưa rõ thật giả.\nDấu hiệu nhận biết: \"không rõ nguồn\".\nCách nghĩ: nếu tin đó sai mà con chia sẻ, chuyện gì xảy ra? Ai là người có thông tin chính xác nhất?\nTự kiểm tra: chia sẻ tin chưa kiểm chứng có thể giúp tin giả lan rộng."
+    },
+    {
+     "id": "t4-q20",
+     "q": "Kênh trao đổi thông tin nào thích hợp để gửi bài tập kèm tệp đính kèm cho thầy cô một cách trang trọng?",
+     "options": [
+      "Bình luận dưới ảnh của bạn",
+      "Thư điện tử",
+      "Đăng công khai lên trang cá nhân",
+      "Gửi lời mời kết bạn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn kênh phù hợp với việc gửi bài.\nDấu hiệu nhận biết: \"trang trọng\", \"tệp đính kèm\", gửi riêng cho một người.\nCách nghĩ: kênh nào có tiêu đề, nội dung thư và cho phép đính kèm tệp gửi riêng?\nTự kiểm tra: đăng công khai thì ai cũng xem được bài của con."
+    },
+    {
+     "id": "t4-q21",
+     "q": "Diễn đàn trên Internet là:",
+     "options": [
+      "Nơi mọi người đặt câu hỏi, thảo luận theo chủ đề",
+      "Nơi lưu trữ tệp riêng của từng người dùng",
+      "Phần mềm giúp phát hiện và diệt virus máy tính",
+      "Hệ điều hành dùng cho điện thoại thông minh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hiểu thế nào về diễn đàn.\nDấu hiệu nhận biết: diễn đàn là một kênh trao đổi thông tin trên Internet.\nCách nghĩ: \"diễn đàn\" ngoài đời là nơi mọi người phát biểu ý kiến. Trên mạng thì sao?\nTự kiểm tra: ở diễn đàn phải có nhiều người cùng tham gia."
+    },
+    {
+     "id": "t4-q22",
+     "q": "Thông tin trên Internet có đặc điểm nào?",
+     "options": [
+      "Chỉ có dạng văn bản, không có hình ảnh",
+      "Không thay đổi sau khi đã đăng lên mạng",
+      "Cập nhật liên tục và có nhiều dạng khác nhau",
+      "Tất cả đều chính xác vì đã được kiểm tra"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đặc điểm của thông tin trên Internet.\nDấu hiệu nhận biết: mỗi ngày có rất nhiều bài, ảnh, video mới được đăng.\nCách nghĩ: con mở mạng mỗi ngày có thấy nội dung mới không? Nội dung có những dạng nào?\nTự kiểm tra: có tin giả trên mạng, nên không thể \"tất cả đều chính xác\"."
+    },
+    {
+     "id": "t4-q23",
+     "q": "Việc làm nào sau đây là dùng mạng xã hội có ích?",
+     "options": [
+      "Đăng ảnh xấu của bạn khác để cả lớp cười",
+      "Vào nhóm học tập của lớp để trao đổi bài",
+      "Chia sẻ tin đồn chưa rõ thật hay giả",
+      "Lập tài khoản giả mạo một người khác"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm cách dùng mạng xã hội tích cực.\nDấu hiệu nhận biết: việc có ích giúp mình và người khác tiến bộ, không gây hại.\nCách nghĩ: việc nào giúp con học tốt hơn, việc nào làm người khác buồn hoặc bị lừa?\nTự kiểm tra: giả mạo người khác là vi phạm quy định."
+    },
+    {
+     "id": "t4-q24",
+     "q": "Tin giả, video cắt ghép xúc phạm người khác lan truyền trên mạng có thể gây hậu quả gì?",
+     "options": [
+      "Giúp mọi người hiểu biết đúng hơn về sự việc",
+      "Không ảnh hưởng gì vì chỉ là chuyện trên mạng",
+      "Chỉ làm chậm tốc độ mạng, không hại đến ai",
+      "Làm tổn thương người bị hại, gây hoang mang dư luận"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hậu quả của việc dùng thông tin sai mục đích (Vận dụng 2 trong sách).\nDấu hiệu nhận biết: \"tin giả\", \"xúc phạm\".\nCách nghĩ: nếu con là người bị cắt ghép video, con sẽ cảm thấy thế nào? Người xem tin giả sẽ hiểu sai ra sao?\nTự kiểm tra: tin giả không thể giúp hiểu biết đúng."
+    },
+    {
+     "id": "t4-q25",
+     "q": "Mạng xã hội Instagram chủ yếu dùng để:",
+     "options": [
+      "Soạn thảo văn bản",
+      "Chia sẻ ảnh và video ngắn",
+      "Lập bảng tính",
+      "Quản lí tệp trong máy"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Mục đích chính của Instagram.\nDấu hiệu nhận biết: Instagram là mạng xã hội, biểu tượng là chiếc máy ảnh.\nCách nghĩ: biểu tượng máy ảnh gợi đến loại nội dung nào?\nTự kiểm tra: việc con chọn phải là một cách chia sẻ với người khác trên mạng."
+    },
+    {
+     "id": "t4-q26",
+     "q": "Khi tham gia mạng xã hội, con KHÔNG nên công khai thông tin nào?",
+     "options": [
+      "Tên cuốn sách con mới đọc xong",
+      "Món ăn con yêu thích nhất",
+      "Bài hát, bộ phim con thích",
+      "Mật khẩu và địa chỉ nhà riêng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thông tin cá nhân cần giữ kín.\nDấu hiệu nhận biết: thông tin mà kẻ xấu có thể lợi dụng để vào tài khoản hoặc tìm đến nhà.\nCách nghĩ: nếu người lạ biết thông tin nào, con có thể gặp nguy hiểm hoặc mất tài khoản?\nTự kiểm tra: sở thích thông thường ít gây nguy hiểm."
+    },
+    {
+     "id": "t4-q27",
+     "q": "Bạn Hùng dùng mạng xã hội để nhắn tin hỏi bạn bài tập về nhà. Đây là ví dụ cho lợi ích nào?",
+     "options": [
+      "Kết nối, trao đổi, học hỏi kiến thức",
+      "Giải trí bằng trò chơi trực tuyến",
+      "Mua bán hàng hoá",
+      "Quảng cáo sản phẩm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhận ra lợi ích qua một tình huống.\nDấu hiệu nhận biết: Hùng hỏi bài tập – mục đích là học.\nCách nghĩ: Hùng đang dùng mạng xã hội để chơi, để bán hàng hay để học?\nTự kiểm tra: tình huống không nhắc tới trò chơi hay mua bán."
+    },
+    {
+     "id": "t4-q28",
+     "q": "Câu nào đúng về mục đích của các mạng xã hội?",
+     "options": [
+      "Mọi mạng xã hội đều có mục đích giống hệt nhau",
+      "Mạng xã hội chỉ để chơi trò chơi trực tuyến",
+      "Mỗi mạng có mục đích riêng: nhắn tin, chia sẻ ảnh...",
+      "Mạng xã hội chỉ dùng để gửi và nhận thư điện tử"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nhận xét chung về mục đích mạng xã hội.\nDấu hiệu nhận biết: nhớ lại YouTube, Zalo, Instagram mỗi mạng mạnh về một việc.\nCách nghĩ: YouTube và Zalo có dùng cho cùng một việc chính không?\nTự kiểm tra: ý con chọn phải đúng cho cả YouTube, Zalo và Instagram."
+    },
+    {
+     "id": "t4-q29",
+     "q": "Thông tin trên mạng xã hội được trao đổi dưới những dạng nào?",
+     "options": [
+      "Chỉ văn bản và biểu tượng cảm xúc",
+      "Chỉ hình ảnh và video ngắn",
+      "Văn bản, hình ảnh, âm thanh, video",
+      "Chỉ âm thanh và cuộc gọi thoại"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Các dạng thông tin trên mạng xã hội.\nDấu hiệu nhận biết: trên mạng xã hội con thấy bài viết, ảnh, video, tin nhắn thoại...\nCách nghĩ: nhớ lại một ngày lướt mạng: con đã xem những kiểu nội dung nào?\nTự kiểm tra: đáp án có chữ \"chỉ\" bỏ sót nhiều dạng."
+    },
+    {
+     "id": "t4-q30",
+     "q": "Con cần tìm hiểu một mạng xã hội để giới thiệu với lớp (Vận dụng trong sách). Nhóm nội dung nào nên trình bày?",
+     "options": [
+      "Chức năng chính, cách tham gia và điều cần lưu ý",
+      "Mật khẩu tài khoản của các bạn đang dùng mạng đó",
+      "Giá tiền của chiếc điện thoại dùng để truy cập",
+      "Những tin đồn nghe được trên mạng xã hội đó"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chọn nội dung cần có khi giới thiệu một mạng xã hội.\nDấu hiệu nhận biết: người nghe muốn hiểu mạng đó là gì và dùng ra sao cho an toàn.\nCách nghĩ: nếu chưa từng dùng mạng đó, con sẽ muốn hỏi những câu gì?\nTự kiểm tra: nội dung con chọn không được làm lộ thông tin riêng của người khác."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Bài 5. Ứng xử trên mạng",
+   "theory": {
+    "intro": "Bài này con học cách giao tiếp, ứng xử có văn hoá khi dùng mạng; cách xử lí khi bị bắt nạt hoặc gặp thông tin xấu trên mạng; biểu hiện, tác hại và cách phòng tránh nghiện Internet.",
+    "sections": [
+     {
+      "heading": "1. Giao tiếp, ứng xử có văn hoá qua mạng",
+      "content": "Các hình thức giao tiếp qua mạng phổ biến: gửi và nhận thư điện tử, nhắn tin, trò chuyện trực tuyến, bình luận trên mạng xã hội...\nGiao tiếp qua mạng không cần gặp mặt, có thể dùng tên và ảnh giả, nên một số người dễ cư xử thiếu văn minh.\nQuy tắc: luôn sử dụng ngôn ngữ lịch sự và ứng xử có văn hoá khi giao tiếp qua mạng.\nNên: tôn trọng người khác; dùng lời lẽ, hình ảnh lịch sự; bảo vệ tài khoản cá nhân; tự chủ khi dùng mạng.\nKhông nên: nói bậy, nói xấu, dùng từ lóng, hình ảnh không lành mạnh; đăng thông tin, hình ảnh của người khác khi chưa được phép; đọc trộm thư của người khác; chia sẻ hoặc bấm thích tin sai sự thật, tin xấu.",
+      "examples": [
+       "Đăng ảnh bạn kèm lời trêu chọc quá đáng là cư xử thiếu văn minh, dù chỉ \"cho vui\".",
+       "Luyện tập trong sách: khi giao tiếp qua mạng nên tránh: nói bất cứ điều gì mình nghĩ ra, kết bạn với người không quen, truy cập mọi liên kết nhận được."
+      ]
+     },
+     {
+      "heading": "2. Khi bị bắt nạt trên mạng",
+      "content": "Bắt nạt trên mạng: bị nhắn tin đe doạ, chế giễu, nói xấu, tung ảnh xấu, lập nhóm cô lập...\nCách xử lí tốt nhất: không đáp trả bằng lời xúc phạm, không im lặng chịu đựng một mình, mà kể và nhờ bố mẹ, thầy cô giúp đỡ, tư vấn.\nKhông nên giấu người lớn những chuyện khiến mình căng thẳng khi dùng mạng.",
+      "examples": [
+       "Câu hỏi trong sách: bị bạn nhắn tin đe doạ trên mạng -> cách tốt nhất là nhờ bố mẹ hoặc thầy cô giúp đỡ; xúc phạm lại, chịu đựng hay đe doạ lại đều không phù hợp."
+      ]
+     },
+     {
+      "heading": "3. Xử lí khi gặp thông tin có nội dung xấu",
+      "content": "Trên mạng có những trang web chứa nội dung bạo lực, không phù hợp lứa tuổi.\nCách xử lí:\n- Chỉ truy cập những trang web có thông tin phù hợp lứa tuổi.\n- Nếu vô tình mở trang có nội dung xấu, đóng ngay trang đó.\n- Nhờ người lớn cài phần mềm chặn truy cập trang web xấu.\n- Hỏi ý kiến người lớn khi cần.\nKhông tiếp tục xem và không gửi cho bạn bè xem.\nÝ thức tự giác của mỗi người là công cụ bảo vệ tốt nhất.",
+      "examples": [
+       "Câu hỏi trong sách: vô tình vào trang web bạo lực -> đóng ngay trang và đề nghị bố mẹ, thầy cô chặn trang đó."
+      ]
+     },
+     {
+      "heading": "4. Nghiện Internet: tác hại và cách phòng tránh",
+      "content": "Biểu hiện nghiện Internet: dùng mạng quá nhiều giờ, thức khuya; bồn chồn, cáu gắt khi không được lên mạng; không kiểm soát được thời gian; nói dối về thời gian dùng mạng; bỏ bê học tập, thờ ơ với gia đình, bạn bè và các hoạt động khác.\nTác hại: ảnh hưởng xấu tới sức khoẻ thể chất và tinh thần (mỏi mắt, cận thị, cong vẹo cột sống, mệt mỏi), kết quả học tập và khả năng giao tiếp. Người nghiện Internet dễ thiếu giao tiếp với thế giới xung quanh, khó tập trung, tăng nguy cơ tham gia bắt nạt trên mạng, dễ bị dẫn dắt tới thông tin xấu, dễ nghiện trò chơi trực tuyến.\nHai hoạt động dễ gây nghiện nhất: chơi trò chơi trực tuyến và dùng mạng xã hội liên tục.\nCách phòng tránh: dành nhiều thời gian cho gia đình, bạn bè; hạn chế để thiết bị có Internet trong phòng riêng; giới hạn thời gian dùng thiết bị; theo đuổi sở thích không liên quan nhiều đến thiết bị điện tử (thể thao, đọc sách...).",
+      "examples": [
+       "Vận dụng: bạn thân nghiện trò chơi trực tuyến -> khuyên bạn giảm thời gian chơi, rủ bạn tham gia hoạt động ngoại khoá; nếu bạn không thay đổi thì nhờ thầy cô tư vấn."
+      ]
+     }
+    ],
+    "memorize": [
+     "Luôn dùng ngôn ngữ lịch sự và ứng xử có văn hoá khi giao tiếp qua mạng.",
+     "Bị bắt nạt trên mạng: không đáp trả, không chịu đựng một mình – nhờ bố mẹ, thầy cô giúp đỡ.",
+     "Gặp trang web xấu: đóng ngay; nhờ người lớn cài phần mềm chặn.",
+     "Không đăng thông tin, hình ảnh của người khác khi chưa được phép; không chia sẻ tin chưa kiểm chứng.",
+     "Nghiện Internet hại sức khoẻ, học tập, giao tiếp; dễ nghiện nhất là trò chơi trực tuyến và mạng xã hội.",
+     "Phòng tránh: giới hạn thời gian dùng máy, gần gũi gia đình bạn bè, theo đuổi sở thích ngoài thiết bị điện tử."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t5-q1",
+     "q": "Theo sách, khi tham gia giao tiếp qua mạng, con cần luôn làm gì?",
+     "options": [
+      "Nói bất cứ điều gì mình nghĩ ra",
+      "Sử dụng ngôn ngữ lịch sự và ứng xử có văn hoá",
+      "Dùng nhiều từ lóng cho vui",
+      "Dùng tên giả để thoải mái nói xấu người khác"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Quy tắc cơ bản khi giao tiếp qua mạng.\nDấu hiệu nhận biết: giao tiếp qua mạng cũng là giao tiếp với con người thật.\nCách nghĩ: ngoài đời con nói chuyện với người khác thế nào thì được quý mến? Trên mạng có khác không?\nTự kiểm tra: những lựa chọn làm người khác khó chịu đều không phải quy tắc."
+    },
+    {
+     "id": "t5-q2",
+     "q": "Hình thức nào là giao tiếp qua mạng?",
+     "options": [
+      "Nói chuyện trực tiếp với bạn ở sân trường",
+      "Viết thư tay rồi gửi qua bưu điện cho bạn",
+      "Dán thông báo giấy lên bảng tin của lớp",
+      "Nhắn tin, trò chuyện trên mạng xã hội"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhận ra một hình thức giao tiếp qua mạng.\nDấu hiệu nhận biết: phải dùng Internet.\nCách nghĩ: trong bốn cách, cách nào cần máy tính hoặc điện thoại có kết nối mạng?\nTự kiểm tra: thư tay, bảng tin không cần Internet."
+    },
+    {
+     "id": "t5-q3",
+     "q": "Vì sao một số người dễ cư xử thiếu văn minh khi lên mạng?",
+     "options": [
+      "Vì không gặp mặt, dùng được tên giả nên nghĩ không ai biết",
+      "Vì máy tính tự sửa lời nói của họ thành thiếu lịch sự",
+      "Vì mạng xã hội cho phép nói xấu và xúc phạm người khác",
+      "Vì trên mạng không ai đọc được những điều họ viết ra"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nguyên nhân của hành vi thiếu văn minh trên mạng (Hoạt động 1 trong sách).\nDấu hiệu nhận biết: so sánh giao tiếp qua mạng và gặp mặt.\nCách nghĩ: khi không ai nhìn thấy mặt mình, một số người nghĩ gì về hậu quả lời nói của họ?\nTự kiểm tra: mạng xã hội vẫn có quy định mà người dùng phải tuân theo."
+    },
+    {
+     "id": "t5-q4",
+     "q": "Bạn An bị một người nhắn tin đe doạ trên mạng. An nên làm gì?",
+     "options": [
+      "Nhắn tin xúc phạm lại người đó",
+      "Im lặng chịu đựng một mình",
+      "Nhờ bố mẹ hoặc thầy cô giúp đỡ, tư vấn",
+      "Đe doạ lại người đó"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách xử lí khi bị bắt nạt trên mạng (câu hỏi trong sách).\nDấu hiệu nhận biết: con đang ở tình huống nguy hiểm, cần người đủ kinh nghiệm hỗ trợ.\nCách nghĩ: đáp trả có làm sự việc dịu đi không? Im lặng một mình có giải quyết được không?\nTự kiểm tra: cách đúng phải vừa an toàn, vừa không làm mình trở thành người bắt nạt."
+    },
+    {
+     "id": "t5-q5",
+     "q": "Việc nào là ứng xử văn minh trên mạng?",
+     "options": [
+      "Đăng ảnh bạn kèm lời chế giễu",
+      "Đọc trộm thư điện tử của người khác",
+      "Xin phép bạn trước khi đăng ảnh có mặt bạn",
+      "Dùng từ lóng thô tục khi bình luận"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm hành vi tôn trọng người khác.\nDấu hiệu nhận biết: văn minh = tôn trọng quyền riêng tư và cảm xúc của người khác.\nCách nghĩ: con có muốn ảnh của mình bị đăng lên mạng mà không được hỏi không?\nTự kiểm tra: ba việc còn lại đều nằm trong danh sách \"không nên\"."
+    },
+    {
+     "id": "t5-q6",
+     "q": "Việc nào KHÔNG nên làm khi giao tiếp qua mạng?",
+     "options": [
+      "Đăng ảnh của người khác khi chưa được phép",
+      "Tôn trọng ý kiến của người đang trò chuyện",
+      "Bảo vệ mật khẩu tài khoản cá nhân của mình",
+      "Nhờ thầy cô hỗ trợ khi bị bắt nạt trên mạng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm việc làm sai.\nDấu hiệu nhận biết: chữ \"KHÔNG nên\".\nCách nghĩ: việc nào xâm phạm quyền riêng tư của người khác?\nTự kiểm tra: ba việc còn lại đều nằm trong danh sách \"nên\" của sách."
+    },
+    {
+     "id": "t5-q7",
+     "q": "Khi giao tiếp qua mạng, điều nào nên tránh?",
+     "options": [
+      "Suy nghĩ kĩ trước khi trả lời",
+      "Dùng lời lẽ lịch sự",
+      "Giữ bí mật mật khẩu",
+      "Truy cập mọi đường liên kết nhận được"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Điều cần tránh (Luyện tập 1 trong sách).\nDấu hiệu nhận biết: liên kết lạ có thể dẫn tới trang lừa đảo, có virus.\nCách nghĩ: việc nào có thể khiến con gặp nguy hiểm hoặc bị lừa?\nTự kiểm tra: ba việc còn lại là thói quen tốt."
+    },
+    {
+     "id": "t5-q8",
+     "q": "Kết bạn trên mạng với người không quen biết là việc:",
+     "options": [
+      "Nên làm càng nhiều càng tốt",
+      "Nên tránh, vì người lạ có thể có ý đồ xấu",
+      "Bắt buộc để dùng mạng xã hội",
+      "Luôn an toàn nếu họ có ảnh đại diện đẹp"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đánh giá việc kết bạn với người lạ (Luyện tập 1 trong sách).\nDấu hiệu nhận biết: trên mạng có thể dùng tên và ảnh giả.\nCách nghĩ: ảnh đại diện đẹp có chứng minh người đó là người tốt không?\nTự kiểm tra: không mạng xã hội nào bắt buộc kết bạn với người lạ."
+    },
+    {
+     "id": "t5-q9",
+     "q": "Con vô tình mở phải một trang web có nội dung bạo lực. Con nên làm gì trước tiên?",
+     "options": [
+      "Đóng ngay trang web đó",
+      "Xem tiếp cho biết",
+      "Gửi đường liên kết cho bạn bè xem",
+      "Lưu trang lại để xem sau"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phản ứng đúng khi gặp nội dung xấu.\nDấu hiệu nhận biết: \"vô tình\", \"bạo lực\" – nội dung không phù hợp lứa tuổi.\nCách nghĩ: tiếp tục xem hay chia sẻ thì nội dung xấu ảnh hưởng tới ai?\nTự kiểm tra: việc đầu tiên phải làm mình thoát khỏi nội dung đó."
+    },
+    {
+     "id": "t5-q10",
+     "q": "Nếu các trang web xấu thường xuyên tự hiện ra, con nên làm gì?",
+     "options": [
+      "Tắt phần mềm diệt virus trên máy tính",
+      "Gửi trang đó cho bạn bè để hỏi ý kiến",
+      "Nhờ người lớn cài phần mềm chặn trang web xấu",
+      "Tự đóng lại mỗi lần và không kể với ai"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Biện pháp lâu dài khi trang xấu xuất hiện nhiều lần.\nDấu hiệu nhận biết: cần một công cụ ngăn chặn từ trước.\nCách nghĩ: ai có thể giúp con cài đặt công cụ chặn trang web? Đóng trang từng lần có hết hẳn không?\nTự kiểm tra: cách con chọn phải làm trang xấu không hiện ra được nữa."
+    },
+    {
+     "id": "t5-q11",
+     "q": "Theo sách, công cụ bảo vệ tốt nhất khi dùng mạng là gì?",
+     "options": [
+      "Một chiếc máy tính thật đắt tiền",
+      "Ý thức tự giác của mỗi người",
+      "Đường truyền Internet thật nhanh",
+      "Nhiều tài khoản mạng xã hội"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Điều quan trọng nhất giúp con an toàn trên mạng.\nDấu hiệu nhận biết: phần mềm chặn chỉ hỗ trợ; quyết định cuối cùng là ở mỗi người.\nCách nghĩ: khi không có ai bên cạnh, điều gì giúp con tự đóng trang xấu, tự dừng chơi game?\nTự kiểm tra: máy đắt hay mạng nhanh không làm con an toàn hơn."
+    },
+    {
+     "id": "t5-q12",
+     "q": "Việc chia sẻ hoặc bấm \"thích\" một tin sai sự thật, phản cảm là:",
+     "options": [
+      "Việc không sao vì chỉ là bấm một nút",
+      "Việc tốt vì giúp tin đến với nhiều người",
+      "Việc bắt buộc khi bạn thân đăng bài",
+      "Hành vi thiếu văn minh, làm lan truyền tin xấu"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đánh giá hành động bấm thích, chia sẻ tin xấu.\nDấu hiệu nhận biết: mỗi lượt thích, chia sẻ giúp tin xuất hiện với nhiều người hơn.\nCách nghĩ: nếu tin đó sai hoặc độc hại, việc con bấm thích làm nó lan rộng hơn hay ít đi?\nTự kiểm tra: không có quy định nào bắt phải thích bài của bạn."
+    },
+    {
+     "id": "t5-q13",
+     "q": "Biểu hiện nào cho thấy một người có thể đã nghiện Internet?",
+     "options": [
+      "Dùng máy tính 30 phút mỗi tối để làm bài tập",
+      "Bồn chồn, cáu gắt khi không được lên mạng",
+      "Tra từ điển trên mạng khi gặp từ mới",
+      "Gọi video cho ông bà vào mỗi cuối tuần"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhận ra dấu hiệu nghiện Internet.\nDấu hiệu nhận biết: \"nghiện\" là không tự dừng lại được, bị phụ thuộc.\nCách nghĩ: trong bốn tình huống, tình huống nào cho thấy người đó không làm chủ được bản thân?\nTự kiểm tra: dùng mạng có mục đích, có giới hạn thời gian là bình thường."
+    },
+    {
+     "id": "t5-q14",
+     "q": "Hai hoạt động nào dễ gây nghiện Internet nhất?",
+     "options": [
+      "Đọc sách điện tử và tra từ điển trực tuyến",
+      "Gửi thư điện tử và học trực tuyến với thầy cô",
+      "Xem dự báo thời tiết và tra bản đồ trên mạng",
+      "Chơi trò chơi trực tuyến và lướt mạng xã hội"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Hoạt động dễ gây nghiện (Luyện tập 2 trong sách).\nDấu hiệu nhận biết: hoạt động cuốn hút, không có điểm dừng, luôn có cái mới.\nCách nghĩ: hoạt động nào khiến nhiều bạn \"chơi thêm một ván\", \"lướt thêm chút nữa\" mãi không dừng?\nTự kiểm tra: tra từ điển hay xem thời tiết thường xong rất nhanh."
+    },
+    {
+     "id": "t5-q15",
+     "q": "Tác hại nào sau đây là của nghiện Internet đối với sức khoẻ?",
+     "options": [
+      "Mỏi mắt, cận thị, cong vẹo cột sống",
+      "Mắt nhìn rõ hơn, ngủ ngon hơn",
+      "Cơ thể cao lớn và khoẻ nhanh hơn",
+      "Không ảnh hưởng gì tới sức khoẻ"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tác hại về thể chất của việc dùng mạng quá nhiều.\nDấu hiệu nhận biết: ngồi lâu một chỗ, nhìn màn hình nhiều giờ.\nCách nghĩ: mắt nhìn màn hình liên tục, lưng ngồi cúi lâu thì sẽ ra sao?\nTự kiểm tra: nghiện bất cứ thứ gì đều có hại."
+    },
+    {
+     "id": "t5-q16",
+     "q": "Người nghiện Internet dễ gặp vấn đề nào trong học tập?",
+     "options": [
+      "Luôn đạt điểm cao hơn các bạn",
+      "Có nhiều thời gian ôn bài hơn",
+      "Khó tập trung, kết quả giảm sút",
+      "Nhớ bài nhanh và lâu hơn trước"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Ảnh hưởng của nghiện Internet đến việc học.\nDấu hiệu nhận biết: thời gian và sức lực dồn hết cho mạng.\nCách nghĩ: nếu thức khuya chơi game, sáng hôm sau con học ở lớp thế nào?\nTự kiểm tra: không có tác hại nào lại giúp học tốt hơn."
+    },
+    {
+     "id": "t5-q17",
+     "q": "Nghiện Internet ảnh hưởng thế nào tới giao tiếp?",
+     "options": [
+      "Giúp nói chuyện trực tiếp tự tin hơn",
+      "Giúp có nhiều bạn thân ngoài đời hơn",
+      "Ít giao tiếp, ngại gặp gỡ người xung quanh",
+      "Không ảnh hưởng gì vì vẫn nhắn tin được"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tác hại của nghiện Internet đến giao tiếp.\nDấu hiệu nhận biết: người nghiện dành phần lớn thời gian một mình với thiết bị.\nCách nghĩ: thời gian nói chuyện với gia đình, bạn bè ngoài đời sẽ nhiều lên hay ít đi?\nTự kiểm tra: tác hại thì không thể giúp tự tin hơn."
+    },
+    {
+     "id": "t5-q18",
+     "q": "Người nghiện Internet dễ gặp nguy cơ nào sau đây?",
+     "options": [
+      "Dễ bị dẫn dắt tới thông tin xấu trên mạng",
+      "Bị mất hẳn khả năng đọc và viết chữ",
+      "Bị nhà trường khoá tất cả tài khoản mạng",
+      "Bị lây virus máy tính sang cơ thể mình"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nguy cơ an toàn của người nghiện Internet.\nDấu hiệu nhận biết: càng ở lâu trên mạng càng gặp nhiều loại nội dung.\nCách nghĩ: một người lướt mạng hàng giờ không kiểm soát sẽ dễ gặp những gì?\nTự kiểm tra: nguy cơ con chọn phải là chuyện có thể xảy ra thật khi lướt mạng quá nhiều."
+    },
+    {
+     "id": "t5-q19",
+     "q": "Việc nào giúp phòng tránh nghiện Internet?",
+     "options": [
+      "Để điện thoại cạnh gối khi ngủ",
+      "Chơi trò chơi trực tuyến đến khuya",
+      "Bỏ các buổi tập thể thao để lướt mạng",
+      "Giới hạn thời gian sử dụng thiết bị mỗi ngày"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Một cách phòng tránh nghiện Internet.\nDấu hiệu nhận biết: phòng tránh = giảm thời gian và sự phụ thuộc vào thiết bị.\nCách nghĩ: việc nào giúp con dùng mạng ít đi và có kế hoạch?\nTự kiểm tra: ba việc còn lại làm tăng nguy cơ nghiện."
+    },
+    {
+     "id": "t5-q20",
+     "q": "Vì sao nên hạn chế để thiết bị kết nối Internet trong phòng riêng?",
+     "options": [
+      "Để thiết bị không bị mất kết nối mạng",
+      "Để tránh dùng thiết bị thiếu kiểm soát",
+      "Để phòng riêng rộng và gọn gàng hơn",
+      "Để thiết bị không bị nóng khi sạc pin"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lí do của một biện pháp phòng tránh nghiện.\nDấu hiệu nhận biết: phòng riêng là nơi con ở một mình, ít người nhắc nhở.\nCách nghĩ: khi điện thoại ở ngay cạnh giường, con có dễ cầm lên lướt lúc khuya không?\nTự kiểm tra: lí do liên quan tới thói quen sử dụng, không phải kĩ thuật."
+    },
+    {
+     "id": "t5-q21",
+     "q": "Theo đuổi sở thích nào sau đây giúp phòng tránh nghiện Internet?",
+     "options": [
+      "Chơi thể thao, đọc sách, vẽ tranh",
+      "Xem video ngắn liên tục",
+      "Chơi trò chơi trực tuyến",
+      "Lướt mạng xã hội"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Sở thích lành mạnh, ít liên quan thiết bị điện tử.\nDấu hiệu nhận biết: sách khuyên theo đuổi sở thích \"không liên quan nhiều đến thiết bị điện tử\".\nCách nghĩ: sở thích nào làm được mà không cần màn hình?\nTự kiểm tra: ba lựa chọn còn lại đều cần thiết bị có Internet."
+    },
+    {
+     "id": "t5-q22",
+     "q": "Bạn thân của con nghiện trò chơi trực tuyến. Con nên làm gì?",
+     "options": [
+      "Chơi cùng bạn thật nhiều để bạn đỡ buồn một mình",
+      "Không quan tâm vì đó là việc riêng của bạn ấy",
+      "Khuyên bạn giảm giờ chơi, rủ bạn tham gia ngoại khoá",
+      "Kể chuyện của bạn lên mạng xã hội để bạn xấu hổ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách giúp bạn bị nghiện trò chơi (Vận dụng 2 trong sách).\nDấu hiệu nhận biết: con muốn giúp bạn thay đổi, không làm bạn tổn thương.\nCách nghĩ: điều gì có thể thay thế thời gian bạn chơi game? Nếu khuyên mà bạn chưa thay đổi, con còn có thể nhờ ai?\nTự kiểm tra: kể xấu bạn là bắt nạt trên mạng."
+    },
+    {
+     "id": "t5-q23",
+     "q": "Câu nào đúng về giao tiếp qua mạng so với giao tiếp trực tiếp?",
+     "options": [
+      "Giao tiếp qua mạng luôn thể hiện rõ cử chỉ, nét mặt",
+      "Giao tiếp qua mạng không cần gặp mặt, có thời gian suy nghĩ trước khi trả lời",
+      "Giao tiếp qua mạng không cần lịch sự",
+      "Giao tiếp qua mạng giúp rèn kĩ năng nói trước đám đông tốt hơn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đặc điểm của giao tiếp qua mạng (Hoạt động 1 trong sách).\nDấu hiệu nhận biết: khi nhắn tin, người kia không ở ngay trước mặt.\nCách nghĩ: khi nhắn tin, con có cần trả lời ngay lập tức không? Người kia có thấy nét mặt con không?\nTự kiểm tra: dù qua mạng vẫn phải lịch sự."
+    },
+    {
+     "id": "t5-q24",
+     "q": "Bạn Lan đăng bài kêu gọi cả lớp \"tẩy chay\" một bạn trong nhóm chat. Hành động này là:",
+     "options": [
+      "Bình thường vì chỉ trong nhóm chat",
+      "Việc tốt để lớp đoàn kết",
+      "Cách giao tiếp văn minh",
+      "Bắt nạt trên mạng, cần dừng lại"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhận ra hành vi bắt nạt trên mạng.\nDấu hiệu nhận biết: lôi kéo nhiều người cô lập một người.\nCách nghĩ: nếu con là bạn bị tẩy chay, con sẽ cảm thấy thế nào?\nTự kiểm tra: nhóm chat kín vẫn là môi trường mạng, vẫn cần ứng xử văn hoá."
+    },
+    {
+     "id": "t5-q25",
+     "q": "Khi không đồng ý với ý kiến của bạn trên mạng, cách ứng xử nào phù hợp?",
+     "options": [
+      "Dùng lời lẽ nặng nề để thắng cuộc tranh luận",
+      "Trao đổi lịch sự, nêu lí do của mình",
+      "Chụp màn hình rồi bêu riếu bạn với lớp",
+      "Rủ thêm người khác vào chê bai bạn"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách bày tỏ ý kiến trái chiều văn minh.\nDấu hiệu nhận biết: bất đồng ý kiến là chuyện bình thường, quan trọng là cách nói.\nCách nghĩ: cách nào giúp hai bên hiểu nhau hơn mà không ai bị tổn thương?\nTự kiểm tra: lời lẽ nặng nề, bêu riếu là thiếu văn hoá."
+    },
+    {
+     "id": "t5-q26",
+     "q": "Con nhận được tin nhắn từ người lạ: \"Bấm vào đường liên kết này để nhận quà miễn phí\". Con nên:",
+     "options": [
+      "Bấm ngay để nhận quà",
+      "Gửi cho bạn bè cùng nhận",
+      "Nhập mật khẩu tài khoản để xác nhận",
+      "Không bấm vào, báo cho bố mẹ hoặc thầy cô"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Xử lí liên kết lạ không rõ nguồn gốc.\nDấu hiệu nhận biết: \"người lạ\", \"quà miễn phí\" – dấu hiệu thường gặp của lừa đảo.\nCách nghĩ: vì sao người lạ lại tặng quà cho con? Bấm vào liên kết lạ có thể dẫn tới đâu?\nTự kiểm tra: không bao giờ nhập mật khẩu vào trang lạ."
+    },
+    {
+     "id": "t5-q27",
+     "q": "Theo sách, việc nào sau đây giúp phòng tránh nghiện Internet?",
+     "options": [
+      "Dành nhiều thời gian cho gia đình và bạn bè",
+      "Vừa ăn cơm vừa xem điện thoại cho đỡ chán",
+      "Chỉ thức khuya lướt mạng vào cuối tuần",
+      "Mang điện thoại theo người mọi lúc mọi nơi"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Biện pháp phòng tránh được nêu trong sách.\nDấu hiệu nhận biết: thay thời gian với thiết bị bằng hoạt động với người thật.\nCách nghĩ: việc nào giúp con rời mắt khỏi màn hình?\nTự kiểm tra: ba việc còn lại đều tăng thời gian dùng thiết bị."
+    },
+    {
+     "id": "t5-q28",
+     "q": "Bạn Nam dùng mạng trung bình 5 giờ mỗi ngày, thường thức khuya chơi game và nói dối bố mẹ về thời gian dùng mạng. Nhận xét nào đúng?",
+     "options": [
+      "Nam dùng mạng hợp lí vì còn nhỏ tuổi",
+      "Nam chỉ cần mua máy tính tốt hơn là được",
+      "Nam có biểu hiện nghiện Internet, cần sửa",
+      "Nam nên chơi thêm để giỏi trò chơi hơn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đánh giá thói quen dùng mạng của Nam.\nDấu hiệu nhận biết: số giờ dùng mạng, thức khuya, nói dối.\nCách nghĩ: so với danh sách biểu hiện nghiện Internet trong bài, Nam có mấy biểu hiện?\nTự kiểm tra: mua máy tốt hơn không giải quyết thói quen."
+    },
+    {
+     "id": "t5-q29",
+     "q": "Tạo tài khoản mạng xã hội giả mạo tên một bạn cùng lớp để đăng bài là hành vi:",
+     "options": [
+      "Đùa vui vô hại giữa bạn bè với nhau",
+      "Được phép nếu không ai phát hiện ra",
+      "Thiếu văn hoá và có thể bị xử lí",
+      "Một cách giao tiếp sáng tạo trên mạng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đánh giá hành vi giả mạo người khác.\nDấu hiệu nhận biết: dùng danh tính người khác khi chưa được phép.\nCách nghĩ: bài đăng của tài khoản giả có thể làm bạn bị hiểu lầm, mất uy tín như thế nào?\nTự kiểm tra: \"không ai biết\" không làm một việc sai trở thành đúng."
+    },
+    {
+     "id": "t5-q30",
+     "q": "Đâu là việc nên làm để bảo vệ tài khoản cá nhân khi giao tiếp qua mạng?",
+     "options": [
+      "Đặt mật khẩu mạnh, không cho người khác biết",
+      "Dùng chung mật khẩu với bạn thân",
+      "Đăng nhập trên máy công cộng rồi để nguyên",
+      "Ghi mật khẩu lên ảnh đại diện"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thói quen bảo vệ tài khoản.\nDấu hiệu nhận biết: \"bảo vệ tài khoản cá nhân\" là một việc \"nên\" trong sách.\nCách nghĩ: nhớ lại Bài 3 về mật khẩu mạnh – ai được biết mật khẩu của con?\nTự kiểm tra: không đăng xuất ở máy công cộng thì người sau dùng được tài khoản của con."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Bài 6. Làm quen với phần mềm bảng tính",
+   "theory": {
+    "intro": "Bài này con làm quen với phần mềm bảng tính (Microsoft Excel): giao diện, hàng, cột, ô, địa chỉ ô, vùng; cách nhập, sửa, xoá và định dạng dữ liệu. Con bắt đầu dự án \"Trường học xanh\" với tệp THXanh.xlsx.",
+    "sections": [
+     {
+      "heading": "1. Phần mềm bảng tính dùng để làm gì?",
+      "content": "Phần mềm bảng tính giúp ghi lại và trình bày thông tin dưới dạng bảng, thực hiện các tính toán từ đơn giản đến phức tạp và tạo biểu đồ biểu diễn trực quan số liệu.\nPhần mềm bảng tính phổ biến: Microsoft Excel. Tệp bảng tính Excel có phần mở rộng .xlsx.\nMột tệp bảng tính có thể gồm nhiều trang tính (Sheet1, Sheet2...); tên các trang tính hiện ở phía dưới cửa sổ.",
+      "examples": [
+       "Thực hành trong sách: lưu dự án với tên THXanh.xlsx; nháy đúp vào tên Sheet1 để đổi thành \"1. Khảo sát\"."
+      ]
+     },
+     {
+      "heading": "2. Hàng, cột, ô và địa chỉ ô",
+      "content": "Trang tính gồm các hàng và các cột:\n- Hàng được đặt tên bằng số 1, 2, 3... từ trên xuống dưới (tên hàng ở bên trái).\n- Cột được đặt tên bằng chữ cái A, B, C... từ trái sang phải (tên cột ở phía trên).\n- Ô tính là giao của một hàng và một cột.\nĐịa chỉ ô = tên cột + tên hàng, ví dụ B5 là ô ở cột B, hàng 5.\nÔ đang được chọn gọi là ô hiện thời (có viền đậm); địa chỉ của nó hiện trong hộp địa chỉ (Name Box) ở góc trên bên trái.\nVùng nhập dữ liệu (thanh công thức) nằm phía trên trang tính, hiện nội dung của ô hiện thời.",
+      "examples": [
+       "Hình 6.2 trong sách: ô chứa tên \"Bùi Lê Đình Anh\" nằm ở cột B, hàng 6 nên có địa chỉ B6.",
+       "Ô C6 là giao của cột C và hàng 6."
+      ]
+     },
+     {
+      "heading": "3. Vùng dữ liệu và cách chọn",
+      "content": "Vùng là nhóm các ô liền kề nhau tạo thành hình chữ nhật. Một ô cũng được coi là một vùng.\nĐịa chỉ vùng = địa chỉ ô góc trên bên trái : địa chỉ ô góc dưới bên phải. Ví dụ A5:B10.\nCách chọn:\n- Chọn một ô: nháy chuột vào ô.\n- Chọn một hàng: nháy vào tên hàng; chọn một cột: nháy vào tên cột.\n- Chọn một vùng: kéo thả chuột từ ô góc trên bên trái đến ô góc dưới bên phải.\nKhông chọn được vùng hình tam giác hay hình chữ L – vùng luôn là hình chữ nhật.",
+      "examples": [
+       "Câu hỏi trong sách: vùng A5:B10 gồm 2 cột (A, B) và 6 hàng (5 đến 10) nên có 2 × 6 = 12 ô.",
+       "Vùng C2:E4 có 3 cột (C, D, E) và 3 hàng (2, 3, 4) -> 9 ô."
+      ]
+     },
+     {
+      "heading": "4. Nhập, sửa, xoá và định dạng dữ liệu",
+      "content": "Nhập dữ liệu: nháy chuột chọn ô rồi gõ từ bàn phím; có 2 cách: gõ trực tiếp vào ô hiện thời hoặc gõ ở vùng nhập dữ liệu; nhấn Enter để kết thúc.\nNếu chọn một vùng rồi gõ, dữ liệu được nhập vào ô đầu tiên (góc trên bên trái) của vùng.\nSửa dữ liệu: nháy đúp vào ô để sửa trực tiếp, hoặc chọn ô rồi sửa ở vùng nhập dữ liệu; nhấn Enter.\nXoá nhanh dữ liệu: chọn ô/vùng rồi nhấn phím Delete.\nMặc định: dữ liệu văn bản tự căn trái; dữ liệu số và ngày tháng tự căn phải.\nĐịnh dạng: chọn vùng, dùng các nút trên dải lệnh Home: in đậm, nghiêng, phông chữ, cỡ chữ, màu chữ, màu nền, căn lề...",
+      "examples": [
+       "Thực hành: ô A1 nhập \"DỰ ÁN TRƯỜNG HỌC XANH\", ô A2 nhập \"Bảng 1. Khảo sát địa điểm trồng cây\", các cột STT, Địa điểm, Loại cây.",
+       "Vận dụng trong sách: Excel kiểu Anh – Mỹ ghi ngày theo tháng/ngày/năm, nên 12/15/2020 được hiểu là ngày tháng (căn phải), còn 15/12/2020 không có tháng 15 nên bị coi là văn bản (căn trái)."
+      ]
+     }
+    ],
+    "memorize": [
+     "Hàng đặt tên bằng số (1, 2, 3...); cột đặt tên bằng chữ cái (A, B, C...).",
+     "Ô tính là giao của một hàng và một cột; địa chỉ ô = tên cột + tên hàng (vd B5).",
+     "Vùng là các ô liền kề tạo thành hình chữ nhật; địa chỉ vùng dạng A5:B10.",
+     "Có 2 cách nhập dữ liệu: gõ trực tiếp vào ô hoặc gõ ở vùng nhập dữ liệu; nhấn Enter để kết thúc.",
+     "Văn bản tự căn trái; số và ngày tháng tự căn phải.",
+     "Chọn vùng rồi nhấn Delete để xoá nhanh dữ liệu; tệp Excel có phần mở rộng .xlsx."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t6-q1",
+     "q": "Phần mềm bảng tính giúp làm những việc gì?",
+     "options": [
+      "Vẽ tranh, chỉnh sửa ảnh và tạo phim hoạt hình",
+      "Trình bày thông tin dạng bảng, tính toán, tạo biểu đồ",
+      "Soạn, gửi và nhận thư điện tử có đính kèm tệp",
+      "Nghe nhạc, xem phim và ghi âm giọng nói"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Công dụng của phần mềm bảng tính.\nDấu hiệu nhận biết: tên gọi có chữ \"bảng\" và \"tính\".\nCách nghĩ: thầy cô dùng Excel để làm bảng điểm – trong đó có bảng, có tính điểm trung bình, có thể vẽ biểu đồ không?\nTự kiểm tra: nhóm việc con chọn phải có cả \"bảng\" và \"tính\"."
+    },
+    {
+     "id": "t6-q2",
+     "q": "Trong trang tính, các hàng được đặt tên như thế nào?",
+     "options": [
+      "Bằng các chữ cái A, B, C... từ trái sang phải",
+      "Bằng các chữ cái A, B, C... từ trên xuống dưới",
+      "Bằng các số 1, 2, 3... từ trái sang phải",
+      "Bằng các số 1, 2, 3... từ trên xuống dưới"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Cách đặt tên hàng (câu hỏi trang 29 sách).\nDấu hiệu nhận biết: hàng nằm ngang, tên hàng ghi ở mép bên trái trang tính.\nCách nghĩ: nhìn mép trái cửa sổ Excel, con thấy số hay chữ? Chúng tăng dần theo hướng nào?\nTự kiểm tra: chữ cái là tên của cột."
+    },
+    {
+     "id": "t6-q3",
+     "q": "Trong trang tính, các cột được đặt tên như thế nào?",
+     "options": [
+      "Bằng các chữ cái A, B, C... từ trái sang phải",
+      "Bằng các số 1, 2, 3... từ trên xuống dưới",
+      "Bằng tên của người nhập dữ liệu",
+      "Bằng các số La Mã I, II, III..."
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Cách đặt tên cột.\nDấu hiệu nhận biết: tên cột ghi ở phía trên trang tính.\nCách nghĩ: nhìn hàng tiêu đề phía trên Excel, con thấy những kí hiệu gì?\nTự kiểm tra: số 1, 2, 3 là tên hàng."
+    },
+    {
+     "id": "t6-q4",
+     "q": "Giao của một hàng và một cột được gọi là gì?",
+     "options": [
+      "Vùng nhập dữ liệu",
+      "Trang tính",
+      "Ô tính",
+      "Hộp địa chỉ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tên gọi của chỗ hàng và cột gặp nhau (câu hỏi trang 29 sách).\nDấu hiệu nhận biết: đây là đơn vị nhỏ nhất để nhập dữ liệu, có địa chỉ riêng như B5.\nCách nghĩ: đặt một thước theo hàng 5, một thước theo cột B, chỗ hai thước cắt nhau là gì trên trang tính?\nTự kiểm tra: trang tính là cả lưới lớn, không phải một chỗ giao nhau."
+    },
+    {
+     "id": "t6-q5",
+     "q": "Địa chỉ của ô nằm ở cột C, hàng 6 là:",
+     "options": [
+      "6C",
+      "C:6",
+      "C6",
+      "R6C3"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Viết địa chỉ ô.\nDấu hiệu nhận biết: địa chỉ ô = tên cột viết trước, tên hàng viết sau, viết liền.\nCách nghĩ: ví dụ ô ở cột B, hàng 6 viết là B6. Áp dụng tương tự cho cột C.\nTự kiểm tra: không có dấu hai chấm trong địa chỉ một ô; chữ cái đứng trước."
+    },
+    {
+     "id": "t6-q6",
+     "q": "Trong Hình 6.2 của sách, ô chứa tên \"Bùi Lê Đình Anh\" nằm ở cột B, hàng 6. Địa chỉ ô đó là:",
+     "options": [
+      "B6",
+      "6B",
+      "B:6",
+      "A6"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Địa chỉ ô theo vị trí cột và hàng (Hoạt động 2 trong sách).\nDấu hiệu nhận biết: biết tên cột và tên hàng.\nCách nghĩ: ghép tên cột trước, tên hàng sau, viết liền nhau.\nTự kiểm tra: đọc lại địa chỉ, chữ cái phải là tên cột đã cho."
+    },
+    {
+     "id": "t6-q7",
+     "q": "Ô D10 nằm ở vị trí nào?",
+     "options": [
+      "Hàng D, cột 10",
+      "Cột 10, hàng D",
+      "Cột D, hàng 1",
+      "Cột D, hàng 10"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đọc vị trí từ địa chỉ ô.\nDấu hiệu nhận biết: phần chữ cái là tên cột, phần số là tên hàng.\nCách nghĩ: tách địa chỉ thành phần chữ và phần số rồi gọi tên đúng.\nTự kiểm tra: hàng luôn được đặt tên bằng số, cột bằng chữ."
+    },
+    {
+     "id": "t6-q8",
+     "q": "Vùng trong trang tính là gì?",
+     "options": [
+      "Các ô bất kì nằm rải rác trên trang tính",
+      "Các ô liền kề tạo thành hình chữ nhật",
+      "Các ô liền kề tạo thành hình tam giác",
+      "Tất cả các ô có chứa dữ liệu số"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Định nghĩa vùng.\nDấu hiệu nhận biết: khi kéo thả chuột chọn nhiều ô, khung chọn có hình gì?\nCách nghĩ: con thử tưởng tượng kéo chuột từ A1 đến C3 – các ô được tô thành hình gì?\nTự kiểm tra: sách nói không chọn được vùng hình tam giác."
+    },
+    {
+     "id": "t6-q9",
+     "q": "Vùng gồm các ô từ A5 (góc trên bên trái) đến B10 (góc dưới bên phải) được viết là:",
+     "options": [
+      "A5:B10",
+      "A5-B10",
+      "A5,B10",
+      "B10:A5"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách viết địa chỉ vùng.\nDấu hiệu nhận biết: địa chỉ vùng gồm ô góc trên bên trái và ô góc dưới bên phải, ngăn cách bởi một dấu đặc biệt.\nCách nghĩ: dấu ngăn cách trong địa chỉ vùng là dấu gì (không phải gạch ngang, không phải dấu phẩy)?\nTự kiểm tra: ô góc trên bên trái phải viết trước."
+    },
+    {
+     "id": "t6-q10",
+     "q": "Vùng A5:B10 có bao nhiêu ô?",
+     "options": [
+      "10 ô",
+      "6 ô",
+      "12 ô",
+      "15 ô"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đếm số ô của một vùng (câu hỏi trang 31 sách).\nDấu hiệu nhận biết: số ô = số cột × số hàng.\nCách nghĩ: từ cột A đến cột B có mấy cột? Từ hàng 5 đến hàng 10 có mấy hàng (nhớ đếm cả hàng 5 và hàng 10)? Nhân hai số đó.\nTự kiểm tra: số hàng từ 5 đến 10 là 10 − 5 + 1."
+    },
+    {
+     "id": "t6-q11",
+     "q": "Vùng C2:E4 có bao nhiêu ô?",
+     "options": [
+      "6 ô",
+      "9 ô",
+      "8 ô",
+      "12 ô"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đếm số ô của vùng.\nDấu hiệu nhận biết: số ô = số cột × số hàng.\nCách nghĩ: đếm các cột từ C đến E (C, D, ...), đếm các hàng từ 2 đến 4, rồi nhân.\nTự kiểm tra: đừng lấy E − C hay 4 − 2 mà quên cộng 1."
+    },
+    {
+     "id": "t6-q12",
+     "q": "Một ô có được coi là một vùng không?",
+     "options": [
+      "Không, vùng phải có ít nhất 2 ô",
+      "Không, vùng phải có ít nhất 4 ô",
+      "Chỉ khi ô đó trống",
+      "Có, một ô cũng được coi là một vùng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Một ô có phải trường hợp đặc biệt của vùng không (câu hỏi trang 31 sách).\nDấu hiệu nhận biết: vùng là các ô liền kề tạo thành hình chữ nhật.\nCách nghĩ: một ô vuông có phải là một hình chữ nhật (có 1 hàng, 1 cột) không?\nTự kiểm tra: định nghĩa vùng không quy định số ô tối thiểu."
+    },
+    {
+     "id": "t6-q13",
+     "q": "Có thể chọn một vùng có hình tam giác trên trang tính không?",
+     "options": [
+      "Có, nếu kéo chuột theo đường chéo",
+      "Không, vùng luôn là hình chữ nhật",
+      "Có, nếu nhấn giữ phím Enter khi kéo",
+      "Không, chỉ chọn được một hàng ô"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hình dạng của vùng chọn (câu hỏi trang 31 sách).\nDấu hiệu nhận biết: nhớ định nghĩa vùng.\nCách nghĩ: khi kéo chuột theo đường chéo, phần mềm tô kín những ô nào – chỉ các ô trên đường chéo hay cả khung?\nTự kiểm tra: thử tưởng tượng kéo từ A1 đến C3."
+    },
+    {
+     "id": "t6-q14",
+     "q": "Muốn chọn toàn bộ cột C, con làm thế nào?",
+     "options": [
+      "Nháy chuột vào ô C1",
+      "Nháy đúp vào ô C3",
+      "Nhấn phím Delete",
+      "Nháy chuột vào tên cột C"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách chọn cả một cột.\nDấu hiệu nhận biết: tên cột nằm ở phía trên trang tính.\nCách nghĩ: chọn một hàng thì nháy vào tên hàng; tương tự, chọn một cột thì nháy vào đâu?\nTự kiểm tra: nháy vào ô C1 chỉ chọn được một ô."
+    },
+    {
+     "id": "t6-q15",
+     "q": "Muốn chọn vùng B2:D5, con làm thế nào?",
+     "options": [
+      "Kéo thả chuột từ ô B2 đến ô D5",
+      "Nháy chuột vào ô B2 rồi nhấn Delete",
+      "Nháy chuột vào tên cột B",
+      "Nháy đúp vào ô D5"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Thao tác chọn một vùng.\nDấu hiệu nhận biết: vùng xác định bởi ô góc trên bên trái và ô góc dưới bên phải.\nCách nghĩ: bắt đầu nhấn chuột ở ô nào, kéo đến ô nào rồi thả?\nTự kiểm tra: nháy tên cột B chọn cả cột, không đúng vùng."
+    },
+    {
+     "id": "t6-q16",
+     "q": "Địa chỉ của ô hiện thời được hiển thị ở đâu?",
+     "options": [
+      "Ở tên trang tính phía dưới cửa sổ",
+      "Ở thanh tiêu đề trên cùng cửa sổ",
+      "Trong hộp địa chỉ (Name Box)",
+      "Ở thanh trạng thái phía dưới cùng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Nơi xem địa chỉ ô đang chọn.\nDấu hiệu nhận biết: chỗ này thay đổi mỗi khi con nháy sang ô khác.\nCách nghĩ: khi con nháy vào một ô, chỗ nào trên cửa sổ hiện ra chữ như \"B5\"?\nTự kiểm tra: tên trang tính hiện Sheet1, không phải địa chỉ ô."
+    },
+    {
+     "id": "t6-q17",
+     "q": "Có mấy cách nhập dữ liệu vào ô tính?",
+     "options": [
+      "1 cách: chỉ gõ trực tiếp vào ô",
+      "3 cách: gõ vào ô, vào tên cột, vào tên hàng",
+      "2 cách: gõ trực tiếp vào ô hoặc gõ ở vùng nhập dữ liệu",
+      "Chỉ nhập được bằng cách sao chép"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Số cách nhập dữ liệu (Hoạt động 3 trong sách).\nDấu hiệu nhận biết: khi gõ vào ô, nội dung cũng hiện ở một chỗ khác phía trên.\nCách nghĩ: ngoài ô tính, còn chỗ nào trên giao diện cho phép gõ nội dung của ô?\nTự kiểm tra: tên cột, tên hàng không nhập dữ liệu được."
+    },
+    {
+     "id": "t6-q18",
+     "q": "Sau khi gõ xong dữ liệu vào một ô, con nhấn phím nào để kết thúc?",
+     "options": [
+      "Enter",
+      "Delete",
+      "Esc",
+      "Ctrl"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phím kết thúc việc nhập dữ liệu.\nDấu hiệu nhận biết: phím này cũng dùng để xuống dòng trong soạn thảo văn bản.\nCách nghĩ: gõ xong, con nhấn phím nào thì ô hiện thời chuyển xuống ô bên dưới?\nTự kiểm tra: Delete dùng để xoá; Esc huỷ bỏ việc đang gõ."
+    },
+    {
+     "id": "t6-q19",
+     "q": "Theo mặc định, dữ liệu văn bản trong ô được căn lề như thế nào?",
+     "options": [
+      "Căn phải",
+      "Căn giữa",
+      "Căn đều hai bên",
+      "Căn trái"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Kiểu căn lề tự động của văn bản (Hoạt động 3 trong sách).\nDấu hiệu nhận biết: phần mềm tự căn khác nhau cho văn bản và số.\nCách nghĩ: khi gõ tên học sinh vào ô, chữ bám vào mép nào của ô? Số thì bám vào mép ngược lại.\nTự kiểm tra: số và ngày tháng có kiểu căn khác với văn bản."
+    },
+    {
+     "id": "t6-q20",
+     "q": "Theo mặc định, dữ liệu số trong ô được căn lề như thế nào?",
+     "options": [
+      "Căn trái",
+      "Căn phải",
+      "Căn giữa",
+      "Căn đều hai bên"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Kiểu căn lề tự động của dữ liệu số.\nDấu hiệu nhận biết: số và văn bản được căn ngược nhau.\nCách nghĩ: khi viết các số thẳng hàng để cộng, ta cho các chữ số hàng đơn vị thẳng cột ở bên nào?\nTự kiểm tra: văn bản mới là loại căn trái."
+    },
+    {
+     "id": "t6-q21",
+     "q": "Con chọn vùng B2:D4 rồi gõ chữ \"Lớp 7A\". Dữ liệu được nhập vào ô nào?",
+     "options": [
+      "B2",
+      "D4",
+      "Tất cả các ô trong vùng",
+      "B4"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Ô nhận dữ liệu khi đang chọn cả vùng (câu hỏi trang 32 sách).\nDấu hiệu nhận biết: khi chọn vùng, ô đầu tiên được chọn là ô hiện thời.\nCách nghĩ: kéo chuột từ B2 đến D4 thì ô nào được chọn đầu tiên, ô nào có màu trắng nổi bật trong vùng?\nTự kiểm tra: gõ một lần chỉ nhập được vào một ô."
+    },
+    {
+     "id": "t6-q22",
+     "q": "Để xoá nhanh dữ liệu trong một vùng, con làm thế nào?",
+     "options": [
+      "Nháy đúp vào từng ô rồi xoá từng chữ",
+      "Chọn vùng đó rồi nhấn phím Enter",
+      "Chọn vùng đó rồi nhấn phím Delete",
+      "Chọn vùng đó rồi đổi tên trang tính"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách xoá nhanh nhiều ô (Luyện tập 1 trong sách).\nDấu hiệu nhận biết: \"nhanh\" – xoá cả vùng cùng lúc.\nCách nghĩ: chọn tất cả các ô cần xoá cùng lúc, rồi nhấn phím có nghĩa là \"xoá\".\nTự kiểm tra: Enter chỉ kết thúc việc nhập."
+    },
+    {
+     "id": "t6-q23",
+     "q": "Muốn sửa dữ liệu trực tiếp trong ô, con làm thế nào?",
+     "options": [
+      "Nháy chuột vào tên cột chứa ô",
+      "Nháy đúp chuột vào ô rồi sửa",
+      "Chọn ô rồi nhấn phím Delete",
+      "Nháy chuột vào tên trang tính"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách sửa dữ liệu trong ô.\nDấu hiệu nhận biết: cần có con trỏ soạn thảo nhấp nháy trong ô.\nCách nghĩ: nháy một lần chỉ chọn ô; muốn \"vào bên trong\" ô để sửa thì nháy thế nào?\nTự kiểm tra: Delete xoá hết nội dung chứ không sửa."
+    },
+    {
+     "id": "t6-q24",
+     "q": "Tệp bảng tính Microsoft Excel thường có phần mở rộng nào?",
+     "options": [
+      ".docx",
+      ".pptx",
+      ".exe",
+      ".xlsx"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Phần mở rộng của tệp Excel.\nDấu hiệu nhận biết: tệp dự án trong sách tên là THXanh...\nCách nghĩ: nhớ lại Bài 2: với từng phần mở rộng, con mở tệp đó bằng phần mềm nào? Phần nào hợp với bảng tính?\nTự kiểm tra: xem lại tên đầy đủ của tệp dự án con đã lưu."
+    },
+    {
+     "id": "t6-q25",
+     "q": "Muốn đổi tên trang tính Sheet1 thành \"1. Khảo sát\", con làm thế nào?",
+     "options": [
+      "Nháy đúp vào ô A1 rồi gõ tên mới",
+      "Nháy đúp vào tên Sheet1 rồi gõ tên mới",
+      "Chọn cả trang tính rồi nhấn phím Delete",
+      "Lưu tệp bảng tính với tên mới"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách đổi tên trang tính (thực hành trong sách).\nDấu hiệu nhận biết: tên trang tính nằm ở phía dưới cửa sổ.\nCách nghĩ: muốn sửa tên thư mục, tên ô... thường phải nháy đúp vào chính cái tên đó.\nTự kiểm tra: lưu tệp đổi tên tệp, không đổi tên trang tính."
+    },
+    {
+     "id": "t6-q26",
+     "q": "Một tệp bảng tính có thể có mấy trang tính?",
+     "options": [
+      "Chỉ đúng 1 trang tính",
+      "Đúng 2 trang tính",
+      "Không có trang tính nào",
+      "Có thể có nhiều trang tính"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số trang tính trong một tệp.\nDấu hiệu nhận biết: dự án Trường học xanh có các trang \"1. Khảo sát\", \"2. Dự kiến số lượng cây\"...\nCách nghĩ: trong cùng tệp THXanh.xlsx, con đã tạo thêm trang tính mới mấy lần?\nTự kiểm tra: có nút dấu + để thêm trang tính."
+    },
+    {
+     "id": "t6-q27",
+     "q": "Trong Excel kiểu Anh – Mỹ (tháng/ngày/năm), khi gõ \"15/12/2020\" vào ô thì dữ liệu được hiểu là gì?",
+     "options": [
+      "Dữ liệu văn bản, căn trái",
+      "Ngày 15 tháng 12 năm 2020, căn phải",
+      "Một phép chia, kết quả là số",
+      "Một công thức"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách phần mềm hiểu một chuỗi ngày tháng (Vận dụng 1 trong sách).\nDấu hiệu nhận biết: kiểu tháng/ngày/năm – số đứng đầu là tháng.\nCách nghĩ: số đứng đầu là 15. Một năm có tháng 15 không? Nếu không phải ngày hợp lệ thì phần mềm coi là kiểu dữ liệu gì, căn lề thế nào?\nTự kiểm tra: công thức phải bắt đầu bằng dấu \"=\"."
+    },
+    {
+     "id": "t6-q28",
+     "q": "Muốn in đậm, đổi màu chữ cho tiêu đề bảng, việc đầu tiên con cần làm là gì?",
+     "options": [
+      "Nhấn phím Delete để xoá định dạng cũ",
+      "Lưu tệp bảng tính với một tên mới",
+      "Chọn ô hoặc vùng chứa tiêu đề",
+      "Đổi tên trang tính cho rõ nghĩa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Bước đầu tiên khi định dạng dữ liệu.\nDấu hiệu nhận biết: định dạng gồm 2 bước: chọn ... rồi dùng nút lệnh định dạng.\nCách nghĩ: nếu chưa cho phần mềm biết định dạng cho ô nào, phần mềm có biết làm cho đâu không?\nTự kiểm tra: Delete sẽ xoá mất tiêu đề."
+    },
+    {
+     "id": "t6-q29",
+     "q": "Trong vùng A1:D1, có bao nhiêu ô?",
+     "options": [
+      "1 ô",
+      "2 ô",
+      "4 ô",
+      "5 ô"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đếm số ô của vùng nằm trên một hàng.\nDấu hiệu nhận biết: hàng bắt đầu và kết thúc đều là hàng 1 – vùng chỉ có 1 hàng.\nCách nghĩ: đếm các cột A, B, C, D rồi nhân với số hàng.\nTự kiểm tra: liệt kê từng ô: A1, B1, ... đếm lại."
+    },
+    {
+     "id": "t6-q30",
+     "q": "Ô nằm ngay bên phải ô B3 có địa chỉ là:",
+     "options": [
+      "C3",
+      "B4",
+      "A3",
+      "C4"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm địa chỉ ô bên cạnh.\nDấu hiệu nhận biết: đi sang phải thì cột thay đổi, hàng giữ nguyên.\nCách nghĩ: cột đứng sau B là cột nào? Hàng vẫn là hàng mấy?\nTự kiểm tra: B4 là ô bên dưới, không phải bên phải."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Bài 7. Tính toán tự động trên bảng tính",
+   "theory": {
+    "intro": "Bài này con học các kiểu dữ liệu trong ô tính, cách viết công thức với các phép toán, dùng địa chỉ ô trong công thức để kết quả tự cập nhật, và cách sao chép công thức.",
+    "sections": [
+     {
+      "heading": "1. Kiểu dữ liệu trong ô tính",
+      "content": "Ô tính có thể chứa dữ liệu: văn bản, số, ngày tháng (thời gian) hoặc công thức.\nCông thức luôn bắt đầu bằng dấu \"=\", sau đó là một biểu thức toán học.\nMặc định: văn bản căn trái; số và ngày tháng căn phải. Có thể đổi căn lề bằng các nút trong nhóm Alignment.",
+      "examples": [
+       "Ô chứa \"Cây hoa\" là dữ liệu văn bản; ô chứa 25 là dữ liệu số; ô chứa =20+7 là công thức, trên ô hiện kết quả 27."
+      ]
+     },
+     {
+      "heading": "2. Các phép toán trong công thức",
+      "content": "Kí hiệu phép toán trong bảng tính:\n- Cộng: +  (ví dụ 20+7)\n- Trừ: -  (ví dụ 42-35)\n- Nhân: *  (ví dụ 7*9)\n- Chia: /  (ví dụ 35/7)\n- Luỹ thừa: ^  (ví dụ 5^3 nghĩa là 5 mũ 3)\nThứ tự thực hiện: trong ngoặc trước, rồi luỹ thừa, rồi nhân chia, cuối cùng cộng trừ. Chỉ dùng ngoặc tròn ( ).\nKhông được bỏ dấu nhân như trong Toán: phải viết 2*(3+4), không viết 2(3+4). Số dấu ngoặc mở phải bằng số dấu ngoặc đóng.",
+      "examples": [
+       "=5^3 cho kết quả 125; =35/7 cho kết quả 5.",
+       "Câu hỏi trong sách: 6*(3+2)) sai vì thừa một dấu ngoặc đóng; 2(3+4) sai vì thiếu phép nhân giữa 2 và ngoặc."
+      ]
+     },
+     {
+      "heading": "3. Dùng địa chỉ ô trong công thức",
+      "content": "Khi muốn tính với giá trị ở ô khác, ta ghi địa chỉ của ô đó vào công thức thay vì gõ lại số.\nLợi ích: khi dữ liệu ở ô được tham chiếu thay đổi, phần mềm tự động tính lại và cập nhật kết quả.\nCó thể nháy chuột vào ô cần dùng khi đang gõ công thức để chèn địa chỉ ô, tránh gõ nhầm.",
+      "examples": [
+       "Dự án Trường học xanh: Bảng 2 có cột C là Vị trí (số vị trí trồng), cột D là Số lượng (cây ở mỗi vị trí). Cây hoa: C4 = 25, D4 = 10; công thức ô E4 là =C4*D4, kết quả 250.",
+       "Ô E7 tính tổng ba loại cây: =E4+E5+E6."
+      ]
+     },
+     {
+      "heading": "4. Sao chép công thức",
+      "content": "Cách sao chép: chọn ô chứa công thức -> Ctrl+C -> chọn ô hoặc vùng đích -> Ctrl+V.\nKhi sao chép, các địa chỉ ô trong công thức được điều chỉnh để giữ nguyên vị trí tương đối giữa ô chứa công thức và các ô được tham chiếu.\nSao chép xuống 1 hàng thì số hàng trong địa chỉ tăng thêm 1; sao chép sang phải 1 cột thì tên cột chuyển sang chữ cái kế tiếp.",
+      "examples": [
+       "Ô E2 chứa =A2+B2; sao chép xuống E3 thì E3 thành =A3+B3.",
+       "Ô E4 chứa =C4*D4; sao chép xuống E5, E6 -> E5 là =C5*D5, E6 là =C6*D6.",
+       "Câu hỏi trong sách: G10 chứa =H10+2*K10, sao chép sang G12 được =H12+2*K12."
+      ]
+     },
+     {
+      "heading": "5. Bài tập vận dụng trong sách",
+      "content": "Luyện tập: trang tính \"3. Tìm hiểu giống cây\" có cột D là Đơn giá, cột E là Số lượng; ô F4 (Thành tiền) nhập =D4*E4 rồi sao chép xuống F5 đến F9.\nVận dụng: tệp Dientichrung.xlsx – tổng diện tích rừng của một tỉnh = diện tích rừng tự nhiên + rừng trồng; ô D4 nhập =B4+C4 rồi sao chép cho các tỉnh còn lại.",
+      "examples": [
+       "Nếu đổi đơn giá ở ô D4, ô F4 tự tính lại, không cần sửa công thức."
+      ]
+     }
+    ],
+    "memorize": [
+     "Công thức luôn bắt đầu bằng dấu \"=\".",
+     "Kí hiệu phép toán: + (cộng), - (trừ), * (nhân), / (chia), ^ (luỹ thừa).",
+     "Không bỏ dấu nhân; số ngoặc mở phải bằng số ngoặc đóng.",
+     "Dùng địa chỉ ô trong công thức thì kết quả tự cập nhật khi dữ liệu thay đổi.",
+     "Sao chép công thức: Ctrl+C rồi Ctrl+V; địa chỉ ô tự điều chỉnh theo vị trí tương đối.",
+     "Ví dụ: E4 chứa =C4*D4, sao chép xuống E5 thành =C5*D5."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t7-q1",
+     "q": "Công thức trong bảng tính luôn bắt đầu bằng kí hiệu nào?",
+     "options": [
+      "Dấu \"+\"",
+      "Dấu \"=\"",
+      "Dấu ngoặc \"(\"",
+      "Dấu nháy kép"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Kí hiệu đầu tiên của mọi công thức.\nDấu hiệu nhận biết: kí hiệu này báo cho phần mềm biết \"hãy tính\".\nCách nghĩ: trong ví dụ dự án Trường học xanh, công thức ở ô E4 bắt đầu bằng kí hiệu gì?\nTự kiểm tra: nếu thiếu kí hiệu đó, phần mềm coi nội dung là văn bản."
+    },
+    {
+     "id": "t7-q2",
+     "q": "Phép nhân trong công thức bảng tính dùng kí hiệu nào?",
+     "options": [
+      "x",
+      ".",
+      "/",
+      "*"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Kí hiệu phép nhân trên bảng tính.\nDấu hiệu nhận biết: khác với cách viết trong vở Toán.\nCách nghĩ: trên bàn phím, kí hiệu ngôi sao nhỏ nằm cùng phím số 8 thường dùng cho phép gì?\nTự kiểm tra: \"/\" là phép chia; chữ \"x\" là chữ cái, không phải phép toán."
+    },
+    {
+     "id": "t7-q3",
+     "q": "Phép chia trong công thức bảng tính dùng kí hiệu nào?",
+     "options": [
+      "/",
+      ":",
+      "÷",
+      "-"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Kí hiệu phép chia trên bảng tính.\nDấu hiệu nhận biết: khác với dấu hai chấm trong vở Toán.\nCách nghĩ: kí hiệu nào giống nét gạch của phân số viết nghiêng?\nTự kiểm tra: dấu hai chấm trong bảng tính dùng để viết địa chỉ vùng."
+    },
+    {
+     "id": "t7-q4",
+     "q": "Công thức =5^3 cho kết quả là bao nhiêu?",
+     "options": [
+      "15",
+      "8",
+      "125",
+      "53"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính giá trị công thức có kí hiệu \"^\".\nDấu hiệu nhận biết: \"^\" là phép luỹ thừa: số đứng sau là số mũ.\nCách nghĩ: 5 mũ 3 nghĩa là lấy số 5 nhân với chính nó mấy lần? Tính từng bước.\nTự kiểm tra: đó không phải 5 × 3 và cũng không phải 5 + 3."
+    },
+    {
+     "id": "t7-q5",
+     "q": "Công thức =35/7+2 cho kết quả là bao nhiêu?",
+     "options": [
+      "5",
+      "9",
+      "7",
+      "3"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính giá trị biểu thức có chia và cộng.\nDấu hiệu nhận biết: thứ tự phép tính giống trong Toán: chia trước, cộng sau.\nCách nghĩ: tính phép chia trước, rồi lấy kết quả cộng thêm 2.\nTự kiểm tra: nếu cộng trước rồi chia thì sai thứ tự."
+    },
+    {
+     "id": "t7-q6",
+     "q": "Công thức =(20+7)*2 cho kết quả là bao nhiêu?",
+     "options": [
+      "54",
+      "34",
+      "27",
+      "47"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính giá trị công thức có ngoặc.\nDấu hiệu nhận biết: có ngoặc thì tính trong ngoặc trước.\nCách nghĩ: tính tổng trong ngoặc, sau đó nhân đôi kết quả.\nTự kiểm tra: 20 + 7 × 2 (không có ngoặc) cho kết quả khác – đừng nhầm."
+    },
+    {
+     "id": "t7-q7",
+     "q": "Công thức nào viết ĐÚNG cách trên bảng tính?",
+     "options": [
+      "=2(3+4)",
+      "=6*(3+2))",
+      "2*(3+4)=",
+      "=2*(3+4)"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm công thức đúng cú pháp (câu hỏi trang 35 sách).\nDấu hiệu nhận biết: kiểm tra 3 điều: có dấu bắt đầu, đủ kí hiệu phép toán, ngoặc mở và đóng bằng nhau.\nCách nghĩ: với từng công thức: kí tự đầu tiên là gì? Giữa số và ngoặc có phép toán không? Số ngoặc mở bằng số ngoặc đóng không?\nTự kiểm tra: dấu bắt đầu phải đứng ở đầu, không ở cuối."
+    },
+    {
+     "id": "t7-q8",
+     "q": "Công thức =6*(3+2)) sai vì sao?",
+     "options": [
+      "Thiếu dấu \"=\"",
+      "Thừa một dấu ngoặc đóng",
+      "Dùng sai kí hiệu nhân",
+      "Không có phép cộng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lỗi sai trong công thức (câu hỏi trang 35 sách).\nDấu hiệu nhận biết: đếm ngoặc mở và ngoặc đóng.\nCách nghĩ: có mấy dấu \"(\"? mấy dấu \")\"? Hai số đó có bằng nhau không?\nTự kiểm tra: công thức có dấu \"=\" ở đầu và có phép nhân đúng kí hiệu."
+    },
+    {
+     "id": "t7-q9",
+     "q": "Công thức =2(3+4) sai vì sao?",
+     "options": [
+      "Thiếu kí hiệu phép nhân sau số 2",
+      "Thiếu một dấu ngoặc đóng ở cuối",
+      "Thiếu dấu \"=\" ở đầu công thức",
+      "Không được dùng phép cộng trong ngoặc"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lỗi sai trong công thức (câu hỏi trang 35 sách).\nDấu hiệu nhận biết: trong vở Toán ta có thể bỏ dấu nhân; trên bảng tính thì không.\nCách nghĩ: phần mềm cần biết giữa 2 và (3+4) là phép toán nào. Ở đây có ghi phép toán nào không?\nTự kiểm tra: đếm ngoặc mở, ngoặc đóng thấy bằng nhau."
+    },
+    {
+     "id": "t7-q10",
+     "q": "Muốn công thức tự cập nhật khi dữ liệu thay đổi, con nên viết công thức thế nào?",
+     "options": [
+      "Gõ lại số trực tiếp, ví dụ =5*4",
+      "Viết bằng chữ, ví dụ \"năm nhân bốn\"",
+      "Dùng địa chỉ ô chứa dữ liệu, ví dụ =C4*D4",
+      "Gõ kết quả đã tính sẵn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách viết giúp phần mềm tự tính lại.\nDấu hiệu nhận biết: \"tự cập nhật khi dữ liệu thay đổi\".\nCách nghĩ: nếu số ở ô C4 đổi từ 5 thành 8, công thức nào biết để tính lại: công thức ghi số 5 hay công thức ghi tên ô?\nTự kiểm tra: kết quả gõ sẵn không bao giờ tự thay đổi."
+    },
+    {
+     "id": "t7-q11",
+     "q": "Trong dự án Trường học xanh, ô C4 ghi số vị trí trồng cây hoa (25), ô D4 ghi số lượng cây ở mỗi vị trí (10). Công thức tính tổng số cây hoa ở ô E4 là:",
+     "options": [
+      "=C4+D4",
+      "=C4*D4",
+      "C4*D4",
+      "=C4xD4"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Công thức tính tổng số cây của một loại (thực hành trong sách).\nDấu hiệu nhận biết: vị trí nào cũng trồng số cây như nhau, có nhiều vị trí.\nCách nghĩ: ví dụ có 4 vị trí, mỗi vị trí 5 cây thì tính tổng bằng phép gì? Viết phép tính đó với địa chỉ ô, đúng kí hiệu trên bảng tính.\nTự kiểm tra: công thức phải bắt đầu bằng dấu \"=\"."
+    },
+    {
+     "id": "t7-q12",
+     "q": "Trong dự án, tổng số cây của ba loại ở ô E4, E5, E6. Công thức tính tổng ở ô E7 là:",
+     "options": [
+      "=E4*E5*E6",
+      "=E4+E6",
+      "E4+E5+E6",
+      "=E4+E5+E6"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Công thức cộng ba ô (thực hành trong sách).\nDấu hiệu nhận biết: \"tổng\" của ba loại cây.\nCách nghĩ: viết phép cộng của cả ba ô, đừng bỏ sót ô nào, bắt đầu bằng dấu công thức.\nTự kiểm tra: đếm số ô trong công thức: phải đủ ba."
+    },
+    {
+     "id": "t7-q13",
+     "q": "Ô E2 chứa công thức =A2+B2. Sao chép ô E2 xuống ô E3, công thức ở E3 là:",
+     "options": [
+      "=A2+B2",
+      "=A3+B3",
+      "=B3+C3",
+      "=A3+B2"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Công thức sau khi sao chép xuống 1 hàng (ví dụ trong sách).\nDấu hiệu nhận biết: địa chỉ ô tự điều chỉnh theo vị trí tương đối.\nCách nghĩ: ô E3 cách E2 mấy hàng? Vậy số hàng trong các địa chỉ tăng thêm bao nhiêu? Tên cột có đổi không?\nTự kiểm tra: ở ô E3, công thức phải cộng hai ô cùng hàng với E3."
+    },
+    {
+     "id": "t7-q14",
+     "q": "Ô E4 chứa =C4*D4. Sao chép sang ô E10, công thức ở ô E10 là:",
+     "options": [
+      "=C4*D4",
+      "=C10*D4",
+      "=C14*D14",
+      "=C10*D10"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Công thức sau khi sao chép xuống nhiều hàng (câu hỏi trang 37 sách).\nDấu hiệu nhận biết: cột không đổi, hàng đổi từ 4 thành 10.\nCách nghĩ: trong E4, hai ô C4 và D4 cùng hàng với E4. Trong E10, các ô được dùng phải cùng hàng nào?\nTự kiểm tra: hàng của ô mới là hàng 10, không cộng 10 vào 4."
+    },
+    {
+     "id": "t7-q15",
+     "q": "Ô G10 chứa =H10+2*K10. Sao chép sang ô G12, công thức ở G12 là:",
+     "options": [
+      "=H12+2*K12",
+      "=H10+2*K10",
+      "=H12+4*K12",
+      "=I10+2*L10"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Công thức sau khi sao chép (câu hỏi trang 37 sách).\nDấu hiệu nhận biết: có số 2 là hằng số, có hai địa chỉ ô H10 và K10.\nCách nghĩ: G12 thấp hơn G10 hai hàng -> hàng của mỗi địa chỉ ô tăng thêm 2. Số 2 trong phép nhân có phải địa chỉ ô không?\nTự kiểm tra: chỉ các địa chỉ ô thay đổi, hằng số giữ nguyên."
+    },
+    {
+     "id": "t7-q16",
+     "q": "Ô C3 chứa =A3+B3. Sao chép ô C3 sang ô D3 (sang phải 1 cột), công thức ở D3 là:",
+     "options": [
+      "=A3+B3",
+      "=A4+B4",
+      "=B3+C3",
+      "=B4+C4"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Công thức khi sao chép sang phải.\nDấu hiệu nhận biết: sang phải thì cột đổi, hàng giữ nguyên.\nCách nghĩ: từ cột C sang cột D là dịch phải 1 cột. Vậy cột A thành cột nào, cột B thành cột nào?\nTự kiểm tra: số hàng trong công thức không đổi."
+    },
+    {
+     "id": "t7-q17",
+     "q": "Để sao chép công thức từ ô này sang ô khác bằng bàn phím, con dùng:",
+     "options": [
+      "Ctrl+X rồi Ctrl+V",
+      "Ctrl+V rồi Ctrl+C",
+      "Ctrl+C rồi Ctrl+V",
+      "Ctrl+S rồi Ctrl+P"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cặp phím tắt sao chép và dán.\nDấu hiệu nhận biết: \"Copy\" bắt đầu bằng chữ C.\nCách nghĩ: phải sao chép trước hay dán trước? Ctrl+X là cắt – ô gốc sẽ bị mất.\nTự kiểm tra: thứ tự phải là lấy bản sao rồi mới dán."
+    },
+    {
+     "id": "t7-q18",
+     "q": "Ô D4 chứa 2, ô E4 chứa 3. Ô F4 chứa =D4*E4. Ô F4 hiện kết quả là:",
+     "options": [
+      "6",
+      "5",
+      "23",
+      "=D4*E4"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Kết quả hiện trên ô chứa công thức.\nDấu hiệu nhận biết: ô hiện kết quả tính được, còn công thức hiện ở vùng nhập dữ liệu.\nCách nghĩ: thay D4 bằng 2, E4 bằng 3 rồi thực hiện phép toán có kí hiệu ngôi sao.\nTự kiểm tra: ghép 2 và 3 thành 23 không phải là phép nhân."
+    },
+    {
+     "id": "t7-q19",
+     "q": "Ô F4 chứa =D4*E4 (D4 = 2, E4 = 3). Nếu đổi D4 thành 10, ô F4 sẽ:",
+     "options": [
+      "Vẫn là 6 như lúc đầu",
+      "Hiện báo lỗi #VALUE!",
+      "Đổi thành 13",
+      "Tự động đổi thành 30"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Điều xảy ra khi dữ liệu của công thức thay đổi.\nDấu hiệu nhận biết: công thức dùng địa chỉ ô, không gõ số.\nCách nghĩ: phần mềm có tự tính lại không? Thay D4 bằng giá trị mới rồi nhân với E4.\nTự kiểm tra: đó là lợi ích của việc dùng địa chỉ ô trong công thức."
+    },
+    {
+     "id": "t7-q20",
+     "q": "Để tính diện tích hình tròn có bán kính nằm ở ô A2 (lấy số pi là 3.14), công thức là:",
+     "options": [
+      "=3.14*A2*2",
+      "=3.14*A2^2",
+      "=3.14+A2^2",
+      "=3.14A2^2"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Viết công thức diện tích hình tròn (mục 2 trong sách yêu cầu viết công thức hình tròn).\nDấu hiệu nhận biết: diện tích hình tròn = pi nhân bán kính bình phương.\nCách nghĩ: bình phương viết bằng kí hiệu luỹ thừa và số mũ 2; giữa các thừa số phải có kí hiệu nhân.\nTự kiểm tra: nhân với 2 cho chu vi (cùng với pi), không phải diện tích."
+    },
+    {
+     "id": "t7-q21",
+     "q": "Để tính chu vi hình tròn có bán kính ở ô A2 (lấy số pi là 3.14), công thức là:",
+     "options": [
+      "=2*3.14*A2",
+      "=3.14*A2^2",
+      "=2+3.14*A2",
+      "=2*3.14A2"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Viết công thức chu vi hình tròn trên bảng tính.\nDấu hiệu nhận biết: chu vi hình tròn = 2 × pi × bán kính.\nCách nghĩ: viết ba thừa số, giữa chúng đều phải có kí hiệu nhân; không cần luỹ thừa.\nTự kiểm tra: công thức có bình phương là của diện tích."
+    },
+    {
+     "id": "t7-q22",
+     "q": "Để tính nửa chu vi tam giác có ba cạnh ở các ô A2, B2, C2, công thức là:",
+     "options": [
+      "=A2+B2+C2/2",
+      "=(A2+B2+C2)*2",
+      "=(A2+B2+C2)/2",
+      "=A2*B2*C2/2"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Viết công thức nửa chu vi tam giác (mục 2 trong sách).\nDấu hiệu nhận biết: nửa chu vi = tổng ba cạnh chia 2.\nCách nghĩ: cần tính tổng ba cạnh trước rồi mới chia. Làm sao để phần mềm cộng trước khi chia?\nTự kiểm tra: nếu không có ngoặc, máy chỉ chia cạnh cuối cho 2."
+    },
+    {
+     "id": "t7-q23",
+     "q": "Dữ liệu \"=12+5\" trong một ô thuộc kiểu nào?",
+     "options": [
+      "Văn bản",
+      "Công thức",
+      "Ngày tháng",
+      "Số"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhận ra kiểu dữ liệu của ô.\nDấu hiệu nhận biết: nhìn kí tự đầu tiên của dữ liệu.\nCách nghĩ: kí tự đầu tiên có phải dấu bắt đầu của một phép tính không? Ô sẽ hiện chữ \"=12+5\" hay hiện một số?\nTự kiểm tra: văn bản và số không bắt đầu bằng dấu \"=\"."
+    },
+    {
+     "id": "t7-q24",
+     "q": "Kiểu dữ liệu nào KHÔNG phải kiểu dữ liệu bảng tính nhận biết được?",
+     "options": [
+      "Văn bản",
+      "Số",
+      "Ngày tháng",
+      "Âm thanh"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm kiểu dữ liệu không dùng trong ô tính (mục 1 trong sách).\nDấu hiệu nhận biết: ô tính chứa những gì con gõ được vào ô.\nCách nghĩ: trong bốn kiểu, kiểu nào không thể gõ từ bàn phím vào ô?\nTự kiểm tra: thử tìm trong bảng của dự án một ví dụ cho từng kiểu."
+    },
+    {
+     "id": "t7-q25",
+     "q": "Trong tệp Dientichrung.xlsx, ô B4 là diện tích rừng tự nhiên, ô C4 là diện tích rừng trồng của Hà Giang. Công thức tính tổng ở ô D4 là:",
+     "options": [
+      "=B4-C4",
+      "=B4+C4",
+      "=B4*C4",
+      "=D4+B4"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Công thức tính tổng diện tích rừng (Vận dụng 2 trong sách).\nDấu hiệu nhận biết: tổng gồm rừng tự nhiên và rừng trồng.\nCách nghĩ: gộp hai phần lại thì dùng phép gì? Hai phần đang nằm ở những ô nào?\nTự kiểm tra: ô D4 là ô chứa kết quả, không thể dùng chính nó trong công thức."
+    },
+    {
+     "id": "t7-q26",
+     "q": "Nhập =B4+C4 vào D4, muốn tính cho các tỉnh ở hàng 5 đến hàng 20, cách nhanh nhất là:",
+     "options": [
+      "Gõ lại công thức 16 lần cho từng tỉnh",
+      "Tính nhẩm rồi gõ kết quả",
+      "Xoá các tỉnh còn lại",
+      "Sao chép công thức ở D4 xuống các ô D5 đến D20"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách điền công thức nhanh cho nhiều hàng.\nDấu hiệu nhận biết: \"nhanh nhất\" và các hàng có cấu trúc giống nhau.\nCách nghĩ: khi sao chép xuống, địa chỉ ô tự điều chỉnh theo từng hàng. Vậy có cần gõ lại không?\nTự kiểm tra: gõ kết quả tính nhẩm thì không tự cập nhật được."
+    },
+    {
+     "id": "t7-q27",
+     "q": "Nếu bỏ dấu \"=\" và gõ 20+7 vào ô, phần mềm sẽ hiểu là gì?",
+     "options": [
+      "Một chuỗi văn bản, hiện nguyên 20+7",
+      "Công thức, hiện kết quả 27",
+      "Lỗi #VALUE!",
+      "Ngày 20 tháng 7"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vai trò của dấu \"=\" ở đầu công thức.\nDấu hiệu nhận biết: không có dấu \"=\".\nCách nghĩ: phần mềm chỉ tính toán khi gặp dấu hiệu nào? Không gặp thì coi nội dung là kiểu gì?\nTự kiểm tra: kết quả 27 chỉ xuất hiện khi có dấu \"=\"."
+    },
+    {
+     "id": "t7-q28",
+     "q": "Muốn đổi cách căn lề của dữ liệu trong ô, con dùng các lệnh trong nhóm nào?",
+     "options": [
+      "Number",
+      "Font",
+      "Alignment",
+      "Formulas"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nhóm lệnh căn lề (Vận dụng 1 trong sách).\nDấu hiệu nhận biết: \"align\" trong tiếng Anh có nghĩa là căn thẳng hàng.\nCách nghĩ: nhóm nào trên thẻ Home có các nút căn trái, căn giữa, căn phải?\nTự kiểm tra: Font là nhóm chữ; Number là nhóm định dạng số."
+    },
+    {
+     "id": "t7-q29",
+     "q": "Trang tính \"3. Tìm hiểu giống cây\" có cột D là đơn giá, cột E là số lượng. Công thức tính thành tiền ở F4 rồi sao chép xuống F9 sẽ cho ô F9 công thức:",
+     "options": [
+      "=D4*E4",
+      "=D9+E9",
+      "=D9*E9",
+      "=D13*E13"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Công thức ở ô cuối sau khi sao chép (Luyện tập 2 trong sách).\nDấu hiệu nhận biết: thành tiền = đơn giá nhân số lượng; sao chép từ hàng 4 xuống hàng 9.\nCách nghĩ: viết công thức ở F4 trước. Khi chép xuống F9, số hàng trong địa chỉ đổi thành bao nhiêu?\nTự kiểm tra: công thức ở F9 phải dùng các ô cùng hàng 9."
+    },
+    {
+     "id": "t7-q30",
+     "q": "Vì sao nên nháy chuột chọn ô thay vì gõ tay địa chỉ ô khi viết công thức?",
+     "options": [
+      "Để tránh gõ nhầm địa chỉ và nhanh hơn",
+      "Vì gõ tay bị phần mềm cấm",
+      "Vì nháy chuột làm kết quả lớn hơn",
+      "Vì nháy chuột không cần dấu \"=\""
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lợi ích của việc chọn ô bằng chuột.\nDấu hiệu nhận biết: gõ nhầm một chữ cái hay một số là công thức sai ngay.\nCách nghĩ: khi bảng có nhiều hàng, nhiều cột, cách nào ít bị nhầm hơn?\nTự kiểm tra: dù dùng cách nào vẫn cần dấu \"=\" ở đầu."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "title": "Bài 8. Công cụ hỗ trợ tính toán",
+   "theory": {
+    "intro": "Bài này con học cách dùng hàm trong bảng tính để tính toán nhanh: SUM, AVERAGE, MAX, MIN, COUNT; cách nhập hàm, chọn tham số và áp dụng vào dự án Trường học xanh, bảng chi tiêu gia đình.",
+    "sections": [
+     {
+      "heading": "1. Hàm trong bảng tính",
+      "content": "Hàm là công thức có sẵn của phần mềm bảng tính, giúp tính toán nhanh hơn so với tự viết phép tính dài.\nCú pháp: =<tên hàm>(<các tham số>)\n- Bắt đầu bằng dấu \"=\".\n- Tên hàm viết đúng, viết hoa hay thường đều được.\n- Các tham số đặt trong ngoặc tròn, cách nhau bởi dấu phẩy; tham số có thể là số, địa chỉ ô hoặc địa chỉ vùng.\nKhi nhập tham số là ô hoặc vùng, có thể dùng chuột chọn ô, vùng đó.",
+      "examples": [
+       "=SUM(B5:D7): tên hàm là SUM, tham số là vùng B5:D7 – tính tổng các số trong vùng.",
+       "Thay vì gõ =D4+D5+D6+D7+D8, chỉ cần gõ =SUM(D4:D8)."
+      ]
+     },
+     {
+      "heading": "2. Năm hàm tính toán đơn giản",
+      "content": "- SUM: tính tổng các giá trị.\n- AVERAGE: tính trung bình cộng các giá trị.\n- MAX: tìm giá trị lớn nhất.\n- MIN: tìm giá trị nhỏ nhất.\n- COUNT: đếm số lượng các giá trị số.\nCác hàm này chỉ tính trên các ô chứa dữ liệu số; ô chứa văn bản hoặc ô trống trong vùng được bỏ qua.",
+      "examples": [
+       "Vùng A1:A5 chứa 3, 7, 2, (ô trống), \"nghỉ\": SUM = 12; AVERAGE = 4 (12 chia cho 3 số); MAX = 7; MIN = 2; COUNT = 3."
+      ]
+     },
+     {
+      "heading": "3. Cách nhập hàm",
+      "content": "Bước 1: Nháy chuột vào ô cần hiện kết quả.\nBước 2: Gõ dấu \"=\" và tên hàm, mở ngoặc, ví dụ =SUM(\nBước 3: Dùng chuột chọn vùng dữ liệu, gõ ngoặc đóng ).\nBước 4: Nhấn Enter để xem kết quả.\nLưu ý: nếu gõ chữ trực tiếp làm tham số, hàm có thể báo lỗi #VALUE!. Phần mềm thường dùng dấu chấm ngăn phần thập phân và dấu phẩy ngăn các tham số.",
+      "examples": [
+       "Câu hỏi trong sách: SUM(1,3,\"Hà Nội\",\"Zero\",5) báo lỗi #VALUE! vì có chữ làm tham số; COUNT(1,3,5,7) cho kết quả 4."
+      ]
+     },
+     {
+      "heading": "4. Thực hành: dự án Trường học xanh",
+      "content": "Trang tính \"4. Dự kiến kết quả\" – Bảng 4. Dự kiến phân bổ cây cho các lớp:\n- Ô D9: =SUM(D4:D8) tính tổng số hoa của lớp 7A; sao chép sang các cột của lớp khác.\n- Ô K4: =SUM(D4:J4) tính tổng số cây Hoa mười giờ của các lớp.\n- Ô L4: =AVERAGE(D4:J4) tính số cây Hoa mười giờ trung bình mỗi lớp có trồng (ô trống không được tính).\nChèn thêm hàng: nháy chuột phải vào tên hàng -> Insert.",
+      "examples": [
+       "Hình 8.4 trong sách: Hoa mười giờ có các số 10, 16, 16, 14, các lớp khác để trống -> K4 = 56, L4 = 56 : 4 = 14.",
+       "Luyện tập (khi các loại cây nằm liền nhau ở hàng 4 đến 19): số cây lớn nhất mỗi lớp trồng: =MAX(D4:D19); số cây trung bình: =AVERAGE(D4:D19); sao chép sang phải cho các lớp khác.",
+       "Luyện tập: ba công thức =SUM(C3:K3), =C3+SUM(D3:J3)+K3, =SUM(C3:G3)+SUM(H3:K3) cho cùng kết quả."
+      ]
+     },
+     {
+      "heading": "5. Vận dụng: bảng chi tiêu gia đình",
+      "content": "Nếu các khoản chi nằm ở vùng C2:C9 thì:\n- Tổng chi tiêu: =SUM(C2:C9)\n- Khoản chi lớn nhất: =MAX(C2:C9); nhỏ nhất: =MIN(C2:C9)\n- Số khoản đã chi: =COUNT(C2:C9)\n- Trung bình mỗi khoản chi: =AVERAGE(C2:C9)",
+      "examples": [
+       "Từ kết quả, con chia sẻ với bố mẹ để gia đình cân đối chi tiêu."
+      ]
+     }
+    ],
+    "memorize": [
+     "Cú pháp hàm: =<tên hàm>(<các tham số>).",
+     "SUM: tính tổng; AVERAGE: tính trung bình cộng.",
+     "MAX: giá trị lớn nhất; MIN: giá trị nhỏ nhất.",
+     "COUNT: đếm số lượng các giá trị số.",
+     "Ô trống và ô chứa văn bản trong vùng được bỏ qua khi tính.",
+     "Có thể dùng chuột chọn ô, vùng để nhập tham số; nhấn Enter để xem kết quả."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t8-q1",
+     "q": "Cú pháp nhập hàm trong bảng tính là:",
+     "options": [
+      "<tên hàm>=(<các tham số>)",
+      "=<tên hàm>(<các tham số>)",
+      "(<các tham số>)<tên hàm>=",
+      "<tên hàm>(<các tham số>)="
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Cách viết đúng thứ tự khi dùng hàm.\nDấu hiệu nhận biết: nhập hàm giống nhập công thức.\nCách nghĩ: mọi công thức bắt đầu bằng kí hiệu gì? Tên hàm đứng trước hay sau phần trong ngoặc?\nTự kiểm tra: nhớ ví dụ =SUM(B1:D10) trong sách rồi so sánh."
+    },
+    {
+     "id": "t8-q2",
+     "q": "Hàm SUM dùng để làm gì?",
+     "options": [
+      "Tính trung bình cộng",
+      "Tìm giá trị lớn nhất",
+      "Đếm số lượng giá trị",
+      "Tính tổng các giá trị"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Công dụng của hàm SUM.\nDấu hiệu nhận biết: \"sum\" trong tiếng Anh nghĩa là tổng số.\nCách nghĩ: trong dự án Trường học xanh, SUM(D4:D8) dùng để tính gì của lớp 7A?\nTự kiểm tra: mỗi hàm chỉ làm một việc; nhớ lại tên của bốn hàm còn lại."
+    },
+    {
+     "id": "t8-q3",
+     "q": "Hàm AVERAGE dùng để làm gì?",
+     "options": [
+      "Tính trung bình cộng các giá trị",
+      "Tính tổng các giá trị",
+      "Tìm giá trị nhỏ nhất trong vùng",
+      "Đếm số lượng các ô trống"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Công dụng của hàm AVERAGE.\nDấu hiệu nhận biết: \"average\" trong tiếng Anh nghĩa là trung bình.\nCách nghĩ: điểm cuối kì của con được tính từ nhiều điểm thành một điểm gì?\nTự kiểm tra: SUM là tổng, MIN là nhỏ nhất."
+    },
+    {
+     "id": "t8-q4",
+     "q": "Hàm nào tìm giá trị lớn nhất trong một vùng?",
+     "options": [
+      "MIN",
+      "SUM",
+      "MAX",
+      "COUNT"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Hàm tìm số lớn nhất.\nDấu hiệu nhận biết: tên hàm viết tắt của một từ tiếng Anh nghĩa là \"tối đa\".\nCách nghĩ: \"tối đa\" tiếng Anh là maximum – viết tắt ba chữ cái đầu là gì?\nTự kiểm tra: hàm \"tối thiểu\" là MIN."
+    },
+    {
+     "id": "t8-q5",
+     "q": "Hàm nào tìm giá trị nhỏ nhất trong một vùng?",
+     "options": [
+      "MAX",
+      "AVERAGE",
+      "MIN",
+      "COUNT"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Hàm tìm số nhỏ nhất.\nDấu hiệu nhận biết: tên hàm viết tắt của từ tiếng Anh nghĩa là \"tối thiểu\".\nCách nghĩ: \"tối thiểu\" tiếng Anh là minimum – lấy ba chữ cái đầu.\nTự kiểm tra: hàm \"tối đa\" là MAX."
+    },
+    {
+     "id": "t8-q6",
+     "q": "Hàm COUNT dùng để làm gì?",
+     "options": [
+      "Đếm số lượng các giá trị số",
+      "Tính tổng các giá trị",
+      "Tìm giá trị lớn nhất",
+      "Tính trung bình cộng"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Công dụng của hàm COUNT.\nDấu hiệu nhận biết: \"count\" trong tiếng Anh nghĩa là đếm.\nCách nghĩ: COUNT(1,3,5,7) cho kết quả 4 – con số 4 đó là gì của bốn số trong ngoặc?\nTự kiểm tra: nếu tính tổng thì 1+3+5+7 phải bằng 16."
+    },
+    {
+     "id": "t8-q7",
+     "q": "Công thức =COUNT(1,3,5,7) cho kết quả là:",
+     "options": [
+      "16",
+      "7",
+      "1",
+      "4"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Kết quả của hàm COUNT (câu hỏi trang 42 sách).\nDấu hiệu nhận biết: COUNT đếm có bao nhiêu số, không cộng chúng lại.\nCách nghĩ: trong ngoặc có mấy số, cách nhau bởi dấu phẩy?\nTự kiểm tra: cộng các số lại hay tìm số lớn nhất – không phải số lượng."
+    },
+    {
+     "id": "t8-q8",
+     "q": "Công thức =SUM(1,3,\"Hà Nội\",\"Zero\",5) cho kết quả gì?",
+     "options": [
+      "Kết quả là 9",
+      "Báo lỗi #VALUE!",
+      "Kết quả là 5",
+      "Kết quả là 3"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Hàm gặp tham số là chữ gõ trực tiếp (câu hỏi trang 42 sách).\nDấu hiệu nhận biết: trong ngoặc có hai tham số là văn bản đặt trong dấu nháy kép.\nCách nghĩ: phép cộng có làm được với chữ \"Hà Nội\" không? Khi không hiểu tham số, phần mềm làm gì?\nTự kiểm tra: đây là chữ gõ thẳng vào hàm, khác với ô chữ nằm trong vùng (được bỏ qua)."
+    },
+    {
+     "id": "t8-q9",
+     "q": "Vùng A1:A4 chứa 5, 8, 2, 9. Công thức =MAX(A1:A4) cho kết quả:",
+     "options": [
+      "9",
+      "24",
+      "2",
+      "4"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Giá trị lớn nhất của vùng.\nDấu hiệu nhận biết: hàm MAX.\nCách nghĩ: so sánh các số trong vùng, tìm số lớn nhất.\nTự kiểm tra: số con chọn phải có mặt trong vùng và không số nào trong vùng lớn hơn nó."
+    },
+    {
+     "id": "t8-q10",
+     "q": "Bảng 4 trong sách: hàng Hoa mười giờ (D4:J4) có các số 10, 16, 16, 14, ba ô còn lại để trống. Công thức =AVERAGE(D4:J4) cho kết quả:",
+     "options": [
+      "8",
+      "56",
+      "14",
+      "16"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Trung bình cộng của vùng.\nDấu hiệu nhận biết: hàm AVERAGE = tổng các số chia cho số lượng số.\nCách nghĩ: bước 1 cộng các số lại; bước 2 chia cho số ô có số. Ô trống có được đếm không?\nTự kiểm tra: trung bình cộng phải nằm giữa số nhỏ nhất và số lớn nhất."
+    },
+    {
+     "id": "t8-q11",
+     "q": "Vùng C1:C3 chứa 12, 5, 9. Công thức =MIN(C1:C3) cho kết quả:",
+     "options": [
+      "26",
+      "5",
+      "12",
+      "3"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Giá trị nhỏ nhất của vùng.\nDấu hiệu nhận biết: hàm MIN.\nCách nghĩ: so sánh ba số trong vùng, tìm số bé nhất.\nTự kiểm tra: 3 là số lượng ô, không phải một số trong vùng."
+    },
+    {
+     "id": "t8-q12",
+     "q": "Vùng A1:A5 chứa 3, 7, 2, ô trống, chữ \"nghỉ\". Công thức =SUM(A1:A5) cho kết quả:",
+     "options": [
+      "Báo lỗi #VALUE!",
+      "0",
+      "5",
+      "12"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? SUM khi vùng có ô trống và ô chữ.\nDấu hiệu nhận biết: dữ liệu nằm trong VÙNG, không phải chữ gõ trực tiếp vào hàm.\nCách nghĩ: sách nói các hàm bỏ qua ô trống và ô chứa văn bản trong vùng. Vậy chỉ cần cộng những số nào?\nTự kiểm tra: tự cộng ba số còn lại."
+    },
+    {
+     "id": "t8-q13",
+     "q": "Vùng A1:A5 chứa 3, 7, 2, ô trống, chữ \"nghỉ\". Công thức =AVERAGE(A1:A5) cho kết quả:",
+     "options": [
+      "2,4",
+      "4",
+      "12",
+      "6"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Trung bình cộng khi có ô trống và ô chữ.\nDấu hiệu nhận biết: các ô không chứa số bị bỏ qua – cả khi đếm số lượng.\nCách nghĩ: cộng các số, rồi chia cho số lượng ô CÓ SỐ (không chia cho 5).\nTự kiểm tra: chia cho 5 là sai vì có 2 ô không chứa số."
+    },
+    {
+     "id": "t8-q14",
+     "q": "Công thức =SUM(D4:D8) tương đương với công thức nào?",
+     "options": [
+      "=D4+D8",
+      "=D4*D8",
+      "=D4+D5+D6+D7",
+      "=D4+D5+D6+D7+D8"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ý nghĩa của hàm SUM với tham số là vùng (dự án Trường học xanh).\nDấu hiệu nhận biết: vùng D4:D8 gồm tất cả các ô từ D4 đến D8.\nCách nghĩ: liệt kê từng ô trong vùng, ô nào cũng phải có trong phép cộng.\nTự kiểm tra: đếm số ô trong vùng và số ô trong công thức đã chọn."
+    },
+    {
+     "id": "t8-q15",
+     "q": "Công thức nào cho cùng kết quả với =SUM(C3:K3)?",
+     "options": [
+      "=C3+SUM(D3:J3)+K3",
+      "=SUM(C3:J3)",
+      "=C3+K3",
+      "=SUM(D3:K3)"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm công thức tương đương (Luyện tập 2 trong sách).\nDấu hiệu nhận biết: vùng C3:K3 gồm tất cả các ô từ C3 đến K3 trên hàng 3.\nCách nghĩ: với từng công thức, xem có thiếu ô nào hay tính trùng ô nào không. Đặc biệt kiểm tra ô đầu C3 và ô cuối K3.\nTự kiểm tra: thiếu dù chỉ một ô thì kết quả đã khác."
+    },
+    {
+     "id": "t8-q16",
+     "q": "Trong dự án Trường học xanh, vùng D4:J4 ghi số cây Hoa mười giờ các lớp trồng. Công thức tính số cây trung bình mỗi lớp có trồng ở ô L4 là:",
+     "options": [
+      "=SUM(D4:J4)",
+      "=MAX(D4:J4)",
+      "=AVERAGE(D4:J4)",
+      "=COUNT(D4:J4)"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn hàm đúng cho yêu cầu \"trung bình mỗi lớp\" (thực hành trong sách).\nDấu hiệu nhận biết: từ \"trung bình\".\nCách nghĩ: trong năm hàm đã học, hàm nào tính giá trị trung bình cộng?\nTự kiểm tra: SUM cho tổng số cây, không phải trung bình."
+    },
+    {
+     "id": "t8-q17",
+     "q": "Vùng D4:D19 ghi số cây của từng loại trong 16 loại cây lớp 7A trồng. Muốn biết loại cây được trồng nhiều nhất có bao nhiêu cây, dùng công thức:",
+     "options": [
+      "=SUM(D4:D19)",
+      "=MIN(D4:D19)",
+      "=MAX(D4:D19)",
+      "=COUNT(D4:D19)"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm số lớn nhất (Luyện tập 3a trong sách).\nDấu hiệu nhận biết: \"nhiều nhất\".\nCách nghĩ: \"nhiều nhất\" ứng với giá trị lớn nhất trong vùng – hàm nào tìm được?\nTự kiểm tra: hàm tìm \"ít nhất\" là MIN."
+    },
+    {
+     "id": "t8-q18",
+     "q": "Bảng chi tiêu gia đình có số tiền từng khoản ở C2:C9. Để biết đã chi bao nhiêu khoản, dùng hàm nào?",
+     "options": [
+      "COUNT",
+      "SUM",
+      "MAX",
+      "AVERAGE"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm số khoản chi (Vận dụng trong sách).\nDấu hiệu nhận biết: \"bao nhiêu khoản\" hỏi về số lượng, không hỏi về tiền.\nCách nghĩ: hàm nào cho biết có mấy ô chứa số?\nTự kiểm tra: SUM cho tổng số tiền – không phải số khoản."
+    },
+    {
+     "id": "t8-q19",
+     "q": "Bảng chi tiêu gia đình có số tiền từng khoản ở C2:C9. Công thức tính tổng số tiền đã chi là:",
+     "options": [
+      "=COUNT(C2:C9)",
+      "=MAX(C2:C9)",
+      "=SUM(C2,C9)",
+      "=SUM(C2:C9)"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tính tổng chi tiêu (Vận dụng trong sách).\nDấu hiệu nhận biết: \"tổng số tiền\".\nCách nghĩ: hàm nào tính tổng? Tham số phải viết thế nào để lấy tất cả các ô từ C2 đến C9 (dấu hai chấm hay dấu phẩy)?\nTự kiểm tra: dấu phẩy chỉ lấy đúng hai ô riêng lẻ."
+    },
+    {
+     "id": "t8-q20",
+     "q": "Khác nhau giữa =SUM(C2:C9) và =SUM(C2,C9) là gì?",
+     "options": [
+      "Hai công thức giống hệt nhau, luôn cho cùng một kết quả",
+      "Dấu hai chấm: cộng cả vùng; dấu phẩy: chỉ cộng hai ô",
+      "Dấu phẩy: cộng cả vùng; dấu hai chấm: chỉ cộng hai ô",
+      "Công thức có dấu phẩy bị báo lỗi, không tính được"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ý nghĩa của dấu hai chấm và dấu phẩy trong tham số.\nDấu hiệu nhận biết: dấu hai chấm dùng để viết địa chỉ vùng; dấu phẩy ngăn các tham số.\nCách nghĩ: C2:C9 gồm bao nhiêu ô? C2,C9 gồm bao nhiêu ô?\nTự kiểm tra: lấy ví dụ C2 = 1, C9 = 1, các ô giữa đều là 1 rồi tính hai kết quả."
+    },
+    {
+     "id": "t8-q21",
+     "q": "Khi nhập hàm, muốn đưa vùng dữ liệu làm tham số, con có thể:",
+     "options": [
+      "Dùng chuột chọn vùng dữ liệu đó",
+      "Chọn vùng rồi nhấn phím Delete",
+      "Nháy đúp chuột vào tên trang tính",
+      "Gõ tên của cột đầu tiên trong vùng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách nhập tham số là vùng (câu hỏi trang 41 sách).\nDấu hiệu nhận biết: sách nói có thể dùng thao tác quen thuộc để chọn vùng.\nCách nghĩ: khi gõ xong =SUM( , con kéo chuột trên bảng thì địa chỉ vùng có hiện vào hàm không?\nTự kiểm tra: sau thao tác, địa chỉ vùng như D4:D8 phải hiện ra trong hàm."
+    },
+    {
+     "id": "t8-q22",
+     "q": "Tên hàm khi nhập có thể viết thế nào?",
+     "options": [
+      "Bắt buộc viết hoa toàn bộ tên hàm",
+      "Bắt buộc viết thường toàn bộ tên hàm",
+      "Viết hoa hay viết thường đều được",
+      "Được viết tắt hoặc dịch ra tiếng Việt"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Quy định về cách viết tên hàm.\nDấu hiệu nhận biết: lưu ý trong sách về tên hàm.\nCách nghĩ: thử gõ =sum(A1:A3) và =SUM(A1:A3) – phần mềm có hiểu cả hai không?\nTự kiểm tra: sai một chữ cái trong tên hàm là lỗi."
+    },
+    {
+     "id": "t8-q23",
+     "q": "Thứ tự các bước nhập hàm SUM cho vùng D4:D8 vào ô D9 là: a) Nhấn Enter; b) Gõ =SUM( ; c) Chọn ô D9; d) Chọn vùng D4:D8 rồi gõ ).",
+     "options": [
+      "b – c – d – a",
+      "c – b – d – a",
+      "c – d – b – a",
+      "a – b – c – d"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Sắp xếp các bước nhập hàm (các bước trong sách).\nDấu hiệu nhận biết: phải chọn ô chứa kết quả trước, kết thúc bằng phím Enter.\nCách nghĩ: muốn kết quả hiện ở D9 thì việc đầu tiên là gì? Gõ tên hàm trước hay chọn vùng tham số trước?\nTự kiểm tra: Enter luôn là bước cuối cùng."
+    },
+    {
+     "id": "t8-q24",
+     "q": "Trong trang tính \"4. Dự kiến kết quả\", ô D9 chứa =SUM(D4:D8) tính số hoa lớp 7A. Sao chép ô D9 sang ô E9 (lớp 7B), công thức ở E9 là:",
+     "options": [
+      "=SUM(D4:D8)",
+      "=SUM(D5:D9)",
+      "=SUM(E5:E9)",
+      "=SUM(E4:E8)"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hàm thay đổi thế nào khi sao chép sang phải.\nDấu hiệu nhận biết: nhớ Bài 7 – địa chỉ ô tự điều chỉnh theo vị trí tương đối.\nCách nghĩ: sang phải 1 cột thì chữ cái cột đổi thành gì? Số hàng có đổi không?\nTự kiểm tra: công thức ở cột E phải tính dữ liệu của lớp 7B, cũng nằm trong cột đó."
+    },
+    {
+     "id": "t8-q25",
+     "q": "Để chèn thêm một hàng trống trong trang tính, con làm thế nào?",
+     "options": [
+      "Nháy chuột phải vào tên hàng rồi chọn Delete",
+      "Nháy chuột phải vào tên hàng rồi chọn Insert",
+      "Nhấn phím Enter",
+      "Nháy đúp vào tên trang tính"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thao tác chèn hàng (thực hành trong sách).\nDấu hiệu nhận biết: \"chèn thêm\" nghĩa là số hàng tăng lên.\nCách nghĩ: thao tác với hàng thì nháy vào đâu? Trong bảng chọn hiện ra, lệnh nào làm bảng có thêm một hàng?\nTự kiểm tra: dữ liệu cũ không được mất đi sau thao tác."
+    },
+    {
+     "id": "t8-q26",
+     "q": "Công thức =MIN(3,5,\"One\",1) cho kết quả gì?",
+     "options": [
+      "Kết quả là 1",
+      "Kết quả là 3",
+      "Kết quả là 9",
+      "Báo lỗi #VALUE!"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hàm MIN với một tham số là chữ gõ trực tiếp (câu hỏi trang 42 sách).\nDấu hiệu nhận biết: có tham số \"One\" đặt trong dấu nháy kép.\nCách nghĩ: phần mềm có so sánh được chữ với số không? Khi tham số không hợp lệ, phần mềm hiện gì?\nTự kiểm tra: nhớ ví dụ SUM(1,3,\"Hà Nội\",\"Zero\",5) trong bài."
+    },
+    {
+     "id": "t8-q27",
+     "q": "Công thức nào tính điểm trung bình của ba môn ở các ô B2, C2, D2?",
+     "options": [
+      "=AVERAGE(B2:D2)",
+      "=SUM(B2:D2)",
+      "=AVERAGE(B2,D2)",
+      "=COUNT(B2:D2)"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Viết hàm tính trung bình ba ô liền nhau.\nDấu hiệu nhận biết: \"điểm trung bình\" và ba ô liền nhau trên một hàng.\nCách nghĩ: hàm nào tính trung bình? Viết tham số thế nào để lấy đủ cả ba ô?\nTự kiểm tra: dấu phẩy giữa B2 và D2 sẽ bỏ sót một môn."
+    },
+    {
+     "id": "t8-q28",
+     "q": "Vì sao nên dùng hàm SUM thay vì gõ phép cộng dài khi có 20 ô cần cộng?",
+     "options": [
+      "Vì phép cộng không dùng được trên bảng tính",
+      "Vì SUM cho kết quả lớn hơn",
+      "Vì nhanh hơn và ít nhầm lẫn hơn",
+      "Vì SUM không cần dấu \"=\""
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lợi ích của hàm.\nDấu hiệu nhận biết: so sánh độ dài hai cách viết.\nCách nghĩ: gõ 20 địa chỉ ô nối bằng dấu cộng thì dễ bỏ sót không? Dùng hàm với một vùng thì sao?\nTự kiểm tra: hai cách cho cùng kết quả nếu gõ đúng."
+    },
+    {
+     "id": "t8-q29",
+     "q": "Ô D25 cần tính tổng số cây lớp 7A từ ba ô tổng D9, D17, D24. Công thức trong sách là:",
+     "options": [
+      "=SUM(D9:D24)",
+      "=D9+D24",
+      "=D9+D17+D24",
+      "=MAX(D9,D17,D24)"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Công thức cộng ba ô tổng nằm rải rác (thực hành trong sách).\nDấu hiệu nhận biết: ba ô này là ba ô tổng của ba nhóm cây, không liền nhau.\nCách nghĩ: nếu dùng vùng D9:D24 thì có cộng trùng cả các ô chi tiết bên trong không? Vậy nên cộng riêng từng ô tổng.\nTự kiểm tra: đếm đủ ba ô tổng trong công thức."
+    },
+    {
+     "id": "t8-q30",
+     "q": "Nếu gõ sai tên hàm, ví dụ =SUMM(A1:A3), điều gì xảy ra?",
+     "options": [
+      "Phần mềm báo lỗi, không tính được",
+      "Phần mềm tự sửa và tính đúng",
+      "Kết quả bằng 0",
+      "Kết quả lớn gấp đôi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Hậu quả của việc viết sai tên hàm.\nDấu hiệu nhận biết: sách nói phải nhập đúng tên hàm và đúng các tham số.\nCách nghĩ: phần mềm có tìm thấy hàm nào tên như vậy trong danh sách hàm của nó không?\nTự kiểm tra: phần mềm không đoán ý người dùng để tính bừa một kết quả."
+    }
+   ]
+  }
+ ]
+}

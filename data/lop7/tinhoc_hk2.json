@@ -1,0 +1,3353 @@
+{
+ "title": "Tin học lớp 7 – Học kỳ 2",
+ "lessons": [
+  {
+   "id": "t1",
+   "title": "Bài 9. Trình bày bảng tính",
+   "theory": {
+    "intro": "Bài này con học cách định dạng dữ liệu số, phần trăm, ngày tháng; cách chèn, xoá, ẩn, hiện hàng và cột; cách gộp ô; và hiểu vì sao các hàm vẫn tính đúng khi bảng có ô chữ hoặc ô trống.",
+    "sections": [
+     {
+      "heading": "1. Định dạng dữ liệu số",
+      "content": "Định dạng là thay đổi cách dữ liệu HIỂN THỊ, không làm thay đổi giá trị thật trong ô.\nCách làm: chọn vùng dữ liệu -> thẻ Home -> nháy vào mũi tên bên cạnh nhóm lệnh Number để mở cửa sổ Format Cells -> chọn kiểu dữ liệu và tham số -> OK.\nCác kiểu hay dùng:\n- Number: chọn số chữ số thập phân, bật dấu phân tách hàng nghìn, hàng triệu.\n- Percentage: kiểu phần trăm.\n- Date: ngày tháng; kiểu Việt Nam là ngày/tháng/năm (dd/mm/yyyy).",
+      "examples": [
+       "Hình 9.1 trong sách: ô Trung bình của Hoa Dạ yến thảo hiện 11.66666667, rất khó đọc. Định dạng còn 2 chữ số thập phân thì ô hiện 11.67. (Bảng tính trong sách dùng dấu chấm làm dấu thập phân.)",
+       "Chi phí 3132000.00 nên bỏ phần thập phân và phân tách hàng nghìn, hàng triệu để dễ đọc số tiền.",
+       "Giá trị 0.25 khi định dạng Percentage sẽ hiện 25%."
+      ]
+     },
+     {
+      "heading": "2. Chèn, xoá, ẩn, hiện hàng và cột",
+      "content": "Muốn thao tác với hàng (cột) nào, trước hết nháy chuột vào TÊN của hàng (cột) đó để chọn.\n- Xoá: nháy nút phải chuột -> Delete. Có thể chọn nhiều hàng, nhiều cột để xoá cùng lúc.\n- Chèn: nháy nút phải chuột -> Insert. Hàng mới nằm phía TRÊN hàng đang chọn; cột mới nằm bên TRÁI cột đang chọn.\n- Ẩn: nháy nút phải chuột -> Hide. Dữ liệu bị ẩn vẫn còn trong bảng.\n- Hiện lại: chọn các hàng (cột) ở hai bên phần bị ẩn -> nháy nút phải chuột -> Unhide.",
+      "examples": [
+       "Phần thực hành: chọn cột D (cột lớp 7A) rồi Insert, một cột trống xuất hiện ở vị trí D để ghi Đơn giá; cột 7A bị đẩy sang thành cột E."
+      ]
+     },
+     {
+      "heading": "3. Gộp các ô của một vùng",
+      "content": "Đánh dấu vùng ô muốn gộp -> Home -> nhóm Alignment -> Merge & Center.\nLệnh này gộp cả vùng thành một ô và căn giữa nội dung.\nChỉ gộp được các ô nằm trong một vùng hình chữ nhật.",
+      "examples": [
+       "Gộp vùng A1:N1 để tên dự án nằm giữa phía trên bảng."
+      ]
+     },
+     {
+      "heading": "4. Tính chất của các hàm trên bảng tính",
+      "content": "Các hàm SUM, AVERAGE, COUNT, MIN, MAX chỉ tính trên các ô chứa dữ liệu SỐ, bỏ qua ô chứa văn bản và ô trống.\nNhờ vậy, khi theo dõi tiến độ, ta có thể ghi chữ \"Không\", \"Đang làm\" hay \"???\" vào bảng mà kết quả tính vẫn đúng.",
+      "examples": [
+       "Hình 9.12: hàng Hoa Cúc vàng (C7:I7) có các số 20, 12, 13, còn lại là ô trống và ô chữ. =AVERAGE(C7:I7) là (20 + 12 + 13) : 3 = 15.",
+       "Hàng Hoa Dừa cạn (C6:I6) có ba ô chứa số nên =COUNT(C6:I6) là 3."
+      ]
+     },
+     {
+      "heading": "5. Thực hành: trang tính 5. Tổng kết",
+      "content": "Trong tệp THXanh.xlsx, tạo trang tính \"5. Tổng kết\", sao chép dữ liệu từ trang \"4. Dự kiến kết quả\".\nChèn thêm cột Đơn giá (cột D), thêm cột Chi phí (cột N).\nCông thức: Chi phí = Đơn giá * Tổng số cây. Đơn giá ở cột D, Tổng số cây ở cột L nên ô N4 nhập =D4*L4 rồi sao chép xuống.",
+      "examples": [
+       "Hình 9.13: cả khối 7 dự kiến trồng 623 cây, có 7 lớp nên trung bình mỗi lớp trồng 623 : 7 = 89 cây."
+      ]
+     }
+    ],
+    "memorize": [
+     "Định dạng chỉ đổi cách hiển thị, không đổi giá trị của dữ liệu.",
+     "Mở Format Cells: Home -> mũi tên cạnh nhóm lệnh Number.",
+     "Number: số; Percentage: phần trăm; Date: ngày tháng.",
+     "Insert: chèn; Delete: xoá; Hide: ẩn; Unhide: hiện lại hàng, cột.",
+     "Hàng mới ở phía trên hàng đã chọn, cột mới ở bên trái cột đã chọn.",
+     "Gộp ô: Home -> Alignment -> Merge & Center.",
+     "Các hàm chỉ tính trên ô chứa số, bỏ qua ô chữ và ô trống."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t1-q1",
+     "q": "Để định dạng số theo kiểu phần trăm, trong cửa sổ Format Cells con chọn kiểu nào?",
+     "options": [
+      "Currency",
+      "Date",
+      "Percentage",
+      "Text"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên kiểu định dạng phần trăm.\nDấu hiệu nhận biết: tên kiểu là một từ tiếng Anh.\nCách nghĩ: \"phần trăm\" trong tiếng Anh là gì?\nTự kiểm tra: đọc lại phần cần nhớ của bài."
+    },
+    {
+     "id": "t1-q2",
+     "q": "Để định dạng dữ liệu ngày tháng, trong cửa sổ Format Cells con chọn kiểu nào?",
+     "options": [
+      "Number",
+      "Percentage",
+      "Date",
+      "Text"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên kiểu định dạng cho ngày tháng.\nDấu hiệu nhận biết: tên các kiểu đều là từ tiếng Anh.\nCách nghĩ: khi hỏi về ngày tháng bằng tiếng Anh, con dùng từ nào?\nTự kiểm tra: thử dịch tên kiểu con chọn sang tiếng Việt."
+    },
+    {
+     "id": "t1-q3",
+     "q": "Muốn mở cửa sổ Format Cells từ thẻ Home theo cách trong sách, con nháy vào mũi tên nhỏ cạnh nhóm lệnh nào?",
+     "options": [
+      "Number",
+      "Clipboard",
+      "Styles",
+      "Editing"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Vị trí mũi tên mở cửa sổ định dạng.\nDấu hiệu nhận biết: bài đang nói về định dạng dữ liệu số.\nCách nghĩ: nhóm lệnh nào có tên gắn với loại dữ liệu ta đang định dạng?\nTự kiểm tra: nhớ lại bước đầu của thao tác định dạng số trong bài."
+    },
+    {
+     "id": "t1-q4",
+     "q": "Để gộp các ô của một vùng và căn giữa nội dung, con dùng lệnh nào?",
+     "options": [
+      "Wrap Text",
+      "Format Painter",
+      "Sort & Filter",
+      "Merge & Center"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên lệnh gộp ô.\nDấu hiệu nhận biết: lệnh làm hai việc: gộp và căn giữa.\nCách nghĩ: từ tiếng Anh nào có nghĩa là \"nhập vào nhau\"? Từ nào nghĩa là \"ở giữa\"?\nTự kiểm tra: tên lệnh phải nói đủ cả hai việc."
+    },
+    {
+     "id": "t1-q5",
+     "q": "Để ẩn một cột, con nháy nút phải chuột vào tên cột rồi chọn lệnh nào?",
+     "options": [
+      "Delete",
+      "Hide",
+      "Insert",
+      "Copy"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên lệnh ẩn cột.\nDấu hiệu nhận biết: ẩn nghĩa là giấu đi, dữ liệu vẫn còn.\nCách nghĩ: trò chơi trốn tìm tiếng Anh gọi là gì? Từ đầu tiên của tên trò chơi gợi ý cho con.\nTự kiểm tra: lệnh con chọn không được làm mất dữ liệu."
+    },
+    {
+     "id": "t1-q6",
+     "q": "Muốn xoá hẳn một hàng khỏi bảng tính, con nháy nút phải chuột vào tên hàng rồi chọn:",
+     "options": [
+      "Delete",
+      "Hide",
+      "Insert",
+      "Copy"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Lệnh bỏ hẳn hàng đi.\nDấu hiệu nhận biết: \"xoá hẳn\" khác với \"giấu tạm\".\nCách nghĩ: trên bàn phím có một phím dùng để xoá, tên phím đó là gì?\nTự kiểm tra: sau khi dùng lệnh, hàng và dữ liệu phải không còn trong bảng."
+    },
+    {
+     "id": "t1-q7",
+     "q": "Ngày tháng viết theo kiểu Việt Nam dd/mm/yyyy có thứ tự là:",
+     "options": [
+      "tháng/ngày/năm",
+      "năm/tháng/ngày",
+      "ngày/tháng/năm",
+      "năm/ngày/tháng"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Thứ tự các phần của kiểu dd/mm/yyyy.\nDấu hiệu nhận biết: d, m, y là chữ đầu của ba từ tiếng Anh day, month, year.\nCách nghĩ: dịch lần lượt từng nhóm chữ từ trái sang phải.\nTự kiểm tra: viết thử ngày sinh của con theo thứ tự đó, có giống cách viết hằng ngày không?"
+    },
+    {
+     "id": "t1-q8",
+     "q": "Cửa sổ Format Cells có thể giúp con làm việc nào sau đây với cột Trung bình?",
+     "options": [
+      "Chọn công thức tính trung bình",
+      "Chọn số chữ số thập phân hiển thị",
+      "Chèn thêm một cột bên cạnh",
+      "Sắp xếp các lớp theo tên"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Việc thuộc về định dạng dữ liệu số.\nDấu hiệu nhận biết: định dạng là thay đổi cách số hiện ra.\nCách nghĩ: việc nào chỉ làm thay đổi \"vẻ ngoài\" của con số trong ô?\nTự kiểm tra: việc con chọn không được thêm dữ liệu hay đổi vị trí dữ liệu."
+    },
+    {
+     "id": "t1-q9",
+     "q": "Trong Hình 9.1, ô Trung bình của Hoa Dạ yến thảo hiện 11.66666667. Nên làm gì để dễ đọc, dễ so sánh hơn?",
+     "options": [
+      "Đổi ô đó sang kiểu Date",
+      "Xoá công thức có trong ô đó",
+      "Gộp ô đó với ô bên cạnh",
+      "Giảm số chữ số thập phân hiển thị"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách trình bày một số quá dài (Hoạt động 1 trang 45).\nDấu hiệu nhận biết: nhìn xem sau dấu chấm có bao nhiêu chữ số.\nCách nghĩ: nguyên nhân khó đọc nằm ở phần nào của số? Cần tác động đúng vào phần đó.\nTự kiểm tra: sau khi làm, ô vẫn phải cho biết số cây trung bình."
+    },
+    {
+     "id": "t1-q10",
+     "q": "Cột Chi phí có số 3132000.00. Cách trình bày nào phù hợp nhất với số tiền?",
+     "options": [
+      "Đổi sang kiểu phần trăm",
+      "Thêm nhiều chữ số thập phân hơn",
+      "Đổi sang kiểu ngày tháng",
+      "Bỏ phần thập phân, phân tách hàng nghìn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách định dạng số tiền cho dễ đọc (Hoạt động 1 trang 45).\nDấu hiệu nhận biết: đây là một số tiền đồng rất lớn.\nCách nghĩ: nhìn bảng giá trong siêu thị: số tiền lớn được viết thế nào để đọc nhanh?\nTự kiểm tra: đọc thử số tiền sau khi trình bày, có nhanh hơn không?"
+    },
+    {
+     "id": "t1-q11",
+     "q": "Ô A1 chứa số 11.66666667. Định dạng để A1 hiện 2 chữ số thập phân thì ô A1 hiển thị:",
+     "options": [
+      "11.66",
+      "11.67",
+      "11.6",
+      "12"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số hiển thị sau khi định dạng 2 chữ số thập phân.\nDấu hiệu nhận biết: phần mềm làm tròn số khi hiển thị.\nCách nghĩ: giữ hai chữ số sau dấu chấm, rồi xét chữ số thứ ba: lớn hơn hay bằng 5 thì làm gì?\nTự kiểm tra: ví dụ khác: 2.348 hiện hai chữ số thập phân thành 2.35."
+    },
+    {
+     "id": "t1-q12",
+     "q": "Ô B2 chứa 0.35. Sau khi định dạng kiểu Percentage không có chữ số thập phân, ô B2 hiển thị:",
+     "options": [
+      "0.35%",
+      "4%",
+      "35%",
+      "350%"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách một số thập phân hiện ra dưới dạng phần trăm.\nDấu hiệu nhận biết: kiểu Percentage viết lại số dưới dạng bao nhiêu phần một trăm.\nCách nghĩ: nhân số trong ô với 100 rồi viết thêm kí hiệu %.\nTự kiểm tra: làm ngược lại: lấy kết quả chia cho 100 phải ra số ban đầu."
+    },
+    {
+     "id": "t1-q13",
+     "q": "Ô C3 chứa 7.25 và được định dạng không có chữ số thập phân nên hiện là 7. Công thức =C3*4 có giá trị là:",
+     "options": [
+      "29",
+      "28",
+      "32",
+      "7"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phép tính dùng số hiện trên ô hay số thật trong ô?\nDấu hiệu nhận biết: đề nói ô được định dạng, tức là chỉ đổi cách hiển thị.\nCách nghĩ: số thật trong ô có bị đổi không? Lấy số thật đó nhân với 4.\nTự kiểm tra: lấy kết quả chia cho 4 phải được đúng số thật trong ô."
+    },
+    {
+     "id": "t1-q14",
+     "q": "Các lệnh định dạng dữ liệu có làm thay đổi giá trị dữ liệu trong ô không?",
+     "options": [
+      "Có, dữ liệu số bị làm tròn hẳn",
+      "Không, chỉ đổi cách hiển thị",
+      "Có, công thức bị chuyển thành số",
+      "Không, trừ dữ liệu ngày tháng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Ảnh hưởng của định dạng tới dữ liệu (Hoạt động 2 trang 47).\nDấu hiệu nhận biết: từ \"định dạng\".\nCách nghĩ: khi con mặc áo khác, con có trở thành người khác không? Dữ liệu được \"mặc áo\" cũng vậy.\nTự kiểm tra: nhớ lại ví dụ ô Trung bình ở phần 1 của bài."
+    },
+    {
+     "id": "t1-q15",
+     "q": "Con chọn cột D rồi dùng lệnh Insert. Cột mới xuất hiện ở đâu?",
+     "options": [
+      "Bên phải cột D đã chọn",
+      "Ở cuối bảng dữ liệu",
+      "Ở đầu trang tính",
+      "Bên trái cột D đã chọn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Vị trí của cột được chèn.\nDấu hiệu nhận biết: lệnh chèn đẩy cột đang chọn đi chỗ khác.\nCách nghĩ: trong phần thực hành, cột 7A đang ở D, sau khi chèn thì chuyển thành cột E. Vậy cột trống nằm ở phía nào của nó?\nTự kiểm tra: vẽ các cột C, D, E ra giấy rồi thử chèn."
+    },
+    {
+     "id": "t1-q16",
+     "q": "Con chọn hàng 5 rồi dùng lệnh Insert để chèn một hàng. Dữ liệu cũ của hàng 5 sẽ:",
+     "options": [
+      "chuyển xuống hàng 6",
+      "chuyển lên hàng 4",
+      "vẫn ở nguyên hàng 5",
+      "bị xoá khỏi trang tính"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chuyện gì xảy ra với hàng đang chọn khi chèn hàng mới.\nDấu hiệu nhận biết: lệnh Insert tạo thêm một hàng trống.\nCách nghĩ: hàng mới nằm phía trên hay phía dưới hàng đang chọn? Khi đó hàng cũ bị đẩy về hướng nào?\nTự kiểm tra: chèn hàng không làm mất dữ liệu."
+    },
+    {
+     "id": "t1-q17",
+     "q": "Phần thực hành của sách yêu cầu chèn cột Đơn giá vào vị trí cột D (đang là lớp 7A). Thao tác đúng là:",
+     "options": [
+      "Chọn cột C, nháy nút phải chuột, chọn Insert",
+      "Chọn cột D, nháy nút phải chuột, chọn Hide",
+      "Chọn cột D, nháy nút phải chuột, chọn Insert",
+      "Chọn cột E, nháy nút phải chuột, chọn Insert"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn đúng cột và đúng lệnh.\nDấu hiệu nhận biết: đề cho biết vị trí muốn có cột mới và yêu cầu \"chèn\".\nCách nghĩ: cột mới chiếm chỗ của cột được chọn, cột cũ bị đẩy sang phải. Vậy phải chọn cột nào, dùng lệnh nào?\nTự kiểm tra: tưởng tượng bảng sau thao tác: cột Đơn giá có nằm ngay sau cột Tên cây không?"
+    },
+    {
+     "id": "t1-q18",
+     "q": "Nhóm con muốn in bảng không hiện cột Đơn giá, nhưng sau đó vẫn cần cột này để tính toán. Nên dùng lệnh nào với cột đó?",
+     "options": [
+      "Delete",
+      "Insert",
+      "Hide",
+      "Merge & Center"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chọn lệnh phù hợp với tình huống.\nDấu hiệu nhận biết: cột chỉ tạm thời không hiện, sau đó vẫn cần dùng.\nCách nghĩ: nếu bỏ hẳn cột thì công thức dùng đơn giá còn tính được không?\nTự kiểm tra: lệnh con chọn phải giữ nguyên dữ liệu và công thức."
+    },
+    {
+     "id": "t1-q19",
+     "q": "Phát biểu nào sau đây SAI?",
+     "options": [
+      "Cột đã ẩn thì không thể hiện lại",
+      "Có thể chọn nhiều cột để xoá cùng lúc",
+      "Hàng mới được chèn phía trên hàng đã chọn",
+      "Ẩn cột không làm mất dữ liệu của cột"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm câu nói không đúng về hàng và cột.\nDấu hiệu nhận biết: chữ SAI viết hoa trong đề.\nCách nghĩ: xét từng câu, thử nhớ lại thao tác Insert, Delete, Hide, Unhide, mỗi lệnh làm gì.\nTự kiểm tra: ba câu còn lại phải đúng với những gì con thực hành."
+    },
+    {
+     "id": "t1-q20",
+     "q": "Phần mềm bảng tính có gộp được các ô trong một vùng không phải hình chữ nhật không?",
+     "options": [
+      "Có, miễn là các ô nằm gần nhau",
+      "Có, nếu các ô đều chứa số",
+      "Không, chỉ gộp được hai ô cạnh nhau",
+      "Không, vùng gộp phải là hình chữ nhật"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Điều kiện về hình dạng của vùng ô muốn gộp (Luyện tập 2 trang 50).\nDấu hiệu nhận biết: từ \"vùng\" trong bảng tính.\nCách nghĩ: vùng A1:C2 có hình gì? Một nhóm ô xếp hình chữ L có viết được dưới dạng ô đầu:ô cuối không?\nTự kiểm tra: nghĩ tới ô tiêu đề gộp từ rất nhiều ô trong một hàng."
+    },
+    {
+     "id": "t1-q21",
+     "q": "Có thể sao chép công thức từ trang tính này sang trang tính khác không?",
+     "options": [
+      "Không, chỉ sao chép được văn bản",
+      "Có thể sao chép được",
+      "Không, phải gõ lại công thức",
+      "Chỉ được khi hai trang cùng tên"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Khả năng sao chép công thức giữa các trang tính (Luyện tập 1 trang 50).\nDấu hiệu nhận biết: câu hỏi về sao chép, đã học ở bài 7.\nCách nghĩ: trong phần thực hành, dữ liệu trang \"4. Dự kiến kết quả\" có được mang sang trang \"5. Tổng kết\" không?\nTự kiểm tra: nghĩ tới thao tác Ctrl + C, Ctrl + V giữa hai trang tính."
+    },
+    {
+     "id": "t1-q22",
+     "q": "Hình 9.12, hàng Hoa Dừa cạn từ C6 đến I6 là: 16, Đang làm, 12, ???, Không, 10, ???. Công thức =COUNT(C6:I6) cho kết quả:",
+     "options": [
+      "3",
+      "7",
+      "38",
+      "4"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Kết quả của hàm COUNT khi vùng có cả số và chữ.\nDấu hiệu nhận biết: hàm COUNT đếm số lượng ô chứa dữ liệu số.\nCách nghĩ: những ô nào trong hàng là số? Ô ghi chữ hoặc ??? có được đếm không?\nTự kiểm tra: đếm lại một lần nữa, chú ý không cộng các số với nhau."
+    },
+    {
+     "id": "t1-q23",
+     "q": "Hình 9.12, hàng Hoa Cúc vàng có các số 20, 12, 13, các ô khác là chữ hoặc để trống. =AVERAGE(C7:I7) cho kết quả:",
+     "options": [
+      "45",
+      "9",
+      "15",
+      "20"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Trung bình cộng khi vùng có ô chữ và ô trống.\nDấu hiệu nhận biết: vùng có 7 ô nhưng không phải ô nào cũng chứa số.\nCách nghĩ: cộng các số lại, rồi chia cho số ô nào: tất cả các ô hay chỉ những ô có số?\nTự kiểm tra: trung bình cộng phải nằm giữa số nhỏ nhất và số lớn nhất."
+    },
+    {
+     "id": "t1-q24",
+     "q": "Hình 9.12, cột lớp 7G (H4:H8) là: 14, Không, 10, 12, ???. Công thức =COUNT(H4:H8) cho kết quả:",
+     "options": [
+      "5",
+      "3",
+      "36",
+      "2"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số loại cây lớp 7G đã trồng, tính bằng hàm COUNT.\nDấu hiệu nhận biết: cột có cả số và chữ.\nCách nghĩ: đánh dấu từng ô: là số hay không phải số? Đếm các ô là số.\nTự kiểm tra: tổng của các số không phải là kết quả của COUNT."
+    },
+    {
+     "id": "t1-q25",
+     "q": "Trong bảng theo dõi tiến độ, lớp chưa có số liệu ghi \"Đang làm\". Vì sao cột Tổng số cây vẫn tính đúng?",
+     "options": [
+      "Hàm SUM đổi văn bản thành số 1",
+      "Phần mềm tự xoá các ô chứa chữ",
+      "Phần mềm tự điền số cây còn thiếu",
+      "Hàm SUM bỏ qua các ô chứa văn bản"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lí do kết quả đúng dù bảng có ô chữ (Hoạt động 3 trang 49).\nDấu hiệu nhận biết: tổng được tính bằng hàm, bảng có ô ghi chữ.\nCách nghĩ: nhớ lại tính chất chung của các hàm: chúng dùng loại ô nào để tính?\nTự kiểm tra: thử với vùng nhỏ: 5, \"Không\", 7 thì SUM ra bao nhiêu?"
+    },
+    {
+     "id": "t1-q26",
+     "q": "Hình 9.13: đơn giá ở cột D, tổng số cây ở cột L, chi phí ở cột N. Ô N4 (chi phí Hoa Mười giờ) nhập công thức nào?",
+     "options": [
+      "=D4+L4",
+      "=L4/D4",
+      "=SUM(D4:L4)",
+      "=D4*L4"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Công thức tính chi phí trồng một loại cây.\nDấu hiệu nhận biết: biết giá một cây và tổng số cây.\nCách nghĩ: mua 3 quyển vở, mỗi quyển 5 nghìn thì tính tiền bằng phép tính gì?\nTự kiểm tra: thử với số thật: 25000 và 56 phải ra 1400000."
+    },
+    {
+     "id": "t1-q27",
+     "q": "Hoa Hồng có đơn giá 54000 đồng, tổng số cây là 58. Chi phí trồng Hoa Hồng là:",
+     "options": [
+      "3078000 đồng",
+      "3132000 đồng",
+      "5458000 đồng",
+      "313200 đồng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số tiền mua tất cả cây Hoa Hồng.\nDấu hiệu nhận biết: cho giá một cây và số cây.\nCách nghĩ: nhân đơn giá với số cây, có thể tách 58 = 60 - 2 để tính nhẩm.\nTự kiểm tra: ước lượng: 50000 nhân 60 được khoảng bao nhiêu? Kết quả phải gần số đó."
+    },
+    {
+     "id": "t1-q28",
+     "q": "Hình 9.13: khối 7 có 7 lớp, dự kiến trồng tất cả 623 cây. Trung bình mỗi lớp trồng bao nhiêu cây?",
+     "options": [
+      "98",
+      "91",
+      "89",
+      "616"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số cây trung bình của một lớp (Vận dụng 1 trang 50).\nDấu hiệu nhận biết: từ \"trung bình\", biết tổng và số lớp.\nCách nghĩ: lấy tổng số cây chia cho số lớp.\nTự kiểm tra: nhân kết quả với 7 phải được đúng tổng số cây."
+    },
+    {
+     "id": "t1-q29",
+     "q": "Tổng số cây Hoa Mười giờ ở ô L4, tổng số cây cả khối ở ô L25. Để tính tỉ lệ của Hoa Mười giờ so với cả khối rồi định dạng Percentage, con nhập:",
+     "options": [
+      "=L4/L25",
+      "=L25/L4",
+      "=L4*L25",
+      "=L25-L4"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Công thức tính tỉ lệ của một phần so với cả khối (Vận dụng 2 trang 50).\nDấu hiệu nhận biết: \"tỉ lệ của ... so với ...\" là phép chia.\nCách nghĩ: số nào là một phần, số nào là toàn bộ? Phần chia cho toàn bộ. Kiểu Percentage đã tự nhân với 100.\nTự kiểm tra: một phần nhỏ hơn toàn bộ nên kết quả phải nhỏ hơn 100%."
+    },
+    {
+     "id": "t1-q30",
+     "q": "Nhóm con cần tiêu đề \"DỰ ÁN TRƯỜNG HỌC XANH\" nằm chính giữa phía trên bảng A3:N25. Cách làm hợp lí nhất là:",
+     "options": [
+      "Chọn cột A, dùng lệnh Insert nhiều lần",
+      "Chọn vùng A1:N1, dùng lệnh Merge & Center",
+      "Gõ dấu cách trước tiêu đề cho đến giữa bảng",
+      "Chọn vùng A3:N25, dùng lệnh Merge & Center"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách đặt tiêu đề ở giữa bảng.\nDấu hiệu nhận biết: tiêu đề nằm ở hàng phía trên bảng và phải ở giữa cả chiều rộng bảng.\nCách nghĩ: cần gộp những ô nào để được một ô rộng bằng bảng? Ô đó có trùng với vùng dữ liệu không?\nTự kiểm tra: cách làm phải không đụng tới dữ liệu và vẫn đúng khi độ rộng cột thay đổi."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Bài 10. Hoàn thiện bảng tính",
+   "theory": {
+    "intro": "Bài này con học các thao tác với trang tính (tạo, đổi tên, chèn, di chuyển, sao chép, xoá), kẻ đường viền và khung cho bảng, rồi in dữ liệu ra giấy.",
+    "sections": [
+     {
+      "heading": "1. Các thao tác với trang tính",
+      "content": "Một bảng tính có thể có nhiều trang tính. Tên các trang hiện ở phía dưới cửa sổ.\n- Tạo trang mới: nháy nút dấu cộng cạnh tên các trang tính.\n- Chèn trang mới trước trang A: nháy nút phải chuột vào tên trang A -> Insert -> Worksheet -> OK.\n- Đổi tên: nháy đúp chuột vào tên trang tính, gõ tên mới, nhấn Enter.\n- Di chuyển: kéo thả tên trang tính sang trái hoặc phải.\n- Sao chép: nháy nút phải chuột vào tên trang -> Move or Copy -> đánh dấu Create a copy -> OK.\n- Xoá: nháy nút phải chuột vào tên trang -> Delete.",
+      "examples": [
+       "Phần thực hành: trong tệp THXanh.xlsx, tạo trang \"6. Hoàn thiện\" rồi sao chép nội dung trang \"5. Tổng kết\" sang."
+      ]
+     },
+     {
+      "heading": "2. Kẻ đường viền ô và khung",
+      "content": "Các đường lưới mờ con thấy trên màn hình chỉ giúp phân biệt các ô. Mặc định, chúng KHÔNG được in ra giấy.\nMuốn bản in có đường kẻ: chọn vùng dữ liệu -> mở Format Cells -> chọn trang Border -> chọn kiểu đường, màu, vị trí kẻ (đường viền trong, khung ngoài) -> OK.\nVì vậy nên kẻ khung các vùng dữ liệu trước khi in.",
+      "examples": [
+       "Hoạt động 1: bạn An in Bảng 2 nhưng trên giấy không có đường kẻ, vì An chưa kẻ đường viền cho các ô."
+      ]
+     },
+     {
+      "heading": "3. In dữ liệu trong bảng tính",
+      "content": "Bước 1: đánh dấu vùng dữ liệu muốn in.\nBước 2: thực hiện lệnh File/Print.\nBước 3: thiết lập thông số rồi nháy biểu tượng Print.\nCác thông số: vùng in (vùng được chọn, trang tính hiện thời hay toàn bộ bảng tính), in từ trang nào đến trang nào, hướng giấy (đứng hay ngang), kích thước giấy, số bản in, máy in.\nNên xem trước bản in để tránh lãng phí giấy mực.",
+      "examples": [
+       "Bảng có nhiều cột, rất rộng: chọn hướng giấy nằm ngang để các cột nằm gọn trên một trang.",
+       "Giống lệnh in văn bản ở lớp 6: cùng vào File/Print, cùng xem trước, chọn máy in và số bản in."
+      ]
+     },
+     {
+      "heading": "4. Thực hành: trang 6. Hoàn thiện",
+      "content": "Cột Trung bình: số có 2 chữ số thập phân.\nCột Chi phí: không có chữ số thập phân, có phân tách hàng nghìn, hàng triệu.\nCột Loại cây: gộp các ô cùng nhóm (cây hoa, cây ăn quả, cây bóng mát), căn giữa theo cả chiều dọc và chiều ngang.\nTô màu nền theo từng loại cây.\nKẻ đường viền, kẻ khung cho vùng A3:N25.\nLưu tệp.",
+      "examples": [
+       "Muốn in bảng rút gọn (Luyện tập 2): ẩn các cột của từng lớp từ 7A đến 7H bằng lệnh Hide rồi mới in."
+      ]
+     },
+     {
+      "heading": "5. Vận dụng: bảng điểm thi khảo sát",
+      "content": "Trang tính \"Điểm thi khảo sát\" có các cột Họ và tên, Toán, Ngữ văn, Tiếng Anh, Điểm trung bình.\nNếu điểm ba môn của một bạn nằm ở C3, D3, E3 thì điểm trung bình là =AVERAGE(C3:E3). Sao chép công thức xuống cho các bạn còn lại.",
+      "examples": [
+       "Điểm 8, 6, 7 -> điểm trung bình (8 + 6 + 7) : 3 = 7."
+      ]
+     }
+    ],
+    "memorize": [
+     "Đổi tên trang tính: nháy đúp vào tên trang, gõ tên mới, nhấn Enter.",
+     "Di chuyển trang tính: kéo thả tên trang sang trái, phải.",
+     "Sao chép trang tính: Move or Copy, nhớ đánh dấu Create a copy.",
+     "Đường lưới trên màn hình mặc định không được in; muốn có đường kẻ phải dùng Border.",
+     "In dữ liệu: chọn vùng -> File/Print -> thiết lập -> Print.",
+     "Bảng rộng nhiều cột nên in giấy nằm ngang."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t2-q1",
+     "q": "Muốn đổi tên một trang tính, con nháy đúp chuột vào đâu rồi gõ tên mới?",
+     "options": [
+      "Ô A1 của trang tính",
+      "Tên của cột đầu tiên",
+      "Thanh công thức",
+      "Tên của trang tính"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Vị trí nháy đúp để sửa tên trang.\nDấu hiệu nhận biết: tên trang tính nằm ở phía dưới cửa sổ.\nCách nghĩ: muốn sửa chữ ở đâu thì phải tác động trực tiếp lên chỗ đó.\nTự kiểm tra: thao tác con chọn không được làm đổi dữ liệu trong ô."
+    },
+    {
+     "id": "t2-q2",
+     "q": "Để kẻ đường viền cho các ô, trong cửa sổ Format Cells con chọn trang nào?",
+     "options": [
+      "Number",
+      "Border",
+      "Font",
+      "Alignment"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên trang chứa công cụ kẻ đường viền.\nDấu hiệu nhận biết: tên trang là từ tiếng Anh.\nCách nghĩ: từ nào nghĩa là \"đường biên, đường viền\"?\nTự kiểm tra: mở lại phần 2 của bài để đối chiếu."
+    },
+    {
+     "id": "t2-q3",
+     "q": "Lệnh nào dùng để in dữ liệu trong bảng tính?",
+     "options": [
+      "File/Print",
+      "Home/Print",
+      "Insert/Print",
+      "View/Print"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đường dẫn tới lệnh in.\nDấu hiệu nhận biết: giống với lệnh in văn bản con học ở lớp 6.\nCách nghĩ: các lệnh mở, lưu, in tệp thường nằm chung trong bảng chọn nào?\nTự kiểm tra: nhớ lại con đã in văn bản bằng lệnh nào."
+    },
+    {
+     "id": "t2-q4",
+     "q": "Khi sao chép trang tính bằng lệnh Move or Copy, con phải đánh dấu vào mục nào?",
+     "options": [
+      "Print Selection",
+      "Merge & Center",
+      "Create a copy",
+      "Wrap Text"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Mục cần đánh dấu để được một bản sao.\nDấu hiệu nhận biết: lệnh Move or Copy có thể di chuyển hoặc sao chép.\nCách nghĩ: mục nào có nghĩa là \"tạo một bản sao\"?\nTự kiểm tra: nếu quên đánh dấu, trang tính chỉ bị chuyển đi chỗ khác."
+    },
+    {
+     "id": "t2-q5",
+     "q": "Muốn xoá một trang tính, con nháy nút phải chuột vào tên trang rồi chọn:",
+     "options": [
+      "Rename",
+      "Delete",
+      "Insert",
+      "Hide"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Lệnh xoá trang tính.\nDấu hiệu nhận biết: giống lệnh xoá hàng, xoá cột ở bài 9.\nCách nghĩ: từ tiếng Anh nào nghĩa là \"xoá\"?\nTự kiểm tra: lệnh con chọn phải bỏ hẳn trang khỏi bảng tính."
+    },
+    {
+     "id": "t2-q6",
+     "q": "Muốn thay đổi thứ tự các trang tính, con làm thế nào?",
+     "options": [
+      "Nháy đúp vào tên trang, nhấn Enter",
+      "Sửa số thứ tự ở ô A1 của trang",
+      "Chọn lại hướng giấy khi in",
+      "Kéo thả tên trang sang trái, phải"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Cách di chuyển trang tính.\nDấu hiệu nhận biết: thứ tự các trang thể hiện ở dãy tên trang phía dưới.\nCách nghĩ: khi muốn dời một vật trên màn hình sang chỗ khác, con thường dùng thao tác chuột nào?\nTự kiểm tra: sau thao tác, nội dung các trang phải giữ nguyên."
+    },
+    {
+     "id": "t2-q7",
+     "q": "Bước đầu tiên khi in một phần dữ liệu của trang tính là:",
+     "options": [
+      "Nháy ngay biểu tượng Print",
+      "Xoá các vùng không muốn in",
+      "Chọn số bản in",
+      "Đánh dấu vùng dữ liệu muốn in"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thứ tự các bước in dữ liệu.\nDấu hiệu nhận biết: đề nói in MỘT PHẦN dữ liệu.\nCách nghĩ: phần mềm cần biết trước điều gì để không in nhầm cả trang?\nTự kiểm tra: sắp lại ba bước in trong bài theo thứ tự."
+    },
+    {
+     "id": "t2-q8",
+     "q": "Bạn An in Bảng 2 ra giấy nhưng không có các đường kẻ như trên màn hình. Vì sao?",
+     "options": [
+      "Máy in của An bị hết mực màu",
+      "An chưa kẻ đường viền cho các ô",
+      "An đã xoá dữ liệu trước khi in",
+      "An in trên giấy nằm ngang"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nguyên nhân bản in thiếu đường kẻ (Hoạt động 1 trang 51).\nDấu hiệu nhận biết: trên màn hình có đường mờ ngăn các ô, trên giấy thì không.\nCách nghĩ: đường mờ trên màn hình là do con kẻ hay chỉ là đường lưới có sẵn của phần mềm?\nTự kiểm tra: chữ và số vẫn in bình thường nên máy in không hỏng."
+    },
+    {
+     "id": "t2-q9",
+     "q": "Các đường lưới mờ ngăn cách các ô trên màn hình bảng tính:",
+     "options": [
+      "luôn luôn được in ra giấy",
+      "chỉ in ra khi ô chứa số",
+      "mặc định không được in ra giấy",
+      "chỉ có trên trang tính đầu tiên"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính chất của đường lưới.\nDấu hiệu nhận biết: câu chuyện bạn An in Bảng 2.\nCách nghĩ: An không làm gì thêm thì bản in trông thế nào?\nTự kiểm tra: liên hệ: nếu đường lưới tự in thì có cần học cách kẻ đường viền không?"
+    },
+    {
+     "id": "t2-q10",
+     "q": "Bạn Bình muốn bản in có khung và đường kẻ rõ ràng. Trước khi in, Bình nên:",
+     "options": [
+      "Chọn vùng dữ liệu rồi kẻ viền bằng Border",
+      "Chọn vùng dữ liệu rồi dùng Merge & Center",
+      "Phóng to màn hình rồi mới thực hiện in",
+      "Đổi hướng giấy từ đứng sang nằm ngang"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Việc cần làm để bản in có đường kẻ.\nDấu hiệu nhận biết: từ \"khung\", \"đường kẻ\".\nCách nghĩ: công cụ nào tạo ra đường viền thật cho ô?\nTự kiểm tra: kết quả phải là mỗi ô vẫn riêng biệt và có nét kẻ."
+    },
+    {
+     "id": "t2-q11",
+     "q": "Lan dùng Move or Copy để tạo bản sao trang \"5. Tổng kết\" nhưng trang này chỉ bị chuyển chỗ, không có bản sao. Lan đã quên điều gì?",
+     "options": [
+      "Lưu tệp trước khi sao chép",
+      "Đánh dấu vào mục tạo bản sao",
+      "Kẻ đường viền cho trang tính",
+      "Đổi tên trang tính"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nguyên nhân lệnh chỉ di chuyển mà không sao chép.\nDấu hiệu nhận biết: tên lệnh là Move or Copy: di chuyển HOẶC sao chép.\nCách nghĩ: phần mềm biết con muốn việc nào trong hai việc nhờ đâu? Nhớ lại hộp thoại của lệnh.\nTự kiểm tra: nếu làm đúng, sau lệnh phải có hai trang giống nhau."
+    },
+    {
+     "id": "t2-q12",
+     "q": "Con cần một trang tính mới nằm ngay TRƯỚC trang \"2. Cây trồng\". Cách làm theo sách là:",
+     "options": [
+      "Nháy nút phải chuột vào tên trang đó, chọn Delete",
+      "Nháy đúp chuột vào tên trang đó, gõ tên mới",
+      "Nháy nút phải chuột vào ô A1, chọn Insert",
+      "Nháy nút phải chuột vào tên trang đó, chọn Insert"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách chèn trang tính trước một trang có sẵn.\nDấu hiệu nhận biết: từ \"trang tính mới\" và \"trước\".\nCách nghĩ: lệnh nào nghĩa là chèn? Phải nháy vào tên trang hay vào một ô?\nTự kiểm tra: nháy vào ô rồi chèn thì chỉ thêm ô, hàng hoặc cột."
+    },
+    {
+     "id": "t2-q13",
+     "q": "Bảng dữ liệu dự án có 14 cột, rất rộng nhưng ít hàng. Khi in nên chọn hướng giấy nào?",
+     "options": [
+      "Nằm ngang",
+      "Thẳng đứng",
+      "Hướng nào cũng được",
+      "Đứng và ẩn hết các hàng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chọn hướng giấy phù hợp với hình dạng bảng.\nDấu hiệu nhận biết: bảng có nhiều cột, ít hàng.\nCách nghĩ: tưởng tượng đặt một dải dài lên tờ giấy: xoay giấy thế nào để dải nằm gọn?\nTự kiểm tra: mọi cột phải nằm trên cùng một trang giấy và chữ vẫn đủ to."
+    },
+    {
+     "id": "t2-q14",
+     "q": "Trước khi nháy Print, vì sao nên xem trước bản in?",
+     "options": [
+      "Để phần mềm tự sửa các công thức sai",
+      "Để máy in chạy nhanh hơn bình thường",
+      "Để phát hiện lỗi, tránh lãng phí giấy mực",
+      "Để dữ liệu được lưu lại tự động"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lợi ích của việc xem trước khi in.\nDấu hiệu nhận biết: \"xem trước\" là nhìn hình ảnh trang giấy sẽ in.\nCách nghĩ: nếu bảng bị cắt mất một cột, con muốn biết điều đó trước hay sau khi in?\nTự kiểm tra: xem trước chỉ cho con nhìn, không làm thay con việc gì."
+    },
+    {
+     "id": "t2-q15",
+     "q": "Điểm nào giống nhau giữa in trang tính và in văn bản đã học ở lớp 6?",
+     "options": [
+      "Đều phải kẻ đường viền ô trước khi in",
+      "Đều phải chọn vùng ô tính cần in",
+      "Đều dùng File/Print và chọn được số bản in",
+      "Đều chỉ in được trên giấy nằm ngang"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? So sánh hai lệnh in (Luyện tập 1 trang 54).\nDấu hiệu nhận biết: từ \"giống nhau\".\nCách nghĩ: loại những điều chỉ có ở bảng tính. Văn bản có ô tính như trang tính không?\nTự kiểm tra: điều con chọn phải đúng cho cả hai phần mềm."
+    },
+    {
+     "id": "t2-q16",
+     "q": "Để in bảng rút gọn không có các cột của từng lớp 7A đến 7H, nên làm thế nào?",
+     "options": [
+      "Ẩn các cột đó rồi thực hiện lệnh in",
+      "Xoá các cột đó rồi thực hiện lệnh in",
+      "Gộp các cột đó thành một cột rồi in",
+      "Dời các cột đó sang tệp khác rồi in"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách in rút gọn mà không mất dữ liệu (Luyện tập 2 trang 54).\nDấu hiệu nhận biết: \"rút gọn\" chỉ để in, số liệu gốc vẫn cần giữ.\nCách nghĩ: nếu bỏ mất số liệu các lớp thì cột Tổng số cây tính bằng gì?\nTự kiểm tra: sau khi in xong, con phải lấy lại được các cột đầy đủ."
+    },
+    {
+     "id": "t2-q17",
+     "q": "Sau khi ẩn các cột 7A đến 7H, cột Tổng số cây (tính bằng hàm SUM) sẽ:",
+     "options": [
+      "hiện toàn số 0",
+      "báo lỗi công thức",
+      "bị ẩn theo các cột đó",
+      "vẫn hiện đúng kết quả"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ẩn cột có ảnh hưởng tới công thức không.\nDấu hiệu nhận biết: từ \"ẩn\", không phải \"xoá\".\nCách nghĩ: dữ liệu trong cột ẩn còn hay mất? Hàm SUM có còn số để cộng không?\nTự kiểm tra: nghĩ tới việc đóng cửa tủ: đồ trong tủ còn đó không?"
+    },
+    {
+     "id": "t2-q18",
+     "q": "Trong trang tính \"6. Hoàn thiện\", cột Chi phí nên được định dạng thế nào?",
+     "options": [
+      "Hai chữ số thập phân, không phân tách hàng nghìn",
+      "Không có chữ số thập phân, có phân tách hàng nghìn",
+      "Kiểu phần trăm, không có chữ số thập phân",
+      "Kiểu ngày tháng dd/mm/yyyy của Việt Nam"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Định dạng phù hợp cho số tiền trong phần thực hành.\nDấu hiệu nhận biết: chi phí là số tiền lớn tính bằng đồng.\nCách nghĩ: tiền đồng có phần lẻ không? Số có 7 chữ số nên viết thế nào cho dễ đọc?\nTự kiểm tra: thử viết 10962200 theo cách con chọn và đọc to lên."
+    },
+    {
+     "id": "t2-q19",
+     "q": "Cột Trung bình có số 7.333333333. Định dạng 2 chữ số thập phân thì ô này hiện:",
+     "options": [
+      "7.33",
+      "7.34",
+      "7.3",
+      "7"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số hiển thị với 2 chữ số sau dấu chấm.\nDấu hiệu nhận biết: yêu cầu: hai chữ số thập phân.\nCách nghĩ: giữ hai chữ số sau dấu chấm, xét chữ số thứ ba xem có phải làm tròn lên không.\nTự kiểm tra: đếm lại số chữ số sau dấu chấm của kết quả."
+    },
+    {
+     "id": "t2-q20",
+     "q": "Trong cột Loại cây, các ô của nhóm \"Cây hoa\" từ B4 đến B8 được gộp lại để làm gì?",
+     "options": [
+      "Để hàm SUM tính được tổng số cây",
+      "Để giảm số lượng cây cần trồng",
+      "Để thấy rõ các cây thuộc cùng một loại",
+      "Để cột này không bị in ra giấy"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Mục đích của việc gộp ô trong bảng.\nDấu hiệu nhận biết: năm ô liền nhau có chung một điểm.\nCách nghĩ: người xem nhìn một ô lớn nằm cạnh năm tên hoa sẽ hiểu điều gì?\nTự kiểm tra: gộp ô là trình bày, không liên quan tới tính toán."
+    },
+    {
+     "id": "t2-q21",
+     "q": "Con đã đánh dấu vùng A3:N25 và chỉ muốn in đúng phần đó. Trong cửa sổ in, con chọn vùng in nào?",
+     "options": [
+      "Toàn bộ bảng tính",
+      "Vùng được chọn",
+      "Trang tính hiện thời",
+      "Tất cả các trang tính"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn phạm vi in phù hợp.\nDấu hiệu nhận biết: chỉ in một phần của trang tính, phần đó đã được đánh dấu.\nCách nghĩ: mỗi lựa chọn in nhiều hay ít? Lựa chọn nào khớp với phần con đánh dấu?\nTự kiểm tra: phạm vi in phải nhỏ hơn cả trang tính."
+    },
+    {
+     "id": "t2-q22",
+     "q": "Cô giáo cần in 35 bản giống hệt nhau của một bảng điểm. Cô nên thay đổi thông số nào?",
+     "options": [
+      "Hướng giấy",
+      "Kích thước giấy",
+      "Vùng in",
+      "Số bản in"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thông số quyết định in bao nhiêu tờ giống nhau.\nDấu hiệu nhận biết: cần nhiều tờ giống hệt nhau.\nCách nghĩ: hướng giấy, kích thước giấy ảnh hưởng tới hình dạng trang. Còn cô cần thay đổi điều gì?\nTự kiểm tra: với thông số đó, chỉ cần nháy Print một lần."
+    },
+    {
+     "id": "t2-q23",
+     "q": "Vì sao nên sao chép nội dung trang \"5. Tổng kết\" sang trang \"6. Hoàn thiện\" rồi mới trình bày?",
+     "options": [
+      "Để công thức tính nhanh hơn trước",
+      "Vì trang tính cũ không định dạng được",
+      "Vì mỗi trang chỉ chứa được một bảng",
+      "Để giữ lại bản gốc, dễ sửa khi nhầm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lợi ích của việc làm trên bản sao.\nDấu hiệu nhận biết: từ \"sao chép\" và \"trình bày\".\nCách nghĩ: nếu lỡ tay xoá nhầm một cột trên trang mới, con còn dữ liệu ở đâu?\nTự kiểm tra: nghĩ tới lúc con viết nháp trước khi chép vào vở."
+    },
+    {
+     "id": "t2-q24",
+     "q": "Trong trang \"Điểm thi khảo sát\", điểm Toán, Ngữ văn, Tiếng Anh của bạn Lâm ở C3, D3, E3. Công thức tính điểm trung bình là:",
+     "options": [
+      "=SUM(C3:E3)",
+      "=AVERAGE(C3:E3)",
+      "=AVERAGE(C3:E5)",
+      "=COUNT(C3:E3)"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Công thức điểm trung bình ba môn (Vận dụng trang 54).\nDấu hiệu nhận biết: ba điểm nằm liền nhau trên cùng một hàng.\nCách nghĩ: hàm nào tính trung bình cộng? Vùng chỉ được gồm ba ô của đúng bạn Lâm.\nTự kiểm tra: vùng con chọn có bao nhiêu hàng, bao nhiêu ô?"
+    },
+    {
+     "id": "t2-q25",
+     "q": "Một bạn có điểm Toán 9, Ngữ văn 7, Tiếng Anh 8. Ô Điểm trung bình dùng hàm AVERAGE sẽ hiện:",
+     "options": [
+      "24",
+      "7",
+      "8",
+      "9"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Trung bình cộng của ba điểm.\nDấu hiệu nhận biết: hàm AVERAGE.\nCách nghĩ: cộng ba điểm rồi chia cho số môn.\nTự kiểm tra: nhân kết quả với số môn phải được tổng ba điểm."
+    },
+    {
+     "id": "t2-q26",
+     "q": "Sau khi có công thức điểm trung bình ở F3, cách tốt nhất để tính cho các bạn còn lại là:",
+     "options": [
+      "Sao chép công thức F3 xuống các ô bên dưới",
+      "Gõ lại từng công thức cho từng bạn một",
+      "Tính bằng máy tính cầm tay rồi nhập số",
+      "Gộp các ô từ F3 trở xuống thành một ô"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách áp dụng một công thức cho nhiều hàng.\nDấu hiệu nhận biết: các hàng có cấu trúc giống hệt nhau.\nCách nghĩ: địa chỉ ô trong công thức tự thay đổi thế nào khi đưa sang hàng khác (bài 7)?\nTự kiểm tra: cách con chọn phải cho mỗi bạn một kết quả riêng, tự cập nhật khi sửa điểm."
+    },
+    {
+     "id": "t2-q27",
+     "q": "Phát biểu nào sau đây ĐÚNG?",
+     "options": [
+      "Không thể đổi thứ tự các trang tính",
+      "Một bảng tính có thể có nhiều trang tính",
+      "Trang đã đặt tên thì không đổi tên được",
+      "Xoá một trang tính là xoá cả bảng tính"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm câu nói đúng về trang tính.\nDấu hiệu nhận biết: chữ ĐÚNG viết hoa trong đề.\nCách nghĩ: nhớ tệp THXanh.xlsx và các thao tác con đã làm trong tệp đó.\nTự kiểm tra: với mỗi câu còn lại, thử nhớ một thao tác chứng tỏ nó sai."
+    },
+    {
+     "id": "t2-q28",
+     "q": "Các trang tính đang có tên Sheet1, Sheet2, Sheet3. Vì sao nên đổi thành tên như \"Tìm hiểu giống cây\", \"Tổng kết\"?",
+     "options": [
+      "Để trang tính chứa được nhiều ô hơn",
+      "Để các hàm tính toán chạy đúng",
+      "Để các trang tự sắp theo thứ tự",
+      "Để biết ngay nội dung từng trang"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lợi ích của tên trang tính rõ nghĩa.\nDấu hiệu nhận biết: tên cũ chỉ là chữ Sheet và số.\nCách nghĩ: khi tệp có 6 trang, con tìm bảng tổng kết bằng cách nào nhanh nhất?\nTự kiểm tra: tên trang có làm thay đổi phép tính không?"
+    },
+    {
+     "id": "t2-q29",
+     "q": "Bảng điểm in ra có cột cuối bị tràn sang trang giấy thứ hai. Cách xử lí hợp lí là:",
+     "options": [
+      "Đổi giấy sang nằm ngang, xem lại bản in",
+      "Tăng số bản in lên hai rồi in lại",
+      "Xoá cột cuối cùng của bảng rồi in lại",
+      "Kẻ thêm đường viền cho cột cuối cùng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách sửa khi bảng rộng hơn trang giấy.\nDấu hiệu nhận biết: cột \"tràn sang trang thứ hai\" nghĩa là bảng rộng quá.\nCách nghĩ: thông số nào làm cho trang giấy rộng ra theo chiều ngang?\nTự kiểm tra: cách con chọn phải giữ đủ dữ liệu của bảng."
+    },
+    {
+     "id": "t2-q30",
+     "q": "Thứ tự nào hợp lí để có một bản in đẹp?",
+     "options": [
+      "In -> xem trước -> kẻ khung -> định dạng",
+      "Xem trước -> in -> định dạng -> kẻ khung",
+      "Định dạng -> kẻ khung -> xem trước -> in",
+      "Kẻ khung -> in -> định dạng -> xem trước"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Sắp xếp các việc khi hoàn thiện và in bảng tính.\nDấu hiệu nhận biết: có việc chuẩn bị, việc kiểm tra, việc cuối cùng.\nCách nghĩ: việc nào phải làm sau cùng? Kiểm tra thì nên trước hay sau khi in?\nTự kiểm tra: đọc lại chuỗi con chọn: có bước nào làm sau khi đã in thì không còn ích gì không?"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Bài 11. Tạo bài trình chiếu",
+   "theory": {
+    "intro": "Bài này con tìm hiểu phần mềm trình chiếu dùng để làm gì, bài trình chiếu gồm những trang nào, tiêu đề đặt ở đâu và cách dùng cấu trúc phân cấp để nội dung mạch lạc.",
+    "sections": [
+     {
+      "heading": "1. Chức năng của phần mềm trình chiếu",
+      "content": "Phần mềm trình chiếu có hai chức năng cơ bản: TẠO bài trình chiếu (lưu thành tệp) và TRÌNH CHIẾU bài đó.\nCác trang chiếu có thể chứa văn bản, hình ảnh, âm thanh, video. Phần mềm có các hiệu ứng làm nội dung sinh động, hấp dẫn.\nBài trình chiếu thường dùng trong hội thảo, hội nghị, dạy học, quảng cáo...",
+      "examples": [
+       "Cần giới thiệu dự án trước cả lớp, có ảnh và các ý ngắn gọn: dùng phần mềm trình chiếu. Cần tính điểm trung bình: dùng phần mềm bảng tính."
+      ]
+     },
+     {
+      "heading": "2. Tiêu đề của bài trình chiếu",
+      "content": "Trang đầu tiên thường là TRANG TIÊU ĐỀ, cho biết chủ đề của bài trình bày.\nTiếp theo là các TRANG NỘI DUNG. Mỗi trang nội dung thường có TIÊU ĐỀ TRANG đặt ở trên đầu trang, làm nổi bật nội dung cần trình bày.\nPhần mềm trình chiếu có sẵn các mẫu bố trí nội dung trang chiếu để thuận tiện cho người dùng.",
+      "examples": [
+       "Bài báo cáo dự án: trang tiêu đề ghi \"DỰ ÁN TRƯỜNG HỌC XANH\"; các trang sau có tiêu đề trang như \"1. Ý tưởng\", \"2. Kế hoạch\", \"3. Kết luận\"."
+      ]
+     },
+     {
+      "heading": "3. Cấu trúc phân cấp",
+      "content": "Cấu trúc phân cấp (danh sách kí hiệu đầu dòng nhiều cấp) gồm danh sách có nhiều cấp: ý lớn ở cấp trên, ý nhỏ thụt vào ở cấp dưới.\nNó được dùng nhiều trong soạn thảo văn bản và tạo bài trình chiếu.\nƯu điểm: nội dung có bố cục mạch lạc, dễ hiểu; giúp truyền tải thông tin và quản lí nội dung tốt hơn.",
+      "examples": [
+       "Cấp 1: \"Ý tưởng\"; cấp 2 (thụt vào): \"Vai trò của cây xanh\", \"Đề xuất dự án\"."
+      ]
+     },
+     {
+      "heading": "4. Thực hành tạo bài trình chiếu",
+      "content": "Khởi động PowerPoint, phần mềm tạo một bài trình chiếu mới. Hoặc chọn File -> New -> Blank Presentation.\nTạo cấu trúc phân cấp: đặt con trỏ soạn thảo ở đầu dòng, rồi:\n- Tăng bậc phân cấp (thụt vào): lệnh Increase List Level hoặc nhấn phím Tab.\n- Giảm bậc phân cấp: lệnh Decrease List Level hoặc nhấn Shift + Tab.\nĐổi kí hiệu đầu dòng: Home -> mũi tên cạnh nút Bullets hoặc Numbering -> Bullets and Numbering. Chọn Bulleted để đổi kí hiệu, Numbered để đánh số, Color để đổi màu.\nLưu bài với tên Truonghocxanh.pptx.",
+      "examples": [
+       "Dòng \"Vai trò của cây xanh\" đang ngang hàng với \"Ý tưởng\". Đặt con trỏ ở đầu dòng, nhấn Tab, dòng sẽ thụt vào thành ý con."
+      ]
+     }
+    ],
+    "memorize": [
+     "Hai chức năng cơ bản của phần mềm trình chiếu: tạo bài trình chiếu và trình chiếu nó.",
+     "Trang tiêu đề là trang đầu tiên, cho biết chủ đề của bài.",
+     "Tiêu đề trang đặt ở trên đầu trang nội dung, làm nổi bật nội dung của trang.",
+     "Cấu trúc phân cấp là danh sách kí hiệu đầu dòng nhiều cấp.",
+     "Tab: tăng bậc phân cấp; Shift + Tab: giảm bậc phân cấp.",
+     "Tệp trình chiếu PowerPoint có phần mở rộng .pptx."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t3-q1",
+     "q": "Hai chức năng cơ bản của phần mềm trình chiếu là:",
+     "options": [
+      "soạn thảo văn bản và in văn bản",
+      "nhập dữ liệu và tính toán tự động",
+      "tạo bài trình chiếu và trình chiếu nó",
+      "tìm kiếm và sắp xếp dữ liệu"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phần mềm trình chiếu làm được hai việc chính nào.\nDấu hiệu nhận biết: từ \"hai chức năng cơ bản\".\nCách nghĩ: con cần làm gì trước khi đứng trước lớp, và làm gì khi đứng trước lớp?\nTự kiểm tra: mỗi nhóm việc thuộc về loại phần mềm nào con đã học?"
+    },
+    {
+     "id": "t3-q2",
+     "q": "Trang đầu tiên của bài trình chiếu thường là:",
+     "options": [
+      "trang nội dung",
+      "trang tiêu đề",
+      "trang kết luận",
+      "trang hình ảnh"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên gọi của trang mở đầu.\nDấu hiệu nhận biết: từ \"đầu tiên\".\nCách nghĩ: bìa quyển sách cho con biết điều gì? Trang đầu của bài trình chiếu cũng có vai trò như thế.\nTự kiểm tra: trang này cho người xem biết chủ đề của bài."
+    },
+    {
+     "id": "t3-q3",
+     "q": "Cấu trúc phân cấp còn được gọi là:",
+     "options": [
+      "danh sách các trang chiếu nhiều màu",
+      "bảng dữ liệu gồm nhiều hàng, nhiều cột",
+      "mẫu bố trí nội dung trên trang chiếu",
+      "danh sách kí hiệu đầu dòng nhiều cấp"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên gọi khác của cấu trúc phân cấp trong sách.\nDấu hiệu nhận biết: từ \"phân cấp\".\nCách nghĩ: hình dung trang có ý lớn, ý nhỏ thụt vào. Trước mỗi ý thường có gì?\nTự kiểm tra: tên gọi phải nói được cả ý \"cấp\"."
+    },
+    {
+     "id": "t3-q4",
+     "q": "Trong PowerPoint, muốn tăng bậc phân cấp cho một dòng, con đặt con trỏ ở đầu dòng rồi nhấn phím:",
+     "options": [
+      "Enter",
+      "Shift + Tab",
+      "Delete",
+      "Tab"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím thụt dòng vào thành cấp thấp hơn.\nDấu hiệu nhận biết: \"tăng bậc\" ứng với lệnh Increase List Level.\nCách nghĩ: phím nào thường dùng để đẩy chữ vào trong một khoảng?\nTự kiểm tra: thử nhớ lại: phím nào xuống dòng, phím nào xoá?"
+    },
+    {
+     "id": "t3-q5",
+     "q": "Lệnh Decrease List Level dùng để làm gì?",
+     "options": [
+      "Tăng bậc phân cấp",
+      "Giảm bậc phân cấp",
+      "Giảm cỡ chữ của dòng",
+      "Xoá kí hiệu đầu dòng"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Ý nghĩa của lệnh có tên tiếng Anh.\nDấu hiệu nhận biết: List Level là bậc (cấp) của danh sách.\nCách nghĩ: Increase và Decrease là hai từ trái nghĩa, từ nào là \"giảm\"?\nTự kiểm tra: so với lệnh Increase List Level, lệnh này phải làm việc ngược lại."
+    },
+    {
+     "id": "t3-q6",
+     "q": "Tệp báo cáo dự án tạo bằng PowerPoint trong sách được lưu với tên nào?",
+     "options": [
+      "Truonghocxanh.docx",
+      "Truonghocxanh.xlsx",
+      "Truonghocxanh.pptx",
+      "THXanh.xlsx"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên tệp trình chiếu của dự án.\nDấu hiệu nhận biết: phần mở rộng cho biết loại tệp.\nCách nghĩ: .docx là tệp văn bản, .xlsx là tệp bảng tính. Còn phần mềm PowerPoint?\nTự kiểm tra: chữ đầu của \"PowerPoint\" có trong phần mở rộng."
+    },
+    {
+     "id": "t3-q7",
+     "q": "Tiêu đề trang thường được đặt ở đâu?",
+     "options": [
+      "Trên đầu các trang nội dung",
+      "Dưới cùng các trang nội dung",
+      "Chỉ ở trang cuối cùng",
+      "Ở giữa các hình ảnh minh hoạ"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Vị trí của tiêu đề trang.\nDấu hiệu nhận biết: tiêu đề giúp người xem biết ngay trang nói về điều gì.\nCách nghĩ: khi nhìn một trang, mắt con nhìn vào chỗ nào trước tiên?\nTự kiểm tra: so với đề mục trong sách giáo khoa."
+    },
+    {
+     "id": "t3-q8",
+     "q": "Để mở một bài trình chiếu trống mới, con chọn File, New rồi chọn:",
+     "options": [
+      "Blank Workbook",
+      "Blank Presentation",
+      "Blank Document",
+      "Print Preview"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên mục tạo bài trình chiếu trống.\nDấu hiệu nhận biết: Blank nghĩa là trống.\nCách nghĩ: từ tiếng Anh nào chỉ bài trình bày, trình chiếu? Workbook là sổ tính, còn Document?\nTự kiểm tra: mục con chọn phải đúng với phần mềm trình chiếu."
+    },
+    {
+     "id": "t3-q9",
+     "q": "Phát biểu nào sau đây SAI về phần mềm trình chiếu?",
+     "options": [
+      "Dùng để tạo bài phục vụ hội nghị, dạy học",
+      "Có thể xử lí văn bản, hình ảnh trên trang chiếu",
+      "Có các hiệu ứng làm nội dung sinh động",
+      "Chức năng chính là tính toán tự động"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm câu không đúng (câu hỏi trang 56).\nDấu hiệu nhận biết: chữ SAI viết hoa trong đề.\nCách nghĩ: với mỗi câu, hỏi: PowerPoint có làm việc này là chính không, hay một phần mềm khác?\nTự kiểm tra: ba câu còn lại con đều có thể minh hoạ bằng một bài trình chiếu đã xem."
+    },
+    {
+     "id": "t3-q10",
+     "q": "Nhóm con cần thuyết trình về dự án trước cả trường, có ảnh, video và các ý ngắn gọn. Phần mềm phù hợp nhất là:",
+     "options": [
+      "phần mềm trình chiếu",
+      "phần mềm bảng tính",
+      "phần mềm soạn thảo văn bản",
+      "phần mềm diệt virus"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chọn phần mềm theo mục đích (Hoạt động 1 trang 55).\nDấu hiệu nhận biết: \"thuyết trình trước cả trường\" và có nhiều loại đối tượng.\nCách nghĩ: phần mềm nào được làm ra để chiếu cho nhiều người xem cùng lúc?\nTự kiểm tra: nó phải hiển thị được cả ảnh và video theo từng trang."
+    },
+    {
+     "id": "t3-q11",
+     "q": "Việc nào sau đây KHÔNG phải là việc phù hợp với phần mềm trình chiếu?",
+     "options": [
+      "Giới thiệu sản phẩm ở hội chợ",
+      "Trình bày bài giảng trên lớp",
+      "Tính tổng chi phí của 16 loại cây bằng hàm",
+      "Báo cáo kết quả dự án của nhóm"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm việc nên dùng phần mềm khác.\nDấu hiệu nhận biết: chữ KHÔNG viết hoa trong đề.\nCách nghĩ: việc nào cần ô tính và công thức, việc nào cần chiếu cho người khác xem?\nTự kiểm tra: với việc con chọn, hãy gọi tên phần mềm phù hợp hơn."
+    },
+    {
+     "id": "t3-q12",
+     "q": "Phát biểu nào sau đây KHÔNG đúng?",
+     "options": [
+      "Trang tiêu đề cho biết chủ đề của bài",
+      "Các trang nội dung thường có tiêu đề trang",
+      "Các phần mềm trình chiếu không có mẫu bố trí",
+      "Tiêu đề trang làm nổi bật nội dung của trang"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm câu sai về trang chiếu (câu hỏi trang 57).\nDấu hiệu nhận biết: chữ KHÔNG viết hoa trong đề.\nCách nghĩ: khi tạo trang mới trong PowerPoint, con thấy có sẵn những khung gì?\nTự kiểm tra: ba câu còn lại đều có trong phần 2 của bài."
+    },
+    {
+     "id": "t3-q13",
+     "q": "Trang tiêu đề của bài báo cáo dự án nên ghi nội dung nào?",
+     "options": [
+      "Tên dự án, tên nhóm thực hiện",
+      "Bảng chi phí từng loại cây",
+      "Danh sách các bước trồng cây",
+      "Toàn bộ phần kết luận"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nội dung phù hợp của trang đầu tiên.\nDấu hiệu nhận biết: trang tiêu đề cho biết chủ đề của bài trình bày.\nCách nghĩ: nghĩ tới bìa một quyển sách: trên bìa có những thông tin gì?\nTự kiểm tra: thông tin đó phải ngắn và giúp người xem biết bài nói về điều gì, của ai."
+    },
+    {
+     "id": "t3-q14",
+     "q": "Bạn Nam có trang nội dung không có tiêu đề trang. Người xem dễ gặp khó khăn gì?",
+     "options": [
+      "Không nghe được lời Nam thuyết trình",
+      "Không mở được tệp trình chiếu",
+      "Không nhìn thấy hình ảnh trên trang",
+      "Không biết ngay trang đang nói về điều gì"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hậu quả khi trang thiếu tiêu đề.\nDấu hiệu nhận biết: nhớ lại vai trò của tiêu đề trang.\nCách nghĩ: nếu một bài trong sách bị xoá mất đề mục, con đọc có dễ nắm ý không?\nTự kiểm tra: điều con chọn phải liên quan tới việc hiểu nội dung, không phải lỗi kĩ thuật."
+    },
+    {
+     "id": "t3-q15",
+     "q": "Khi trình bày dự án, vì sao cách chia ý lớn, ý con và dùng gạch đầu dòng dễ hiểu hơn viết liền một đoạn dài?",
+     "options": [
+      "Vì trang chiếu có thể chứa nhiều chữ hơn",
+      "Vì thấy rõ quan hệ giữa ý chính và ý phụ",
+      "Vì phần mềm chỉ cho viết gạch đầu dòng",
+      "Vì người trình bày không cần nói gì thêm"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lợi ích của cách trình bày phân cấp (Hoạt động 3 trang 57).\nDấu hiệu nhận biết: so sánh hai cách trình bày cùng một nội dung.\nCách nghĩ: nhìn mục lục sách, con biết mục nào thuộc chương nào nhờ đâu?\nTự kiểm tra: lí do con chọn phải giải thích được từ \"dễ hiểu\"."
+    },
+    {
+     "id": "t3-q16",
+     "q": "Câu nào sau đây SAI khi nói về cấu trúc phân cấp?",
+     "options": [
+      "Gồm các dấu đầu dòng đều ngang cấp nhau",
+      "Là cấu trúc gồm danh sách nhiều cấp",
+      "Giúp nội dung có bố cục mạch lạc, dễ hiểu",
+      "Được dùng nhiều khi tạo bài trình chiếu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm câu không đúng (câu hỏi trang 57).\nDấu hiệu nhận biết: chữ SAI viết hoa và từ \"phân cấp\" trong đề.\nCách nghĩ: \"phân cấp\" nghĩa là chia thành các bậc cao, thấp. Câu nào nói ngược lại ý đó?\nTự kiểm tra: thử vẽ một danh sách có ý lớn, ý nhỏ rồi đối chiếu từng câu."
+    },
+    {
+     "id": "t3-q17",
+     "q": "Trang \"Nội dung trình bày\" có mục \"1. Ý tưởng\". Hai dòng nào nên là ý con (cấp thấp hơn) của mục này?",
+     "options": [
+      "Kế hoạch; Kết luận",
+      "Dự án Trường học xanh; Kế hoạch",
+      "Vai trò của cây xanh; Đề xuất dự án",
+      "Trang tiêu đề; Trang nội dung"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm các ý thuộc về mục Ý tưởng.\nDấu hiệu nhận biết: ý con phải giải thích, làm rõ cho ý lớn.\nCách nghĩ: phần \"Ý tưởng\" trả lời: vì sao làm và muốn làm gì. Những dòng nào trả lời các câu hỏi đó?\nTự kiểm tra: ý con không thể là một mục lớn khác ngang hàng."
+    },
+    {
+     "id": "t3-q18",
+     "q": "Dòng \"Thực hiện\" đang ngang cấp với dòng \"Kế hoạch\". Muốn \"Thực hiện\" thành ý con của \"Kế hoạch\", con đặt con trỏ ở đầu dòng nào rồi nhấn Tab?",
+     "options": [
+      "Dòng \"Kế hoạch\"",
+      "Dòng \"Thực hiện\"",
+      "Dòng trống phía dưới",
+      "Tiêu đề của trang"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn đúng dòng cần thụt vào.\nDấu hiệu nhận biết: Tab làm dòng đang đặt con trỏ thụt vào một cấp.\nCách nghĩ: dòng nào cần trở thành ý con?\nTự kiểm tra: sau thao tác, \"Kế hoạch\" phải vẫn ở cấp trên."
+    },
+    {
+     "id": "t3-q19",
+     "q": "Lan lỡ nhấn Tab làm dòng \"3. Kết luận\" thành ý con. Lan nên nhấn tổ hợp phím nào để dòng trở lại cấp trên?",
+     "options": [
+      "Ctrl + P",
+      "Ctrl + V",
+      "Shift + Enter",
+      "Shift + Tab"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Phím làm ngược lại tác dụng của Tab.\nDấu hiệu nhận biết: cần giảm bậc phân cấp.\nCách nghĩ: lệnh Decrease List Level có tổ hợp phím tương ứng nào?\nTự kiểm tra: tổ hợp đó phải liên quan tới phím Lan vừa nhấn nhầm."
+    },
+    {
+     "id": "t3-q20",
+     "q": "Con muốn đổi các dấu chấm tròn đầu dòng thành dấu mũi tên. Trong hộp thoại Bullets and Numbering, con chọn trang nào?",
+     "options": [
+      "Numbered",
+      "Color",
+      "Size",
+      "Bulleted"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Trang dùng để thay đổi kí hiệu đầu dòng.\nDấu hiệu nhận biết: cần đổi kí hiệu, không phải đánh số hay đổi màu.\nCách nghĩ: Number nghĩa là số, Color là màu. Từ còn lại nào chỉ các kí hiệu đầu dòng?\nTự kiểm tra: sau khi chọn, đầu dòng phải là hình kí hiệu chứ không phải 1, 2, 3."
+    },
+    {
+     "id": "t3-q21",
+     "q": "Các bước trồng cây cần làm theo đúng trình tự. Nên dùng kiểu đầu dòng nào?",
+     "options": [
+      "Dấu chấm tròn",
+      "Đánh số thứ tự 1, 2, 3...",
+      "Dấu mũi tên",
+      "Không dùng dấu đầu dòng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn kiểu danh sách phù hợp với nội dung.\nDấu hiệu nhận biết: \"đúng trình tự\" nghĩa là có trước, có sau.\nCách nghĩ: kiểu nào giúp người xem biết bước nào làm trước, bước nào làm sau?\nTự kiểm tra: thử viết ba bước trồng cây bằng kiểu con chọn."
+    },
+    {
+     "id": "t3-q22",
+     "q": "Trang chiếu ghi công việc trong ngày: \"Buổi sáng\" có \"Đi học\", \"Chơi cầu lông\"; \"Buổi tối\" có \"Làm bài tập\". Những dòng nào ở cấp 1?",
+     "options": [
+      "Đi học; Làm bài tập",
+      "Buổi sáng; Đi học",
+      "Buổi sáng; Buổi tối",
+      "Chơi cầu lông; Buổi tối"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tìm các ý lớn nhất (Luyện tập 2 trang 60).\nDấu hiệu nhận biết: cấp 1 là ý lớn, chứa các ý khác bên trong.\nCách nghĩ: dòng nào chỉ khoảng thời gian, dòng nào chỉ việc làm trong khoảng thời gian đó?\nTự kiểm tra: hai dòng cùng cấp phải cùng loại với nhau."
+    },
+    {
+     "id": "t3-q23",
+     "q": "Sắp xếp các trang của bài báo cáo dự án cho hợp lí:",
+     "options": [
+      "Tiêu đề -> Ý tưởng -> Kế hoạch -> Kết luận",
+      "Kết luận -> Kế hoạch -> Ý tưởng -> Tiêu đề",
+      "Ý tưởng -> Tiêu đề -> Kết luận -> Kế hoạch",
+      "Kế hoạch -> Kết luận -> Tiêu đề -> Ý tưởng"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Trình tự các trang trong bài trình chiếu.\nDấu hiệu nhận biết: bài có trang mở đầu, trang nội dung và trang tổng kết.\nCách nghĩ: người xem cần biết điều gì đầu tiên? Lập kế hoạch thì trước đó phải có gì?\nTự kiểm tra: đọc lại chuỗi như đang kể một câu chuyện có đầu, có cuối."
+    },
+    {
+     "id": "t3-q24",
+     "q": "Bạn Hùng dán cả bài văn dài 300 chữ vào một trang chiếu. Cách sửa tốt nhất là:",
+     "options": [
+      "Giảm cỡ chữ để vừa một trang",
+      "Rút thành các ý ngắn, chia theo cấp",
+      "Bỏ tiêu đề trang cho đủ chỗ",
+      "Đổi mỗi câu sang một màu khác nhau"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách làm cho nội dung trang dễ theo dõi.\nDấu hiệu nhận biết: quá nhiều chữ trong một trang.\nCách nghĩ: người ngồi cuối lớp có đọc kịp 300 chữ không? Cần giữ lại điều gì?\nTự kiểm tra: sau khi sửa, người xem phải nắm được ý chính trong vài giây."
+    },
+    {
+     "id": "t3-q25",
+     "q": "Phần mềm trình chiếu có sẵn các mẫu bố trí trang để làm gì?",
+     "options": [
+      "Tự viết nội dung thay người dùng",
+      "Ngăn người dùng thêm hình ảnh",
+      "Tính toán số liệu trên trang",
+      "Giúp đặt nội dung nhanh và thuận tiện"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tác dụng của mẫu bố trí nội dung.\nDấu hiệu nhận biết: từ \"mẫu\" nghĩa là có sẵn để dùng.\nCách nghĩ: mẫu cho con sẵn các khung tiêu đề, khung nội dung. Con còn phải tự làm gì?\nTự kiểm tra: mẫu không nghĩ thay con được."
+    },
+    {
+     "id": "t3-q26",
+     "q": "Nhóm con làm bài trình chiếu đề xuất dự án \"Tái chế rác thải\". Trang \"Mục tiêu\" là loại trang nào?",
+     "options": [
+      "Trang nội dung",
+      "Trang tiêu đề của bài",
+      "Trang trống",
+      "Trang chuyển tiếp"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phân loại một trang trong bài trình chiếu (Vận dụng trang 60).\nDấu hiệu nhận biết: trang trình bày một phần của dự án.\nCách nghĩ: trang này cho biết tên cả bài, hay trình bày một ý trong bài?\nTự kiểm tra: \"Mục tiêu\" ở đây chính là tiêu đề trang."
+    },
+    {
+     "id": "t3-q27",
+     "q": "So với bài viết trên giấy, bài trình chiếu có ưu điểm gì khi thuyết trình?",
+     "options": [
+      "Không cần chuẩn bị nội dung trước",
+      "Người xem không cần nghe người nói",
+      "Có ảnh, video, hiệu ứng thu hút người xem",
+      "Luôn chứa được nhiều chữ hơn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điểm mạnh của bài trình chiếu.\nDấu hiệu nhận biết: phần mềm trình chiếu xử lí được nhiều loại đối tượng.\nCách nghĩ: những thứ nào có trên màn hình chiếu mà tờ giấy không có?\nTự kiểm tra: ưu điểm đó phải có ích cho người xem."
+    },
+    {
+     "id": "t3-q28",
+     "q": "Con vừa tạo xong bài trình chiếu và muốn ngày mai chiếu ở lớp. Việc nào bắt buộc phải làm trước khi tắt máy?",
+     "options": [
+      "In bài ra giấy",
+      "Xoá các trang nội dung",
+      "Lưu bài thành tệp",
+      "Đổi tên máy tính"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Việc cần làm để không mất bài.\nDấu hiệu nhận biết: hôm nay làm, ngày mai mới dùng.\nCách nghĩ: tắt máy khi chưa làm việc này thì bài còn không?\nTự kiểm tra: sau việc đó, con phải mở lại được bài vào hôm sau."
+    },
+    {
+     "id": "t3-q29",
+     "q": "Một dòng ở cấp 1. Con đặt con trỏ ở đầu dòng, nhấn Tab hai lần rồi Shift + Tab một lần. Dòng đó ở cấp mấy?",
+     "options": [
+      "Cấp 2",
+      "Cấp 1",
+      "Cấp 3",
+      "Cấp 4"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bậc của dòng sau ba lần nhấn phím.\nDấu hiệu nhận biết: Tab và Shift + Tab có tác dụng ngược nhau.\nCách nghĩ: ghi ra giấy số cấp sau mỗi lần nhấn: lần nào cộng thêm một, lần nào bớt đi một?\nTự kiểm tra: làm ngược lại từ kết quả phải về được cấp ban đầu."
+    },
+    {
+     "id": "t3-q30",
+     "q": "Dự án \"Trang trí thư viện\" có các ý: Cách làm, Sơn lại tường, Xếp lại kệ sách, Tác dụng. Cách phân cấp hợp lí là:",
+     "options": [
+      "\"Cách làm\", \"Tác dụng\" là ý con của \"Sơn lại tường\"",
+      "\"Sơn lại tường\", \"Xếp lại kệ sách\" là ý con của \"Tác dụng\"",
+      "Cả bốn ý ngang cấp, không có ý con nào trong trang",
+      "\"Sơn lại tường\", \"Xếp lại kệ sách\" là ý con của \"Cách làm\""
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tìm quan hệ ý lớn, ý con.\nDấu hiệu nhận biết: có ý chỉ một phần của dự án, có ý chỉ việc cụ thể.\nCách nghĩ: sơn tường, xếp kệ là việc làm hay là kết quả? Việc làm thì thuộc mục nào?\nTự kiểm tra: đọc thử \"mục lớn gồm có: ý con 1, ý con 2\" xem có hợp nghĩa không."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Bài 12. Định dạng đối tượng trên trang chiếu",
+   "theory": {
+    "intro": "Bài này con học cách chọn và chèn ảnh minh hoạ, định dạng văn bản sao cho dễ đọc, dùng mẫu định dạng có sẵn và chỉnh sửa hình ảnh trên trang chiếu.",
+    "sections": [
+     {
+      "heading": "1. Ảnh minh hoạ",
+      "content": "Hình ảnh minh hoạ giúp bài trình chiếu trực quan, ấn tượng và hấp dẫn hơn.\nKhi chọn ảnh cần chú ý:\n- Phù hợp với nội dung, chủ đề của bài.\n- Có tính thẩm mĩ.\n- Kích thước và vị trí đặt trên trang hợp lí.",
+      "examples": [
+       "Trang \"Ý tưởng\" của dự án Trường học xanh nên dùng ảnh các bạn học sinh trồng cây, không dùng ảnh nhân vật hoạt hình không liên quan."
+      ]
+     },
+     {
+      "heading": "2. Định dạng văn bản",
+      "content": "Định dạng văn bản trên trang chiếu tương tự như trong phần mềm soạn thảo văn bản (các công cụ nằm trong thẻ Home).\nGợi ý của sách:\n- Phông chữ: đơn giản như Arial, Tahoma...\n- Cỡ chữ: tiêu đề từ 40 đến 50, văn bản từ 18 trở lên.\n- Kiểu chữ: tiêu đề chữ đậm, nội dung chữ thường.\n- Màu chữ: tương phản với màu nền.\n- Số lượng chữ: không quá nhiều trên một trang.\nNội dung cô đọng, mỗi trang chỉ nên tập trung vào một ý chính. Các trang nên thống nhất về phông chữ, màu sắc.",
+      "examples": [
+       "Nền xanh đậm thì dùng chữ trắng hoặc vàng nhạt; không dùng chữ xanh đậm vì sẽ khó đọc."
+      ]
+     },
+     {
+      "heading": "3. Sao chép dữ liệu và dùng mẫu định dạng",
+      "content": "Sao chép từ tệp văn bản sang tệp trình chiếu: mở Truonghocxanh.docx -> chọn phần dữ liệu -> Ctrl + C -> mở Truonghocxanh.pptx -> đặt con trỏ vào vị trí cần -> Ctrl + V.\nMẫu định dạng có sẵn nằm trong nhóm Themes của thẻ Design.\n- Nháy nút More để xem thêm mẫu.\n- Nhóm Variants: đổi màu sắc, phông chữ của mẫu.\n- Nhấn giữ Ctrl để chọn đồng thời nhiều trang.\n- Không ưng ý: nháy Undo hoặc nhấn Ctrl + Z để trở lại mẫu trước đó.",
+      "examples": [
+       "Dùng một mẫu cho cả bài giúp các trang có màu nền, phông chữ thống nhất mà không phải chỉnh từng trang."
+      ]
+     },
+     {
+      "heading": "4. Chèn và định dạng hình ảnh",
+      "content": "Chèn ảnh: chọn trang và vị trí -> Insert/Pictures -> chọn tệp ảnh -> nháy Insert. Cũng có thể dùng Copy và Paste.\nSau khi chèn, chọn ảnh rồi:\n- Đổi vị trí: kéo thả ảnh đến chỗ mới.\n- Đổi kích thước: kéo các nút ở góc, cạnh của ảnh hoặc nhập số đo.\n- Đổi lớp: Format/Arrange -> Send Backward (đưa xuống lớp dưới) hoặc Bring Forward (đưa lên lớp trên).\n- Thêm đường viền: Format/Picture Styles/Picture Border rồi chọn màu, kiểu đường.",
+      "examples": [
+       "Ảnh che mất chữ: chọn ảnh rồi dùng Send Backward để chữ hiện lên trên, hoặc kéo ảnh sang chỗ khác."
+      ]
+     }
+    ],
+    "memorize": [
+     "Ảnh minh hoạ phải phù hợp nội dung, có tính thẩm mĩ, kích thước và vị trí hợp lí.",
+     "Cỡ chữ: tiêu đề 40 đến 50, văn bản từ 18 trở lên.",
+     "Màu chữ phải tương phản với màu nền.",
+     "Mỗi trang chiếu chỉ nên tập trung vào một ý chính.",
+     "Mẫu định dạng: thẻ Design, nhóm Themes.",
+     "Chèn ảnh: Insert/Pictures.",
+     "Send Backward: đưa xuống lớp dưới; Bring Forward: đưa lên lớp trên."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t4-q1",
+     "q": "Theo gợi ý trong sách, tiêu đề trên trang chiếu nên dùng cỡ chữ nào?",
+     "options": [
+      "Từ 10 đến 14",
+      "Từ 18 đến 22",
+      "Từ 90 đến 100",
+      "Từ 40 đến 50"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Cỡ chữ nên dùng cho tiêu đề.\nDấu hiệu nhận biết: tiêu đề cần lớn hơn hẳn phần nội dung.\nCách nghĩ: nội dung dùng từ 18 trở lên, vậy tiêu đề phải ở khoảng nào để nổi bật mà không chiếm hết trang?\nTự kiểm tra: đối chiếu với phần 2 của bài."
+    },
+    {
+     "id": "t4-q2",
+     "q": "Phần văn bản nội dung trên trang chiếu nên dùng cỡ chữ từ bao nhiêu trở lên?",
+     "options": [
+      "8",
+      "18",
+      "12",
+      "50"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Cỡ chữ nhỏ nhất nên dùng cho nội dung.\nDấu hiệu nhận biết: người ngồi xa vẫn phải đọc được.\nCách nghĩ: cỡ chữ trong vở in thường là 13, 14. Chữ trên màn chiếu nên lớn hơn hay nhỏ hơn?\nTự kiểm tra: cỡ này phải nhỏ hơn cỡ chữ của tiêu đề."
+    },
+    {
+     "id": "t4-q3",
+     "q": "Các mẫu định dạng có sẵn (Themes) nằm trong thẻ nào?",
+     "options": [
+      "Insert",
+      "Home",
+      "Design",
+      "Review"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Thẻ chứa nhóm Themes.\nDấu hiệu nhận biết: mẫu định dạng liên quan tới thiết kế, màu sắc của trang.\nCách nghĩ: từ tiếng Anh nào nghĩa là \"thiết kế\"?\nTự kiểm tra: mở lại phần 3 của bài để đối chiếu."
+    },
+    {
+     "id": "t4-q4",
+     "q": "Để chèn một tệp ảnh vào trang chiếu, con dùng lệnh nào?",
+     "options": [
+      "Insert/Pictures",
+      "Home/Bullets",
+      "Design/Themes",
+      "File/Print"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đường dẫn lệnh chèn ảnh.\nDấu hiệu nhận biết: việc cần làm là chèn, đối tượng là ảnh.\nCách nghĩ: hai từ \"chèn\" và \"ảnh\" trong tiếng Anh là gì?\nTự kiểm tra: thao tác này giống khi chèn ảnh vào văn bản."
+    },
+    {
+     "id": "t4-q5",
+     "q": "Lệnh nào đưa hình ảnh xuống lớp dưới?",
+     "options": [
+      "Bring Forward",
+      "Send Backward",
+      "Picture Border",
+      "Wrap Text"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Lệnh đổi lớp của ảnh.\nDấu hiệu nhận biết: \"xuống lớp dưới\" là lùi về phía sau.\nCách nghĩ: forward là tiến lên phía trước, còn từ trái nghĩa của nó?\nTự kiểm tra: sau khi dùng lệnh, đối tượng khác có thể nằm đè lên ảnh."
+    },
+    {
+     "id": "t4-q6",
+     "q": "Lệnh nào dùng để thêm đường viền cho hình ảnh?",
+     "options": [
+      "Bring Forward",
+      "Send Backward",
+      "Increase List Level",
+      "Picture Border"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Lệnh kẻ viền cho ảnh.\nDấu hiệu nhận biết: ở bảng tính, kẻ đường viền ô cũng dùng một từ tương tự.\nCách nghĩ: từ nào nghĩa là \"đường viền\"?\nTự kiểm tra: lệnh phải nằm trong nhóm Picture Styles."
+    },
+    {
+     "id": "t4-q7",
+     "q": "Muốn chọn đồng thời nhiều trang chiếu để đổi mẫu, con nhấn giữ phím nào khi nháy chuột vào từng trang?",
+     "options": [
+      "Ctrl",
+      "Tab",
+      "Esc",
+      "Enter"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím giữ để chọn nhiều đối tượng rời nhau.\nDấu hiệu nhận biết: \"đồng thời nhiều trang\".\nCách nghĩ: khi chọn nhiều tệp rời nhau trong thư mục, con giữ phím nào?\nTự kiểm tra: phím con chọn khi nhấn một mình không làm thay đổi nội dung trang."
+    },
+    {
+     "id": "t4-q8",
+     "q": "Vừa áp dụng một mẫu định dạng nhưng không ưng ý, con nhấn tổ hợp phím nào để trở lại mẫu trước đó?",
+     "options": [
+      "Ctrl + C",
+      "Ctrl + V",
+      "Ctrl + Z",
+      "Ctrl + P"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Phím tắt của lệnh Undo.\nDấu hiệu nhận biết: cần huỷ thao tác vừa làm.\nCách nghĩ: loại các tổ hợp con biết rõ là sao chép, dán.\nTự kiểm tra: tổ hợp này dùng được cả trong soạn thảo văn bản."
+    },
+    {
+     "id": "t4-q9",
+     "q": "Ảnh minh hoạ có tác dụng gì với bài trình chiếu?",
+     "options": [
+      "Làm tệp có dung lượng nhỏ hơn",
+      "Thay thế hoàn toàn người thuyết trình",
+      "Làm bài trực quan, ấn tượng hơn",
+      "Giúp phần mềm chạy nhanh hơn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lợi ích của hình ảnh trên trang chiếu (Hoạt động 1 trang 61).\nDấu hiệu nhận biết: từ \"minh hoạ\".\nCách nghĩ: khi nghe kể về một loài cây lạ, được xem ảnh thì con hiểu thế nào?\nTự kiểm tra: tác dụng đó phải dành cho người xem."
+    },
+    {
+     "id": "t4-q10",
+     "q": "Phát biểu nào sau đây SAI?",
+     "options": [
+      "Màu sắc, hoạ tiết của ảnh không cần hợp chủ đề",
+      "Hình ảnh minh hoạ cần có tính thẩm mĩ",
+      "Nên chọn ảnh phù hợp với chủ đề của bài",
+      "Ảnh minh hoạ làm bài trình chiếu ấn tượng hơn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm câu không đúng về ảnh minh hoạ (câu hỏi trang 62).\nDấu hiệu nhận biết: chữ SAI viết hoa trong đề.\nCách nghĩ: đối chiếu từng câu với các yêu cầu khi chọn ảnh ở phần 1.\nTự kiểm tra: nghĩ tới bài về trồng cây mà dùng ảnh tên lửa màu đỏ: có ổn không?"
+    },
+    {
+     "id": "t4-q11",
+     "q": "Trang \"Ý tưởng\" của dự án Trường học xanh nên dùng ảnh nào?",
+     "options": [
+      "Cầu thủ đang đá bóng trên sân",
+      "Nhân vật trong trò chơi điện tử",
+      "Dãy nhà cao tầng trong thành phố",
+      "Học sinh đang trồng cây ở sân trường"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Chọn ảnh phù hợp nội dung.\nDấu hiệu nhận biết: chủ đề của dự án nằm ngay trong tên dự án.\nCách nghĩ: người xem nhìn ảnh có đoán được dự án nói về điều gì không?\nTự kiểm tra: ảnh phải gắn với cả \"trường học\" và \"xanh\"."
+    },
+    {
+     "id": "t4-q12",
+     "q": "Trang chiếu có nền xanh đậm. Màu chữ nào dễ đọc nhất?",
+     "options": [
+      "Xanh đậm",
+      "Trắng",
+      "Đen",
+      "Tím than"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn màu chữ tương phản với nền.\nDấu hiệu nhận biết: nền có màu tối.\nCách nghĩ: chữ sáng hay chữ tối sẽ nổi lên trên nền tối?\nTự kiểm tra: tưởng tượng đứng cuối lớp nhìn lên màn chiếu."
+    },
+    {
+     "id": "t4-q13",
+     "q": "Nền trang chiếu màu vàng nhạt. Nên tránh dùng màu chữ nào?",
+     "options": [
+      "Trắng",
+      "Đen",
+      "Xanh đậm",
+      "Nâu đậm"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm màu chữ khó đọc trên nền sáng.\nDấu hiệu nhận biết: từ \"tránh\" trong đề và nền màu sáng.\nCách nghĩ: màu chữ nào gần với màu nền, làm chữ bị chìm?\nTự kiểm tra: các màu còn lại phải tương phản rõ với nền."
+    },
+    {
+     "id": "t4-q14",
+     "q": "Bạn Minh dùng 5 phông chữ và 6 màu chữ trên một trang chiếu. Điều gì dễ xảy ra nhất?",
+     "options": [
+      "Trang đẹp và dễ nhớ hơn",
+      "Tệp trình chiếu không mở được",
+      "Trang rối mắt, khó thấy ý chính",
+      "Người xem đọc nhanh hơn"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Hậu quả khi dùng quá nhiều kiểu chữ, màu chữ (Hoạt động 2 trang 62).\nDấu hiệu nhận biết: nhiều phông, nhiều màu trên CÙNG một trang.\nCách nghĩ: khi cái gì cũng nổi bật, con có biết đâu là điều quan trọng nhất không?\nTự kiểm tra: so với lời khuyên \"thống nhất và phù hợp\" của sách."
+    },
+    {
+     "id": "t4-q15",
+     "q": "Nội dung trên mỗi trang chiếu nên như thế nào?",
+     "options": [
+      "Đầy đủ từng lời người thuyết trình nói",
+      "Cô đọng, tập trung vào một ý chính",
+      "Càng nhiều ý càng tốt",
+      "Chỉ gồm hình ảnh, không có chữ"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Yêu cầu về nội dung một trang chiếu.\nDấu hiệu nhận biết: người xem vừa nhìn vừa nghe.\nCách nghĩ: người xem có đủ thời gian đọc nhiều chữ khi đang nghe không?\nTự kiểm tra: nhớ lại số ý chính mà sách khuyên cho mỗi trang."
+    },
+    {
+     "id": "t4-q16",
+     "q": "Định dạng văn bản trên trang chiếu:",
+     "options": [
+      "chỉ làm được với chữ của tiêu đề",
+      "phải làm bằng phần mềm bảng tính",
+      "không thể đổi phông chữ của mẫu",
+      "tương tự như trong phần mềm soạn thảo"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? So sánh cách định dạng chữ (câu hỏi trang 63).\nDấu hiệu nhận biết: con đã học định dạng chữ ở lớp 6.\nCách nghĩ: các nút đậm, nghiêng, cỡ chữ trong PowerPoint trông giống ở phần mềm nào?\nTự kiểm tra: nhớ các công cụ đó nằm trong thẻ Home."
+    },
+    {
+     "id": "t4-q17",
+     "q": "Kiểu chữ phù hợp cho tiêu đề và nội dung trên trang chiếu là:",
+     "options": [
+      "tiêu đề chữ thường, nội dung chữ đậm",
+      "tiêu đề và nội dung đều gạch chân",
+      "tiêu đề chữ nghiêng, nội dung chữ đậm",
+      "tiêu đề chữ đậm, nội dung chữ thường"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách dùng kiểu chữ để phân biệt tiêu đề.\nDấu hiệu nhận biết: tiêu đề cần nổi bật hơn nội dung.\nCách nghĩ: kiểu chữ nào làm chữ nổi lên nhất? Nếu mọi chữ đều như thế thì còn nổi bật không?\nTự kiểm tra: nhìn lại đề mục và nội dung trong sách giáo khoa."
+    },
+    {
+     "id": "t4-q18",
+     "q": "Phông chữ nào theo sách là phù hợp cho trang chiếu?",
+     "options": [
+      "Phông chữ viết tay nhiều nét uốn",
+      "Phông đơn giản như Arial, Tahoma",
+      "Mỗi dòng một phông khác nhau",
+      "Phông chữ hoạ tiết trang trí"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn phông chữ dễ đọc từ xa.\nDấu hiệu nhận biết: người xem đọc chữ trên màn chiếu ở khoảng cách xa.\nCách nghĩ: phông nào có nét rõ, không rườm rà?\nTự kiểm tra: phông con chọn phải dùng thống nhất cho cả bài."
+    },
+    {
+     "id": "t4-q19",
+     "q": "Muốn chép một đoạn từ Truonghocxanh.docx sang Truonghocxanh.pptx, trình tự phím tắt là:",
+     "options": [
+      "Ctrl + V ở tệp .docx, Ctrl + C ở tệp .pptx",
+      "Ctrl + C ở tệp .pptx, Ctrl + V ở tệp .docx",
+      "Ctrl + C ở tệp .docx, Ctrl + V ở tệp .pptx",
+      "Ctrl + Z ở tệp .docx, Ctrl + V ở tệp .pptx"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thứ tự sao chép rồi dán giữa hai tệp.\nDấu hiệu nhận biết: tệp nguồn là văn bản, tệp đích là trình chiếu.\nCách nghĩ: sao chép phải làm ở tệp nào? Dán ở tệp nào? Mỗi việc ứng với phím nào?\nTự kiểm tra: sau thao tác, đoạn văn phải xuất hiện trên trang chiếu."
+    },
+    {
+     "id": "t4-q20",
+     "q": "Ảnh vừa chèn che mất dòng chữ. Cách xử lí nào KHÔNG hợp lí?",
+     "options": [
+      "Xoá dòng chữ bị che",
+      "Đưa ảnh xuống lớp dưới",
+      "Kéo ảnh sang chỗ trống",
+      "Thu nhỏ kích thước ảnh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm cách làm không nên dùng.\nDấu hiệu nhận biết: chữ KHÔNG viết hoa; dòng chữ là nội dung cần có.\nCách nghĩ: cách nào làm mất nội dung của trang?\nTự kiểm tra: ba cách kia đều phải giữ được cả ảnh và chữ."
+    },
+    {
+     "id": "t4-q21",
+     "q": "Con muốn ảnh lá cây làm nền, dòng chữ nằm đè lên trên ảnh. Con chọn ảnh rồi dùng:",
+     "options": [
+      "Bring Forward",
+      "Send Backward",
+      "Picture Border",
+      "Increase List Level"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thứ tự lớp giữa ảnh và chữ.\nDấu hiệu nhận biết: chữ ở trên, vậy ảnh phải ở lớp nào?\nCách nghĩ: xác định hướng di chuyển của ảnh trước, rồi tìm tên lệnh phù hợp.\nTự kiểm tra: nếu dùng nhầm lệnh, ảnh sẽ che chữ."
+    },
+    {
+     "id": "t4-q22",
+     "q": "Muốn đổi vị trí của ảnh trên trang chiếu, con làm thế nào?",
+     "options": [
+      "Chọn ảnh rồi kéo nút ở góc ảnh",
+      "Chọn ảnh rồi chọn Picture Border",
+      "Xoá ảnh rồi chọn lại mẫu Themes",
+      "Chọn ảnh rồi kéo thả đến chỗ mới"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Thao tác di chuyển ảnh.\nDấu hiệu nhận biết: \"đổi vị trí\", không phải đổi kích thước.\nCách nghĩ: thao tác chuột nào dời một vật từ chỗ này sang chỗ khác?\nTự kiểm tra: sau thao tác, kích thước ảnh phải giữ nguyên."
+    },
+    {
+     "id": "t4-q23",
+     "q": "Khi phóng to ảnh mà không muốn ảnh bị méo, con nên kéo nút ở đâu?",
+     "options": [
+      "Ở góc của ảnh",
+      "Ở cạnh trên của ảnh",
+      "Ở cạnh bên phải của ảnh",
+      "Ở nút xoay của ảnh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cách giữ đúng tỉ lệ ảnh.\nDấu hiệu nhận biết: ảnh méo khi chỉ một chiều thay đổi.\nCách nghĩ: nút nào cho phép chiều rộng và chiều cao thay đổi cùng lúc?\nTự kiểm tra: kéo cạnh thì chỉ chiều nào thay đổi?"
+    },
+    {
+     "id": "t4-q24",
+     "q": "Dùng một mẫu định dạng (Themes) cho cả bài trình chiếu có lợi gì?",
+     "options": [
+      "Các trang tự có thêm nội dung mới",
+      "Mỗi trang có một phông chữ khác nhau",
+      "Các trang thống nhất về màu nền, phông chữ",
+      "Bài trình chiếu không cần tiêu đề nữa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Lợi ích của mẫu định dạng.\nDấu hiệu nhận biết: một mẫu áp dụng cho TẤT CẢ các trang.\nCách nghĩ: khi các trang cùng mẫu, người xem thấy chúng giống nhau ở điểm gì?\nTự kiểm tra: mẫu không thay con viết nội dung."
+    },
+    {
+     "id": "t4-q25",
+     "q": "Trang \"Kết quả dự kiến\" của dự án cần số liệu đã tính trong bảng tính. Cách làm hợp lí là:",
+     "options": [
+      "Chiếu tệp bảng tính thay cho cả bài",
+      "Gõ lại từng số theo trí nhớ",
+      "Sao chép bảng từ tệp bảng tính rồi dán vào",
+      "Bỏ số liệu vì trang chiếu không có bảng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đưa kết quả tính vào bài trình chiếu (Luyện tập 2 trang 67).\nDấu hiệu nhận biết: số liệu đã có sẵn ở tệp khác.\nCách nghĩ: thao tác nào vừa nhanh vừa không sợ gõ nhầm số?\nTự kiểm tra: số liệu trên trang chiếu phải khớp với bảng tính."
+    },
+    {
+     "id": "t4-q26",
+     "q": "Để thay đổi màu sắc, phông chữ của một mẫu định dạng đang dùng, con vào nhóm nào của thẻ Design?",
+     "options": [
+      "Variants",
+      "Clipboard",
+      "Bullets",
+      "Arrange"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhóm chứa các biến thể của mẫu.\nDấu hiệu nhận biết: cần vẫn là mẫu đó nhưng màu, phông khác đi.\nCách nghĩ: từ tiếng Anh nào nghĩa là \"các biến thể, các kiểu khác nhau của cùng một thứ\"?\nTự kiểm tra: nhóm này nằm ngay cạnh nhóm Themes."
+    },
+    {
+     "id": "t4-q27",
+     "q": "Bạn Hoa chèn một ảnh rất nhỏ ở góc trang, cả lớp không nhìn rõ. Hoa vi phạm yêu cầu nào khi dùng ảnh?",
+     "options": [
+      "Phù hợp với nội dung bài",
+      "Có tính thẩm mĩ",
+      "Có đường viền đẹp",
+      "Kích thước và vị trí hợp lí"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Nhận ra yêu cầu bị vi phạm.\nDấu hiệu nhận biết: ảnh \"rất nhỏ\" và nằm \"ở góc trang\".\nCách nghĩ: lỗi nằm ở nội dung ảnh, vẻ đẹp của ảnh hay ở cách đặt ảnh lên trang?\nTự kiểm tra: sửa đúng lỗi đó thì cả lớp phải nhìn rõ ảnh."
+    },
+    {
+     "id": "t4-q28",
+     "q": "Để nhấn mạnh con số \"623 cây\" trên trang chiếu, cách nào hợp lí nhất?",
+     "options": [
+      "Tô đậm toàn bộ chữ trên trang",
+      "Dùng chữ đậm, màu nổi cho riêng số đó",
+      "Dùng cỡ chữ 10 cho số đó",
+      "Đổi số đó sang màu giống màu nền"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách làm nổi bật một thông tin.\nDấu hiệu nhận biết: chỉ một con số cần được chú ý.\nCách nghĩ: một thứ nổi bật khi nó khác hay giống mọi thứ xung quanh?\nTự kiểm tra: nhìn lướt trang trong hai giây, con thấy số đó trước tiên không?"
+    },
+    {
+     "id": "t4-q29",
+     "q": "Trang chiếu nào dưới đây dễ theo dõi nhất?",
+     "options": [
+      "Tiêu đề rõ, 4 ý ngắn, một ảnh liên quan",
+      "Không có tiêu đề, một đoạn văn 20 dòng",
+      "Tiêu đề cỡ 14, 12 ý, không có ảnh",
+      "Tiêu đề rõ, 9 ảnh nhỏ chồng lên nhau"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đánh giá tổng hợp một trang chiếu.\nDấu hiệu nhận biết: xét cả tiêu đề, số chữ và hình ảnh.\nCách nghĩ: với từng trang, hỏi: người xem cuối lớp có nắm ý chính nhanh không?\nTự kiểm tra: trang con chọn phải đạt mọi lời khuyên trong bài, không chỉ một lời."
+    },
+    {
+     "id": "t4-q30",
+     "q": "Sau khi dán đoạn văn từ tệp .docx, chữ trên trang chiếu dài và nhỏ. Việc nên làm tiếp theo là:",
+     "options": [
+      "Giữ nguyên vì đã đủ nội dung",
+      "Giảm cỡ chữ để dán thêm đoạn khác",
+      "Rút gọn ý, tăng cỡ chữ cho dễ đọc",
+      "Đổi nền cùng màu với chữ"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Chỉnh sửa văn bản sau khi sao chép.\nDấu hiệu nhận biết: chữ \"dài\" và \"nhỏ\".\nCách nghĩ: hai nhược điểm cần hai cách sửa, mỗi cách là gì?\nTự kiểm tra: sau khi sửa, cỡ chữ phải từ mức sách gợi ý trở lên."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Bài 13. Thực hành tổng hợp: Hoàn thiện bài trình chiếu",
+   "theory": {
+    "intro": "Bài này con học hiệu ứng động: cách tạo hiệu ứng cho đối tượng và cho trang chiếu, cách dùng hiệu ứng hợp lí, rồi xem lại toàn bộ để hoàn thiện bài trình chiếu.",
+    "sections": [
+     {
+      "heading": "1. Hiệu ứng động là gì?",
+      "content": "Hiệu ứng động là cách thức và thời điểm xuất hiện của các trang chiếu và các đối tượng trên trang khi trình chiếu.\nCó hai loại:\n- Hiệu ứng cho ĐỐI TƯỢNG trên trang chiếu (văn bản, hình ảnh...).\n- Hiệu ứng cho TRANG CHIẾU, gọi là hiệu ứng chuyển trang chiếu.\nHiệu ứng giúp bài sinh động, hấp dẫn, thu hút sự chú ý và truyền đạt thông tin tốt hơn. Nhưng chỉ nên dùng có chọn lọc.",
+      "examples": [
+       "Dòng chữ bay vào từ bên trái: hiệu ứng cho đối tượng.",
+       "Trang sau đẩy trang trước ra ngoài: hiệu ứng chuyển trang chiếu."
+      ]
+     },
+     {
+      "heading": "2. Tạo hiệu ứng cho đối tượng (Hình 13.1)",
+      "content": "Bước 1: chọn đối tượng.\nBước 2: chọn thẻ Animations.\nBước 3: chọn hiệu ứng (nháy nút More để xem thêm).\nBước 4: chọn cách đối tượng xuất hiện, thời lượng...\nBước 5: thay đổi thứ tự xuất hiện của các đối tượng (nếu cần).\nBước 6: xem trước.",
+      "examples": [
+       "Muốn tên dự án hiện trước, tên nhóm hiện sau: tạo hiệu ứng cho cả hai rồi chỉnh thứ tự xuất hiện."
+      ]
+     },
+     {
+      "heading": "3. Tạo hiệu ứng chuyển trang (Hình 13.2)",
+      "content": "Bước 1: chọn trang chiếu.\nBước 2: chọn thẻ Transitions.\nBước 3: chọn hiệu ứng.\nBước 4: chọn âm thanh, thời lượng thực hiện hiệu ứng.\nBước 5: xem trước.",
+      "examples": [
+       "Nút Apply To All áp dụng hiệu ứng chuyển trang cho tất cả các trang, giúp bài thống nhất."
+      ]
+     },
+     {
+      "heading": "4. Sử dụng hiệu ứng hợp lí",
+      "content": "Trình bày càng đơn giản, rõ ràng thì càng thuyết phục.\nDùng hiệu ứng chuyển trang thống nhất cho tất cả các trang.\nChọn lọc hiệu ứng cho các đối tượng.\nChỉ dùng âm thanh khi thật cần thiết.\nDùng quá nhiều hiệu ứng sẽ gây rối mắt, làm người xem mất tập trung.",
+      "examples": [
+       "Một trang có 10 dòng, mỗi dòng xoay tròn kèm tiếng nổ: người xem chú ý tới hiệu ứng, quên mất nội dung."
+      ]
+     },
+     {
+      "heading": "5. Hoàn thiện bài trình chiếu",
+      "content": "Xem lại bố cục, nội dung của bài báo cáo.\nBố trí lại các đối tượng trên trang: khung văn bản, hình ảnh, bảng biểu. Định dạng lại hình ảnh, căn lề văn bản nếu cần.\nCó thể sáng tạo thêm trong cách trình bày.\nTrình chiếu thử từ đầu đến cuối rồi lưu lại kết quả.",
+      "examples": [
+       "Vận dụng: bổ sung hiệu ứng động cho tệp Baitaptinhoc7.pptx đã làm ở bài 11 và bài 12."
+      ]
+     }
+    ],
+    "memorize": [
+     "Hiệu ứng động là cách thức và thời điểm xuất hiện của trang chiếu và các đối tượng trên trang khi trình chiếu.",
+     "Có hai loại: hiệu ứng cho đối tượng và hiệu ứng chuyển trang chiếu.",
+     "Animations: hiệu ứng cho đối tượng; Transitions: hiệu ứng chuyển trang.",
+     "Nên dùng hiệu ứng có chọn lọc, chuyển trang thống nhất.",
+     "Chỉ dùng âm thanh khi thật cần thiết.",
+     "Trình bày càng đơn giản, rõ ràng càng thuyết phục."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t5-q1",
+     "q": "Hiệu ứng động trong bài trình chiếu là gì?",
+     "options": [
+      "Cách thức, thời điểm xuất hiện của trang và đối tượng",
+      "Cách sắp xếp dữ liệu trong bảng trên trang chiếu",
+      "Cách lưu trang chiếu và đối tượng thành tệp",
+      "Cách chọn phông chữ, cỡ chữ cho văn bản trên trang"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Định nghĩa hiệu ứng động.\nDấu hiệu nhận biết: \"động\" là có chuyển động, có thay đổi khi chiếu.\nCách nghĩ: khi bài đang chiếu, hiệu ứng làm chữ và hình hiện ra như thế nào, vào lúc nào?\nTự kiểm tra: câu con chọn phải nói về lúc trình chiếu."
+    },
+    {
+     "id": "t5-q2",
+     "q": "Để tạo hiệu ứng cho đối tượng trên trang chiếu, con chọn thẻ nào?",
+     "options": [
+      "Transitions",
+      "Animations",
+      "Design",
+      "Insert"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Thẻ tạo hiệu ứng cho chữ, hình.\nDấu hiệu nhận biết: đối tượng chuyển động giống như phim hoạt hình.\nCách nghĩ: \"phim hoạt hình\" tiếng Anh có từ nào gần giống tên thẻ?\nTự kiểm tra: phân biệt với thẻ dành cho việc chuyển từ trang này sang trang kia."
+    },
+    {
+     "id": "t5-q3",
+     "q": "Để tạo hiệu ứng chuyển trang chiếu, con chọn thẻ nào?",
+     "options": [
+      "Animations",
+      "Review",
+      "Home",
+      "Transitions"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Thẻ tạo hiệu ứng khi đổi trang.\nDấu hiệu nhận biết: \"chuyển\" từ trang này sang trang khác.\nCách nghĩ: từ tiếng Anh nào nghĩa là \"sự chuyển tiếp\"?\nTự kiểm tra: phân biệt với thẻ dành cho từng chữ, từng hình."
+    },
+    {
+     "id": "t5-q4",
+     "q": "Hiệu ứng động trong bài trình chiếu có mấy loại?",
+     "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Số loại hiệu ứng động theo sách.\nDấu hiệu nhận biết: hiệu ứng có thể áp dụng cho những gì?\nCách nghĩ: kể ra: có thể tạo hiệu ứng cho thứ nằm trên trang và cho cái gì nữa?\nTự kiểm tra: mỗi loại ứng với một thẻ trên thanh công cụ."
+    },
+    {
+     "id": "t5-q5",
+     "q": "Hiệu ứng cho các trang chiếu được gọi là:",
+     "options": [
+      "hiệu ứng cho đối tượng",
+      "hiệu ứng phân cấp",
+      "hiệu ứng chuyển trang chiếu",
+      "hiệu ứng tiêu đề trang"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tên gọi loại hiệu ứng áp dụng cho cả trang.\nDấu hiệu nhận biết: từ \"các trang chiếu\" trong đề.\nCách nghĩ: hiệu ứng này xuất hiện vào lúc nào khi trình chiếu?\nTự kiểm tra: tên gọi phải nói về cả trang, không về một chữ hay một hình."
+    },
+    {
+     "id": "t5-q6",
+     "q": "Trong thẻ Transitions, nút Apply To All dùng để:",
+     "options": [
+      "xoá hiệu ứng của tất cả các trang",
+      "chọn tất cả đối tượng trên trang",
+      "áp dụng hiệu ứng cho tất cả các trang",
+      "lưu tất cả các trang thành ảnh"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tác dụng của nút Apply To All.\nDấu hiệu nhận biết: all nghĩa là tất cả.\nCách nghĩ: apply nghĩa là \"áp dụng\". Ghép hai từ lại thì nút làm việc gì?\nTự kiểm tra: đang ở thẻ nào thì nút có tác dụng với loại hiệu ứng đó."
+    },
+    {
+     "id": "t5-q7",
+     "q": "Bước đầu tiên khi tạo hiệu ứng cho một hình ảnh là:",
+     "options": [
+      "Chọn hình ảnh đó",
+      "Chọn thời lượng hiệu ứng",
+      "Nháy Preview để xem trước",
+      "Chọn thẻ Transitions"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bước 1 trong Hình 13.1.\nDấu hiệu nhận biết: phần mềm cần biết hiệu ứng áp dụng cho cái gì.\nCách nghĩ: nếu chưa cho phần mềm biết cần tác động vào đâu thì chọn hiệu ứng được không?\nTự kiểm tra: các bước còn lại đều làm sau bước này."
+    },
+    {
+     "id": "t5-q8",
+     "q": "Nút More trong nhóm hiệu ứng dùng để:",
+     "options": [
+      "tăng số trang chiếu",
+      "phóng to trang chiếu",
+      "tăng âm lượng hiệu ứng",
+      "xem thêm các hiệu ứng khác"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Tác dụng của nút More.\nDấu hiệu nhận biết: more nghĩa là \"nhiều hơn, thêm\".\nCách nghĩ: danh sách hiệu ứng trên thanh công cụ có hiện hết được không?\nTự kiểm tra: nút More ở nhóm Themes của bài 12 cũng có tác dụng tương tự."
+    },
+    {
+     "id": "t5-q9",
+     "q": "Dòng chữ \"DỰ ÁN TRƯỜNG HỌC XANH\" bay vào từ phía dưới khi con nháy chuột. Đây là:",
+     "options": [
+      "hiệu ứng chuyển trang chiếu",
+      "hiệu ứng cho đối tượng",
+      "định dạng văn bản",
+      "cấu trúc phân cấp"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Phân loại một hiệu ứng cụ thể.\nDấu hiệu nhận biết: thứ chuyển động là một dòng chữ.\nCách nghĩ: dòng chữ là một phần nằm trên trang hay là cả trang?\nTự kiểm tra: nếu cả trang cùng chuyển động thì mới là loại kia."
+    },
+    {
+     "id": "t5-q10",
+     "q": "Khi sang trang mới, trang cũ mờ dần rồi trang mới hiện ra. Đây là:",
+     "options": [
+      "hiệu ứng chuyển trang chiếu",
+      "hiệu ứng cho đối tượng",
+      "mẫu định dạng Themes",
+      "lệnh đổi lớp hình ảnh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Phân loại một hiệu ứng cụ thể.\nDấu hiệu nhận biết: cả trang cũ và trang mới đều thay đổi.\nCách nghĩ: hiệu ứng xảy ra với từng chữ hay với toàn bộ trang?\nTự kiểm tra: hỏi: nếu trang không có chữ nào, hiệu ứng này còn không?"
+    },
+    {
+     "id": "t5-q11",
+     "q": "Con muốn bức ảnh cây xanh hiện ra sau khi tiêu đề đã hiện. Con cần làm gì trong thẻ Animations?",
+     "options": [
+      "Chọn âm thanh cho trang chiếu",
+      "Nháy nút Apply To All",
+      "Chỉnh thứ tự xuất hiện của đối tượng",
+      "Đổi lớp cho bức ảnh"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Cách sắp xếp đối tượng nào hiện trước, hiện sau.\nDấu hiệu nhận biết: từ \"sau khi\".\nCách nghĩ: cái cần thay đổi là màu sắc, tiếng động hay trình tự?\nTự kiểm tra: xem trước: tiêu đề phải hiện ra trước ảnh."
+    },
+    {
+     "id": "t5-q12",
+     "q": "Một hiệu ứng chuyển trang kéo dài 10 giây khiến người xem phải chờ lâu. Con nên chỉnh thông số nào?",
+     "options": [
+      "Âm thanh hiệu ứng",
+      "Thời lượng hiệu ứng",
+      "Kích thước trang chiếu",
+      "Số lượng trang chiếu"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thông số quyết định hiệu ứng nhanh hay chậm.\nDấu hiệu nhận biết: \"kéo dài 10 giây\", \"chờ lâu\".\nCách nghĩ: điều làm con không hài lòng liên quan tới cái gì: tiếng, kích thước hay thời gian?\nTự kiểm tra: sau khi chỉnh, hiệu ứng phải diễn ra nhanh hơn."
+    },
+    {
+     "id": "t5-q13",
+     "q": "Vì sao không nên dùng quá nhiều hiệu ứng trên một trang?",
+     "options": [
+      "Vì phần mềm chỉ cho dùng một hiệu ứng",
+      "Vì hiệu ứng làm chữ bị xoá mất",
+      "Vì trang có hiệu ứng thì không lưu được",
+      "Vì làm người xem mất tập trung vào nội dung"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Tác hại của việc lạm dụng hiệu ứng (Hoạt động 1 trang 68).\nDấu hiệu nhận biết: từ \"quá nhiều\".\nCách nghĩ: khi mọi thứ xoay, nhảy liên tục, mắt con nhìn vào đâu?\nTự kiểm tra: lí do phải liên quan tới người xem."
+    },
+    {
+     "id": "t5-q14",
+     "q": "Cách dùng hiệu ứng chuyển trang nào được sách khuyên?",
+     "options": [
+      "Mỗi trang một kiểu thật khác nhau",
+      "Kiểu nào cũng kèm âm thanh lớn",
+      "Chỉ dùng cho những trang không có chữ",
+      "Một kiểu thống nhất cho tất cả các trang"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Lời khuyên về hiệu ứng chuyển trang.\nDấu hiệu nhận biết: bài trình chiếu cần đơn giản, rõ ràng.\nCách nghĩ: nếu mỗi lần sang trang lại một kiểu khác, người xem sẽ chú ý tới điều gì?\nTự kiểm tra: cách con chọn phải hợp với tinh thần \"thống nhất\" ở bài 12."
+    },
+    {
+     "id": "t5-q15",
+     "q": "Khi nào nên dùng âm thanh trong bài trình chiếu?",
+     "options": [
+      "Ở mọi lần chuyển trang chiếu",
+      "Khi thật cần thiết cho nội dung",
+      "Khi trang chiếu có nhiều chữ",
+      "Khi người xem đang đọc"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Lời khuyên về dùng âm thanh.\nDấu hiệu nhận biết: nghĩ tới ảnh hưởng của tiếng động khi có người đang nói.\nCách nghĩ: tiếng động lặp lại liên tục giúp hay làm phiền người nghe?\nTự kiểm tra: trường hợp con chọn phải giúp bài trình bày tốt hơn."
+    },
+    {
+     "id": "t5-q16",
+     "q": "Câu nào nói đúng về mối quan hệ giữa hiệu ứng và nội dung?",
+     "options": [
+      "Hiệu ứng quan trọng hơn nội dung",
+      "Có hiệu ứng thì không cần nội dung",
+      "Hiệu ứng hỗ trợ để làm nổi bật nội dung",
+      "Nội dung càng ít thì càng cần nhiều hiệu ứng"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Vai trò của hiệu ứng trong bài trình chiếu.\nDấu hiệu nhận biết: hiệu ứng giúp truyền đạt thông tin tốt hơn.\nCách nghĩ: người xem đến để biết thông tin hay để xem chữ chuyển động?\nTự kiểm tra: câu con chọn phải hợp với lời khuyên \"chọn lọc\"."
+    },
+    {
+     "id": "t5-q17",
+     "q": "Ghép đúng: \"Sử dụng hiệu ứng động trong bài trình chiếu ...\"",
+     "options": [
+      "giúp việc trình chiếu sinh động, hấp dẫn hơn",
+      "giúp tính toán trên trang chiếu nhanh hơn",
+      "được gọi là trang tiêu đề của bài",
+      "được gọi là cấu trúc phân cấp của bài"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Ghép nửa câu cho đúng nghĩa (câu hỏi trang 69).\nDấu hiệu nhận biết: vế đầu nói về việc SỬ DỤNG hiệu ứng.\nCách nghĩ: sử dụng hiệu ứng thì mang lại lợi ích gì cho người xem?\nTự kiểm tra: đọc liền cả câu sau khi ghép xem có đúng không."
+    },
+    {
+     "id": "t5-q18",
+     "q": "Bạn Tú đặt cho 8 dòng chữ, mỗi dòng một hiệu ứng khác nhau và kèm tiếng vỗ tay. Góp ý nào phù hợp nhất?",
+     "options": [
+      "Nên thêm tiếng nhạc cho mỗi dòng",
+      "Nên dùng một hiệu ứng nhẹ, bỏ âm thanh",
+      "Nên đổi tiếng vỗ tay thành tiếng nổ",
+      "Nên tăng thời lượng mỗi hiệu ứng lên 10 giây"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cách sửa bài dùng hiệu ứng chưa hợp lí.\nDấu hiệu nhận biết: 8 dòng, 8 kiểu hiệu ứng và tiếng động lặp lại.\nCách nghĩ: nhớ ba lời khuyên: đơn giản, chọn lọc, hạn chế âm thanh.\nTự kiểm tra: sau khi sửa, người xem phải chú ý tới chữ, không phải tới hiệu ứng."
+    },
+    {
+     "id": "t5-q19",
+     "q": "Trang có 4 ý, con muốn nói đến ý nào thì ý đó mới hiện. Cách làm hợp lí là:",
+     "options": [
+      "Đặt hiệu ứng chuyển trang cho cả bốn ý",
+      "Dùng chữ cùng màu nền cho bốn ý",
+      "Tạo âm thanh riêng cho từng ý",
+      "Đặt hiệu ứng xuất hiện khi nháy chuột cho từng ý"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Dùng hiệu ứng để điều khiển thời điểm xuất hiện.\nDấu hiệu nhận biết: \"nói đến ý nào thì ý đó mới hiện\".\nCách nghĩ: loại hiệu ứng nào dùng cho từng dòng chữ? Ai quyết định lúc nào hiện?\nTự kiểm tra: thử tưởng tượng con đang thuyết trình và bấm chuột."
+    },
+    {
+     "id": "t5-q20",
+     "q": "Vì sao nên xem trước hiệu ứng sau khi tạo?",
+     "options": [
+      "Để kiểm tra hiệu ứng đã đúng ý chưa",
+      "Để phần mềm lưu tệp tự động",
+      "Để hiệu ứng chạy nhanh hơn",
+      "Để tạo thêm trang chiếu mới"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Lợi ích của bước cuối trong Hình 13.1, 13.2.\nDấu hiệu nhận biết: giống việc xem trước bản in ở bài 10.\nCách nghĩ: nếu ảnh hiện sai thứ tự, con muốn phát hiện lúc chuẩn bị hay lúc đang thuyết trình?\nTự kiểm tra: xem trước chỉ là nhìn lại, không thay đổi tệp."
+    },
+    {
+     "id": "t5-q21",
+     "q": "Sắp xếp các bước tạo hiệu ứng chuyển trang theo Hình 13.2:",
+     "options": [
+      "Transitions -> xem trước -> chọn trang -> chọn hiệu ứng",
+      "Chọn hiệu ứng -> chọn trang -> xem trước -> Transitions",
+      "Chọn trang -> Transitions -> chọn hiệu ứng -> xem trước",
+      "Xem trước -> chọn hiệu ứng -> Transitions -> chọn trang"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Thứ tự thao tác tạo hiệu ứng cho trang.\nDấu hiệu nhận biết: các hiệu ứng nằm trong một thẻ, và phải biết áp dụng cho trang nào.\nCách nghĩ: có thể chọn hiệu ứng khi chưa mở thẻ không? Kiểm tra kết quả nên ở vị trí nào?\nTự kiểm tra: mỗi bước phải dùng được kết quả của bước trước."
+    },
+    {
+     "id": "t5-q22",
+     "q": "Con mở thẻ Animations nhưng các hiệu ứng đều mờ, không nháy được. Nguyên nhân thường gặp là:",
+     "options": [
+      "chưa lưu bài trình chiếu",
+      "trang chiếu có quá ít chữ",
+      "chưa chọn đối tượng trên trang",
+      "chưa chọn âm thanh"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Vì sao chưa dùng được hiệu ứng.\nDấu hiệu nhận biết: nhớ bước 1 trong Hình 13.1.\nCách nghĩ: phần mềm đã biết con muốn tạo hiệu ứng cho cái gì chưa?\nTự kiểm tra: nháy vào một khung chữ rồi nhìn lại thẻ Animations."
+    },
+    {
+     "id": "t5-q23",
+     "q": "Việc nào KHÔNG thuộc bước hoàn thiện bài trình chiếu?",
+     "options": [
+      "Xoá hết ảnh để bài ngắn hơn",
+      "Xem lại bố cục, nội dung của bài",
+      "Bố trí lại các đối tượng trên trang",
+      "Căn lề lại văn bản nếu cần"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm việc không nên làm khi hoàn thiện.\nDấu hiệu nhận biết: chữ KHÔNG viết hoa trong đề.\nCách nghĩ: hoàn thiện là làm cho bài tốt hơn. Việc nào có thể làm bài kém đi?\nTự kiểm tra: ba việc còn lại có trong phần 5 của bài."
+    },
+    {
+     "id": "t5-q24",
+     "q": "Trước ngày báo cáo, nhóm con nên làm gì để yên tâm nhất?",
+     "options": [
+      "Đổi toàn bộ hiệu ứng vào phút cuối",
+      "Thêm thật nhiều chữ vào các trang",
+      "Chỉ kiểm tra trang tiêu đề",
+      "Trình chiếu thử từ đầu đến cuối"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách kiểm tra cả bài trước khi báo cáo.\nDấu hiệu nhận biết: cần kiểm tra cả nội dung, thứ tự và hiệu ứng.\nCách nghĩ: đội văn nghệ làm gì trước buổi diễn chính thức?\nTự kiểm tra: cách con chọn phải giúp phát hiện lỗi ở mọi trang."
+    },
+    {
+     "id": "t5-q25",
+     "q": "Con sao chép một trang chiếu đã có hiệu ứng rồi thay chữ. Muốn kiểm tra hiệu ứng của trang mới, con dùng:",
+     "options": [
+      "lệnh Merge & Center",
+      "nút xem trước (Preview)",
+      "lệnh File/Print",
+      "nút Bullets"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Công cụ xem lại hiệu ứng.\nDấu hiệu nhận biết: cần nhìn thấy chuyển động của hiệu ứng.\nCách nghĩ: bước cuối cùng trong cả hai hình 13.1 và 13.2 là gì?\nTự kiểm tra: công cụ con chọn phải có trong thẻ Animations hoặc Transitions."
+    },
+    {
+     "id": "t5-q26",
+     "q": "Trường hợp nào dùng hiệu ứng hợp lí nhất?",
+     "options": [
+      "Biểu đồ kết quả hiện ra khi con bắt đầu nói về nó",
+      "Tiêu đề nhấp nháy suốt thời gian thuyết trình",
+      "Mỗi chữ cái bay vào từ một hướng khác nhau",
+      "Các ảnh xoay tròn liên tục quanh đoạn văn"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đánh giá cách dùng hiệu ứng.\nDấu hiệu nhận biết: hiệu ứng tốt giúp người xem chú ý đúng lúc, đúng chỗ.\nCách nghĩ: với từng trường hợp, hỏi: hiệu ứng giúp hiểu nội dung hay làm khó đọc?\nTự kiểm tra: trường hợp con chọn phải dừng chuyển động khi người xem cần đọc."
+    },
+    {
+     "id": "t5-q27",
+     "q": "Bài có 6 trang. Con chọn trang 1, chọn một hiệu ứng chuyển trang mà không dùng Apply To All. Hiệu ứng có ở trang nào?",
+     "options": [
+      "Cả 6 trang",
+      "Từ trang 2 đến trang 6",
+      "Chỉ trang 1",
+      "Không trang nào"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phạm vi áp dụng của hiệu ứng vừa chọn.\nDấu hiệu nhận biết: đề nói KHÔNG dùng nút áp dụng cho tất cả.\nCách nghĩ: hiệu ứng áp dụng cho trang nào đang được chọn?\nTự kiểm tra: nếu muốn cả bài thống nhất thì con cần làm thêm gì?"
+    },
+    {
+     "id": "t5-q28",
+     "q": "Báo cáo dự án trước hội đồng trường. Bài nào dễ thuyết phục nhất?",
+     "options": [
+      "Nhiều hiệu ứng, mỗi trang một màu nền",
+      "Nội dung rõ, ảnh hợp chủ đề, ít hiệu ứng",
+      "Nhiều chữ, không ảnh, không tiêu đề",
+      "Nhiều ảnh đẹp nhưng không liên quan dự án"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đánh giá tổng hợp từ bài 11 đến bài 13.\nDấu hiệu nhận biết: \"dễ thuyết phục\".\nCách nghĩ: sách khuyên trình bày thế nào thì càng thuyết phục? Xét từng bài theo lời khuyên đó.\nTự kiểm tra: bài con chọn phải tốt cả về nội dung lẫn hình thức."
+    },
+    {
+     "id": "t5-q29",
+     "q": "Bạn Vy làm xong hiệu ứng cho tệp Baitaptinhoc7.pptx rồi đóng phần mềm và không lưu. Hôm sau mở lại, Vy sẽ thấy:",
+     "options": [
+      "bài có đầy đủ hiệu ứng vừa làm",
+      "bài chỉ còn lại trang tiêu đề",
+      "bài bị chuyển thành tệp văn bản",
+      "bài không có các hiệu ứng vừa làm"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Hậu quả của việc không lưu tệp.\nDấu hiệu nhận biết: \"không lưu\" là chi tiết quan trọng trong đề.\nCách nghĩ: tệp trên máy được cập nhật vào lúc nào?\nTự kiểm tra: nội dung đã lưu ở những buổi trước có bị mất không?"
+    },
+    {
+     "id": "t5-q30",
+     "q": "Con muốn khung chữ hiện ra nhanh trong nửa giây khi nháy chuột. Con chỉnh những gì trong thẻ Animations?",
+     "options": [
+      "Màu chữ và cỡ chữ",
+      "Âm thanh và số trang",
+      "Đường viền và lớp của khung",
+      "Cách bắt đầu và thời lượng"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Các thông số của hiệu ứng cho đối tượng.\nDấu hiệu nhận biết: có hai yêu cầu: \"khi nháy chuột\" và \"trong nửa giây\".\nCách nghĩ: mỗi yêu cầu ứng với một thông số: khi nào chạy, chạy trong bao lâu.\nTự kiểm tra: hai thông số con chọn phải đáp ứng đủ hai yêu cầu."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Bài 14. Thuật toán tìm kiếm tuần tự",
+   "theory": {
+    "intro": "Bài này con học cách máy tính tìm một thứ trong danh sách bằng cách xem lần lượt từ đầu đến cuối, gọi là thuật toán tìm kiếm tuần tự.",
+    "sections": [
+     {
+      "heading": "1. Bài toán tìm kiếm",
+      "content": "Mẹ An ghi danh sách khách hàng gồm họ tên và địa chỉ. An cần tìm địa chỉ của khách hàng \"Thanh Trúc\".\nĐầu vào: danh sách khách hàng và họ tên khách hàng cần tìm.\nĐầu ra: địa chỉ của khách hàng cần tìm (hoặc thông báo không tìm thấy).",
+      "examples": [
+       "Bảng 14.1: 1. Nguyễn An, 2. Trần Bình, 3. Hoàng Mai, 4. Thanh Trúc, 5. Nguyễn Hoà."
+      ]
+     },
+     {
+      "heading": "2. Ý tưởng của thuật toán",
+      "content": "Thuật toán tìm kiếm tuần tự tìm lần lượt từ ĐẦU đến CUỐI danh sách. Chừng nào chưa tìm thấy và chưa tìm hết thì còn tìm tiếp.\nCó HAI điều kiện để dừng vòng lặp:\n- Đã tìm thấy giá trị cần tìm.\n- Đã hết danh sách.\nDanh sách không cần sắp xếp trước.",
+      "examples": [
+       "Tìm \"Thanh Trúc\": so sánh Nguyễn An (sai), Trần Bình (sai), Hoàng Mai (sai), Thanh Trúc (đúng) -> dừng ở lần lặp thứ 4, trả về địa chỉ \"Xóm 2, Lục Xuân, Hoà Hưng\"."
+      ]
+     },
+     {
+      "heading": "3. Mô tả bằng ngôn ngữ tự nhiên",
+      "content": "Bước 1. Xét phần tử đầu tiên của danh sách.\nBước 2. Nếu giá trị của phần tử đang xét bằng giá trị cần tìm thì chuyển sang Bước 4, nếu không thì thực hiện bước tiếp theo.\nBước 3. Kiểm tra đã hết danh sách chưa. Nếu đã hết thì chuyển sang Bước 5, nếu chưa thì chuyển sang phần tử tiếp theo và lặp lại từ Bước 2.\nBước 4. Trả lời \"Tìm thấy\" và chỉ ra vị trí phần tử tìm được; kết thúc.\nBước 5. Trả lời \"Không tìm thấy\"; kết thúc.",
+      "examples": [
+       "Tìm số 9 trong dãy 4, 9, 7: lần 1 xét 4 (không bằng, chưa hết), lần 2 xét 9 (bằng) -> \"Tìm thấy\", vị trí 2."
+      ]
+     },
+     {
+      "heading": "4. Luyện tập: ghi bảng các lần lặp",
+      "content": "Khi theo dõi thuật toán, con kẻ bảng: lần lặp, phần tử đang xét, có đúng phần tử cần tìm không, đã hết danh sách chưa, đầu ra.\nMỗi dòng của bảng là một lần lặp.",
+      "examples": [
+       "Danh sách nước: Bolivia, Albania, Scotland, Canada, Vietnam, Iceland, Portugal, Greenland, Germany.\nTìm \"Iceland\": lần 1 Bolivia, lần 2 Albania, lần 3 Scotland, lần 4 Canada, lần 5 Vietnam đều sai; lần 6 Iceland đúng -> dừng sau 6 lần lặp."
+      ]
+     },
+     {
+      "heading": "5. Nhanh hay chậm?",
+      "content": "Số lần so sánh phụ thuộc vào vị trí của giá trị cần tìm.\n- Nếu nó ở đầu danh sách: chỉ 1 lần.\n- Nếu nó ở cuối hoặc không có: phải xét hết danh sách.\nDanh sách càng dài thì trường hợp chậm nhất càng tốn nhiều lần so sánh.",
+      "examples": [
+       "Danh sách 100 tên, tên cần tìm không có: phải so sánh đủ 100 lần mới kết luận \"Không tìm thấy\"."
+      ]
+     }
+    ],
+    "memorize": [
+     "Tìm kiếm tuần tự: tìm lần lượt từ đầu đến cuối danh sách.",
+     "Chừng nào chưa tìm thấy và chưa tìm hết thì còn tìm tiếp.",
+     "Dừng khi đã tìm thấy hoặc đã hết danh sách.",
+     "Tìm kiếm tuần tự không cần danh sách được sắp xếp.",
+     "Giá trị ở vị trí thứ k thì cần k lần so sánh.",
+     "Muốn kết luận \"Không tìm thấy\" phải xét hết danh sách."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t6-q1",
+     "q": "Thuật toán tìm kiếm tuần tự thực hiện công việc gì?",
+     "options": [
+      "Tìm dữ liệu cho trước trong một danh sách",
+      "Sắp xếp dữ liệu theo chiều tăng dần",
+      "Lưu trữ dữ liệu vào bộ nhớ máy tính",
+      "Tính tổng các dữ liệu trong danh sách"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Công việc của thuật toán (câu hỏi 1 trang 73).\nDấu hiệu nhận biết: nhìn vào tên của thuật toán.\nCách nghĩ: từ quan trọng nhất trong tên thuật toán nói về hành động nào?\nTự kiểm tra: nhớ việc An làm với danh sách khách hàng."
+    },
+    {
+     "id": "t6-q2",
+     "q": "Thuật toán tìm kiếm tuần tự bắt đầu từ đâu?",
+     "options": [
+      "Phần tử ở giữa danh sách",
+      "Phần tử cuối cùng của danh sách",
+      "Phần tử đầu tiên của danh sách",
+      "Một phần tử bất kì của danh sách"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Vị trí xuất phát của thuật toán.\nDấu hiệu nhận biết: từ \"tuần tự\" nghĩa là lần lượt, theo thứ tự.\nCách nghĩ: khi đọc một danh sách lần lượt, con đọc dòng nào trước?\nTự kiểm tra: đối chiếu với Bước 1 của thuật toán."
+    },
+    {
+     "id": "t6-q3",
+     "q": "Vòng lặp của thuật toán tìm kiếm tuần tự có mấy điều kiện cần kiểm tra để dừng?",
+     "options": [
+      "1",
+      "3",
+      "2",
+      "5"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Số điều kiện dừng.\nDấu hiệu nhận biết: thuật toán có thể dừng vì những lí do khác nhau.\nCách nghĩ: hãy kể từng lí do khiến con không tìm tiếp nữa rồi đếm.\nTự kiểm tra: mỗi điều kiện phải có thể xảy ra một mình."
+    },
+    {
+     "id": "t6-q4",
+     "q": "Mô tả thuật toán tìm kiếm tuần tự bằng ngôn ngữ tự nhiên trong sách gồm mấy bước?",
+     "options": [
+      "5",
+      "2",
+      "3",
+      "10"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Số bước trong bản mô tả của sách.\nDấu hiệu nhận biết: bắt đầu từ bước xét phần tử đầu tiên, kết thúc ở các bước trả lời.\nCách nghĩ: kể lại: xét đầu, so sánh, kiểm tra hết chưa, rồi có mấy kiểu trả lời?\nTự kiểm tra: đọc lại phần 3 và đếm."
+    },
+    {
+     "id": "t6-q5",
+     "q": "Ở Bước 3 của thuật toán, ta kiểm tra điều gì?",
+     "options": [
+      "Danh sách đã sắp xếp chưa",
+      "Phần tử có phải số không",
+      "Có mấy phần tử giống nhau",
+      "Đã hết danh sách chưa"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Nội dung của Bước 3.\nDấu hiệu nhận biết: Bước 3 làm sau khi phần tử đang xét không phải giá trị cần tìm.\nCách nghĩ: trước khi chuyển sang phần tử tiếp theo, con cần biết chắc điều gì?\nTự kiểm tra: nếu câu trả lời là \"rồi\" thì phải sang bước trả lời cuối."
+    },
+    {
+     "id": "t6-q6",
+     "q": "Khi phần tử đang xét bằng giá trị cần tìm, thuật toán sẽ:",
+     "options": [
+      "trả lời \"Không tìm thấy\" rồi kết thúc",
+      "trả lời \"Tìm thấy\" và chỉ ra vị trí",
+      "quay lại xét phần tử đầu tiên",
+      "sắp xếp lại danh sách"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Việc làm khi gặp đúng giá trị cần tìm.\nDấu hiệu nhận biết: Bước 2 chuyển sang một bước trả lời.\nCách nghĩ: An tìm được đúng tên khách hàng rồi thì cần ghi lại điều gì?\nTự kiểm tra: sau đó thuật toán phải kết thúc."
+    },
+    {
+     "id": "t6-q7",
+     "q": "Trong bài toán của An, đầu ra của thuật toán là gì?",
+     "options": [
+      "Địa chỉ của khách hàng cần tìm",
+      "Danh sách khách hàng",
+      "Họ tên khách hàng cần tìm",
+      "Số khách hàng trong danh sách"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Kết quả mà An muốn nhận được.\nDấu hiệu nhận biết: đầu vào là cái đã biết, đầu ra là cái cần biết.\nCách nghĩ: An đã biết tên khách hàng và có danh sách. An cần thông tin gì để giao cây?\nTự kiểm tra: thứ con chọn không được có sẵn trong yêu cầu từ đầu."
+    },
+    {
+     "id": "t6-q8",
+     "q": "Phát biểu nào đúng về điều kiện của danh sách khi tìm kiếm tuần tự?",
+     "options": [
+      "Phải sắp xếp tăng dần",
+      "Phải sắp xếp giảm dần",
+      "Không cần sắp xếp danh sách",
+      "Chỉ gồm các số"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Yêu cầu đối với danh sách.\nDấu hiệu nhận biết: danh sách khách hàng ở Bảng 14.1 có theo thứ tự chữ cái không?\nCách nghĩ: nếu xem lần lượt từng phần tử thì thứ tự có làm ta bỏ sót phần tử nào không?\nTự kiểm tra: danh sách tên nước trong phần Luyện tập có được sắp xếp không?"
+    },
+    {
+     "id": "t6-q9",
+     "q": "Bảng 14.1 có: 1. Nguyễn An, 2. Trần Bình, 3. Hoàng Mai, 4. Thanh Trúc, 5. Nguyễn Hoà. Tìm \"Thanh Trúc\" bằng tìm kiếm tuần tự cần mấy lần lặp?",
+     "options": [
+      "1",
+      "4",
+      "3",
+      "5"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Số lần lặp khi tìm khách hàng (Hoạt động 1 trang 72).\nDấu hiệu nhận biết: xét từ người đầu tiên.\nCách nghĩ: đánh dấu từng tên đã so sánh, kể cả tên cuối cùng khớp.\nTự kiểm tra: số lần lặp liên quan thế nào với vị trí của tên cần tìm?"
+    },
+    {
+     "id": "t6-q10",
+     "q": "Bảng 14.1 có: 1. Nguyễn An, 2. Trần Bình, 3. Hoàng Mai, 4. Thanh Trúc, 5. Nguyễn Hoà. Ở lần lặp thứ 2 khi tìm \"Thanh Trúc\", hai câu hỏi \"Đúng khách hàng cần tìm?\" và \"Đã hết danh sách?\" có câu trả lời là:",
+     "options": [
+      "Đúng; Sai",
+      "Sai; Đúng",
+      "Đúng; Đúng",
+      "Sai; Sai"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Điền một dòng của Bảng 14.2.\nDấu hiệu nhận biết: lần lặp thứ 2 xét người thứ 2.\nCách nghĩ: người thứ 2 tên gì, có phải Thanh Trúc không? Sau người đó còn ai không?\nTự kiểm tra: trả lời từng câu hỏi một rồi ghép lại."
+    },
+    {
+     "id": "t6-q11",
+     "q": "Cho danh sách: Bolivia, Albania, Scotland, Canada, Vietnam, Iceland, Portugal, Greenland, Germany. Tìm \"Iceland\" bằng tìm kiếm tuần tự cần mấy lần lặp?",
+     "options": [
+      "5",
+      "9",
+      "3",
+      "6"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số lần lặp khi tìm tên nước (Luyện tập trang 73).\nDấu hiệu nhận biết: xem lần lượt từ Bolivia.\nCách nghĩ: đánh số thứ tự cho từng nước từ trái sang, dừng ở nước cần tìm.\nTự kiểm tra: đếm lại, nhớ tính cả lần so sánh với chính nước cần tìm."
+    },
+    {
+     "id": "t6-q12",
+     "q": "Cho danh sách: Bolivia, Albania, Scotland, Canada, Vietnam, Iceland, Portugal, Greenland, Germany. Khi tìm \"Iceland\", ngay TRƯỚC khi tìm thấy, thuật toán vừa so sánh với nước nào?",
+     "options": [
+      "Portugal",
+      "Vietnam",
+      "Canada",
+      "Germany"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Phần tử được xét ở lần lặp liền trước.\nDấu hiệu nhận biết: tìm kiếm tuần tự đi từ trái sang phải.\nCách nghĩ: tìm vị trí của Iceland rồi lùi lại một vị trí.\nTự kiểm tra: nước đứng sau Iceland thì thuật toán chưa xem tới."
+    },
+    {
+     "id": "t6-q13",
+     "q": "Cho danh sách: Bolivia, Albania, Scotland, Canada, Vietnam, Iceland, Portugal, Greenland, Germany. Khi tìm \"Iceland\", những nước nào KHÔNG được xét tới?",
+     "options": [
+      "Bolivia, Albania, Scotland",
+      "Canada, Vietnam, Portugal",
+      "Portugal, Greenland, Germany",
+      "Vietnam, Iceland, Portugal"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Phần danh sách thuật toán không cần xem.\nDấu hiệu nhận biết: thuật toán dừng ngay khi tìm thấy.\nCách nghĩ: sau khi gặp Iceland, còn lại những nước nào phía sau?\nTự kiểm tra: các nước đứng trước Iceland đều đã được so sánh."
+    },
+    {
+     "id": "t6-q14",
+     "q": "Cho danh sách: Bolivia, Albania, Scotland, Canada, Vietnam, Iceland, Portugal, Greenland, Germany. Tìm \"Japan\" bằng tìm kiếm tuần tự cần mấy lần so sánh mới kết luận được?",
+     "options": [
+      "9",
+      "1",
+      "8",
+      "10"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số lần so sánh khi giá trị không có trong danh sách.\nDấu hiệu nhận biết: đọc danh sách xem có Japan không.\nCách nghĩ: có thể kết luận \"không có\" khi còn phần tử chưa xem không? Đếm số phần tử của danh sách.\nTự kiểm tra: số lần so sánh không thể nhiều hơn số phần tử."
+    },
+    {
+     "id": "t6-q15",
+     "q": "Cho dãy: 4, 9, 7, 1, 6, 3, 5, 8. Tìm số 6 bằng tìm kiếm tuần tự, kết quả là:",
+     "options": [
+      "Tìm thấy ở vị trí 6",
+      "Tìm thấy ở vị trí 5",
+      "Tìm thấy ở vị trí 4",
+      "Không tìm thấy"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Vị trí của số 6 trong dãy.\nDấu hiệu nhận biết: vị trí được đếm từ 1, từ trái sang phải.\nCách nghĩ: so sánh 6 với từng số, vừa so vừa đếm.\nTự kiểm tra: đừng nhầm giá trị của số với vị trí của nó."
+    },
+    {
+     "id": "t6-q16",
+     "q": "Cho dãy: 12, 5, 8, 20, 3. Cần tìm số 12. Thuật toán tìm kiếm tuần tự thực hiện mấy lần so sánh?",
+     "options": [
+      "5",
+      "0",
+      "2",
+      "1"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số lần so sánh trong trường hợp này.\nDấu hiệu nhận biết: nhìn vị trí của 12 trong dãy.\nCách nghĩ: thuật toán xét số nào trước tiên? Kết quả so sánh thế nào?\nTự kiểm tra: dù gặp ngay, vẫn phải so sánh thì mới biết."
+    },
+    {
+     "id": "t6-q17",
+     "q": "Cho dãy: 7, 3, 9, 3, 5. Tìm số 3 bằng thuật toán trong sách, vị trí được trả về là:",
+     "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Vị trí trả về khi giá trị xuất hiện hai lần.\nDấu hiệu nhận biết: thuật toán kết thúc ngay khi tìm thấy.\nCách nghĩ: đi từ trái sang, con gặp số 3 lần đầu ở đâu?\nTự kiểm tra: sau khi gặp, thuật toán có đi tiếp không?"
+    },
+    {
+     "id": "t6-q18",
+     "q": "Danh sách có 40 học sinh. Trường hợp nào tìm kiếm tuần tự cần nhiều lần so sánh nhất?",
+     "options": [
+      "Tên cần tìm ở đầu danh sách",
+      "Tên cần tìm ở vị trí thứ 20",
+      "Tên cần tìm không có trong danh sách",
+      "Tên cần tìm ở vị trí thứ 2"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Trường hợp chậm nhất của thuật toán.\nDấu hiệu nhận biết: số lần so sánh phụ thuộc vị trí của giá trị.\nCách nghĩ: tính số lần so sánh cho từng trường hợp.\nTự kiểm tra: trường hợp con chọn phải xem hết cả 40 tên."
+    },
+    {
+     "id": "t6-q19",
+     "q": "Danh sách có 50 cuốn sách. Tìm kiếm tuần tự cần ít nhất và nhiều nhất bao nhiêu lần so sánh?",
+     "options": [
+      "0 và 50",
+      "25 và 50",
+      "1 và 50",
+      "1 và 49"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số lần so sánh trong hai trường hợp đặc biệt.\nDấu hiệu nhận biết: \"ít nhất\" và \"nhiều nhất\".\nCách nghĩ: may mắn nhất thì sách ở đâu? Kém may nhất thì phải xem bao nhiêu cuốn?\nTự kiểm tra: muốn biết một cuốn có phải cuốn cần tìm không, phải so sánh ít nhất mấy lần?"
+    },
+    {
+     "id": "t6-q20",
+     "q": "Trong danh sách sách có \"Đắc Nhân Tâm, Hiểu về trái tim, Mười vạn câu hỏi vì sao, Hạt giống tâm hồn, Harry Potter, ...\". Sau khi so sánh với \"Hạt giống tâm hồn\", thuật toán tìm \"Harry Potter\" làm gì tiếp?",
+     "options": [
+      "Chuyển sang xét cuốn tiếp theo",
+      "Kết thúc vì đã tìm thấy",
+      "Quay lại cuốn đầu tiên",
+      "Trả lời \"Không tìm thấy\""
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Bước tiếp theo khi chưa gặp giá trị cần tìm.\nDấu hiệu nhận biết: kiểm tra hai điều: có phải cuốn cần tìm không, đã hết danh sách chưa.\nCách nghĩ: \"Hạt giống tâm hồn\" có phải cuốn cần tìm không? Phía sau còn sách không?\nTự kiểm tra: nhớ câu \"chừng nào chưa tìm thấy và chưa tìm hết\"."
+    },
+    {
+     "id": "t6-q21",
+     "q": "Có 6 thẻ số úp trên bàn, không theo thứ tự nào. Cách chắc chắn tìm được một số nếu nó có trong các thẻ là:",
+     "options": [
+      "Chỉ lật thẻ ở giữa",
+      "Chỉ lật thẻ đầu và thẻ cuối",
+      "Lật ngẫu nhiên ba thẻ",
+      "Lật lần lượt từng thẻ từ thẻ đầu tiên"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Cách tìm đảm bảo không bỏ sót.\nDấu hiệu nhận biết: các thẻ không được sắp xếp.\nCách nghĩ: cách nào xem được mọi thẻ khi cần?\nTự kiểm tra: với mỗi cách khác, thử nghĩ: số cần tìm nằm ở thẻ chưa lật thì sao?"
+    },
+    {
+     "id": "t6-q22",
+     "q": "Việc nào trong đời sống giống tìm kiếm tuần tự nhất?",
+     "options": [
+      "Mở từ điển ở giữa rồi chọn nửa cần tìm",
+      "Thử lần lượt từng chìa khoá cho đến khi mở được cửa",
+      "Nhìn mục lục rồi mở thẳng trang cần đọc",
+      "Xếp sách lên giá theo tên từ A đến Z"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhận ra ý tưởng của thuật toán trong thực tế.\nDấu hiệu nhận biết: từ khoá: lần lượt, từ đầu, dừng khi tìm được.\nCách nghĩ: việc nào xem từng thứ một mà không bỏ qua thứ nào?\nTự kiểm tra: việc đó phải dừng lại ngay khi gặp đúng thứ cần tìm."
+    },
+    {
+     "id": "t6-q23",
+     "q": "Bạn Nam nói: \"Tìm thấy rồi vẫn phải so sánh đến hết danh sách.\" Nhận xét nào đúng?",
+     "options": [
+      "Sai, vì tìm thấy thì thuật toán kết thúc",
+      "Đúng, vì phải xét đủ mọi phần tử",
+      "Đúng, vì có thể tìm thấy nhầm",
+      "Sai, vì thuật toán chỉ xét phần tử đầu"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đánh giá lời nói của Nam.\nDấu hiệu nhận biết: nhớ hai điều kiện dừng của thuật toán.\nCách nghĩ: Bước 4 viết gì sau khi trả lời \"Tìm thấy\"?\nTự kiểm tra: lí do đi kèm cũng phải đúng với thuật toán."
+    },
+    {
+     "id": "t6-q24",
+     "q": "Nếu bỏ mất Bước 3 (kiểm tra hết danh sách), thuật toán gặp trở ngại khi nào?",
+     "options": [
+      "Khi giá trị cần tìm ở đầu danh sách",
+      "Khi danh sách chỉ gồm các số",
+      "Khi giá trị cần tìm không có trong danh sách",
+      "Khi danh sách đã được sắp xếp"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Vai trò của Bước 3.\nDấu hiệu nhận biết: Bước 3 giúp thuật toán biết lúc phải dừng.\nCách nghĩ: nếu cứ xem hoài mà không gặp thì điều gì cho thuật toán biết để dừng?\nTự kiểm tra: trong trường hợp tìm thấy, thuật toán dừng nhờ bước khác."
+    },
+    {
+     "id": "t6-q25",
+     "q": "Trong bảng theo dõi, dòng nào là lần lặp CUỐI khi tìm thấy giá trị ở giữa danh sách?",
+     "options": [
+      "Đúng phần tử cần tìm: Sai; hết danh sách: Sai",
+      "Đúng phần tử cần tìm: Đúng; hết danh sách: Sai",
+      "Đúng phần tử cần tìm: Sai; hết danh sách: Đúng",
+      "Đúng phần tử cần tìm: Đúng; hết danh sách: Đúng"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đọc bảng các lần lặp.\nDấu hiệu nhận biết: giá trị được tìm thấy và nằm ở GIỮA danh sách.\nCách nghĩ: đã gặp giá trị chưa? Phía sau còn phần tử không?\nTự kiểm tra: so với dòng lần lặp thứ 4 trong bảng tìm \"Thanh Trúc\"."
+    },
+    {
+     "id": "t6-q26",
+     "q": "Thuật toán trả lời \"Không tìm thấy\" khi nào?",
+     "options": [
+      "Phần tử đầu tiên không khớp giá trị cần tìm",
+      "Đã xét được một nửa danh sách mà chưa thấy",
+      "Danh sách có hai phần tử giống nhau",
+      "Đã xét hết danh sách mà không phần tử nào khớp"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Điều kiện dẫn tới Bước 5.\nDấu hiệu nhận biết: Bước 3 chuyển sang Bước 5 trong trường hợp nào?\nCách nghĩ: con chỉ dám nói \"không có\" khi đã làm xong việc gì?\nTự kiểm tra: nếu còn phần tử chưa xem thì kết luận đó có chắc chắn không?"
+    },
+    {
+     "id": "t6-q27",
+     "q": "Danh sách khách hàng tăng từ 5 lên 500 người. Tìm kiếm tuần tự sẽ:",
+     "options": [
+      "vẫn chỉ cần tối đa 5 lần so sánh",
+      "không thực hiện được nữa",
+      "luôn tìm thấy ngay ở lần đầu",
+      "có thể phải so sánh rất nhiều lần"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ảnh hưởng của độ dài danh sách.\nDấu hiệu nhận biết: số người tăng lên 100 lần.\nCách nghĩ: nếu khách cần tìm ở cuối danh sách thì phải so sánh bao nhiêu lần?\nTự kiểm tra: thuật toán có đòi hỏi danh sách phải ngắn không?"
+    },
+    {
+     "id": "t6-q28",
+     "q": "Đầu vào của thuật toán tìm cuốn \"Harry Potter\" trong tủ sách gồm:",
+     "options": [
+      "vị trí của cuốn sách trong danh sách",
+      "danh sách sách và tên cuốn cần tìm",
+      "câu trả lời \"Tìm thấy\"",
+      "số lần so sánh đã thực hiện"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Dữ liệu phải có trước khi chạy thuật toán.\nDấu hiệu nhận biết: đầu vào là cái đã biết.\nCách nghĩ: muốn tìm, con phải biết tìm cái gì và tìm ở đâu.\nTự kiểm tra: thông tin nào chỉ có SAU khi tìm thì là đầu ra."
+    },
+    {
+     "id": "t6-q29",
+     "q": "Danh sách có 30 tên. An đã so sánh 12 tên đầu và chưa thấy tên cần tìm. An còn phải so sánh nhiều nhất bao nhiêu lần nữa?",
+     "options": [
+      "12",
+      "30",
+      "18",
+      "17"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số phần tử còn lại có thể phải xét.\nDấu hiệu nhận biết: đã xét 12 trong 30 tên.\nCách nghĩ: tính số tên chưa được so sánh.\nTự kiểm tra: cộng kết quả với số tên đã xét phải bằng số tên trong danh sách."
+    },
+    {
+     "id": "t6-q30",
+     "q": "Cho dãy: 8, 2, 15, 6, 11, 4. Tìm số 11 rồi tìm số 7 (mỗi lần bắt đầu lại từ đầu). Tổng số lần so sánh là:",
+     "options": [
+      "11",
+      "10",
+      "12",
+      "6"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Cộng số lần so sánh của hai lần tìm.\nDấu hiệu nhận biết: một số có trong dãy, một số không có.\nCách nghĩ: tính riêng: tìm số 11 mất mấy lần? Tìm số 7 phải xem bao nhiêu số? Rồi cộng lại.\nTự kiểm tra: với số không có trong dãy, số lần so sánh bằng số phần tử của dãy."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Bài 15. Thuật toán tìm kiếm nhị phân",
+   "theory": {
+    "intro": "Bài này con học cách tìm kiếm nhanh hơn trên danh sách đã sắp xếp: mỗi lần so sánh với phần tử ở giữa rồi bỏ đi một nửa danh sách. Đó là thuật toán tìm kiếm nhị phân.",
+    "sections": [
+     {
+      "heading": "1. Ý tưởng của tìm kiếm nhị phân",
+      "content": "Thực hiện trên danh sách ĐÃ ĐƯỢC SẮP XẾP, bắt đầu từ vị trí ở GIỮA danh sách.\nTại mỗi bước, so sánh giá trị cần tìm với giá trị ở vị trí giữa:\n- Bằng nhau: tìm thấy, dừng lại.\n- Nhỏ hơn: tìm trong nửa trước.\n- Lớn hơn: tìm trong nửa sau.\nChừng nào chưa tìm thấy và chưa hết danh sách thì còn tìm tiếp.\n(Ở đây danh sách sắp xếp tăng dần; với tên người, \"nhỏ hơn\" nghĩa là đứng trước trong bảng chữ cái.)",
+      "examples": [
+       "Hình 15.1, danh sách tên khách: 1 An, 2 Bình, 3 Hoà, 4 Liên, 5 Mai, 6 Phương, 7 Trang, 8 Trúc, 9 Tước.\nTìm \"Trúc\": bước 1 xét vị trí 5 (Mai), Trúc đứng sau -> nửa sau 6 đến 9; bước 2 xét vị trí 7 (Trang), Trúc đứng sau -> còn 8 đến 9; bước 3 xét vị trí 8 (Trúc) -> tìm thấy."
+      ]
+     },
+     {
+      "heading": "2. Các bước bằng ngôn ngữ tự nhiên",
+      "content": "Bước 1. Nếu vùng tìm kiếm không có phần tử nào thì kết luận không tìm thấy, kết thúc.\nBước 2. Xác định vị trí giữa của vùng tìm kiếm. Vị trí này chia vùng thành nửa trước và nửa sau.\nBước 3. Nếu giá trị cần tìm bằng giá trị ở vị trí giữa thì kết luận tìm thấy tại vị trí giữa, kết thúc.\nBước 4. Nếu giá trị cần tìm nhỏ hơn thì vùng tìm kiếm mới là nửa trước; ngược lại là nửa sau.\nBước 5. Lặp lại từ Bước 1 đến Bước 4 cho đến khi tìm thấy hoặc vùng tìm kiếm không còn phần tử nào.\nLưu ý: nửa trước và nửa sau KHÔNG gồm phần tử giữa.",
+      "examples": [
+       "Vị trí giữa = phần nguyên của (vị trí đầu + vị trí cuối) : 2. Vùng từ 1 đến 9: (1 + 9) : 2 = 5. Vùng từ 6 đến 9: (6 + 9) : 2 = 7,5 -> lấy 7."
+      ]
+     },
+     {
+      "heading": "3. Luyện tập: tìm Iceland",
+      "content": "Danh sách nước đã sắp xếp: 1 Albania, 2 Bolivia, 3 Canada, 4 Germany, 5 Greenland, 6 Iceland, 7 Portugal, 8 Scotland, 9 Vietnam.\nBước 1: xét vị trí 5, Greenland. Iceland đứng sau -> tìm nửa sau (6 đến 9).\nBước 2: xét vị trí 7, Portugal. Iceland đứng trước -> tìm nửa trước (chỉ còn vị trí 6).\nBước 3: xét vị trí 6, Iceland -> tìm thấy.",
+      "examples": [
+       "Tìm kiếm nhị phân chỉ cần 3 bước, trong khi tìm tuần tự trên danh sách ở bài 14 cần 6 lần lặp."
+      ]
+     },
+     {
+      "heading": "4. Sắp xếp giúp tìm kiếm nhanh hơn",
+      "content": "Nếu danh sách chưa sắp xếp thì không biết giá trị cần tìm nằm ở nửa nào, nên không dùng được tìm kiếm nhị phân.\nVì vậy người ta thường sắp xếp dữ liệu trước để việc tìm kiếm sau đó nhanh hơn.\nSau mỗi bước, vùng tìm kiếm giảm còn khoảng một nửa, nên danh sách càng dài thì lợi ích càng lớn.",
+      "examples": [
+       "Tra từ điển: các từ đã xếp theo bảng chữ cái, con mở khoảng giữa rồi chọn nửa trước hoặc nửa sau để tìm tiếp.",
+       "Trò chơi 10 tấm thẻ trong sách: 2, 3, 5, 6, 8, 9, 11, 15, 16, 18 được úp theo thứ tự từ bé đến lớn, bạn B tìm số bằng cách hỏi tấm ở giữa."
+      ]
+     }
+    ],
+    "memorize": [
+     "Tìm kiếm nhị phân chỉ dùng cho danh sách đã được sắp xếp.",
+     "Luôn so sánh với giá trị ở vị trí giữa của vùng tìm kiếm.",
+     "Nhỏ hơn: tìm nửa trước; lớn hơn: tìm nửa sau; bằng: dừng lại (danh sách tăng dần).",
+     "Vị trí giữa = phần nguyên của (vị trí đầu + vị trí cuối) : 2.",
+     "Nửa trước và nửa sau không gồm phần tử giữa.",
+     "Sau mỗi bước, vùng tìm kiếm thu hẹp còn khoảng một nửa.",
+     "Sắp xếp giúp việc tìm kiếm nhanh hơn."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t7-q1",
+     "q": "Tìm kiếm nhị phân được thực hiện trên danh sách như thế nào?",
+     "options": [
+      "Đã được sắp xếp",
+      "Có ít hơn 10 phần tử",
+      "Chỉ gồm các số chẵn",
+      "Có số phần tử là số lẻ"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Điều kiện của danh sách.\nDấu hiệu nhận biết: thuật toán bỏ đi một nửa danh sách sau mỗi bước.\nCách nghĩ: nhờ điều gì mà ta biết chắc giá trị cần tìm không nằm ở nửa bị bỏ?\nTự kiểm tra: nghĩ tới quyển từ điển: các từ trong đó có đặc điểm gì?"
+    },
+    {
+     "id": "t7-q2",
+     "q": "Tìm kiếm nhị phân bắt đầu so sánh ở vị trí nào?",
+     "options": [
+      "Vị trí đầu danh sách",
+      "Vị trí cuối danh sách",
+      "Vị trí bất kì",
+      "Vị trí giữa danh sách"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Vị trí xét đầu tiên.\nDấu hiệu nhận biết: \"nhị phân\" là chia làm hai phần.\nCách nghĩ: muốn chia danh sách thành hai nửa thì xét ở đâu?\nTự kiểm tra: so sánh với cách tra từ điển trong phần Vận dụng."
+    },
+    {
+     "id": "t7-q3",
+     "q": "Nếu giá trị cần tìm nhỏ hơn giá trị ở vị trí giữa (danh sách tăng dần), ta tìm tiếp ở:",
+     "options": [
+      "nửa sau của danh sách",
+      "nửa trước của danh sách",
+      "toàn bộ danh sách",
+      "phần tử cuối danh sách"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn nửa để tìm tiếp.\nDấu hiệu nhận biết: danh sách tăng dần: số nhỏ ở đầu, số lớn ở cuối.\nCách nghĩ: số nhỏ hơn số ở giữa thì nằm về phía nào?\nTự kiểm tra: thử với dãy 1, 2, 3, 4, 5 và số 2."
+    },
+    {
+     "id": "t7-q4",
+     "q": "Khi nào thuật toán tìm kiếm nhị phân kết luận \"không tìm thấy\"?",
+     "options": [
+      "Khi vùng tìm kiếm không còn phần tử nào",
+      "Khi phần tử giữa khác giá trị cần tìm",
+      "Khi vùng tìm kiếm còn đúng một phần tử",
+      "Khi đã so sánh đúng hai lần"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Điều kiện kết luận không có.\nDấu hiệu nhận biết: xem Bước 1 của thuật toán.\nCách nghĩ: sau mỗi bước vùng tìm kiếm nhỏ dần. Nhỏ tới mức nào thì không còn gì để xem?\nTự kiểm tra: nếu vẫn còn phần tử chưa xét thì đã kết luận được chưa?"
+    },
+    {
+     "id": "t7-q5",
+     "q": "Sau khi so sánh với phần tử giữa, \"nửa trước\" và \"nửa sau\" có gồm phần tử giữa không?",
+     "options": [
+      "Chỉ nửa trước có gồm",
+      "Chỉ nửa sau có gồm",
+      "Cả hai nửa đều không gồm",
+      "Cả hai nửa đều gồm"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Lưu ý của sách về hai nửa.\nDấu hiệu nhận biết: phần tử giữa vừa được so sánh xong.\nCách nghĩ: đã biết phần tử giữa không phải giá trị cần tìm thì có cần xem lại không?\nTự kiểm tra: nhớ ví dụ: giữa là vị trí 5, nửa sau bắt đầu từ vị trí nào?"
+    },
+    {
+     "id": "t7-q6",
+     "q": "Vị trí giữa của vùng tìm kiếm là phần nguyên của:",
+     "options": [
+      "(vị trí cuối - vị trí đầu) : 2",
+      "(vị trí đầu + vị trí cuối) : 2",
+      "vị trí đầu + vị trí cuối",
+      "vị trí cuối : 2"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Công thức tính vị trí giữa.\nDấu hiệu nhận biết: điểm chính giữa của hai số.\nCách nghĩ: số nằm chính giữa 6 và 8 là 7. Làm thế nào từ 6 và 8 ra 7? Thử từng công thức.\nTự kiểm tra: công thức phải đúng cả khi vùng không bắt đầu từ vị trí 1."
+    },
+    {
+     "id": "t7-q7",
+     "q": "Sau mỗi bước chưa tìm thấy, vùng tìm kiếm của thuật toán nhị phân:",
+     "options": [
+      "tăng gấp đôi",
+      "giữ nguyên",
+      "bớt đi đúng một phần tử",
+      "còn khoảng một nửa"
+     ],
+     "answer": 3,
+     "recall": true,
+     "hint": "Đề hỏi gì? Vùng tìm kiếm thay đổi thế nào.\nDấu hiệu nhận biết: ta chọn tìm tiếp ở MỘT trong hai nửa.\nCách nghĩ: bỏ đi một nửa thì còn lại bao nhiêu?\nTự kiểm tra: bớt từng phần tử một là cách của thuật toán nào?"
+    },
+    {
+     "id": "t7-q8",
+     "q": "Lợi ích của việc sắp xếp dữ liệu đối với tìm kiếm là:",
+     "options": [
+      "giúp dữ liệu nhiều hơn",
+      "giúp danh sách ngắn lại",
+      "giúp không cần so sánh nữa",
+      "giúp tìm kiếm nhanh hơn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Mối liên quan giữa sắp xếp và tìm kiếm.\nDấu hiệu nhận biết: nhớ danh sách khách hàng lên đến hàng trăm người của nhà An.\nCách nghĩ: tìm một từ trong từ điển và trong một danh sách lộn xộn, cách nào lợi hơn, lợi về mặt nào?\nTự kiểm tra: sắp xếp có thêm, bớt phần tử nào không?"
+    },
+    {
+     "id": "t7-q9",
+     "q": "Vùng tìm kiếm từ vị trí 1 đến vị trí 9. Vị trí giữa là:",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "9"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tính vị trí giữa của vùng.\nDấu hiệu nhận biết: biết vị trí đầu và vị trí cuối.\nCách nghĩ: cộng vị trí đầu với vị trí cuối rồi chia 2.\nTự kiểm tra: hai bên vị trí giữa phải có số phần tử bằng nhau."
+    },
+    {
+     "id": "t7-q10",
+     "q": "Vùng tìm kiếm từ vị trí 6 đến vị trí 9. Theo quy tắc lấy phần nguyên, vị trí giữa là:",
+     "options": [
+      "8",
+      "6",
+      "7",
+      "3"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Tính vị trí giữa khi phép chia có dư.\nDấu hiệu nhận biết: \"lấy phần nguyên\" nghĩa là bỏ phần thập phân.\nCách nghĩ: tính (6 + 9) : 2 rồi bỏ phần sau dấu phẩy.\nTự kiểm tra: vị trí giữa phải nằm trong vùng từ 6 đến 9."
+    },
+    {
+     "id": "t7-q11",
+     "q": "Vùng tìm kiếm từ vị trí 1 đến vị trí 4. Theo quy tắc lấy phần nguyên, vị trí giữa là:",
+     "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tính vị trí giữa của vùng có 4 phần tử.\nDấu hiệu nhận biết: số phần tử là số chẵn nên phép chia có dư.\nCách nghĩ: cộng vị trí hai đầu, chia đôi, rồi bỏ phần thập phân.\nTự kiểm tra: so với cách tính cho vùng từ 6 đến 9 trong bài."
+    },
+    {
+     "id": "t7-q12",
+     "q": "Danh sách tên khách: 1 An, 2 Bình, 3 Hoà, 4 Liên, 5 Mai, 6 Phương, 7 Trang, 8 Trúc, 9 Tước. Tìm \"Hoà\" bằng tìm kiếm nhị phân, bước 1 so sánh \"Hoà\" với tên nào?",
+     "options": [
+      "An",
+      "Mai",
+      "Liên",
+      "Phương"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Phần tử được xét đầu tiên (câu hỏi trang 76).\nDấu hiệu nhận biết: vùng tìm kiếm ban đầu là cả 9 tên.\nCách nghĩ: tính vị trí giữa của vùng từ 1 đến 9 rồi đọc tên ở vị trí đó.\nTự kiểm tra: hai bên tên con chọn phải có số tên bằng nhau."
+    },
+    {
+     "id": "t7-q13",
+     "q": "Danh sách tên khách: 1 An, 2 Bình, 3 Hoà, 4 Liên, 5 Mai, 6 Phương, 7 Trang, 8 Trúc, 9 Tước. Tìm \"Hoà\": sau khi so sánh với tên ở giữa danh sách, vùng tìm kiếm mới là:",
+     "options": [
+      "vị trí 1 đến 5",
+      "vị trí 6 đến 9",
+      "vị trí 5 đến 9",
+      "vị trí 1 đến 4"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Vùng tìm kiếm sau bước 1.\nDấu hiệu nhận biết: so thứ tự chữ H với chữ đầu của tên ở giữa.\nCách nghĩ: chữ H đứng trước hay sau trong bảng chữ cái? Chọn nửa nào? Có tính phần tử giữa không?\nTự kiểm tra: vùng mới phải chứa tên Hoà."
+    },
+    {
+     "id": "t7-q14",
+     "q": "Danh sách tên khách: 1 An, 2 Bình, 3 Hoà, 4 Liên, 5 Mai, 6 Phương, 7 Trang, 8 Trúc, 9 Tước. Tìm \"Trúc\" bằng tìm kiếm nhị phân cần bao nhiêu bước?",
+     "options": [
+      "3",
+      "8",
+      "2",
+      "5"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm số bước tìm tên Trúc (Hoạt động 1 trang 75).\nDấu hiệu nhận biết: mỗi bước tính vị trí giữa của vùng còn lại.\nCách nghĩ: ghi lại: bước 1 xét vị trí nào, chọn nửa nào; bước 2 xét vị trí nào... cho tới khi gặp Trúc.\nTự kiểm tra: nếu con ra 8 thì con đang đếm theo cách tuần tự."
+    },
+    {
+     "id": "t7-q15",
+     "q": "Danh sách tên khách: 1 An, 2 Bình, 3 Hoà, 4 Liên, 5 Mai, 6 Phương, 7 Trang, 8 Trúc, 9 Tước. Tìm \"Trúc\" bằng tìm kiếm TUẦN TỰ cần bao nhiêu lần lặp?",
+     "options": [
+      "3",
+      "9",
+      "8",
+      "5"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đếm số lần lặp theo thuật toán của bài 14.\nDấu hiệu nhận biết: chữ TUẦN TỰ viết hoa trong đề.\nCách nghĩ: đi từ tên đầu tiên, mỗi tên là một lần lặp.\nTự kiểm tra: so với số bước của tìm kiếm nhị phân, số này nhiều hơn hay ít hơn?"
+    },
+    {
+     "id": "t7-q16",
+     "q": "Danh sách: 1 Albania, 2 Bolivia, 3 Canada, 4 Germany, 5 Greenland, 6 Iceland, 7 Portugal, 8 Scotland, 9 Vietnam. Tìm \"Iceland\" bằng nhị phân, thứ tự các nước được so sánh là:",
+     "options": [
+      "Greenland, Scotland, Iceland",
+      "Albania, Bolivia, Canada",
+      "Greenland, Portugal, Iceland",
+      "Greenland, Iceland"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Các phần tử giữa được xét (Luyện tập trang 77).\nDấu hiệu nhận biết: xét phần tử ở giữa của từng vùng.\nCách nghĩ: vùng đầu là 1 đến 9. Iceland đứng sau phần tử giữa thì vùng mới là gì? Tính tiếp vị trí giữa.\nTự kiểm tra: nhớ lấy phần nguyên khi tính vị trí giữa."
+    },
+    {
+     "id": "t7-q17",
+     "q": "Danh sách: 1 Albania, 2 Bolivia, 3 Canada, 4 Germany, 5 Greenland, 6 Iceland, 7 Portugal, 8 Scotland, 9 Vietnam. Tìm \"Canada\" bằng tìm kiếm nhị phân cần mấy bước?",
+     "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm số bước tìm Canada.\nDấu hiệu nhận biết: vùng ban đầu là 1 đến 9, luôn lấy phần nguyên khi tính vị trí giữa.\nCách nghĩ: bước 1 xét vị trí 5, Canada ở nửa trước 1 đến 4. Vị trí giữa của 1 đến 4 là mấy, so sánh rồi tiếp tục.\nTự kiểm tra: ghi lại vùng tìm kiếm sau từng bước, vùng nào cũng phải chứa Canada."
+    },
+    {
+     "id": "t7-q18",
+     "q": "Sắp xếp các nước Bolivia, Albania, Scotland, Canada theo bảng chữ cái, ta được:",
+     "options": [
+      "Bolivia, Albania, Canada, Scotland",
+      "Albania, Canada, Bolivia, Scotland",
+      "Scotland, Canada, Bolivia, Albania",
+      "Albania, Bolivia, Canada, Scotland"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Sắp tên nước theo bảng chữ cái (Luyện tập trang 77).\nDấu hiệu nhận biết: so sánh chữ cái đầu tiên của mỗi tên.\nCách nghĩ: viết các chữ cái đầu ra giấy rồi xếp theo A, B, C...\nTự kiểm tra: đọc lại kết quả, chữ đầu của tên sau không được đứng trước chữ đầu của tên trước."
+    },
+    {
+     "id": "t7-q19",
+     "q": "Có 10 thẻ xếp theo thứ tự: 2, 3, 5, 6, 8, 9, 11, 15, 16, 18. Tìm số 15 bằng nhị phân, tấm thẻ xét đầu tiên (lấy phần nguyên) có số:",
+     "options": [
+      "9",
+      "8",
+      "15",
+      "2"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thẻ ở vị trí giữa trong trò chơi của sách.\nDấu hiệu nhận biết: có 10 thẻ, vị trí từ 1 đến 10.\nCách nghĩ: tính (1 + 10) : 2, lấy phần nguyên, rồi đếm đến thẻ ở vị trí đó.\nTự kiểm tra: phân biệt vị trí của thẻ với số ghi trên thẻ."
+    },
+    {
+     "id": "t7-q20",
+     "q": "Có 10 thẻ: 2, 3, 5, 6, 8, 9, 11, 15, 16, 18. Bạn B cần tìm số 5 và đang xét thẻ số 8. Bạn A nói \"bé hơn\". B nên tìm tiếp trong nhóm thẻ nào?",
+     "options": [
+      "2, 3, 5, 6",
+      "9, 11, 15, 16, 18",
+      "2, 3, 5, 6, 8",
+      "5, 6, 8, 9"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Chọn nửa để tìm tiếp theo câu trả lời của bạn A.\nDấu hiệu nhận biết: \"bé hơn\": số cần tìm bé hơn số trên thẻ giữa.\nCách nghĩ: các số bé hơn nằm phía nào? Thẻ vừa xét có cần xem lại không?\nTự kiểm tra: nhóm con chọn phải chứa số 5 và không có thẻ thừa."
+    },
+    {
+     "id": "t7-q21",
+     "q": "Cho dãy chưa sắp xếp: 9, 2, 7, 1, 5. Tìm số 9 bằng cách của tìm kiếm nhị phân (như với dãy tăng dần) thì:",
+     "options": [
+      "tìm thấy ngay ở bước đầu tiên",
+      "tìm thấy sau đúng hai bước",
+      "tìm nhầm ở nửa sau và không thấy số 9",
+      "phần mềm tự sắp xếp lại dãy"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điều gì xảy ra nếu dùng sai điều kiện.\nDấu hiệu nhận biết: dãy CHƯA sắp xếp.\nCách nghĩ: phần tử giữa là số mấy? 9 lớn hơn số đó thì thuật toán chọn nửa nào? Số 9 thật sự ở đâu?\nTự kiểm tra: điều này giải thích vì sao phải sắp xếp trước."
+    },
+    {
+     "id": "t7-q22",
+     "q": "Danh sách chưa được sắp xếp và chỉ cần tìm một lần. Nên dùng thuật toán nào?",
+     "options": [
+      "Tìm kiếm nhị phân",
+      "Tìm kiếm tuần tự",
+      "Không có thuật toán nào dùng được",
+      "Chỉ xét phần tử ở giữa"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Chọn thuật toán theo điều kiện của danh sách.\nDấu hiệu nhận biết: \"chưa được sắp xếp\".\nCách nghĩ: thuật toán nào không đòi hỏi danh sách phải có thứ tự?\nTự kiểm tra: thuật toán đó phải đảm bảo không bỏ sót phần tử."
+    },
+    {
+     "id": "t7-q23",
+     "q": "Việc nào có thể dùng ý tưởng tìm kiếm nhị phân?",
+     "options": [
+      "Tìm chiếc bút trong hộp đồ lộn xộn",
+      "Tìm bạn mặc áo đỏ giữa sân trường",
+      "Tìm viên bi xanh trong túi bi",
+      "Tra một từ trong quyển từ điển"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Ứng dụng của tìm kiếm nhị phân (Vận dụng trang 77).\nDấu hiệu nhận biết: điều kiện: các phần tử đã có thứ tự.\nCách nghĩ: nơi nào mà mở ra ở giữa, con biết phải tìm tiếp về phía trước hay phía sau?\nTự kiểm tra: với ba việc còn lại, biết một vật ở giữa có giúp loại đi một nửa không?"
+    },
+    {
+     "id": "t7-q24",
+     "q": "Trò chơi: đoán một số từ 1 đến 100, mỗi lần được báo \"lớn hơn\" hoặc \"nhỏ hơn\". Theo cách nhị phân, nên đoán số nào đầu tiên?",
+     "options": [
+      "1",
+      "100",
+      "10",
+      "50"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Áp dụng cách chia đôi vào trò chơi.\nDấu hiệu nhận biết: các số từ 1 đến 100 đã có thứ tự.\nCách nghĩ: đoán số nào thì câu trả lời giúp loại được khoảng một nửa số còn lại?\nTự kiểm tra: thử tưởng tượng đoán 10 và được báo \"lớn hơn\", còn bao nhiêu số?"
+    },
+    {
+     "id": "t7-q25",
+     "q": "Đoán số từ 1 đến 100. Lần đầu đoán 50, được báo \"số cần tìm lớn hơn\". Vùng tìm kiếm mới là:",
+     "options": [
+      "từ 50 đến 100",
+      "từ 51 đến 100",
+      "từ 1 đến 49",
+      "từ 1 đến 50"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Thu hẹp vùng sau một lần so sánh.\nDấu hiệu nhận biết: \"lớn hơn\" 50.\nCách nghĩ: những số nào còn có thể là số cần tìm? Số 50 còn khả năng không?\nTự kiểm tra: số đầu tiên của vùng mới phải thoả mãn điều kiện \"lớn hơn 50\"."
+    },
+    {
+     "id": "t7-q26",
+     "q": "Danh sách đã sắp xếp có 7 phần tử. Tìm kiếm nhị phân cần nhiều nhất mấy lần so sánh với phần tử giữa?",
+     "options": [
+      "7",
+      "4",
+      "3",
+      "2"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Số bước trong trường hợp chậm nhất.\nDấu hiệu nhận biết: sau mỗi bước vùng còn khoảng một nửa, không tính phần tử giữa.\nCách nghĩ: 7 phần tử, bỏ phần tử giữa thì mỗi nửa có mấy? Tiếp tục cho đến khi hết.\nTự kiểm tra: vẽ 7 ô ra giấy rồi thử tìm ô đầu tiên."
+    },
+    {
+     "id": "t7-q27",
+     "q": "Danh sách 1000 tên đã sắp xếp. So sánh nào đúng trong trường hợp tên cần tìm ở cuối danh sách?",
+     "options": [
+      "Nhị phân cần ít lần so sánh hơn tuần tự nhiều",
+      "Tuần tự cần ít lần so sánh hơn nhị phân",
+      "Hai thuật toán cần số lần so sánh bằng nhau",
+      "Cả hai đều chỉ cần một lần so sánh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? So sánh tốc độ hai thuật toán.\nDấu hiệu nhận biết: danh sách rất dài, tên ở cuối.\nCách nghĩ: tuần tự phải xem bao nhiêu tên? Còn nếu mỗi bước bỏ đi một nửa: 1000, 500, 250... thì hết bao lâu?\nTự kiểm tra: liên hệ ví dụ tìm Trúc: 8 lần và 3 bước."
+    },
+    {
+     "id": "t7-q28",
+     "q": "Trường hợp nào tìm kiếm tuần tự lại nhanh hơn tìm kiếm nhị phân?",
+     "options": [
+      "Giá trị cần tìm ở chính giữa danh sách",
+      "Giá trị cần tìm ở ngay đầu danh sách",
+      "Giá trị cần tìm ở cuối danh sách",
+      "Giá trị cần tìm không có trong danh sách"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Tìm trường hợp đặc biệt.\nDấu hiệu nhận biết: tuần tự xét từ đầu, nhị phân xét từ giữa.\nCách nghĩ: với từng trường hợp, tính nhanh số lần so sánh của mỗi thuật toán trên 9 phần tử.\nTự kiểm tra: trường hợp con chọn phải làm tuần tự xong ngay lần đầu."
+    },
+    {
+     "id": "t7-q29",
+     "q": "Dãy 3, 7, 12, 18, 25, 31, 40. Tìm số 31 bằng nhị phân, các số lần lượt được so sánh là:",
+     "options": [
+      "18, 25, 31",
+      "3, 7, 12, 18, 25, 31",
+      "31",
+      "18, 31"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Theo dõi thuật toán trên một dãy số.\nDấu hiệu nhận biết: dãy tăng dần, có 7 số.\nCách nghĩ: vị trí giữa của 1 đến 7 là số nào? So với 31 rồi chọn nửa, tính vị trí giữa của nửa đó.\nTự kiểm tra: viết vùng tìm kiếm ở từng bước: vị trí đầu, vị trí cuối, vị trí giữa."
+    },
+    {
+     "id": "t7-q30",
+     "q": "Dãy 3, 7, 12, 18, 25, 31, 40. Tìm số 10 bằng nhị phân. Kết luận đúng là:",
+     "options": [
+      "Không tìm thấy sau 3 lần so sánh",
+      "Không tìm thấy sau 7 lần so sánh",
+      "Tìm thấy ở vị trí 3",
+      "Không tìm thấy sau 1 lần so sánh"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Theo dõi thuật toán khi giá trị không có trong dãy.\nDấu hiệu nhận biết: số 10 có trong dãy không?\nCách nghĩ: so sánh lần lượt với phần tử giữa của từng vùng, đến khi vùng không còn phần tử nào.\nTự kiểm tra: ghi lại các số đã so sánh rồi đếm; mỗi số chỉ xét một lần."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "title": "Bài 16. Thuật toán sắp xếp",
+   "theory": {
+    "intro": "Bài này con học hai cách máy tính sắp xếp một dãy: sắp xếp nổi bọt (đổi chỗ hai phần tử liền kề) và sắp xếp chọn (so sánh phần tử ở vị trí đang xét với các phần tử phía sau). Con cũng hiểu vì sao nên chia bài toán lớn thành bài toán nhỏ.",
+    "sections": [
+     {
+      "heading": "1. Thuật toán sắp xếp nổi bọt",
+      "content": "Nổi bọt sắp xếp bằng cách hoán đổi nhiều lần các phần tử LIỀN KỀ nếu giá trị của chúng không đúng thứ tự.\nSắp xếp tăng dần theo cách của sách:\n- Vòng lặp 1: so sánh từng cặp đứng cạnh nhau, đi từ CUỐI dãy lên phần tử đầu tiên. Nếu phần tử đứng sau nhỏ hơn phần tử đứng trước thì đổi chỗ. Cuối vòng, phần tử nhỏ nhất \"nổi\" lên vị trí đầu tiên.\n- Vòng lặp 2: làm tương tự, phần tử nhỏ thứ nhì nổi lên vị trí thứ hai.\n- Tiếp tục cho đến hết dãy.",
+      "examples": [
+       "Hoạt động 1: dãy 3, 5, 4, 1, 2. Vòng 1 (từ cuối lên):\nso 1 và 2: giữ nguyên -> so 4 và 1: đổi -> 3, 5, 1, 4, 2 -> so 5 và 1: đổi -> 3, 1, 5, 4, 2 -> so 3 và 1: đổi -> 1, 3, 5, 4, 2.",
+       "Vòng 2 cho 1, 2, 3, 5, 4. Vòng 3 cho 1, 2, 3, 4, 5."
+      ]
+     },
+     {
+      "heading": "2. Thuật toán sắp xếp chọn",
+      "content": "Sắp xếp chọn xét từng vị trí từ đầu đến cuối dãy, so sánh trực tiếp phần tử ở vị trí được xét với những phần tử ở PHÍA SAU nó và hoán đổi nếu chúng chưa đúng thứ tự.\n- Vòng 1: xét vị trí đầu tiên, lần lượt so với phần tử thứ hai đến phần tử cuối. Gặp phần tử nhỏ hơn thì đổi chỗ ngay. Cuối vòng, phần tử nhỏ nhất ở vị trí đầu tiên.\n- Vòng 2: làm tương tự với vị trí thứ hai, và cứ thế đến phần tử trước phần tử cuối cùng.",
+      "examples": [
+       "Luyện tập 2: dãy 3, 2, 4, 1, 5. Vòng 1 xét vị trí 1:\n3 so với 2: đổi -> 2, 3, 4, 1, 5; 2 so với 4: giữ; 2 so với 1: đổi -> 1, 3, 4, 2, 5; 1 so với 5: giữ. Kết quả vòng 1: 1, 3, 4, 2, 5.",
+       "Vòng 2: 1, 2, 4, 3, 5. Vòng 3: 1, 2, 3, 4, 5."
+      ]
+     },
+     {
+      "heading": "3. Phân biệt hai thuật toán",
+      "content": "Giống nhau: đều so sánh và hoán đổi; sau vòng 1, phần tử nhỏ nhất ở đầu dãy (khi sắp xếp tăng dần); đều dùng được cho sắp xếp tăng dần hoặc giảm dần.\nKhác nhau:\n- Nổi bọt so sánh hai phần tử đứng cạnh nhau.\n- Sắp xếp chọn so sánh phần tử ở vị trí đang xét với từng phần tử phía sau, có thể ở xa nó.",
+      "examples": [
+       "Dãy 3, 2, 4, 1, 5 sau vòng 1: nổi bọt cho 1, 3, 2, 4, 5; sắp xếp chọn cho 1, 3, 4, 2, 5."
+      ]
+     },
+     {
+      "heading": "4. Chia bài toán thành những bài toán nhỏ hơn",
+      "content": "Chia một bài toán thành những bài toán nhỏ hơn giúp thuật toán dễ hiểu và dễ thực hiện hơn.\nSắp xếp cả dãy là bài toán lớn; mỗi vòng lặp chỉ là một bài toán nhỏ: đưa một phần tử về đúng vị trí.",
+      "examples": [
+       "Vận dụng: sắp điểm Tin học của tổ theo thứ tự GIẢM dần. Khi đó đổi chỗ nếu phần tử đứng sau LỚN hơn phần tử đứng trước; sau vòng 1, điểm cao nhất lên đầu."
+      ]
+     }
+    ],
+    "memorize": [
+     "Nổi bọt: hoán đổi nhiều lần các phần tử liền kề nếu chúng không đúng thứ tự.",
+     "Sắp xếp chọn: so sánh phần tử ở vị trí đang xét với các phần tử phía sau và hoán đổi nếu chưa đúng thứ tự.",
+     "Sắp xếp tăng dần: sau vòng lặp 1, phần tử nhỏ nhất ở vị trí đầu tiên.",
+     "Trong sách, nổi bọt so sánh từ cuối dãy ngược lên đầu.",
+     "Cả hai thuật toán đều sắp xếp được tăng dần hoặc giảm dần.",
+     "Chia bài toán thành bài toán nhỏ giúp thuật toán dễ hiểu, dễ thực hiện hơn."
+    ]
+   },
+   "questions": [
+    {
+     "id": "t8-q1",
+     "q": "Thuật toán sắp xếp nổi bọt sắp xếp danh sách bằng cách:",
+     "options": [
+      "hoán đổi nhiều lần các phần tử liền kề sai thứ tự",
+      "chọn phần tử lớn nhất đặt vào đầu danh sách",
+      "chèn từng phần tử vào một danh sách khác",
+      "chia danh sách thành hai nửa rồi bỏ một nửa"
+     ],
+     "answer": 0,
+     "recall": true,
+     "hint": "Đề hỏi gì? Cách làm của thuật toán (câu hỏi trang 80).\nDấu hiệu nhận biết: \"nổi bọt\": bọt nước đi lên dần từng chút một.\nCách nghĩ: bọt muốn đi lên từng chút thì phải đổi chỗ với phần tử nào?\nTự kiểm tra: cách con chọn phải lặp lại nhiều lần mới xong."
+    },
+    {
+     "id": "t8-q2",
+     "q": "Trong thuật toán nổi bọt, hai phần tử được so sánh với nhau ở vị trí nào?",
+     "options": [
+      "Ở đầu và cuối dãy",
+      "Ở giữa và cuối dãy",
+      "Đứng cạnh nhau",
+      "Cách nhau một phần tử"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Vị trí của cặp phần tử được so sánh.\nDấu hiệu nhận biết: nhớ hình minh hoạ vòng lặp thứ nhất với dãy 3, 5, 4, 1, 2.\nCách nghĩ: cặp đầu tiên được so là 1 và 2, cặp tiếp theo là 4 và 1. Chúng nằm thế nào với nhau?\nTự kiểm tra: so với cách so sánh của sắp xếp chọn."
+    },
+    {
+     "id": "t8-q3",
+     "q": "Thuật toán sắp xếp chọn so sánh phần tử ở vị trí đang xét với:",
+     "options": [
+      "các phần tử ở phía trước nó",
+      "các phần tử ở phía sau nó",
+      "chỉ phần tử ở giữa dãy",
+      "chỉ phần tử cuối dãy"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Đối tượng so sánh của sắp xếp chọn.\nDấu hiệu nhận biết: thuật toán xét từng vị trí từ đầu đến cuối dãy.\nCách nghĩ: khi đang xét vị trí thứ hai, vị trí thứ nhất đã đúng chưa? Có cần so lại không?\nTự kiểm tra: thử với vòng 1: xét vị trí đầu tiên thì còn những phần tử nào để so?"
+    },
+    {
+     "id": "t8-q4",
+     "q": "Sắp xếp tăng dần bằng nổi bọt, sau vòng lặp thứ nhất điều gì chắc chắn đúng?",
+     "options": [
+      "Phần tử lớn nhất ở vị trí đầu tiên",
+      "Cả dãy đã được sắp xếp xong",
+      "Phần tử nhỏ nhất ở vị trí cuối cùng",
+      "Phần tử nhỏ nhất ở vị trí đầu tiên"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Kết quả của vòng lặp đầu tiên.\nDấu hiệu nhận biết: so sánh từ cuối dãy lên, số nhỏ hơn được đổi lên trước.\nCách nghĩ: phần tử nào không bị phần tử khác cản lại khi \"nổi\" lên?\nTự kiểm tra: kiểm tra với dãy 3, 5, 4, 1, 2 trong bài."
+    },
+    {
+     "id": "t8-q5",
+     "q": "Chia một bài toán thành những bài toán nhỏ hơn để làm gì?",
+     "options": [
+      "Để bài toán khó giải quyết hơn",
+      "Để thay đổi đầu vào của bài toán",
+      "Để thay đổi yêu cầu đầu ra",
+      "Để bài toán dễ giải quyết hơn"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Mục đích của việc chia nhỏ bài toán (câu hỏi trang 82).\nDấu hiệu nhận biết: mỗi vòng lặp chỉ lo đưa một phần tử về đúng chỗ.\nCách nghĩ: dọn cả căn nhà và dọn từng phòng một, cách nào con thấy nhẹ hơn?\nTự kiểm tra: đầu vào và đầu ra của bài toán ban đầu có đổi không?"
+    },
+    {
+     "id": "t8-q6",
+     "q": "Theo mô tả của sách, trong mỗi vòng lặp nổi bọt, việc so sánh đi theo hướng nào?",
+     "options": [
+      "Từ đầu dãy xuống cuối",
+      "Từ cuối dãy ngược lên đầu",
+      "Từ giữa dãy ra hai bên",
+      "Từ hai đầu vào giữa"
+     ],
+     "answer": 1,
+     "recall": true,
+     "hint": "Đề hỏi gì? Hướng đi khi so sánh các cặp.\nDấu hiệu nhận biết: số nhỏ cần \"nổi\" lên đầu dãy.\nCách nghĩ: với dãy 3, 5, 4, 1, 2, cặp nào được so sánh đầu tiên trong bài?\nTự kiểm tra: hướng đó phải đưa được số nhỏ nhất lên đầu chỉ trong một vòng."
+    },
+    {
+     "id": "t8-q7",
+     "q": "Thuật toán sắp xếp nổi bọt và sắp xếp chọn có thể sắp xếp dãy theo thứ tự nào?",
+     "options": [
+      "Chỉ tăng dần",
+      "Chỉ giảm dần",
+      "Tăng dần hoặc giảm dần",
+      "Chỉ theo bảng chữ cái"
+     ],
+     "answer": 2,
+     "recall": true,
+     "hint": "Đề hỏi gì? Các thứ tự mà hai thuật toán làm được.\nDấu hiệu nhận biết: phần Vận dụng trong sách yêu cầu sắp điểm theo thứ tự nào?\nCách nghĩ: muốn đổi chiều sắp xếp, chỉ cần đổi điều kiện hoán đổi được không?\nTự kiểm tra: nhớ cả ví dụ trong lí thuyết lẫn bài vận dụng."
+    },
+    {
+     "id": "t8-q8",
+     "q": "Trong sắp xếp tăng dần, sau vòng lặp thứ hai, hai vị trí đầu dãy chứa:",
+     "options": [
+      "hai phần tử nhỏ nhất, đúng thứ tự",
+      "hai phần tử lớn nhất, đúng thứ tự",
+      "phần tử nhỏ nhất và lớn nhất",
+      "hai phần tử bất kì của dãy"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Kết quả sau hai vòng lặp.\nDấu hiệu nhận biết: mỗi vòng đưa thêm một phần tử về đúng chỗ.\nCách nghĩ: vòng 1 đưa phần tử nào về vị trí 1? Vòng 2 đưa phần tử nào về vị trí 2?\nTự kiểm tra: kiểm tra với ví dụ: sau vòng 2 dãy là 1, 2, 3, 5, 4."
+    },
+    {
+     "id": "t8-q9",
+     "q": "Dãy 3, 5, 4, 1, 2 sắp xếp tăng dần bằng nổi bọt (so sánh từ cuối lên). Cặp đầu tiên được so sánh là:",
+     "options": [
+      "3 và 5",
+      "1 và 2",
+      "3 và 2",
+      "5 và 4"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Cặp được so sánh trước tiên (Hoạt động 1 trang 80).\nDấu hiệu nhận biết: bắt đầu từ cuối dãy, so hai phần tử cạnh nhau.\nCách nghĩ: hai số cuối cùng của dãy là những số nào?\nTự kiểm tra: cặp con chọn phải đứng liền nhau trong dãy."
+    },
+    {
+     "id": "t8-q10",
+     "q": "Dãy 3, 5, 4, 1, 2 sắp xếp tăng dần bằng nổi bọt (so sánh từ cuối lên). Kết quả sau vòng lặp thứ nhất là:",
+     "options": [
+      "1, 5, 4, 3, 2",
+      "3, 4, 1, 2, 5",
+      "1, 2, 3, 4, 5",
+      "1, 3, 5, 4, 2"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Dãy sau một vòng nổi bọt.\nDấu hiệu nhận biết: số 1 đi lên từng chỗ một.\nCách nghĩ: lần lượt: so 1 với 2, so 4 với 1, so 5 với 1, so 3 với 1. Sai thứ tự thì đổi. Viết lại dãy sau mỗi lần.\nTự kiểm tra: các số khác chỉ lùi lại một chỗ, thứ tự giữa chúng có đổi không?"
+    },
+    {
+     "id": "t8-q11",
+     "q": "Dãy 3, 5, 4, 1, 2 (nổi bọt, tăng dần, từ cuối lên). Trong vòng lặp thứ nhất có mấy lần hoán đổi?",
+     "options": [
+      "3",
+      "4",
+      "2",
+      "1"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Đếm số lần đổi chỗ ở vòng 1.\nDấu hiệu nhận biết: chỉ đổi khi phần tử đứng sau nhỏ hơn phần tử đứng trước.\nCách nghĩ: có 4 cặp được so sánh, cặp nào đã đúng thứ tự rồi?\nTự kiểm tra: viết dãy sau mỗi lần so sánh, đếm số lần dãy thay đổi."
+    },
+    {
+     "id": "t8-q12",
+     "q": "Dãy 3, 2, 4, 1, 5 sắp xếp tăng dần bằng nổi bọt (so sánh từ cuối lên). Sau vòng lặp thứ nhất, dãy là:",
+     "options": [
+      "1, 3, 4, 2, 5",
+      "2, 3, 1, 4, 5",
+      "1, 3, 2, 4, 5",
+      "1, 2, 3, 4, 5"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Dãy sau một vòng nổi bọt (Luyện tập 1 trang 82).\nDấu hiệu nhận biết: cặp đầu tiên được so là 1 và 5.\nCách nghĩ: số 1 lần lượt gặp 4, rồi 2, rồi 3. Mỗi lần gặp thì làm gì?\nTự kiểm tra: chú ý: nổi bọt chỉ đổi hai số đứng cạnh nhau, không đổi số ở xa."
+    },
+    {
+     "id": "t8-q13",
+     "q": "Dãy 3, 2, 4, 1, 5 sắp xếp tăng dần bằng sắp xếp chọn (gặp số nhỏ hơn thì đổi ngay). Sau vòng lặp thứ nhất, dãy là:",
+     "options": [
+      "1, 3, 2, 4, 5",
+      "1, 2, 4, 3, 5",
+      "1, 3, 4, 2, 5",
+      "2, 3, 4, 1, 5"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Dãy sau một vòng sắp xếp chọn (Luyện tập 2 trang 82).\nDấu hiệu nhận biết: xét vị trí đầu tiên, so với từng phần tử phía sau.\nCách nghĩ: vị trí 1 đang là 3. So với 2: đổi không? Số mới ở vị trí 1 so tiếp với 4, với 1, với 5.\nTự kiểm tra: mỗi lần đổi chỉ có hai số thay vị trí, các số khác đứng yên."
+    },
+    {
+     "id": "t8-q14",
+     "q": "Dãy 1, 4, 3, 5, 2 là dãy sau vòng 1 của sắp xếp chọn (tăng dần). Sau vòng lặp thứ hai, dãy là:",
+     "options": [
+      "1, 2, 4, 5, 3",
+      "1, 3, 4, 5, 2",
+      "1, 2, 3, 4, 5",
+      "1, 4, 2, 3, 5"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Làm tiếp vòng 2 của sắp xếp chọn.\nDấu hiệu nhận biết: vòng 2 xét vị trí thứ hai, đang là số 4.\nCách nghĩ: so 4 với 3: đổi không? Số mới ở vị trí 2 so tiếp với 5, rồi với 2. Viết lại dãy sau mỗi lần đổi.\nTự kiểm tra: vị trí thứ nhất không đổi, vị trí thứ hai phải là số nhỏ thứ nhì."
+    },
+    {
+     "id": "t8-q15",
+     "q": "Dãy 41, 15, 17, 32, 18 sắp xếp tăng dần bằng sắp xếp chọn (gặp số nhỏ hơn thì đổi ngay). Sau vòng lặp thứ nhất, dãy là:",
+     "options": [
+      "15, 17, 18, 32, 41",
+      "15, 17, 41, 32, 18",
+      "18, 15, 17, 32, 41",
+      "15, 41, 17, 32, 18"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Dãy số yêu thích của năm bạn (Hoạt động 2 trang 82).\nDấu hiệu nhận biết: vị trí đầu tiên đang là 41.\nCách nghĩ: so 41 với 15 rồi đổi nếu cần; sau đó số ở vị trí 1 có lớn hơn 17, 32, 18 không?\nTự kiểm tra: sau vòng 1 mới chỉ chắc chắn vị trí đầu tiên đúng."
+    },
+    {
+     "id": "t8-q16",
+     "q": "Dãy 15, 41, 17, 32, 18 là kết quả sau vòng 1 của sắp xếp chọn. Ở vòng 2, phần tử nào được đem so sánh với các phần tử phía sau?",
+     "options": [
+      "15",
+      "41",
+      "17",
+      "18"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Phần tử ở vị trí đang xét của vòng 2.\nDấu hiệu nhận biết: vòng 1 xét vị trí 1, vậy vòng 2 xét vị trí nào?\nCách nghĩ: đọc số nằm ở vị trí đó.\nTự kiểm tra: phần tử đã đúng chỗ ở vòng 1 thì không xét lại."
+    },
+    {
+     "id": "t8-q17",
+     "q": "Nổi bọt và sắp xếp chọn khác nhau cơ bản ở điểm nào?",
+     "options": [
+      "Cách chọn cặp phần tử để so sánh",
+      "Kết quả dãy sau khi sắp xếp xong",
+      "Số phần tử của dãy sau khi sắp xếp",
+      "Một thuật toán không dùng hoán đổi"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Tìm điểm khác nhau giữa hai thuật toán.\nDấu hiệu nhận biết: xem cặp số được so ở mỗi thuật toán: cạnh nhau hay có thể ở xa?\nCách nghĩ: với từng điểm, hỏi: hai thuật toán có giống nhau ở điểm này không?\nTự kiểm tra: chạy xong với cùng một dãy, hai thuật toán có cho kết quả khác nhau không?"
+    },
+    {
+     "id": "t8-q18",
+     "q": "Dãy 2, 1, 3 cần sắp xếp tăng dần. Nổi bọt thực hiện tất cả mấy lần hoán đổi?",
+     "options": [
+      "2",
+      "3",
+      "1",
+      "0"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Đếm số lần đổi chỗ.\nDấu hiệu nhận biết: chỉ đổi khi phần tử đứng sau nhỏ hơn phần tử đứng trước.\nCách nghĩ: so 1 với 3 trước, rồi so 2 với 1. Lần nào phải đổi?\nTự kiểm tra: sau khi đổi, kiểm tra dãy đã tăng dần chưa."
+    },
+    {
+     "id": "t8-q19",
+     "q": "Dãy 4, 3, 2, 1 sắp xếp tăng dần bằng nổi bọt. Trong vòng lặp thứ nhất có mấy lần hoán đổi?",
+     "options": [
+      "4",
+      "3",
+      "2",
+      "6"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Đếm số lần đổi chỗ ở vòng 1 của dãy giảm dần.\nDấu hiệu nhận biết: dãy có 4 số nên vòng 1 so mấy cặp?\nCách nghĩ: số 1 ở cuối phải đi lên đầu. Mỗi lần đổi nó đi được mấy chỗ?\nTự kiểm tra: viết dãy sau từng lần đổi, vòng kết thúc khi số 1 lên đầu."
+    },
+    {
+     "id": "t8-q20",
+     "q": "Dãy 15, 1, 31, 9, 78, 42 sắp xếp tăng dần bằng nổi bọt. Tổng số lần hoán đổi là:",
+     "options": [
+      "3",
+      "5",
+      "6",
+      "4"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Đếm tất cả các lần đổi chỗ.\nDấu hiệu nhận biết: mỗi lần đổi sửa đúng một cặp đang ngược thứ tự.\nCách nghĩ: đếm các cặp có số lớn đứng trước số nhỏ (không cần cạnh nhau). Ví dụ 15 và 1 là một cặp. Tìm tiếp.\nTự kiểm tra: thử chạy từng vòng nổi bọt ra giấy, số lần đổi phải khớp."
+    },
+    {
+     "id": "t8-q21",
+     "q": "Dãy đã sắp xếp tăng dần 1, 2, 3, 4. Chạy nổi bọt để sắp xếp tăng dần thì:",
+     "options": [
+      "mỗi cặp bị đổi chỗ một lần",
+      "dãy bị đảo ngược lại",
+      "thuật toán báo lỗi",
+      "không có lần hoán đổi nào"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Điều gì xảy ra khi dãy đã đúng thứ tự.\nDấu hiệu nhận biết: chỉ hoán đổi khi cặp phần tử SAI thứ tự.\nCách nghĩ: xét từng cặp liền kề: có cặp nào số sau nhỏ hơn số trước không?\nTự kiểm tra: kết quả cuối cùng vẫn phải là dãy tăng dần."
+    },
+    {
+     "id": "t8-q22",
+     "q": "Nhìn vào một dãy, dấu hiệu nào cho biết dãy CHƯA sắp xếp tăng dần xong?",
+     "options": [
+      "Dãy có hai số bằng nhau đứng cạnh nhau",
+      "Còn cặp liền kề có số trước lớn hơn số sau",
+      "Số đầu tiên của dãy khác số 1",
+      "Số cuối cùng của dãy là số lớn nhất"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Nhận biết dãy còn sai thứ tự.\nDấu hiệu nhận biết: thuật toán nổi bọt còn làm việc khi còn gì để đổi?\nCách nghĩ: với dãy tăng dần đúng, số đứng trước và số đứng sau quan hệ thế nào?\nTự kiểm tra: thử dấu hiệu con chọn trên dãy 1, 2, 4, 3."
+    },
+    {
+     "id": "t8-q23",
+     "q": "Sắp xếp điểm GIẢM dần bằng nổi bọt (so sánh từ cuối lên). Khi nào hoán đổi hai phần tử liền kề?",
+     "options": [
+      "Khi phần tử sau nhỏ hơn phần tử trước",
+      "Khi hai phần tử bằng nhau",
+      "Khi phần tử sau lớn hơn phần tử trước",
+      "Ở mọi lần so sánh"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Điều kiện đổi chỗ khi sắp giảm dần (Vận dụng trang 82).\nDấu hiệu nhận biết: chữ GIẢM viết hoa trong đề.\nCách nghĩ: giảm dần thì số lớn phải đứng trước hay sau? Cặp nào là sai thứ tự?\nTự kiểm tra: thử với cặp 7, 9: để giảm dần có cần đổi không?"
+    },
+    {
+     "id": "t8-q24",
+     "q": "Điểm Tin học của tổ: 8, 6, 9, 7. Sắp xếp GIẢM dần bằng nổi bọt (so sánh từ cuối lên). Sau vòng lặp thứ nhất, dãy là:",
+     "options": [
+      "9, 8, 6, 7",
+      "9, 8, 7, 6",
+      "6, 8, 9, 7",
+      "8, 9, 6, 7"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Một vòng nổi bọt theo thứ tự giảm dần.\nDấu hiệu nhận biết: so sánh lần lượt các cặp: (9, 7), (6, 9), rồi cặp đầu dãy.\nCách nghĩ: mỗi cặp: số sau lớn hơn số trước thì đổi. Viết lại dãy sau mỗi cặp.\nTự kiểm tra: sau vòng 1, điểm cao nhất phải ở đầu, phần còn lại chưa chắc đã đúng thứ tự."
+    },
+    {
+     "id": "t8-q25",
+     "q": "Kết quả sắp xếp tăng dần của dãy 41, 15, 17, 32, 18 là:",
+     "options": [
+      "15, 18, 17, 32, 41",
+      "15, 17, 18, 32, 41",
+      "41, 32, 18, 17, 15",
+      "15, 17, 32, 18, 41"
+     ],
+     "answer": 1,
+     "hint": "Đề hỏi gì? Dãy đầu ra của thuật toán sắp xếp.\nDấu hiệu nhận biết: tăng dần: từ nhỏ đến lớn.\nCách nghĩ: tìm số nhỏ nhất, rồi số nhỏ nhất trong các số còn lại, cứ thế tiếp tục.\nTự kiểm tra: đọc lại dãy: mỗi số phải lớn hơn số đứng ngay trước nó."
+    },
+    {
+     "id": "t8-q26",
+     "q": "Dãy có 5 phần tử. Sắp xếp chọn cần nhiều nhất mấy vòng lặp để chắc chắn dãy đúng thứ tự?",
+     "options": [
+      "5",
+      "10",
+      "2",
+      "4"
+     ],
+     "answer": 3,
+     "hint": "Đề hỏi gì? Số vòng lặp của sắp xếp chọn.\nDấu hiệu nhận biết: sách mô tả: làm đến phần tử TRƯỚC phần tử cuối cùng.\nCách nghĩ: khi bốn vị trí đầu đã đúng thì vị trí cuối còn có thể sai không?\nTự kiểm tra: thử với dãy 2 phần tử: cần mấy vòng?"
+    },
+    {
+     "id": "t8-q27",
+     "q": "Dãy có 5 phần tử. Vòng lặp thứ nhất của sắp xếp chọn thực hiện mấy phép so sánh?",
+     "options": [
+      "4",
+      "5",
+      "3",
+      "10"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Số phép so sánh ở vòng 1.\nDấu hiệu nhận biết: phần tử đầu được so với từng phần tử phía sau.\nCách nghĩ: phía sau phần tử đầu tiên có bao nhiêu phần tử?\nTự kiểm tra: liệt kê các cặp: vị trí 1 với 2, 1 với 3..."
+    },
+    {
+     "id": "t8-q28",
+     "q": "Thao tác nào là cốt lõi trong cả hai thuật toán sắp xếp?",
+     "options": [
+      "Cộng rồi chia trung bình",
+      "Xoá rồi nhập lại dữ liệu",
+      "So sánh rồi hoán đổi vị trí",
+      "Chia đôi rồi bỏ một nửa"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Việc lặp đi lặp lại trong mỗi vòng.\nDấu hiệu nhận biết: nhớ các hình minh hoạ: luôn có hai ô được tô màu và mũi tên cong.\nCách nghĩ: trước khi đổi chỗ, thuật toán phải biết điều gì về hai số?\nTự kiểm tra: sau thao tác đó, dãy vẫn phải giữ đủ các phần tử ban đầu."
+    },
+    {
+     "id": "t8-q29",
+     "q": "Để tìm tên học sinh nhanh bằng tìm kiếm nhị phân, trước đó cần làm gì với danh sách?",
+     "options": [
+      "Xoá bớt một nửa danh sách",
+      "Đảo ngược danh sách đang có",
+      "Sắp xếp theo thứ tự bảng chữ cái",
+      "Đếm số học sinh có tên giống nhau"
+     ],
+     "answer": 2,
+     "hint": "Đề hỏi gì? Liên hệ giữa bài 15 và bài 16.\nDấu hiệu nhận biết: điều kiện để dùng tìm kiếm nhị phân.\nCách nghĩ: thuật toán bỏ đi một nửa danh sách nhờ biết trước điều gì?\nTự kiểm tra: việc chuẩn bị không được làm mất tên nào."
+    },
+    {
+     "id": "t8-q30",
+     "q": "Cô chia việc chuẩn bị hội trại thành các việc nhỏ: dựng lều, nấu ăn, trang trí. Cách làm này giống ý tưởng nào trong bài?",
+     "options": [
+      "Chia bài toán thành bài toán nhỏ hơn",
+      "Hoán đổi hai phần tử liền kề",
+      "So sánh với phần tử ở giữa",
+      "Tìm lần lượt từ đầu đến cuối"
+     ],
+     "answer": 0,
+     "hint": "Đề hỏi gì? Nhận ra ý tưởng của bài trong đời sống.\nDấu hiệu nhận biết: một việc lớn được tách ra.\nCách nghĩ: mỗi nhóm chỉ lo một phần, việc có dễ làm hơn không? Ý tưởng đó ở phần nào của bài?\nTự kiểm tra: đối chiếu với việc mỗi vòng lặp chỉ đưa một phần tử về đúng chỗ."
+    }
+   ]
+  }
+ ]
+}

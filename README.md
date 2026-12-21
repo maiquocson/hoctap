@@ -10,9 +10,10 @@ Tài liệu này hướng dẫn đưa ứng dụng lên mạng, cài đặt gử
 - **Lớp 3** (bé Tuấn Minh): Tiếng Việt, Toán, Tiếng Anh, Tin học, Công nghệ.
 - **Lớp 4** (bé Tuấn Minh): Tiếng Việt, Toán, Tiếng Anh, Tin học, Khoa học, Lịch sử và Địa lí, Công nghệ.
 - **Lớp 6** (bé Nhật Minh): Ngữ văn, Toán, Tiếng Anh, Tin học, Khoa học tự nhiên, Lịch sử và Địa lí, Giáo dục công dân, Công nghệ.
+- **Lớp 7** (bé Nhật Minh): Ngữ văn, Toán, Tiếng Anh, Tin học, Khoa học tự nhiên, Lịch sử và Địa lí, Giáo dục công dân, Công nghệ.
 - **Tập làm văn** (Ngữ văn 6, trong trang Ôn tập): các dạng đề hay ra thi, dàn ý 3 phần và bài văn mẫu.
   Dữ liệu ở `data/lop6/tiengviet_hk1_tlv.json`, khai báo bằng khoá `"writing"` của học kỳ trong `data/catalog.json`.
-- Mọi lớp đều có đủ **Học kỳ 1** và **Học kỳ 2**, soạn theo sách **Kết nối tri thức với cuộc sống** (Tiếng Anh: Global Success). Đề cương: `docs/curriculum_hk1.md` (lớp 3, 6), `docs/curriculum_lop1.md` (lớp 1), `docs/curriculum_lop4.md` (lớp 4).
+- Mọi lớp đều có đủ **Học kỳ 1** và **Học kỳ 2**, soạn theo sách **Kết nối tri thức với cuộc sống** (Tiếng Anh: Global Success). Đề cương: `docs/curriculum_hk1.md` (lớp 3, 6), `docs/curriculum_lop1.md` (lớp 1), `docs/curriculum_lop4.md` (lớp 4), `docs/curriculum_lop7.md` (lớp 7).
 
 Mỗi bài có hai phần:
 
@@ -27,7 +28,7 @@ Cuối mỗi học kỳ có **Ôn tập**: mỗi lần mở là 1 đề 20 câu 
 |---|---|
 | `index.html`, `css/`, `js/`, `icons/`, `manifest.webmanifest`, `sw.js` | Giao diện và mã chạy ứng dụng |
 | `data/catalog.json` | Danh sách lớp, môn, học kỳ, tên học sinh |
-| `data/lop1/`, `data/lop3/`, `data/lop4/`, `data/lop6/` | Nội dung bài học (mỗi file là một môn của một học kỳ) |
+| `data/lop1/`, `data/lop3/`, `data/lop4/`, `data/lop6/`, `data/lop7/` | Nội dung bài học (mỗi file là một môn của một học kỳ) |
 | `data/_parts/` | Bản nháp từng bài khi soạn; ứng dụng không dùng, không cần đưa lên mạng |
 | `config.json` | Cài đặt gửi mail (kênh gửi, địa chỉ Apps Script, mã key) |
 | `mail-script/Code.gs` | Mã Google Apps Script dùng để gửi mail |
@@ -310,6 +311,7 @@ Mở `data/catalog.json`, tìm dòng `"student"`:
 - Lớp 3: `"student": "Tuấn Minh"`
 - Lớp 4: `"student": "Tuấn Minh"`
 - Lớp 6: `"student": "Nhật Minh"`
+- Lớp 7: `"student": "Nhật Minh"`
 
 Sửa thành tên mới, rồi bấm Save. Tên này hiện trên màn hình và trong tiêu đề email. Có thể sửa `"name"` để đổi tên lớp hiển thị.
 
