@@ -44,12 +44,14 @@
             {
               "id": "hk1",
               "name": "Học kỳ 1",
-              "file": "lop1/toan_hk1.json"
+              "file": "lop1/toan_hk1.json",
+              "puzzles": "lop1/toan_hk1_do.json"
             },
             {
               "id": "hk2",
               "name": "Học kỳ 2",
-              "file": "lop1/toan_hk2.json"
+              "file": "lop1/toan_hk2.json",
+              "puzzles": "lop1/toan_hk2_do.json"
             }
           ]
         },
