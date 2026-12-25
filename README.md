@@ -15,6 +15,8 @@ Tài liệu này hướng dẫn đưa ứng dụng lên mạng, cài đặt gử
   Dữ liệu ở `data/lop6/tiengviet_hk1_tlv.json`, khai báo bằng khoá `"writing"` của học kỳ trong `data/catalog.json`.
 - **Dịch văn** (Tiếng Anh mọi lớp): mỗi lớp 30 bài đọc (15 bài mỗi học kỳ) dùng từ vựng của từng Unit, bản dịch ẩn, bấm nút mới hiện.
   Dữ liệu ở `data/lop<số>/anh_hk1_dich.json`, `data/lop<số>/anh_hk2_dich.json`, khai báo bằng khoá `"translation"` của học kỳ trong `data/catalog.json`.
+- **Toán đố** (Toán 6): mỗi bài học 4 bài toán kể thành tình huống, không nói thẳng dạng toán, có hình minh hoạ; gợi ý và lời giải ẩn, bấm nút mới hiện.
+  Dữ liệu ở `data/lop6/toan_hk1_do.json`, `data/lop6/toan_hk2_do.json`, khai báo bằng khoá `"puzzles"` của học kỳ trong `data/catalog.json`.
 - Mọi lớp đều có đủ **Học kỳ 1** và **Học kỳ 2**, soạn theo sách **Kết nối tri thức với cuộc sống** (Tiếng Anh: Global Success). Đề cương: `docs/curriculum_hk1.md` (lớp 3, 6), `docs/curriculum_lop1.md` (lớp 1), `docs/curriculum_lop4.md` (lớp 4), `docs/curriculum_lop7.md` (lớp 7).
 
 Mỗi bài có hai phần:

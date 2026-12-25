@@ -36,6 +36,12 @@ export async function loadTranslation(file) {
   return doc;
 }
 
+export async function loadPuzzles(file) {
+  const doc = await fetchJson(file);
+  if (!doc || !Array.isArray(doc.puzzles)) throw new Error(`File toán đố sai cấu trúc: ${file}`);
+  return doc;
+}
+
 /** Resolve grade/subject/semester ids against the catalog. Returns null if any id is unknown. */
 export function findInCatalog(catalog, gradeId, subjectId, semesterId) {
   const grade = catalog.grades.find((g) => g.id === gradeId);

@@ -83,4 +83,25 @@ Cạnh cần tìm ghi `"?"`.
 ```
 Tối đa 40 khoảng (41 vạch). `"labels": false` để ẩn số dưới các vạch (khi đề hỏi chính số đó).
 
+## 8. `scene` — tranh vẽ tự do
+Dùng khi bảy loại trên không diễn tả được câu chuyện. Khung vẽ `w` × `h` (nên để `w: 360`), `items` vẽ lần lượt từ dưới lên trên.
+```json
+"figure": { "type": "scene", "w": 360, "h": 80, "items": [
+  { "k": "rect", "x": 20, "y": 20, "w": 100, "h": 40, "c": "water" },
+  { "k": "text", "x": 70, "y": 40, "t": "🐟", "z": 24 }
+] }
+```
+| `k` | trường |
+|---|---|
+| `rect` | `x, y, w, h`, `r` bo góc |
+| `circle` | `x, y, r`, `o` độ mờ |
+| `poly` | `p`: danh sách điểm `[x, y]` |
+| `line` | `x1, y1, x2, y2`, `start`/`end` có mũi tên, `dash` nét đứt |
+| `pie` | `x, y, r, parts, shaded` |
+| `text` | `x, y, t` (chữ hoặc emoji), `z` cỡ chữ, `a` căn lề, `rot` góc quay |
+
+`c` là màu tô, `s` là màu viền; tên màu xem `COLORS` trong `js/views/scene.js`.
+
+Bài toán đố có hai hình: `figure` ngay dưới đề (không lộ đáp án) và `solutionFigure` nằm trong lời giải.
+
 Kiểm tra sau khi thêm: `node tools/validate.mjs`.

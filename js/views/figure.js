@@ -9,7 +9,9 @@
 //   clock      : đồng hồ      {type:'clock', hour:3, minute:15}
 //   fraction   : phân số      {type:'fraction', parts:4, shaded:1, style:'circle'|'bar'}
 //   numberline : tia số       {type:'numberline', from:0, to:10, step:1, marks:[{at:7, text:'?'}]}
+//   scene      : tranh tự do  {type:'scene', w:360, h:120, items:[...]} (vẽ trong scene.js)
 import { el } from '../dom.js';
+import { sceneSvg } from './scene.js';
 
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const MAX_ICONS = 30;
@@ -217,7 +219,12 @@ function numberline(fig) {
   return el('div', { class: 'fig' }, [svgRoot(W, 72, nodes, 'Tia số'), fig.caption ? el('p', { class: 'fig-caption' }, [fig.caption]) : null]);
 }
 
-const RENDERERS = { story, groups, bar, shape, clock, fraction, numberline };
+/* ---------- free scene ---------- */
+function scene(fig) {
+  return el('div', { class: 'fig' }, [sceneSvg(fig), fig.caption ? el('p', { class: 'fig-caption' }, [fig.caption]) : null]);
+}
+
+const RENDERERS = { scene, story, groups, bar, shape, clock, fraction, numberline };
 
 /** Render a figure spec, or null if missing/unknown. Never throws (bad data -> no picture). */
 export function figure(spec) {

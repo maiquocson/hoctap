@@ -1,9 +1,7 @@
 // Dịch văn: bài đọc tiếng Anh ở trên, bản dịch + nghĩa từ vựng ở dưới (ẩn, bấm nút mới hiện).
 import { el } from '../dom.js';
+import { revealButton } from './reveal.js';
 import { splitByWords } from '../vocab.js';
-
-const SHOW_LABEL = '👀 Xem bản dịch';
-const HIDE_LABEL = '🙈 Ẩn bản dịch';
 
 function englishParagraph(text, words) {
   return el('p', {}, splitByWords(text, words).map((part) => (part.word ? el('strong', {}, [part.text]) : part.text)));
@@ -23,17 +21,7 @@ export function passageCard(passage) {
   const answerId = `dich-${passage.id}`;
   const answer = answerBox(passage, answerId);
   const words = passage.words.map(([en]) => en);
-  const button = el('button', {
-    class: 'btn btn-ghost',
-    type: 'button',
-    'aria-expanded': 'false',
-    'aria-controls': answerId,
-    onclick: () => {
-      answer.hidden = !answer.hidden;
-      button.setAttribute('aria-expanded', String(!answer.hidden));
-      button.textContent = answer.hidden ? SHOW_LABEL : HIDE_LABEL;
-    },
-  }, [SHOW_LABEL]);
+  const button = revealButton(answer, { show: '👀 Xem bản dịch', hide: '🙈 Ẩn bản dịch' });
   return el('article', { class: 'card trans' }, [
     el('div', { class: 'trans-en', lang: 'en' }, [
       el('h3', {}, [passage.title]),

@@ -6,6 +6,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { splitByWords } from '../js/vocab.js';
+import { COLORS } from '../js/views/scene.js';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, 'data');
@@ -68,10 +69,27 @@ function validateTheory(theory, where, errors) {
   }
 }
 
-const FIGURE_TYPES = new Set(['story', 'groups', 'bar', 'shape', 'clock', 'fraction', 'numberline']);
+const FIGURE_TYPES = new Set(['story', 'groups', 'bar', 'shape', 'clock', 'fraction', 'numberline', 'scene']);
 const SHAPE_NAMES = new Set(['rect', 'square', 'triangle', 'circle', 'rhombus', 'parallelogram', 'trapezoid', 'hexagon']);
 const isCount = (v) => v === '?' || (Number.isInteger(v) && v >= 0 && v <= 100);
 const isNum = (v) => typeof v === 'number' && Number.isFinite(v);
+
+// Toạ độ/kích thước bắt buộc của từng khối trong hình "scene" (xem js/views/scene.js).
+const SCENE_NUMBERS = {
+  rect: ['x', 'y', 'w', 'h'], circle: ['x', 'y', 'r'], pie: ['x', 'y', 'r', 'parts'], line: ['x1', 'y1', 'x2', 'y2'], text: ['x', 'y'], poly: [],
+};
+const isPoint = (p) => Array.isArray(p) && p.length === 2 && p.every(isNum);
+
+function sceneItemError(it) {
+  if (!it || !Object.hasOwn(SCENE_NUMBERS, it.k)) return 'k không hợp lệ';
+  if (!SCENE_NUMBERS[it.k].every((key) => isNum(it[key]))) return `cần số ${SCENE_NUMBERS[it.k].join(', ')}`;
+  if (it.k === 'poly' && !(Array.isArray(it.p) && it.p.length >= 3 && it.p.every(isPoint))) return 'poly cần p là >= 3 điểm [x, y]';
+  if (it.k === 'pie' && !(Number.isInteger(it.parts) && it.parts >= 2 && it.parts <= 24
+    && Number.isInteger(it.shaded ?? 0) && (it.shaded ?? 0) >= 0 && (it.shaded ?? 0) <= it.parts)) return 'pie cần parts 2-24, shaded 0..parts';
+  if (it.k === 'text' && !isNonEmptyString(it.t)) return 'text cần t';
+  const wrongColor = [it.c, it.s].find((name) => name !== undefined && !Object.hasOwn(COLORS, name));
+  return wrongColor === undefined ? null : `không có màu "${wrongColor}"`;
+}
 
 /** Validate the optional "figure" (hình minh hoạ) spec. See docs/FIGURES.md */
 export function validateFigure(fig, where, errors) {
@@ -108,6 +126,13 @@ export function validateFigure(fig, where, errors) {
     case 'numberline':
       if (!isNum(fig.from) || !isNum(fig.to) || fig.to <= fig.from || (fig.step !== undefined && !(isNum(fig.step) && fig.step > 0))) return bad('numberline cần from < to, step > 0');
       if ((fig.to - fig.from) / (fig.step || 1) > 40) bad('numberline quá nhiều vạch (> 40)');
+      break;
+    case 'scene':
+      if (!(fig.w > 0) || !(fig.h > 0) || !Array.isArray(fig.items) || fig.items.length === 0) return bad('scene cần w, h > 0 và items');
+      fig.items.forEach((it, i) => {
+        const problem = sceneItemError(it);
+        if (problem) bad(`items[${i}] ${problem}`);
+      });
       break;
     default:
       break;
@@ -289,19 +314,59 @@ export function validateTranslationDoc(doc, subjectDoc, path) {
   return errors;
 }
 
-/** Kiểm tra mọi file dịch văn khai báo trong catalog, trả về số file lỗi. */
-function checkTranslations() {
+// Đề toán đố phải kể thành tình huống, không được gọi tên dạng toán.
+const PUZZLE_GIVEAWAY = /ƯCLN|UCLN|BCNN|ước (số )?chung|bội (số )?chung|số nguyên tố|l(uỹ|ũy) thừa|trung bình cộng|tỉ lệ (thuận|nghịch)|tỉ số|xác suất|trục đối xứng|tâm đối xứng/iu;
+
+/** Toán đố: { title, intro, puzzles: [{ id, lesson, title, problem, hint, solution[], answer }] } */
+export function validatePuzzleDoc(doc, subjectDoc, path) {
+  if (!isNonEmptyString(doc?.title)) return [`${path}: thiếu "title"`];
+  if (!Array.isArray(doc.puzzles) || !doc.puzzles.length) return [`${path}: "puzzles" rỗng`];
+  const errors = [];
+  const ids = new Set();
+  const lessonIds = subjectDoc.lessons.map((l) => l.id);
+  doc.puzzles.forEach((p, i) => {
+    const where = `${path} > puzzles[${i}](${p?.id})`;
+    if (!isNonEmptyString(p?.id) || !ID_PATTERN.test(p.id) || ids.has(p.id)) errors.push(`${where}: id thiếu/trùng/sai`);
+    ids.add(p?.id);
+    for (const key of ['title', 'problem', 'hint', 'answer']) {
+      if (!isNonEmptyString(p?.[key])) errors.push(`${where}: thiếu ${key}`);
+    }
+    if (!strList(p?.solution)) errors.push(`${where}: thiếu solution`);
+    if (lessonIds.includes(p?.id)) errors.push(`${where}: id trùng với id bài học`);
+    if (!lessonIds.includes(p?.lesson)) errors.push(`${where}: không có bài học "${p?.lesson}"`);
+    validateFigure(p?.figure, where, errors);
+    validateFigure(p?.solutionFigure, `${where} lời giải`, errors);
+    const giveaway = `${p?.title} ${p?.problem}`.match(PUZZLE_GIVEAWAY);
+    if (giveaway) errors.push(`${where}: đề nói thẳng dạng toán "${giveaway[0]}"`);
+  });
+  for (const id of lessonIds) {
+    if (!doc.puzzles.some((p) => p?.lesson === id)) errors.push(`${path}: bài học ${id} chưa có toán đố`);
+  }
+  return errors;
+}
+
+const EXTRA_CHECKS = [
+  { key: 'translation', items: 'passages', label: 'bài dịch văn', validate: validateTranslationDoc },
+  { key: 'puzzles', items: 'puzzles', label: 'bài toán đố', validate: validatePuzzleDoc },
+];
+
+/** Kiểm tra mọi file học thêm (dịch văn, toán đố) khai báo trong catalog, trả về số file lỗi. */
+function checkExtras() {
+  return EXTRA_CHECKS.reduce((failed, check) => failed + checkExtra(check), 0);
+}
+
+function checkExtra({ key, items, label, validate }) {
   const catalog = JSON.parse(readFileSync(join(DATA, 'catalog.json'), 'utf8'));
-  const semesters = catalog.grades.flatMap((g) => g.subjects.flatMap((s) => s.semesters)).filter((sem) => sem.translation);
+  const semesters = catalog.grades.flatMap((g) => g.subjects.flatMap((s) => s.semesters)).filter((sem) => sem[key]);
   let failed = 0;
   for (const sem of semesters) {
-    const file = join(DATA, sem.translation);
+    const file = join(DATA, sem[key]);
     let errors;
     let count = 0;
     try {
       const doc = JSON.parse(readFileSync(file, 'utf8'));
-      errors = validateTranslationDoc(doc, JSON.parse(readFileSync(join(DATA, sem.file), 'utf8')), file);
-      count = doc.passages?.length ?? 0;
+      errors = validate(doc, JSON.parse(readFileSync(join(DATA, sem.file), 'utf8')), file);
+      count = doc[items]?.length ?? 0;
     } catch (e) {
       errors = [`${file}: ${e.message}`];
     }
@@ -309,7 +374,7 @@ function checkTranslations() {
       failed++;
       console.log(`✗ ${file}`);
       errors.slice(0, 50).forEach((e) => console.log('   - ' + e));
-    } else console.log(`✓ ${file} — ${count} bài dịch văn`);
+    } else console.log(`✓ ${file} — ${count} ${label}`);
   }
   return failed;
 }
@@ -380,7 +445,7 @@ function main() {
       }
     }
   }
-  if (process.argv.length <= 2) failed += checkTranslations();
+  if (process.argv.length <= 2) failed += checkExtras();
   process.exit(failed ? 1 : 0);
 }
 

@@ -5,16 +5,18 @@
 //   3b. Ôn tập:          đề tổng hợp                             (#...&m=thi)
 //   3c. Tập làm văn:     dạng đề + dàn ý + bài mẫu (nếu môn có)  (#...&m=tlv&l=w1)
 //   3d. Dịch văn:        bài đọc tiếng Anh + bản dịch ẩn (nếu có) (#...&m=dich&l=d1 cả học kỳ, &l=t2 theo bài học)
+//   3e. Toán đố:         bài toán kể thành tình huống, gợi ý + lời giải ẩn (nếu có) (#...&m=do, &l như Dịch văn)
 // Bài tập / Ôn tập: mỗi lần mở là 1 đề ngẫu nhiên mới, không lặp câu đã ra cho tới khi hết kho.
 import { el, clear } from './dom.js';
 import { startRouter, toHash } from './router.js';
-import { loadCatalog, loadSubject, loadWriting, loadTranslation } from './data.js';
+import { loadCatalog, loadSubject, loadWriting, loadTranslation, loadPuzzles } from './data.js';
 import { buildLessonTest, buildExam } from './quiz-engine.js';
 import { getBest, getLastGrade, setLastGrade, getRound, saveRound } from './storage.js';
 import { theoryBlock } from './views/lesson.js';
 import { quizView } from './views/quiz.js';
 import { writingView } from './views/writing.js';
 import { lessonTranslationView, semesterTranslationView } from './views/translation.js';
+import { lessonPuzzleView, semesterPuzzleView } from './views/puzzle.js';
 import { videoBlock } from './views/video.js';
 
 const app = document.getElementById('app');
@@ -22,6 +24,24 @@ const titleEl = document.getElementById('page-title');
 const backEl = document.getElementById('back-link');
 const studentEl = document.getElementById('student');
 let renderToken = 0;
+
+/* Phần học thêm: học kỳ có khai báo khoá `key` trong catalog thì hiện tab trong bài và 1 dòng trong danh sách. */
+const EXTRAS = [
+  {
+    mode: 'dich', key: 'translation', tab: '🌐 Dịch văn', name: 'Dịch văn', icon: '✎', note: 'đọc bài tiếng Anh rồi tự dịch',
+    load: loadTranslation,
+    lessonView: lessonTranslationView,
+    semesterView: (doc, itemId, hashFor) => semesterTranslationView({ doc, passageId: itemId, hashFor }),
+  },
+  {
+    mode: 'do', key: 'puzzles', tab: '🧩 Toán đố', name: 'Toán đố', icon: '?', note: 'trộn mọi bài, con tự đoán cách giải',
+    load: loadPuzzles,
+    lessonView: lessonPuzzleView,
+    semesterView: (doc, itemId, hashFor) => semesterPuzzleView({ doc, puzzleId: itemId, hashFor }),
+  },
+];
+const extrasOf = (semester) => EXTRAS.filter((extra) => semester[extra.key]);
+const activeExtra = (semester, mode) => extrasOf(semester).find((extra) => extra.mode === mode);
 
 const byId = (list, id) => list.find((x) => x.id === id);
 
@@ -83,11 +103,11 @@ function listPage(catalog, ctx) {
       el('span', { class: 'row-arrow', 'aria-hidden': 'true' }, ['›']),
     ]),
   ]));
-  if (semester.translation) {
+  for (const extra of extrasOf(semester)) {
     rows.push(el('li', {}, [
-      el('a', { class: 'row row-exam', href: toHash({ ...base, m: 'dich' }) }, [
-        el('span', { class: 'row-num', 'aria-hidden': 'true' }, ['✎']),
-        el('span', { class: 'row-title' }, [`Dịch văn ${semester.name}`, el('small', {}, [' – đọc bài tiếng Anh rồi tự dịch'])]),
+      el('a', { class: 'row row-exam', href: toHash({ ...base, m: extra.mode }) }, [
+        el('span', { class: 'row-num', 'aria-hidden': 'true' }, [extra.icon]),
+        el('span', { class: 'row-title' }, [`${extra.name} ${semester.name}`, el('small', {}, [` – ${extra.note}`])]),
         el('span', { class: 'row-arrow', 'aria-hidden': 'true' }, ['›']),
       ]),
     ]));
@@ -152,23 +172,23 @@ async function lessonPage(catalog, ctx, state) {
   const { grade, subject, semester, doc } = ctx;
   const lesson = byId(doc.lessons, state.l);
   const base = { g: grade.id, s: subject.id, k: semester.id, l: lesson.id };
-  const canTranslate = state.m === 'dich' && semester.translation;
-  const mode = canTranslate ? 'dich' : state.m === 'bt' ? 'bt' : 'lt';
+  const extra = activeExtra(semester, state.m);
+  const mode = extra ? extra.mode : state.m === 'bt' ? 'bt' : 'lt';
   const index = doc.lessons.indexOf(lesson);
 
   const body = [
     el('nav', { class: 'chips tabs', 'aria-label': 'Phần học' }, [
       chip('📘 Lý thuyết', toHash({ ...base, m: 'lt' }), mode === 'lt'),
       chip('✏️ Bài tập', toHash({ ...base, m: 'bt' }), mode === 'bt', bestBadge(`${semester.file}:${lesson.id}`)),
-      semester.translation ? chip('🌐 Dịch văn', toHash({ ...base, m: 'dich' }), mode === 'dich') : null,
+      ...extrasOf(semester).map((x) => chip(x.tab, toHash({ ...base, m: x.mode }), x === extra)),
     ]),
   ];
   if (mode === 'lt') {
     body.push(theoryBlock(lesson.theory));
     body.push(videoBlock(lesson.videos));
     body.push(el('a', { class: 'btn btn-wide', href: toHash({ ...base, m: 'bt' }) }, ['✏️ Làm bài tập bài này']));
-  } else if (mode === 'dich') {
-    body.push(lessonTranslationView(await loadTranslation(semester.translation), lesson.id));
+  } else if (extra) {
+    body.push(extra.lessonView(await extra.load(semester[extra.key]), lesson.id));
   } else {
     body.push(freshQuiz(catalog, ctx, { isExam: false, lesson }));
   }
@@ -206,13 +226,13 @@ async function writingPage(ctx, state) {
   };
 }
 
-async function translationPage({ grade, subject, semester }, state) {
+async function extraPage({ grade, subject, semester }, state, extra) {
   const base = { g: grade.id, s: subject.id, k: semester.id };
-  const doc = await loadTranslation(semester.translation);
+  const doc = await extra.load(semester[extra.key]);
   return {
-    title: `Dịch văn ${semester.name} – ${subject.name} ${grade.name}`,
+    title: `${extra.name} ${semester.name} – ${subject.name} ${grade.name}`,
     back: toHash(base),
-    body: [semesterTranslationView({ doc, passageId: state.l, hashFor: (id) => toHash({ ...base, m: 'dich', l: id }) })],
+    body: [extra.semesterView(doc, state.l, (id) => toHash({ ...base, m: extra.mode, l: id }))],
   };
 }
 
@@ -232,7 +252,8 @@ async function resolvePage(state) {
 
   if (state.m === 'thi') return examPage(catalog, ctx);
   if (state.l && byId(ctx.doc.lessons, state.l)) return lessonPage(catalog, ctx, state);
-  if (state.m === 'dich' && semester.translation) return translationPage(ctx, state);
+  const extra = activeExtra(semester, state.m);
+  if (extra) return extraPage(ctx, state, extra);
   return listPage(catalog, ctx);
 }
 
