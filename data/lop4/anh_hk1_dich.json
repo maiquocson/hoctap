@@ -1,0 +1,365 @@
+{
+ "title": "Dịch văn Tiếng Anh 4 – Học kỳ 1",
+ "intro": "Con đọc bài tiếng Anh, tự dịch ra vở trước, rồi mới bấm nút để so với bản dịch. Từ in đậm là từ vựng của Unit, cần học thuộc.",
+ "passages": [
+  {
+   "id": "d1",
+   "lesson": "t1",
+   "title": "My new friends",
+   "titleVi": "Những người bạn mới của tớ",
+   "en": [
+    "My name is Minh. I'm nine years old. I'm from Viet Nam.",
+    "I have two new friends. This is Ken. He's from Japan. That's Sarah. She's from Australia.",
+    "We play football after school. They are my good friends."
+   ],
+   "vi": [
+    "Tớ tên là Minh. Tớ chín tuổi. Tớ đến từ Việt Nam.",
+    "Tớ có hai người bạn mới. Đây là Ken. Bạn ấy đến từ Nhật Bản. Kia là Sarah. Bạn ấy đến từ nước Úc.",
+    "Chúng tớ chơi bóng đá sau giờ học. Các bạn ấy là bạn tốt của tớ."
+   ],
+   "words": [
+    ["Viet Nam", "Việt Nam"],
+    ["Japan", "Nhật Bản"],
+    ["Australia", "nước Úc"],
+    ["friend", "bạn bè"]
+   ]
+  },
+  {
+   "id": "d2",
+   "lesson": "t1",
+   "title": "My day",
+   "titleVi": "Một ngày của tớ",
+   "en": [
+    "I'm Lan. I get up at six fifteen. I have breakfast at six thirty.",
+    "I go to school at seven o'clock. I like my school.",
+    "I have dinner with my family at six forty-five. Then I do homework. I go to bed at nine thirty."
+   ],
+   "vi": [
+    "Tớ là Lan. Tớ thức dậy lúc sáu giờ mười lăm. Tớ ăn sáng lúc sáu giờ ba mươi.",
+    "Tớ đi học lúc bảy giờ. Tớ thích trường của tớ.",
+    "Tớ ăn tối cùng gia đình lúc sáu giờ bốn mươi lăm. Sau đó tớ làm bài tập về nhà. Tớ đi ngủ lúc chín giờ ba mươi."
+   ],
+   "words": [
+    ["get up", "thức dậy"],
+    ["have breakfast", "ăn sáng"],
+    ["go to school", "đi học"],
+    ["have dinner", "ăn tối"],
+    ["do homework", "làm bài tập về nhà"],
+    ["go to bed", "đi ngủ"]
+   ]
+  },
+  {
+   "id": "d3",
+   "lesson": "t1",
+   "title": "A friend from America",
+   "titleVi": "Người bạn đến từ nước Mỹ",
+   "en": [
+    "Who's that? He's my friend Tom. He's from America.",
+    "What time is it, Tom? It's five o'clock. Let's play badminton!",
+    "What time do you go to bed? I go to bed at nine fifteen. Good night, Tom!"
+   ],
+   "vi": [
+    "Kia là ai? Đó là Tom, bạn của tớ. Bạn ấy đến từ nước Mỹ.",
+    "Mấy giờ rồi, Tom? Năm giờ rồi. Chúng mình chơi cầu lông nhé!",
+    "Bạn đi ngủ lúc mấy giờ? Tớ đi ngủ lúc chín giờ mười lăm. Chúc Tom ngủ ngon!"
+   ],
+   "words": [
+    ["America", "nước Mỹ"],
+    ["What time", "mấy giờ"],
+    ["o'clock", "giờ đúng"],
+    ["fifteen", "mười lăm"],
+    ["go to bed", "đi ngủ"]
+   ]
+  },
+  {
+   "id": "d4",
+   "lesson": "t2",
+   "title": "My week",
+   "titleVi": "Một tuần của tớ",
+   "en": [
+    "What day is it today? It's Friday. I study at school from Monday to Friday.",
+    "At the weekend, I stay at home. On Saturdays, I do housework with my mother.",
+    "On Sundays, I listen to music and watch TV. I love Sundays!"
+   ],
+   "vi": [
+    "Hôm nay là thứ mấy? Hôm nay là thứ Sáu. Tớ học ở trường từ thứ Hai đến thứ Sáu.",
+    "Cuối tuần, tớ ở nhà. Vào các ngày thứ Bảy, tớ làm việc nhà cùng mẹ.",
+    "Vào các ngày Chủ nhật, tớ nghe nhạc và xem ti vi. Tớ yêu Chủ nhật!"
+   ],
+   "words": [
+    ["Monday", "thứ Hai"],
+    ["Friday", "thứ Sáu"],
+    ["weekend", "cuối tuần"],
+    ["Saturday", "thứ Bảy"],
+    ["do housework", "làm việc nhà"],
+    ["Sunday", "Chủ nhật"],
+    ["listen to music", "nghe nhạc"],
+    ["watch TV", "xem ti vi"]
+   ]
+  },
+  {
+   "id": "d5",
+   "lesson": "t2",
+   "title": "My birthday party",
+   "titleVi": "Bữa tiệc sinh nhật của tớ",
+   "en": [
+    "Hi, I'm Mary. My birthday is in May. Today is my birthday party. My friends are here.",
+    "\"Happy birthday, Mary!\" they say. \"Thank you!\" I say.",
+    "What do you want to eat, Nam? I want some chips. What do you want to drink? I want some lemonade."
+   ],
+   "vi": [
+    "Chào bạn, tớ là Mary. Sinh nhật của tớ vào tháng Năm. Hôm nay là bữa tiệc sinh nhật của tớ. Các bạn tớ đều ở đây.",
+    "\"Chúc mừng sinh nhật Mary!\" các bạn nói. \"Cảm ơn các bạn!\" tớ nói.",
+    "Bạn muốn ăn gì, Nam? Tớ muốn một ít khoai tây chiên. Bạn muốn uống gì? Tớ muốn một ít nước chanh."
+   ],
+   "words": [
+    ["birthday", "sinh nhật"],
+    ["May", "tháng Năm"],
+    ["party", "bữa tiệc"],
+    ["eat", "ăn"],
+    ["chips", "khoai tây chiên"],
+    ["drink", "uống"],
+    ["lemonade", "nước chanh"]
+   ]
+  },
+  {
+   "id": "d6",
+   "lesson": "t2",
+   "title": "When's your birthday?",
+   "titleVi": "Sinh nhật của bạn là khi nào?",
+   "en": [
+    "My friends and I talk about our birthdays. Ben's birthday is in January. Linh's birthday is in August.",
+    "My birthday is in December. I want some grapes, some jam and some juice at my party.",
+    "When's your birthday?"
+   ],
+   "vi": [
+    "Tớ và các bạn nói về sinh nhật của mình. Sinh nhật của Ben vào tháng Một. Sinh nhật của Linh vào tháng Tám.",
+    "Sinh nhật của tớ vào tháng Mười Hai. Tớ muốn có một ít nho, một ít mứt và một ít nước ép ở bữa tiệc của mình.",
+    "Sinh nhật của bạn là khi nào?"
+   ],
+   "words": [
+    ["January", "tháng Một"],
+    ["August", "tháng Tám"],
+    ["December", "tháng Mười Hai"],
+    ["grapes", "nho"],
+    ["jam", "mứt"],
+    ["juice", "nước ép"],
+    ["birthday", "sinh nhật"]
+   ]
+  },
+  {
+   "id": "d7",
+   "lesson": "t3",
+   "title": "Things my friends can do",
+   "titleVi": "Những việc các bạn tớ có thể làm",
+   "en": [
+    "I have three good friends. Hung can ride a bike, but he can't ride a horse.",
+    "Mai can play the piano, but she can't play the guitar. Lucy can swim and skip rope.",
+    "I can't swim, but I can draw. We can all roller skate."
+   ],
+   "vi": [
+    "Tớ có ba người bạn tốt. Hùng biết đi xe đạp nhưng không biết cưỡi ngựa.",
+    "Mai biết chơi đàn piano nhưng không biết chơi đàn ghi-ta. Lucy biết bơi và nhảy dây.",
+    "Tớ không biết bơi nhưng tớ biết vẽ. Tất cả chúng tớ đều biết trượt pa-tanh."
+   ],
+   "words": [
+    ["ride a bike", "đi xe đạp"],
+    ["ride a horse", "cưỡi ngựa"],
+    ["play the piano", "chơi đàn piano"],
+    ["play the guitar", "chơi đàn ghi-ta"],
+    ["swim", "bơi"],
+    ["skip rope", "nhảy dây"],
+    ["draw", "vẽ"],
+    ["roller skate", "trượt pa-tanh"]
+   ]
+  },
+  {
+   "id": "d8",
+   "lesson": "t3",
+   "title": "Can you fly a kite?",
+   "titleVi": "Bạn có biết thả diều không?",
+   "en": [
+    "It's Sunday today. Ben and Nam are in the park.",
+    "\"Can you fly a kite, Ben?\" \"Yes, I can. Can you fly a kite, Nam?\" \"No, I can't, but I can ride a bike.\"",
+    "Ben's sister is at home. She can cook. She can sing, but she can't dance."
+   ],
+   "vi": [
+    "Hôm nay là Chủ nhật. Ben và Nam đang ở công viên.",
+    "\"Bạn có biết thả diều không, Ben?\" \"Có, tớ biết. Bạn có biết thả diều không, Nam?\" \"Tớ không biết, nhưng tớ biết đi xe đạp.\"",
+    "Chị gái của Ben đang ở nhà. Chị ấy biết nấu ăn. Chị ấy biết hát nhưng không biết nhảy."
+   ],
+   "words": [
+    ["fly a kite", "thả diều"],
+    ["ride a bike", "đi xe đạp"],
+    ["cook", "nấu ăn"],
+    ["sing", "hát"]
+   ]
+  },
+  {
+   "id": "d9",
+   "lesson": "t4",
+   "title": "My school in the town",
+   "titleVi": "Trường của tớ ở thị trấn",
+   "en": [
+    "My school is in the town. It's big. There are four buildings at my school.",
+    "There is one computer room and one garden. There are many flowers in the garden.",
+    "There are two playgrounds. We play football and volleyball there. I love my school."
+   ],
+   "vi": [
+    "Trường của tớ ở thị trấn. Trường to. Có bốn toà nhà ở trường tớ.",
+    "Có một phòng máy tính và một khu vườn. Có nhiều hoa trong vườn.",
+    "Có hai sân chơi. Chúng tớ chơi bóng đá và bóng chuyền ở đó. Tớ yêu trường của tớ."
+   ],
+   "words": [
+    ["town", "thị trấn"],
+    ["building", "toà nhà"],
+    ["computer room", "phòng máy tính"],
+    ["garden", "vườn"],
+    ["playground", "sân chơi"]
+   ]
+  },
+  {
+   "id": "d10",
+   "lesson": "t4",
+   "title": "My timetable",
+   "titleVi": "Thời khoá biểu của tớ",
+   "en": [
+    "I go to school from Monday to Friday. I have Vietnamese and maths every day.",
+    "When do I have English? I have it on Mondays and Wednesdays. I have science on Thursdays.",
+    "Today is Friday. I have art and music. I like music very much."
+   ],
+   "vi": [
+    "Tớ đi học từ thứ Hai đến thứ Sáu. Ngày nào tớ cũng học Tiếng Việt và Toán.",
+    "Khi nào tớ học Tiếng Anh? Tớ học môn đó vào các ngày thứ Hai và thứ Tư. Tớ học Khoa học vào các ngày thứ Năm.",
+    "Hôm nay là thứ Sáu. Tớ học Mĩ thuật và Âm nhạc. Tớ rất thích môn Âm nhạc."
+   ],
+   "words": [
+    ["Vietnamese", "Tiếng Việt"],
+    ["maths", "Toán"],
+    ["English", "Tiếng Anh"],
+    ["science", "Khoa học"],
+    ["art", "Mĩ thuật"],
+    ["music", "Âm nhạc"]
+   ]
+  },
+  {
+   "id": "d11",
+   "lesson": "t5",
+   "title": "My favourite subject",
+   "titleVi": "Môn học yêu thích của tớ",
+   "en": [
+    "What's your favourite subject, Lucy? It's art. I want to be a painter.",
+    "How about you, Nam? My favourite subject is maths because I want to be a maths teacher.",
+    "I like IT, too. We have IT on Tuesdays."
+   ],
+   "vi": [
+    "Môn học yêu thích của bạn là gì, Lucy? Đó là môn Mĩ thuật. Tớ muốn trở thành hoạ sĩ.",
+    "Còn bạn thì sao, Nam? Môn học yêu thích của tớ là Toán vì tớ muốn trở thành giáo viên Toán.",
+    "Tớ cũng thích môn Tin học. Chúng tớ học Tin học vào các ngày thứ Ba."
+   ],
+   "words": [
+    ["favourite", "yêu thích nhất"],
+    ["subject", "môn học"],
+    ["art", "Mĩ thuật"],
+    ["painter", "hoạ sĩ"],
+    ["maths teacher", "giáo viên Toán"],
+    ["IT", "Tin học"]
+   ]
+  },
+  {
+   "id": "d12",
+   "lesson": "t5",
+   "title": "Why do you like music?",
+   "titleVi": "Vì sao bạn thích môn Âm nhạc?",
+   "en": [
+    "Today is Wednesday. Linh has five subjects: Vietnamese, maths, science, music and PE.",
+    "Why does she like music? Because she wants to be a singer. She can sing and play the piano.",
+    "Her brother likes English because he wants to be an English teacher."
+   ],
+   "vi": [
+    "Hôm nay là thứ Tư. Linh có năm môn: Tiếng Việt, Toán, Khoa học, Âm nhạc và Thể dục.",
+    "Vì sao bạn ấy thích môn Âm nhạc? Vì bạn ấy muốn trở thành ca sĩ. Bạn ấy biết hát và chơi đàn piano.",
+    "Anh trai bạn ấy thích Tiếng Anh vì anh ấy muốn trở thành giáo viên Tiếng Anh."
+   ],
+   "words": [
+    ["science", "Khoa học"],
+    ["music", "Âm nhạc"],
+    ["PE", "Thể dục"],
+    ["singer", "ca sĩ"],
+    ["because", "bởi vì"],
+    ["English teacher", "giáo viên Tiếng Anh"]
+   ]
+  },
+  {
+   "id": "d13",
+   "lesson": "t6",
+   "title": "Our sports day",
+   "titleVi": "Ngày hội thể thao của chúng tớ",
+   "en": [
+    "Our sports day is in October. It is in the school playground.",
+    "The boys play basketball and the girls play badminton. The teachers play volleyball.",
+    "Is your sports day in October? No, it isn't. It's in November."
+   ],
+   "vi": [
+    "Ngày hội thể thao của chúng tớ vào tháng Mười. Nó diễn ra ở sân trường.",
+    "Các bạn nam chơi bóng rổ và các bạn nữ chơi cầu lông. Các thầy cô chơi bóng chuyền.",
+    "Ngày hội thể thao của bạn vào tháng Mười phải không? Không phải. Nó vào tháng Mười Một."
+   ],
+   "words": [
+    ["sports day", "ngày hội thể thao"],
+    ["October", "tháng Mười"],
+    ["playground", "sân chơi"],
+    ["basketball", "bóng rổ"],
+    ["badminton", "cầu lông"],
+    ["volleyball", "bóng chuyền"],
+    ["November", "tháng Mười Một"]
+   ]
+  },
+  {
+   "id": "d14",
+   "lesson": "t6",
+   "title": "Last weekend",
+   "titleVi": "Cuối tuần trước",
+   "en": [
+    "Where were you last weekend, Mary? I was at the zoo with my family. It was great!",
+    "Were you at the zoo, Ben? No, I wasn't. I was at the campsite with my friends.",
+    "Nam was in the countryside with his grandparents. We were all happy."
+   ],
+   "vi": [
+    "Cuối tuần trước bạn đã ở đâu, Mary? Tớ đã ở sở thú cùng gia đình. Thật tuyệt!",
+    "Bạn đã ở sở thú phải không, Ben? Không phải. Tớ đã ở khu cắm trại cùng các bạn.",
+    "Nam đã ở vùng quê cùng ông bà. Tất cả chúng tớ đều vui."
+   ],
+   "words": [
+    ["last weekend", "cuối tuần trước"],
+    ["zoo", "sở thú"],
+    ["campsite", "khu cắm trại"],
+    ["countryside", "vùng quê"]
+   ]
+  },
+  {
+   "id": "d15",
+   "lesson": "t6",
+   "title": "My summer in Tokyo",
+   "titleVi": "Mùa hè của tớ ở Tô-ki-ô",
+   "en": [
+    "Last summer, I was in Tokyo with my parents. Tokyo is a big city in Japan.",
+    "The food was good and the people were friendly.",
+    "My friend Tony was in Bangkok. Lucy was on the beach. Where were you last summer?"
+   ],
+   "vi": [
+    "Mùa hè năm ngoái, tớ đã ở Tô-ki-ô cùng bố mẹ. Tô-ki-ô là một thành phố lớn ở Nhật Bản.",
+    "Đồ ăn ngon và người dân thân thiện.",
+    "Bạn Tony của tớ đã ở Băng Cốc. Lucy đã ở bãi biển. Mùa hè năm ngoái bạn đã ở đâu?"
+   ],
+   "words": [
+    ["last summer", "mùa hè năm ngoái"],
+    ["Tokyo", "Tô-ki-ô"],
+    ["Bangkok", "Băng Cốc"],
+    ["food", "đồ ăn"],
+    ["friendly", "thân thiện"],
+    ["beach", "bãi biển"]
+   ]
+  }
+ ]
+}

@@ -4,15 +4,17 @@
 //   3a. Bài học:         tab Lý thuyết | Bài tập                 (#...&l=t2&m=lt|bt)
 //   3b. Ôn tập:          đề tổng hợp                             (#...&m=thi)
 //   3c. Tập làm văn:     dạng đề + dàn ý + bài mẫu (nếu môn có)  (#...&m=tlv&l=w1)
+//   3d. Dịch văn:        bài đọc tiếng Anh + bản dịch ẩn (nếu có) (#...&m=dich&l=d1 cả học kỳ, &l=t2 theo bài học)
 // Bài tập / Ôn tập: mỗi lần mở là 1 đề ngẫu nhiên mới, không lặp câu đã ra cho tới khi hết kho.
 import { el, clear } from './dom.js';
 import { startRouter, toHash } from './router.js';
-import { loadCatalog, loadSubject, loadWriting } from './data.js';
+import { loadCatalog, loadSubject, loadWriting, loadTranslation } from './data.js';
 import { buildLessonTest, buildExam } from './quiz-engine.js';
 import { getBest, getLastGrade, setLastGrade, getRound, saveRound } from './storage.js';
 import { theoryBlock } from './views/lesson.js';
 import { quizView } from './views/quiz.js';
 import { writingView } from './views/writing.js';
+import { lessonTranslationView, semesterTranslationView } from './views/translation.js';
 import { videoBlock } from './views/video.js';
 
 const app = document.getElementById('app');
@@ -81,6 +83,15 @@ function listPage(catalog, ctx) {
       el('span', { class: 'row-arrow', 'aria-hidden': 'true' }, ['›']),
     ]),
   ]));
+  if (semester.translation) {
+    rows.push(el('li', {}, [
+      el('a', { class: 'row row-exam', href: toHash({ ...base, m: 'dich' }) }, [
+        el('span', { class: 'row-num', 'aria-hidden': 'true' }, ['✎']),
+        el('span', { class: 'row-title' }, [`Dịch văn ${semester.name}`, el('small', {}, [' – đọc bài tiếng Anh rồi tự dịch'])]),
+        el('span', { class: 'row-arrow', 'aria-hidden': 'true' }, ['›']),
+      ]),
+    ]));
+  }
   rows.push(el('li', {}, [
     el('a', { class: 'row row-exam', href: toHash({ ...base, m: 'thi' }) }, [
       el('span', { class: 'row-num', 'aria-hidden': 'true' }, ['★']),
@@ -137,23 +148,27 @@ function freshQuiz(catalog, ctx, { isExam, lesson }) {
   return holder;
 }
 
-function lessonPage(catalog, ctx, state) {
+async function lessonPage(catalog, ctx, state) {
   const { grade, subject, semester, doc } = ctx;
   const lesson = byId(doc.lessons, state.l);
   const base = { g: grade.id, s: subject.id, k: semester.id, l: lesson.id };
-  const mode = state.m === 'bt' ? 'bt' : 'lt';
+  const canTranslate = state.m === 'dich' && semester.translation;
+  const mode = canTranslate ? 'dich' : state.m === 'bt' ? 'bt' : 'lt';
   const index = doc.lessons.indexOf(lesson);
 
   const body = [
     el('nav', { class: 'chips tabs', 'aria-label': 'Phần học' }, [
       chip('📘 Lý thuyết', toHash({ ...base, m: 'lt' }), mode === 'lt'),
       chip('✏️ Bài tập', toHash({ ...base, m: 'bt' }), mode === 'bt', bestBadge(`${semester.file}:${lesson.id}`)),
+      semester.translation ? chip('🌐 Dịch văn', toHash({ ...base, m: 'dich' }), mode === 'dich') : null,
     ]),
   ];
   if (mode === 'lt') {
     body.push(theoryBlock(lesson.theory));
     body.push(videoBlock(lesson.videos));
     body.push(el('a', { class: 'btn btn-wide', href: toHash({ ...base, m: 'bt' }) }, ['✏️ Làm bài tập bài này']));
+  } else if (mode === 'dich') {
+    body.push(lessonTranslationView(await loadTranslation(semester.translation), lesson.id));
   } else {
     body.push(freshQuiz(catalog, ctx, { isExam: false, lesson }));
   }
@@ -191,6 +206,16 @@ async function writingPage(ctx, state) {
   };
 }
 
+async function translationPage({ grade, subject, semester }, state) {
+  const base = { g: grade.id, s: subject.id, k: semester.id };
+  const doc = await loadTranslation(semester.translation);
+  return {
+    title: `Dịch văn ${semester.name} – ${subject.name} ${grade.name}`,
+    back: toHash(base),
+    body: [semesterTranslationView({ doc, passageId: state.l, hashFor: (id) => toHash({ ...base, m: 'dich', l: id }) })],
+  };
+}
+
 /* ---------- Render ---------- */
 async function resolvePage(state) {
   const catalog = await loadCatalog();
@@ -207,6 +232,7 @@ async function resolvePage(state) {
 
   if (state.m === 'thi') return examPage(catalog, ctx);
   if (state.l && byId(ctx.doc.lessons, state.l)) return lessonPage(catalog, ctx, state);
+  if (state.m === 'dich' && semester.translation) return translationPage(ctx, state);
   return listPage(catalog, ctx);
 }
 

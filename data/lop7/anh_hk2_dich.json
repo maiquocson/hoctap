@@ -1,0 +1,383 @@
+{
+ "title": "Dịch văn Tiếng Anh 7 – Học kỳ 2",
+ "intro": "Con đọc bài tiếng Anh, tự dịch ra vở trước, rồi mới bấm nút để so với bản dịch. Từ in đậm là từ vựng của Unit, cần học thuộc.",
+ "passages": [
+  {
+   "id": "d1",
+   "lesson": "t1",
+   "title": "Traffic in my city",
+   "titleVi": "Giao thông ở thành phố tớ",
+   "en": [
+    "I live in a big city, and the traffic here is terrible. There are too many vehicles on the roads: cars, buses and motorbikes. Some streets are narrow and bumpy.",
+    "There are often traffic jams during the rush hour. It is about three kilometres from my house to my school. My mother takes me to school by motorbike, and it sometimes takes us thirty minutes.",
+    "I think people should use buses or go on foot. Then the streets won't be so crowded."
+   ],
+   "vi": [
+    "Tớ sống ở một thành phố lớn, và giao thông ở đây thật tệ. Có quá nhiều xe cộ trên đường: ô tô, xe buýt và xe máy. Một số con phố hẹp và gồ ghề.",
+    "Thường có kẹt xe vào giờ cao điểm. Từ nhà tớ đến trường khoảng ba ki-lô-mét. Mẹ tớ đưa tớ đến trường bằng xe máy, và đôi khi mất ba mươi phút.",
+    "Tớ nghĩ mọi người nên dùng xe buýt hoặc đi bộ. Khi đó đường phố sẽ không đông đúc như vậy."
+   ],
+   "words": [
+    ["vehicle", "xe cộ"],
+    ["narrow", "hẹp"],
+    ["bumpy", "gồ ghề, xóc"],
+    ["traffic jam", "kẹt xe"],
+    ["rush hour", "giờ cao điểm"],
+    ["motorbike", "xe máy"],
+    ["on foot", "đi bộ"],
+    ["crowded", "đông đúc"]
+   ]
+  },
+  {
+   "id": "d2",
+   "lesson": "t1",
+   "title": "Road safety rules",
+   "titleVi": "Luật an toàn giao thông",
+   "en": [
+    "Lan rides her bike to school every day. Her father teaches her some rules about road safety.",
+    "\"You should wear a helmet, and you should look carefully before you cross the road. You shouldn't listen to music when you ride a bike,\" he says.",
+    "Lan also learns the road signs. She must stop at the red light. She shouldn't ride on the pavement because it is for people on foot. Now Lan always gets to school safely."
+   ],
+   "vi": [
+    "Hằng ngày Lan đi xe đạp đến trường. Bố dạy bạn ấy một số quy tắc về an toàn giao thông.",
+    "\"Con nên đội mũ bảo hiểm, và con nên quan sát kĩ trước khi qua đường. Con không nên nghe nhạc khi đi xe đạp,\" bố nói.",
+    "Lan cũng học các biển báo giao thông. Bạn ấy phải dừng lại khi đèn đỏ. Bạn ấy không nên đi xe trên vỉa hè vì đó là nơi dành cho người đi bộ. Bây giờ Lan luôn đến trường an toàn."
+   ],
+   "words": [
+    ["helmet", "mũ bảo hiểm"],
+    ["should", "nên"],
+    ["cross the road", "qua đường"],
+    ["shouldn't", "không nên"],
+    ["ride a bike", "đi xe đạp"]
+   ]
+  },
+  {
+   "id": "d3",
+   "lesson": "t2",
+   "title": "A film review",
+   "titleVi": "Bài nhận xét phim",
+   "en": [
+    "Last night, I watched a fantasy with my sister. It was about a boy and his flying horse. He travelled to a strange land and saved the people there.",
+    "The acting was amazing, and the story was gripping. The end of the film was so moving that my sister cried. Although the film was long, we didn't feel tired.",
+    "Some parts were a bit frightening. However, it is a must-see for teenagers."
+   ],
+   "vi": [
+    "Tối qua, tớ đã xem một bộ phim giả tưởng cùng chị gái. Phim kể về một cậu bé và chú ngựa biết bay. Cậu bé đi đến một vùng đất kì lạ và cứu người dân ở đó.",
+    "Diễn xuất thật tuyệt vời, và câu chuyện rất lôi cuốn. Đoạn kết của phim cảm động đến mức chị tớ đã khóc. Mặc dù bộ phim dài, chúng tớ không thấy mệt.",
+    "Một số đoạn hơi đáng sợ. Tuy nhiên, đây là bộ phim mà thanh thiếu niên nên xem."
+   ],
+   "words": [
+    ["fantasy", "phim giả tưởng"],
+    ["acting", "diễn xuất"],
+    ["amazing", "tuyệt vời"],
+    ["gripping", "lôi cuốn"],
+    ["moving", "cảm động"],
+    ["although", "mặc dù"],
+    ["frightening", "đáng sợ"],
+    ["however", "tuy nhiên"],
+    ["must-see", "phim rất hay, nên xem"]
+   ]
+  },
+  {
+   "id": "d4",
+   "lesson": "t2",
+   "title": "Going to the cinema",
+   "titleVi": "Đi xem phim",
+   "en": [
+    "Mark and Hoa want to go to the cinema this Saturday, but they like different types of films.",
+    "Mark wants to see a horror film. Hoa thinks horror films are too scary and violent. She prefers comedies because they are funny. Mark says that comedies are sometimes silly.",
+    "Finally, they choose a documentary about the sea. It has good reviews, and it is on at the cinema near Hoa's house. Although they have different tastes, they both enjoy the film."
+   ],
+   "vi": [
+    "Mark và Hoa muốn đi xem phim vào thứ Bảy này, nhưng hai bạn thích các thể loại phim khác nhau.",
+    "Mark muốn xem phim kinh dị. Hoa nghĩ phim kinh dị quá đáng sợ và bạo lực. Bạn ấy thích phim hài hơn vì chúng buồn cười. Mark nói rằng phim hài đôi khi ngớ ngẩn.",
+    "Cuối cùng, hai bạn chọn một bộ phim tài liệu về biển. Phim có nhiều nhận xét tốt và đang chiếu ở rạp gần nhà Hoa. Mặc dù có sở thích khác nhau, cả hai bạn đều thích bộ phim."
+   ],
+   "words": [
+    ["horror film", "phim kinh dị"],
+    ["scary", "đáng sợ"],
+    ["violent", "bạo lực"],
+    ["funny", "buồn cười"],
+    ["silly", "ngớ ngẩn"],
+    ["documentary", "phim tài liệu"],
+    ["review", "bài nhận xét phim"],
+    ["although", "mặc dù"]
+   ]
+  },
+  {
+   "id": "d5",
+   "lesson": "t3",
+   "title": "The Mid-Autumn Festival",
+   "titleVi": "Tết Trung thu",
+   "en": [
+    "The Mid-Autumn Festival is my favourite festival. It is usually in September. Children in Viet Nam love it very much.",
+    "Last year, my family had a small feast in our garden. We ate moon cakes and fruit under the bright moon. After that, my friends and I went out to watch a lion dance. The performance was amazing.",
+    "Do people in your country celebrate this festival? Yes, some do. In many Asian countries, it is a time for family gatherings."
+   ],
+   "vi": [
+    "Tết Trung thu là lễ hội yêu thích của tớ. Nó thường diễn ra vào tháng Chín. Trẻ em Việt Nam rất yêu thích lễ hội này.",
+    "Năm ngoái, gia đình tớ có một bữa tiệc nhỏ trong vườn. Chúng tớ ăn bánh trung thu và hoa quả dưới ánh trăng sáng. Sau đó, tớ và các bạn đi xem múa lân. Buổi biểu diễn thật tuyệt vời.",
+    "Người dân ở nước bạn có đón lễ hội này không? Có, một số người có. Ở nhiều nước châu Á, đây là dịp sum họp gia đình."
+   ],
+   "words": [
+    ["Mid-Autumn Festival", "Tết Trung thu"],
+    ["feast", "bữa tiệc lớn"],
+    ["moon cakes", "bánh trung thu"],
+    ["lion dance", "múa lân"],
+    ["performance", "buổi biểu diễn"],
+    ["gathering", "cuộc tụ họp"]
+   ]
+  },
+  {
+   "id": "d6",
+   "lesson": "t3",
+   "title": "A spring carnival",
+   "titleVi": "Lễ hội mùa xuân",
+   "en": [
+    "Last April, Peter was in a small town with his uncle. There was a big festival there, and thousands of people joined it.",
+    "In the morning, there was a parade in the main street. People in colourful costumes danced next to beautiful floats. In the afternoon, there were folk dances in the square.",
+    "\"Did you see the fireworks display, Peter?\" his mother asked. \"No, I didn't. It rained in the evening. What a pity! But I had a lot of chocolate eggs because it was Easter.\""
+   ],
+   "vi": [
+    "Tháng Tư năm ngoái, Peter ở một thị trấn nhỏ cùng chú. Ở đó có một lễ hội lớn, và hàng nghìn người đã tham gia.",
+    "Buổi sáng, có một cuộc diễu hành trên phố chính. Mọi người mặc trang phục sặc sỡ nhảy múa bên những chiếc xe diễu hành xinh đẹp. Buổi chiều, có các điệu múa dân gian ở quảng trường.",
+    "\"Con có xem màn bắn pháo hoa không, Peter?\" mẹ hỏi. \"Con không ạ. Buổi tối trời mưa. Tiếc quá! Nhưng con được ăn nhiều trứng sô-cô-la vì hôm đó là lễ Phục sinh.\""
+   ],
+   "words": [
+    ["parade", "cuộc diễu hành"],
+    ["costume", "trang phục"],
+    ["float", "xe diễu hành"],
+    ["folk dance", "điệu múa dân gian"],
+    ["fireworks display", "màn bắn pháo hoa"],
+    ["chocolate eggs", "trứng sô-cô-la"],
+    ["Easter", "lễ Phục sinh"]
+   ]
+  },
+  {
+   "id": "d7",
+   "lesson": "t4",
+   "title": "Energy for our lives",
+   "titleVi": "Năng lượng cho cuộc sống",
+   "en": [
+    "We use energy every day. It gives us light, heat and electricity. Where does it come from?",
+    "Coal, oil and natural gas are non-renewable sources. They are easy to use, but they pollute the environment and they will run out one day.",
+    "Solar energy comes from the sun, and wind energy comes from the wind. They are renewable, clean and safe. Today, many countries are building more solar panels because they want to protect the environment."
+   ],
+   "vi": [
+    "Chúng ta sử dụng năng lượng mỗi ngày. Nó cho chúng ta ánh sáng, nhiệt và điện. Nó đến từ đâu?",
+    "Than, dầu và khí tự nhiên là các nguồn không tái tạo được. Chúng dễ sử dụng, nhưng chúng gây ô nhiễm môi trường và một ngày nào đó sẽ cạn kiệt.",
+    "Năng lượng mặt trời đến từ mặt trời, và năng lượng gió đến từ gió. Chúng tái tạo được, sạch và an toàn. Ngày nay, nhiều quốc gia đang lắp thêm các tấm pin mặt trời vì họ muốn bảo vệ môi trường."
+   ],
+   "words": [
+    ["energy", "năng lượng"],
+    ["coal", "than"],
+    ["natural gas", "khí tự nhiên"],
+    ["non-renewable", "không tái tạo được"],
+    ["run out", "cạn kiệt"],
+    ["solar energy", "năng lượng mặt trời"],
+    ["wind energy", "năng lượng gió"],
+    ["renewable", "tái tạo được"],
+    ["solar panel", "tấm pin mặt trời"]
+   ]
+  },
+  {
+   "id": "d8",
+   "lesson": "t4",
+   "title": "Saving energy at school",
+   "titleVi": "Tiết kiệm năng lượng ở trường",
+   "en": [
+    "This week, the students in class 7A are doing a project about energy. They are trying to save electricity at school.",
+    "Now Nam is making a poster. Lan and Mai are checking the electrical appliances in the classrooms. Their teacher is replacing old lights with low energy light bulbs.",
+    "\"We always turn off the fans before we go home,\" says Lan. \"At home, my family uses solar energy to warm water. It doesn't cost much, and it is good for the environment.\""
+   ],
+   "vi": [
+    "Tuần này, học sinh lớp 7A đang làm một dự án về năng lượng. Các bạn đang cố gắng tiết kiệm điện ở trường.",
+    "Bây giờ Nam đang làm một tấm áp phích. Lan và Mai đang kiểm tra các thiết bị điện trong lớp học. Thầy giáo đang thay những chiếc đèn cũ bằng bóng đèn tiết kiệm điện.",
+    "\"Chúng tớ luôn tắt quạt trước khi về nhà,\" Lan nói. \"Ở nhà, gia đình tớ dùng năng lượng mặt trời để đun nước. Nó không tốn nhiều tiền và tốt cho môi trường.\""
+   ],
+   "words": [
+    ["electricity", "điện"],
+    ["electrical appliances", "thiết bị điện"],
+    ["low energy light bulb", "bóng đèn tiết kiệm điện"],
+    ["solar energy", "năng lượng mặt trời"]
+   ]
+  },
+  {
+   "id": "d9",
+   "lesson": "t5",
+   "title": "My dream car",
+   "titleVi": "Chiếc ô tô mơ ước của tớ",
+   "en": [
+    "In 2050, I will have a flying car. It will be eco-friendly because it will run on solar energy. It won't cause any fumes or noise.",
+    "My car will have an autopilot function, so I won't have to drive. I will read books or sleep on the way. It will be comfortable, and it will have four seats for my family.",
+    "My brother wants a driverless car too, but his will be different from mine. His will be small and economical. Which car do you like, his or mine?"
+   ],
+   "vi": [
+    "Vào năm 2050, tớ sẽ có một chiếc ô tô bay. Nó sẽ thân thiện với môi trường vì nó sẽ chạy bằng năng lượng mặt trời. Nó sẽ không gây ra khói hay tiếng ồn.",
+    "Xe của tớ sẽ có chế độ tự lái, nên tớ sẽ không phải lái xe. Tớ sẽ đọc sách hoặc ngủ trên đường đi. Nó sẽ rất thoải mái và có bốn chỗ ngồi cho gia đình tớ.",
+    "Em trai tớ cũng muốn có một chiếc ô tô không người lái, nhưng xe của em ấy sẽ khác xe của tớ. Xe của em ấy sẽ nhỏ và tiết kiệm. Bạn thích chiếc xe nào, xe của em ấy hay xe của tớ?"
+   ],
+   "words": [
+    ["flying car", "ô tô bay"],
+    ["eco-friendly", "thân thiện với môi trường"],
+    ["run on", "chạy bằng"],
+    ["fumes", "khói"],
+    ["autopilot", "chế độ tự lái"],
+    ["comfortable", "thoải mái"],
+    ["driverless car", "ô tô không người lái"],
+    ["economical", "tiết kiệm"],
+    ["mine", "của tôi"]
+   ]
+  },
+  {
+   "id": "d10",
+   "lesson": "t5",
+   "title": "Travelling in the future",
+   "titleVi": "Đi lại trong tương lai",
+   "en": [
+    "How will people travel in the future? In our English lesson today, my classmates talked about this question.",
+    "Nam thinks that we will ride a hyperloop. It will be faster than a bullet train. Mai thinks that students will go to school by skyTran, so there won't be any traffic jams. It will be very convenient.",
+    "Phong wants a teleporter! \"I will get to the beach in two seconds,\" he says. Everybody laughed. Perhaps his dream will come true one day."
+   ],
+   "vi": [
+    "Con người sẽ đi lại như thế nào trong tương lai? Trong giờ Tiếng Anh hôm nay, các bạn lớp tớ đã nói về câu hỏi này.",
+    "Nam nghĩ rằng chúng ta sẽ đi tàu hyperloop. Nó sẽ nhanh hơn tàu cao tốc. Mai nghĩ rằng học sinh sẽ đi học bằng skyTran, nên sẽ không còn kẹt xe. Nó sẽ rất tiện lợi.",
+    "Phong muốn có một chiếc máy dịch chuyển tức thời! \"Tớ sẽ đến bãi biển trong hai giây,\" bạn ấy nói. Mọi người đều cười. Biết đâu một ngày nào đó giấc mơ của bạn ấy sẽ thành sự thật."
+   ],
+   "words": [
+    ["hyperloop", "tàu chạy trong ống tốc độ cao"],
+    ["bullet train", "tàu cao tốc"],
+    ["skyTran", "tàu trên cao"],
+    ["convenient", "tiện lợi"],
+    ["teleporter", "máy dịch chuyển tức thời"]
+   ]
+  },
+  {
+   "id": "d11",
+   "lesson": "t6",
+   "title": "A holiday in Australia",
+   "titleVi": "Kì nghỉ ở nước Úc",
+   "en": [
+    "Last July, Linh visited Australia with her parents. Australia is a very large country, and its capital is Canberra.",
+    "Linh stayed in Sydney for a week. She took a boat ride and watched an amazing sunset. The local people were friendly, and many Australians helped her family.",
+    "She also saw kangaroos at a zoo. The kangaroo is a symbol of the country. The coastline there is long and beautiful. Linh wants to go back one day."
+   ],
+   "vi": [
+    "Tháng Bảy năm ngoái, Linh đến thăm nước Úc cùng bố mẹ. Úc là một đất nước rất rộng lớn, và thủ đô của nó là Canberra.",
+    "Linh ở Sydney một tuần. Bạn ấy đi thuyền và ngắm hoàng hôn tuyệt đẹp. Người dân địa phương rất thân thiện, và nhiều người Úc đã giúp đỡ gia đình bạn ấy.",
+    "Bạn ấy cũng nhìn thấy những con chuột túi ở sở thú. Chuột túi là biểu tượng của đất nước này. Đường bờ biển ở đó dài và đẹp. Linh muốn quay lại vào một ngày nào đó."
+   ],
+   "words": [
+    ["Australia", "nước Úc"],
+    ["capital", "thủ đô"],
+    ["boat ride", "chuyến đi thuyền"],
+    ["amazing", "tuyệt vời"],
+    ["sunset", "hoàng hôn"],
+    ["local", "thuộc địa phương"],
+    ["Australian", "người Úc"],
+    ["symbol", "biểu tượng"],
+    ["coastline", "đường bờ biển"]
+   ]
+  },
+  {
+   "id": "d12",
+   "lesson": "t6",
+   "title": "Two English-speaking countries",
+   "titleVi": "Hai đất nước nói tiếng Anh",
+   "en": [
+    "New Zealand is an island country, and Wellington is its capital. Visitors love its beautiful landscapes. The Maori are the native people there. They have a unique culture and famous tattoos.",
+    "Scotland is a part of the UK. It has many ancient castles, and they are great attractions for tourists. On special days, Scottish men wear kilts.",
+    "Would you like to visit these two countries? Learn English well, and you will be able to talk to the people there."
+   ],
+   "vi": [
+    "New Zealand là một quốc đảo, và Wellington là thủ đô của nó. Du khách yêu thích phong cảnh đẹp ở đây. Người Maori là người bản địa của đất nước này. Họ có nền văn hoá độc đáo và những hình xăm nổi tiếng.",
+    "Scotland là một phần của Vương quốc Anh. Nơi đây có nhiều lâu đài cổ, và chúng là những điểm thu hút khách du lịch. Vào những ngày đặc biệt, đàn ông Scotland mặc váy kilt.",
+    "Bạn có muốn đến thăm hai đất nước này không? Hãy học tiếng Anh thật tốt, và bạn sẽ có thể trò chuyện với người dân ở đó."
+   ],
+   "words": [
+    ["island country", "quốc đảo"],
+    ["landscape", "phong cảnh"],
+    ["Maori", "người Maori"],
+    ["native", "bản địa"],
+    ["unique", "độc đáo"],
+    ["tattoo", "hình xăm"],
+    ["ancient", "cổ xưa"],
+    ["castle", "lâu đài"],
+    ["attraction", "điểm thu hút khách"],
+    ["kilt", "váy của đàn ông Scotland"]
+   ]
+  },
+  {
+   "id": "d13",
+   "lesson": "t7",
+   "title": "A city of the future",
+   "titleVi": "Thành phố của tương lai",
+   "en": [
+    "Nam is writing about a city of the future for his school magazine.",
+    "\"In my city, people will use public transport or go on foot. There won't be any coal in the power stations because we will use renewable energy. The air will be clean.",
+    "Children will fly to school by bamboo-copter. At weekends, families will watch a fantasy at the cinema or have a feast in the park. Although it is only a dream now, I hope it will come true.\""
+   ],
+   "vi": [
+    "Nam đang viết về một thành phố của tương lai cho tạp chí của trường.",
+    "\"Trong thành phố của tớ, mọi người sẽ dùng giao thông công cộng hoặc đi bộ. Các nhà máy điện sẽ không còn dùng than vì chúng ta sẽ sử dụng năng lượng tái tạo. Không khí sẽ trong lành.",
+    "Trẻ em sẽ bay đến trường bằng chong chóng tre. Vào cuối tuần, các gia đình sẽ xem phim giả tưởng ở rạp hoặc mở tiệc trong công viên. Mặc dù bây giờ đó chỉ là giấc mơ, tớ hi vọng nó sẽ thành sự thật.\""
+   ],
+   "words": [
+    ["public transport", "giao thông công cộng"],
+    ["coal", "than"],
+    ["renewable", "tái tạo được"],
+    ["bamboo-copter", "chong chóng tre"],
+    ["fantasy", "phim giả tưởng"],
+    ["feast", "bữa tiệc lớn"]
+   ]
+  },
+  {
+   "id": "d14",
+   "lesson": "t7",
+   "title": "My trip to London",
+   "titleVi": "Chuyến đi Luân Đôn của tớ",
+   "en": [
+    "Last spring, I went to London with my aunt. We saw many attractions, and I bought a small British national flag as a souvenir.",
+    "On the first day, we went around the city on foot. We learnt a lot of road signs: \"Road work\", \"School ahead\" and \"No left turn\".",
+    "We were there at Easter, so there were chocolate eggs in every shop. The food was expensive. However, the trip was amazing, and I will never forget it."
+   ],
+   "vi": [
+    "Mùa xuân năm ngoái, tớ đến Luân Đôn cùng cô. Chúng tớ đã xem nhiều điểm tham quan, và tớ mua một lá quốc kì Anh nhỏ làm quà lưu niệm.",
+    "Vào ngày đầu tiên, chúng tớ đi bộ quanh thành phố. Chúng tớ học được nhiều biển báo giao thông: \"Công trường đang thi công\", \"Phía trước có trường học\" và \"Cấm rẽ trái\".",
+    "Chúng tớ ở đó đúng dịp lễ Phục sinh, nên cửa hàng nào cũng có trứng sô-cô-la. Đồ ăn thì đắt. Tuy nhiên, chuyến đi thật tuyệt vời, và tớ sẽ không bao giờ quên."
+   ],
+   "words": [
+    ["attraction", "điểm thu hút khách"],
+    ["national flag", "quốc kì"],
+    ["Road work", "công trường đang thi công"],
+    ["School ahead", "phía trước có trường học"],
+    ["No left turn", "cấm rẽ trái"],
+    ["Easter", "lễ Phục sinh"]
+   ]
+  },
+  {
+   "id": "d15",
+   "lesson": "t7",
+   "title": "A film about the Earth",
+   "titleVi": "Bộ phim về Trái Đất",
+   "en": [
+    "Yesterday, our science teacher showed us a documentary about natural wonders of the world. It was very interesting.",
+    "The film showed high mountains, deep seas and animals that are native to Australia. However, some parts were shocking. Many forests are disappearing because people are cutting down trees.",
+    "After the film, we discussed how to save the Earth. We should use renewable sources of energy, and we shouldn't use too many electrical appliances."
+   ],
+   "vi": [
+    "Hôm qua, cô giáo dạy Khoa học cho chúng tớ xem một bộ phim tài liệu về các kì quan thiên nhiên của thế giới. Bộ phim rất thú vị.",
+    "Bộ phim chiếu những ngọn núi cao, những vùng biển sâu và các loài động vật bản địa của nước Úc. Tuy nhiên, một số phần gây sốc. Nhiều khu rừng đang biến mất vì con người đang chặt cây.",
+    "Sau bộ phim, chúng tớ thảo luận cách cứu Trái Đất. Chúng ta nên dùng các nguồn năng lượng tái tạo, và không nên dùng quá nhiều thiết bị điện."
+   ],
+   "words": [
+    ["natural wonder", "kì quan thiên nhiên"],
+    ["native to", "bản địa ở"],
+    ["shocking", "gây sốc"],
+    ["renewable", "tái tạo được"],
+    ["source", "nguồn"],
+    ["electrical appliances", "thiết bị điện"]
+   ]
+  }
+ ]
+}

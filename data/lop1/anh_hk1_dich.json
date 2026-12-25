@@ -1,0 +1,350 @@
+{
+ "title": "Dịch văn Tiếng Anh 1 – Học kỳ 1",
+ "intro": "Con đọc to từng câu tiếng Anh, tự nói nghĩa tiếng Việt cho bố mẹ nghe, rồi mới bấm nút xem bản dịch. Từ in đậm là từ vựng đã học.",
+ "passages": [
+  {
+   "id": "d1",
+   "lesson": "t1",
+   "title": "Hi, Bill!",
+   "titleVi": "Chào Bill!",
+   "en": [
+    "Hi, I'm Bill.",
+    "I have a ball.",
+    "I have a book.",
+    "Bye, Bill!"
+   ],
+   "vi": [
+    "Xin chào, tớ là Bill.",
+    "Tớ có một quả bóng.",
+    "Tớ có một cuốn sách.",
+    "Tạm biệt Bill!"
+   ],
+   "words": [
+    ["ball", "quả bóng"],
+    ["book", "cuốn sách"]
+   ]
+  },
+  {
+   "id": "d2",
+   "lesson": "t1",
+   "title": "My bike",
+   "titleVi": "Xe đạp của tớ",
+   "en": [
+    "Hi, I'm Ba.",
+    "I have a bike.",
+    "I have a car.",
+    "Bye, Ba!"
+   ],
+   "vi": [
+    "Xin chào, tớ là Ba.",
+    "Tớ có một chiếc xe đạp.",
+    "Tớ có một chiếc ô tô.",
+    "Tạm biệt Ba!"
+   ],
+   "words": [
+    ["bike", "xe đạp"],
+    ["car", "ô tô"]
+   ]
+  },
+  {
+   "id": "d3",
+   "lesson": "t1",
+   "title": "A cat and a cake",
+   "titleVi": "Con mèo và cái bánh",
+   "en": [
+    "Hi, I'm Mai.",
+    "I have a cat.",
+    "I have a cake.",
+    "I have a cup."
+   ],
+   "vi": [
+    "Xin chào, tớ là Mai.",
+    "Tớ có một con mèo.",
+    "Tớ có một cái bánh.",
+    "Tớ có một cái cốc."
+   ],
+   "words": [
+    ["cat", "con mèo"],
+    ["cake", "cái bánh"],
+    ["cup", "cái cốc"]
+   ]
+  },
+  {
+   "id": "d4",
+   "lesson": "t2",
+   "title": "My bag",
+   "titleVi": "Cái túi của tớ",
+   "en": [
+    "Hi, I'm Nam.",
+    "This is my bag.",
+    "This is my hat.",
+    "This is my apple."
+   ],
+   "vi": [
+    "Xin chào, tớ là Nam.",
+    "Đây là cái túi của tớ.",
+    "Đây là cái mũ của tớ.",
+    "Đây là quả táo của tớ."
+   ],
+   "words": [
+    ["bag", "cái túi"],
+    ["hat", "cái mũ"],
+    ["apple", "quả táo"]
+   ]
+  },
+  {
+   "id": "d5",
+   "lesson": "t2",
+   "title": "A dog and a duck",
+   "titleVi": "Con chó và con vịt",
+   "en": [
+    "This is a dog.",
+    "This is a duck.",
+    "I have a dog.",
+    "Bye, duck!"
+   ],
+   "vi": [
+    "Đây là một con chó.",
+    "Đây là một con vịt.",
+    "Tớ có một con chó.",
+    "Tạm biệt vịt nhé!"
+   ],
+   "words": [
+    ["dog", "con chó"],
+    ["duck", "con vịt"]
+   ]
+  },
+  {
+   "id": "d6",
+   "lesson": "t2",
+   "title": "My desk",
+   "titleVi": "Bàn học của tớ",
+   "en": [
+    "This is a door.",
+    "This is my desk.",
+    "This is a can.",
+    "This is my book."
+   ],
+   "vi": [
+    "Đây là một cái cửa.",
+    "Đây là bàn học của tớ.",
+    "Đây là một cái lon.",
+    "Đây là cuốn sách của tớ."
+   ],
+   "words": [
+    ["door", "cái cửa"],
+    ["desk", "cái bàn học"],
+    ["can", "cái lon"]
+   ]
+  },
+  {
+   "id": "d7",
+   "lesson": "t3",
+   "title": "I like fish",
+   "titleVi": "Tớ thích ăn cá",
+   "en": [
+    "Hi, I'm Bill.",
+    "I like fish.",
+    "I like chips.",
+    "I like milk."
+   ],
+   "vi": [
+    "Xin chào, tớ là Bill.",
+    "Tớ thích cá.",
+    "Tớ thích khoai tây chiên.",
+    "Tớ thích sữa."
+   ],
+   "words": [
+    ["fish", "cá"],
+    ["chips", "khoai tây chiên"],
+    ["milk", "sữa"]
+   ]
+  },
+  {
+   "id": "d8",
+   "lesson": "t3",
+   "title": "A red pen",
+   "titleVi": "Cái bút màu đỏ",
+   "en": [
+    "I have a pen.",
+    "It's a red pen.",
+    "I have a pencil.",
+    "It's a red pencil."
+   ],
+   "vi": [
+    "Tớ có một cái bút.",
+    "Đó là một cái bút màu đỏ.",
+    "Tớ có một cái bút chì.",
+    "Đó là một cái bút chì màu đỏ."
+   ],
+   "words": [
+    ["red", "màu đỏ"],
+    ["pen", "cái bút"],
+    ["pencil", "bút chì"]
+   ]
+  },
+  {
+   "id": "d9",
+   "lesson": "t3",
+   "title": "The red bell",
+   "titleVi": "Cái chuông màu đỏ",
+   "en": [
+    "This is a bell.",
+    "It's a red bell.",
+    "This is my chicken.",
+    "I like chicken."
+   ],
+   "vi": [
+    "Đây là một cái chuông.",
+    "Đó là một cái chuông màu đỏ.",
+    "Đây là thịt gà của tớ.",
+    "Tớ thích thịt gà."
+   ],
+   "words": [
+    ["bell", "cái chuông"],
+    ["red", "màu đỏ"],
+    ["chicken", "thịt gà"]
+   ]
+  },
+  {
+   "id": "d10",
+   "lesson": "t4",
+   "title": "In the garden",
+   "titleVi": "Trong khu vườn",
+   "en": [
+    "This is a garden.",
+    "There's a gate.",
+    "There's a girl.",
+    "There's a goat."
+   ],
+   "vi": [
+    "Đây là một khu vườn.",
+    "Có một cái cổng.",
+    "Có một bé gái.",
+    "Có một con dê."
+   ],
+   "words": [
+    ["garden", "khu vườn"],
+    ["gate", "cái cổng"],
+    ["girl", "bé gái"],
+    ["goat", "con dê"]
+   ]
+  },
+  {
+   "id": "d11",
+   "lesson": "t4",
+   "title": "Touch your hair",
+   "titleVi": "Chạm vào tóc của bạn",
+   "en": [
+    "There's a horse.",
+    "Touch your head.",
+    "Touch your hair.",
+    "Touch your hand."
+   ],
+   "vi": [
+    "Có một con ngựa.",
+    "Hãy chạm vào đầu của bạn.",
+    "Hãy chạm vào tóc của bạn.",
+    "Hãy chạm vào bàn tay của bạn."
+   ],
+   "words": [
+    ["horse", "con ngựa"],
+    ["head", "cái đầu"],
+    ["hair", "mái tóc"],
+    ["hand", "bàn tay"]
+   ]
+  },
+  {
+   "id": "d12",
+   "lesson": "t5",
+   "title": "Phil and Sue",
+   "titleVi": "Phil và Sue",
+   "en": [
+    "Hi, I'm Phil. I have a ball.",
+    "Hi, I'm Sue. I have an apple.",
+    "Bye, Phil! Bye, Sue!"
+   ],
+   "vi": [
+    "Xin chào, tớ là Phil. Tớ có một quả bóng.",
+    "Xin chào, tớ là Sue. Tớ có một quả táo.",
+    "Tạm biệt Phil! Tạm biệt Sue!"
+   ],
+   "words": [
+    ["ball", "quả bóng"],
+    ["apple", "quả táo"]
+   ]
+  },
+  {
+   "id": "d13",
+   "lesson": "t5",
+   "title": "My cat and my dog",
+   "titleVi": "Con mèo và con chó của tớ",
+   "en": [
+    "This is my cat.",
+    "This is my dog.",
+    "This is a car.",
+    "This is my hat."
+   ],
+   "vi": [
+    "Đây là con mèo của tớ.",
+    "Đây là con chó của tớ.",
+    "Đây là một chiếc ô tô.",
+    "Đây là cái mũ của tớ."
+   ],
+   "words": [
+    ["cat", "con mèo"],
+    ["dog", "con chó"],
+    ["car", "ô tô"],
+    ["hat", "cái mũ"]
+   ]
+  },
+  {
+   "id": "d14",
+   "lesson": "t6",
+   "title": "The goat and the girl",
+   "titleVi": "Con dê và bé gái",
+   "en": [
+    "There's a garden.",
+    "There's a goat.",
+    "There's a girl.",
+    "I like milk."
+   ],
+   "vi": [
+    "Có một khu vườn.",
+    "Có một con dê.",
+    "Có một bé gái.",
+    "Tớ thích sữa."
+   ],
+   "words": [
+    ["garden", "khu vườn"],
+    ["goat", "con dê"],
+    ["girl", "bé gái"],
+    ["milk", "sữa"]
+   ]
+  },
+  {
+   "id": "d15",
+   "lesson": "t6",
+   "title": "My red pencil",
+   "titleVi": "Bút chì đỏ của tớ",
+   "en": [
+    "This is my pencil.",
+    "It's a red pencil.",
+    "There's a bell.",
+    "Touch your head. Bye!"
+   ],
+   "vi": [
+    "Đây là bút chì của tớ.",
+    "Đó là một cái bút chì màu đỏ.",
+    "Có một cái chuông.",
+    "Hãy chạm vào đầu của bạn. Tạm biệt!"
+   ],
+   "words": [
+    ["pencil", "bút chì"],
+    ["red", "màu đỏ"],
+    ["bell", "cái chuông"],
+    ["head", "cái đầu"]
+   ]
+  }
+ ]
+}

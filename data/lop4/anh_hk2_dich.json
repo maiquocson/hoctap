@@ -1,0 +1,375 @@
+{
+ "title": "Dịch văn Tiếng Anh 4 – Học kỳ 2",
+ "intro": "Con đọc bài tiếng Anh, tự dịch ra vở trước, rồi mới bấm nút để so với bản dịch. Từ in đậm là từ vựng của Unit, cần học thuộc.",
+ "passages": [
+  {
+   "id": "d1",
+   "lesson": "t1",
+   "title": "My home",
+   "titleVi": "Nhà của tớ",
+   "en": [
+    "Hi, I'm Hoa. I live in a flat at 20 Tran Phu Street. It's a busy street.",
+    "My flat is small, but it is nice. I live there with my parents and my brother.",
+    "Where do you live? What's the street like?"
+   ],
+   "vi": [
+    "Chào bạn, tớ là Hoa. Tớ sống trong một căn hộ ở số 20 phố Trần Phú. Đó là một con phố đông đúc.",
+    "Căn hộ của tớ nhỏ nhưng đẹp. Tớ sống ở đó cùng bố mẹ và em trai.",
+    "Bạn sống ở đâu? Con phố đó như thế nào?"
+   ],
+   "words": [
+    ["flat", "căn hộ"],
+    ["street", "đường phố"],
+    ["busy", "đông đúc, nhộn nhịp"],
+    ["small", "nhỏ"],
+    ["live", "sống"]
+   ]
+  },
+  {
+   "id": "d2",
+   "lesson": "t1",
+   "title": "My grandparents' village",
+   "titleVi": "Ngôi làng của ông bà tớ",
+   "en": [
+    "My grandparents live in a small village. It's quiet and beautiful.",
+    "They have a big house. There is a garden behind the house. There are many flowers in the garden.",
+    "I live in the city. My street is noisy, so I like the village."
+   ],
+   "vi": [
+    "Ông bà tớ sống ở một ngôi làng nhỏ. Làng yên tĩnh và đẹp.",
+    "Ông bà có một ngôi nhà to. Có một khu vườn phía sau nhà. Có nhiều hoa trong vườn.",
+    "Tớ sống ở thành phố. Con phố của tớ ồn ào nên tớ thích ngôi làng."
+   ],
+   "words": [
+    ["village", "ngôi làng"],
+    ["quiet", "yên tĩnh"],
+    ["beautiful", "đẹp"],
+    ["house", "ngôi nhà"],
+    ["garden", "khu vườn"],
+    ["city", "thành phố"],
+    ["noisy", "ồn ào"]
+   ]
+  },
+  {
+   "id": "d3",
+   "lesson": "t2",
+   "title": "My family's jobs",
+   "titleVi": "Nghề nghiệp của gia đình tớ",
+   "en": [
+    "There are five people in my family. My father is a policeman. My mother is a nurse. She works at a hospital.",
+    "My brother is an office worker. My sister is a teacher. She works at a school.",
+    "I am a pupil. I want to be an actor."
+   ],
+   "vi": [
+    "Gia đình tớ có năm người. Bố tớ là cảnh sát. Mẹ tớ là y tá. Mẹ làm việc ở bệnh viện.",
+    "Anh trai tớ là nhân viên văn phòng. Chị gái tớ là giáo viên. Chị ấy làm việc ở trường học.",
+    "Tớ là học sinh. Tớ muốn trở thành diễn viên."
+   ],
+   "words": [
+    ["policeman", "cảnh sát"],
+    ["nurse", "y tá"],
+    ["hospital", "bệnh viện"],
+    ["office worker", "nhân viên văn phòng"],
+    ["teacher", "giáo viên"],
+    ["actor", "diễn viên"]
+   ]
+  },
+  {
+   "id": "d4",
+   "lesson": "t2",
+   "title": "Where does he work?",
+   "titleVi": "Ông ấy làm việc ở đâu?",
+   "en": [
+    "What does your father do, Nam? He's a farmer. Where does he work? He works on a farm.",
+    "Does your mother work on a farm, too? No, she doesn't. She works at a factory. She is a worker.",
+    "My aunt is a doctor. She works at a nursing home."
+   ],
+   "vi": [
+    "Bố bạn làm nghề gì, Nam? Bố tớ là nông dân. Bố bạn làm việc ở đâu? Bố làm việc ở trang trại.",
+    "Mẹ bạn cũng làm việc ở trang trại à? Không phải. Mẹ tớ làm việc ở nhà máy. Mẹ là công nhân.",
+    "Cô tớ là bác sĩ. Cô làm việc ở viện dưỡng lão."
+   ],
+   "words": [
+    ["farmer", "nông dân"],
+    ["farm", "trang trại"],
+    ["factory", "nhà máy"],
+    ["worker", "công nhân"],
+    ["doctor", "bác sĩ"],
+    ["nursing home", "viện dưỡng lão"]
+   ]
+  },
+  {
+   "id": "d5",
+   "lesson": "t3",
+   "title": "My brother and my sister",
+   "titleVi": "Anh trai và chị gái của tớ",
+   "en": [
+    "Do you have a brother? Yes, I do. What does he look like? He's tall. He has a round face and short hair.",
+    "My sister is short and slim. She has long hair and big eyes.",
+    "I love my brother and my sister."
+   ],
+   "vi": [
+    "Bạn có anh trai không? Tớ có. Anh ấy trông như thế nào? Anh ấy cao. Anh ấy có khuôn mặt tròn và mái tóc ngắn.",
+    "Chị gái tớ thấp và mảnh khảnh. Chị ấy có mái tóc dài và đôi mắt to.",
+    "Tớ yêu anh trai và chị gái của tớ."
+   ],
+   "words": [
+    ["tall", "cao"],
+    ["round face", "khuôn mặt tròn"],
+    ["short hair", "tóc ngắn"],
+    ["slim", "mảnh khảnh"],
+    ["long hair", "tóc dài"],
+    ["big eyes", "đôi mắt to"]
+   ]
+  },
+  {
+   "id": "d6",
+   "lesson": "t3",
+   "title": "A photo of my family",
+   "titleVi": "Bức ảnh gia đình tớ",
+   "en": [
+    "Look at this photo. This is my grandfather. He's sixty years old. He's big.",
+    "This is my father. He's forty. He's tall and slim. My mother has long hair and a round face.",
+    "That's me! I have short hair and big eyes."
+   ],
+   "vi": [
+    "Hãy nhìn bức ảnh này. Đây là ông tớ. Ông sáu mươi tuổi. Ông to lớn.",
+    "Đây là bố tớ. Bố bốn mươi tuổi. Bố cao và mảnh khảnh. Mẹ tớ có mái tóc dài và khuôn mặt tròn.",
+    "Kia là tớ! Tớ có mái tóc ngắn và đôi mắt to."
+   ],
+   "words": [
+    ["sixty", "sáu mươi"],
+    ["forty", "bốn mươi"],
+    ["tall", "cao"],
+    ["slim", "mảnh khảnh"],
+    ["long hair", "tóc dài"],
+    ["round face", "khuôn mặt tròn"],
+    ["short hair", "tóc ngắn"]
+   ]
+  },
+  {
+   "id": "d7",
+   "lesson": "t4",
+   "title": "My Sunday",
+   "titleVi": "Chủ nhật của tớ",
+   "en": [
+    "On Sundays, I am at home with my family. In the morning, I clean the floor and my mother washes the clothes.",
+    "At noon, I help with the cooking. My father washes the dishes.",
+    "In the afternoon, I read books. In the evening, we watch TV together."
+   ],
+   "vi": [
+    "Vào các ngày Chủ nhật, tớ ở nhà cùng gia đình. Buổi sáng, tớ lau nhà và mẹ tớ giặt quần áo.",
+    "Buổi trưa, tớ giúp nấu ăn. Bố tớ rửa bát.",
+    "Buổi chiều, tớ đọc sách. Buổi tối, cả nhà cùng xem ti vi."
+   ],
+   "words": [
+    ["morning", "buổi sáng"],
+    ["clean the floor", "lau nhà"],
+    ["washes the clothes", "giặt quần áo"],
+    ["at noon", "vào buổi trưa"],
+    ["cooking", "nấu ăn"],
+    ["washes the dishes", "rửa bát"],
+    ["read books", "đọc sách"],
+    ["evening", "buổi tối"],
+    ["watch TV", "xem ti vi"]
+   ]
+  },
+  {
+   "id": "d8",
+   "lesson": "t4",
+   "title": "When do you watch TV?",
+   "titleVi": "Bạn xem ti vi khi nào?",
+   "en": [
+    "What's your hobby, Mai? I like listening to music. When do you listen to music? In the evening.",
+    "When do you do the housework, Ben? I do the housework in the afternoon.",
+    "What does your father do in the morning? He cooks. What does your mother do? She reads books."
+   ],
+   "vi": [
+    "Sở thích của bạn là gì, Mai? Tớ thích nghe nhạc. Bạn nghe nhạc khi nào? Vào buổi tối.",
+    "Bạn làm việc nhà khi nào, Ben? Tớ làm việc nhà vào buổi chiều.",
+    "Bố bạn làm gì vào buổi sáng? Bố tớ nấu ăn. Mẹ bạn làm gì? Mẹ tớ đọc sách."
+   ],
+   "words": [
+    ["listen to music", "nghe nhạc"],
+    ["evening", "buổi tối"],
+    ["do the housework", "làm việc nhà"],
+    ["afternoon", "buổi chiều"],
+    ["morning", "buổi sáng"],
+    ["cook", "nấu ăn"]
+   ]
+  },
+  {
+   "id": "d9",
+   "lesson": "t5",
+   "title": "My family's weekend",
+   "titleVi": "Cuối tuần của gia đình tớ",
+   "en": [
+    "My family is busy at the weekend. On Saturdays, my father goes to the sports centre. He plays tennis there.",
+    "My mother goes to the shopping centre. My sister goes to the cinema and watches films.",
+    "I go to the swimming pool. On Sundays, my mother cooks meals and we have dinner together."
+   ],
+   "vi": [
+    "Gia đình tớ bận rộn vào cuối tuần. Vào các ngày thứ Bảy, bố tớ đến trung tâm thể thao. Bố chơi quần vợt ở đó.",
+    "Mẹ tớ đến trung tâm mua sắm. Chị gái tớ đến rạp chiếu phim và xem phim.",
+    "Tớ đến bể bơi. Vào các ngày Chủ nhật, mẹ tớ nấu ăn và cả nhà cùng ăn tối."
+   ],
+   "words": [
+    ["weekend", "cuối tuần"],
+    ["sports centre", "trung tâm thể thao"],
+    ["tennis", "quần vợt"],
+    ["shopping centre", "trung tâm mua sắm"],
+    ["cinema", "rạp chiếu phim"],
+    ["watches films", "xem phim"],
+    ["swimming pool", "bể bơi"],
+    ["cooks meals", "nấu các bữa ăn"]
+   ]
+  },
+  {
+   "id": "d10",
+   "lesson": "t5",
+   "title": "Lucy's mother",
+   "titleVi": "Mẹ của Lucy",
+   "en": [
+    "Where does your mother go on Sundays, Lucy? She goes to the sports centre.",
+    "What does she do there? She does yoga. Is your brother at home on Sundays? No, he isn't. He goes to the swimming pool.",
+    "I stay at home with my father. We watch television."
+   ],
+   "vi": [
+    "Mẹ bạn đi đâu vào các ngày Chủ nhật, Lucy? Mẹ tớ đến trung tâm thể thao.",
+    "Mẹ bạn làm gì ở đó? Mẹ tớ tập yoga. Anh trai bạn có ở nhà vào các ngày Chủ nhật không? Không. Anh ấy đến bể bơi.",
+    "Tớ ở nhà với bố. Bố con tớ xem ti vi."
+   ],
+   "words": [
+    ["sports centre", "trung tâm thể thao"],
+    ["does yoga", "tập yoga"],
+    ["at home", "ở nhà"],
+    ["swimming pool", "bể bơi"],
+    ["television", "ti vi"]
+   ]
+  },
+  {
+   "id": "d11",
+   "lesson": "t6",
+   "title": "The weather",
+   "titleVi": "Thời tiết",
+   "en": [
+    "Last weekend, I was in Da Lat with my family. The weather was cloudy and windy. We were at a bakery. The bread was very good.",
+    "Today it's sunny in my city. \"Do you want to go to the water park, Linh?\" \"Great! Let's go.\""
+   ],
+   "vi": [
+    "Cuối tuần trước, tớ đã ở Đà Lạt cùng gia đình. Trời nhiều mây và có gió. Chúng tớ đã ở một tiệm bánh. Bánh mì rất ngon.",
+    "Hôm nay ở thành phố tớ trời nắng. \"Bạn có muốn đi công viên nước không, Linh?\" \"Tuyệt! Đi thôi.\""
+   ],
+   "words": [
+    ["weather", "thời tiết"],
+    ["cloudy", "nhiều mây"],
+    ["windy", "có gió"],
+    ["bakery", "tiệm bánh"],
+    ["sunny", "có nắng"],
+    ["water park", "công viên nước"]
+   ]
+  },
+  {
+   "id": "d12",
+   "lesson": "t6",
+   "title": "The way to the bookshop",
+   "titleVi": "Đường đến hiệu sách",
+   "en": [
+    "Tony wants to buy a book. \"How can I get to the bookshop?\" he asks.",
+    "\"Go straight and turn right. The bookshop is on the left,\" says Mai.",
+    "Tony looks at the sign. What does it say? It says \"Stop\". He stops, looks and listens. Then he goes to the bookshop."
+   ],
+   "vi": [
+    "Tony muốn mua một quyển sách. \"Làm sao để tớ đến được hiệu sách?\" bạn ấy hỏi.",
+    "\"Bạn đi thẳng rồi rẽ phải. Hiệu sách ở bên trái,\" Mai nói.",
+    "Tony nhìn biển báo. Biển báo nói gì? Nó báo \"Dừng lại\". Bạn ấy dừng lại, nhìn và nghe. Sau đó bạn ấy đi đến hiệu sách."
+   ],
+   "words": [
+    ["bookshop", "hiệu sách"],
+    ["go straight", "đi thẳng"],
+    ["turn right", "rẽ phải"],
+    ["on the left", "ở bên trái"],
+    ["stop", "dừng lại"]
+   ]
+  },
+  {
+   "id": "d13",
+   "lesson": "t7",
+   "title": "At the shopping centre",
+   "titleVi": "Ở trung tâm mua sắm",
+   "en": [
+    "I'm at the shopping centre with my mother. The gift shop is near the bakery. The shoe shop is opposite the bookshop.",
+    "\"Excuse me! How much is the T-shirt?\" \"It's eighty thousand dong.\" \"And how much is the skirt?\" \"It's ninety thousand dong.\"",
+    "My mother buys the T-shirt for me. It's so nice!"
+   ],
+   "vi": [
+    "Tớ đang ở trung tâm mua sắm cùng mẹ. Cửa hàng quà tặng ở gần tiệm bánh. Cửa hàng giày đối diện hiệu sách.",
+    "\"Xin lỗi! Cái áo phông giá bao nhiêu ạ?\" \"Nó giá tám mươi nghìn đồng.\" \"Thế cái chân váy giá bao nhiêu ạ?\" \"Nó giá chín mươi nghìn đồng.\"",
+    "Mẹ mua cái áo phông cho tớ. Nó đẹp quá!"
+   ],
+   "words": [
+    ["gift shop", "cửa hàng quà tặng"],
+    ["near", "gần"],
+    ["shoe shop", "cửa hàng giày"],
+    ["opposite", "đối diện"],
+    ["T-shirt", "áo phông"],
+    ["skirt", "chân váy"],
+    ["eighty", "tám mươi"],
+    ["ninety", "chín mươi"]
+   ]
+  },
+  {
+   "id": "d14",
+   "lesson": "t7",
+   "title": "The animals at the zoo",
+   "titleVi": "Các con vật ở sở thú",
+   "en": [
+    "Today my class is at the zoo. What are these animals? They're giraffes. They have long necks and long legs. They run quickly.",
+    "Nam likes lions because they roar loudly. Mary likes peacocks because they dance beautifully.",
+    "I like birds because they sing merrily. I don't like crocodiles!"
+   ],
+   "vi": [
+    "Hôm nay lớp tớ đi sở thú. Những con vật này là gì? Chúng là hươu cao cổ. Chúng có cổ dài và chân dài. Chúng chạy nhanh.",
+    "Nam thích sư tử vì chúng gầm to. Mary thích công vì chúng múa đẹp.",
+    "Tớ thích chim vì chúng hót vui. Tớ không thích cá sấu!"
+   ],
+   "words": [
+    ["giraffe", "hươu cao cổ"],
+    ["neck", "cái cổ"],
+    ["quickly", "nhanh"],
+    ["lion", "sư tử"],
+    ["loudly", "to, ầm ĩ"],
+    ["peacock", "con công"],
+    ["beautifully", "đẹp"],
+    ["bird", "chim"],
+    ["merrily", "vui vẻ"],
+    ["crocodile", "cá sấu"]
+   ]
+  },
+  {
+   "id": "d15",
+   "lesson": "t8",
+   "title": "At summer camp",
+   "titleVi": "Ở trại hè",
+   "en": [
+    "It's sunny today. My friends and I are at the campsite. We're happy.",
+    "What's Nam doing? He's putting up a tent. Ben and Bill are building a campfire.",
+    "What are the girls doing? They're singing songs and dancing around the campfire. Our teacher is telling a story, and I am taking photos."
+   ],
+   "vi": [
+    "Hôm nay trời nắng. Tớ và các bạn đang ở khu cắm trại. Chúng tớ rất vui.",
+    "Nam đang làm gì? Bạn ấy đang dựng lều. Ben và Bill đang đốt lửa trại.",
+    "Các bạn nữ đang làm gì? Các bạn ấy đang hát và nhảy múa quanh lửa trại. Cô giáo đang kể chuyện, còn tớ đang chụp ảnh."
+   ],
+   "words": [
+    ["campsite", "khu cắm trại"],
+    ["tent", "cái lều"],
+    ["building a campfire", "đốt lửa trại"],
+    ["singing songs", "hát"],
+    ["dancing", "nhảy múa"],
+    ["telling a story", "kể chuyện"],
+    ["photo", "bức ảnh"]
+   ]
+  }
+ ]
+}

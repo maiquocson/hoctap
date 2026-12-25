@@ -1,0 +1,350 @@
+{
+ "title": "Dịch văn Tiếng Anh 3 – Học kỳ 1",
+ "intro": "Con đọc bài tiếng Anh, tự dịch ra vở trước, rồi mới bấm nút để so với bản dịch. Từ in đậm là từ vựng của Unit, cần học thuộc.",
+ "passages": [
+  {
+   "id": "d1",
+   "lesson": "t1",
+   "title": "Hello, Linh!",
+   "titleVi": "Xin chào Linh!",
+   "en": [
+    "Hello. My name's Linh. What's your name?",
+    "Hi, Linh. I'm Ben. How are you?",
+    "I'm fine, thank you. Goodbye, Ben!"
+   ],
+   "vi": [
+    "Xin chào. Tên tớ là Linh. Tên bạn là gì?",
+    "Chào Linh. Tớ là Ben. Bạn có khoẻ không?",
+    "Tớ khoẻ, cảm ơn bạn. Tạm biệt Ben!"
+   ],
+   "words": [
+    ["hello", "xin chào"],
+    ["name", "tên"],
+    ["fine", "khoẻ"],
+    ["thank you", "cảm ơn"],
+    ["goodbye", "tạm biệt"]
+   ]
+  },
+  {
+   "id": "d2",
+   "lesson": "t1",
+   "title": "I'm eight years old",
+   "titleVi": "Tớ tám tuổi",
+   "en": [
+    "Hi. I'm Mary. I'm eight years old.",
+    "How old are you, Nam?",
+    "I'm nine years old. Bye, Mary!"
+   ],
+   "vi": [
+    "Chào bạn. Tớ là Mary. Tớ tám tuổi.",
+    "Bạn bao nhiêu tuổi, Nam?",
+    "Tớ chín tuổi. Tạm biệt Mary!"
+   ],
+   "words": [
+    ["eight", "tám"],
+    ["nine", "chín"],
+    ["how old", "bao nhiêu tuổi"],
+    ["bye", "tạm biệt"]
+   ]
+  },
+  {
+   "id": "d3",
+   "lesson": "t2",
+   "title": "My friend Lucy",
+   "titleVi": "Bạn Lucy của tớ",
+   "en": [
+    "Hello. I'm Mai. This is Lucy. She's my friend.",
+    "Who's that? It's Bill. He's my friend, too.",
+    "Is that Nam? Yes, it is."
+   ],
+   "vi": [
+    "Xin chào. Tớ là Mai. Đây là Lucy. Bạn ấy là bạn của tớ.",
+    "Kia là ai? Đó là Bill. Bạn ấy cũng là bạn của tớ.",
+    "Kia có phải là Nam không? Đúng rồi."
+   ],
+   "words": [
+    ["friend", "bạn bè"],
+    ["this", "đây"],
+    ["that", "kia"],
+    ["yes", "đúng, vâng"]
+   ]
+  },
+  {
+   "id": "d4",
+   "lesson": "t2",
+   "title": "My teacher",
+   "titleVi": "Cô giáo của tớ",
+   "en": [
+    "Look! Who's this? This is my teacher, Ms Hoa.",
+    "Is that Ms Hoa? No, it isn't. It's Mr Long.",
+    "Mr Long is my teacher, too."
+   ],
+   "vi": [
+    "Nhìn kìa! Đây là ai? Đây là cô giáo của tớ, cô Hoa.",
+    "Kia có phải là cô Hoa không? Không phải. Đó là thầy Long.",
+    "Thầy Long cũng là thầy giáo của tớ."
+   ],
+   "words": [
+    ["teacher", "giáo viên"],
+    ["Ms", "cô"],
+    ["Mr", "thầy"],
+    ["no", "không"]
+   ]
+  },
+  {
+   "id": "d5",
+   "lesson": "t3",
+   "title": "My face",
+   "titleVi": "Khuôn mặt của tớ",
+   "en": [
+    "Hi, I'm Ben. This is my face.",
+    "What's this? It's a nose. What's that? It's a mouth.",
+    "I have two eyes and two ears."
+   ],
+   "vi": [
+    "Chào bạn, tớ là Ben. Đây là khuôn mặt của tớ.",
+    "Đây là cái gì? Đó là một cái mũi. Kia là cái gì? Đó là một cái miệng.",
+    "Tớ có hai mắt và hai tai."
+   ],
+   "words": [
+    ["face", "khuôn mặt"],
+    ["nose", "mũi"],
+    ["mouth", "miệng"],
+    ["eye", "mắt"],
+    ["ear", "tai"]
+   ]
+  },
+  {
+   "id": "d6",
+   "lesson": "t3",
+   "title": "Touch your hair",
+   "titleVi": "Chạm vào tóc của con",
+   "en": [
+    "Let's play! Touch your hair. Touch your ears.",
+    "Open your mouth. Close your eyes.",
+    "Now open your eyes and touch my hand!"
+   ],
+   "vi": [
+    "Chúng mình chơi nhé! Hãy chạm vào tóc của bạn. Hãy chạm vào tai của bạn.",
+    "Hãy mở miệng ra. Hãy nhắm mắt lại.",
+    "Bây giờ hãy mở mắt ra và chạm vào tay tớ!"
+   ],
+   "words": [
+    ["touch", "chạm vào"],
+    ["hair", "tóc"],
+    ["open", "mở"],
+    ["close", "nhắm, đóng"],
+    ["hand", "bàn tay"]
+   ]
+  },
+  {
+   "id": "d7",
+   "lesson": "t4",
+   "title": "My hobby",
+   "titleVi": "Sở thích của tớ",
+   "en": [
+    "Hello. I'm Linh. My hobby is singing. What's your hobby, Ben?",
+    "It's swimming. I like running, too.",
+    "This is my friend Lucy. Her hobby is dancing."
+   ],
+   "vi": [
+    "Xin chào. Tớ là Linh. Sở thích của tớ là hát. Sở thích của bạn là gì, Ben?",
+    "Đó là bơi. Tớ cũng thích chạy bộ.",
+    "Đây là Lucy, bạn của tớ. Sở thích của bạn ấy là nhảy múa."
+   ],
+   "words": [
+    ["hobby", "sở thích"],
+    ["singing", "hát"],
+    ["swimming", "bơi"],
+    ["running", "chạy bộ"],
+    ["dancing", "nhảy múa"]
+   ]
+  },
+  {
+   "id": "d8",
+   "lesson": "t4",
+   "title": "Painting and cooking",
+   "titleVi": "Vẽ tranh và nấu ăn",
+   "en": [
+    "I'm Nam. I have two friends, Mary and Bill.",
+    "Mary's hobby is painting. Bill's hobby is cooking.",
+    "My hobby is drawing. I like walking, too."
+   ],
+   "vi": [
+    "Tớ là Nam. Tớ có hai người bạn, Mary và Bill.",
+    "Sở thích của Mary là vẽ tranh. Sở thích của Bill là nấu ăn.",
+    "Sở thích của tớ là vẽ. Tớ cũng thích đi bộ."
+   ],
+   "words": [
+    ["painting", "vẽ tranh, tô màu"],
+    ["cooking", "nấu ăn"],
+    ["drawing", "vẽ"],
+    ["walking", "đi bộ"]
+   ]
+  },
+  {
+   "id": "d9",
+   "lesson": "t5",
+   "title": "Our school",
+   "titleVi": "Trường của chúng tớ",
+   "en": [
+    "This is our school. This is our classroom.",
+    "Is that our library? No, it isn't. It's our music room.",
+    "Let's go to the playground. OK, let's go!"
+   ],
+   "vi": [
+    "Đây là trường của chúng tớ. Đây là lớp học của chúng tớ.",
+    "Kia có phải là thư viện của chúng ta không? Không phải. Đó là phòng âm nhạc của chúng ta.",
+    "Chúng mình hãy ra sân chơi nhé. Được, đi thôi!"
+   ],
+   "words": [
+    ["school", "trường học"],
+    ["classroom", "lớp học"],
+    ["library", "thư viện"],
+    ["music room", "phòng âm nhạc"],
+    ["playground", "sân chơi"]
+   ]
+  },
+  {
+   "id": "d10",
+   "lesson": "t5",
+   "title": "In the classroom",
+   "titleVi": "Trong lớp học",
+   "en": [
+    "Good morning, class. Sit down, please. Open your book.",
+    "May I come in, Ms Hoa? Yes, you can.",
+    "Don't talk, please. Now close your book and stand up."
+   ],
+   "vi": [
+    "Chào buổi sáng cả lớp. Mời các con ngồi xuống. Hãy mở sách ra.",
+    "Con vào lớp được không ạ, cô Hoa? Được, con vào đi.",
+    "Các con đừng nói chuyện nhé. Bây giờ hãy gấp sách lại và đứng lên."
+   ],
+   "words": [
+    ["sit down", "ngồi xuống"],
+    ["open", "mở"],
+    ["May I come in", "con vào được không ạ"],
+    ["Don't talk", "đừng nói chuyện"],
+    ["stand up", "đứng lên"]
+   ]
+  },
+  {
+   "id": "d11",
+   "lesson": "t6",
+   "title": "My school bag",
+   "titleVi": "Cặp sách của tớ",
+   "en": [
+    "This is my school bag. It's blue.",
+    "I have a red pen, a yellow pencil and a green ruler.",
+    "I have two notebooks. They're white."
+   ],
+   "vi": [
+    "Đây là cặp sách của tớ. Nó màu xanh dương.",
+    "Tớ có một cái bút đỏ, một cái bút chì vàng và một cái thước kẻ xanh lá cây.",
+    "Tớ có hai quyển vở. Chúng màu trắng."
+   ],
+   "words": [
+    ["school bag", "cặp sách"],
+    ["blue", "xanh dương"],
+    ["pen", "bút mực"],
+    ["pencil", "bút chì"],
+    ["ruler", "thước kẻ"],
+    ["notebook", "quyển vở"],
+    ["white", "trắng"]
+   ]
+  },
+  {
+   "id": "d12",
+   "lesson": "t6",
+   "title": "Do you have an eraser?",
+   "titleVi": "Bạn có cục tẩy không?",
+   "en": [
+    "Do you have an eraser, Mai? Yes, I do. It's pink.",
+    "Do you have a pencil case? No, I don't.",
+    "What colour are your books? They're orange and brown."
+   ],
+   "vi": [
+    "Bạn có cục tẩy không, Mai? Có. Nó màu hồng.",
+    "Bạn có hộp bút không? Tớ không có.",
+    "Những quyển sách của bạn màu gì? Chúng màu cam và màu nâu."
+   ],
+   "words": [
+    ["eraser", "cục tẩy"],
+    ["pink", "hồng"],
+    ["pencil case", "hộp bút"],
+    ["colour", "màu sắc"],
+    ["book", "quyển sách"],
+    ["orange", "màu cam"],
+    ["brown", "nâu"]
+   ]
+  },
+  {
+   "id": "d13",
+   "lesson": "t6",
+   "title": "Ben's pencil case",
+   "titleVi": "Hộp bút của Ben",
+   "en": [
+    "This is Ben. He is my friend. This is his pencil case. It's black.",
+    "What colour are the pens? They're purple.",
+    "What colour is the ruler? It's white. I like it!"
+   ],
+   "vi": [
+    "Đây là Ben. Bạn ấy là bạn của tớ. Đây là hộp bút của bạn ấy. Nó màu đen.",
+    "Những cái bút màu gì? Chúng màu tím.",
+    "Cái thước kẻ màu gì? Nó màu trắng. Tớ thích nó!"
+   ],
+   "words": [
+    ["pencil case", "hộp bút"],
+    ["black", "đen"],
+    ["purple", "tím"],
+    ["ruler", "thước kẻ"],
+    ["white", "trắng"]
+   ]
+  },
+  {
+   "id": "d14",
+   "lesson": "t7",
+   "title": "At break time",
+   "titleVi": "Vào giờ ra chơi",
+   "en": [
+    "It's break time. I play football with Nam and Ben.",
+    "What do you do at break time, Mary? I play badminton.",
+    "Linh and Lucy play chess. I like break time!"
+   ],
+   "vi": [
+    "Đến giờ ra chơi rồi. Tớ chơi bóng đá với Nam và Ben.",
+    "Bạn làm gì vào giờ ra chơi, Mary? Tớ chơi cầu lông.",
+    "Linh và Lucy chơi cờ vua. Tớ thích giờ ra chơi!"
+   ],
+   "words": [
+    ["break time", "giờ ra chơi"],
+    ["play football", "chơi bóng đá"],
+    ["badminton", "cầu lông"],
+    ["chess", "cờ vua"]
+   ]
+  },
+  {
+   "id": "d15",
+   "lesson": "t7",
+   "title": "Do you like playing basketball?",
+   "titleVi": "Bạn có thích chơi bóng rổ không?",
+   "en": [
+    "Do you like playing basketball, Bill? Yes, I do.",
+    "Do you like playing volleyball? No, I don't. I like table tennis.",
+    "I chat with friends at break time. We do puzzles, too."
+   ],
+   "vi": [
+    "Bạn có thích chơi bóng rổ không, Bill? Có, tớ thích.",
+    "Bạn có thích chơi bóng chuyền không? Không. Tớ thích bóng bàn.",
+    "Tớ nói chuyện với bạn bè vào giờ ra chơi. Chúng tớ cũng chơi xếp hình."
+   ],
+   "words": [
+    ["basketball", "bóng rổ"],
+    ["volleyball", "bóng chuyền"],
+    ["table tennis", "bóng bàn"],
+    ["chat with friends", "nói chuyện với bạn bè"],
+    ["do puzzles", "chơi xếp hình"]
+   ]
+  }
+ ]
+}

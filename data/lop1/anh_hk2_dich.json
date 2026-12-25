@@ -1,0 +1,350 @@
+{
+ "title": "Dịch văn Tiếng Anh 1 – Học kỳ 2",
+ "intro": "Con đọc to từng câu tiếng Anh, tự nói nghĩa tiếng Việt cho bố mẹ nghe, rồi mới bấm nút xem bản dịch. Từ in đậm là từ vựng đã học.",
+ "passages": [
+  {
+   "id": "d1",
+   "lesson": "t1",
+   "title": "In the shop",
+   "titleVi": "Trong cửa hàng",
+   "en": [
+    "This is a shop.",
+    "There's a clock.",
+    "There's a pot.",
+    "How many clocks? One."
+   ],
+   "vi": [
+    "Đây là một cửa hàng.",
+    "Có một cái đồng hồ.",
+    "Có một cái nồi.",
+    "Có bao nhiêu cái đồng hồ? Một."
+   ],
+   "words": [
+    ["shop", "cửa hàng"],
+    ["clock", "đồng hồ"],
+    ["pot", "cái nồi"],
+    ["one", "một"]
+   ]
+  },
+  {
+   "id": "d2",
+   "lesson": "t1",
+   "title": "Two mops",
+   "titleVi": "Hai cây lau nhà",
+   "en": [
+    "How many mops? Two.",
+    "How many locks? Three.",
+    "How many pots? Five."
+   ],
+   "vi": [
+    "Có bao nhiêu cây lau nhà? Hai.",
+    "Có bao nhiêu ổ khoá? Ba.",
+    "Có bao nhiêu cái nồi? Năm."
+   ],
+   "words": [
+    ["mop", "cây lau nhà"],
+    ["lock", "ổ khoá"],
+    ["pot", "cái nồi"],
+    ["two", "hai"],
+    ["three", "ba"],
+    ["five", "năm"]
+   ]
+  },
+  {
+   "id": "d3",
+   "lesson": "t2",
+   "title": "At the zoo",
+   "titleVi": "Ở vườn thú",
+   "en": [
+    "This is a zoo.",
+    "That's a monkey.",
+    "There's a mango.",
+    "There's a mouse."
+   ],
+   "vi": [
+    "Đây là một vườn thú.",
+    "Đó là một con khỉ.",
+    "Có một quả xoài.",
+    "Có một con chuột."
+   ],
+   "words": [
+    ["zoo", "vườn thú"],
+    ["monkey", "con khỉ"],
+    ["mango", "quả xoài"],
+    ["mouse", "con chuột"]
+   ]
+  },
+  {
+   "id": "d4",
+   "lesson": "t2",
+   "title": "My mother",
+   "titleVi": "Mẹ của tớ",
+   "en": [
+    "Hi, I'm Mai.",
+    "That's my mother.",
+    "I have a mango.",
+    "That's a mouse. Bye, mouse!"
+   ],
+   "vi": [
+    "Xin chào, tớ là Mai.",
+    "Đó là mẹ của tớ.",
+    "Tớ có một quả xoài.",
+    "Đó là một con chuột. Tạm biệt chuột nhé!"
+   ],
+   "words": [
+    ["mother", "mẹ"],
+    ["mango", "quả xoài"],
+    ["mouse", "con chuột"]
+   ]
+  },
+  {
+   "id": "d5",
+   "lesson": "t3",
+   "title": "At the bus stop",
+   "titleVi": "Ở trạm xe buýt",
+   "en": [
+    "Look at the bus.",
+    "Look at the truck.",
+    "Look at Ba. He's running."
+   ],
+   "vi": [
+    "Nhìn xe buýt kìa.",
+    "Nhìn xe tải kìa.",
+    "Nhìn Ba kìa. Bạn ấy đang chạy."
+   ],
+   "words": [
+    ["bus", "xe buýt"],
+    ["truck", "xe tải"],
+    ["running", "đang chạy"]
+   ]
+  },
+  {
+   "id": "d6",
+   "lesson": "t3",
+   "title": "Look at the sun",
+   "titleVi": "Nhìn mặt trời kìa",
+   "en": [
+    "Look at the sun.",
+    "There's a girl.",
+    "She's running.",
+    "There's a red bus."
+   ],
+   "vi": [
+    "Nhìn mặt trời kìa.",
+    "Có một bé gái.",
+    "Bạn ấy đang chạy.",
+    "Có một chiếc xe buýt màu đỏ."
+   ],
+   "words": [
+    ["sun", "mặt trời"],
+    ["running", "đang chạy"],
+    ["bus", "xe buýt"]
+   ]
+  },
+  {
+   "id": "d7",
+   "lesson": "t4",
+   "title": "At the lake",
+   "titleVi": "Ở hồ",
+   "en": [
+    "Look at the lake.",
+    "Look at Lucy.",
+    "Look at her. She's running.",
+    "There's a leaf."
+   ],
+   "vi": [
+    "Nhìn cái hồ kìa.",
+    "Nhìn Lucy kìa.",
+    "Nhìn bạn ấy kìa. Bạn ấy đang chạy.",
+    "Có một chiếc lá."
+   ],
+   "words": [
+    ["lake", "cái hồ"],
+    ["her", "bạn ấy (bạn gái)"],
+    ["leaf", "chiếc lá"]
+   ]
+  },
+  {
+   "id": "d8",
+   "lesson": "t4",
+   "title": "Lucy and the lemons",
+   "titleVi": "Lucy và những quả chanh",
+   "en": [
+    "This is Lucy.",
+    "Look at the lemons.",
+    "How many lemons? Four.",
+    "Look at him. He's running."
+   ],
+   "vi": [
+    "Đây là Lucy.",
+    "Nhìn những quả chanh kìa.",
+    "Có bao nhiêu quả chanh? Bốn.",
+    "Nhìn bạn ấy kìa. Bạn ấy đang chạy."
+   ],
+   "words": [
+    ["lemon", "quả chanh"],
+    ["him", "bạn ấy (bạn trai)"]
+   ]
+  },
+  {
+   "id": "d9",
+   "lesson": "t5",
+   "title": "In the school canteen",
+   "titleVi": "Ở nhà ăn của trường",
+   "en": [
+    "This is Nick. This is Nam.",
+    "Look at Nick. He's having noodles.",
+    "Look at Nam. He's having nuts."
+   ],
+   "vi": [
+    "Đây là Nick. Đây là Nam.",
+    "Nhìn Nick kìa. Bạn ấy đang ăn mì.",
+    "Nhìn Nam kìa. Bạn ấy đang ăn các loại hạt."
+   ],
+   "words": [
+    ["noodles", "mì"],
+    ["nuts", "các loại hạt"],
+    ["having", "đang ăn"]
+   ]
+  },
+  {
+   "id": "d10",
+   "lesson": "t5",
+   "title": "I like bananas",
+   "titleVi": "Tớ thích chuối",
+   "en": [
+    "Hi, I'm Mai.",
+    "I like bananas.",
+    "Look at Lucy. She's having noodles.",
+    "I like noodles."
+   ],
+   "vi": [
+    "Xin chào, tớ là Mai.",
+    "Tớ thích chuối.",
+    "Nhìn Lucy kìa. Bạn ấy đang ăn mì.",
+    "Tớ thích mì."
+   ],
+   "words": [
+    ["bananas", "những quả chuối"],
+    ["noodles", "mì"]
+   ]
+  },
+  {
+   "id": "d11",
+   "lesson": "t6",
+   "title": "In the toy shop",
+   "titleVi": "Ở cửa hàng đồ chơi",
+   "en": [
+    "This is a toy shop.",
+    "I can see a teddy bear.",
+    "I can see a tiger.",
+    "I like the teddy bear."
+   ],
+   "vi": [
+    "Đây là một cửa hàng đồ chơi.",
+    "Tớ nhìn thấy một con gấu bông.",
+    "Tớ nhìn thấy một con hổ.",
+    "Tớ thích con gấu bông."
+   ],
+   "words": [
+    ["toy shop", "cửa hàng đồ chơi"],
+    ["teddy bear", "gấu bông"],
+    ["tiger", "con hổ"]
+   ]
+  },
+  {
+   "id": "d12",
+   "lesson": "t6",
+   "title": "Tony's toys",
+   "titleVi": "Đồ chơi của Tony",
+   "en": [
+    "Look at Tony.",
+    "I can see a top.",
+    "I can see a turtle.",
+    "How many toys? Two."
+   ],
+   "vi": [
+    "Nhìn Tony kìa.",
+    "Tớ nhìn thấy một con quay.",
+    "Tớ nhìn thấy một con rùa.",
+    "Có bao nhiêu món đồ chơi? Hai."
+   ],
+   "words": [
+    ["top", "con quay"],
+    ["turtle", "con rùa"],
+    ["toy", "đồ chơi"]
+   ]
+  },
+  {
+   "id": "d13",
+   "lesson": "t7",
+   "title": "At the football match",
+   "titleVi": "Ở trận bóng đá",
+   "en": [
+    "This is a football match.",
+    "Look at Bill. He's running.",
+    "That's my father.",
+    "I like football."
+   ],
+   "vi": [
+    "Đây là một trận bóng đá.",
+    "Nhìn Bill kìa. Bạn ấy đang chạy.",
+    "Đó là bố của tớ.",
+    "Tớ thích bóng đá."
+   ],
+   "words": [
+    ["football match", "trận bóng đá"],
+    ["father", "bố"],
+    ["football", "bóng đá"]
+   ]
+  },
+  {
+   "id": "d14",
+   "lesson": "t7",
+   "title": "Point to your face",
+   "titleVi": "Chỉ vào khuôn mặt của bạn",
+   "en": [
+    "Point to your face.",
+    "Point to your hand.",
+    "Point to your foot.",
+    "It's a foot."
+   ],
+   "vi": [
+    "Hãy chỉ vào khuôn mặt của bạn.",
+    "Hãy chỉ vào bàn tay của bạn.",
+    "Hãy chỉ vào bàn chân của bạn.",
+    "Đó là một bàn chân."
+   ],
+   "words": [
+    ["face", "khuôn mặt"],
+    ["hand", "bàn tay"],
+    ["foot", "bàn chân"],
+    ["point", "chỉ vào"]
+   ]
+  },
+  {
+   "id": "d15",
+   "lesson": "t8",
+   "title": "At home",
+   "titleVi": "Ở nhà",
+   "en": [
+    "Look at Wendy. She's washing.",
+    "I can see water.",
+    "How many windows can you see?",
+    "I can see six."
+   ],
+   "vi": [
+    "Nhìn Wendy kìa. Bạn ấy đang rửa.",
+    "Tớ nhìn thấy nước.",
+    "Bạn nhìn thấy bao nhiêu cái cửa sổ?",
+    "Tớ nhìn thấy sáu cái."
+   ],
+   "words": [
+    ["window", "cửa sổ"],
+    ["water", "nước"],
+    ["washing", "đang rửa"],
+    ["six", "sáu"]
+   ]
+  }
+ ]
+}

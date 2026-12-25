@@ -5,6 +5,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { splitByWords } from '../js/vocab.js';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, 'data');
@@ -252,6 +253,67 @@ export function validateWritingFile(path) {
   return { errors, stats: { types: doc.types.length } };
 }
 
+/**
+ * Dịch văn: { title, intro, passages: [{ id, lesson, title, titleVi, en[], vi[], words: [[en, vi]] }] }
+ * Mỗi từ vựng phải có trong bài đọc và có trong nội dung bài học (Unit) tương ứng.
+ */
+export function validateTranslationDoc(doc, subjectDoc, path) {
+  if (!isNonEmptyString(doc?.title)) return [`${path}: thiếu "title"`];
+  if (!Array.isArray(doc.passages) || !doc.passages.length) return [`${path}: "passages" rỗng`];
+  const errors = [];
+  const ids = new Set();
+  const lessonText = new Map(subjectDoc.lessons.map((l) => [l.id, JSON.stringify(l).toLowerCase()]));
+  doc.passages.forEach((p, i) => {
+    const where = `${path} > passages[${i}](${p?.id})`;
+    if (!isNonEmptyString(p?.id) || !ID_PATTERN.test(p.id) || ids.has(p.id)) errors.push(`${where}: id thiếu/trùng/sai`);
+    ids.add(p?.id);
+    if (!isNonEmptyString(p?.title) || !isNonEmptyString(p?.titleVi)) errors.push(`${where}: thiếu title/titleVi`);
+    if (!strList(p?.en) || !strList(p?.vi) || p.en.length !== p.vi.length) {
+      errors.push(`${where}: en và vi phải có cùng số đoạn`);
+      return;
+    }
+    if (!Array.isArray(p.words) || !p.words.length || !p.words.every((w) => strList(w) && w.length === 2)) {
+      errors.push(`${where}: words phải là danh sách [tiếng Anh, nghĩa]`);
+      return;
+    }
+    const taught = lessonText.get(p.lesson);
+    if (!taught) errors.push(`${where}: không có bài học "${p.lesson}"`);
+    for (const [word] of p.words) {
+      if (!p.en.some((text) => splitByWords(text, [word]).some((part) => part.word))) errors.push(`${where}: "${word}" không có trong bài đọc`);
+      if (taught && !taught.includes(word.toLowerCase())) errors.push(`${where}: "${word}" không có trong bài học ${p.lesson}`);
+    }
+  });
+  for (const id of lessonText.keys()) {
+    if (!doc.passages.some((p) => p?.lesson === id)) errors.push(`${path}: bài học ${id} chưa có bài dịch`);
+  }
+  return errors;
+}
+
+/** Kiểm tra mọi file dịch văn khai báo trong catalog, trả về số file lỗi. */
+function checkTranslations() {
+  const catalog = JSON.parse(readFileSync(join(DATA, 'catalog.json'), 'utf8'));
+  const semesters = catalog.grades.flatMap((g) => g.subjects.flatMap((s) => s.semesters)).filter((sem) => sem.translation);
+  let failed = 0;
+  for (const sem of semesters) {
+    const file = join(DATA, sem.translation);
+    let errors;
+    let count = 0;
+    try {
+      const doc = JSON.parse(readFileSync(file, 'utf8'));
+      errors = validateTranslationDoc(doc, JSON.parse(readFileSync(join(DATA, sem.file), 'utf8')), file);
+      count = doc.passages?.length ?? 0;
+    } catch (e) {
+      errors = [`${file}: ${e.message}`];
+    }
+    if (errors.length) {
+      failed++;
+      console.log(`✗ ${file}`);
+      errors.slice(0, 50).forEach((e) => console.log('   - ' + e));
+    } else console.log(`✓ ${file} — ${count} bài dịch văn`);
+  }
+  return failed;
+}
+
 function isWritingFile(file) {
   try {
     const doc = JSON.parse(readFileSync(file, 'utf8'));
@@ -318,6 +380,7 @@ function main() {
       }
     }
   }
+  if (process.argv.length <= 2) failed += checkTranslations();
   process.exit(failed ? 1 : 0);
 }
 

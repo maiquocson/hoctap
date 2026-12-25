@@ -1,0 +1,367 @@
+{
+ "title": "Dịch văn Tiếng Anh 3 – Học kỳ 2",
+ "intro": "Con đọc bài tiếng Anh, tự dịch ra vở trước, rồi mới bấm nút để so với bản dịch. Từ in đậm là từ vựng của Unit, cần học thuộc.",
+ "passages": [
+  {
+   "id": "d1",
+   "lesson": "t1",
+   "title": "My family",
+   "titleVi": "Gia đình tớ",
+   "en": [
+    "This is my family. Who's this? It's my father. Who's that? It's my mother.",
+    "I have a brother and a sister. My brother is thirteen years old. My sister is five.",
+    "I love my family."
+   ],
+   "vi": [
+    "Đây là gia đình tớ. Đây là ai? Đó là bố tớ. Kia là ai? Đó là mẹ tớ.",
+    "Tớ có một anh trai và một em gái. Anh trai tớ mười ba tuổi. Em gái tớ năm tuổi.",
+    "Tớ yêu gia đình tớ."
+   ],
+   "words": [
+    ["family", "gia đình"],
+    ["father", "bố"],
+    ["mother", "mẹ"],
+    ["brother", "anh trai, em trai"],
+    ["sister", "chị gái, em gái"],
+    ["thirteen", "mười ba"]
+   ]
+  },
+  {
+   "id": "d2",
+   "lesson": "t1",
+   "title": "Their jobs",
+   "titleVi": "Nghề nghiệp của mọi người",
+   "en": [
+    "What's his job? He's a doctor. He's my father.",
+    "What's her job? She's a teacher. She's my mother.",
+    "Is your sister a nurse? No, she isn't. She's a singer."
+   ],
+   "vi": [
+    "Nghề của ông ấy là gì? Ông ấy là bác sĩ. Ông ấy là bố tớ.",
+    "Nghề của bà ấy là gì? Bà ấy là giáo viên. Bà ấy là mẹ tớ.",
+    "Chị gái bạn có phải là y tá không? Không phải. Chị ấy là ca sĩ."
+   ],
+   "words": [
+    ["job", "nghề nghiệp"],
+    ["doctor", "bác sĩ"],
+    ["teacher", "giáo viên"],
+    ["nurse", "y tá"],
+    ["singer", "ca sĩ"]
+   ]
+  },
+  {
+   "id": "d3",
+   "lesson": "t1",
+   "title": "My grandfather is a farmer",
+   "titleVi": "Ông tớ là nông dân",
+   "en": [
+    "That's my grandfather. He's a farmer.",
+    "That's my grandmother. She's a cook.",
+    "How old is your brother? He's twenty. Is he a worker? No, he isn't. He's a driver."
+   ],
+   "vi": [
+    "Kia là ông tớ. Ông là nông dân.",
+    "Kia là bà tớ. Bà là đầu bếp.",
+    "Anh trai bạn bao nhiêu tuổi? Anh ấy hai mươi tuổi. Anh ấy có phải là công nhân không? Không phải. Anh ấy là tài xế."
+   ],
+   "words": [
+    ["grandfather", "ông"],
+    ["farmer", "nông dân"],
+    ["grandmother", "bà"],
+    ["cook", "đầu bếp"],
+    ["twenty", "hai mươi"],
+    ["worker", "công nhân"],
+    ["driver", "tài xế"]
+   ]
+  },
+  {
+   "id": "d4",
+   "lesson": "t2",
+   "title": "My house",
+   "titleVi": "Ngôi nhà của tớ",
+   "en": [
+    "This is my house. It's big.",
+    "Where's the living room? It's here. Where's the kitchen? It's there.",
+    "There's a garden. The gate is old. I like my house."
+   ],
+   "vi": [
+    "Đây là ngôi nhà của tớ. Nó to.",
+    "Phòng khách ở đâu? Nó ở đây. Nhà bếp ở đâu? Nó ở đằng kia.",
+    "Có một khu vườn. Cái cổng cũ rồi. Tớ thích ngôi nhà của tớ."
+   ],
+   "words": [
+    ["house", "ngôi nhà"],
+    ["living room", "phòng khách"],
+    ["kitchen", "nhà bếp"],
+    ["garden", "khu vườn"],
+    ["gate", "cổng"],
+    ["old", "cũ"]
+   ]
+  },
+  {
+   "id": "d5",
+   "lesson": "t2",
+   "title": "My bedroom",
+   "titleVi": "Phòng ngủ của tớ",
+   "en": [
+    "Hi, I'm Nam. This is my bedroom. It's small.",
+    "There's a bed, a desk and a chair. The lamp is new. It's on the desk.",
+    "There are two windows. There are three pictures on the wall."
+   ],
+   "vi": [
+    "Chào bạn, tớ là Nam. Đây là phòng ngủ của tớ. Nó nhỏ.",
+    "Có một cái giường, một cái bàn học và một cái ghế. Cái đèn mới. Nó ở trên bàn.",
+    "Có hai cửa sổ. Có ba bức tranh trên tường."
+   ],
+   "words": [
+    ["bedroom", "phòng ngủ"],
+    ["small", "nhỏ"],
+    ["bed", "cái giường"],
+    ["desk", "cái bàn học"],
+    ["chair", "cái ghế"],
+    ["lamp", "cái đèn"],
+    ["window", "cửa sổ"],
+    ["picture", "bức tranh"],
+    ["wall", "bức tường"]
+   ]
+  },
+  {
+   "id": "d6",
+   "lesson": "t2",
+   "title": "Where are the books?",
+   "titleVi": "Những quyển sách ở đâu?",
+   "en": [
+    "Where are my books, Mum? They're in the living room.",
+    "Where's my ball? It's in the bathroom!",
+    "Where are the chairs? They're in the kitchen. The chairs are new."
+   ],
+   "vi": [
+    "Sách của con ở đâu ạ, mẹ ơi? Chúng ở trong phòng khách.",
+    "Quả bóng của con ở đâu ạ? Nó ở trong phòng tắm!",
+    "Những cái ghế ở đâu ạ? Chúng ở trong nhà bếp. Những cái ghế này mới."
+   ],
+   "words": [
+    ["living room", "phòng khách"],
+    ["bathroom", "phòng tắm"],
+    ["kitchen", "nhà bếp"],
+    ["chair", "cái ghế"],
+    ["new", "mới"]
+   ]
+  },
+  {
+   "id": "d7",
+   "lesson": "t3",
+   "title": "At the dining table",
+   "titleVi": "Bên bàn ăn",
+   "en": [
+    "What would you like to eat, Ben? I'd like some rice and some fish, please.",
+    "Would you like some beans? Yes, please.",
+    "What would you like to drink? I'd like some water."
+   ],
+   "vi": [
+    "Bạn muốn ăn gì, Ben? Cho tớ xin một ít cơm và một ít cá nhé.",
+    "Bạn có muốn dùng một ít đậu không? Vâng, cho tớ xin.",
+    "Bạn muốn uống gì? Tớ muốn một ít nước."
+   ],
+   "words": [
+    ["eat", "ăn"],
+    ["rice", "cơm"],
+    ["fish", "cá"],
+    ["beans", "đậu"],
+    ["drink", "uống"],
+    ["water", "nước"]
+   ]
+  },
+  {
+   "id": "d8",
+   "lesson": "t3",
+   "title": "My breakfast",
+   "titleVi": "Bữa sáng của tớ",
+   "en": [
+    "Good morning, Mum! I'd like some bread and an egg, please.",
+    "Would you like some milk? No, thanks. I'd like some juice.",
+    "My sister would like some chicken. My father would like some meat."
+   ],
+   "vi": [
+    "Chào buổi sáng mẹ! Cho con xin một ít bánh mì và một quả trứng ạ.",
+    "Con có muốn uống một ít sữa không? Không ạ, con cảm ơn. Con muốn một ít nước ép.",
+    "Em gái tớ muốn một ít thịt gà. Bố tớ muốn một ít thịt."
+   ],
+   "words": [
+    ["bread", "bánh mì"],
+    ["egg", "quả trứng"],
+    ["milk", "sữa"],
+    ["juice", "nước ép"],
+    ["chicken", "thịt gà"],
+    ["meat", "thịt"]
+   ]
+  },
+  {
+   "id": "d9",
+   "lesson": "t4",
+   "title": "My pets",
+   "titleVi": "Thú cưng của tớ",
+   "en": [
+    "Do you have any pets, Mary? Yes, I do. I have two cats and a dog.",
+    "How many rabbits do you have, Ben? I have three rabbits. They're white.",
+    "My brother has a parrot. It's green."
+   ],
+   "vi": [
+    "Bạn có nuôi thú cưng nào không, Mary? Có. Tớ có hai con mèo và một con chó.",
+    "Bạn có bao nhiêu con thỏ, Ben? Tớ có ba con thỏ. Chúng màu trắng.",
+    "Em trai tớ có một con vẹt. Nó màu xanh lá cây."
+   ],
+   "words": [
+    ["pet", "thú cưng"],
+    ["cat", "con mèo"],
+    ["dog", "con chó"],
+    ["rabbit", "con thỏ"],
+    ["parrot", "con vẹt"]
+   ]
+  },
+  {
+   "id": "d10",
+   "lesson": "t4",
+   "title": "Our toys",
+   "titleVi": "Đồ chơi của chúng tớ",
+   "en": [
+    "I'm Linh. I have a doll and a teddy bear. They're in my bedroom.",
+    "Nam has a car and a train. The train is red.",
+    "Ben and Bill have some planes and a big ship. We like our toys."
+   ],
+   "vi": [
+    "Tớ là Linh. Tớ có một con búp bê và một con gấu bông. Chúng ở trong phòng ngủ của tớ.",
+    "Nam có một chiếc ô tô và một đoàn tàu hoả. Đoàn tàu hoả màu đỏ.",
+    "Ben và Bill có vài chiếc máy bay và một chiếc tàu thuỷ to. Chúng tớ thích đồ chơi của mình."
+   ],
+   "words": [
+    ["doll", "búp bê"],
+    ["teddy bear", "gấu bông"],
+    ["car", "ô tô"],
+    ["train", "tàu hoả"],
+    ["plane", "máy bay"],
+    ["ship", "tàu thuỷ"],
+    ["toy", "đồ chơi"]
+   ]
+  },
+  {
+   "id": "d11",
+   "lesson": "t4",
+   "title": "The bird and the goldfish",
+   "titleVi": "Con chim và cá vàng",
+   "en": [
+    "I have a bird. It's small and yellow.",
+    "Lucy has four goldfish. Do you have any goldfish? No, I don't.",
+    "I have many toys. I have a kite, two trucks and three buses."
+   ],
+   "vi": [
+    "Tớ có một con chim. Nó nhỏ và có màu vàng.",
+    "Lucy có bốn con cá vàng. Bạn có nuôi cá vàng không? Tớ không nuôi.",
+    "Tớ có nhiều đồ chơi. Tớ có một con diều, hai chiếc xe tải và ba chiếc xe buýt."
+   ],
+   "words": [
+    ["bird", "con chim"],
+    ["goldfish", "cá vàng"],
+    ["kite", "con diều"],
+    ["truck", "xe tải"],
+    ["bus", "xe buýt"]
+   ]
+  },
+  {
+   "id": "d12",
+   "lesson": "t5",
+   "title": "At home on Sunday",
+   "titleVi": "Chủ nhật ở nhà",
+   "en": [
+    "My family is at home. My father is reading. My mother is listening to music.",
+    "What's my brother doing? He's watching TV. My sister is singing and dancing.",
+    "What are you doing, Linh? I'm drawing a picture."
+   ],
+   "vi": [
+    "Gia đình tớ đang ở nhà. Bố tớ đang đọc sách. Mẹ tớ đang nghe nhạc.",
+    "Anh trai tớ đang làm gì? Anh ấy đang xem ti vi. Chị gái tớ đang hát và nhảy múa.",
+    "Bạn đang làm gì thế, Linh? Tớ đang vẽ một bức tranh."
+   ],
+   "words": [
+    ["reading", "đang đọc"],
+    ["listening to music", "đang nghe nhạc"],
+    ["watching TV", "đang xem ti vi"],
+    ["singing", "đang hát"],
+    ["dancing", "đang nhảy múa"],
+    ["drawing", "đang vẽ"]
+   ]
+  },
+  {
+   "id": "d13",
+   "lesson": "t5",
+   "title": "In the park",
+   "titleVi": "Trong công viên",
+   "en": [
+    "Look! My friends are in the park.",
+    "Nam is flying a kite. Lucy is skipping. Bill is cycling.",
+    "What's Mary doing? She's skating. Ben and I are playing badminton. It's fun!"
+   ],
+   "vi": [
+    "Nhìn kìa! Các bạn của tớ đang ở trong công viên.",
+    "Nam đang thả diều. Lucy đang nhảy dây. Bill đang đạp xe.",
+    "Mary đang làm gì? Bạn ấy đang trượt patin. Tớ và Ben đang chơi cầu lông. Vui quá!"
+   ],
+   "words": [
+    ["park", "công viên"],
+    ["flying a kite", "đang thả diều"],
+    ["skipping", "đang nhảy dây"],
+    ["cycling", "đang đạp xe"],
+    ["skating", "đang trượt patin"],
+    ["playing badminton", "đang chơi cầu lông"]
+   ]
+  },
+  {
+   "id": "d14",
+   "lesson": "t6",
+   "title": "At the zoo",
+   "titleVi": "Ở vườn thú",
+   "en": [
+    "I'm at the zoo with my family. What can you see? I can see an elephant. It's big.",
+    "What's the monkey doing? It's swinging.",
+    "I can see a peacock, too. Look! It's dancing."
+   ],
+   "vi": [
+    "Tớ đang ở vườn thú cùng gia đình. Bạn nhìn thấy gì? Tớ nhìn thấy một con voi. Nó to.",
+    "Con khỉ đang làm gì? Nó đang đu.",
+    "Tớ cũng nhìn thấy một con công. Nhìn kìa! Nó đang nhảy múa."
+   ],
+   "words": [
+    ["zoo", "vườn thú"],
+    ["elephant", "con voi"],
+    ["monkey", "con khỉ"],
+    ["swinging", "đang đu"],
+    ["peacock", "con công"],
+    ["dancing", "đang nhảy múa"]
+   ]
+  },
+  {
+   "id": "d15",
+   "lesson": "t6",
+   "title": "The clever parrot",
+   "titleVi": "Con vẹt thông minh",
+   "en": [
+    "Look at the parrot. What's it doing? It's counting: one, two, three!",
+    "I can see two horses and a tiger. The tiger is climbing.",
+    "I like the parrot. My brother likes the horses. Goodbye, zoo!"
+   ],
+   "vi": [
+    "Nhìn con vẹt kìa. Nó đang làm gì? Nó đang đếm: một, hai, ba!",
+    "Tớ nhìn thấy hai con ngựa và một con hổ. Con hổ đang leo trèo.",
+    "Tớ thích con vẹt. Em trai tớ thích những con ngựa. Tạm biệt vườn thú nhé!"
+   ],
+   "words": [
+    ["parrot", "con vẹt"],
+    ["counting", "đang đếm"],
+    ["horse", "con ngựa"],
+    ["tiger", "con hổ"],
+    ["climbing", "đang leo trèo"],
+    ["zoo", "vườn thú"]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+  "title": "Dịch văn Tiếng Anh 6 – Học kỳ 1",
+  "intro": "Con đọc bài tiếng Anh, tự dịch ra vở trước, rồi mới bấm nút để so với bản dịch. Từ in đậm là từ vựng của Unit, cần học thuộc.",
+  "passages": [
+    {
+      "id": "d1", "lesson": "t1", "title": "My first week at school", "titleVi": "Tuần đầu tiên của tớ ở trường",
+      "en": [
+        "My name is Nam. I am a new student in grade 6. My new school is big and it has a large playground.",
+        "Every day I wear my uniform and ride my bicycle to school. In my school bag, I have some textbooks, a notebook, a pencil case and a calculator. My favourite subject is Science because the lessons are interesting.",
+        "At break time, I often play football with my classmates. I am very excited about my new school."
+      ],
+      "vi": [
+        "Tớ tên là Nam. Tớ là học sinh mới của khối 6. Ngôi trường mới của tớ to và có một sân chơi rộng.",
+        "Hằng ngày tớ mặc đồng phục và đạp xe đến trường. Trong cặp sách, tớ có vài quyển sách giáo khoa, một quyển vở, một hộp bút và một chiếc máy tính cầm tay. Môn học yêu thích của tớ là Khoa học vì các tiết học rất thú vị.",
+        "Vào giờ ra chơi, tớ thường chơi bóng đá với các bạn cùng lớp. Tớ rất hào hứng về ngôi trường mới của mình."
+      ],
+      "words": [["uniform", "đồng phục"], ["bicycle", "xe đạp"], ["school bag", "cặp sách"], ["textbook", "sách giáo khoa"], ["notebook", "vở"], ["pencil case", "hộp bút"], ["calculator", "máy tính cầm tay"], ["Science", "môn Khoa học"], ["break time", "giờ ra chơi"], ["classmate", "bạn cùng lớp"], ["excited", "hào hứng"]]
+    },
+    {
+      "id": "d2", "lesson": "t1", "title": "Lan's school day", "titleVi": "Một ngày đi học của Lan",
+      "en": [
+        "Lan is a student in grade 6. She usually gets up at six o'clock and has breakfast with her family. Her school starts at seven o'clock.",
+        "On Mondays, she has Maths, English and History. She likes English best, so she always listens to her teacher carefully. She has lunch at school with her friends.",
+        "In the afternoon, Lan studies Music and Art. After school, she sometimes plays badminton. In the evening, she does her homework. She never goes to bed late."
+      ],
+      "vi": [
+        "Lan là học sinh lớp 6. Bạn ấy thường thức dậy lúc sáu giờ và ăn sáng cùng gia đình. Trường của bạn ấy vào học lúc bảy giờ.",
+        "Vào các ngày thứ Hai, bạn ấy học môn Toán, Tiếng Anh và Lịch sử. Bạn ấy thích môn Tiếng Anh nhất, nên luôn chăm chú nghe cô giáo giảng. Bạn ấy ăn trưa ở trường cùng các bạn.",
+        "Buổi chiều, Lan học Âm nhạc và Mĩ thuật. Sau giờ học, thỉnh thoảng bạn ấy chơi cầu lông. Buổi tối, bạn ấy làm bài tập về nhà. Bạn ấy không bao giờ đi ngủ muộn."
+      ],
+      "words": [["has breakfast", "ăn sáng"], ["Maths", "môn Toán"], ["History", "môn Lịch sử"], ["teacher", "giáo viên"], ["lunch", "bữa trưa"], ["Music", "môn Âm nhạc"], ["Art", "môn Mĩ thuật"], ["badminton", "cầu lông"], ["homework", "bài tập về nhà"]]
+    },
+    {
+      "id": "d3", "lesson": "t1", "title": "A boarding school", "titleVi": "Một trường nội trú",
+      "en": [
+        "Minh studies at a boarding school. The students live and study there, and they go home at the weekend.",
+        "Minh shares a room with three classmates. They always help each other. Before lessons, Minh puts his ruler, rubber, compass and pencil sharpener in his school bag.",
+        "In the afternoon, the students do exercise or play the piano. Minh likes PE and IT. He sometimes misses his parents, but he is happy because his teachers are kind."
+      ],
+      "vi": [
+        "Minh học ở một trường nội trú. Học sinh ăn ở và học tập tại đó, và các bạn về nhà vào cuối tuần.",
+        "Minh ở chung phòng với ba bạn cùng lớp. Các bạn luôn giúp đỡ lẫn nhau. Trước giờ học, Minh cho thước kẻ, cục tẩy, com-pa và gọt bút chì vào cặp sách.",
+        "Buổi chiều, học sinh tập thể dục hoặc chơi đàn piano. Minh thích môn Thể dục và môn Tin học. Đôi khi bạn ấy nhớ bố mẹ, nhưng bạn ấy vẫn vui vì các thầy cô rất tốt bụng."
+      ],
+      "words": [["boarding school", "trường nội trú"], ["classmate", "bạn cùng lớp"], ["ruler", "thước kẻ"], ["rubber", "cục tẩy"], ["compass", "com-pa"], ["pencil sharpener", "gọt bút chì"], ["do exercise", "tập thể dục"], ["play the piano", "chơi đàn piano"], ["PE", "môn Thể dục"], ["IT", "môn Tin học"]]
+    },
+    {
+      "id": "d4", "lesson": "t2", "title": "My town house", "titleVi": "Ngôi nhà phố của tớ",
+      "en": [
+        "I live with my parents and my brother in a town house. There are six rooms in our house: a living room, a kitchen, two bedrooms and two bathrooms.",
+        "The living room is next to the kitchen. There is a sofa and a big picture on the wall. In the kitchen, there is a fridge, a cooker and a sink.",
+        "I like my bedroom best. My bed is near the window, and there is a lamp on my desk. My room is small, but I love it."
+      ],
+      "vi": [
+        "Tớ sống cùng bố mẹ và anh trai trong một ngôi nhà phố. Nhà tớ có sáu phòng: một phòng khách, một phòng bếp, hai phòng ngủ và hai phòng tắm.",
+        "Phòng khách ở cạnh phòng bếp. Có một chiếc ghế sô-pha và một bức tranh lớn trên tường. Trong bếp có một chiếc tủ lạnh, một bếp nấu và một bồn rửa.",
+        "Tớ thích phòng ngủ của tớ nhất. Giường của tớ ở gần cửa sổ, và có một chiếc đèn trên bàn học. Phòng của tớ nhỏ nhưng tớ rất yêu nó."
+      ],
+      "words": [["town house", "nhà phố"], ["living room", "phòng khách"], ["kitchen", "phòng bếp"], ["bedroom", "phòng ngủ"], ["bathroom", "phòng tắm"], ["sofa", "ghế sô-pha"], ["picture", "bức tranh"], ["fridge", "tủ lạnh"], ["cooker", "bếp nấu"], ["sink", "bồn rửa"], ["lamp", "đèn"]]
+    },
+    {
+      "id": "d5", "lesson": "t2", "title": "My grandparents' country house", "titleVi": "Ngôi nhà ở quê của ông bà",
+      "en": [
+        "My grandparents live in a country house. It is old, but it is very beautiful. There is a garden in front of the house and a small pond behind it.",
+        "The house has a hall, a living room, a kitchen and two bedrooms. There is also an attic. My grandfather's old books are in a chest of drawers there.",
+        "There isn't an air conditioner in the house, but it is always cool. My cousin's dog often sleeps under the table. I visit my grandparents every summer."
+      ],
+      "vi": [
+        "Ông bà tớ sống trong một ngôi nhà ở quê. Ngôi nhà cũ nhưng rất đẹp. Có một khu vườn ở phía trước nhà và một cái ao nhỏ ở phía sau.",
+        "Ngôi nhà có một sảnh, một phòng khách, một phòng bếp và hai phòng ngủ. Ngoài ra còn có một gác mái. Những quyển sách cũ của ông tớ nằm trong một chiếc tủ ngăn kéo ở đó.",
+        "Trong nhà không có điều hoà nhưng lúc nào cũng mát. Con chó của em họ tớ thường ngủ dưới gầm bàn. Tớ về thăm ông bà vào mỗi mùa hè."
+      ],
+      "words": [["country house", "nhà ở nông thôn"], ["in front of", "ở phía trước"], ["behind", "ở phía sau"], ["hall", "sảnh"], ["attic", "gác mái"], ["chest of drawers", "tủ ngăn kéo"], ["air conditioner", "điều hoà"], ["under", "ở dưới"]]
+    },
+    {
+      "id": "d6", "lesson": "t2", "title": "Mai's new flat", "titleVi": "Căn hộ mới của Mai",
+      "en": [
+        "Dear Lan,",
+        "My family has a new flat in the city. It is on the tenth floor. There are two bedrooms, a living room, a dining room and a kitchen.",
+        "My mother's favourite room is the kitchen because it has a dishwasher and a big cupboard. In my bedroom, the wardrobe is between the bed and the desk. There are some pictures on the wall.",
+        "My aunt lives in a villa and my uncle lives in a stilt house, but I like our flat. Please come and visit us soon.",
+        "Love, Mai"
+      ],
+      "vi": [
+        "Lan thân mến,",
+        "Gia đình tớ có một căn hộ mới ở thành phố. Nó ở trên tầng mười. Có hai phòng ngủ, một phòng khách, một phòng ăn và một phòng bếp.",
+        "Căn phòng yêu thích của mẹ tớ là phòng bếp vì nó có máy rửa bát và một chiếc tủ chén lớn. Trong phòng ngủ của tớ, tủ quần áo nằm giữa giường và bàn học. Có vài bức tranh trên tường.",
+        "Cô tớ sống trong một căn biệt thự, còn chú tớ sống ở nhà sàn, nhưng tớ thích căn hộ của nhà tớ. Cậu hãy sớm đến thăm nhà tớ nhé.",
+        "Thân mến, Mai"
+      ],
+      "words": [["flat", "căn hộ"], ["dining room", "phòng ăn"], ["dishwasher", "máy rửa bát"], ["cupboard", "tủ chén"], ["wardrobe", "tủ quần áo"], ["between", "ở giữa"], ["villa", "biệt thự"], ["stilt house", "nhà sàn"]]
+    },
+    {
+      "id": "d7", "lesson": "t3", "title": "My best friend", "titleVi": "Bạn thân nhất của tớ",
+      "en": [
+        "My best friend is Hoa. We are in the same class. She is tall and slim. She has long black hair, big eyes and a small nose.",
+        "Hoa is clever and hard-working. She always does her homework before dinner. She is also kind, and she often helps me with Maths.",
+        "Today is Sunday. We are at my house now. Hoa is drawing a picture and I am listening to music. We are having a great time together."
+      ],
+      "vi": [
+        "Bạn thân nhất của tớ là Hoa. Chúng tớ học cùng lớp. Bạn ấy cao và mảnh mai. Bạn ấy có mái tóc đen dài, đôi mắt to và chiếc mũi nhỏ.",
+        "Hoa thông minh và chăm chỉ. Bạn ấy luôn làm bài tập về nhà trước bữa tối. Bạn ấy cũng tốt bụng và thường giúp tớ học Toán.",
+        "Hôm nay là Chủ nhật. Bây giờ chúng tớ đang ở nhà tớ. Hoa đang vẽ tranh còn tớ đang nghe nhạc. Chúng tớ đang có khoảng thời gian rất vui bên nhau."
+      ],
+      "words": [["long black hair", "tóc đen dài"], ["eye", "mắt"], ["nose", "mũi"], ["clever", "thông minh"], ["hard-working", "chăm chỉ"], ["kind", "tốt bụng"]]
+    },
+    {
+      "id": "d8", "lesson": "t3", "title": "A picnic with friends", "titleVi": "Buổi dã ngoại cùng bạn bè",
+      "en": [
+        "It is a sunny day. My friends and I are having a picnic in the park.",
+        "Nam is playing football with his brother. He is active and sporty. Linh is telling a story, and everyone is laughing because she is very funny. She is talkative too!",
+        "Phong is sitting under a tree. He is shy, so he isn't talking much. He is reading a book. I am taking photos of my friends. They are all friendly and I love them."
+      ],
+      "vi": [
+        "Hôm nay là một ngày nắng đẹp. Tớ và các bạn đang đi dã ngoại trong công viên.",
+        "Nam đang chơi bóng đá với em trai. Bạn ấy năng động và mê thể thao. Linh đang kể chuyện, và mọi người đang cười vì bạn ấy rất hài hước. Bạn ấy cũng nói nhiều nữa!",
+        "Phong đang ngồi dưới gốc cây. Bạn ấy nhút nhát nên không nói chuyện nhiều. Bạn ấy đang đọc sách. Tớ đang chụp ảnh các bạn của mình. Các bạn đều thân thiện và tớ rất quý các bạn."
+      ],
+      "words": [["picnic", "buổi dã ngoại"], ["active", "năng động"], ["sporty", "mê thể thao"], ["funny", "hài hước"], ["talkative", "nói nhiều"], ["shy", "nhút nhát"], ["friendly", "thân thiện"]]
+    },
+    {
+      "id": "d9", "lesson": "t3", "title": "The summer camp", "titleVi": "Trại hè",
+      "en": [
+        "Hi Mum and Dad,",
+        "I am writing to you from the summer camp. I have three new friends here: Peter, Anna and Vy.",
+        "Peter has short hair and round cheeks. He is confident and he speaks English with everyone. Anna is creative. She is making a paper flower now. Vy is caring and patient. She is teaching me a new song.",
+        "Tomorrow we are visiting a farm. I am having a lot of fun.",
+        "Love, Duy"
+      ],
+      "vi": [
+        "Con chào bố mẹ,",
+        "Con đang viết thư cho bố mẹ từ trại hè. Ở đây con có ba người bạn mới: Peter, Anna và Vy.",
+        "Peter có mái tóc ngắn và đôi má tròn. Bạn ấy tự tin và nói tiếng Anh với mọi người. Anna rất sáng tạo. Bây giờ bạn ấy đang làm một bông hoa giấy. Vy chu đáo và kiên nhẫn. Bạn ấy đang dạy con một bài hát mới.",
+        "Ngày mai chúng con sẽ đi thăm một nông trại. Con đang rất vui.",
+        "Yêu bố mẹ, Duy"
+      ],
+      "words": [["short hair", "tóc ngắn"], ["cheek", "má"], ["confident", "tự tin"], ["creative", "sáng tạo"], ["caring", "chu đáo, quan tâm"], ["patient", "kiên nhẫn"]]
+    },
+    {
+      "id": "d10", "lesson": "t4", "title": "My neighbourhood", "titleVi": "Khu phố của tớ",
+      "en": [
+        "I live in a busy neighbourhood in the city. There is a square, a cinema, a temple and a railway station near my house.",
+        "Life here is convenient because there are many shops and the food is cheap. The people are friendly too. However, the streets are narrow and they are often crowded and noisy.",
+        "My cousin lives in a village. Her neighbourhood is quieter and more peaceful than mine, but my neighbourhood is more exciting. I like living here."
+      ],
+      "vi": [
+        "Tớ sống trong một khu phố nhộn nhịp ở thành phố. Gần nhà tớ có một quảng trường, một rạp chiếu phim, một ngôi đền và một nhà ga.",
+        "Cuộc sống ở đây tiện lợi vì có nhiều cửa hàng và đồ ăn thì rẻ. Mọi người cũng thân thiện nữa. Tuy nhiên, đường phố hẹp và thường đông đúc, ồn ào.",
+        "Chị họ tớ sống ở một ngôi làng. Khu chị ấy ở yên tĩnh hơn và thanh bình hơn khu của tớ, nhưng khu phố của tớ sôi động hơn. Tớ thích sống ở đây."
+      ],
+      "words": [["neighbourhood", "khu phố, khu dân cư"], ["square", "quảng trường"], ["cinema", "rạp chiếu phim"], ["temple", "đền"], ["railway station", "nhà ga"], ["convenient", "tiện lợi"], ["cheap", "rẻ"], ["narrow", "hẹp"], ["crowded", "đông đúc"], ["noisy", "ồn ào"], ["peaceful", "yên bình"], ["exciting", "sôi động, thú vị"]]
+    },
+    {
+      "id": "d11", "lesson": "t4", "title": "The way to the art gallery", "titleVi": "Đường đến phòng trưng bày nghệ thuật",
+      "en": [
+        "Tom is visiting Hoi An, a historic town in Viet Nam. He wants to go to the art gallery, but he is lost. He asks a girl for help.",
+        "\"Excuse me, how can I get to the art gallery?\" says Tom. \"Go straight, then turn left at the temple. The art gallery is next to the cathedral,\" the girl answers.",
+        "Tom thanks her. The old houses here are smaller than the modern buildings in his city, but they are more beautiful. He thinks the town is fantastic."
+      ],
+      "vi": [
+        "Tom đang tham quan Hội An, một thị trấn cổ kính ở Việt Nam. Bạn ấy muốn đến phòng trưng bày nghệ thuật nhưng bị lạc đường. Bạn ấy nhờ một bạn gái giúp đỡ.",
+        "\"Xin lỗi, làm thế nào để tớ đến được phòng trưng bày nghệ thuật?\" Tom hỏi. \"Cậu đi thẳng, rồi rẽ trái ở chỗ ngôi đền. Phòng trưng bày nghệ thuật ở cạnh nhà thờ lớn,\" bạn gái trả lời.",
+        "Tom cảm ơn bạn ấy. Những ngôi nhà cổ ở đây nhỏ hơn những toà nhà hiện đại ở thành phố của Tom, nhưng chúng đẹp hơn. Bạn ấy thấy thị trấn này thật tuyệt vời."
+      ],
+      "words": [["historic", "cổ kính"], ["art gallery", "phòng trưng bày nghệ thuật"], ["Go straight", "đi thẳng"], ["turn left", "rẽ trái"], ["temple", "đền"], ["cathedral", "nhà thờ lớn"], ["modern", "hiện đại"], ["fantastic", "tuyệt vời"]]
+    },
+    {
+      "id": "d12", "lesson": "t5", "title": "A trip to Ha Long Bay", "titleVi": "Chuyến đi vịnh Hạ Long",
+      "en": [
+        "Ha Long Bay is a natural wonder of Viet Nam. It has many islands and caves. Visitors come here to enjoy the amazing scenery.",
+        "My class is going there this weekend. Our teacher says, \"You must bring a hat, sun cream and a bottle of water. You must be on time. You mustn't throw rubbish into the sea.\"",
+        "I have a map, a backpack and some food. I want to take a lot of photos of the islands."
+      ],
+      "vi": [
+        "Vịnh Hạ Long là một kì quan thiên nhiên của Việt Nam. Vịnh có nhiều hòn đảo và hang động. Du khách đến đây để thưởng ngoạn phong cảnh tuyệt vời.",
+        "Lớp tớ sẽ đến đó vào cuối tuần này. Cô giáo dặn: \"Các con phải mang theo mũ, kem chống nắng và một chai nước. Các con phải đúng giờ. Các con không được vứt rác xuống biển.\"",
+        "Tớ có một tấm bản đồ, một chiếc ba lô và một ít đồ ăn. Tớ muốn chụp thật nhiều ảnh các hòn đảo."
+      ],
+      "words": [["natural wonder", "kì quan thiên nhiên"], ["island", "hòn đảo"], ["cave", "hang động"], ["must", "phải"], ["mustn't", "không được"], ["map", "bản đồ"], ["backpack", "ba lô"]]
+    },
+    {
+      "id": "d13", "lesson": "t5", "title": "Rules for a forest trip", "titleVi": "Nội quy cho chuyến đi rừng",
+      "en": [
+        "Welcome to the forest! There are tall mountains, a river and a beautiful waterfall here. Please read these rules before you start.",
+        "You must stay with your group and you must follow the map. You must bring a compass, a torch and some plasters. You mustn't pick flowers and you mustn't make a fire.",
+        "It is often cold at night, so you must sleep in a tent with a sleeping bag. How much water do you need? Bring two bottles for each person. Have a nice trip!"
+      ],
+      "vi": [
+        "Chào mừng các bạn đến với khu rừng! Ở đây có những ngọn núi cao, một dòng sông và một thác nước tuyệt đẹp. Hãy đọc các nội quy này trước khi khởi hành.",
+        "Bạn phải đi cùng nhóm và phải đi theo bản đồ. Bạn phải mang theo la bàn, đèn pin và vài miếng băng dán vết thương. Bạn không được hái hoa và không được đốt lửa.",
+        "Ban đêm trời thường lạnh, nên bạn phải ngủ trong lều với túi ngủ. Bạn cần bao nhiêu nước? Hãy mang hai chai cho mỗi người. Chúc bạn có một chuyến đi vui vẻ!"
+      ],
+      "words": [["forest", "rừng"], ["mountain", "núi"], ["river", "sông"], ["waterfall", "thác nước"], ["compass", "la bàn"], ["torch", "đèn pin"], ["plaster", "băng dán vết thương"], ["tent", "lều"], ["sleeping bag", "túi ngủ"]]
+    },
+    {
+      "id": "d14", "lesson": "t6", "title": "Tet is coming", "titleVi": "Tết đang đến",
+      "en": [
+        "Tet is coming, and everyone in my family is busy. We should clean the house and decorate it before New Year's Eve.",
+        "My father buys some peach flowers and a new calendar. My mother cooks special food, and my grandmother makes banh chung. I help my parents, and then we buy new clothes.",
+        "At Tet, children get lucky money from their relatives. Children should be polite, and they shouldn't break anything. I love Tet because it is a time for family gatherings."
+      ],
+      "vi": [
+        "Tết đang đến, và mọi người trong gia đình tớ đều bận rộn. Chúng tớ nên dọn dẹp và trang trí nhà cửa trước đêm giao thừa.",
+        "Bố tớ mua vài cành hoa đào và một quyển lịch mới. Mẹ tớ nấu những món ăn đặc biệt, còn bà tớ gói bánh chưng. Tớ giúp bố mẹ, rồi cả nhà đi mua quần áo mới.",
+        "Vào dịp Tết, trẻ em được họ hàng mừng tuổi. Trẻ em nên lễ phép và không nên làm vỡ thứ gì. Tớ yêu Tết vì đó là dịp sum họp gia đình."
+      ],
+      "words": [["clean the house", "dọn nhà"], ["decorate", "trang trí"], ["New Year's Eve", "đêm giao thừa"], ["peach flowers", "hoa đào"], ["calendar", "quyển lịch"], ["special food", "món ăn đặc biệt"], ["banh chung", "bánh chưng"], ["lucky money", "tiền mừng tuổi"], ["relatives", "họ hàng"], ["family gathering", "sum họp gia đình"]]
+    },
+    {
+      "id": "d15", "lesson": "t6", "title": "The first day of the New Year", "titleVi": "Ngày đầu tiên của năm mới",
+      "en": [
+        "It is New Year's Eve. My family is watching fireworks near the lake. At midnight, everybody says \"Happy New Year!\" and I make a wish.",
+        "On the first day of the New Year, we visit relatives. My uncle is our first-foot, and he gives me some lucky money. My parents go to the pagoda in the morning.",
+        "In the south, people have apricot flowers in their houses. There are some flowers in our house too, but there isn't any rice left in the kitchen because we have a big party!"
+      ],
+      "vi": [
+        "Hôm nay là đêm giao thừa. Gia đình tớ đang xem pháo hoa ở gần hồ. Lúc nửa đêm, mọi người nói \"Chúc mừng năm mới!\" và tớ ước một điều.",
+        "Vào ngày đầu tiên của năm mới, chúng tớ đi thăm họ hàng. Chú tớ là người xông đất nhà tớ, và chú mừng tuổi cho tớ. Bố mẹ tớ đi chùa vào buổi sáng.",
+        "Ở miền Nam, người ta bày hoa mai trong nhà. Nhà tớ cũng có vài bông hoa, nhưng trong bếp chẳng còn chút cơm nào vì nhà tớ mở tiệc lớn!"
+      ],
+      "words": [["New Year's Eve", "đêm giao thừa"], ["fireworks", "pháo hoa"], ["make a wish", "ước một điều"], ["visit relatives", "thăm họ hàng"], ["first-foot", "người xông đất"], ["lucky money", "tiền mừng tuổi"], ["pagoda", "chùa"], ["apricot flowers", "hoa mai"]]
+    }
+  ]
+}

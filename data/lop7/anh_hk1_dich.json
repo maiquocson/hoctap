@@ -1,0 +1,381 @@
+{
+ "title": "Dịch văn Tiếng Anh 7 – Học kỳ 1",
+ "intro": "Con đọc bài tiếng Anh, tự dịch ra vở trước, rồi mới bấm nút để so với bản dịch. Từ in đậm là từ vựng của Unit, cần học thuộc.",
+ "passages": [
+  {
+   "id": "d1",
+   "lesson": "t1",
+   "title": "My unusual hobby",
+   "titleVi": "Sở thích khác thường của tớ",
+   "en": [
+    "My name is Trang, and I have an unusual hobby. I love building dollhouses. I started this hobby three years ago.",
+    "It isn't difficult. I use cardboard and glue to make the house. Then I make small beds, tables and chairs. It takes a lot of time, so I am more patient now.",
+    "My cousin likes my hobby too. She often comes to my house on Sundays and we make dollhouses together."
+   ],
+   "vi": [
+    "Tớ tên là Trang, và tớ có một sở thích khác thường. Tớ rất thích làm nhà búp bê. Tớ bắt đầu sở thích này từ ba năm trước.",
+    "Việc này không khó. Tớ dùng bìa các tông và keo dán để làm ngôi nhà. Sau đó tớ làm giường, bàn và ghế nhỏ. Việc này mất nhiều thời gian, nên bây giờ tớ kiên nhẫn hơn.",
+    "Em họ tớ cũng thích sở thích của tớ. Em ấy thường đến nhà tớ vào các ngày Chủ nhật và chúng tớ cùng nhau làm nhà búp bê."
+   ],
+   "words": [
+    ["unusual", "khác thường"],
+    ["hobby", "sở thích"],
+    ["building dollhouses", "làm nhà búp bê"],
+    ["cardboard", "bìa các tông"],
+    ["glue", "keo dán"],
+    ["patient", "kiên nhẫn"]
+   ]
+  },
+  {
+   "id": "d2",
+   "lesson": "t1",
+   "title": "Hobbies in my family",
+   "titleVi": "Sở thích trong gia đình tớ",
+   "en": [
+    "Everyone in my family has a different hobby. My father enjoys gardening. He grows vegetables and looks after them every morning. He says that gardening helps him reduce stress.",
+    "My mother likes doing yoga, and my brother loves collecting coins. Some of his coins are very old and valuable.",
+    "I go jogging in the park every afternoon. My sister hates jogging, but she enjoys making models. Hobbies bring us many benefits."
+   ],
+   "vi": [
+    "Mỗi người trong gia đình tớ có một sở thích khác nhau. Bố tớ thích làm vườn. Bố trồng rau và chăm sóc chúng mỗi sáng. Bố nói rằng làm vườn giúp bố giảm căng thẳng.",
+    "Mẹ tớ thích tập yoga, còn anh trai tớ rất thích sưu tầm tiền xu. Một số đồng xu của anh ấy rất cổ và quý giá.",
+    "Tớ chạy bộ trong công viên mỗi buổi chiều. Em gái tớ ghét chạy bộ, nhưng em ấy thích làm mô hình. Các sở thích mang lại cho chúng tớ nhiều lợi ích."
+   ],
+   "words": [
+    ["gardening", "làm vườn"],
+    ["stress", "căng thẳng"],
+    ["yoga", "yoga"],
+    ["collecting coins", "sưu tầm tiền xu"],
+    ["valuable", "quý giá"],
+    ["go jogging", "đi chạy bộ"],
+    ["making models", "làm mô hình"],
+    ["benefit", "lợi ích"]
+   ]
+  },
+  {
+   "id": "d3",
+   "lesson": "t2",
+   "title": "Healthy habits",
+   "titleVi": "Những thói quen lành mạnh",
+   "en": [
+    "My family tries to keep fit. We get up early and do exercise every morning. At the weekend, we go cycling in the countryside.",
+    "My mother cooks healthy meals for us. We often eat tofu, fish and coloured vegetables such as carrots and tomatoes. They give us a lot of vitamins.",
+    "We avoid fast food and soft drinks because they have a lot of fat and sugar. We also drink enough water and go to bed early."
+   ],
+   "vi": [
+    "Gia đình tớ cố gắng giữ dáng khoẻ mạnh. Chúng tớ dậy sớm và tập thể dục mỗi sáng. Vào cuối tuần, chúng tớ đạp xe ở vùng quê.",
+    "Mẹ tớ nấu những bữa ăn lành mạnh cho cả nhà. Chúng tớ thường ăn đậu phụ, cá và các loại rau củ nhiều màu như cà rốt và cà chua. Chúng cung cấp cho chúng tớ nhiều vitamin.",
+    "Chúng tớ tránh đồ ăn nhanh và nước ngọt có ga vì chúng có nhiều chất béo và đường. Chúng tớ cũng uống đủ nước và đi ngủ sớm."
+   ],
+   "words": [
+    ["fit", "cân đối, khoẻ"],
+    ["cycling", "đạp xe"],
+    ["countryside", "vùng quê"],
+    ["healthy", "lành mạnh"],
+    ["tofu", "đậu phụ"],
+    ["coloured vegetables", "rau củ nhiều màu"],
+    ["vitamin", "vi-ta-min"],
+    ["avoid", "tránh"],
+    ["fast food", "đồ ăn nhanh"],
+    ["soft drinks", "nước ngọt có ga"],
+    ["fat", "chất béo"]
+   ]
+  },
+  {
+   "id": "d4",
+   "lesson": "t2",
+   "title": "Take care of your skin",
+   "titleVi": "Hãy chăm sóc làn da của bạn",
+   "en": [
+    "Many teenagers have problems with their skin. Acne is a common skin condition. It causes spots on the face and affects both boys and girls.",
+    "Here are some tips. Wash your face twice a day with clean water. Don't touch or pop the spots because it makes them worse. Go to bed early and eat more fruit.",
+    "In summer, wear a hat and use suncream, or you will get sunburn. In winter, use lip balm for chapped lips."
+   ],
+   "vi": [
+    "Nhiều thanh thiếu niên gặp vấn đề về da. Mụn trứng cá là một vấn đề về da thường gặp. Nó gây ra mụn trên mặt và ảnh hưởng đến cả nam lẫn nữ.",
+    "Sau đây là một số mẹo. Hãy rửa mặt hai lần một ngày bằng nước sạch. Đừng chạm vào hoặc nặn mụn vì việc đó làm mụn nặng thêm. Hãy đi ngủ sớm và ăn nhiều hoa quả hơn.",
+    "Vào mùa hè, hãy đội mũ và dùng kem chống nắng, nếu không bạn sẽ bị cháy nắng. Vào mùa đông, hãy dùng sáp dưỡng môi khi môi bị nứt nẻ."
+   ],
+   "words": [
+    ["acne", "mụn trứng cá"],
+    ["skin condition", "vấn đề về da"],
+    ["spots", "mụn"],
+    ["affect", "ảnh hưởng đến"],
+    ["suncream", "kem chống nắng"],
+    ["sunburn", "cháy nắng"],
+    ["lip balm", "sáp dưỡng môi"],
+    ["chapped lips", "môi nứt nẻ"]
+   ]
+  },
+  {
+   "id": "d5",
+   "lesson": "t3",
+   "title": "Our Green Club",
+   "titleVi": "Câu lạc bộ Xanh của chúng tớ",
+   "en": [
+    "Last year, my friends and I started a Green Club at our school. We wanted to help our community.",
+    "First, we picked up litter around the school and recycled plastic bottles. Then we planted vegetables in the school garden. We watered them every day.",
+    "In December, we donated the vegetables to a nursing home. The old people there were very happy. We felt proud of our work."
+   ],
+   "vi": [
+    "Năm ngoái, tớ và các bạn đã lập một câu lạc bộ Xanh ở trường. Chúng tớ muốn giúp đỡ cộng đồng của mình.",
+    "Đầu tiên, chúng tớ nhặt rác quanh trường và tái chế chai nhựa. Sau đó chúng tớ trồng rau trong vườn trường. Chúng tớ tưới rau mỗi ngày.",
+    "Vào tháng Mười Hai, chúng tớ tặng rau cho một viện dưỡng lão. Các cụ già ở đó rất vui. Chúng tớ cảm thấy tự hào về việc mình làm."
+   ],
+   "words": [
+    ["community", "cộng đồng"],
+    ["litter", "rác"],
+    ["plastic bottles", "chai nhựa"],
+    ["donated", "đã quyên tặng"],
+    ["nursing home", "viện dưỡng lão"],
+    ["proud", "tự hào"]
+   ]
+  },
+  {
+   "id": "d6",
+   "lesson": "t3",
+   "title": "A summer of volunteer work",
+   "titleVi": "Một mùa hè tình nguyện",
+   "en": [
+    "Last summer, my sister Hoa was a volunteer in a mountainous area. She was there for two weeks with ten other students.",
+    "In the morning, they tutored primary students. They taught them English and maths. In the afternoon, they read books to the elderly and helped them clean their houses.",
+    "Hoa also collected books and clothes and gave them to homeless children. She learnt many new skills and made a lot of friends."
+   ],
+   "vi": [
+    "Mùa hè năm ngoái, chị Hoa của tớ là tình nguyện viên ở một vùng núi. Chị ấy ở đó hai tuần cùng mười bạn học sinh khác.",
+    "Buổi sáng, họ dạy kèm học sinh tiểu học. Họ dạy các em Tiếng Anh và Toán. Buổi chiều, họ đọc sách cho người cao tuổi và giúp các cụ dọn dẹp nhà cửa.",
+    "Chị Hoa còn quyên góp sách và quần áo rồi tặng cho trẻ em vô gia cư. Chị ấy học được nhiều kĩ năng mới và kết được nhiều bạn."
+   ],
+   "words": [
+    ["volunteer", "tình nguyện viên"],
+    ["mountainous area", "vùng núi"],
+    ["primary students", "học sinh tiểu học"],
+    ["the elderly", "người cao tuổi"],
+    ["homeless children", "trẻ em vô gia cư"],
+    ["skill", "kĩ năng"]
+   ]
+  },
+  {
+   "id": "d7",
+   "lesson": "t4",
+   "title": "Music and painting",
+   "titleVi": "Âm nhạc và hội hoạ",
+   "en": [
+    "Nam and Phong are best friends, but they have different hobbies. Nam likes music. He can play three musical instruments: the piano, the guitar and the violin.",
+    "Phong isn't as good at music as Nam. He prefers painting and photography. Last month, he painted a portrait of his grandmother.",
+    "At the weekend, they sometimes go to a concert or an art gallery together. They think that music is as interesting as painting."
+   ],
+   "vi": [
+    "Nam và Phong là bạn thân, nhưng hai bạn có sở thích khác nhau. Nam thích âm nhạc. Bạn ấy biết chơi ba loại nhạc cụ: đàn piano, đàn ghi-ta và đàn vi-ô-lông.",
+    "Phong không giỏi âm nhạc bằng Nam. Bạn ấy thích vẽ tranh và nhiếp ảnh hơn. Tháng trước, bạn ấy đã vẽ một bức chân dung của bà mình.",
+    "Vào cuối tuần, thỉnh thoảng hai bạn cùng nhau đi xem hoà nhạc hoặc đến phòng trưng bày tranh. Hai bạn nghĩ rằng âm nhạc thú vị như hội hoạ."
+   ],
+   "words": [
+    ["musical instrument", "nhạc cụ"],
+    ["painting", "vẽ tranh, hội hoạ"],
+    ["photography", "nhiếp ảnh"],
+    ["portrait", "bức chân dung"],
+    ["concert", "buổi hoà nhạc"],
+    ["art gallery", "phòng trưng bày tranh"]
+   ]
+  },
+  {
+   "id": "d8",
+   "lesson": "t4",
+   "title": "A water puppet show",
+   "titleVi": "Buổi múa rối nước",
+   "en": [
+    "Dear Anna,",
+    "Yesterday I went to a puppet theatre in Ha Noi with my aunt. We watched a water puppetry show. It was fantastic!",
+    "This traditional art originated in the villages of the Red River Delta. The artists stood behind a screen in the water and moved the puppets. The show was about everyday life in the countryside, and we listened to folk music during the performance.",
+    "It was different from the shows in my country. I want to see it again.",
+    "Love, Mary"
+   ],
+   "vi": [
+    "Anna thân mến,",
+    "Hôm qua tớ đã đến một nhà hát múa rối ở Hà Nội cùng cô tớ. Chúng tớ đã xem một buổi biểu diễn múa rối nước. Thật tuyệt vời!",
+    "Loại hình nghệ thuật truyền thống này bắt nguồn từ các làng quê ở Đồng bằng sông Hồng. Các nghệ sĩ đứng dưới nước sau tấm màn và điều khiển con rối. Buổi diễn kể về đời sống hằng ngày ở vùng quê, và chúng tớ được nghe nhạc dân gian trong lúc xem biểu diễn.",
+    "Nó khác với các buổi diễn ở đất nước tớ. Tớ muốn xem lại lần nữa.",
+    "Thân mến, Mary"
+   ],
+   "words": [
+    ["puppet theatre", "nhà hát múa rối"],
+    ["water puppetry", "múa rối nước"],
+    ["originated", "bắt nguồn (originate)"],
+    ["artist", "nghệ sĩ"],
+    ["folk music", "nhạc dân gian"],
+    ["performance", "buổi biểu diễn"],
+    ["different from", "khác với"]
+   ]
+  },
+  {
+   "id": "d9",
+   "lesson": "t5",
+   "title": "Dinner at a restaurant",
+   "titleVi": "Bữa tối ở nhà hàng",
+   "en": [
+    "Yesterday was my father's birthday, so my family had dinner at a Vietnamese restaurant.",
+    "We ordered some spring rolls, a roast chicken, fried tofu and a big bowl of soup with shrimp. My brother wanted an omelette. The food was delicious!",
+    "\"What would you like to drink?\" the waiter asked. My parents had green tea and I had some lemonade. There wasn't any winter melon juice, so my brother drank mineral water."
+   ],
+   "vi": [
+    "Hôm qua là sinh nhật bố tớ, nên cả nhà đã ăn tối ở một nhà hàng Việt Nam.",
+    "Chúng tớ gọi vài chiếc nem rán, một con gà quay, đậu phụ rán và một bát canh tôm to. Em trai tớ muốn ăn trứng tráng. Đồ ăn rất ngon!",
+    "\"Quý khách muốn uống gì ạ?\" người phục vụ hỏi. Bố mẹ tớ uống trà xanh còn tớ uống nước chanh. Nhà hàng không còn nước bí đao, nên em trai tớ uống nước khoáng."
+   ],
+   "words": [
+    ["spring rolls", "nem rán"],
+    ["roast chicken", "gà quay"],
+    ["fried tofu", "đậu phụ rán"],
+    ["shrimp", "tôm"],
+    ["omelette", "trứng tráng"],
+    ["green tea", "trà xanh"],
+    ["lemonade", "nước chanh"],
+    ["winter melon juice", "nước bí đao"],
+    ["mineral water", "nước khoáng"]
+   ]
+  },
+  {
+   "id": "d10",
+   "lesson": "t5",
+   "title": "My mother's pancakes",
+   "titleVi": "Món bánh kếp của mẹ tớ",
+   "en": [
+    "My favourite dish is pancakes. My mother makes them every Sunday morning, and I often help her.",
+    "The recipe is easy. How much flour do we need? We need 200 grams of flour. How many eggs do we need? We need two eggs. We also need some milk, some sugar and a little salt.",
+    "First, we mix all the ingredients. Then my mother puts some butter in a pan and cooks the pancakes. I eat them with a lot of fruit."
+   ],
+   "vi": [
+    "Món ăn yêu thích của tớ là bánh kếp. Mẹ tớ làm bánh vào mỗi sáng Chủ nhật, và tớ thường giúp mẹ.",
+    "Công thức rất dễ. Chúng ta cần bao nhiêu bột? Chúng ta cần 200 gam bột. Chúng ta cần bao nhiêu quả trứng? Chúng ta cần hai quả trứng. Chúng ta cũng cần một ít sữa, một ít đường và một chút muối.",
+    "Đầu tiên, hai mẹ con trộn tất cả nguyên liệu. Sau đó mẹ tớ cho một ít bơ vào chảo và rán bánh. Tớ ăn bánh cùng với nhiều hoa quả."
+   ],
+   "words": [
+    ["dish", "món ăn"],
+    ["pancakes", "bánh kếp"],
+    ["recipe", "công thức nấu ăn"],
+    ["flour", "bột"],
+    ["sugar", "đường"],
+    ["salt", "muối"],
+    ["ingredients", "nguyên liệu"],
+    ["butter", "bơ"]
+   ]
+  },
+  {
+   "id": "d11",
+   "lesson": "t6",
+   "title": "A visit to Binh Minh School",
+   "titleVi": "Chuyến thăm trường Bình Minh",
+   "en": [
+    "Last Friday, my class visited Binh Minh Lower Secondary School. We arrived at the school gate at 2 p.m.",
+    "The school facilities are modern. There is a large library on the second floor and a science laboratory on the third floor. The computer room has a projector and a lot of new equipment.",
+    "We met the members of the Go Green Club in the school garden. They shared their ideas with us. I took a lot of photos with my camera."
+   ],
+   "vi": [
+    "Thứ Sáu tuần trước, lớp tớ đã đến thăm Trường Trung học cơ sở Bình Minh. Chúng tớ đến cổng trường lúc 2 giờ chiều.",
+    "Cơ sở vật chất của trường rất hiện đại. Có một thư viện lớn ở tầng hai và một phòng thí nghiệm khoa học ở tầng ba. Phòng máy tính có một máy chiếu và nhiều thiết bị mới.",
+    "Chúng tớ gặp các thành viên của câu lạc bộ Go Green trong vườn trường. Các bạn chia sẻ ý tưởng với chúng tớ. Tớ đã chụp nhiều ảnh bằng máy ảnh của mình."
+   ],
+   "words": [
+    ["school facilities", "cơ sở vật chất trường học"],
+    ["library", "thư viện"],
+    ["science laboratory", "phòng thí nghiệm khoa học"],
+    ["projector", "máy chiếu"],
+    ["equipment", "thiết bị"],
+    ["school garden", "vườn trường"],
+    ["camera", "máy ảnh"]
+   ]
+  },
+  {
+   "id": "d12",
+   "lesson": "t6",
+   "title": "A well-known school",
+   "titleVi": "Một ngôi trường nổi tiếng",
+   "en": [
+    "My cousin An studies at a well-known school in the centre of our city. It is an old school with beautiful buildings and many trees.",
+    "Many gifted students study there. They have to pass an entrance examination in June. The teachers are kind and talented.",
+    "On Mondays, An has lessons from 7 a.m. to 11 a.m. In the afternoon, he joins outdoor activities or plays basketball in the gym. The school celebrates Teachers' Day in November with songs and dances."
+   ],
+   "vi": [
+    "Anh họ An của tớ học ở một ngôi trường nổi tiếng ở trung tâm thành phố. Đó là một ngôi trường lâu đời với những toà nhà đẹp và nhiều cây xanh.",
+    "Nhiều học sinh năng khiếu học ở đó. Các bạn phải vượt qua kì thi đầu vào vào tháng Sáu. Các thầy cô tốt bụng và tài năng.",
+    "Vào các ngày thứ Hai, An học từ 7 giờ đến 11 giờ sáng. Buổi chiều, anh ấy tham gia hoạt động ngoài trời hoặc chơi bóng rổ trong phòng tập thể dục. Nhà trường kỉ niệm Ngày Nhà giáo vào tháng Mười Một bằng các bài hát và điệu múa."
+   ],
+   "words": [
+    ["well-known", "nổi tiếng"],
+    ["gifted students", "học sinh năng khiếu"],
+    ["entrance examination", "kì thi đầu vào"],
+    ["talented", "tài năng"],
+    ["outdoor activities", "hoạt động ngoài trời"],
+    ["gym", "phòng tập thể dục"],
+    ["celebrate", "kỉ niệm"]
+   ]
+  },
+  {
+   "id": "d13",
+   "lesson": "t7",
+   "title": "How to be happy",
+   "titleVi": "Làm thế nào để hạnh phúc",
+   "en": [
+    "What makes you happy? For me, it is my hobbies, my health and my community.",
+    "My hobby is collecting stamps. I do it in my free time and it helps me relax. I also eat coloured vegetables and do judo to keep healthy.",
+    "Last month, my class raised money for charity. We sold old books and sent the money to children in mountainous areas. When we help other people, we feel happy too."
+   ],
+   "vi": [
+    "Điều gì làm bạn hạnh phúc? Với tớ, đó là các sở thích, sức khoẻ và cộng đồng của tớ.",
+    "Sở thích của tớ là sưu tầm tem. Tớ làm việc đó lúc rảnh và nó giúp tớ thư giãn. Tớ cũng ăn rau củ nhiều màu và tập judo để giữ sức khoẻ.",
+    "Tháng trước, lớp tớ gây quỹ từ thiện. Chúng tớ bán sách cũ và gửi tiền cho trẻ em ở vùng núi. Khi giúp đỡ người khác, chúng ta cũng cảm thấy hạnh phúc."
+   ],
+   "words": [
+    ["community", "cộng đồng"],
+    ["collecting stamps", "sưu tầm tem"],
+    ["coloured vegetables", "rau củ nhiều màu"],
+    ["charity", "từ thiện"],
+    ["mountainous areas", "vùng núi"]
+   ]
+  },
+  {
+   "id": "d14",
+   "lesson": "t7",
+   "title": "The school concert",
+   "titleVi": "Buổi hoà nhạc ở trường",
+   "en": [
+    "On December 20th, our school had a big concert. It started at 7 p.m. in the playground.",
+    "Many gifted students performed that evening. Lan played the piano. Her music was as beautiful as a song by a famous composer.",
+    "After the show, we had some food and a lot of drinks. My mother gave me her recipe for spring rolls, and I made thirty for my friends. There weren't any left at the end!"
+   ],
+   "vi": [
+    "Vào ngày 20 tháng Mười Hai, trường tớ có một buổi hoà nhạc lớn. Nó bắt đầu lúc 7 giờ tối ở sân trường.",
+    "Nhiều học sinh năng khiếu đã biểu diễn tối hôm đó. Lan chơi đàn piano. Tiếng nhạc của bạn ấy hay như bài hát của một nhà soạn nhạc nổi tiếng.",
+    "Sau buổi diễn, chúng tớ có một ít đồ ăn và nhiều đồ uống. Mẹ đưa cho tớ công thức làm nem rán, và tớ đã làm ba mươi chiếc cho các bạn. Cuối buổi chẳng còn lại chiếc nào!"
+   ],
+   "words": [
+    ["concert", "buổi hoà nhạc"],
+    ["gifted", "năng khiếu"],
+    ["composer", "nhà soạn nhạc"],
+    ["recipe", "công thức nấu ăn"]
+   ]
+  },
+  {
+   "id": "d15",
+   "lesson": "t7",
+   "title": "Exam day",
+   "titleVi": "Ngày thi",
+   "en": [
+    "My brother Minh is twelve years old. In June, he took the entrance exam to a school for gifted students.",
+    "Before the exam, he studied hard, but he didn't stay up late. He ate healthy food and went to bed at 9.30 p.m. In the morning, he did some exercise in the garden.",
+    "The exam wasn't as difficult as Minh thought. He passed it, and my parents were very proud. Now he wants to do some volunteer work before the new school year."
+   ],
+   "vi": [
+    "Em trai Minh của tớ mười hai tuổi. Vào tháng Sáu, em ấy dự kì thi đầu vào của một trường dành cho học sinh năng khiếu.",
+    "Trước kì thi, em ấy học chăm chỉ nhưng không thức khuya. Em ấy ăn đồ ăn lành mạnh và đi ngủ lúc 9 giờ 30 tối. Buổi sáng, em ấy tập thể dục trong vườn.",
+    "Kì thi không khó như Minh nghĩ. Em ấy đã đỗ và bố mẹ tớ rất tự hào. Bây giờ em ấy muốn làm công việc tình nguyện trước năm học mới."
+   ],
+   "words": [
+    ["entrance exam", "kì thi đầu vào"],
+    ["gifted", "năng khiếu"],
+    ["volunteer work", "công việc tình nguyện"]
+   ]
+  }
+ ]
+}
