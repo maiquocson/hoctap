@@ -1,6 +1,14 @@
 // Khối lý thuyết: bài học chi tiết + những ý cần học thuộc.
 import { el, paragraphs } from '../dom.js';
 import { figure } from './figure.js';
+import { wordList } from './listen.js';
+
+function vocabCard(vocab) {
+  return el('section', { class: 'card' }, [
+    el('h3', {}, ['🔊 Từ vựng – bấm vào từ để nghe']),
+    wordList(vocab, { playAll: true }),
+  ]);
+}
 
 export function theoryBlock(theory) {
   const sections = theory.sections.map((s) =>
@@ -18,6 +26,7 @@ export function theoryBlock(theory) {
   );
   return el('div', { class: 'theory' }, [
     el('div', { class: 'card intro' }, paragraphs(theory.intro)),
+    theory.vocab ? vocabCard(theory.vocab) : null,
     ...sections,
     el('section', { class: 'card memorize' }, [
       el('h3', {}, ['⭐ Những ý cần học thuộc']),

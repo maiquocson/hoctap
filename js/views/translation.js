@@ -1,6 +1,7 @@
 // Dịch văn: bài đọc tiếng Anh ở trên, bản dịch + nghĩa từ vựng ở dưới (ẩn, bấm nút mới hiện).
 import { el } from '../dom.js';
 import { revealButton } from './reveal.js';
+import { listenBar, wordList } from './listen.js';
 import { splitByWords } from '../vocab.js';
 
 function englishParagraph(text, words) {
@@ -12,8 +13,7 @@ function answerBox(passage, id) {
     el('h4', {}, [passage.titleVi]),
     ...passage.vi.map((text) => el('p', {}, [text])),
     el('p', { class: 'examples-title' }, ['⭐ Từ vựng cần nhớ']),
-    el('ul', { class: 'trans-words' }, passage.words.map(([en, vi]) =>
-      el('li', {}, [el('strong', { lang: 'en' }, [en]), `: ${vi}`]))),
+    wordList(passage.words),
   ]);
 }
 
@@ -21,12 +21,16 @@ export function passageCard(passage) {
   const answerId = `dich-${passage.id}`;
   const answer = answerBox(passage, answerId);
   const words = passage.words.map(([en]) => en);
+  const title = el('h3', {}, [passage.title]);
+  const paragraphNodes = passage.en.map((text) => englishParagraph(text, words));
+  const spoken = [title, ...paragraphNodes].map((node) => ({ text: node.textContent, node }));
   const button = revealButton(answer, { show: '👀 Xem bản dịch', hide: '🙈 Ẩn bản dịch' });
   return el('article', { class: 'card trans' }, [
     el('div', { class: 'trans-en', lang: 'en' }, [
-      el('h3', {}, [passage.title]),
-      ...passage.en.map((text) => englishParagraph(text, words)),
+      title,
+      ...paragraphNodes,
     ]),
+    listenBar(spoken),
     button,
     answer,
   ]);

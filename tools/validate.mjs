@@ -64,9 +64,30 @@ function validateTheory(theory, where, errors) {
       }
     });
   }
+  validateVocab(theory.vocab, where, errors);
   if (!Array.isArray(theory.memorize) || theory.memorize.length < MIN_MEMORIZE || !theory.memorize.every(isNonEmptyString)) {
     errors.push(`${where}: theory.memorize cần >= ${MIN_MEMORIZE} ý (chuỗi)`);
   }
+}
+
+/** Từ vựng bấm để nghe (không bắt buộc): [[en, vi]]; phần en chỉ được là tiếng Anh vì máy đọc nguyên văn. */
+export function validateVocab(vocab, where, errors) {
+  if (vocab === undefined) return;
+  if (!Array.isArray(vocab) || !vocab.length) {
+    errors.push(`${where}: theory.vocab phải là mảng có ít nhất 1 từ`);
+    return;
+  }
+  const seen = new Set();
+  vocab.forEach((pair, i) => {
+    if (!Array.isArray(pair) || pair.length !== 2 || !pair.every(isNonEmptyString)) {
+      errors.push(`${where}: vocab[${i}] phải là [tiếng Anh, nghĩa]`);
+      return;
+    }
+    const [en] = pair;
+    if (!/^[A-Za-z][A-Za-z' ,.?!/-]*$/.test(en)) errors.push(`${where}: vocab[${i}] "${en}" có ký tự không phải tiếng Anh`);
+    if (seen.has(en.toLowerCase())) errors.push(`${where}: vocab trùng từ "${en}"`);
+    seen.add(en.toLowerCase());
+  });
 }
 
 const FIGURE_TYPES = new Set(['story', 'groups', 'bar', 'shape', 'clock', 'fraction', 'numberline', 'scene']);

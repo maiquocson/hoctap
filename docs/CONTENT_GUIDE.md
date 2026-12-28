@@ -34,6 +34,7 @@
 ## Quy tắc bắt buộc
 
 1. **Lý thuyết** (`theory`)
+   - `vocab` (chỉ Tiếng Anh, không bắt buộc): `[["pencil", "bút chì"]]`, từ bấm vào để nghe. Vế đầu **chỉ viết tiếng Anh** vì máy đọc nguyên văn; không đưa tên riêng tiếng Việt vào.
    - `sections`: 3–6 mục, giải thích **chi tiết như thầy cô giảng**, có ví dụ có lời giải.
    - `memorize`: 4–8 ý **cần học thuộc** (quy tắc, công thức, cấu trúc câu, từ vựng chính).
 2. **Câu hỏi** (`questions`)

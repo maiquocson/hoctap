@@ -18,13 +18,16 @@ function wordPattern(word) {
 export function splitByWords(text, words) {
   if (!words.length) return [{ text, word: null }];
   const longestFirst = [...words].sort((a, b) => b.length - a.length);
-  const pattern = new RegExp(`(?<![A-Za-z])(${longestFirst.map(wordPattern).join('|')})(?:es|s)?(?![A-Za-z])`, 'g');
+  const pattern = new RegExp(`(^|[^A-Za-z])(${longestFirst.map(wordPattern).join('|')})(?:es|s)?(?![A-Za-z])`, 'g');
   const parts = [];
   let last = 0;
   for (const match of text.matchAll(pattern)) {
-    if (match.index > last) parts.push({ text: text.slice(last, match.index), word: null });
-    parts.push({ text: match[0], word: match[1] });
-    last = match.index + match[0].length;
+    const [whole, before, word] = match; // không dùng lookbehind: Safari trước 16.4 không hỗ trợ
+    const start = match.index + before.length;
+    const end = match.index + whole.length;
+    if (start > last) parts.push({ text: text.slice(last, start), word: null });
+    parts.push({ text: text.slice(start, end), word });
+    last = end;
   }
   if (last < text.length) parts.push({ text: text.slice(last), word: null });
   return parts;

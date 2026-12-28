@@ -49,6 +49,27 @@
       ]
      }
     ],
+    "vocab": [
+     ["hello", "xin chào"],
+     ["hi", "chào (thân mật)"],
+     ["goodbye", "tạm biệt"],
+     ["bye", "tạm biệt (thân mật)"],
+     ["How are you?", "Bạn có khoẻ không?"],
+     ["I'm fine, thanks.", "Tớ khoẻ, cảm ơn."],
+     ["thank you", "cảm ơn"],
+     ["What's your name?", "Tên bạn là gì?"],
+     ["How old are you?", "Bạn bao nhiêu tuổi?"],
+     ["one", "1"],
+     ["two", "2"],
+     ["three", "3"],
+     ["four", "4"],
+     ["five", "5"],
+     ["six", "6"],
+     ["seven", "7"],
+     ["eight", "8"],
+     ["nine", "9"],
+     ["ten", "10"]
+    ],
     "memorize": [
      "Hello / Hi = Xin chào. Goodbye / Bye = Tạm biệt.",
      "I'm = I am (Tớ là ...).",
@@ -481,6 +502,20 @@
       ]
      }
     ],
+    "vocab": [
+     ["friend", "bạn bè"],
+     ["teacher", "giáo viên, thầy/cô giáo"],
+     ["this", "đây, người này (ở gần mình)"],
+     ["that", "kia, người kia (ở xa mình)"],
+     ["yes", "vâng, đúng"],
+     ["no", "không"],
+     ["Mr", "ông, thầy (dùng trước tên đàn ông)"],
+     ["Ms", "cô, bà (dùng trước tên phụ nữ)"],
+     ["he", "bạn ấy (con trai)"],
+     ["she", "bạn ấy (con gái)"],
+     ["Who's this?", "Đây là ai?"],
+     ["Who's that?", "Kia là ai?"]
+    ],
     "memorize": [
      "this = đây (gần), that = kia (xa).",
      "Who's this/that? - It's (Mary).",
@@ -905,6 +940,19 @@
       ]
      }
     ],
+    "vocab": [
+     ["face", "khuôn mặt"],
+     ["eye", "mắt"],
+     ["ear", "tai"],
+     ["nose", "mũi"],
+     ["mouth", "miệng"],
+     ["hand", "bàn tay"],
+     ["hair", "tóc"],
+     ["touch", "chạm"],
+     ["open", "mở"],
+     ["close", "đóng, nhắm"],
+     ["What's this?", "Đây là cái gì?"]
+    ],
     "memorize": [
      "face, eye, ear, nose, mouth, hand, hair.",
      "an + từ bắt đầu bằng a, e, i, o, u: an eye, an ear.",
@@ -1327,6 +1375,18 @@
        "Ben likes running in the park. (Ben thích chạy trong công viên.)"
       ]
      }
+    ],
+    "vocab": [
+     ["dancing", "nhảy, múa"],
+     ["singing", "hát"],
+     ["drawing", "vẽ (bằng bút chì)"],
+     ["painting", "vẽ tranh, tô màu (bằng màu, cọ)"],
+     ["running", "chạy bộ"],
+     ["swimming", "bơi"],
+     ["walking", "đi bộ"],
+     ["cooking", "nấu ăn"],
+     ["hobby", "sở thích"],
+     ["What's your hobby?", "Sở thích của bạn là gì?"]
     ],
     "memorize": [
      "dancing, singing, drawing, painting, running, swimming, walking, cooking.",
@@ -1757,6 +1817,26 @@
        "A: May I go out? B: No, you can't."
       ]
      }
+    ],
+    "vocab": [
+     ["school", "trường học"],
+     ["classroom", "lớp học"],
+     ["library", "thư viện"],
+     ["gym", "phòng thể dục"],
+     ["playground", "sân chơi"],
+     ["art room", "phòng mĩ thuật"],
+     ["music room", "phòng âm nhạc"],
+     ["computer room", "phòng máy tính"],
+     ["our", "của chúng ta/chúng tớ"],
+     ["Stand up", "đứng lên"],
+     ["Sit down", "ngồi xuống"],
+     ["Open your book", "mở sách ra"],
+     ["Close your book", "gấp sách lại"],
+     ["Come here", "lại đây"],
+     ["Don't talk", "đừng nói chuyện"],
+     ["Let's go to the library.", "Chúng mình hãy đi đến thư viện nhé."],
+     ["May I come in?", "Con vào được không ạ?"],
+     ["May I go out?", "Con ra ngoài được không ạ?"]
     ],
     "memorize": [
      "classroom, library, gym, playground, art room, music room, computer room.",
@@ -2202,6 +2282,29 @@
       ]
      }
     ],
+    "vocab": [
+     ["book", "quyển sách"],
+     ["notebook", "quyển vở"],
+     ["pen", "bút mực/bút bi"],
+     ["pencil", "bút chì"],
+     ["ruler", "thước kẻ"],
+     ["eraser", "cục tẩy"],
+     ["pencil case", "hộp bút"],
+     ["school bag", "cặp sách"],
+     ["red", "đỏ"],
+     ["blue", "xanh dương"],
+     ["green", "xanh lá cây"],
+     ["yellow", "vàng"],
+     ["black", "đen"],
+     ["white", "trắng"],
+     ["brown", "nâu"],
+     ["orange", "cam"],
+     ["pink", "hồng"],
+     ["purple", "tím"],
+     ["colour", "màu sắc"],
+     ["Do you have a pen?", "Bạn có bút không?"],
+     ["What colour is it?", "Nó màu gì?"]
+    ],
     "memorize": [
      "book, notebook, pen, pencil, ruler, eraser, pencil case, school bag.",
      "I have a (ruler). Do you have a (pencil)? - Yes, I do. / No, I don't.",
@@ -2645,6 +2748,19 @@
        "Is this your pen? - No, it isn't."
       ]
      }
+    ],
+    "vocab": [
+     ["play football", "chơi bóng đá"],
+     ["play basketball", "chơi bóng rổ"],
+     ["play volleyball", "chơi bóng chuyền"],
+     ["play badminton", "chơi cầu lông"],
+     ["play chess", "chơi cờ vua"],
+     ["play table tennis", "chơi bóng bàn"],
+     ["chat with friends", "nói chuyện với bạn bè"],
+     ["do puzzles", "chơi xếp hình, giải đố"],
+     ["play word puzzles", "chơi trò đố chữ"],
+     ["break time", "giờ ra chơi"],
+     ["What do you do at break time?", "Bạn làm gì vào giờ ra chơi?"]
     ],
     "memorize": [
      "play football / basketball / volleyball / badminton / chess / table tennis.",

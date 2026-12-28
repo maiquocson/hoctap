@@ -48,6 +48,36 @@
       ]
      }
     ],
+    "vocab": [
+     ["family", "gia đình"],
+     ["father", "bố"],
+     ["mother", "mẹ"],
+     ["brother", "anh trai / em trai"],
+     ["sister", "chị gái / em gái"],
+     ["grandfather", "ông"],
+     ["grandmother", "bà"],
+     ["teacher", "giáo viên"],
+     ["doctor", "bác sĩ"],
+     ["nurse", "y tá"],
+     ["farmer", "nông dân"],
+     ["driver", "tài xế, người lái xe"],
+     ["cook", "đầu bếp"],
+     ["worker", "công nhân"],
+     ["singer", "ca sĩ"],
+     ["job", "nghề nghiệp, công việc"],
+     ["eleven", "11"],
+     ["twelve", "12"],
+     ["thirteen", "13"],
+     ["fourteen", "14"],
+     ["fifteen", "15"],
+     ["sixteen", "16"],
+     ["seventeen", "17"],
+     ["eighteen", "18"],
+     ["nineteen", "19"],
+     ["twenty", "20"],
+     ["What's his job?", "Nghề của anh ấy là gì?"],
+     ["What's her job?", "Nghề của cô ấy là gì?"]
+    ],
     "memorize": [
      "father, mother, brother, sister, grandfather, grandmother.",
      "Who's this / that? - It's my (brother).",
@@ -492,6 +522,28 @@
       ]
      }
     ],
+    "vocab": [
+     ["house", "ngôi nhà"],
+     ["living room", "phòng khách"],
+     ["bedroom", "phòng ngủ"],
+     ["kitchen", "nhà bếp"],
+     ["bathroom", "phòng tắm"],
+     ["garden", "khu vườn"],
+     ["gate", "cổng"],
+     ["bed", "cái giường"],
+     ["chair", "cái ghế"],
+     ["desk", "cái bàn học"],
+     ["lamp", "cái đèn"],
+     ["door", "cửa ra vào"],
+     ["window", "cửa sổ"],
+     ["picture", "bức tranh"],
+     ["wall", "bức tường"],
+     ["big", "to"],
+     ["small", "nhỏ"],
+     ["new", "mới"],
+     ["old", "cũ"],
+     ["Where's the lamp?", "Cái đèn ở đâu?"]
+    ],
     "memorize": [
      "living room, bedroom, kitchen, bathroom, garden, gate.",
      "Where's the (lamp)? - It's here / there.",
@@ -924,6 +976,23 @@
       ]
      }
     ],
+    "vocab": [
+     ["bread", "bánh mì"],
+     ["rice", "cơm"],
+     ["chicken", "thịt gà"],
+     ["fish", "cá"],
+     ["meat", "thịt"],
+     ["beans", "đậu"],
+     ["egg", "quả trứng"],
+     ["milk", "sữa"],
+     ["water", "nước"],
+     ["juice", "nước ép trái cây"],
+     ["eat", "ăn"],
+     ["drink", "uống"],
+     ["What would you like to eat?", "Bạn muốn ăn gì?"],
+     ["What would you like to drink?", "Bạn muốn uống gì?"],
+     ["I'd like some fish.", "Tớ muốn một ít cá."]
+    ],
     "memorize": [
      "Đồ ăn: bread, rice, chicken, fish, meat, beans, egg.",
      "Đồ uống: milk, water, juice.",
@@ -1354,6 +1423,27 @@
        "Ben and Bill are my friends. They have two trucks. (Họ có hai chiếc xe tải.)"
       ]
      }
+    ],
+    "vocab": [
+     ["pet", "thú cưng, con vật nuôi"],
+     ["cat", "con mèo"],
+     ["dog", "con chó"],
+     ["bird", "con chim"],
+     ["rabbit", "con thỏ"],
+     ["parrot", "con vẹt"],
+     ["goldfish", "cá vàng"],
+     ["toy", "đồ chơi"],
+     ["doll", "búp bê"],
+     ["teddy bear", "gấu bông"],
+     ["kite", "con diều"],
+     ["car", "ô tô"],
+     ["truck", "xe tải"],
+     ["bus", "xe buýt"],
+     ["train", "tàu hỏa"],
+     ["plane", "máy bay"],
+     ["ship", "tàu thủy"],
+     ["Do you have any cats?", "Bạn có nuôi mèo không?"],
+     ["How many cats do you have?", "Bạn có bao nhiêu con mèo?"]
     ],
     "memorize": [
      "cat, dog, bird, rabbit, parrot, goldfish.",
@@ -1786,6 +1876,27 @@
       ]
      }
     ],
+    "vocab": [
+     ["reading", "đang đọc"],
+     ["writing", "đang viết"],
+     ["singing", "đang hát"],
+     ["dancing", "đang nhảy múa"],
+     ["drawing", "đang vẽ"],
+     ["playing basketball", "đang chơi bóng rổ"],
+     ["watching TV", "đang xem ti vi"],
+     ["listening to music", "đang nghe nhạc"],
+     ["playing football", "đang đá bóng"],
+     ["playing badminton", "đang chơi cầu lông"],
+     ["running", "đang chạy"],
+     ["walking", "đang đi bộ"],
+     ["painting", "đang tô vẽ"],
+     ["skating", "đang trượt patin"],
+     ["cycling", "đang đạp xe"],
+     ["flying a kite", "đang thả diều"],
+     ["skipping", "đang nhảy dây"],
+     ["park", "công viên"],
+     ["What are you doing?", "Bạn đang làm gì?"]
+    ],
     "memorize": [
      "reading, writing, singing, dancing, drawing, watching TV, listening to music.",
      "playing football, running, walking, skating, cycling, flying a kite, skipping.",
@@ -2208,6 +2319,19 @@
        "A: What's she doing? B: She's skating."
       ]
      }
+    ],
+    "vocab": [
+     ["zoo", "vườn thú"],
+     ["elephant", "con voi"],
+     ["monkey", "con khỉ"],
+     ["tiger", "con hổ"],
+     ["horse", "con ngựa"],
+     ["peacock", "con công"],
+     ["parrot", "con vẹt"],
+     ["counting", "đang đếm"],
+     ["swinging", "đang đu"],
+     ["climbing", "đang leo trèo"],
+     ["What can you see?", "Bạn nhìn thấy gì?"]
     ],
     "memorize": [
      "zoo, elephant, monkey, tiger, horse, peacock, parrot.",
